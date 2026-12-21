@@ -1,0 +1,102 @@
+{
+  "site_id": "againstmalaria",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.1",
+  "codes": {
+    "headline": {"value": "Nets", "evidence": [{"ref": "b18", "quote": "Nets"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "We fund nets and ensure they are distributed and used."},
+      {"ref": "b28", "quote": "We work with distribution partners to distribute nets and ensure use."}
+    ]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b19", "quote": "A net is the most effective means of prevention"},
+      {"ref": "s0", "note": "hero carousel; the slide shown in the screenshot is 'Malaria' with problem bullets, the captured h1 is 'Nets'"}
+    ]},
+    "claim_reach": {"present": true, "value": "People protected 839,096,870", "evidence": [
+      {"ref": "b5", "quote": "People protected"},
+      {"ref": "b6", "quote": "839,096,870"}
+    ]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [
+      {"ref": "b2", "quote": "US$1,154,338,428"},
+      {"ref": "b1", "quote": "Funds raised"}
+    ]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b4", "quote": "466,164,928"},
+      {"ref": "b3", "quote": "Nets funded"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "l30", "quote": "Principal partners"},
+      {"ref": "i16", "note": "partners_homepage.png strip under the 'Principal partners' footer column, linking to the pro bono supporters page (below the screenshot cutoff)"}
+    ]},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b30", "quote": "GiveWell - Top Rated"},
+      {"ref": "b32", "quote": "The Life You Can Save - Top Rated 2012 to 2025 (every year)"},
+      {"ref": "b33", "quote": "Giving What We Can - Top Rated"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l14", "quote": "Donate"},
+      {"ref": "l28", "quote": "donate now"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "l13", "quote": "Fundraise"},
+      {"ref": "l27", "quote": "Volunteer"}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "donate now", "evidence": [
+      {"ref": "l28", "quote": "donate now"},
+      {"ref": "s0", "note": "large red 'donate now' button under 'How you can help', right column"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b28", "quote": "100% of public donations buys long-lasting insecticidal nets (LLINs)"},
+      {"ref": "l28", "quote": "donate now"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "100% of the money buys nets"},
+      {"ref": "b28", "quote": "100% of public donations buys long-lasting insecticidal nets (LLINs)"},
+      {"ref": "l12", "quote": "Transparency"}
+    ]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "l37", "quote": "Trustees"},
+      {"ref": "l38", "quote": "Advisory group"}
+    ]},
+    "hero_media": {"value": "carousel", "evidence": [
+      {"ref": "s0", "note": "hero photo-and-text slide with < > slide arrows at its lower right"},
+      {"ref": "l20", "quote": ">"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "s0", "note": "hero photo, left half: women in a village holding newly distributed white nets"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "s0", "note": "hero photo: group of women holding nets, left half of the hero box"},
+      {"ref": "i10", "note": "Distribution Gallery tile: photo of a smiling child"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "s0", "note": "small child partly visible at the bottom-left edge of the hero photo"},
+      {"ref": "i10", "note": "Distribution Gallery tile: close-up photo of a young child"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A live counter (funds raised, nets funded, people protected) sits in the header above the menu, so running totals are the first text on the page.",
+    "The hero is a carousel: the screenshot shows a 'Malaria' slide of problem statistics, while the captured h1 is the 'Nets' slide; headline and lead_frame were coded from the captured h1 (solution), but a visitor may first see the problem slide.",
+    "Unit cost and overhead promises ('US$2.00 per net', '100% of the money buys nets') are core message, not fine print; financials was coded from this 100% claim plus a 'Transparency' menu item.",
+    "Charity-evaluator ratings are presented under the heading 'What people say about us', i.e. framed as testimonials rather than seals.",
+    "A row of icon tiles links to public tracking feeds (latest donors, fundraisers, donation-to-distribution, distribution gallery and videos): donor-facing traceability is a design element the codebook does not capture.",
+    "says_who coded false: the only populations named (children under 5, pregnant women) appear as malaria victims in problem statistics, not as the people served. partner_logos rests on a footer image below the screenshot cutoff that I could not see."
+  ]
+}

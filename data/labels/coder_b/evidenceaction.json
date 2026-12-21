@@ -1,0 +1,107 @@
+{
+  "site_id": "evidenceaction",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.1",
+  "codes": {
+    "headline": {"value": "Help build health programs that outlast us.", "evidence": [{"ref": "b18", "quote": "Help build health programs that outlast us."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "lives of children under five saved"},
+      {"ref": "b41", "quote": "people around the world who are living in poverty and suffering from preventable or treatable health issues"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b19", "quote": "Your gift helps governments take on proven, low-cost health programs"},
+      {"ref": "b56", "quote": "Côte d'Ivoire takes syphilis screening and treatment from the training room to the clinic"},
+      {"ref": "b68", "quote": "How Evidence Action is supporting four chlorine dispenser pilots in Nigeria and Ethiopia"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b35", "quote": "from India’s National Deworming Day to Liberia’s syphilis screening gains"},
+      {"ref": "b37", "quote": "in Africa and Asia"},
+      {"ref": "b66", "quote": "Our first year in Tanzania"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "l57", "quote": "Mission"}]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b18", "quote": "Help build health programs that outlast us."},
+      {"ref": "b19", "quote": "Your gift helps governments"}
+    ]},
+    "claim_reach": {"present": true, "value": "550M people reached globally with our interventions", "evidence": [
+      {"ref": "b22", "quote": "550M"},
+      {"ref": "b23", "quote": "people reached globally with our interventions"}
+    ]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "lives of children under five saved"},
+      {"ref": "b25", "quote": "generated in productivity gains from deworming"},
+      {"ref": "b41", "quote": "Our work changes the lives of millions of people around the world"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "16K+"},
+      {"ref": "b27", "quote": "lives of children under five saved"},
+      {"ref": "b24", "quote": "$23B"}
+    ]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b28", "quote": "We are trusted as one of the most transparent, high-impact charities."},
+      {"ref": "i2", "note": "Charity Navigator four-star rating badge in a row of evaluator logos"},
+      {"ref": "i3", "note": "GiveWell logo in the same row, with Candid Platinum seal, The Life You Can Save, Founders Pledge, Giving What We Can"}
+    ]},
+    "press": {"present": true, "evidence": [
+      {"ref": "b29", "quote": "Podcast · Devex Theory of Change"},
+      {"ref": "b61", "quote": "Media Mention"},
+      {"ref": "b62", "quote": "The New York Times: New AI wealth brings promise and risk to global health"}
+    ]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l18", "quote": "DONATE"},
+      {"ref": "l20", "quote": "DONATE NOW"},
+      {"ref": "l21", "quote": "DOUBLE YOUR DONATION"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b52", "quote": "Start a fundraiser for proven health programs"},
+      {"ref": "l40", "quote": "START A FUNDRAISER"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b49", "quote": "Stay informed with impact updates"},
+      {"ref": "l39", "quote": "SUBSCRIBE"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate Now", "evidence": [{"ref": "l20", "quote": "DONATE NOW"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b19", "quote": "Your gift helps governments take on proven, low-cost health programs"},
+      {"ref": "b72", "quote": "Maximize your impact through proven global health solutions"}
+    ]},
+    "financials": {"present": true, "evidence": [{"ref": "l63", "quote": "Financials"}]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "i9", "note": "podcast screenshot showing CEO Danielle Bayer and the host"},
+      {"ref": "b31", "quote": "Our CEO joined Devex’s Theory of Change podcast"},
+      {"ref": "l59", "quote": "Our People"}
+    ]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-width hero photo of a smiling schoolgirl at a desk, right half, under the headline"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "student in school uniform in a classroom, presented as a programme participant"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "hero photo of a schoolgirl in a classroom"},
+      {"ref": "i10", "note": "group photo of health workers holding certificates"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i12", "note": "two schoolboys beside a chlorine dispenser"},
+      {"ref": "i13", "note": "group of young schoolchildren in uniform (Deworm the World)"},
+      {"ref": "i15", "note": "schoolgirls running in a schoolyard"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The first screen pairs a donor ask with a three-number stats bar (reach, money, lives saved), so scale and impact claims sit on the first screen directly under the ask.",
+    "'$23B generated in productivity gains from deworming' is a money figure that measures an outcome, not the organisation's budget or spending; coded as ev_outcome_numbers, not claim_money.",
+    "The organisation frames itself around evidence ('Everything we do is based on evidence and data', 'proven to work') without naming a specific study or evaluator; coded ev_external false because no research is referenced.",
+    "A distinctive government-handover framing recurs ('programs that outlast us', 'governments are making these programs their own'): the organisation presents its exit as the selling point.",
+    "The hero schoolgirl looks about 15 or older, so children_pictured cites lower images; the age judgement for adolescents is borderline.",
+    "The CEO appears as a media/podcast feature high on the page, mixing leadership, press and news in one card."
+  ]
+}

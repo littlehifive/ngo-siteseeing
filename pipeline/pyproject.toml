@@ -1,0 +1,21 @@
+[project]
+name = "siteseeing"
+version = "0.1.0"
+description = "Capture, code and export NGO homepages for the ngo-siteseeing site"
+authors = [
+    { name = "Zezhen Wu" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "playwright>=1.66.1",
+    "pyyaml>=6.0.5",
+]
+
+[project.scripts]
+siteseeing = "siteseeing.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
