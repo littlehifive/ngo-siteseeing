@@ -1,0 +1,94 @@
+{
+  "site_id": "charitywater",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.1",
+  "codes": {
+    "headline": {"value": "The perfect gift", "evidence": [
+      {"ref": "b7", "quote": "The perfect gift"}
+    ]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "$40 can bring it to one person, $240 to a family, and $10,000 to an entire community."},
+      {"ref": "b20", "quote": "100% of your donation directly funds clean water projects."},
+      {"ref": "b22", "quote": "every project you fund comes with proof: GPS coordinates and photos you can see for yourself."}
+    ]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b7", "quote": "The perfect gift"},
+      {"ref": "b1", "quote": "Give the perfect gift today."}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [
+      {"ref": "b20", "quote": "100% of your donation directly funds clean water projects."},
+      {"ref": "b54", "quote": "100% of public donations go directly to fund clean water projects."}
+    ]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "l41", "quote": "Candid Platinum Seal of Transparency"},
+      {"ref": "l42", "quote": "Charity Navigator Four-Star Rating"},
+      {"ref": "l43", "quote": "Charity Watch Top-Rated list"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "Give the perfect gift today."},
+      {"ref": "l6", "quote": "GIVE"},
+      {"ref": "l7", "quote": "GIVE NOW"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "l2", "quote": "TAKE ACTION"}
+    ]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "l16", "quote": "fundraise"}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "GIVE NOW", "evidence": [
+      {"ref": "l7", "quote": "GIVE NOW"},
+      {"ref": "s0", "note": "'GIVE NOW' button centred at the bottom of the full-screen hero video; a yellow 'GIVE' button also sits at the top right of the menu"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b1", "quote": "Give the perfect gift today."},
+      {"ref": "b18", "quote": "$40 can bring it to one person, $240 to a family, and $10,000 to an entire community."}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "b20", "quote": "100% of your donation directly funds clean water projects."},
+      {"ref": "l23", "quote": "see our financials"}
+    ]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "l24", "quote": "meet the founder"},
+      {"ref": "l25", "quote": "meet the executive team"}
+    ]},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i6", "note": "full-screen background video behind the headline: a couple in an upscale boutique"}
+    ]},
+    "hero_subject": {"value": "objects", "evidence": [
+      {"ref": "s0", "note": "well-dressed couple in a jewellery-shop setting; the woman holds a small wrapped water vessel as 'the perfect gift'. People are models or donor stand-ins, not people served"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i6", "note": "hero video: smiling woman and man in a luxury store"},
+      {"ref": "s1", "note": "middle of segment: woman walking across a dry landscape carrying a water container"},
+      {"ref": "i1", "note": "woman carrying water on her head, framed inside a map-pin shape"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The whole homepage is a holiday campaign styled as a luxury-goods advert ('The perfect gift', 'Irreplaceable / Lasting / Iconic / Timeless', 'Fine gifts come with a certificate'): consumer-gift framing the codebook has no code for.",
+    "A proof-of-impact promise is central: every funded project 'comes with proof: GPS coordinates and photos', i.e. donor-facing traceability rather than outcome evidence.",
+    "The '100% model' (private donors cover overhead) is repeated in the body, the footer and a menu link; it is coded under claim_money and financials, but it is really an overhead-separation promise.",
+    "A price ladder ($40 one person, $240 a family, $10,000 a community) translates gifts into units of reach.",
+    "The hero video shows affluent models (donor stand-ins), not people served or workers; hero_subject has no category for donors or models, so I coded objects (the gift). Water carriers appear only lower down, unnamed.",
+    "Judgement calls: ask_action rests on the 'TAKE ACTION' menu label (include rule), though that menu leads to giving options; says_where is false, though one image's alt text says 'African woman'."
+  ]
+}

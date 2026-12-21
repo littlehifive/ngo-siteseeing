@@ -1,0 +1,544 @@
+# Seed codebook for coding NGO homepages.
+#
+# Code types
+#   presence  present: true/false. Position is computed by the pipeline from the cited evidence.
+#   category  one value from `options`, describing the first screen as a whole.
+#   text      a verbatim value copied from the page (or null).
+#
+# `links` says what a cited menu or footer link means for a presence code:
+#   one_click  a link labelled with this topic means the signal is one click away, not on the homepage
+#   on_page    the link itself is the signal (for example, a "Donate" button is the ask)
+#
+# `value: true` on a presence code asks the coder to also copy the claim text into `value`.
+
+version: "0.1"
+first_screen_px: 900
+
+dimensions:
+  core_message: The message
+  scale: Scale claims
+  impact: Impact claims
+  credibility: Credibility
+  ask: The ask
+  transparency: Transparency
+  design: The hero image
+  people: Who is pictured and quoted
+
+codes:
+  # ---------------------------------------------------------------- core message
+  - id: headline
+    dimension: core_message
+    label: Main headline
+    type: text
+    question: What is the main headline on the first screen?
+    definition: >
+      The single most prominent piece of text on the first screen, usually the largest type in the
+      hero. Copy it verbatim. Ignore the logo, menu items and cookie or pop-up text. If the first
+      screen has no headline text, use null.
+
+  - id: says_who
+    dimension: core_message
+    label: Says who it serves
+    type: presence
+    links: on_page
+    question: Does the homepage say who the organisation serves or works with?
+    definition: >
+      A specific population is named as the people the organisation serves, works with or
+      speaks for.
+    include:
+      - '"girls in rural Kenya", "refugees", "smallholder farmers", "children with cleft lips"'
+      - '"families living in extreme poverty"'
+    exclude:
+      - Generic words with no qualifier, such as "people", "communities", "the world", "those in need"
+      - Donors or supporters ("people like you")
+
+  - id: says_what
+    dimension: core_message
+    label: Says what it does
+    type: presence
+    links: on_page
+    question: Does the homepage say concretely what the organisation does?
+    definition: >
+      A concrete activity or intervention the organisation carries out is stated.
+    include:
+      - '"We send cash directly to people living in poverty", "we train teachers", "free cleft surgery"'
+      - '"we distribute bed nets", "we investigate and expose human rights abuses"'
+    exclude:
+      - Abstract aims only ("we fight poverty", "building a better world", "empowering communities")
+      - Programme names with no description of the activity
+
+  - id: says_where
+    dimension: core_message
+    label: Says where it works
+    type: presence
+    links: on_page
+    question: Does the homepage name a specific place where the organisation works?
+    definition: >
+      At least one specific country, region, city or community where the organisation works is named.
+    include:
+      - '"in Kenya and Uganda", "across South Asia", "Kibera"'
+      - A news item or story about the organisation's work that names a place
+    exclude:
+      - '"worldwide", "globally" or a country count alone ("in 40 countries"): that is claim_places'
+      - Office addresses in the footer
+
+  - id: mission_statement
+    dimension: core_message
+    label: Mission statement
+    type: presence
+    links: one_click
+    question: Is there an explicit mission, vision or purpose statement?
+    definition: >
+      A sentence framed as the organisation's mission, vision, purpose or belief.
+    include:
+      - '"Our mission is to...", "We exist to...", "Our vision is a world where...", "We believe..."'
+      - A menu or footer link whose label names the mission, vision, values or purpose ("Our mission") (one click away)
+    exclude:
+      - A headline or slogan that is not framed as a mission or purpose
+      - Generic "About" or "About us" links: every site has one, so they do not count
+
+  - id: lead_frame
+    dimension: core_message
+    label: First screen leads with
+    type: category
+    question: What does the first screen lead with?
+    definition: >
+      The dominant framing of the headline and hero together. Pick the single best fit.
+    options:
+      - value: problem
+        label: A problem
+        definition: Describes a need, crisis or injustice ("1 in 3 girls...", "Conflict in Sudan").
+      - value: solution
+        label: What it does
+        definition: Describes what the organisation does or achieves ("We train...", "Cash works").
+      - value: ask
+        label: An appeal to give or act
+        definition: Leads with a request (donate, sign, join, match your gift).
+      - value: identity
+        label: Name or slogan
+        definition: Who the organisation is, its values or a brand slogan, without a concrete problem or activity.
+      - value: news
+        label: News or a campaign
+        definition: A news item, report launch, event or time-bound campaign that is not mainly an ask.
+      - value: other
+        label: Other
+        definition: None of the above, or the first screen has no message.
+
+  # ---------------------------------------------------------------- scale
+  - id: claim_reach
+    dimension: scale
+    label: People reached
+    type: presence
+    value: true
+    links: on_page
+    question: Does the homepage give a number of people reached, served or helped?
+    definition: >
+      A number of people (or households) the organisation says it has reached, served, helped or
+      supported. Copy the claim text into value.
+    include:
+      - '"2.5 million children", "over 1 million farmers", "we have supported 300,000 families"'
+    exclude:
+      - Numbers about a problem ("700 million people live in extreme poverty")
+      - Counts of things, not people (nets, meals): that is ev_activity_numbers
+
+  - id: claim_places
+    dimension: scale
+    label: Places count
+    type: presence
+    value: true
+    links: on_page
+    question: Does the homepage give a count of countries, communities, villages or sites?
+    definition: >
+      A count of countries, regions, communities, villages, schools, clinics or other places where
+      the organisation works. Copy the claim text into value.
+    include:
+      - '"in 70 countries", "1,200 villages", "across 15 states"'
+
+  - id: claim_age
+    dimension: scale
+    label: Age or founding year
+    type: presence
+    links: on_page
+    question: Does the homepage state the founding year or how long the organisation has worked?
+    definition: >
+      A founding year or a duration of work is stated.
+    include:
+      - '"since 1972", "for 50 years", "founded in 2009"'
+    exclude:
+      - Copyright years in the footer
+
+  - id: claim_money
+    dimension: scale
+    label: Money figure
+    type: presence
+    links: on_page
+    question: Does the homepage give a money figure about the organisation's scale?
+    definition: >
+      A figure for budget, funds raised, money delivered or programme spending.
+    include:
+      - '"$800 million delivered", "raised $534,249 of $2M goal", "90% of funds go to programmes"'
+    exclude:
+      - Suggested donation amounts ("Give $50")
+      - Prices of items ("$10 buys a net")
+
+  - id: claim_org_people
+    dimension: scale
+    label: Staff or supporter count
+    type: presence
+    links: on_page
+    question: Does the homepage give a count of staff, volunteers, members, supporters or partners?
+    definition: >
+      A count of the organisation's own people or allies.
+    include:
+      - '"10 million supporters", "7,000 staff", "500 partner organisations", "160,000+ donors"'
+
+  # ---------------------------------------------------------------- impact
+  - id: outcome_claim
+    dimension: impact
+    label: Outcome claim
+    type: presence
+    links: one_click
+    question: Does the homepage assert a change in people's lives as a result of the organisation's work?
+    definition: >
+      An outcome (a change in people's lives, conditions or rights) is attributed to the
+      organisation's work, in words or numbers.
+    include:
+      - '"children are now reading", "incomes rose", "lives saved", "the law was changed after our campaign"'
+      - A menu or footer link labelled "Impact", "Results" or "Our impact" (one click away)
+    exclude:
+      - Activity counts alone ("we distributed 1 million nets")
+      - Aspirations ("we aim to", "together we can")
+
+  - id: ev_story
+    dimension: impact
+    label: Individual story
+    type: presence
+    links: on_page
+    question: Does the homepage tell or link to an individual's story?
+    definition: >
+      A named or individually presented person's story or case is shown (text, video or a captioned photo).
+    include:
+      - '"Meet Amina, who...", "Sabine and her child in Rwanda" with a story or caption'
+    exclude:
+      - Anonymous crowd photos with no individual framing
+
+  - id: ev_activity_numbers
+    dimension: impact
+    label: Activity numbers
+    type: presence
+    links: on_page
+    question: Does the homepage give numbers for activities or outputs?
+    definition: >
+      Counts of outputs delivered: things distributed, services given, sessions run.
+    include:
+      - '"1.2 million nets distributed", "4 million meals a day", "30,000 surgeries"'
+    exclude:
+      - People reached (claim_reach) and outcomes (ev_outcome_numbers)
+
+  - id: ev_outcome_numbers
+    dimension: impact
+    label: Outcome numbers
+    type: presence
+    links: on_page
+    question: Does the homepage give a quantified outcome?
+    definition: >
+      A number measuring a change in people's lives or conditions.
+    include:
+      - '"reading levels doubled", "28% increase in income", "child deaths fell by 25%", "X lives saved"'
+    exclude:
+      - Activity counts and people reached
+
+  - id: ev_external
+    dimension: impact
+    label: External evidence
+    type: presence
+    links: one_click
+    question: Does the homepage refer to external research or evaluation of its work?
+    definition: >
+      A reference to an independent evaluation, randomised controlled trial, academic study or
+      research partner assessing the organisation's work.
+    include:
+      - '"proven in 6 randomized controlled trials", "independent evaluation by IPA", a link to studies'
+      - A menu or footer link labelled "Research", "Evidence" or "Evaluations" (one click away)
+    exclude:
+      - Charity-rating seals and awards (ratings_awards)
+      - The organisation's own monitoring numbers without reference to research
+
+  # ---------------------------------------------------------------- credibility
+  - id: partner_logos
+    dimension: credibility
+    label: Partner or funder logos
+    type: presence
+    links: on_page
+    question: Are funders, partners or institutional supporters shown as a group?
+    definition: >
+      A set of logos or names of funders, partners or institutional supporters.
+    include:
+      - A logo wall, a "Our partners" row, a list of funders
+    exclude:
+      - Media logos (press), rating seals (ratings_awards), the organisation's own sub-brands
+
+  - id: ratings_awards
+    dimension: credibility
+    label: Ratings or awards
+    type: presence
+    links: on_page
+    question: Does the homepage show a charity rating, seal or award?
+    definition: >
+      A charity-rating seal or score, a transparency seal, or an award won by the organisation.
+    include:
+      - Charity Navigator, Candid/GuideStar seal, GiveWell top charity, "Skoll Award", "Top-rated"
+      - Recommendations by charity evaluators (GiveWell, The Life You Can Save, Founders Pledge, Giving What We Can), even when shown as a quote
+
+  - id: press
+    dimension: credibility
+    label: Press mentions
+    type: presence
+    links: on_page
+    question: Does the homepage show press coverage?
+    definition: >
+      Media outlet logos or quotes presented as coverage of the organisation ("As featured in").
+    exclude:
+      - The organisation's own news posts or press releases
+
+  - id: endorsement
+    dimension: credibility
+    label: Endorsements
+    type: presence
+    links: on_page
+    question: Does the homepage quote a notable person, partner or expert endorsing the organisation?
+    definition: >
+      A quote or endorsement from someone other than the people the organisation serves.
+    include:
+      - A celebrity, expert, partner CEO or donor quote praising the organisation
+    exclude:
+      - Quotes from people served (beneficiary_voice)
+      - Recommendations by charity evaluators (ratings_awards)
+
+  # ---------------------------------------------------------------- the ask
+  - id: donate_ask
+    dimension: ask
+    label: Asks for donations
+    type: presence
+    links: on_page
+    question: Does the homepage ask for donations?
+    definition: >
+      A request to give money: a button, link, form, banner or matching appeal.
+    include:
+      - A "Donate" button in the menu, a donation form, "Give now", "Support our work" leading to giving
+    exclude:
+      - Asks for time or action only (volunteer, sign a petition)
+
+  - id: ask_action
+    dimension: ask
+    label: Asks for action
+    type: presence
+    links: on_page
+    question: Does the homepage ask visitors to take advocacy action?
+    definition: >
+      A request to sign, petition, write to officials, share or otherwise act on an issue.
+    include:
+      - '"Sign the petition", "Take action", "Write to your MP"'
+
+  - id: ask_volunteer
+    dimension: ask
+    label: Asks for volunteers
+    type: presence
+    links: on_page
+    question: Does the homepage invite people to volunteer or fundraise?
+    definition: >
+      An invitation to volunteer, join a team, or fundraise on the organisation's behalf.
+    exclude:
+      - Job openings ("Careers")
+
+  - id: ask_newsletter
+    dimension: ask
+    label: Newsletter sign-up
+    type: presence
+    links: on_page
+    question: Does the homepage offer an email or newsletter sign-up?
+    definition: >
+      A form or link to subscribe to emails, a newsletter or updates.
+
+  - id: primary_cta
+    dimension: ask
+    label: Main call to action
+    type: category
+    value: true
+    question: What is the most prominent call to action on the first screen?
+    definition: >
+      The visually most prominent button or link on the first screen, excluding ordinary menu
+      items unless a menu button is styled as the main action. Copy its label into value.
+    options:
+      - value: donate
+        label: Donate
+        definition: Give money.
+      - value: learn
+        label: Learn more
+        definition: Read more, learn more, explore, watch.
+      - value: action
+        label: Take action
+        definition: Sign, petition, act, share.
+      - value: join
+        label: Join or volunteer
+        definition: Volunteer, join, become a member, fundraise.
+      - value: subscribe
+        label: Subscribe
+        definition: Email or newsletter sign-up.
+      - value: partner
+        label: Partner
+        definition: Partner with us, work with us (institutions).
+      - value: get_help
+        label: Get help
+        definition: Find services, apply, get support (for people seeking help).
+      - value: none
+        label: None
+        definition: No call to action on the first screen apart from the menu.
+
+  - id: primary_audience
+    dimension: ask
+    label: Main audience
+    type: category
+    question: Who does the homepage mainly address?
+    definition: >
+      The audience the homepage as a whole seems written for. Pick the single best fit.
+    options:
+      - value: donors
+        label: Individual donors
+        definition: Asks and stories aimed at people giving money.
+      - value: institutions
+        label: Funders and partners
+        definition: Governments, foundations, companies, researchers, partner organisations.
+      - value: supporters
+        label: Activists and volunteers
+        definition: People asked to act, campaign or volunteer.
+      - value: service_users
+        label: People seeking help
+        definition: People who might use the organisation's services.
+      - value: general
+        label: General public
+        definition: News and information with no clear target audience.
+
+  # ---------------------------------------------------------------- transparency
+  - id: financials
+    dimension: transparency
+    label: Financial information
+    type: presence
+    links: one_click
+    question: Does the homepage show or link to financial information?
+    definition: >
+      Financial statements, audited accounts, expense breakdowns, "how we spend your money" or tax filings.
+    include:
+      - A footer link "Financials", "Accountability", "Audited accounts", "Form 990" (one click away)
+      - '"85 cents of every dollar goes to programmes" on the homepage'
+
+  - id: annual_report
+    dimension: transparency
+    label: Annual report
+    type: presence
+    links: one_click
+    question: Does the homepage show or link to an annual or impact report?
+    definition: >
+      An annual report, impact report or yearly review.
+
+  - id: leadership
+    dimension: transparency
+    label: Leadership named
+    type: presence
+    links: one_click
+    question: Does the homepage name or picture the organisation's leadership, team or board?
+    definition: >
+      Names or photos of leaders, staff or board members presented as the organisation's people.
+    include:
+      - A link "Our team", "Leadership", "Board" (one click away)
+      - A quote attributed to the CEO by name
+
+  # ---------------------------------------------------------------- design (coarse)
+  - id: hero_media
+    dimension: design
+    label: Hero visual
+    type: category
+    question: What is the dominant visual on the first screen?
+    definition: >
+      Judge from screenshot s0. Pick the single best fit.
+    options:
+      - value: photo
+        label: Photo
+        definition: A photograph dominates.
+      - value: video
+        label: Video
+        definition: A video or video still with play control dominates.
+      - value: illustration
+        label: Illustration
+        definition: Drawn, animated or graphic artwork dominates.
+      - value: carousel
+        label: Carousel
+        definition: A rotating set of slides (visible arrows, dots or slide controls).
+      - value: text
+        label: Text only
+        definition: Type and colour fields with no dominant image.
+      - value: other
+        label: Other
+        definition: Anything else, including a pop-up covering the page.
+
+  - id: hero_subject
+    dimension: design
+    label: Hero shows
+    type: category
+    question: What does the dominant first-screen visual show?
+    definition: >
+      Judge from screenshot s0 and image alt text. Pick the single best fit.
+    options:
+      - value: people_served
+        label: People served
+        definition: People presented as participants or recipients of the organisation's work.
+      - value: workers
+        label: Staff or volunteers at work
+        definition: People presented as delivering the work (health workers, teachers, aid workers).
+      - value: crowd_action
+        label: Crowds or protest
+        definition: Groups campaigning, marching or gathering.
+      - value: place
+        label: Place or nature
+        definition: Landscapes, settlements, animals, environment, with people absent or incidental.
+      - value: objects
+        label: Objects
+        definition: Products, supplies, documents, devices.
+      - value: graphic
+        label: Graphic or text
+        definition: Abstract graphics, logos, data or type.
+      - value: none
+        label: Nothing
+        definition: No dominant visual.
+
+  # ---------------------------------------------------------------- people (coarse)
+  - id: people_pictured
+    dimension: people
+    label: People pictured
+    type: presence
+    links: on_page
+    question: Are people shown in images on the homepage?
+    definition: >
+      One or more photographs or videos show people. Cite the image (i...) or screenshot segment (s...).
+
+  - id: children_pictured
+    dimension: people
+    label: Children pictured
+    type: presence
+    links: on_page
+    question: Do images on the homepage show people who appear to be children?
+    definition: >
+      A photograph or video shows one or more people who appear to be under about 15.
+      Cite the image or segment.
+
+  - id: beneficiary_voice
+    dimension: people
+    label: Voices of people served
+    type: presence
+    links: on_page
+    question: Is a person served by the organisation quoted in their own words?
+    definition: >
+      A direct quote attributed to someone the organisation serves (in text or a captioned video).
+    exclude:
+      - Quotes from staff, donors, celebrities or experts (endorsement)
+      - Third-person stories without a direct quote

@@ -1,0 +1,43 @@
+{
+ "site_id": "mercycorps",
+ "disputes": {
+  "ev_story": {
+   "question": "Does the homepage tell or link to an individual's story?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b64",
+      "quote": "Meet the people behind Voices of Prosperity",
+      "valid": true,
+      "y": 5006,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_external": {
+   "question": "Does the homepage refer to external research or evaluation of its work?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Research and resources",
+      "valid": true,
+      "y": -16,
+      "position": "one_click"
+     }
+    ]
+   }
+  }
+ }
+}

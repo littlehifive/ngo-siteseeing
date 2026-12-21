@@ -1,0 +1,74 @@
+{
+  "site_id": "greenpeace",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.1",
+  "codes": {
+    "headline": {"value": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion", "evidence": [{"ref": "b14", "quote": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "l27", "quote": "Amazon"},
+      {"ref": "b28", "quote": "one of the greatest Indigenous leaders in Brazil’s history"},
+      {"ref": "i9", "note": "activists with an 'Oil & Gas are not green' banner on the Rainbow Warrior; alt text 'Bearing Witness to the Seismic Testing in the Ionian Sea, in Greece'"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b18", "quote": "Imagine a world where forests flourish and oceans are full of life."}]},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "b14", "quote": "Here's how people are resisting reckless data centre expansion"},
+      {"ref": "l19", "quote": "Read more"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "Chief Raoni: the guardian of the forest whose legacy will live forever"},
+      {"ref": "i6", "note": "portrait of Chief Raoni in a feather headdress"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate today"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "l6", "quote": "Get involved"},
+      {"ref": "b52", "quote": "Volunteer Opportunities"},
+      {"ref": "l45", "quote": "Join us"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b60", "quote": "Subscribe for updates"},
+      {"ref": "l48", "quote": "Subscribe"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Read more", "evidence": [{"ref": "l19", "quote": "Read more"}]},
+    "primary_audience": {"value": "supporters", "evidence": [
+      {"ref": "b61", "quote": "Together we are part of a growing, global movement"},
+      {"ref": "b47", "quote": "Join Us"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "hero slide with left/right arrows at the edges and a pause button plus four slide bars under the Read more button"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "i2", "note": "aerial photo of forest beside a large gash of bare, churned earth where trees were felled for a data centre"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "s1", "note": "'Social & Economic' circle thumbnail at top right shows marchers holding a 'Gender Justice' banner"},
+      {"ref": "i6", "note": "portrait of Chief Raoni"},
+      {"ref": "i9", "note": "activist holding an 'Oil & Gas are not green' sign on a ship"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage works like a news front page: a story carousel, a dated, bylined story list and 'News and Stories' in the menu. Bylines (author names and dates) are a recurring element the codebook does not capture.",
+    "No specific population served is named; Greenpeace speaks for the planet ('forests flourish and oceans are full of life'), and the people mentioned ('communities', 'people resisting') are generic. says_who may need an option for causes without a served population.",
+    "Concrete methods (direct action, bearing witness, brand audits) appear only in photos and image alt text, never in visible copy, so says_what is false though the work is visually implied.",
+    "Place names live mostly in image alt text (Finland, Indonesia, Poland, Greece, Chonburi) rather than visible text; I cited visible text first and one alt-text image.",
+    "A celebrity (Javier Bardem) is pictured in the 'Become a Creative Partner' card without a quote; I did not code it as an endorsement.",
+    "Hiring ('Jobs and Internships') is placed first in the 'Join Us' carousel, alongside volunteering; the footer renders as a blank green band in the screenshot though its links exist in the page text."
+  ]
+}

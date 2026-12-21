@@ -1,0 +1,62 @@
+{
+  "site_id": "smiletrain",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.1",
+  "codes": {
+    "headline": {"value": "Babies with Clefts Need Your Support", "evidence": [{"ref": "b11", "quote": "Babies with Clefts Need Your Support"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b11", "quote": "Babies with Clefts"}, {"ref": "b35", "quote": "Smile Train patients"}]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "s0", "note": "matching-gift pop-up in the centre of the first screen: 'help a child in need with FREE cleft treatment'"},
+      {"ref": "b45", "quote": "providing training, funding, and resources to empower local medical professionals in 75+ countries to provide 100%-free cleft surgery"},
+      {"ref": "b35", "quote": "Cleft treatment is 100% free for Smile Train patients"}
+    ]},
+    "says_where": {"present": true, "evidence": [{"ref": "b49", "quote": "A Generational Change in Cleft Care in Brazil"}, {"ref": "b48", "quote": "Brazil"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b11", "quote": "Need Your Support"}, {"ref": "s0", "note": "'2x Matching All Gifts' donation pop-up with 'Donate Now' button over the hero"}]},
+    "claim_reach": {"present": true, "value": "transformed the lives of more than 2 million children", "evidence": [{"ref": "b16", "quote": "transformed the lives of more than 2 million children"}]},
+    "claim_places": {"present": true, "value": "programs in 75+ countries", "evidence": [{"ref": "b27", "quote": "programs in 75+ countries"}, {"ref": "b45", "quote": "in 75+ countries"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b16", "quote": "Over the past 25+ years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b43", "quote": "Smile Train funds hundreds of partners and programs throughout the world"}]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b16", "quote": "we have transformed the lives of more than 2 million children"}, {"ref": "i3", "note": "before/after gallery: child holds a photo of herself before cleft lip surgery"}]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "i3", "note": "before/after gallery: individual child holding a photo of herself before cleft surgery"},
+      {"ref": "i4", "note": "Sel holds his before-surgery photo (named in alt text, no visible caption)"},
+      {"ref": "l28", "quote": "A Generational Change in Cleft Care in Brazil"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i17", "note": "Charity Navigator 100/100 four-star seal in footer"},
+      {"ref": "i18", "note": "Great Nonprofits 2025 Top-Rated badge in footer"},
+      {"ref": "i19", "note": "Candid Platinum Seal of Transparency 2026 in footer"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l12", "quote": "Donate"}, {"ref": "l13", "quote": "Donate Monthly"}, {"ref": "s0", "note": "'2x Matching All Gifts' pop-up with red 'Donate Now' button, centre of first screen"}]},
+    "ask_action": {"present": true, "evidence": [{"ref": "l9", "quote": "Take Action"}]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l19", "quote": "Get Involved"}, {"ref": "l42", "quote": "Fundraising Resources"}, {"ref": "l41", "quote": "Order Materials"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "Donate Now", "evidence": [{"ref": "s0", "note": "bright red 'Donate Now' button in the matching-gift pop-up, centre of the first screen"}, {"ref": "l13", "quote": "Donate Monthly"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b12", "quote": "Your monthly gift helps guarantee lifesaving care for children"}, {"ref": "s0", "note": "matching-gift donation pop-up covers the hero"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "other", "evidence": [{"ref": "s0", "note": "modal donation pop-up (photo of a toddler with a cleft lip) covers the centre of the dimmed page; hero photo of a smiling child visible behind it on the right"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "hero photo of a smiling child with an untreated cleft"}, {"ref": "s0", "note": "pop-up photo of a toddler with a cleft lip"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "hero photo of a smiling child with a cleft, held by an adult"}, {"ref": "s0", "note": "pop-up photo of a toddler with a cleft lip"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "hero photo of a young child with a cleft"}, {"ref": "s0", "note": "pop-up photo of a toddler with a cleft lip"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A modal '2x Matching All Gifts' pop-up covers the first screen; matching-gift urgency is a distinct device not separated from a plain donate ask.",
+    "Before/after photo carousel of children holding pictures of themselves pre-surgery works as visual outcome evidence; coded as ev_story (individual cases, names only in alt text) and supporting outcome_claim.",
+    "The homepage is organised into audience lanes (Patients and Families, Medical Professionals, Find Help) even though the first screen addresses donors.",
+    "Efficiency and model framing recur: monthly gifts let the charity 'spend less time and fewer resources on fundraising'; 'model of true sustainability' via local surgeons.",
+    "'hundreds of partners and programs' was coded as claim_org_people although it is a vague magnitude, not a number.",
+    "Menu item 'Take Action' was coded as ask_action from its label alone; it may lead mainly to giving or fundraising."
+  ]
+}
