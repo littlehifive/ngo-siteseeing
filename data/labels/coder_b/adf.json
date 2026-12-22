@@ -1,0 +1,68 @@
+{
+  "site_id": "adf",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Harm-prevention NGO, not a grantmaker despite its name: b14 offers a free support-finder service and b33 says it delivers evidence-based approaches to minimise alcohol and drug harm."},
+  "codes": {
+    "headline": {"value": "Path2Help", "evidence": [{"ref": "b13", "quote": "Path2Help"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "someone impacted by alcohol or other drugs"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "Use Path2Help to find tailored support recommendations for someone impacted by alcohol or other drugs."},
+      {"ref": "b38", "quote": "A comprehensive and trustworthy list of both prescription and illegal drugs."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "The stories that affect all Australians"},
+      {"ref": "b34", "quote": "we are working towards an Australia where lives are unlimited by alcohol and drug harm"},
+      {"ref": "b48", "quote": "lands across Australia upon which we work"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b13", "quote": "Path2Help"},
+      {"ref": "b14", "quote": "Use Path2Help to find tailored support recommendations"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b33", "quote": "For over 65 years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l24", "quote": "Donations"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b41", "quote": "Get alcohol and other drug news and resources, straight to your inbox."},
+      {"ref": "l22", "quote": "SIGN UP"}
+    ]},
+    "primary_cta": {"value": "get_help", "label": "Access Path2Help", "evidence": [{"ref": "l13", "quote": "Access Path2Help"}]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "s0", "note": "hotline number bar at the top, Help & Support in the menu, and a hero offering the Path2Help support finder"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "split hero: grey text panel on the left, photo on the right covering about a quarter of the first screen, with news cards below"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i12", "note": "three young adults walking beside a railway in a city, no role shown"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i12", "note": "hero photo of three young adults walking outdoors"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A national alcohol and drug hotline number sits in a coloured bar at the very top of the page, above the logo: the page leads with help-seeking rather than fundraising.",
+    "The only numbers on the page describe the problem (3527+ deaths per year, 146,000 hospitalisations, $104.6b combined cost), set with icons; no figure describes the organisation's own work.",
+    "The footer carries an Acknowledgement of Country with Aboriginal and Torres Strait Islander flags and a diversity statement with a Progress Pride flag.",
+    "The 'Topical info' band in s1 is empty in the screenshot; it probably holds a carousel that did not render.",
+    "hero_media coded text: the hero photo covers about 25% of the first screen (786x416 px), under the one-third threshold, beside an equal-sized text panel. says_where uses 'all Australians' on the first screen as the national framing of its work.",
+    "Donations are only a small footer link next to an 'ADF Shop' merchandise link; a chatbot avatar floats bottom right."
+  ]
+}

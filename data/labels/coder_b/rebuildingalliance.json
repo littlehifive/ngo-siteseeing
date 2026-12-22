@@ -1,0 +1,81 @@
+{
+  "site_id": "rebuildingalliance",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Aid and advocacy NGO: b15 sends food and clothes to families in Gaza and b31 works for equal rights for Palestinians through education, advocacy and support."},
+  "codes": {
+    "headline": {"value": "Gaza Ma’wana Shelter Solutions", "evidence": [{"ref": "b8", "quote": "Gaza Ma’wana Shelter Solutions"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "PKU patients in Gaza"},
+      {"ref": "b15", "quote": "families in Gaza"},
+      {"ref": "b31", "quote": "Palestinian families"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "food parcels to PKU patients in Gaza"},
+      {"ref": "b15", "quote": "Send food, clothes, and more directly to families in Gaza"}
+    ]},
+    "says_where": {"present": true, "evidence": [{"ref": "b8", "quote": "Gaza Ma’wana Shelter Solutions"}]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b30", "quote": "Our mission:"},
+      {"ref": "b31", "quote": "Rebuilding Alliance is dedicated to advancing equal rights for Palestinians through education, advocacy, and support"}
+    ]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b9", "quote": "A generous donor is matching your gift dollar for dollar, up to $50K"},
+      {"ref": "b8", "quote": "Gaza Ma’wana Shelter Solutions"}
+    ]},
+    "claim_reach": {"present": true, "value": "Five Families, Five New Places to Call Home", "evidence": [{"ref": "b18", "quote": "Five Families, Five New Places to Call Home"}]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "Five New Places to Call Home"},
+      {"ref": "b24", "quote": "1,143 Food Parcels Delivered to Gaza’s PKU families in 2026"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l6", "quote": "DONATE NOW"},
+      {"ref": "l9", "quote": "GIVE NOW"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l7", "quote": "JOIN OUR LIST"},
+      {"ref": "b49", "quote": "Get News + Updates From Rebuilding Alliance"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "GIVE NOW", "evidence": [{"ref": "l9", "quote": "GIVE NOW"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b9", "quote": "A generous donor is matching your gift dollar for dollar"},
+      {"ref": "l6", "quote": "DONATE NOW"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "photo of a woman holding a baby inside a tent shelter fills the left of the hero, about a third of the first screen, beside a brown text panel"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "a woman in a headscarf holding a baby, standing in a tent shelter with a ladder"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "woman holding a baby in a tent shelter"},
+      {"ref": "i3", "note": "boy holding two apples"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "baby held by a woman in the hero photo"},
+      {"ref": "i3", "note": "boy of about eight holding two apples"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "Each of the three programme blocks below the hero ends in a 'GIVE NOW' button, and the gift links go to outside platforms (GlobalGiving, gazagivingcart.org) rather than the organisation's own checkout.",
+    "Advocacy appears as a giving ask ('Support our advocacy efforts' with GIVE NOW), not as an action for visitors to take.",
+    "News teasers are designed graphics ('Highlights from 2026', '1,143 Specialized Food Parcels'), so results are reported as dated news cards rather than in a stats section.",
+    "The mission is framed in rights language ('advancing equal rights for Palestinians'), and a reactive public statement link ('Plane Returned—RA's Statement') sits beside it.",
+    "The newsletter and action-alert form is an embedded Action Network widget whose submit button reads 'Add Your Name'; it was coded as a newsletter sign-up, not an advocacy action."
+  ]
+}

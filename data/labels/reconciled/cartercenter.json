@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b51 says its programs prevent conflicts, enhance democracy and improve health; b59 names a Guinea worm eradication program."
+   "reason": "Peace and health programme NGO: b22 says it runs peace and health programs, and b63 reports election observation missions.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery and peace NGO: b51 says its programs prevent and resolve conflicts, enhance democracy and improve health, and b65 cites its election observation missions."
+   "reason": "Peace and health programme NGO: b49 says its programs prevent and resolve conflicts and improve health, and b63 reports 129 election observation missions.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b23",
+      "ref": "b21",
       "quote": "Waging Peace.Fighting Disease.Building Hope.",
       "valid": true,
       "kind": "text",
@@ -39,27 +41,10 @@
    },
    "coder_b": {
     "type": "text",
-    "evidence": [
-     {
-      "ref": "b23",
-      "quote": "Waging Peace.Fighting Disease.Building Hope.",
-      "valid": true,
-      "kind": "text",
-      "y": 1030,
-      "box": {
-       "x": 88,
-       "y": 1030,
-       "w": 599,
-       "h": 259
-      },
-      "position": "lower"
-     }
-    ],
-    "value": "Waging Peace.Fighting Disease.Building Hope.",
-    "value_supported": true
+    "evidence": [],
+    "value": null
    },
-   "status": "agreed",
-   "value": "Waging Peace.Fighting Disease.Building Hope."
+   "status": "dispute"
   },
   "says_who": {
    "coder_a": {
@@ -83,8 +68,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
-      "quote": "129 full and limited election observation missions",
+      "ref": "b63",
+      "quote": "We have carried out 129 full and limited election observation missions in 40 countries.",
       "valid": true,
       "kind": "text",
       "y": 3877,
@@ -104,21 +89,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b51",
-      "quote": "Our programs prevent and resolve conflicts, enhance freedom and democracy, and improve health",
-      "valid": true,
-      "kind": "text",
-      "y": 2511,
-      "box": {
-       "x": 88,
-       "y": 2511,
-       "w": 497,
-       "h": 136
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b65",
+      "ref": "b63",
       "quote": "We have carried out 129 full and limited election observation missions in 40 countries.",
       "valid": true,
       "kind": "text",
@@ -161,8 +132,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b69",
-      "quote": "our mission of waging peace, fighting disease, and building hope around the world",
+      "ref": "b67",
+      "quote": "Your support sustains our mission of waging peace, fighting disease, and building hope around the world.",
       "valid": true,
       "kind": "text",
       "y": 4270,
@@ -182,7 +153,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b69",
+      "ref": "b67",
       "quote": "Your support sustains our mission of waging peace, fighting disease, and building hope around the world.",
       "valid": true,
       "kind": "text",
@@ -208,7 +179,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b23",
+      "ref": "b21",
       "quote": "Waging Peace.Fighting Disease.Building Hope.",
       "valid": true,
       "kind": "text",
@@ -228,38 +199,23 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b23",
-      "quote": "Waging Peace.Fighting Disease.Building Hope.",
+      "ref": "s0",
+      "note": "below the donation alert bar and header, the hero video shows people clasping hands with no text; the hero headline b21 starts below the fold",
       "valid": true,
-      "kind": "text",
-      "y": 1030,
-      "box": {
-       "x": 88,
-       "y": 1030,
-       "w": 599,
-       "h": 259
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i9",
-      "note": "autoplaying background hero video behind the slogan headline; the year-end giving banner above it covers just under half the first screen",
-      "valid": true,
-      "kind": "image",
-      "y": 563,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 563,
+       "y": 0,
        "w": 1440,
-       "h": 810
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "other"
    },
-   "status": "agreed",
-   "value": "identity"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -285,8 +241,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
-      "quote": "election observation missions in 40 countries",
+      "ref": "b63",
+      "quote": "in 40 countries",
       "valid": true,
       "kind": "text",
       "y": 3877,
@@ -301,13 +257,13 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "election observation missions in 40 countries"
+    "value": "129 full and limited election observation missions in 40 countries"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
+      "ref": "b63",
       "quote": "election observation missions in 40 countries",
       "valid": true,
       "kind": "text",
@@ -323,19 +279,19 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "election observation missions in 40 countries"
+    "value": "129 full and limited election observation missions in 40 countries"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "election observation missions in 40 countries"
+   "value": "129 full and limited election observation missions in 40 countries"
   },
   "claim_age": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b24",
+      "ref": "b22",
       "quote": "For over 40 years",
       "valid": true,
       "kind": "text",
@@ -349,7 +305,7 @@
       "position": "lower"
      },
      {
-      "ref": "b51",
+      "ref": "b49",
       "quote": "Since 1982",
       "valid": true,
       "kind": "text",
@@ -370,8 +326,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b24",
-      "quote": "For over 40 years",
+      "ref": "b22",
+      "quote": "For over 40 years, The Carter Center has boldly tackled humanity’s toughest challenges.",
       "valid": true,
       "kind": "text",
       "y": 1424,
@@ -384,8 +340,8 @@
       "position": "lower"
      },
      {
-      "ref": "b51",
-      "quote": "Since 1982",
+      "ref": "b49",
+      "quote": "Since 1982, The Carter Center has helped people around the world",
       "valid": true,
       "kind": "text",
       "y": 2511,
@@ -465,8 +421,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b51",
-      "quote": "has helped people around the world live healthier and more peaceful lives",
+      "ref": "b49",
+      "quote": "The Carter Center has helped people around the world live healthier and more peaceful lives",
       "valid": true,
       "kind": "text",
       "y": 2511,
@@ -522,7 +478,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
+      "ref": "b62",
+      "quote": "129",
+      "valid": true,
+      "kind": "text",
+      "y": 3868,
+      "box": {
+       "x": 88,
+       "y": 3868,
+       "w": 85,
+       "h": 65
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b63",
       "quote": "129 full and limited election observation missions",
       "valid": true,
       "kind": "text",
@@ -543,7 +513,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
+      "ref": "b63",
       "quote": "We have carried out 129 full and limited election observation missions",
       "valid": true,
       "kind": "text",
@@ -553,6 +523,20 @@
        "y": 3877,
        "w": 371,
        "h": 48
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b62",
+      "quote": "129",
+      "valid": true,
+      "kind": "text",
+      "y": 3868,
+      "box": {
+       "x": 88,
+       "y": 3868,
+       "w": 85,
+       "h": 65
       },
       "position": "lower"
      }
@@ -697,20 +681,6 @@
        "h": 20
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l35",
-      "quote": "Donate Now",
-      "valid": true,
-      "kind": "link",
-      "y": 4348,
-      "box": {
-       "x": 88,
-       "y": 4348,
-       "w": 122,
-       "h": 44
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -808,7 +778,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b72",
+      "ref": "b70",
       "quote": "Stay Informed and Spread the Word",
       "valid": true,
       "kind": "text",
@@ -843,7 +813,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b72",
+      "ref": "b70",
       "quote": "Stay Informed and Spread the Word",
       "valid": true,
       "kind": "text",
@@ -895,20 +865,6 @@
        "h": 20
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l1",
-      "quote": "Give Today",
-      "valid": true,
-      "kind": "link",
-      "y": 253,
-      "box": {
-       "x": 88,
-       "y": 253,
-       "w": 525,
-       "h": 64
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -933,7 +889,7 @@
      },
      {
       "ref": "s0",
-      "note": "red filled Donate button at the right of the menu; the hero video below has no button on the first screen; the banner above has a smaller 'Give Today' text link",
+      "note": "filled red 'Donate' button at the right of the main menu; the hero video below has no button on the first screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -958,21 +914,21 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b24",
-      "quote": "Our peace and health programs partner with communities worldwide",
+      "ref": "b2",
+      "quote": "Make a gift by Dec. 31 to help The Carter Center wage peace and fight disease.",
       "valid": true,
       "kind": "text",
-      "y": 1424,
+      "y": 178,
       "box": {
        "x": 88,
-       "y": 1424,
-       "w": 542,
-       "h": 107
+       "y": 178,
+       "w": 498,
+       "h": 50
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "donors"
    },
    "coder_b": {
     "type": "category",
@@ -992,23 +948,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b68",
-      "quote": "Global Impact Starts with You",
+      "ref": "l13",
+      "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 4204,
+      "kind": "link",
+      "y": 516,
       "box": {
-       "x": 88,
-       "y": 4204,
-       "w": 518,
-       "h": 46
+       "x": 1347,
+       "y": 516,
+       "w": 67,
+       "h": 20
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "donors"
   },
   "financials": {
    "coder_a": {
@@ -1067,7 +1024,7 @@
     "evidence": [
      {
       "ref": "i9",
-      "note": "autoplaying background video below the header, listed as header video",
+      "note": "autoplaying hero video below the header, showing health workers clasping hands; the appeal bar above it is a banner",
       "valid": true,
       "kind": "image",
       "y": 563,
@@ -1087,7 +1044,7 @@
     "evidence": [
      {
       "ref": "i9",
-      "note": "autoplaying full-width background video under the menu, with a Play/Pause control",
+      "note": "autoplaying hero video below the header, filling the lower third of the first screen",
       "valid": true,
       "kind": "image",
       "y": 563,
@@ -1111,7 +1068,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video frame of health workers in caps and gloves clasping hands with community members",
+      "note": "video shows aid or health workers in a hand clasp, one wearing a blue glove",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1131,7 +1088,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video frame in the lower half of s0: a man in a cap and a blue-gloved hand clasping another person's hand, suggesting field health work",
+      "note": "video frame: field workers, one in a face mask, clasping hands, with a gloved hand at right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1155,7 +1112,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "alert bar photo of Jimmy and Rosalynn Carter in striped robes among a crowd",
+      "note": "photo of Jimmy and Rosalynn Carter in the appeal banner at the top",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1169,7 +1126,7 @@
      },
      {
       "ref": "i9",
-      "note": "hero video of people clasping hands",
+      "note": "hero video of workers",
       "valid": true,
       "kind": "image",
       "y": 563,
@@ -1190,7 +1147,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "banner photo of an older couple in striped West African dress dancing among a crowd",
+      "note": "alert-bar photo of Jimmy and Rosalynn Carter in striped robes dancing among a crowd",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1204,7 +1161,7 @@
      },
      {
       "ref": "i9",
-      "note": "hero video showing people clasping hands",
+      "note": "hero video of field workers clasping hands",
       "valid": true,
       "kind": "image",
       "y": 563,
@@ -1218,7 +1175,7 @@
      },
      {
       "ref": "i4",
-      "note": "photo of a woman holding a small child",
+      "note": "photo of a woman holding a toddler, Guinea worm programme",
       "valid": true,
       "kind": "image",
       "y": 2744,
@@ -1243,43 +1200,43 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s1",
-      "note": "hero video frame at top shows a smiling young child",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "Carters with three Nigerian boys",
+      "ref": "i9",
+      "note": "hero video shows a smiling young child behind the headline",
       "valid": true,
       "kind": "image",
-      "y": 4083,
+      "y": 563,
       "box": {
-       "x": 676,
-       "y": 4083,
-       "w": 764,
-       "h": 430
+       "x": 0,
+       "y": 563,
+       "w": 1440,
+       "h": 810
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "woman holding a toddler, Countdown to Zero feature",
+      "valid": true,
+      "kind": "image",
+      "y": 2744,
+      "box": {
+       "x": 88,
+       "y": 2744,
+       "w": 1264,
+       "h": 711
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "s1",
-      "note": "top of s1: the hero video frame shows a smiling small child",
+      "note": "top: hero video frame shows a smiling small child in a pink jacket",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1293,7 +1250,7 @@
      },
      {
       "ref": "i4",
-      "note": "woman holding a toddler in the Guinea worm section",
+      "note": "toddler held by a woman, Countdown to Zero panel",
       "valid": true,
       "kind": "image",
       "y": 2744,
@@ -1307,7 +1264,7 @@
      },
      {
       "ref": "i5",
-      "note": "older couple seated with three young boys",
+      "note": "Jimmy and Rosalynn Carter seated with three young boys",
       "valid": true,
       "kind": "image",
       "y": 4083,
@@ -1325,7 +1282,7 @@
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1347,22 +1304,22 @@
  },
  "observations": {
   "coder_a": [
-   "A dismissible alert bar above the header carries a year-end giving appeal with a photo of the founders; it pushes the real hero (video plus slogan h1) partly below the 900px line.",
-   "Founders Jimmy and Rosalynn Carter appear in photos three times (alert bar, Nigeria photo) but are never named as leaders in text; the brand leans on them visually.",
-   "A rotating impact carousel shows one stat at a time (here election observation missions); other slides are hidden.",
-   "Latest press releases and media-coverage items are stacked on the hero as a news rail, which the codebook only treats as own-news.",
-   "Programme pages (Countdown to Zero for Guinea worm) are presented as image cards with a title only, no stated results."
+   "A tall donation appeal banner with the Carters' photo sits above the header and pushes the hero video and its headline down; the h1 text is at y=1030, below the first screen. I took it as the headline because the banner is an alert and cannot be one.",
+   "Hero is a muted autoplay video with a pause button and a news ticker of three press releases overlaid on its lower edge.",
+   "The founding couple appear in photos in the banner and the closing donate block, so founders serve as brand figures without being named in text.",
+   "The page names no population or place of work in prose; geography is only a map and a count of 40 countries."
   ],
   "coder_b": [
-   "A dismissable year-end giving banner (with a founder photo) sits above the logo and pushes the slogan headline below the first screen; I coded the headline and hero from the page behind it.",
-   "The founders (Jimmy and Rosalynn Carter) are pictured twice, but no visible text names them; only alt text does, so leadership is false.",
-   "A press-release and media-coverage news strip sits right beside the hero, giving institutional news (a new executive, a foundation's support) first-screen-adjacent weight.",
-   "A named flagship programme (Guinea worm 'Countdown to Zero') gets a full-width image card, an emphasis on one disease campaign that no code records.",
-   "The impact section is a stat carousel; only one slide (election missions) was visible, and other slides may hold further figures."
+   "A dismissible year-end giving alert ('Build Hope in the World') above the header fills almost half the first screen and pushes the hero slogan 'Waging Peace. Fighting Disease. Building Hope.' below the fold; per the alert-bar rule, headline is null and lead_frame other.",
+   "The founders appear twice in photos (alert bar, donation section) but are never named in visible text; the organisation's name carries the founder brand.",
+   "A news strip of press releases and a 'Media Coverage' item sits inside the hero area, giving institutional news equal billing with the slogan.",
+   "The organisation promotes its own podcast ('Far Away, Up Close') as a featured story format.",
+   "The impact carousel shows one statistic per slide (129 election missions in 40 countries); other slides were off-screen and not captured.",
+   "Commercial side-lines (Carter Center Store, Event Rentals) are listed in the footer."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
+  "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  }
 }

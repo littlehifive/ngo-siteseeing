@@ -1,0 +1,81 @@
+{
+ "site_id": "conservation",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Protecting our oceans",
+      "valid": true,
+      "y": 499,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "Conserving Earth’s living landscapes that absorb planet-warming carbon.",
+      "valid": true,
+      "y": 610,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Give Today",
+      "valid": true,
+      "y": 592,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Stabilizing our climate",
+      "span": [
+       "b17",
+       "b18"
+      ],
+      "valid": true,
+      "y": 499,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "three large hero link cards (climate, oceans, biodiversity); the first, white-filled card leads",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

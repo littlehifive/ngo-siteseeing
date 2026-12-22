@@ -1,0 +1,104 @@
+{
+ "site_id": "transaid",
+ "disputes": {
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "Transaid throws down the gauntlet with 2026 Italy to Slovenia cycle challenge",
+      "valid": true,
+      "y": 5505,
+      "position": "lower"
+     },
+     {
+      "ref": "b54",
+      "quote": "Transaid launches Peak Pursuit 2027",
+      "valid": true,
+      "y": 4622,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "we work with communities, partners, and governments",
+      "valid": true,
+      "y": 1099,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen promotes the strategy document; the rest of the page is impact text, a programme map, 20 news cards and partner logos with no single audience",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "leadership": {
+   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Founded by Save the Children, The Chartered Institute of Logistics and Transport (CILT), and its Patron, HRH The Princess Royal",
+      "valid": true,
+      "y": 1099,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "man in high-visibility overalls with arms folded beside a truck",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "portrait of a man in yellow and teal workwear, arms crossed, in front of a truck, right half of the hero",
+      "valid": true,
+      "y": 140,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

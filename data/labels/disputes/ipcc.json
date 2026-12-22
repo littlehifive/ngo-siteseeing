@@ -1,0 +1,78 @@
+{
+ "site_id": "ipcc",
+ "disputes": {
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Join the Hop to It Frog Survey-report sightings",
+      "valid": true,
+      "y": 1663,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "banner image 'Become a friend of the bog - JOIN the Irish Peatland Conservation Council' in the main column, below the intro text",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "why our peatlands are so important",
+      "valid": true,
+      "y": 618,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "full-width header photo of cotton grass on a bog",
+      "valid": true,
+      "y": 104,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a narrow header photo strip of bog cotton and a membership banner cover well under a third of the screen; the welcome paragraph and sidebar text dominate",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -7,13 +7,14 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { wallStore, useWallStore } from "@/lib/wallStore";
-import type { StoryStep, Tile, WallMode } from "@/lib/types";
+import type { StoryStep, Tile, WallMode, Atlas } from "@/lib/types";
 import type { CodeInfo } from "./layout";
 
 const WallCanvas = dynamic(() => import("./WallCanvas"), { ssr: false });
 
 interface Props {
   tiles: Tile[];
+  atlas?: Atlas | null;
   steps: StoryStep[];
   info: Record<string, CodeInfo>;
   presence: { id: string; label: string; dimension: string }[];
@@ -28,7 +29,7 @@ const SORTS: { key: "name" | "hue" | "screens"; label: string }[] = [
   { key: "screens", label: "Page length" },
 ];
 
-export default function WallStory({ tiles, steps, info, presence, categories, dimensions, coded }: Props) {
+export default function WallStory({ tiles, atlas, steps, info, presence, categories, dimensions, coded }: Props) {
   const [active, setActive] = useState(0);
   const sentinels = useRef<(HTMLDivElement | null)[]>([]);
   const { override } = useWallStore();
@@ -155,7 +156,7 @@ export default function WallStory({ tiles, steps, info, presence, categories, di
 
         {/* Canvas */}
         <div className="relative min-h-[62dvh] md:min-h-0">
-          <WallCanvas tiles={tiles} mode={mode} info={info} highlight={highlight} focusCode={focusCode} />
+          <WallCanvas tiles={tiles} atlas={atlas} mode={mode} info={info} highlight={highlight} focusCode={focusCode} />
         </div>
       </div>
 

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b32 says it delivers rehabilitation, education and community services for children with brain injury."
+   "reason": "Programme-delivery charity: b31 says it delivers rehabilitation, education and community services for children with brain injury.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b32 says it delivers rehabilitation, education and community services for children with brain injury, and b59 says it must raise over £8 million a year from donations."
+   "reason": "Service-delivery charity: b31 'We deliver rehabilitation, education and community services' for children with brain injury, funded by donations (b58); the school is one of several services.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b16",
+      "ref": "b15",
       "quote": "Make a wish come true",
       "valid": true,
       "kind": "text",
@@ -41,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b16",
+      "ref": "b15",
       "quote": "Make a wish come true",
       "valid": true,
       "kind": "text",
@@ -66,22 +68,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "logo tagline 'For children with brain injury' under the name, top left",
+      "ref": "i1",
+      "note": "logo tagline 'For children with brain injury' on the first screen",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 22,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 54,
+       "y": 22,
+       "w": 233,
+       "h": 120
       },
       "position": "first_screen"
      },
      {
-      "ref": "b32",
-      "quote": "children with brain injury",
+      "ref": "b31",
+      "quote": "the UK’s leading charity for children with brain injury",
       "valid": true,
       "kind": "text",
       "y": 2190,
@@ -101,21 +103,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "logo with the visible tagline 'For children with brain injury', top left of s0",
+      "ref": "s0",
+      "note": "logo tagline 'For children with brain injury' at top left",
       "valid": true,
-      "kind": "image",
-      "y": 22,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 54,
-       "y": 22,
-       "w": 233,
-       "h": 120
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "b32",
+      "ref": "b31",
       "quote": "the UK’s leading charity for children with brain injury",
       "valid": true,
       "kind": "text",
@@ -141,7 +143,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b32",
+      "ref": "b31",
       "quote": "We deliver rehabilitation, education and community services",
       "valid": true,
       "kind": "text",
@@ -162,7 +164,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b32",
+      "ref": "b31",
       "quote": "We deliver rehabilitation, education and community services",
       "valid": true,
       "kind": "text",
@@ -176,7 +178,7 @@
       "position": "lower"
      },
      {
-      "ref": "b37",
+      "ref": "b36",
       "quote": "We provide a range of therapy and psychology services centred around the child or young person.",
       "valid": true,
       "kind": "text",
@@ -202,8 +204,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b59",
-      "quote": "help reach out to more children and families across the UK",
+      "ref": "b58",
+      "quote": "reach out to more children and families across the UK",
       "valid": true,
       "kind": "text",
       "y": 5462,
@@ -223,8 +225,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b32",
-      "quote": "the UK’s leading charity",
+      "ref": "b31",
+      "quote": "the UK’s leading charity for children with brain injury",
       "valid": true,
       "kind": "text",
       "y": 2190,
@@ -237,8 +239,8 @@
       "position": "lower"
      },
      {
-      "ref": "b59",
-      "quote": "across the UK",
+      "ref": "b58",
+      "quote": "help reach out to more children and families across the UK",
       "valid": true,
       "kind": "text",
       "y": 5462,
@@ -280,41 +282,21 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "will you help another child or young person like Jake make their wish come true",
+      "ref": "b15",
+      "quote": "Make a wish come true",
       "valid": true,
       "kind": "text",
-      "y": 492,
+      "y": 377,
       "box": {
        "x": 918,
-       "y": 492,
-       "w": 385,
-       "h": 48
+       "y": 377,
+       "w": 356,
+       "h": 105
       },
       "position": "first_screen"
      },
      {
-      "ref": "b18",
-      "quote": "Donate to our Christmas appeal",
-      "valid": true,
-      "kind": "text",
-      "y": 585,
-      "box": {
-       "x": 945,
-       "y": 585,
-       "w": 252,
-       "h": 21
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "ask"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b17",
+      "ref": "b16",
       "quote": "will you help another child or young person like Jake make their wish come true?",
       "valid": true,
       "kind": "text",
@@ -326,18 +308,24 @@
        "h": 48
       },
       "position": "first_screen"
-     },
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
      {
-      "ref": "l14",
-      "quote": "Donate to our Christmas appeal",
+      "ref": "b16",
+      "quote": "This Christmas, will you help another child or young person like Jake make their wish come true?",
       "valid": true,
-      "kind": "link",
-      "y": 570,
+      "kind": "text",
+      "y": 492,
       "box": {
        "x": 918,
-       "y": 570,
-       "w": 325,
-       "h": 50
+       "y": 492,
+       "w": 385,
+       "h": 48
       },
       "position": "first_screen"
      }
@@ -405,31 +393,16 @@
   "claim_money": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b59",
-      "quote": "we need to raise over £8 million",
-      "valid": true,
-      "kind": "text",
-      "y": 5462,
-      "box": {
-       "x": 792,
-       "y": 5462,
-       "w": 634,
-       "h": 75
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b59",
-      "quote": "Each year we need to raise over £8 million to run vital services",
+      "ref": "b58",
+      "quote": "Each year we need to raise over £8 million to run vital services for children with brain injury",
       "valid": true,
       "kind": "text",
       "y": 5462,
@@ -445,9 +418,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "claim_org_people": {
    "coder_a": {
@@ -469,31 +440,16 @@
   "outcome_claim": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b28",
-      "quote": "cutting-edge neurotechnology has been instrumental in Leo's rehabilitation",
-      "valid": true,
-      "kind": "text",
-      "y": 1440,
-      "box": {
-       "x": 915,
-       "y": 1440,
-       "w": 478,
-       "h": 48
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
-      "quote": "neurotechnology has been instrumental in Leo's rehabilitation",
+      "ref": "b27",
+      "quote": "Read how cutting-edge neurotechnology has been instrumental in Leo's rehabilitation.",
       "valid": true,
       "kind": "text",
       "y": 1440,
@@ -504,28 +460,12 @@
        "h": 48
       },
       "position": "lower"
-     },
-     {
-      "ref": "b66",
-      "quote": "Help children to re-learn how to communicate and move, and to progress faster",
-      "valid": true,
-      "kind": "text",
-      "y": 5876,
-      "box": {
-       "x": 1073,
-       "y": 5876,
-       "w": 324,
-       "h": 102
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ev_story": {
    "coder_a": {
@@ -546,29 +486,43 @@
       "position": "lower"
      },
      {
-      "ref": "l19",
-      "quote": "Read Violet's story",
+      "ref": "l17",
+      "quote": "Read Seb's story",
       "valid": true,
       "kind": "link",
-      "y": 1621,
+      "y": 1916,
       "box": {
-       "x": 915,
-       "y": 1621,
-       "w": 270,
-       "h": 73
+       "x": 36,
+       "y": 1916,
+       "w": 190,
+       "h": 55
       },
       "position": "lower"
+     },
+     {
+      "ref": "b16",
+      "quote": "like Jake",
+      "valid": true,
+      "kind": "text",
+      "y": 492,
+      "box": {
+       "x": 918,
+       "y": 492,
+       "w": 385,
+       "h": 48
+      },
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "like Jake make their wish come true",
+      "ref": "b16",
+      "quote": "will you help another child or young person like Jake make their wish come true?",
       "valid": true,
       "kind": "text",
       "y": 492,
@@ -581,21 +535,21 @@
       "position": "first_screen"
      },
      {
-      "ref": "l18",
+      "ref": "b26",
       "quote": "Read Leo's story",
       "valid": true,
-      "kind": "link",
-      "y": 1342,
+      "kind": "text",
+      "y": 1360,
       "box": {
-       "x": 915,
-       "y": 1342,
-       "w": 241,
-       "h": 73
+       "x": 931,
+       "y": 1360,
+       "w": 208,
+       "h": 37
       },
       "position": "lower"
      },
      {
-      "ref": "b25",
+      "ref": "b24",
       "quote": "Seb was ten months old when a series of health issues led to a brain injury.",
       "valid": true,
       "kind": "text",
@@ -689,7 +643,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b47",
+      "ref": "b43",
+      "quote": "The Children’s Trust celebrates outstanding Ofsted rating",
+      "valid": true,
+      "kind": "text",
+      "y": 3484,
+      "box": {
+       "x": 36,
+       "y": 3484,
+       "w": 577,
+       "h": 72
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b46",
       "quote": "The Children’s Trust wins three NR Times Awards 2026",
       "valid": true,
       "kind": "text",
@@ -699,6 +667,20 @@
        "y": 3484,
        "w": 647,
        "h": 72
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i24",
+      "note": "Ofsted Good Provider badge in footer",
+      "valid": true,
+      "kind": "image",
+      "y": 7341,
+      "box": {
+       "x": 36,
+       "y": 7341,
+       "w": 83,
+       "h": 82
       },
       "position": "lower"
      }
@@ -711,7 +693,7 @@
     "evidence": [
      {
       "ref": "i10",
-      "note": "'NR Times Awards 2026 Winner' banner with laurels",
+      "note": "NR Times Awards 2026 Winner banner in Latest updates",
       "valid": true,
       "kind": "image",
       "y": 3016,
@@ -724,7 +706,21 @@
       "position": "lower"
      },
      {
-      "ref": "b47",
+      "ref": "b43",
+      "quote": "The Children’s Trust celebrates outstanding Ofsted rating",
+      "valid": true,
+      "kind": "text",
+      "y": 3484,
+      "box": {
+       "x": 36,
+       "y": 3484,
+       "w": 577,
+       "h": 72
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b46",
       "quote": "The Children’s Trust wins three NR Times Awards 2026",
       "valid": true,
       "kind": "text",
@@ -784,20 +780,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l13",
-      "quote": "DONATE",
-      "valid": true,
-      "kind": "link",
-      "y": 188,
-      "box": {
-       "x": 1264,
-       "y": 188,
-       "w": 99,
-       "h": 38
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l14",
       "quote": "Donate to our Christmas appeal",
       "valid": true,
@@ -808,6 +790,20 @@
        "y": 570,
        "w": 325,
        "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 188,
+      "box": {
+       "x": 1264,
+       "y": 188,
+       "w": 99,
+       "h": 38
       },
       "position": "first_screen"
      }
@@ -876,51 +872,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
-      "quote": "we have a volunteering opportunity for you",
+      "ref": "b49",
+      "quote": "Join our Squad",
       "valid": true,
       "kind": "text",
-      "y": 5876,
+      "y": 4084,
       "box": {
        "x": 36,
-       "y": 5876,
-       "w": 329,
-       "h": 75
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l40",
-      "quote": "Raise money",
-      "valid": true,
-      "kind": "link",
-      "y": 5819,
-      "box": {
-       "x": 554,
-       "y": 5819,
-       "w": 170,
+       "y": 4084,
+       "w": 199,
        "h": 35
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b51",
-      "quote": "take on a sporting challenge for the UK’s leading charity",
-      "valid": true,
-      "kind": "text",
-      "y": 4142,
-      "box": {
-       "x": 36,
-       "y": 4142,
-       "w": 415,
-       "h": 75
       },
       "position": "lower"
      },
@@ -937,12 +898,47 @@
        "h": 35
       },
       "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b49",
+      "quote": "Join our Squad",
+      "valid": true,
+      "kind": "text",
+      "y": 4084,
+      "box": {
+       "x": 36,
+       "y": 4084,
+       "w": 199,
+       "h": 35
+      },
+      "position": "lower"
      },
      {
-      "ref": "l40",
+      "ref": "b61",
+      "quote": "we have a volunteering opportunity for you!",
+      "valid": true,
+      "kind": "text",
+      "y": 5876,
+      "box": {
+       "x": 36,
+       "y": 5876,
+       "w": 329,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b62",
       "quote": "Raise money",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 5819,
       "box": {
        "x": 554,
@@ -986,10 +982,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l43",
+      "ref": "b67",
       "quote": "Sign up to our mailing list",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 6576,
       "box": {
        "x": 114,
@@ -1059,8 +1055,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "will you help another child or young person like Jake",
+      "ref": "b16",
+      "quote": "will you help another child or young person like Jake make their wish come true?",
       "valid": true,
       "kind": "text",
       "y": 492,
@@ -1079,32 +1075,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l14",
-      "quote": "Donate to our Christmas appeal",
+      "ref": "b16",
+      "quote": "This Christmas, will you help another child or young person like Jake make their wish come true?",
       "valid": true,
-      "kind": "link",
-      "y": 570,
+      "kind": "text",
+      "y": 492,
       "box": {
        "x": 918,
-       "y": 570,
-       "w": 325,
-       "h": 50
+       "y": 492,
+       "w": 385,
+       "h": 48
       },
       "position": "first_screen"
      },
      {
-      "ref": "b57",
-      "quote": "Support our vital work",
+      "ref": "l13",
+      "quote": "DONATE",
       "valid": true,
-      "kind": "text",
-      "y": 5368,
+      "kind": "link",
+      "y": 188,
       "box": {
-       "x": 0,
-       "y": 5368,
-       "w": 646,
-       "h": 210
+       "x": 1264,
+       "y": 188,
+       "w": 99,
+       "h": 38
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1169,7 +1165,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of a teenage boy with his mum and dad, left two-thirds of the hero",
+      "note": "large photo of Jake and his parents in front of a sparkly backdrop, left two-thirds of the first screen",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1189,7 +1185,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of Jake with his mum and dad in formal clothes, left 60% of the hero",
+      "note": "photo of Jake with his mum and dad in formal clothes, filling the left half of the hero",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1213,7 +1209,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Jake and his parents posing in front of a festive backdrop",
+      "note": "a teenage boy with his mother and father",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1233,7 +1229,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Jake, a young person the charity supported, with his parents",
+      "note": "Jake, the young person named in the appeal, posing with his parents",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1257,7 +1253,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Jake and his parents in the hero photo",
+      "note": "family photo of Jake and his parents",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1278,7 +1274,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Jake and his parents posing outdoors",
+      "note": "Jake and his parents in the hero",
       "valid": true,
       "kind": "image",
       "y": 246,
@@ -1292,7 +1288,7 @@
      },
      {
       "ref": "i3",
-      "note": "Seb in school uniform in a supportive chair",
+      "note": "Seb in school uniform in a wheelchair",
       "valid": true,
       "kind": "image",
       "y": 1342,
@@ -1301,20 +1297,6 @@
        "y": 1342,
        "w": 575,
        "h": 323
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "Leo with a therapist in an occupational therapy session",
-      "valid": true,
-      "kind": "image",
-      "y": 1342,
-      "box": {
-       "x": 652,
-       "y": 1342,
-       "w": 226,
-       "h": 206
       },
       "position": "lower"
      }
@@ -1332,7 +1314,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "Seb, a young schoolboy in uniform, in the stories section",
+      "note": "boy Seb in school uniform in a wheelchair",
       "valid": true,
       "kind": "image",
       "y": 1342,
@@ -1346,7 +1328,7 @@
      },
      {
       "ref": "i5",
-      "note": "Violet riding a bike",
+      "note": "child Violet on a bike",
       "valid": true,
       "kind": "image",
       "y": 1621,
@@ -1367,7 +1349,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "Seb, about five years old",
+      "note": "Seb, a young boy of about five, in school uniform",
       "valid": true,
       "kind": "image",
       "y": 1342,
@@ -1381,7 +1363,7 @@
      },
      {
       "ref": "i5",
-      "note": "Violet, a young girl riding a bike",
+      "note": "Violet, a young girl, riding a bike",
       "valid": true,
       "kind": "image",
       "y": 1621,
@@ -1435,17 +1417,18 @@
  },
  "observations": {
   "coder_a": [
-   "Christmas appeal framing (holly, 'wish come true') fronts a family photo; the child is a teenager (Jake), so the hero is not coded as children.",
-   "Brain Injury Hub search box on the first screen: the site serves families and teachers looking for information as well as donors.",
-   "Strong referral and professional audience: 'How do I refer?' and 'For professionals' links sit beside the donor asks.",
-   "Playful hand-drawn style (balloons, torn paper edges) throughout; the Ofsted Good Provider logo and Fundraising Regulator badge are in the footer, but they are regulator marks and not coded as ratings."
+   "Christmas appeal built around a named boy (Jake): the first screen is a personal wish story that doubles as a donation ask.",
+   "Three child stories (Seb, Leo, Violet) take a full band, each told in third person via a parent or therapist.",
+   "A prominent Brain Injury Hub search box serves families and teachers on the first screen, alongside the donor appeal.",
+   "Several fundraising routes (squad challenges, comedy night, shops) sit under Events, and the same page carries service events for school professionals."
   ],
   "coder_b": [
-   "Seasonal fundraising: the hero is a Christmas appeal with holly artwork, so the first screen reflects the capture date more than the standing message.",
-   "Large information-resource offer (Brain Injury Hub, 'Bumps Happen', advice for families and teachers) sits right under the hero, alongside a referral route ('How do I refer?', 'Refer a child'); the page addresses donors and families at once.",
-   "External inspection appears as an Ofsted 'outstanding' news item and an Ofsted 'Good Provider' badge in the footer, plus a Fundraising Regulator logo; none fits ev_external or ratings_awards as defined, so I coded them as neither.",
-   "The hero child, Jake, looks like a teenager, so the first-screen photo does not count for children_pictured; younger children appear lower down.",
-   "Events section with a 'choose type of event' selector, mixing fundraising challenges, a comedy night hosted by a named comedian, and a professional learning event for teachers."
+   "The first screen is a seasonal Christmas appeal built around one named teenager (Jake) and his family; Jake looks older than 13, so children_pictured is first met by Seb lower down.",
+   "An information service (the Brain Injury Hub search, plus the 'Bumps Happen' campaign in the menu) sits directly under the appeal, addressing families and teachers.",
+   "Children's stories are framed as evidence of impact ('Read more about the impact The Children’s Trust has'), with three named children.",
+   "claim_money coded true from 'Each year we need to raise over £8 million to run vital services' (b58), read as an annual budget need; it could also be read as an appeal target.",
+   "Fundraising events are prominent (sports challenge squad, a comedy night with a celebrity host pictured), next to a professional learning event for teachers of learners with PMLD.",
+   "Regulatory quality marks recur: an Ofsted 'outstanding' news item, an Ofsted Good Provider badge and a Fundraising Regulator badge in the footer."
   ]
  },
  "models": {

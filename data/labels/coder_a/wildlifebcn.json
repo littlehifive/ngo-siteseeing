@@ -1,49 +1,252 @@
 {
-  "site_id": "wildlifebcn",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Regional wildlife conservation charity: b85 says its mission is protecting and restoring wildlife and wild places, and it manages nature reserves."},
-  "codes": {
-    "headline": {"value": "Secure a Wilder Future for our Waterways", "evidence": [{"ref": "b79", "quote": "Secure a Wilder Future for our Waterways"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "l24", "quote": "We manage nature reserves"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b85", "quote": "across Bedfordshire, Cambridgeshire & Northamptonshire"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b85", "quote": "The Wildlife Trust BCN mission is to create a wilder future"}]},
-    "lead_frame": {"value": "ask", "evidence": [{"ref": "b79", "quote": "Secure a Wilder Future for our Waterways"}, {"ref": "b80", "quote": "Donate for Wilder Waterways"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b106", "quote": "which saw the species return to the Nene Wetlands for the first time in 30 years"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "b109", "quote": "has been awarded the prestigious Christopher Cadbury Medal"}]},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l88", "quote": "Donate for Wilder Waterways"}, {"ref": "l63", "quote": "Donate"}]},
-    "ask_action": {"present": true, "evidence": [{"ref": "l55", "quote": "Take action for a wilder future"}, {"ref": "l94", "quote": "Sign the petition"}]},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l52", "quote": "Volunteer"}, {"ref": "l64", "quote": "Fundraise for us"}]},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "l4", "quote": "E-News"}, {"ref": "l102", "quote": "Get email updates"}]},
-    "primary_cta": {"value": "donate", "label": "Donate for Wilder Waterways", "evidence": [{"ref": "l88", "quote": "Donate for Wilder Waterways"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b86", "quote": "Support our work by becoming a member."}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width darkened photo of an otter on a snowy log, headline and button overlaid"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "i7", "note": "otter on a fallen tree in snow, no people"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i9", "note": "people on a wild walk, shown on the Gift Memberships tile"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "wildlifebcn",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Environmental charity: b41 says its mission is protecting and restoring wildlife and wild places in three English counties."
+ },
+ "codes": {
+  "headline": {
+   "value": "Secure a Wilder Future for our Waterways",
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "Secure a Wilder Future for our Waterways"
+    }
+   ]
   },
-  "observations": [
-    "A seasonal appeal (Wilder Future Fund, Christmas gift memberships) takes over the hero; membership is the main route to giving, with a 'Become a member' strip above the header.",
-    "Four-tile grid under the mission mixes a petition (Save Natural England), gift memberships, workshops and a shop, so the ask is spread across action, membership and retail.",
-    "Wildlife is the hero subject; people appear mainly in tiles and news, and no service users are quoted.",
-    "Opening tagline 'The best way to protect nature near you' is a local-focus claim that no code records."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "Waterways"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b62",
+     "quote": "water vole reintroduction which saw the species return to the Nene Wetlands for the first time in 30 years"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "header logo reads Wildlife Trust for Beds, Cambs & Northants"
+    },
+    {
+     "ref": "b41",
+     "quote": "across Bedfordshire, Cambridgeshire & Northamptonshire"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b41",
+     "quote": "The Wildlife Trust BCN mission is to create a wilder future"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "ask",
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "Secure a Wilder Future for our Waterways"
+    },
+    {
+     "ref": "b36",
+     "quote": "Donate for Wilder Waterways"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b62",
+     "quote": "the species return to the Nene Wetlands for the first time in 30 years"
+    }
+   ]
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b65",
+     "quote": "has been awarded the prestigious Christopher Cadbury Medal"
+    }
+   ]
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l45",
+     "quote": "Donate for Wilder Waterways"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l51",
+     "quote": "Sign the petition"
+    }
+   ]
+  },
+  "ask_volunteer": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l69",
+     "quote": "Volunteering"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l59",
+     "quote": "Get email updates"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "label": "Donate for Wilder Waterways",
+   "evidence": [
+    {
+     "ref": "l45",
+     "quote": "Donate for Wilder Waterways"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "b36",
+     "quote": "Donate for Wilder Waterways"
+    },
+    {
+     "ref": "b42",
+     "quote": "Support our work by becoming a member."
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "full-width photo of an otter on a snowy log with Wilder Future Fund logo"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "otter standing on a fallen tree in snow"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i4",
+     "note": "two people walking through a meadow on a wild walk"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "Membership is pushed repeatedly: top banner, JOIN US nav button, mission block, and a gift membership tile.",
+  "Quad of promo tiles mixes advocacy petition (Save Natural England), gift memberships, training workshops and shop.",
+  "News teasers centre on the CEO and species reintroduction rather than on people helped.",
+  "A named funding campaign (Wilder Future Fund) with its own logo leads the hero."
+ ]
 }

@@ -1,0 +1,130 @@
+{
+ "site_id": "ccbrt",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "Serving the community and the most vulnerable",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Serving the community and the most vulnerable",
+      "valid": true,
+      "y": 255,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Changing Lives Changing Communities",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white slogan text on the dark panel at left of the hero, not present in Blocks",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "subsidised care for vulnerable patients",
+      "valid": true,
+      "y": 736,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b23",
+      "quote": "Patients get access to specialised health services at a subsidized rate",
+      "valid": true,
+      "y": 511,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "We aim that the quality of treatment itself for all patients is identical",
+      "valid": true,
+      "y": 398,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b69",
+      "quote": "Impact we have made",
+      "valid": true,
+      "y": 2574,
+      "position": "lower"
+     },
+     {
+      "ref": "b79",
+      "quote": "I am very happy my surgery went well",
+      "valid": true,
+      "y": 3014,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a dark overlay panel with a photo of two children covers the page from just below the menu to about y 750, more than half the first screen; it is not in Blocks or Images",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of two smiling children with prosthetic legs on a bench fills the right half, with a dark text panel at left",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

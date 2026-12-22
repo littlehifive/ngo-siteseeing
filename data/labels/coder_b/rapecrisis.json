@@ -1,0 +1,75 @@
+{
+  "site_id": "rapecrisis",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Service and advocacy charity for survivors of sexual violence: b13 runs a free 24/7 Support Line, and its member centres serve survivors rather than the members themselves."},
+  "codes": {
+    "headline": {"value": "We're here for you", "evidence": [{"ref": "b11", "quote": "We're here for you"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "We're here for victims and survivors of child sexual abuse"},
+      {"ref": "b66", "quote": "services for victims and survivors of rape, sexual assault, sexual abuse"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "Call our free 24/7 Support Line on 0808 500 2222 or chat online"},
+      {"ref": "b43", "quote": "offer longer-term support (such as counselling and advocacy)"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Rape Crisis England & Wales is the feminist charity"},
+      {"ref": "b25", "quote": "Sexual violence is extremely common in England and Wales."}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b11", "quote": "We're here for you"},
+      {"ref": "b13", "quote": "Call our free 24/7 Support Line"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b37", "quote": "our 36 member centres"}]},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l9", "quote": "Donate"},
+      {"ref": "b61", "quote": "Double your donation this December"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b56", "quote": "Subscribe to our newsletter"},
+      {"ref": "l32", "quote": "Sign up for free now"}
+    ]},
+    "primary_cta": {"value": "get_help", "label": "0808 500 2222", "evidence": [{"ref": "l12", "quote": "0808 500 2222"}]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b14", "quote": "Did something sexual happen to you without your consent?"},
+      {"ref": "l2", "quote": "Get help"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "purple type field with headline and support-line text; a circular photo only starts in the lower left above the fold"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "circular photo of a young woman in a hoodie talking to a counsellor on a sofa, lower left of the first screen"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "young woman talking to a counsellor"},
+      {"ref": "i2", "note": "young girl seen from behind holding a woman's hand"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "young girl with long brown hair, seen from behind, holding an adult's hand"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A fixed 'Leave this site' quick-exit button sits on the first screen, a safety feature for visitors at risk.",
+    "A 'Not sure where to start?' block routes survivors by situation ('It just happened', 'It happened some time ago', 'I'm under the age of 18') instead of by service.",
+    "Problem prevalence statistics ('1 in 4 women', '1 in 6 children') appear under 'Why our work is needed'; the page uses numbers only for the problem, never for its own scale or results.",
+    "The page corrects a likely misreading of its name ('Our name can be misleading') to say it also covers child sexual abuse.",
+    "The organisation is both a national helpline and the umbrella body for 36 member centres, with a Members' Area in the main menu; scope was judged in because the helpline and centres serve survivors.",
+    "The meta description and first-screen identity line call it 'the feminist charity', an explicit political self-description."
+  ]
+}

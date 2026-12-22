@@ -1,18 +1,39 @@
 {
   "site_id": "303",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy organisation: a Palestine solidarity movement (b20 'emerged from the urgency of the situation in Palestine') asking for supporters and donations, not a party, union or foundation."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Advocacy movement for Palestine: b21 commits it to recognising the Gaza genocide and achieving justice for its victims, with supporters, donations and an ICC complaint campaign (l24)."
+  },
   "codes": {
-    "headline": {"value": "March 30 Movement", "evidence": [{"ref": "b11", "quote": "March 30 Movement"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b21", "quote": "achieving justice for its victims"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b38", "quote": "the 30 March Movement is organizing a panel discussion"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b38", "quote": "in Rotterdam about the genocide in Gaza"}]},
+    "headline": {
+      "value": "March 30 Movement",
+      "evidence": [{"ref": "b11", "quote": "March 30 Movement"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {"ref": "b21", "quote": "achieving justice for its victims"},
+        {"ref": "b20", "quote": "the genocide in Gaza in 2023/2024"}
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [{"ref": "b36", "quote": "the 30 March Movement is organizing a panel discussion on 22 January at 7:00 p.m. in Rotterdam"}]
+    },
+    "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b11", "quote": "March 30 Movement"}, {"ref": "b10", "quote": "Stand up for Palestine Now !"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [
+        {"ref": "b11", "quote": "March 30 Movement"},
+        {"ref": "b10", "quote": "Stand up for Palestine Now !"}
+      ]
+    },
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
@@ -25,27 +46,67 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate Now"}, {"ref": "b52", "quote": "Donate Now"}]},
-    "ask_action": {"present": true, "evidence": [{"ref": "b10", "quote": "Stand up for Palestine Now !"}, {"ref": "l27", "quote": "Support ICC Complaint"}]},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l9", "quote": "Donate Now"},
+        {"ref": "b45", "quote": "Donate Now"}
+      ]
+    },
+    "ask_action": {
+      "present": true,
+      "evidence": [
+        {"ref": "b10", "quote": "Stand up for Palestine Now !"},
+        {"ref": "l24", "quote": "Support ICC Complaint"}
+      ]
+    },
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "l6", "quote": "MAILING LIST"}, {"ref": "l28", "quote": "JOIN OUR MAILING LIST"}]},
-    "primary_cta": {"value": "join", "label": "Become a Supporter", "evidence": [{"ref": "l11", "quote": "Become a Supporter"}]},
-    "primary_audience": {"value": "supporters", "evidence": [{"ref": "l11", "quote": "Become a Supporter"}, {"ref": "b53", "quote": "Become a supporter and build the Movement with us!"}]},
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "l6", "quote": "MAILING LIST"},
+        {"ref": "l25", "quote": "JOIN OUR MAILING LIST"}
+      ]
+    },
+    "primary_cta": {
+      "value": "join",
+      "label": "Become a Supporter",
+      "evidence": [{"ref": "l11", "quote": "Become a Supporter"}]
+    },
+    "primary_audience": {
+      "value": "supporters",
+      "evidence": [
+        {"ref": "b10", "quote": "Stand up for Palestine Now !"},
+        {"ref": "l11", "quote": "Become a Supporter"}
+      ]
+    },
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i11", "note": "full-width background photo composite: a waving Palestinian flag across the left and centre, a woman in a keffiyeh and face covering on the right"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "woman in a keffiyeh with her face covered, right third, in front of a large Palestinian flag; reads as a Palestinian the movement speaks for, though it could also read as a protester"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i11", "note": "hero background with a woman in a keffiyeh"}, {"ref": "i8", "note": "film poster for The Voice of Hind Rajab showing three adults"}]},
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "i9", "note": "full-bleed photo composite of a waving Palestinian flag and a woman in a keffiyeh covering the whole first screen"}]
+    },
+    "hero_subject": {
+      "value": "crowd_action",
+      "evidence": [{"ref": "s0", "note": "woman with face masked by a keffiyeh at right, Palestinian flag waving across the frame: protest imagery"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i9", "note": "woman in a keffiyeh in the hero"},
+        {"ref": "i7", "note": "film poster for The Voice of Hind Rajab showing three adults"}
+      ]
+    },
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The core statement is a list of stances ('We are committed to recognising the genocide', 'We oppose...', 'We advocate for...') rather than activities or aims; no code captures stance or position statements.",
-    "The news section is mostly signed opinion columns (a column by Dyab Abou Jahjah, 'Silence Is a Choice') rather than reports of the organisation's own work; opinion content as a homepage element is not coded.",
-    "First screen has three equal navigation tiles (Press Release, News and Events, Become a Supporter) directly under the hero, a pattern of tile shortcuts to sections.",
-    "Headline is the organisation name with an imperative kicker 'Stand up for Palestine Now !' above it; coded lead_frame identity because the largest text is the name, but the hero as a whole reads close to an ask.",
-    "An event link names a person ('The Voice of Hind Rajab'), but it is a film screening and panel, not a story of someone the organisation serves; coded ev_story false.",
-    "The Donate Now link goes straight to an external Stripe checkout page; says_what rests only on a dated event listing (organising a panel discussion)."
+    "The hero is pure solidarity imagery (flag plus a keffiyeh-masked woman) with no programme content; the movement's name is the largest text.",
+    "Values appear as a stance list of 'We oppose' / 'We advocate' bullets, manifesto-style, and 'Manifesto' is a top menu item.",
+    "News items are opinion essays and a film-linked panel event: commentary is the main visible output.",
+    "'Providing Help And Hope' sits over a Donate Now button that goes straight to a Stripe payment link, with no word on what donations fund.",
+    "A cartoon in the news strip (i8) shows a child but is an illustration, not a photo, so children_pictured is false.",
+    "Template leftovers: the logo link is labelled 'Porto' and the copyright reads 2024."
   ]
 }

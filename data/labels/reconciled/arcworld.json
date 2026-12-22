@@ -4,15 +4,17 @@
  "b_is": "coder_b",
  "scope": {
   "coder_a": {
-   "in_scope": true,
-   "reason": "Secular conservation NGO working with faith groups (b9); note b13 says the organisation closed in 2019 and the site is archived."
+   "in_scope": false,
+   "reason": "Archive site of a closed organisation: b13 'ARC has closed after 23 years ... THIS WEBSITE IS NOW ARCHIVED.'",
+   "excluded_as": "inactive"
   },
   "coder_b": {
-   "in_scope": true,
-   "reason": "Programme NGO: b9 'a secular body that helps the world's major faiths develop environmental programmes'; the site is an archive, as b13 says the organisation closed in 2019, but it is still the organisation's homepage."
+   "in_scope": false,
+   "reason": "Archive site of a closed organisation: b13 'ARC has closed after 23 years ... THIS WEBSITE IS NOW ARCHIVED.'",
+   "excluded_as": "inactive"
   },
   "status": "agreed",
-  "in_scope": true
+  "in_scope": false
  },
  "codes": {
   "headline": {
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "name drawn in large white type on the mountain banner image, top left",
+      "note": "logo-style text across the mountain banner, top left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -34,31 +36,32 @@
       "position": "first_screen"
      }
     ],
-    "value": "ARC Alliance of Religions and Conservation",
+    "value": "ARC ALLIANCE OF RELIGIONS AND CONSERVATION",
     "value_supported": true
    },
    "coder_b": {
     "type": "text",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "What is ARC?",
+      "ref": "s0",
+      "note": "organisation name drawn in white capitals over the mountain banner image at the top centre",
       "valid": true,
-      "kind": "text",
-      "y": 73,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 890,
-       "y": 73,
-       "w": 120,
-       "h": 19
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "What is ARC?",
+    "value": "ARC ALLIANCE OF RELIGIONS AND CONSERVATION",
     "value_supported": true
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "ARC ALLIANCE OF RELIGIONS AND CONSERVATION"
   },
   "says_who": {
    "coder_a": {
@@ -98,20 +101,6 @@
        "h": 147
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b40",
-      "quote": "working with religions in China, especially the Daoists",
-      "valid": true,
-      "kind": "text",
-      "y": 558,
-      "box": {
-       "x": 1020,
-       "y": 558,
-       "w": 132,
-       "h": 91
-      },
-      "position": "first_screen"
      }
     ],
     "present": true,
@@ -148,7 +137,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "helps the world's major faiths develop environmental programmes based on their own core teachings, beliefs and practices",
+      "quote": "ARC is a secular body that helps the world's major faiths develop environmental programmes based on their own core teachings, beliefs and practices",
       "valid": true,
       "kind": "text",
       "y": 101,
@@ -157,20 +146,6 @@
        "y": 101,
        "w": 105,
        "h": 147
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b42",
-      "quote": "ARC links faiths and secular organisations to work together to protect endangered wildlife.",
-      "valid": true,
-      "kind": "text",
-      "y": 683,
-      "box": {
-       "x": 1020,
-       "y": 683,
-       "w": 135,
-       "h": 130
       },
       "position": "first_screen"
      }
@@ -223,7 +198,7 @@
      },
      {
       "ref": "b24",
-      "quote": "important new wildlife sanctuary in Cambodia",
+      "quote": "Monks Community Forest is part of important new wildlife sanctuary in Cambodia",
       "valid": true,
       "kind": "text",
       "y": 1632,
@@ -266,7 +241,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "banner carries the organisation name; beside it a 'What is ARC?' box",
+      "note": "organisation name set large in banner",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -277,20 +252,6 @@
        "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b8",
-      "quote": "What is ARC?",
-      "valid": true,
-      "kind": "text",
-      "y": 73,
-      "box": {
-       "x": 890,
-       "y": 73,
-       "w": 120,
-       "h": 19
-      },
-      "position": "first_screen"
      }
     ],
     "value": "identity"
@@ -299,37 +260,24 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "What is ARC?",
+      "ref": "s0",
+      "note": "banner with the organisation's name over a mountain photo; 'What is ARC?' beside it",
       "valid": true,
-      "kind": "text",
-      "y": 73,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 890,
-       "y": 73,
-       "w": 120,
-       "h": 19
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b9",
-      "quote": "ARC is a secular body that helps the world's major faiths develop environmental programmes",
-      "valid": true,
-      "kind": "text",
-      "y": 101,
-      "box": {
-       "x": 890,
-       "y": 101,
-       "w": 105,
-       "h": 147
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "solution"
+    "value": "identity"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "identity"
   },
   "claim_reach": {
    "coder_a": {
@@ -375,7 +323,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "ARC has closed after 23 years",
+      "quote": "after 23 years",
       "valid": true,
       "kind": "text",
       "y": 386,
@@ -470,7 +418,7 @@
     "evidence": [
      {
       "ref": "b24",
-      "quote": "Cambodian government last week created a new wildlife sanctuary",
+      "quote": "wildlife sanctuary covering more than 30,000 hectares",
       "valid": true,
       "kind": "text",
       "y": 1632,
@@ -488,33 +436,35 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "status": "dispute"
-  },
-  "ev_story": {
-   "coder_a": {
-    "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "The story of the Indonesian Muslim Conservation Movement",
+      "ref": "b24",
+      "quote": "It includes the Sang Rukhavoan community forest, led by Venerable Bun Saluth and supported by ARC",
       "valid": true,
       "kind": "text",
-      "y": 1101,
+      "y": 1632,
       "box": {
        "x": 373,
-       "y": 1101,
-       "w": 272,
-       "h": 121
+       "y": 1632,
+       "w": 269,
+       "h": 136
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -537,9 +487,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -561,9 +509,24 @@
   "ev_outcome_numbers": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "30,000 hectares",
+      "valid": true,
+      "kind": "text",
+      "y": 1632,
+      "box": {
+       "x": 373,
+       "y": 1632,
+       "w": 269,
+       "h": 136
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -571,9 +534,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "ev_external": {
    "coder_a": {
@@ -666,6 +627,20 @@
        "h": 130
       },
       "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "UN Secretary-General",
+      "valid": true,
+      "kind": "text",
+      "y": 1323,
+      "box": {
+       "x": 681,
+       "y": 1323,
+       "w": 159,
+       "h": 16
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -746,63 +721,63 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l8",
-      "quote": "What is ARC?",
+      "ref": "s0",
+      "note": "only text links; no button",
       "valid": true,
-      "kind": "link",
-      "y": 73,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 890,
-       "y": 73,
-       "w": 120,
-       "h": 19
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "learn",
-    "label": "What is ARC?"
+    "value": "none",
+    "label": null
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l23",
-      "quote": "Inspire me",
+      "ref": "s0",
+      "note": "no buttons; only small text links inside the news and initiatives columns",
       "valid": true,
-      "kind": "link",
-      "y": 361,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 691,
-       "y": 361,
-       "w": 86,
-       "h": 17
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "learn",
-    "label": "Inspire me"
+    "value": "none",
+    "label": ""
    },
    "status": "agreed",
-   "value": "learn",
-   "label": "What is ARC?"
+   "value": "none",
+   "label": ""
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "Recent News:",
+      "ref": "s0",
+      "note": "news list and information, no clear target",
       "valid": true,
-      "kind": "text",
-      "y": 351,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 280,
-       "y": 351,
-       "w": 92,
-       "h": 15
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -813,30 +788,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "Recent News:",
+      "ref": "s0",
+      "note": "archived news list, an 'Inspire me' tile and initiative summaries with no asks",
       "valid": true,
-      "kind": "text",
-      "y": 351,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 280,
-       "y": 351,
-       "w": 92,
-       "h": 15
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b17",
-      "quote": "Access ARC's extensive website archive of news about religion and conservation",
-      "valid": true,
-      "kind": "text",
-      "y": 804,
-      "box": {
-       "x": 373,
-       "y": 804,
-       "w": 274,
-       "h": 82
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -886,7 +847,7 @@
     "evidence": [
      {
       "ref": "b29",
-      "quote": "ARC's founder gives a rare interview",
+      "quote": "ARC's founder",
       "valid": true,
       "kind": "text",
       "y": 783,
@@ -935,7 +896,7 @@
      },
      {
       "ref": "b29",
-      "quote": "ARC's founder gives a rare interview.",
+      "quote": "ARC's founder gives a rare interview",
       "valid": true,
       "kind": "text",
       "y": 783,
@@ -961,7 +922,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "banner photo of snow mountains and sky with the name overlaid",
+      "note": "mountain and cloud photo banner with organisation name",
       "valid": true,
       "kind": "image",
       "y": 53,
@@ -980,32 +941,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "banner photo of snowy mountains under a blue sky with the organisation's name set over it, top left of a dense portal layout",
-      "valid": true,
-      "kind": "image",
-      "y": 53,
-      "box": {
-       "x": 270,
-       "y": 53,
-       "w": 600,
-       "h": 275
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "photo"
-   },
-   "status": "agreed",
-   "value": "photo"
-  },
-  "hero_subject": {
-   "coder_a": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "s0",
-      "note": "mountain landscape under blue sky",
+      "note": "a 600x275 banner photo fills well under a third of the screen; the rest is text columns with small thumbnails",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1018,6 +955,29 @@
       "position": "first_screen"
      }
     ],
+    "value": "text"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "snowy mountains and sky",
+      "valid": true,
+      "kind": "image",
+      "y": 53,
+      "box": {
+       "x": 270,
+       "y": 53,
+       "w": 600,
+       "h": 275
+      },
+      "position": "first_screen"
+     }
+    ],
     "value": "place"
    },
    "coder_b": {
@@ -1025,7 +985,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "mountain landscape and clouds, no people",
+      "note": "snow-capped mountain and clouds behind the organisation's name",
       "valid": true,
       "kind": "image",
       "y": 53,
@@ -1049,7 +1009,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of faith leaders in robes walking in a procession",
+      "note": "photo of robed religious leaders and officials in a procession",
       "valid": true,
       "kind": "image",
       "y": 107,
@@ -1070,7 +1030,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of robed religious leaders walking in a procession",
+      "note": "religious leaders in robes walking in a procession",
       "valid": true,
       "kind": "image",
       "y": 107,
@@ -1116,7 +1076,7 @@
     "evidence": [
      {
       "ref": "i21",
-      "note": "'The younger generation' thumbnail: young schoolchildren in red uniforms reading",
+      "note": "schoolgirls in red uniforms reading, beside 'The younger generation'",
       "valid": true,
       "kind": "image",
       "y": 977,
@@ -1125,20 +1085,6 @@
        "y": 977,
        "w": 120,
        "h": 79
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i9",
-      "note": "news thumbnail: a child washing hands at a blue water tank",
-      "valid": true,
-      "kind": "image",
-      "y": 1004,
-      "box": {
-       "x": 280,
-       "y": 1004,
-       "w": 88,
-       "h": 87
       },
       "position": "lower"
      }
@@ -1168,23 +1114,22 @@
  },
  "observations": {
   "coder_a": [
-   "The site announces that the organisation closed in 2019 and the site is archived; this is the lead news item, not a hero.",
-   "Dated 2018 to 2022 news is the main content, so the page reads as a historical archive.",
-   "Strong presence of a royal founder (Prince Philip) in quotes, a sermon and a letter, used as authority.",
-   "Programme descriptions are in a side panel titled Key ARC initiatives, written in past tense for some programmes.",
-   "Outcome claim cited is a government sanctuary decision that ARC 'supported', which is a weak attribution."
+   "Closure notice is the first news item, not a banner; the page otherwise reads as a live site with a 2019-2022 news feed.",
+   "Faith-based environmental alliance: the work is brokering links between religious bodies and conservation groups, a theme no code captures.",
+   "Royal figure (Prince Philip) as founder is featured with a quote and interview, and a UN Secretary-General quote about faith communities.",
+   "Legacy framing: programmes are presented as continuing under other bodies (FaithInvest, WWF)."
   ],
   "coder_b": [
-   "The homepage is an archive of a closed organisation: the top news item announces closure ('THIS WEBSITE IS NOW ARCHIVED') and the remaining content is framed as legacy (FaithInvest, WWF Beliefs & Values). No code captures organisational status or a site being out of date.",
-   "Legacy framing recurs: successor organisations and programmes that continue the work are presented as the outcome of the organisation's existence.",
-   "Royal patronage is prominent (Prince Philip as founder, his interview, letter and sermon); association with royalty or heads of institutions is a credibility device beyond the leadership code.",
-   "Faith content is central (quotes about God and Creation, a Daoist plan, Sikh Environment Day) even though ARC calls itself secular; the codebook has no code for religious framing.",
-   "endorsement coded true on a Ban Ki-moon quote that praises faith communities at an ARC event rather than ARC by name, a borderline case.",
-   "Dense, early-2000s portal layout with many small thumbnails and no buttons; the hero is a name banner, not a message."
+   "The closure notice ('THIS WEBSITE IS NOW ARCHIVED') is the first news item rather than a banner; the rest of the page is unchanged.",
+   "Legacy framing runs through the page: successor bodies (FaithInvest, WWF Beliefs & Values) are presented as ARC's continuation.",
+   "A royal founder (Prince Philip) is a recurring presence: interview, sermon and letter of thanks.",
+   "Faith communities, not individuals, are the served group; the organisation brokers links between religions and conservation bodies.",
+   "endorsement coded from the UN Secretary-General's quote praising faith communities at an ARC event; it supports the approach rather than naming ARC.",
+   "hero_media coded text because the banner photo fills under a third of the first screen, although it is the most striking element."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

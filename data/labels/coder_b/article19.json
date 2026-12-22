@@ -1,0 +1,157 @@
+{
+  "site_id": "article19",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Advocacy organisation: b4 'Defending freedom of expression and information worldwide', with research reports and policy statements throughout the page."
+  },
+  "codes": {
+    "headline": {
+      "value": "Think.Know.Speak.",
+      "evidence": [{"ref": "b3", "quote": "Think.Know.Speak."}]
+    },
+    "says_who": {
+      "present": false,
+      "evidence": []
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [{"ref": "b25", "quote": "Discover ARTICLE 19’s reports, featuring expert insights and actionable recommendations on free expression, digital rights, and internet freedom"}]
+    },
+    "says_where": {
+      "present": false,
+      "evidence": []
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [{"ref": "b35", "quote": "our mission for a world where all people everywhere can freely express themselves"}]
+    },
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [{"ref": "b3", "quote": "Think.Know.Speak."}, {"ref": "b4", "quote": "Defending freedom of expression and information worldwide."}]
+    },
+    "claim_reach": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_places": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_age": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [{"ref": "s0", "note": "alert bar across the top 'This winter, stand with us to protect free expression for all. Donate now.', a red 'Donate' button at the right of the menu, and a vertical 'Donate' tab on the right edge"}, {"ref": "l19", "quote": "Support this vital work"}]
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [{"ref": "b38", "quote": "Sign up for our newsletter, weekly mailings and occasional other updates."}, {"ref": "l20", "quote": "Subscribe"}]
+    },
+    "primary_cta": {
+      "value": "learn",
+      "label": "Discover ARTICLE 19",
+      "evidence": [{"ref": "l2", "quote": "Discover ARTICLE 19"}]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [{"ref": "s0", "note": "menu of Who we are, What we do, Where we work, What is free expression?, Latest; hero slogan with a 'Discover ARTICLE 19' button"}, {"ref": "b6", "quote": "Latest"}]
+    },
+    "financials": {
+      "present": true,
+      "evidence": [{"ref": "l23", "quote": "Governance"}]
+    },
+    "annual_report": {
+      "present": false,
+      "evidence": []
+    },
+    "leadership": {
+      "present": true,
+      "evidence": [{"ref": "l23", "quote": "Governance"}]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "s0", "note": "full-width photo of seated protesters with raised fists filling the hero below the menu"}]
+    },
+    "hero_subject": {
+      "value": "crowd_action",
+      "evidence": [{"ref": "i1", "note": "crowd of protesters sitting in a street, chanting with fists raised"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [{"ref": "i1", "note": "photo of protesters sitting in a street"}, {"ref": "i8", "note": "women holding protest placards"}, {"ref": "i15", "note": "a woman facing riot police"}]
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    }
+  },
+  "observations": [
+    "The main menu, the seasonal donate alert bar and the side 'Donate' tab show in s0 but are missing from Blocks and Links; donate_ask and the menu were coded from s0.",
+    "Three donate entry points share the first screen (alert bar, menu button, side tab), yet the hero itself carries only an 'About' button.",
+    "Explainer content is a navigation item: 'What is freedom of expression?' sits in the main menu and appears twice more as a card on the page.",
+    "Research reports carry the page: a flagship annual index (Global Expression Report) led by a problem statistic, a report on US aid cuts, and a research collage.",
+    "Country names appear only in statement and event headlines (Algeria, Germany, Moldova-Ukraine, Iran), all advocacy targets or venues; says_where coded false.",
+    "The footer link 'Governance' goes to /financials/; counted for both financials (by target) and leadership (by label)."
+  ]
+}

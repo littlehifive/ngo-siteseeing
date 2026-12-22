@@ -6,8 +6,9 @@
 - meta description: For over 40 years, The Carter Center has boldly tackled humanity's toughest challenges. Our peace and health programs partner with communities worldwide to create lasting change and better people’s lives.
 - html lang: en-US
 - page height: 5397 px (first screen is y < 900)
-- captured: 2026-12-21T23:53:34+00:00
+- captured: 2026-12-22T03:56:41+00:00
 - 3 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/cartercenter/seg/)
 
@@ -38,93 +39,91 @@ b15 | y=516 | 16px nav ->l13 | Donate
 b16 | y=468 | 15px nav ->l14 | Events
 b17 | y=468 | 15px nav ->l15 | News
 b18 | y=468 | 15px nav ->l16 | Publications
-b19 | y=487 | 18px nav ->l17 | Open search
-b20 | y=457 | 13px nav | Search for:
 
 ---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
 
-b21 | y=1301 | 18px header ->l18 | Play/Pause Video
-b22 | y=1300 | 12px header | This video has no sound.
-b23 | y=1030 | 80px h1 header | Waging Peace.Fighting Disease.Building Hope.
-b24 | y=1424 | 18px header | For over 40 years, The Carter Center has boldly tackled humanity’s toughest challenges. Our peace and health programs partner with communities worldwide to create lasting change and improve people’s lives.
-b25 | y=1568 | 16px header ->l19 | About Us
-b26 | y=1577 | 16px header ->l19 | (opens in new window)
-b27 | y=1343 | 18px header ->l20 | Read More Carter Center Opens Applications for the 2027-2028 Rosalynn Carter Fellows for Mental Health Journalism
-b28 | y=1366 | 18px h2 header | Carter Center Opens Applications for the 2027-2028 Rosalynn Carter Fellows for Mental Health Journalism
-b29 | y=1422 | 15px header | Press Release
-b30 | y=1422 | 15px header | Dec. 16, 2026
-b31 | y=1467 | 18px header ->l21 | Read More Carter Center Names C.D. Glin Executive Vice President and Chief Growth & Strategy Officer
-b32 | y=1490 | 18px h2 header | Carter Center Names C.D. Glin Executive Vice President and Chief Growth & Strategy Officer
-b33 | y=1547 | 15px header | Press Release
-b34 | y=1547 | 15px header | Dec. 15, 2026
-b35 | y=1592 | 18px header ->l22 | Read More Mohamed bin Zayed Foundation for Humanity Announces Support for Guinea Worm Eradication
-b36 | y=1615 | 18px h2 header | Mohamed bin Zayed Foundation for Humanity Announces Support for Guinea Worm Eradication
-b37 | y=1671 | 15px header | Media Coverage
-b38 | y=1671 | 15px header | Dec. 11, 2026
-b39 | y=1826 | 40px h2 main | Working for Good
-b40 | y=1889 | 16px main ->l23 | Discover Stories
-b41 | y=1880 | 16px main ->l23 | (opens in new window)
-b42 | y=1943 | 18px main ->l24 | Learn More
-b43 | y=2327 | 18px h3 header | Far Away, Up Close: Global Stories from The Carter Center
-b44 | y=2307 | 15px main | Podcast
-b45 | y=2307 | 15px main | Oct. 7, 2026
-b46 | y=1943 | 18px main ->l25 | Read More
-b47 | y=2327 | 18px h3 header | Fighting Disease at the Speed of Innovation
-b48 | y=2307 | 15px main | Written
-b49 | y=2307 | 15px main | Dec. 17, 2026
-b50 | y=2446 | 40px h2 main | Where Hope Meets Action
-b51 | y=2511 | 18px main | Since 1982, The Carter Center has helped people around the world live healthier and more peaceful lives. Our programs prevent and resolve conflicts, enhance freedom and democracy, and improve health. Together with our partners, we bring hope to places most have forgotten.
-b52 | y=2680 | 16px main ->l26 | About Us
-b53 | y=2667 | 16px main ->l26 | (opens in new window)
-b54 | y=2623 | 16px main ->l27 | Health Programs
-b55 | y=2622 | 16px main ->l27 | (opens in new window)
-b56 | y=2675 | 16px main ->l28 | Peace Programs
-b57 | y=2674 | 16px main ->l28 | (opens in new window)
-b58 | y=3349 | 40px h3 main | Countdown to Zero
-b59 | y=3311 | 18px main | Guinea Worm Disease Eradication Program
-b60 | y=2746 | 18px main ->l29 | Countdown to Zero
-b61 | y=3567 | 40px h2 main | Local Action, Global Impact
-b62 | y=3642 | 16px main ->l30 | Our Impact
-b63 | y=3629 | 16px main ->l30 | (opens in new window)
-b64 | y=3868 | 56px main | 129
-b65 | y=3877 | 18px main | We have carried out 129 full and limited election observation missions in 40 countries.
-b66 | y=3783 | 16px main ->l34 | Explore where we work
-b67 | y=3793 | 16px main ->l34 | (opens in new window)
-b68 | y=4204 | 40px h2 main | Global Impact Starts with You
-b69 | y=4270 | 18px main | Your support sustains our mission of waging peace, fighting disease, and building hope around the world.
-b70 | y=4360 | 16px main ->l35 | Donate Now
-b71 | y=4370 | 16px main ->l35 | (opens in new window)
-b72 | y=4601 | 40px h2 footer | Stay Informed and Spread the Word
-b73 | y=4600 | 13px footer | First Name
-b74 | y=4600 | 13px footer | Last Name
-b75 | y=4600 | 13px footer | Email Address *
-b76 | y=4851 | 16px footer | Update Your Profile
-b77 | y=4860 | 16px footer | Opens in a new window
-b78 | y=4931 | 16px footer | Health
-b79 | y=4966 | 16px footer | Peace
-b80 | y=5002 | 16px footer | Where We Work
-b81 | y=5038 | 16px footer | Stories
-b82 | y=5074 | 16px footer | About
-b83 | y=4931 | 16px footer | Events
-b84 | y=4966 | 16px footer | News
-b85 | y=5002 | 16px footer | Publications
-b86 | y=4931 | 16px footer | Get Involved
-b87 | y=4967 | 15px footer | Careers
-b88 | y=5003 | 15px footer | Internships and Graduate Assistantships
-b89 | y=5059 | 15px footer | Ways to Give
-b90 | y=4932 | 15px footer | Event Rentals
-b91 | y=4967 | 15px footer | Carter Center Store
-b92 | y=4966 | 15px footer | Opens in a new window
-b93 | y=5003 | 15px footer | Privacy Policy
-b94 | y=5039 | 15px footer | Terms and Conditions
-b95 | y=5075 | 15px footer | Contact Us
-b96 | y=5361 | 18px footer | Link to Facebook
-b97 | y=5361 | 18px footer | Link to Bluesky
-b98 | y=5361 | 18px footer | Link to Instagram
-b99 | y=5361 | 18px footer | Link to LinkedIn
-b100 | y=5361 | 18px footer | Link to Threads
-b101 | y=5361 | 18px footer | Link to YouTube
-b102 | y=5350 | 15px footer | © 2025–2026 The Carter Center
+b19 | y=1301 | 18px header ->l18 | Play/Pause Video
+b20 | y=1300 | 12px header | This video has no sound.
+b21 | y=1030 | 80px h1 header | Waging Peace.Fighting Disease.Building Hope.
+b22 | y=1424 | 18px header | For over 40 years, The Carter Center has boldly tackled humanity’s toughest challenges. Our peace and health programs partner with communities worldwide to create lasting change and improve people’s lives.
+b23 | y=1568 | 16px header ->l19 | About Us
+b24 | y=1577 | 16px header ->l19 | (opens in new window)
+b25 | y=1343 | 18px header ->l20 | Read More Carter Center Opens Applications for the 2027-2028 Rosalynn Carter Fellows for Mental Health Journalism
+b26 | y=1366 | 18px h2 header | Carter Center Opens Applications for the 2027-2028 Rosalynn Carter Fellows for Mental Health Journalism
+b27 | y=1422 | 15px header | Press Release
+b28 | y=1422 | 15px header | Dec. 16, 2026
+b29 | y=1467 | 18px header ->l21 | Read More Carter Center Names C.D. Glin Executive Vice President and Chief Growth & Strategy Officer
+b30 | y=1490 | 18px h2 header | Carter Center Names C.D. Glin Executive Vice President and Chief Growth & Strategy Officer
+b31 | y=1547 | 15px header | Press Release
+b32 | y=1547 | 15px header | Dec. 15, 2026
+b33 | y=1592 | 18px header ->l22 | Read More Mohamed bin Zayed Foundation for Humanity Announces Support for Guinea Worm Eradication
+b34 | y=1615 | 18px h2 header | Mohamed bin Zayed Foundation for Humanity Announces Support for Guinea Worm Eradication
+b35 | y=1671 | 15px header | Media Coverage
+b36 | y=1671 | 15px header | Dec. 11, 2026
+b37 | y=1826 | 40px h2 main | Working for Good
+b38 | y=1889 | 16px main ->l23 | Discover Stories
+b39 | y=1880 | 16px main ->l23 | (opens in new window)
+b40 | y=1943 | 18px main ->l24 | Learn More
+b41 | y=2327 | 18px h3 header | Far Away, Up Close: Global Stories from The Carter Center
+b42 | y=2307 | 15px main | Podcast
+b43 | y=2307 | 15px main | Oct. 7, 2026
+b44 | y=1943 | 18px main ->l25 | Read More
+b45 | y=2327 | 18px h3 header | Fighting Disease at the Speed of Innovation
+b46 | y=2307 | 15px main | Written
+b47 | y=2307 | 15px main | Dec. 17, 2026
+b48 | y=2446 | 40px h2 main | Where Hope Meets Action
+b49 | y=2511 | 18px main | Since 1982, The Carter Center has helped people around the world live healthier and more peaceful lives. Our programs prevent and resolve conflicts, enhance freedom and democracy, and improve health. Together with our partners, we bring hope to places most have forgotten.
+b50 | y=2680 | 16px main ->l26 | About Us
+b51 | y=2667 | 16px main ->l26 | (opens in new window)
+b52 | y=2623 | 16px main ->l27 | Health Programs
+b53 | y=2622 | 16px main ->l27 | (opens in new window)
+b54 | y=2675 | 16px main ->l28 | Peace Programs
+b55 | y=2674 | 16px main ->l28 | (opens in new window)
+b56 | y=3349 | 40px h3 main | Countdown to Zero
+b57 | y=3311 | 18px main | Guinea Worm Disease Eradication Program
+b58 | y=2746 | 18px main ->l29 | Countdown to Zero
+b59 | y=3567 | 40px h2 main | Local Action, Global Impact
+b60 | y=3642 | 16px main ->l30 | Our Impact
+b61 | y=3629 | 16px main ->l30 | (opens in new window)
+b62 | y=3868 | 56px main | 129
+b63 | y=3877 | 18px main | We have carried out 129 full and limited election observation missions in 40 countries.
+b64 | y=3783 | 16px main ->l34 | Explore where we work
+b65 | y=3793 | 16px main ->l34 | (opens in new window)
+b66 | y=4204 | 40px h2 main | Global Impact Starts with You
+b67 | y=4270 | 18px main | Your support sustains our mission of waging peace, fighting disease, and building hope around the world.
+b68 | y=4360 | 16px main ->l35 | Donate Now
+b69 | y=4370 | 16px main ->l35 | (opens in new window)
+b70 | y=4601 | 40px h2 footer | Stay Informed and Spread the Word
+b71 | y=4600 | 13px footer | First Name
+b72 | y=4600 | 13px footer | Last Name
+b73 | y=4600 | 13px footer | Email Address *
+b74 | y=4851 | 16px footer ->l37 | Update Your Profile
+b75 | y=4860 | 16px footer ->l37 | Opens in a new window
+b76 | y=4931 | 16px footer ->l38 | Health
+b77 | y=4966 | 16px footer ->l39 | Peace
+b78 | y=5002 | 16px footer ->l40 | Where We Work
+b79 | y=5038 | 16px footer ->l41 | Stories
+b80 | y=5074 | 16px footer ->l42 | About
+b81 | y=4931 | 16px footer ->l43 | Events
+b82 | y=4966 | 16px footer ->l44 | News
+b83 | y=5002 | 16px footer ->l45 | Publications
+b84 | y=4931 | 16px footer ->l46 | Get Involved
+b85 | y=4967 | 15px footer ->l47 | Careers
+b86 | y=5003 | 15px footer ->l48 | Internships and Graduate Assistantships
+b87 | y=5059 | 15px footer ->l49 | Ways to Give
+b88 | y=4932 | 15px footer ->l50 | Event Rentals
+b89 | y=4967 | 15px footer ->l51 | Carter Center Store
+b90 | y=4966 | 15px footer ->l51 | Opens in a new window
+b91 | y=5003 | 15px footer ->l52 | Privacy Policy
+b92 | y=5039 | 15px footer ->l53 | Terms and Conditions
+b93 | y=5075 | 15px footer ->l54 | Contact Us
+b94 | y=5361 | 18px footer ->l55 | Link to Facebook
+b95 | y=5361 | 18px footer ->l56 | Link to Bluesky
+b96 | y=5361 | 18px footer ->l57 | Link to Instagram
+b97 | y=5361 | 18px footer ->l58 | Link to LinkedIn
+b98 | y=5361 | 18px footer ->l59 | Link to Threads
+b99 | y=5361 | 18px footer ->l60 | Link to YouTube
+b100 | y=5350 | 15px footer | © 2025–2026 The Carter Center
 
 ## Links and buttons
 
@@ -177,6 +176,30 @@ l35 | y=4348 | link | Donate Now (opens in new window) -> secure.cartercenter.or
 ### footer
 
 l36 | y=4663 | button | Sign Up
+l37 | y=4839 | link | Update Your Profile Opens in a new window -> secure.cartercenter.org/site/UserLogin
+l38 | y=4931 | link | Health -> /programs/health/
+l39 | y=4966 | link | Peace -> /programs/peace/
+l40 | y=5002 | link | Where We Work -> /where-we-work/
+l41 | y=5038 | link | Stories -> /stories/
+l42 | y=5074 | link | About -> /about/
+l43 | y=4931 | link | Events -> /events-calendar/
+l44 | y=4966 | link | News -> /news/
+l45 | y=5002 | link | Publications -> /publications/
+l46 | y=4931 | link | Get Involved -> /about/get-involved/
+l47 | y=4967 | link | Careers -> /about/career-opportunities-at-the-carter-center/
+l48 | y=5003 | link | Internships and Graduate Assistantships -> /educational-programs/
+l49 | y=5059 | link | Ways to Give -> /ways-to-give/
+l50 | y=4932 | link | Event Rentals -> /conference-and-event-rentals/
+l51 | y=4967 | link | Carter Center Store Opens in a new window -> stores.kotisdesign.com/tccpublicstore/products
+l52 | y=5003 | link | Privacy Policy -> /about/website-privacy-policy/
+l53 | y=5039 | link | Terms and Conditions -> /about/terms-of-use/
+l54 | y=5075 | link | Contact Us -> /about/contact-us/
+l55 | y=5337 | link | Link to Facebook -> facebook.com/cartercenter/
+l56 | y=5337 | link | Link to Bluesky -> bsky.app/profile/cartercenter.bsky.social
+l57 | y=5337 | link | Link to Instagram -> instagram.com/thecartercenter/
+l58 | y=5337 | link | Link to LinkedIn -> linkedin.com/company/the-carter-center
+l59 | y=5337 | link | Link to Threads -> threads.com/@thecartercenter
+l60 | y=5337 | link | Link to YouTube -> youtube.com/user/CarterCenter/
 
 ## Images
 

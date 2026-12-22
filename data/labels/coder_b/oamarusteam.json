@@ -1,0 +1,71 @@
+{
+  "site_id": "oamarusteam",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Volunteer-run heritage railway society, a heritage charity: b2 'We are a volunteer group that runs vintage trains around Oamaru's famous Victorian Precinct'."},
+  "codes": {
+    "headline": {"value": "Oamaru, New Zealand", "evidence": [{"ref": "b1", "quote": "Oamaru, New Zealand"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b2", "quote": "We are a volunteer group that runs vintage trains around Oamaru's famous Victorian Precinct and Harbour."},
+      {"ref": "b4", "quote": "an enthusiastic group who maintain the line and the rolling stock"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b1", "quote": "Oamaru, New Zealand"},
+      {"ref": "b2", "quote": "runs vintage trains around Oamaru's famous Victorian Precinct and Harbour"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b1", "quote": "Oamaru, New Zealand"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b4", "quote": "Stop on by if you would like to look around the workshop or join in the fun."}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [
+      {"ref": "s0", "note": "no buttons on the page; the only links are the script menu drawn in the banner image and a web-designer credit"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b3", "quote": "The train operates every Sunday and during special events"},
+      {"ref": "b3", "quote": "Our train is also available for hire for film-making or for your next event!"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [
+      {"ref": "s0", "note": "white text panel on a green field; the only photo (i1, 400x249) fills well under a third of the screen"}
+    ]},
+    "hero_subject": {"value": "objects", "evidence": [
+      {"ref": "i1", "note": "photo of a green steam locomotive pulling red carriages along a cliffside line, centre of the panel"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "small figures of passengers visible in the open front carriage of the steam train"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The whole site is one screen: a single photo and three short paragraphs, with the site name and the menu (Home, News, About, Running, Gallery, Stock, Links, Contact, Newsletters) drawn in script inside the banner image, so none of the menu appears in the Links list.",
+    "I treated the script title 'Oamaru Steam and Rail' as the wordmark and took the h1 'Oamaru, New Zealand' as the headline; a coder who reads the title as text would code the organisation's name instead.",
+    "The copy is practical visitor information (running days, workshop hours, train hire for film-making and events) rather than a cause or an appeal; there is no donate link anywhere.",
+    "The volunteer invitation is informal ('join in the fun' at the workshop) with no form or link; I counted it for ask_volunteer.",
+    "Scope is borderline: a heritage railway society run by enthusiasts could read as a club, but it runs a public heritage attraction, so I coded it as a heritage charity."
+  ]
+}

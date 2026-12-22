@@ -1,0 +1,77 @@
+{
+ "site_id": "darca",
+ "disputes": {
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Darca’s methods have led to unprecedented results.",
+      "valid": true,
+      "y": 810,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_story": {
+   "question": "Does the homepage tell or link to an individual's story?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "highlighting the stories of our students and teachers",
+      "valid": true,
+      "y": 2805,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "What happens when you disrupt Israel’s education system by applying the private equity model to it?",
+      "valid": true,
+      "y": 400,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s3",
+      "note": "funder logo row and a Hebrew contact form; no giving, enrolment or action asks beyond a tiny footer 'Donations' link",
+      "valid": true,
+      "y": 4500,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Darca Schools is committed to providing equal educational opportunities",
+      "valid": true,
+      "y": 810,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

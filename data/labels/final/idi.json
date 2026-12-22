@@ -1,18 +1,13 @@
 {
  "site_id": "idi",
  "scope": {
+  "in_scope": false,
+  "status": "agreed",
   "reasons": {
-   "coder_a": "Multilateral-body arm: b44 says it is part of INTOSAI (the international organisation of national audit institutions) and its clients are government audit offices; borderline, since b35 calls it a not-for-profit implementing body.",
-   "coder_b": "Not-for-profit capacity-development implementer: b35 calls it 'a not-for profit, autonomous implementing body' that supports audit institutions in developing countries. It is affiliated with INTOSAI (b44) but is not itself a government or multilateral body."
+   "coder_a": "Body attached to an intergovernmental organisation: b44 'We are part of the International Organisation of Supreme Audit Institutions (INTOSAI)', serving government audit offices.",
+   "coder_b": "Body attached to INTOSAI, the intergovernmental organisation of supreme audit institutions: b44 'We are part of the International Organisation of Supreme Audit Institutions (INTOSAI)'."
   },
-  "referees": {
-   "referee": "B",
-   "check": "B"
-  },
-  "in_scope": true,
-  "status": "refereed",
-  "winner": "coder_b",
-  "reason": "b35 calls IDI 'a not-for profit, autonomous implementing body' that supports audit institutions in developing countries, a programme-delivery organisation; being part of INTOSAI (b44) does not make it a government or multilateral body."
+  "excluded_as": "government"
  },
  "codes": {
   "headline": {
@@ -48,31 +43,31 @@
   "says_who": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b35",
-     "quote": "Supreme Audit Institutions (SAIs) in developing countries",
+     "ref": "b10",
+     "quote": "Supreme Audit Institutions",
      "kind": "text",
      "box": {
-      "x": 740,
-      "y": 2305,
-      "w": 614,
-      "h": 109
+      "x": 80,
+      "y": 581,
+      "w": 624,
+      "h": 70
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b13",
-     "quote": "strengthening Supreme Audit Institutions (SAIs) worldwide",
+     "ref": "b10",
+     "quote": "Independent, credible, and sustainable Supreme Audit Institutions",
      "kind": "text",
      "box": {
-      "x": 740,
-      "y": 984,
-      "w": 614,
-      "h": 99
+      "x": 80,
+      "y": 581,
+      "w": 624,
+      "h": 70
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b35",
@@ -94,14 +89,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b35",
-     "quote": "support Supreme Audit Institutions (SAIs) in developing countries to sustainably enhance their performance and capacity",
+     "ref": "b97",
+     "quote": "A Professional Qualification for SAI Auditors",
      "kind": "text",
      "box": {
       "x": 740,
-      "y": 2305,
-      "w": 614,
-      "h": 109
+      "y": 4417,
+      "w": 246,
+      "h": 48
      },
      "position": "lower"
     },
@@ -118,26 +113,14 @@
      "position": "lower"
     },
     {
-     "ref": "b35",
-     "quote": "IDI is mandated to support Supreme Audit Institutions (SAIs) in developing countries to sustainably enhance their performance and capacity.",
+     "ref": "b65",
+     "quote": "Audit Quality Management Certification",
      "kind": "text",
      "box": {
-      "x": 740,
-      "y": 2305,
-      "w": 614,
-      "h": 109
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b97",
-     "quote": "A Professional Qualification for SAI Auditors",
-     "kind": "text",
-     "box": {
-      "x": 740,
+      "x": 80,
       "y": 4417,
-      "w": 246,
-      "h": 48
+      "w": 283,
+      "h": 23
      },
      "position": "lower"
     }
@@ -157,6 +140,18 @@
       "y": 1797,
       "w": 259,
       "h": 99
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b67",
+     "quote": "African Regional Initiative for Strengthening SAI Effectiveness",
+     "kind": "text",
+     "box": {
+      "x": 80,
+      "y": 4491,
+      "w": 226,
+      "h": 48
      },
      "position": "lower"
     },
@@ -243,18 +238,6 @@
       "h": 428
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b10",
-     "quote": "Independent, credible, and sustainable Supreme Audit Institutions for better societies and improved lives.",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 581,
-      "w": 624,
-      "h": 70
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -266,17 +249,11 @@
    "evidence": []
   },
   "claim_places": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
    "value": null,
-   "split": true
+   "evidence": []
   },
   "claim_age": {
    "status": "agreed",
@@ -292,6 +269,18 @@
       "y": 984,
       "w": 614,
       "h": 99
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b14",
+     "quote": "40 years of strengthening SAIs worldwide",
+     "kind": "text",
+     "box": {
+      "x": 740,
+      "y": 1101,
+      "w": 291,
+      "h": 73
      },
      "position": "lower"
     },
@@ -328,10 +317,29 @@
    "evidence": []
   },
   "claim_org_people": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "refereed",
+   "reason": "b31 'four Arab region Supreme Audit Institutions' counts organisations it supports.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "four Arab region Supreme Audit Institutions",
+     "kind": "text",
+     "box": {
+      "x": 1070,
+      "y": 1797,
+      "w": 259,
+      "h": 99
+     },
+     "position": "lower"
+    }
+   ]
   },
   "outcome_claim": {
    "status": "agreed",
@@ -418,7 +426,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "hero has only the name and a tagline; no button on the first screen",
+     "note": "no hero button; only menu links on the first screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -430,7 +438,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero has only the name, tagline and a globe photo; no button apart from the menu",
+     "note": "hero shows only the name and tagline over a photo; no button above the fold apart from the menu",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -447,8 +455,32 @@
    "value": "institutions",
    "evidence": [
     {
+     "ref": "b10",
+     "quote": "Supreme Audit Institutions",
+     "kind": "text",
+     "box": {
+      "x": 80,
+      "y": 581,
+      "w": 624,
+      "h": 70
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l7",
+     "quote": "IDI LMS",
+     "kind": "link",
+     "box": {
+      "x": 1298,
+      "y": 0,
+      "w": 47,
+      "h": 94
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b35",
-     "quote": "IDI is mandated to support Supreme Audit Institutions (SAIs)",
+     "quote": "IDI is mandated to support Supreme Audit Institutions (SAIs) in developing countries",
      "kind": "text",
      "box": {
       "x": 740,
@@ -459,16 +491,16 @@
      "position": "lower"
     },
     {
-     "ref": "b44",
-     "quote": "work together with INTOSAI Goal Committees, Regional Organisations, SAIs and other partners and stakeholders",
-     "kind": "text",
+     "ref": "l7",
+     "quote": "IDI LMS",
+     "kind": "link",
      "box": {
-      "x": 80,
-      "y": 3215,
-      "w": 619,
-      "h": 149
+      "x": 1298,
+      "y": 0,
+      "w": 47,
+      "h": 94
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -496,7 +528,7 @@
    "evidence": [
     {
      "ref": "i17",
-     "note": "full-bleed blurred blue photo of a glass globe on a desk behind the headline",
+     "note": "blue-tinted full-width photo of a glass globe on a desk",
      "kind": "image",
      "box": {
       "x": 0,
@@ -508,7 +540,7 @@
     },
     {
      "ref": "i17",
-     "note": "full-bleed blue-toned photo of a crystal globe on a desk behind the hero text",
+     "note": "full-width blue-toned background photo of a glass globe on a desk",
      "kind": "image",
      "box": {
       "x": 0,
@@ -526,7 +558,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "glass globe showing Africa and Europe, no people",
+     "note": "glass globe showing continents, right half",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -537,14 +569,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "glass globe showing Africa and Europe on a blurred office background, right half of the hero",
-     "kind": "segment",
+     "ref": "i17",
+     "note": "a crystal globe on a reflective surface with blurred background",
+     "kind": "image",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 900
+      "h": 750
      },
      "position": "first_screen"
     }
@@ -557,7 +589,7 @@
    "evidence": [
     {
      "ref": "i5",
-     "note": "photo of a crowd of delegates at an Oslo anniversary event",
+     "note": "crowd of delegates at an Oslo event",
      "kind": "image",
      "box": {
       "x": 80,
@@ -569,7 +601,7 @@
     },
     {
      "ref": "i9",
-     "note": "staff group photo on steps",
+     "note": "group photo of IDI staff on steps",
      "kind": "image",
      "box": {
       "x": 80,
@@ -581,7 +613,7 @@
     },
     {
      "ref": "i5",
-     "note": "news photo of a crowd of people standing at a formal event",
+     "note": "people gathered in a hall at the IDI 40th anniversary event",
      "kind": "image",
      "box": {
       "x": 80,
@@ -593,7 +625,7 @@
     },
     {
      "ref": "i7",
-     "note": "group of people in a row on a stage, PESA news item",
+     "note": "group of people on a stage with a 'Tribunal' banner",
      "kind": "image",
      "box": {
       "x": 740,
@@ -605,7 +637,7 @@
     },
     {
      "ref": "i9",
-     "note": "large staff group photo outside a building, About Us section",
+     "note": "large group photo of IDI staff outside a building",
      "kind": "image",
      "box": {
       "x": 80,
@@ -632,25 +664,24 @@
  },
  "observations": {
   "coder_a": [
-   "The beneficiaries are government audit offices, so the 'people served' framing used by the codebook does not fit; the page speaks only to institutions.",
-   "The hero is the organisation's own name at 115px, with an abstract tagline about 'better societies and improved lives' and no button.",
-   "Large share of the page is a catalogue of about 25 named initiatives (acronyms) and downloadable handbooks, a programme-portfolio style.",
-   "A 40th-anniversary block takes the prime spot below the hero; anniversary framing is a recurring homepage device.",
-   "Footer carries 'Report a Threat' and 'Voice a Concern' whistleblowing links, a safeguarding/accountability signal not in the codebook."
+   "The first screen is a name plus tagline over a stock globe photo with no button; the 40th anniversary is the first content block.",
+   "Audience is government audit institutions; the page lists about thirty acronymed initiatives (AQMS, ARISE, PESA) as the programme catalogue.",
+   "Publications are shown as covers with download links, with partners (Transparency International, OECD) visible on the covers.",
+   "No donation, newsletter or volunteer ask; 'Get involved' leads to careers and tenders."
   ],
   "coder_b": [
-   "The people served are institutions (national supreme audit offices), not people. Codes built around people served, such as says_who, claim_reach and beneficiary_voice, fit awkwardly. The only link to people is 'better societies and improved lives'.",
-   "A full anniversary section ('40 years of strengthening SAIs worldwide. 25 years rooted in Norway', a big '40' logo) sits directly under the hero. Milestone celebrations may be a recurring homepage element.",
-   "About 30 acronym-named initiatives (AQMS, ARISE, CRISP, PESA, SIRAM, ...) are listed as a programme directory. A portfolio list like this has no code.",
-   "Knowledge products dominate the lower page: downloadable handbooks and co-branded reports with OECD and Transparency International. Technical guidance as an output is not captured, and co-publisher logos on report covers are not a partner logo wall.",
-   "The page says 'The IDI Strategic Plan 2024-2029 defines our vision, mission, values' and 'IDI is mandated to...' but never states a mission with a framing word. The hero tagline reads like a vision with no framing word, so mission_statement is false. claim_places rests only on a news teaser ('four Arab region Supreme Audit Institutions').",
-   "The footer has integrity and complaints channels ('Report a Threat', 'Voice a Concern') and 'Tenders and Calls For Proposals'. No code covers safeguarding or whistleblowing mechanisms."
+   "The organisation's full name in 115px type is the headline; the hero uses an abstract stock image (glass globe) rather than any picture of the work.",
+   "A 40th-anniversary campaign with its own logo ('Celebrating impact. Shaping futures.') fills the first section below the hero.",
+   "Some 32 initiative acronyms (AQMS, ARISE, PESA, SIRAM) are listed in a dense grid, presenting the work as a portfolio of named programmes.",
+   "Technical handbooks and co-branded reports (with Transparency International and OECD) are offered as direct PDF downloads, signalling a professional audience.",
+   "The footer carries 'Report a Threat' (a rapid advocacy mechanism for threatened audit institutions), 'Voice a Concern' and 'Tenders and Calls For Proposals', integrity and procurement channels the codebook does not capture.",
+   "The 'four Arab region' count comes from a news headline about one project; it is coded as a count of organisations served, though it says little about overall scale."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,0 +1,75 @@
+{
+  "site_id": "actionaid2",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery and rights NGO (ActionAid country office): b16 says it works with the poorest and most excluded people in Cambodia."},
+  "codes": {
+    "headline": {"value": "Power in people", "evidence": [{"ref": "b14", "quote": "Power in people"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "the poorest and most excluded men, women and children in Cambodia"},
+      {"ref": "b24", "quote": "smallholder farmers, community fisheries"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "advocate for state accountability in the fair redistribution of resources"},
+      {"ref": "b38", "quote": "Strengthening Early Grade Reading Through Teacher Capacity Building"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b2", "quote": "ActionAid Cambodia"},
+      {"ref": "b16", "quote": "children in Cambodia"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "Our mission is to engage closely with people living in poverty"}
+    ]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b14", "quote": "Power in people"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "s0", "note": "'22 Anniversary 2004-2026' badge drawn in the hero photo, right side next to the actionaid logo"},
+      {"ref": "b17", "quote": "This year is the 22nd year that ActionAid Cambodia has been working in Cambodia"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Reaksmey’s Journey Back to School Through Follow-up and In-Kind Support"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Reaksmey’s Journey Back to School Through Follow-up and In-Kind Support"},
+      {"ref": "b34", "quote": "Case Study: A Woman’s Journey from Farmer to Community Resource Person"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "Donate now"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "Donate now", "evidence": [{"ref": "l3", "quote": "Donate now"}]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "hero photo with slogan; menu is About, Programme, Projects, Team, Stories, Publications, Annual Report"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "l11", "quote": "Annual Report"},
+      {"ref": "b27", "quote": "Annual Report"}
+    ]},
+    "leadership": {"present": true, "evidence": [{"ref": "l24", "quote": "Our Team"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of three women and girls outside a stilt house fills most of the first screen"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "a woman, a young woman and a girl standing in a rural yard, overlaid with 'Promoting the leadership of women and young people'"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "hero photo of a woman, a young woman and a girl"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "girl of about 8 to 10 in a red top in the centre of the hero photo"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The 22nd anniversary is a central theme: a '22 Anniversary 2004-2026' badge is burned into the hero photo and a large-type paragraph (b17) restates it.",
+    "The hero photo carries two burned-in taglines ('In the relentless pursuit of a better future for all', 'Promoting the leadership of women and young people is at the center of our work') that are not in Blocks.",
+    "The nav link 'Our Team' points to /emergencies; only the footer 'Our Team' goes to the team page, so leadership was coded from the footer link.",
+    "s1 shows a large blank grey band (about y 1350 to 1800) where a background SVG sits, and 12 off-screen carousel blocks were omitted; some content likely did not render.",
+    "The lower page is a documentation feed (publications, case studies) aimed at partners rather than donors; the only ask is the header Donate button.",
+    "Borderline calls: says_what rests on 'advocate for state accountability' and a teacher-capacity case-study title; outcome_claim rests on the story title of a girl returning to school through in-kind support."
+  ]
+}

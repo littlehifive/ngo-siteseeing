@@ -6,7 +6,7 @@
 - meta description: Your Voice For A Cycling City - we campaign so that everyone can enjoy cycling safely in London.
 - html lang: en
 - page height: 9129 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:49+00:00
+- captured: 2026-12-22T04:02:13+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 2 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

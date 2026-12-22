@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b8 and l17 show it delivers nutrition, vitamin A and eye-health programmes to families.",
-   "coder_b": "Programme-delivery health NGO: b20 says 84 million people received nutrition and healthcare from its work in 20 countries."
+   "coder_a": "Programme-delivery NGO: b20 and the priorities (Saving Sight, Distributing Vitamin A) show it delivers nutrition and health programmes in 20 countries.",
+   "coder_b": "Programme-delivery health NGO: b20 says 84,000,000 people received essential nutrition and healthcare, and its priorities include distributing vitamin A (b29)."
   }
  },
  "codes": {
@@ -40,16 +40,22 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b8 qualifies 'children and families' by their situation, threatened by hunger, disease and vision loss, which is comparable to the included 'families living in extreme poverty'.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
+    {
+     "ref": "b8",
+     "quote": "Hunger, disease, and vision loss still threaten too many children and families",
+     "kind": "text",
+     "box": {
+      "x": 118,
+      "y": 349,
+      "w": 459,
+      "h": 119
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "b8",
      "quote": "Hunger, disease, and vision loss still threaten too many children and families",
@@ -70,13 +76,25 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l17",
+     "ref": "b29",
      "quote": "DISTRIBUTING VITAMIN A",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 835,
       "y": 2596,
       "w": 249,
+      "h": 16
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b26",
+     "quote": "SAVING SIGHT",
+     "kind": "text",
+     "box": {
+      "x": 367,
+      "y": 2235,
+      "w": 141,
       "h": 16
      },
      "position": "lower"
@@ -94,9 +112,9 @@
      "position": "lower"
     },
     {
-     "ref": "l17",
+     "ref": "b29",
      "quote": "DISTRIBUTING VITAMIN A",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 835,
       "y": 2596,
@@ -125,8 +143,20 @@
      "position": "lower"
     },
     {
+     "ref": "b35",
+     "quote": "Pregnancy Outcomes in Nigeria",
+     "kind": "text",
+     "box": {
+      "x": 236,
+      "y": 3780,
+      "w": 393,
+      "h": 35
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b33",
-     "quote": "Nepal’s Community Health Heroes",
+     "quote": "Nepal’s Community Health Heroes ‘Won’t Quit’ Helping Flood-impacted Communities Recover",
      "kind": "text",
      "box": {
       "x": 236,
@@ -138,7 +168,7 @@
     },
     {
      "ref": "b35",
-     "quote": "Improving Pregnancy Outcomes in Nigeria",
+     "quote": "How Comprehensive Prenatal Vitamins Are Improving Pregnancy Outcomes in Nigeria",
      "kind": "text",
      "box": {
       "x": 236,
@@ -151,16 +181,22 @@
    ]
   },
   "mission_statement": {
-   "status": "refereed",
-   "reason": "b13 'we envision a world where...' uses the framing word vision in its verb form, the same as the included 'Our vision is a world where...'.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
+    {
+     "ref": "b13",
+     "quote": "we envision a world where every person can live a healthy life filled with potential",
+     "kind": "text",
+     "box": {
+      "x": 186,
+      "y": 1195,
+      "w": 975,
+      "h": 79
+     },
+     "position": "lower"
+    },
     {
      "ref": "b13",
      "quote": "we envision a world where every person can live a healthy life filled with potential",
@@ -216,14 +252,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "l9",
-     "quote": "Rush Your Gift",
-     "kind": "link",
+     "ref": "b8",
+     "quote": "With your support, simple solutions can put healthier futures within reach.",
+     "kind": "text",
      "box": {
       "x": 118,
-      "y": 518,
-      "w": 189,
-      "h": 54
+      "y": 349,
+      "w": 459,
+      "h": 119
      },
      "position": "first_screen"
     }
@@ -341,55 +377,24 @@
      "position": "lower"
     },
     {
-     "ref": "l12",
-     "quote": "EXPLORE OUR IMPACT",
-     "kind": "link",
+     "ref": "b35",
+     "quote": "Prenatal Vitamins Are Improving Pregnancy Outcomes in Nigeria",
+     "kind": "text",
      "box": {
-      "x": 541,
-      "y": 1752,
-      "w": 221,
-      "h": 16
+      "x": 236,
+      "y": 3780,
+      "w": 393,
+      "h": 35
      },
-     "position": "one_click"
+     "position": "lower"
     }
    ]
   },
   "ev_story": {
-   "status": "refereed",
-   "reason": "b39/b40 with photo i17 and link l23 tell a named person's (Helen Keller's) life story in text with a photo, which meets the literal definition; the definition does not limit stories to people served.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b39",
-     "quote": "Helen Keller’s Life and Legacy",
-     "kind": "text",
-     "box": {
-      "x": 718,
-      "y": 4041,
-      "w": 360,
-      "h": 79
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i17",
-     "note": "black and white photo of Helen Keller holding a book, beside the life-and-legacy text",
-     "kind": "image",
-     "box": {
-      "x": 186,
-      "y": 4023,
-      "w": 502,
-      "h": 392
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_activity_numbers": {
    "status": "agreed",
@@ -421,9 +426,9 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l30",
-     "quote": "Platinum Transparency 2026",
-     "kind": "link",
+     "ref": "i19",
+     "note": "footer seals: Candid Platinum Transparency 2026, Charity Navigator four-star, CharityWatch Top-Rated",
+     "kind": "image",
      "box": {
       "x": 570,
       "y": 4800,
@@ -433,20 +438,8 @@
      "position": "lower"
     },
     {
-     "ref": "l31",
-     "quote": "Charity Navigator Four-Star Rating Badge",
-     "kind": "link",
-     "box": {
-      "x": 670,
-      "y": 4800,
-      "w": 80,
-      "h": 80
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b65",
-     "quote": "A Givewell Top Charity.",
+     "quote": "A Givewell Top Charity",
      "kind": "text",
      "box": {
       "x": 511,
@@ -457,11 +450,11 @@
      "position": "lower"
     },
     {
-     "ref": "i20",
-     "note": "Charity Navigator four-star rating badge in the footer",
+     "ref": "i19",
+     "note": "Candid Platinum Transparency 2026 seal in the footer",
      "kind": "image",
      "box": {
-      "x": 670,
+      "x": 570,
       "y": 4800,
       "w": 80,
       "h": 80
@@ -469,14 +462,14 @@
      "position": "lower"
     },
     {
-     "ref": "i21",
-     "note": "CharityWatch Top-Rated seal in the footer",
+     "ref": "i20",
+     "note": "Charity Navigator four-star badge in the footer",
      "kind": "image",
      "box": {
-      "x": 770,
+      "x": 670,
       "y": 4800,
-      "w": 100,
-      "h": 77
+      "w": 80,
+      "h": 80
      },
      "position": "lower"
     },
@@ -495,13 +488,7 @@
    ]
   },
   "press": {
-   "status": "refereed",
-   "reason": "The story cards b33 'Devex: ...' and b36 'The New York Times Shines a Light on...' name media outlets and present their coverage of the work, rather than being HKI's own releases.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
@@ -519,7 +506,31 @@
     },
     {
      "ref": "b36",
-     "quote": "The New York Times Shines a Light on an ‘8-Cent Solution’",
+     "quote": "The New York Times Shines a Light on an ‘8-Cent Solution’ to Childhood Malnutrition",
+     "kind": "text",
+     "box": {
+      "x": 758,
+      "y": 3780,
+      "w": 358,
+      "h": 35
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b33",
+     "quote": "Devex: Nepal’s Community Health Heroes",
+     "kind": "text",
+     "box": {
+      "x": 236,
+      "y": 3435,
+      "w": 394,
+      "h": 35
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b36",
+     "quote": "The New York Times Shines a Light on an ‘8-Cent Solution’ to Childhood Malnutrition",
      "kind": "text",
      "box": {
       "x": 758,
@@ -542,6 +553,18 @@
    "present": true,
    "position": "first_screen",
    "evidence": [
+    {
+     "ref": "l5",
+     "quote": "Donate Now",
+     "kind": "link",
+     "box": {
+      "x": 710,
+      "y": 43,
+      "w": 123,
+      "h": 20
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "b9",
      "quote": "Rush Your Gift",
@@ -567,20 +590,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "l5",
-     "quote": "Donate Now",
-     "kind": "link",
-     "box": {
-      "x": 710,
-      "y": 43,
-      "w": 123,
-      "h": 20
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "s0",
-     "note": "centre pop-up '2X Match: Act now' with an orange 'Match My Gift' button, plus a bottom banner 'Your gift = 2x the impact' with 'Your Gift Matched!' button",
+     "note": "centre pop-up '2X Match: Act now' with a 'Match My Gift' button, plus a bottom banner 'Your gift = 2x the impact'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -622,18 +633,6 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b53",
-     "quote": "Subscribe",
-     "kind": "text",
-     "box": {
-      "x": 1049,
-      "y": 4844,
-      "w": 77,
-      "h": 18
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b48",
      "quote": "Connect With Us",
      "kind": "text",
@@ -646,14 +645,26 @@
      "position": "lower"
     },
     {
-     "ref": "l33",
+     "ref": "b53",
      "quote": "Subscribe",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 1012,
-      "y": 4833,
-      "w": 151,
-      "h": 40
+      "x": 1049,
+      "y": 4844,
+      "w": 77,
+      "h": 18
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b53",
+     "quote": "Subscribe",
+     "kind": "text",
+     "box": {
+      "x": 1049,
+      "y": 4844,
+      "w": 77,
+      "h": 18
      },
      "position": "lower"
     }
@@ -696,13 +707,37 @@
    "evidence": [
     {
      "ref": "b8",
-     "quote": "With your support, simple solutions can put healthier futures within reach.",
+     "quote": "With your support",
      "kind": "text",
      "box": {
       "x": 118,
       "y": 349,
       "w": 459,
       "h": 119
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b9",
+     "quote": "Rush Your Gift",
+     "kind": "text",
+     "box": {
+      "x": 143,
+      "y": 534,
+      "w": 139,
+      "h": 23
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b7",
+     "quote": "Give Families a Fighting Chance",
+     "kind": "text",
+     "box": {
+      "x": 118,
+      "y": 200,
+      "w": 384,
+      "h": 101
      },
      "position": "first_screen"
     },
@@ -715,18 +750,6 @@
       "y": 518,
       "w": 189,
       "h": 54
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "match-gift pop-up and bottom 'Your gift = 2x the impact' banner aimed at donors",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
      },
      "position": "first_screen"
     }
@@ -784,6 +807,18 @@
       "h": 16
      },
      "position": "one_click"
+    },
+    {
+     "ref": "l42",
+     "quote": "Financial Accountability",
+     "kind": "link",
+     "box": {
+      "x": 664,
+      "y": 5055,
+      "w": 216,
+      "h": 32
+     },
+     "position": "one_click"
     }
    ]
   },
@@ -837,7 +872,7 @@
     },
     {
      "ref": "b11",
-     "quote": "President and CEO Sarah Bouchie",
+     "quote": "President and CEO Sarah Bouchie introduces Helen Keller’s immediate priorities",
      "kind": "text",
      "box": {
       "x": 718,
@@ -855,19 +890,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "photo of a woman in a yellow headscarf and a girl fills the right half, behind the headline; a small donation pop-up covers under half of the screen",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "behind the pop-up, a photo of a girl and a woman in a yellow headscarf fills the right half of the hero; text panel on the left",
+     "note": "photo of a girl in a blue hoodie and a woman in a yellow headscarf fills the right half behind the pop-up; pop-up covers under a fifth of the screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -879,7 +902,7 @@
     },
     {
      "ref": "i24",
-     "note": "hero background photo of a girl and a woman",
+     "note": "photo of a woman in a yellow headscarf and a young girl fills the right half of the hero, behind a small centred pop-up",
      "kind": "image",
      "box": {
       "x": 720,
@@ -897,7 +920,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "woman and child, presented as recipients of the programme",
+     "note": "woman in yellow headscarf with a girl, right half behind pop-up",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -908,14 +931,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "girl in a blue hoodie and a woman in a yellow headscarf, presented as the families served",
-     "kind": "segment",
+     "ref": "i24",
+     "note": "mother and young daughter, presented as the families served",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 720,
+      "y": 105,
+      "w": 720,
+      "h": 557
      },
      "position": "first_screen"
     }
@@ -928,7 +951,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "woman and girl in hero photo",
+     "note": "woman and girl in hero photo, and in the pop-up photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -939,20 +962,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "mother holding smiling boy",
-     "kind": "image",
-     "box": {
-      "x": 187,
-      "y": 742,
-      "w": 500,
-      "h": 375
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i24",
-     "note": "hero photo of a girl and a woman in a yellow headscarf",
+     "note": "hero photo of a woman and a young girl",
      "kind": "image",
      "box": {
       "x": 720,
@@ -983,7 +994,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "young girl in blue hoodie in hero photo",
+     "note": "young girl in a blue hoodie in hero photo and pop-up photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -994,20 +1005,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "smiling boy in striped shirt",
-     "kind": "image",
-     "box": {
-      "x": 187,
-      "y": 742,
-      "w": 500,
-      "h": 375
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i24",
-     "note": "hero photo includes a girl of about six",
+     "note": "girl of about 6 in a blue hoodie beside her mother in the hero",
      "kind": "image",
      "box": {
       "x": 720,
@@ -1019,7 +1018,7 @@
     },
     {
      "ref": "i3",
-     "note": "young boy held by his mother",
+     "note": "small boy in a striped shirt held by his mother",
      "kind": "image",
      "box": {
       "x": 187,
@@ -1040,25 +1039,25 @@
  },
  "observations": {
   "coder_a": [
-   "A '2X Match: Act now' pop-up and a bottom banner 'Your gift = 2x the impact' appear on the first screen; matching is the main ask frame.",
-   "The CEO statement block and the 'Helen Keller's Life and Legacy' section use the namesake's biography as brand credibility, not coded anywhere.",
-   "Footer pairs a donut chart of the 81.8% programme-spend split with three rating seals (Candid, Charity Navigator, CharityWatch) plus a GiveWell Top Charity line.",
-   "Story teasers cite outside outlets by name (Devex, The New York Times) in headlines only, with no logos; I coded press as false because they are the organisation's own posts.",
-   "'we envision a world where...' has no listed framing word, so mission_statement is false; borderline."
+   "A 2X match pop-up and a bottom bar ('Your gift = 2x the impact') push the ask; coded from the page behind the pop-up, which covers under a fifth of s0.",
+   "Page uses a three-stat strip (81% to programmes, 84M people, 20 countries) with a link under each to financials, impact and presence; stats act as navigation to transparency pages.",
+   "Heavy use of the namesake: a section on Helen Keller's life and legacy, and the meta line 'Continuing Her Work', so the founder's name serves as a credibility and values device.",
+   "Footer repeats a donut chart of the 81.8% programme share next to three rating seals.",
+   "Stories section mixes news coverage from Devex and the NYT with organisation posts; outlets are named in headlines rather than shown as logos."
   ],
   "coder_b": [
-   "A matching-gift campaign stacks three donation prompts on the first screen: a centre pop-up, a bottom sticky banner and the hero button, each restating '2x' urgency.",
-   "A trio of stat tiles pairs each number with a transparency link (81 cents to programs / Review our financials), turning the scale section into an accountability section.",
-   "The founder's biography (Helen Keller's life and legacy) gets its own section near the foot; I coded it as ev_story, but it is heritage branding, not a beneficiary story. The codebook could separate founder or heritage stories from stories of people served.",
-   "Press coverage appears only as story-card titles (Devex, The New York Times), with no mastheads or quotes; I coded press true on those titles.",
-   "Mission line uses 'we envision a world where', which I counted as a vision framing word.",
-   "A footer donut chart repeats the 81.8% programme-spend figure as a graphic next to three rating seals."
+   "Two donation overlays on arrival: a centred '2X Match: Act now' pop-up and a bottom bar 'Your gift = 2x the impact'. Neither's text is in Blocks, so I cited s0 and coded the categories from the page behind them.",
+   "The first screen gives a feature slot to the new CEO's statement ('Leading Locally, Fortifying Futures'), which puts leadership ahead of programmes.",
+   "A heritage section on co-founder Helen Keller's life and legacy is used as brand identity; the organisation trades on its founder's fame more than on a founding date.",
+   "The stats strip pairs each figure with a link (financials, impact, global presence), and the footer repeats the 81.8% programme share as a donut chart next to three rating seals.",
+   "Programme areas are presented as six image tiles under 'Our Priorities' rather than as described activities.",
+   "I counted the 'Our Stories' cards that headline Devex and New York Times coverage as press, though they appear as the organisation's own story cards."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

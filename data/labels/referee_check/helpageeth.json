@@ -1,22 +1,10 @@
 {
- "site_id": "helpageeth",
- "model": "Claude Sonnet",
- "decisions": {
-  "donate_ask": {
-   "choice": "B",
-   "reason": "b74 'Donate, volunteer, or advocate for our cause' is a banner inviting donations."
-  },
-  "ask_action": {
-   "choice": "B",
-   "reason": "b74 'advocate for our cause' and b78 'Share our message' ask visitors to act on the issue."
-  },
-  "ask_volunteer": {
-   "choice": "B",
-   "reason": "b74 'Donate, volunteer, or advocate' explicitly invites volunteering."
-  },
-  "primary_audience": {
-   "choice": "B",
-   "reason": "The page mixes about-us, where-we-work, partners, case stories and general calls to join, with no single target; b16 government rapport is one paragraph."
+  "site_id": "helpageeth",
+  "model": "Claude Haiku",
+  "decisions": {
+    "annual_report": {
+      "choice": "A",
+      "reason": "b91 'Annual Report' sits in the Resources section of the homepage near the footer (y=6964), a report link on the homepage."
+    }
   }
- }
 }

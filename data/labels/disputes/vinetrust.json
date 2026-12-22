@@ -1,0 +1,119 @@
+{
+ "site_id": "vinetrust",
+ "disputes": {
+  "endorsement": {
+   "question": "Does the homepage quote a notable person, partner or expert endorsing the organisation?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b55",
+      "quote": "an absolutely wonderful, unforgettable trip. The Tanzanian medical team and crew couldn’t have made us feel more welcome",
+      "valid": true,
+      "y": 2923,
+      "position": "lower"
+     },
+     {
+      "ref": "b53",
+      "quote": "The overall experience of supporting an initiative like this has been most rewarding and impactful.",
+      "valid": true,
+      "y": 2923,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Help Build Better Futures >",
+      "valid": true,
+      "y": 480,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "blue hero button under the slide text, label hidden by the slide transition; Blocks give its label and its target /volunteer/home-building-expeditions",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Discover More",
+      "valid": true,
+      "y": 766,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width hero photos: a man in blue at a riverbank on the left and women reading papers outdoors on the right; no slide arrows or dots visible",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rotating hero caught mid-slide, two photos side by side, text cut off at the join",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "local women and a young person reading handouts together outdoors, centre-right of the hero",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "adults and a person with Down syndrome-like features looking at papers outdoors; roles unclear",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

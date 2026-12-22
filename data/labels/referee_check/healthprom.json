@@ -1,14 +1,10 @@
 {
- "site_id": "healthprom",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "B",
-   "reason": "b11 'Our Mission' is the largest type (48px h1) in the hero; b12 is smaller subtext."
-  },
-  "lead_frame": {
-   "choice": "A",
-   "reason": "b11/b12 state a mission and population without a concrete activity, so the hero leads with identity."
+  "site_id": "healthprom",
+  "model": "Claude Haiku",
+  "decisions": {
+    "lead_frame": {
+      "choice": "A",
+      "reason": "b11 'Our Mission' and b12 'To support vulnerable children, women and families...' is a mission statement with an abstract aim, so identity."
+    }
   }
- }
 }

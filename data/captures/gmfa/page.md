@@ -6,7 +6,7 @@
 - meta description: GMFA - an archive celebrating over 30 years of Gay Men Fighting AIDS) | GMFA Legacy Archive
 - html lang: en
 - page height: 2183 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:48+00:00
+- captured: 2026-12-22T04:00:30+00:00
 
 ## Segments (screenshots in data/raw/gmfa/seg/)
 

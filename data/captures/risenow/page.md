@@ -6,7 +6,7 @@
 - meta description: We write laws. We penned the Sexual Assault Survivor Bill of Rights into law 32 times. We’ll help you write your own laws into existence too. We are Rise Now.
 - html lang: en-US
 - page height: 9107 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:19+00:00
+- captured: 2026-12-22T04:05:36+00:00
 - 10 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/risenow/seg/)

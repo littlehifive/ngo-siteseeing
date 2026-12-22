@@ -6,7 +6,7 @@
 - meta description: Welcome to AsIAm. We are Ireland's National Autism Charity. How can we help you? Lets get you to the right place
 - html lang: en
 - page height: 8871 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:41+00:00
+- captured: 2026-12-22T03:55:25+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -207,7 +207,7 @@ Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=78 | 160x73 | header img ->l3 | AsIAm Autism Ireland | 6542b820eadb10c6e965a5df_AsIAm-logo.svg
 i2 | y=252 | 183x194 | main img | (no alt) | 6542bf5db51c9c9828bf6fba_heart.svg
-i3 | y=864 | 37x20 | main img | (no alt) | 6542c044a7b5d22fc08c3b66_asiam-arrow.svg
+i3 | y=863 | 37x20 | main img | (no alt) | 6542c044a7b5d22fc08c3b66_asiam-arrow.svg
 i4 | y=1147 | 140x140 | main img ->l11 | (no alt) | 65db2e35ba5cb98057f34c37_blue.svg
 i5 | y=1147 | 140x141 | main img ->l12 | (no alt) | 66deca68780eedc20596da59_I%20am%20a%20Parent%20Family%20Memb
 i6 | y=1147 | 140x140 | main img ->l13 | (no alt) | 6542ca44ca643b4878f045c9_red.svg

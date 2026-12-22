@@ -5,7 +5,7 @@
 - title: Richard Watts Charities | Home
 - html lang: en
 - page height: 1521 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:10+00:00
+- captured: 2026-12-22T04:05:31+00:00
 
 ## Segments (screenshots in data/raw/richardwatts/seg/)
 

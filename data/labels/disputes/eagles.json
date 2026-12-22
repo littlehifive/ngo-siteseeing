@@ -1,0 +1,151 @@
+{
+ "site_id": "eagles",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "Click here for the latest news and updates",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Click here for the latest news and updates",
+      "valid": true,
+      "y": 338,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Donate!",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Donate!",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Click here for the latest news and updates",
+      "valid": true,
+      "y": 338,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "ask",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Donate!",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ev_story": {
+   "question": "Does the homepage tell or link to an individual's story?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Learn more about Lincoln and our mission...",
+      "valid": true,
+      "y": 1091,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Click here for the latest news and updates",
+      "valid": true,
+      "y": 338,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Donate!",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "black field with gold news link and holiday notice; the eagle-and-horse photo starts at y=581 and fills only about a quarter of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large photo of a bald eagle in flight over a golden field with a Clydesdale horse, starts at y 485 and fills the lower third of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "people_pictured": {
+   "question": "Are people shown in images on the homepage?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "Dollywood sponsor banner with a photo of riders on a roller coaster",
+      "valid": true,
+      "y": 2435,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

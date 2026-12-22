@@ -60,6 +60,60 @@ export interface Site {
     largest_font_first_screen: number;
   };
   codes: Record<string, CodeResult>;
+  /** measured design traits; null for captures made before styles were recorded */
+  design?: DesignProfile | null;
+}
+
+export interface DesignSection {
+  role: "header" | "hero" | "section" | "footer";
+  kind: "plain" | "tint" | "dark" | "colour" | "image" | "gradient";
+  fill: string | null;
+  height: number;
+  holds: string[];
+}
+
+export interface DesignProfile {
+  theme: "light" | "dark";
+  palette: {
+    background: string;
+    surface: string | null;
+    text: string | null;
+    heading: string | null;
+    accent: string | null;
+    accent_text: string | null;
+    swatches: string[];
+    dark_bands: number;
+  };
+  type: {
+    heading_font: string | null;
+    heading_style: "sans" | "serif" | "mono" | "display" | "unknown";
+    body_font: string | null;
+    body_style: "sans" | "serif" | "mono" | "display" | "unknown";
+    hero_px: number | null;
+    section_px: number | null;
+    body_px: number | null;
+    heading_weight: number | null;
+    hero_case: string;
+    section_case: string;
+    tracking: "tight" | "normal" | "wide";
+  };
+  buttons: { shape: "square" | "rounded" | "pill" | null; radius_px: number | null; style: "filled" | "outlined" | null; case: string | null; weight: number | null };
+  header: { position: string | null; height: number | null; menu_links: number | null };
+  hero: {
+    layout: string;
+    align: "left" | "centred" | "right";
+    fill: string | null;
+    height: number | null;
+    media: string | null;
+    subject: string | null;
+    leads_with: string | null;
+    cta: string | null;
+    headline_words: number | null;
+  };
+  images: { count: number | null; corners: string | null };
+  length_screens: number;
+  words_per_screen: number;
+  sections: DesignSection[];
 }
 
 export interface CodeOption {
@@ -160,4 +214,40 @@ export interface StoryStep {
   body: string;
   /** optional: emphasise tiles whose value for `code` is in `values` */
   highlight?: { code: string; values: string[] };
+}
+
+/** Slim per-site record for the catalog's search and filters. */
+export interface CatalogItem {
+  id: string;
+  name: string;
+  domain: string;
+  thumb: string;
+  colors: string[];
+  hue: number;
+  screens: number;
+  headline: string | null;
+  /** code id -> position (presence codes) or value (category codes), as on the wall */
+  v: Record<string, string>;
+  /** design traits: theme, headings, buttons */
+  d: { theme?: string; headings?: string; buttons?: string };
+}
+
+export interface Facet {
+  key: string;
+  label: string;
+  /** "code" facets read item.v, "design" facets read item.d */
+  source: "code" | "design";
+  options: { value: string; label: string }[];
+}
+
+
+/** All wall thumbnails in one image (written by the pipeline's export). */
+export interface Atlas {
+  src: string;
+  cols: number;
+  w: number;
+  h: number;
+  width: number;
+  height: number;
+  index: Record<string, number>;
 }

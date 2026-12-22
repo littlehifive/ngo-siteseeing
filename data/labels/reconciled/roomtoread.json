@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b16 and b70 describe literacy and girls' education programmes across Asia and Africa."
+   "reason": "Programme-delivery NGO for literacy and girls' education: b16 life skills education and mentoring, b19 free digital library, b63 across Asia and Africa.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b16 'Supporting adolescents through life skills education and mentoring' and b70 describes a nonprofit for children's literacy and girls' education across Asia and Africa."
+   "reason": "Programme-delivery education NGO: b63 'a leading nonprofit for children's literacy and girls' education across Asia and Africa', running literacy and life-skills programmes (b16).",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -40,8 +42,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b70",
-      "quote": "children's literacy and girls' education across Asia and Africa",
+      "ref": "b63",
+      "quote": "a leading nonprofit for children's literacy and girls' education across Asia and Africa",
       "valid": true,
       "kind": "text",
       "y": 6377,
@@ -73,6 +75,20 @@
        "x": 972,
        "y": 3307,
        "w": 341,
+       "h": 92
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b19",
+      "quote": "Thousands of children’s books and read aloud videos in 40+ languages",
+      "valid": true,
+      "kind": "text",
+      "y": 4007,
+      "box": {
+       "x": 105,
+       "y": 4007,
+       "w": 321,
        "h": 92
       },
       "position": "lower"
@@ -111,6 +127,20 @@
        "h": 141
       },
       "position": "lower"
+     },
+     {
+      "ref": "b19",
+      "quote": "Thousands of children's books and read aloud videos in 40+ languages",
+      "valid": true,
+      "kind": "text",
+      "y": 4007,
+      "box": {
+       "x": 105,
+       "y": 4007,
+       "w": 321,
+       "h": 92
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -125,21 +155,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "reading corners in Lebanon",
+      "ref": "b33",
+      "quote": "Country Director, Room to Read in India",
       "valid": true,
       "kind": "text",
-      "y": 5379,
+      "y": 5469,
       "box": {
-       "x": -243,
-       "y": 5379,
-       "w": 325,
-       "h": 74
+       "x": 948,
+       "y": 5469,
+       "w": 304,
+       "h": 39
       },
       "position": "lower"
      },
      {
-      "ref": "b70",
+      "ref": "b63",
       "quote": "across Asia and Africa",
       "valid": true,
       "kind": "text",
@@ -160,8 +190,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b37",
-      "quote": "Room to Read in India",
+      "ref": "b33",
+      "quote": "Country Director, Room to Read in India",
       "valid": true,
       "kind": "text",
       "y": 5469,
@@ -174,7 +204,7 @@
       "position": "lower"
      },
      {
-      "ref": "b70",
+      "ref": "b63",
       "quote": "across Asia and Africa",
       "valid": true,
       "kind": "text",
@@ -218,7 +248,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "pop-up covering most of the first screen: 'Fund Education Like the Future Depends On It', '2X Your Impact', Donate Now button",
+      "note": "pop-up covering most of the first screen: 'Fund Education Like the Future Depends On It' with 'Donate now' and a 2X match",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -238,7 +268,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "pop-up covering most of the first screen: 'Fund Education Like the Future Depends On It', '2X Your Impact. All gifts matched through Dec 31', DONATE NOW button",
+      "note": "pop-up covering about two-thirds of the first screen: 'Fund Education Like the Future Depends On It', '2X Your Impact', 'All gifts matched through Dec 31'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -293,20 +323,6 @@
        "y": 4617,
        "w": 582,
        "h": 86
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b22",
-      "quote": "and their communities benefited in 2025 alone",
-      "valid": true,
-      "kind": "text",
-      "y": 4699,
-      "box": {
-       "x": 522,
-       "y": 4699,
-       "w": 396,
-       "h": 25
       },
       "position": "lower"
      }
@@ -410,24 +426,9 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b25",
-      "quote": "Hafiz’s story",
-      "valid": true,
-      "kind": "text",
-      "y": 5379,
-      "box": {
-       "x": -243,
-       "y": 5379,
-       "w": 325,
-       "h": 74
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -435,7 +436,9 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -510,7 +513,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b55",
       "quote": "Four-Star Charity",
       "valid": true,
       "kind": "text",
@@ -524,16 +527,16 @@
       "position": "lower"
      },
      {
-      "ref": "i8",
-      "note": "Charity Navigator four-star badge in the footer awards row",
+      "ref": "b56",
+      "quote": "Literacy Award, Rubenstein Prize",
       "valid": true,
-      "kind": "image",
-      "y": 6195,
+      "kind": "text",
+      "y": 6289,
       "box": {
-       "x": 957,
-       "y": 6195,
-       "w": 84,
-       "h": 84
+       "x": 1094,
+       "y": 6289,
+       "w": 113,
+       "h": 63
       },
       "position": "lower"
      }
@@ -545,7 +548,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b55",
       "quote": "Four-Star Charity",
       "valid": true,
       "kind": "text",
@@ -559,21 +562,7 @@
       "position": "lower"
      },
      {
-      "ref": "i8",
-      "note": "Charity Navigator four-star badge under 'Awards & Recognition' in the footer",
-      "valid": true,
-      "kind": "image",
-      "y": 6195,
-      "box": {
-       "x": 957,
-       "y": 6195,
-       "w": 84,
-       "h": 84
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b63",
+      "ref": "b56",
       "quote": "Literacy Award, Rubenstein Prize",
       "valid": true,
       "kind": "text",
@@ -583,6 +572,20 @@
        "y": 6289,
        "w": 113,
        "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "Confucius Prize for Literacy",
+      "valid": true,
+      "kind": "text",
+      "y": 6289,
+      "box": {
+       "x": 1232,
+       "y": 6289,
+       "w": 112,
+       "h": 42
       },
       "position": "lower"
      }
@@ -634,7 +637,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "pop-up with DONATE NOW button and a gift-matching appeal",
+      "note": "pop-up with yellow 'Donate now' button and 'All gifts matched through Dec 31'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -647,16 +650,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l6",
-      "quote": "DONATE",
+      "ref": "b5",
+      "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 45,
+      "kind": "text",
+      "y": 60,
       "box": {
-       "x": 1142,
-       "y": 45,
-       "w": 202,
-       "h": 56
+       "x": 1197,
+       "y": 60,
+       "w": 92,
+       "h": 28
       },
       "position": "first_screen"
      }
@@ -683,7 +686,7 @@
      },
      {
       "ref": "s0",
-      "note": "matching-gift pop-up with a yellow DONATE NOW button and '$25 becomes $50'",
+      "note": "matching-gift pop-up with a yellow 'DONATE NOW' button and '$25 becomes $50'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -725,10 +728,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l47",
-      "quote": "Volunteer >",
+      "ref": "b46",
+      "quote": "Volunteer",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 6251,
       "box": {
        "x": 297,
@@ -746,7 +749,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l47",
+      "ref": "l41",
       "quote": "Volunteer >",
       "valid": true,
       "kind": "link",
@@ -772,7 +775,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l32",
+      "ref": "l26",
       "quote": "Get Our Emails",
       "valid": true,
       "kind": "link",
@@ -793,7 +796,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l32",
+      "ref": "l26",
       "quote": "Get Our Emails",
       "valid": true,
       "kind": "link",
@@ -820,7 +823,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "yellow DONATE NOW button in the pop-up, larger and higher contrast than the white Learn More beside it",
+      "note": "yellow 'Donate now' button in the pop-up, left of a white 'Learn more' button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -841,7 +844,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "yellow DONATE NOW button, the largest filled button in the pop-up that covers more than half the first screen",
+      "note": "yellow 'DONATE NOW' button, first of two buttons at the bottom of the pop-up's left panel",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -866,30 +869,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b43",
-      "quote": "World Change Starts with Educated Children.®",
+      "ref": "s0",
+      "note": "pop-up asks for gifts and offers a 2X match",
       "valid": true,
-      "kind": "text",
-      "y": 5664,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 195,
-       "y": 5664,
-       "w": 771,
-       "h": 46
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l6",
-      "quote": "DONATE",
-      "valid": true,
-      "kind": "link",
-      "y": 45,
-      "box": {
-       "x": 1142,
-       "y": 45,
-       "w": 202,
-       "h": 56
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -901,7 +890,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "matching-gift pop-up addressed to givers ('2X Your Impact', '$25 becomes $50')",
+      "note": "first screen is a matched-giving donation pop-up",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -938,10 +927,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l50",
-      "quote": "Financials >",
+      "ref": "b50",
+      "quote": "Financials",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 6197,
       "box": {
        "x": 513,
@@ -959,7 +948,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l50",
+      "ref": "l44",
       "quote": "Financials >",
       "valid": true,
       "kind": "link",
@@ -1020,7 +1009,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "pop-up covers about 80% of the first screen",
+      "note": "donation pop-up covers about three quarters of the first screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1040,7 +1029,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "a donation pop-up (text panel left, photo right) covers well over half the first screen; the page behind is blurred",
+      "note": "donation pop-up with a close button covers about two-thirds of the first screen; the page behind is dimmed and blurred",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1064,7 +1053,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo of a young girl lying on the floor with a picture book, inside the pop-up",
+      "note": "pop-up photo of a young girl lying on the floor with an open picture book",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1084,7 +1073,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "right half of the pop-up: a small girl lying on the floor, chin in hands, over an open picture book",
+      "note": "right half of the pop-up: photo of a small girl in a red jacket lying on the floor with an open picture book",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1108,7 +1097,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "girl with a book in the pop-up photo",
+      "note": "pop-up photo of a young girl with a book",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1129,7 +1118,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "small girl with a picture book in the pop-up",
+      "note": "small girl with a picture book in the pop-up photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1142,8 +1131,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i12",
-      "note": "classroom of young children in blue uniforms, one girl speaking animatedly",
+      "ref": "i10",
+      "note": "schoolchildren in blue jerseys at desks, one girl calling out (s1)",
       "valid": true,
       "kind": "image",
       "y": 882,
@@ -1156,8 +1145,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i17",
-      "note": "mosaic of dozens of children's portraits behind the '17 million children' figure",
+      "ref": "i15",
+      "note": "mosaic of dozens of photos of children and young women reading (s2/s3)",
       "valid": true,
       "kind": "image",
       "y": 4382,
@@ -1183,7 +1172,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "small girl with a book in the pop-up photo",
+      "note": "pop-up photo of a young girl lying with an open book",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1204,7 +1193,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "girl of about 3 to 5 years in the pop-up photo",
+      "note": "girl who appears about 3 to 4 years old in the pop-up photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1217,18 +1206,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "i12",
-      "note": "primary-school children in a classroom",
+      "ref": "i11",
+      "note": "three young boys in purple uniforms reading at a desk (s1)",
       "valid": true,
       "kind": "image",
-      "y": 882,
+      "y": 1582,
       "box": {
        "x": 0,
-       "y": 882,
+       "y": 1582,
        "w": 1440,
        "h": 700
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1258,19 +1247,19 @@
  },
  "observations": {
   "coder_a": [
-   "A year-end matching-gift pop-up ('2X Your Impact', '$25 becomes $50') covers most of the first screen and hides the real hero, so headline is null.",
-   "Page is a stack of full-width alternating panels, each a portfolio (literacy, girls' education, digital library, a campaign site) with one button.",
-   "Photo mosaic of hundreds of children's faces behind the 17 million figure.",
-   "Distinctive sub-brands (She Creates Change, Literacy Cloud) hosted on external domains get homepage panels.",
-   "Latest-news cards tagged 'Core competency' and bylined by staff with titles, which positions it as a knowledge organisation."
+   "A year-end donation pop-up (2X match, $25 becomes $50) covers most of the first screen; the page's own hero text starts below y=900, so the headline is null by rule.",
+   "Page is a stack of full-width photo panels, each with a short claim and one button, ending in a mosaic of 100+ child portraits behind '17 million children'.",
+   "The pop-up says 'Education is not charity. It is infrastructure', an unusual reframing of the donation ask.",
+   "Cost-to-impact framing in the pop-up: one gift funds a full year of learning support for one child.",
+   "Sub-brands with their own domains (She Creates Change, Literacy Cloud) take whole panels."
   ],
   "coder_b": [
-   "An end-of-year matching pop-up covers the first screen. The page behind starts with a background image (its file name says it is also a match donation panel) and has no headline text in Blocks, so under the pop-up rule I coded headline null. The codebook does not say what to do when the pop-up hides the only headline.",
-   "The homepage promotes free public products: a spin-off film and teaching-resource site ('She Creates Change') and a free digital library ('Literacy Cloud', books in 40+ languages). No code captures free resources offered to the public.",
-   "A trademarked slogan ('World Change Starts with Educated Children®') appears twice, and the pop-up reframes giving ('Education is not charity. It is infrastructure').",
-   "Blog teasers carry bylines from country directors and 'Core competency' tags (curriculum, delivery structures, research), presenting the organisation as a technical expert to sector peers.",
-   "The news carousel also holds 'Hafiz's story' (Lebanon) and a Nepal item, but neither is visible in the screenshot, so I did not use them for ev_story or says_where.",
-   "The footer 'Take Action' column lists only Donate, Volunteer, Give Monthly and Legacy Giving, so I treated the header 'Take Action' as a giving menu and left ask_action false."
+   "An end-of-year matched-giving pop-up covers about two-thirds of the first screen, with its text drawn as an image; no text block behind it, so headline is null and the hero codes follow the pop-up.",
+   "The pop-up reframes giving: 'Education is not charity. It is infrastructure', followed by a unit cost ('$25 ... is enough to fund a full year of foundational learning support for one child').",
+   "The page is a stack of full-width themed panels (general, literacy, girls' films, gender equality, digital library), each with one portfolio button, and two of them send visitors to separate sites.",
+   "A trademarked slogan ('World Change Starts with Educated Children®') opens the page below the fold and repeats in the footer.",
+   "The 17 million reach figure sits over a mosaic of dozens of children's portraits, using faces as a visual count.",
+   "Several adolescent girls (about 13 to 16) appear in the gender-equality panel and in the illustrated 'She Creates Change' artwork; they were not counted as children."
   ]
  },
  "models": {

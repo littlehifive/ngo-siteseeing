@@ -3,7 +3,7 @@
  "name": "WaterAid",
  "source_url": "https://www.wateraid.org/",
  "source": "anchors",
- "captured_at": "2026-12-22T00:14:38+00:00",
+ "captured_at": "2026-12-22T04:15:16+00:00",
  "robots": {
   "allowed": true,
   "note": "allowed by robots.txt"
@@ -22,6 +22,63 @@
   },
   "doc_height": 3762,
   "hidden_offscreen_blocks": 41,
+  "hidden_clipped": 13,
+  "design": {
+   "page_bg": "rgba(0, 0, 0, 0)",
+   "body_font": "Noto Sans",
+   "header": {
+    "position": "relative",
+    "height": 191,
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   "sections": [
+    {
+     "y0": 0,
+     "y1": 80,
+     "fill": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "y0": 80,
+     "y1": 200,
+     "fill": "rgb(255, 255, 255)"
+    },
+    {
+     "y0": 200,
+     "y1": 680,
+     "fill": "image"
+    },
+    {
+     "y0": 680,
+     "y1": 960,
+     "fill": "rgb(0, 107, 217)"
+    },
+    {
+     "y0": 960,
+     "y1": 1960,
+     "fill": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "y0": 1960,
+     "y1": 2520,
+     "fill": "image"
+    },
+    {
+     "y0": 2520,
+     "y1": 3160,
+     "fill": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "y0": 3160,
+     "y1": 3600,
+     "fill": "rgb(0, 107, 217)"
+    },
+    {
+     "y0": 3600,
+     "y1": 3800,
+     "fill": "rgb(21, 20, 53)"
+    }
+   ]
+  },
   "blocks": [
    {
     "text": "Skip to main content",
@@ -29,6 +86,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(0, 0, 238)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -45,6 +106,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 0,
     "link_text": true,
@@ -61,6 +126,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 1,
     "link_text": true,
@@ -77,6 +146,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 900,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 2,
     "link_text": true,
@@ -93,6 +166,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 900,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 3,
     "link_text": true,
@@ -109,6 +186,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 400,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 4,
     "link_text": true,
@@ -125,6 +206,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 400,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(214, 255, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 5,
     "link_text": true,
@@ -141,6 +226,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(0, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -152,43 +241,15 @@
     }
    },
    {
-    "text": "(L-R) Rachel, 12, Merifa, 15, Praise, 13 and Chisomo, 13, at a clean water tap at their school in Chinganji, Malawi",
-    "tag": "div",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1428,
-     "y": 656,
-     "w": 75,
-     "h": 526
-    }
-   },
-   {
-    "text": "WaterAid/ Sophie Harris-Taylor",
-    "tag": "div",
-    "heading": null,
-    "font_px": 14,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1428,
-     "y": 1184,
-     "w": 66,
-     "h": 82
-    }
-   },
-   {
     "text": "We are WaterAid",
     "tag": "h1",
     "heading": "h1",
     "font_px": 60,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -205,6 +266,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -221,6 +286,10 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 400,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": 7,
     "link_text": true,
@@ -237,6 +306,10 @@
     "heading": "h3",
     "font_px": 36,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -253,6 +326,10 @@
     "heading": "h3",
     "font_px": 36,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -269,6 +346,10 @@
     "heading": "h3",
     "font_px": 36,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(0, 107, 217)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -285,6 +366,10 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -301,6 +386,10 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -312,43 +401,15 @@
     }
    },
    {
-    "text": "Edgar collects water with friends from a newly installed tap, Guaymaral, La Guajira, Colombia.",
-    "tag": "div",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 84,
-     "y": 2446,
-     "w": 86,
-     "h": 334
-    }
-   },
-   {
-    "text": "WaterAid/ Keoma Zec",
-    "tag": "div",
-    "heading": null,
-    "font_px": 14,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 84,
-     "y": 2782,
-     "w": 66,
-     "h": 61
-    }
-   },
-   {
     "text": "Why we're here",
     "tag": "h2",
     "heading": "h2",
     "font_px": 44,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -365,6 +426,10 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -381,8 +446,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans Bold",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 9,
+    "link": 8,
     "link_text": true,
     "box": {
      "x": 96,
@@ -397,6 +466,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(0, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -408,91 +481,15 @@
     }
    },
    {
-    "text": "Martha Mbirire, 27, and Sawumu, 13, collecting unclean water from a valley dam shared with animals, Mutukula village, Buyende District, Uganda, May 2024.",
-    "tag": "div",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1332,
-     "y": 2446,
-     "w": 72,
-     "h": 550
-    }
-   },
-   {
-    "text": "WaterAid/ James Kiyimba",
-    "tag": "div",
-    "heading": null,
-    "font_px": 14,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1332,
-     "y": 2998,
-     "w": 66,
-     "h": 61
-    }
-   },
-   {
-    "text": "What we do",
-    "tag": "h2",
-    "heading": "h2",
-    "font_px": 44,
-    "font_weight": 700,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1344,
-     "y": 1985,
-     "w": 253,
-     "h": 53
-    }
-   },
-   {
-    "text": "We work with our partners – from local communities to global allies – to reach everyone with clean water, decent toilets and good hygiene.",
-    "tag": "p",
-    "heading": null,
-    "font_px": 20,
-    "font_weight": 400,
-    "region": "main",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1344,
-     "y": 2064,
-     "w": 380,
-     "h": 117
-    }
-   },
-   {
-    "text": "Find out more about our work",
-    "tag": "a",
-    "heading": null,
-    "font_px": 20,
-    "font_weight": 400,
-    "region": "main",
-    "link": 13,
-    "link_text": true,
-    "box": {
-     "x": 1344,
-     "y": 2231,
-     "w": 299,
-     "h": 27
-    }
-   },
-   {
     "text": "DAM Image",
     "tag": "div",
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -509,8 +506,12 @@
     "heading": "h3",
     "font_px": 24,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 16,
+    "link": 12,
     "link_text": true,
     "box": {
      "x": 120,
@@ -525,6 +526,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -541,6 +546,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -557,8 +566,12 @@
     "heading": "h3",
     "font_px": 24,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 17,
+    "link": 13,
     "link_text": false,
     "box": {
      "x": 544,
@@ -573,8 +586,12 @@
     "heading": "h3",
     "font_px": 24,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 17,
+    "link": 13,
     "link_text": false,
     "box": {
      "x": 744,
@@ -589,6 +606,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -605,6 +626,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -621,8 +646,12 @@
     "heading": "h3",
     "font_px": 24,
     "font_weight": 700,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 18,
+    "link": 14,
     "link_text": true,
     "box": {
      "x": 968,
@@ -637,6 +666,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(21, 20, 53)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -653,6 +686,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -669,8 +706,12 @@
     "heading": null,
     "font_px": 24,
     "font_weight": 400,
+    "font_family": "RB Nylo Black",
+    "color": "rgb(214, 255, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 19,
+    "link": 15,
     "link_text": true,
     "box": {
      "x": 516,
@@ -685,8 +726,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 20,
+    "link": 16,
     "link_text": true,
     "box": {
      "x": 390,
@@ -701,8 +746,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 21,
+    "link": 17,
     "link_text": true,
     "box": {
      "x": 732,
@@ -717,8 +766,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 22,
+    "link": 18,
     "link_text": true,
     "box": {
      "x": 1074,
@@ -733,8 +786,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 23,
+    "link": 19,
     "link_text": true,
     "box": {
      "x": 390,
@@ -749,8 +806,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 24,
+    "link": 20,
     "link_text": true,
     "box": {
      "x": 732,
@@ -765,8 +826,12 @@
     "heading": null,
     "font_px": 20,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 25,
+    "link": 21,
     "link_text": true,
     "box": {
      "x": 1074,
@@ -781,8 +846,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 26,
+    "link": 22,
     "link_text": true,
     "box": {
      "x": 390,
@@ -797,8 +866,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 27,
+    "link": 23,
     "link_text": true,
     "box": {
      "x": 732,
@@ -813,8 +886,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 28,
+    "link": 24,
     "link_text": true,
     "box": {
      "x": 1074,
@@ -829,8 +906,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 29,
+    "link": 25,
     "link_text": true,
     "box": {
      "x": 390,
@@ -845,8 +926,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 30,
+    "link": 26,
     "link_text": true,
     "box": {
      "x": 732,
@@ -861,6 +946,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Noto Sans",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -876,9 +965,10 @@
    {
     "kind": "img",
     "alt": "(L-R) Rachel, 12, Merifa, 15, Praise, 13, Chisomo, 13, at a clean water tap at their school in Chinganji, Malawi. June 2024.",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/vpj08s353h76p5yf5f3obo3owhxdjp12-1440x720,AICrop.jpg",
+    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/3xrm75cs30yj4v30n201i43d223765v3-1440x720,AICrop.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 0,
      "y": 191,
@@ -892,6 +982,7 @@
     "src": "https://www.wateraid.org/sites/default/files/icons/tap.svg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 268,
      "y": 1077,
@@ -905,6 +996,7 @@
     "src": "https://www.wateraid.org/sites/default/files/icons/toilet_seat.svg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 648,
      "y": 1077,
@@ -918,6 +1010,7 @@
     "src": "https://www.wateraid.org/sites/default/files/icons/hygiene.svg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 1028,
      "y": 1077,
@@ -927,23 +1020,11 @@
    },
    {
     "kind": "img",
-    "alt": "Edgar collects water with friends from a newly installed tap, Guaymaral, La Guajira, Colombia, July 2024.",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/6bein3cd64rnb04yt25d1u0anb8wc86j-888x533,AICrop.jpg",
-    "region": "main",
-    "link": null,
-    "box": {
-     "x": -614,
-     "y": 2034,
-     "w": 710,
-     "h": 427
-    }
-   },
-   {
-    "kind": "img",
     "alt": "Martha Mbirire, 27, and Sawumu, 13, collecting unclean water from a valley dam shared with animals, Mutukula village, Buyende District, Uganda, May 2024.",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/p85gw0373c1v838j04kiss3l316e1l05-888x533,AICrop.jpg",
+    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/2v8a3v46k40i8417bh508coce26oxj7k-888x533,AICrop.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 634,
      "y": 2034,
@@ -954,9 +1035,10 @@
    {
     "kind": "img",
     "alt": "Safura Amadu, 37, and Haruna Alalbilla, 60, measuring the well's water level - as part of WaterAidâs work on climate adaptation in Galaka, Safura has been trained to monitor ground water levels and ",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/s028l8411d1lg2vnr8l07nbqq6p4ad3c-888x533,AICrop.jpg",
+    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/y227tpu27132eh17wi13uvyh2y532kj6-888x533,AICrop.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 96,
      "y": 2557,
@@ -967,9 +1049,10 @@
    {
     "kind": "img",
     "alt": "Odubena Toyin, a female water engineer, Ikorodu North, Lagos, Nigeria. March 2024.",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/mmg2s0vw75vsp7b4kj4gssj14a0b5al1-1200x786,AICrop.jpg",
+    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/8ynd8s601ll4034k16wh7xoy1pfgq3o0-1200x786,AICrop.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 520,
      "y": 2557,
@@ -980,9 +1063,10 @@
    {
     "kind": "img",
     "alt": "Sophia, 22, and her twins at home in Atampiisi community, in the Bongo District, Upper East Region, Ghana. June 2026.",
-    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/hus3k38vcs1soc7fc6tdrq3fivn71o25-888x533,AICrop.JPG",
+    "src": "https://dam-cdn.wi0.orangelogic.com/AssetLink/fs6520mb3i0s16cm1g5562dy01q0c3gq-888x533,AICrop.JPG",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 944,
      "y": 2557,
@@ -996,6 +1080,7 @@
     "src": "https://www.wateraid.org/sites/default/files/2025-11/WaterAid_Logo_RGB_Primary%20White_0.svg",
     "region": "footer",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 48,
      "y": 3186,
@@ -1042,6 +1127,16 @@
      "y": 13,
      "w": 261,
      "h": 22
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(21, 20, 53)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Noto Sans",
+     "size": 16
     }
    },
    {
@@ -1055,6 +1150,16 @@
      "y": 12,
      "w": 106,
      "h": 24
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(21, 20, 53)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Noto Sans",
+     "size": 16
     }
    },
    {
@@ -1068,6 +1173,16 @@
      "y": 111,
      "w": 161,
      "h": 56
+    },
+    "style": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 107, 217)",
+     "border": null,
+     "radius": "0px",
+     "weight": 900,
+     "transform": "none",
+     "font": "RB Nylo Black",
+     "size": 24
     }
    },
    {
@@ -1081,6 +1196,16 @@
      "y": 111,
      "w": 198,
      "h": 56
+    },
+    "style": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 107, 217)",
+     "border": null,
+     "radius": "0px",
+     "weight": 900,
+     "transform": "none",
+     "font": "RB Nylo Black",
+     "size": 24
     }
    },
    {
@@ -1094,6 +1219,16 @@
      "y": 111,
      "w": 144,
      "h": 53
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 107, 217)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "RB Nylo Black",
+     "size": 24
     }
    },
    {
@@ -1107,6 +1242,16 @@
      "y": 111,
      "w": 118,
      "h": 53
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(214, 255, 0)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "RB Nylo Black",
+     "size": 24
     }
    },
    {
@@ -1120,6 +1265,16 @@
      "y": 635,
      "w": 24,
      "h": 24
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 107, 217)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Noto Sans",
+     "size": 16
     }
    },
    {
@@ -1133,19 +1288,16 @@
      "y": 893,
      "w": 349,
      "h": 60
-    }
-   },
-   {
-    "kind": "button",
-    "text": "Open caption",
-    "href": null,
-    "internal": null,
-    "region": "main",
-    "box": {
-     "x": 64,
-     "y": 2425,
-     "w": 24,
-     "h": 24
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 107, 217)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "RB Nylo Black",
+     "size": 24
     }
    },
    {
@@ -1198,45 +1350,6 @@
      "y": 2425,
      "w": 24,
      "h": 24
-    }
-   },
-   {
-    "kind": "link",
-    "text": "Find out more about our work",
-    "href": "https://www.wateraid.org/global/our-work",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1344,
-     "y": 2231,
-     "w": 327,
-     "h": 27
-    }
-   },
-   {
-    "kind": "button",
-    "text": "Previous",
-    "href": null,
-    "internal": null,
-    "region": "main",
-    "box": {
-     "x": 1344,
-     "y": 2306,
-     "w": 48,
-     "h": 48
-    }
-   },
-   {
-    "kind": "button",
-    "text": "Next",
-    "href": null,
-    "internal": null,
-    "region": "main",
-    "box": {
-     "x": 1400,
-     "y": 2306,
-     "w": 48,
-     "h": 48
     }
    },
    {
@@ -1505,7 +1618,7 @@
    "apis": [],
    "timers": 337
   },
-  "load_seconds": 2.72,
+  "load_seconds": 3.03,
   "cookie_banner": {
    "clicked": [
     "geo:Stay on Global site"

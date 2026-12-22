@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Charity delivering first aid training and volunteer event cover in Scotland (b9 'Scotland’s dedicated first aid charity'); training is fee-funded but it is a registered charity with volunteers."
+   "reason": "Scottish first aid charity (b111 'Reg. Charity No. SC006750') with volunteer event first aid (b41) and a Donate button, though most of the page sells training courses.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b9 'Scotland’s dedicated first aid charity' whose volunteers provide event first aid (b41) and which asks for donations, though much of its income comes from course fees."
+   "reason": "First aid charity delivering training and volunteer first aid cover: b9 'Scotland’s dedicated first aid charity' and b41 'Our volunteers provide first aid at events across Scotland'; course fees fund the charity (b70).",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -84,7 +86,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "leading first aid training provider",
+      "quote": "Scotland’s dedicated first aid charity and leading first aid training provider",
       "valid": true,
       "kind": "text",
       "y": 387,
@@ -105,7 +107,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "leading first aid training provider",
+      "quote": "Scotland’s dedicated first aid charity and leading first aid training provider",
       "valid": true,
       "kind": "text",
       "y": 387,
@@ -114,20 +116,6 @@
        "y": 387,
        "w": 377,
        "h": 144
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b19",
-      "quote": "Teaching Scotland first aid since 1882",
-      "valid": true,
-      "kind": "text",
-      "y": 760,
-      "box": {
-       "x": 228,
-       "y": 760,
-       "w": 243,
-       "h": 16
       },
       "position": "first_screen"
      },
@@ -180,7 +168,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "St Andrew’s First Aid is Scotland’s dedicated first aid charity",
+      "quote": "Scotland’s dedicated first aid charity",
       "valid": true,
       "kind": "text",
       "y": 387,
@@ -236,42 +224,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "Creating a Nation of Lifesavers",
-      "valid": true,
-      "kind": "text",
-      "y": 274,
-      "box": {
-       "x": 120,
-       "y": 274,
-       "w": 409,
-       "h": 102
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b9",
-      "quote": "Scotland’s dedicated first aid charity",
-      "valid": true,
-      "kind": "text",
-      "y": 387,
-      "box": {
-       "x": 120,
-       "y": 387,
-       "w": 377,
-       "h": 144
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "identity"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "St Andrew’s First Aid is Scotland’s dedicated first aid charity and leading first aid training provider",
+      "quote": "Scotland’s dedicated first aid charity and leading first aid training provider",
       "valid": true,
       "kind": "text",
       "y": 387,
@@ -300,26 +254,92 @@
     ],
     "value": "solution"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Creating a Nation of Lifesavers",
+      "valid": true,
+      "kind": "text",
+      "y": 274,
+      "box": {
+       "x": 120,
+       "y": 274,
+       "w": 409,
+       "h": 102
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Fast Track Course Booking",
+      "valid": true,
+      "kind": "text",
+      "y": 256,
+      "box": {
+       "x": 808,
+       "y": 256,
+       "w": 303,
+       "h": 31
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
   },
   "claim_reach": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent",
-    "value": null
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "20,000 people trained every year",
+      "valid": true,
+      "kind": "text",
+      "y": 760,
+      "box": {
+       "x": 521,
+       "y": 760,
+       "w": 208,
+       "h": 16
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "20,000 people trained every year"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent",
-    "value": null
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "20,000 people trained every year",
+      "valid": true,
+      "kind": "text",
+      "y": 760,
+      "box": {
+       "x": 521,
+       "y": 760,
+       "w": 208,
+       "h": 16
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "20,000 people trained every year"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "first_screen",
+   "value": "20,000 people trained every year"
   },
   "claim_places": {
    "coder_a": {
@@ -409,20 +429,6 @@
        "h": 16
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b73",
-      "quote": "140",
-      "valid": true,
-      "kind": "text",
-      "y": 4358,
-      "box": {
-       "x": 215,
-       "y": 4358,
-       "w": 39,
-       "h": 28
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -563,18 +569,53 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "20,000 people trained every year",
+      "ref": "b77",
+      "quote": "50,000+",
       "valid": true,
       "kind": "text",
-      "y": 760,
+      "y": 4462,
       "box": {
-       "x": 521,
-       "y": 760,
-       "w": 208,
-       "h": 16
+       "x": 215,
+       "y": 4462,
+       "w": 86,
+       "h": 28
       },
-      "position": "first_screen"
+      "position": "lower"
+     },
+     {
+      "ref": "b78",
+      "quote": "Volunteer hours each year",
+      "valid": true,
+      "kind": "text",
+      "y": 4499,
+      "box": {
+       "x": 215,
+       "y": 4499,
+       "w": 217,
+       "h": 15
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "who give more than 50,000 hours a year keeping people safe at events",
+      "valid": true,
+      "kind": "text",
+      "y": 4238,
+      "box": {
+       "x": 180,
+       "y": 4238,
+       "w": 543,
+       "h": 71
+      },
+      "position": "lower"
      },
      {
       "ref": "b77",
@@ -592,46 +633,11 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b20",
-      "quote": "20,000 people trained every year",
-      "valid": true,
-      "kind": "text",
-      "y": 760,
-      "box": {
-       "x": 521,
-       "y": 760,
-       "w": 208,
-       "h": 16
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b72",
-      "quote": "who give more than 50,000 hours a year keeping people safe at events",
-      "valid": true,
-      "kind": "text",
-      "y": 4238,
-      "box": {
-       "x": 180,
-       "y": 4238,
-       "w": 543,
-       "h": 71
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "ev_outcome_numbers": {
    "coder_a": {
@@ -687,27 +693,7 @@
   "ratings_awards": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
     "evidence": [
-     {
-      "ref": "s0",
-      "note": "top strip: Trustpilot widget 'Excellent', five green stars, 6,516 reviews",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b22",
       "quote": "Rated Excellent on Trustpilot",
@@ -721,12 +707,49 @@
        "h": 16
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i23",
+      "note": "BSI ISO 9001 certified mark in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6185,
+      "box": {
+       "x": 980,
+       "y": 6185,
+       "w": 190,
+       "h": 107
+      },
+      "position": "lower"
      }
     ],
     "present": true,
     "position": "first_screen"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i23",
+      "note": "BSI ISO 9001 Quality Management Systems certified badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6185,
+      "box": {
+       "x": 980,
+       "y": 6185,
+       "w": 190,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
   },
   "press": {
    "coder_a": {
@@ -859,16 +882,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l35",
+      "ref": "b42",
       "quote": "Become a Volunteer",
       "valid": true,
-      "kind": "link",
-      "y": 2423,
+      "kind": "text",
+      "y": 2440,
       "box": {
-       "x": 617,
-       "y": 2423,
-       "w": 205,
-       "h": 53
+       "x": 643,
+       "y": 2440,
+       "w": 153,
+       "h": 19
       },
       "position": "lower"
      }
@@ -880,16 +903,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l35",
+      "ref": "b42",
       "quote": "Become a Volunteer",
       "valid": true,
-      "kind": "link",
-      "y": 2423,
+      "kind": "text",
+      "y": 2440,
       "box": {
-       "x": 617,
-       "y": 2423,
-       "w": 205,
-       "h": 53
+       "x": 643,
+       "y": 2440,
+       "w": 153,
+       "h": 19
       },
       "position": "lower"
      },
@@ -920,7 +943,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b117",
+      "ref": "b112",
+      "quote": "Stay connected",
+      "valid": true,
+      "kind": "text",
+      "y": 6348,
+      "box": {
+       "x": 125,
+       "y": 6348,
+       "w": 150,
+       "h": 26
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b113",
       "quote": "Sign up for the latest information, updates and first aid tips",
       "valid": true,
       "kind": "text",
@@ -932,20 +969,6 @@
        "h": 21
       },
       "position": "lower"
-     },
-     {
-      "ref": "l68",
-      "quote": "Subscribe",
-      "valid": true,
-      "kind": "link",
-      "y": 6457,
-      "box": {
-       "x": 1014,
-       "y": 6457,
-       "w": 270,
-       "h": 38
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -955,7 +978,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b117",
+      "ref": "b113",
       "quote": "Sign up for the latest information, updates and first aid tips",
       "valid": true,
       "kind": "text",
@@ -995,43 +1018,43 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l9",
-      "quote": "View all courses",
+      "ref": "l10",
+      "quote": "Book a course at your venue",
       "valid": true,
       "kind": "link",
-      "y": 592,
+      "y": 520,
       "box": {
-       "x": 120,
-       "y": 592,
-       "w": 209,
-       "h": 51
+       "x": 777,
+       "y": 520,
+       "w": 508,
+       "h": 79
       },
       "position": "first_screen"
      }
     ],
-    "value": "learn",
-    "label": "View all courses"
+    "value": "buy",
+    "label": "Book a course at your venue"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l9",
-      "quote": "View all courses",
+      "ref": "l10",
+      "quote": "Book a course at your venue",
       "valid": true,
       "kind": "link",
-      "y": 592,
+      "y": 520,
       "box": {
-       "x": 120,
-       "y": 592,
-       "w": 209,
-       "h": 51
+       "x": 777,
+       "y": 520,
+       "w": 508,
+       "h": 79
       },
       "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "red filled 'View all courses' button under the hero text, beside a course-booking card",
+      "note": "large dark full-width button 'Book a course at your venue' inside the Fast Track Course Booking card, right; red 'View all courses' button is smaller",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1044,10 +1067,12 @@
       "position": "first_screen"
      }
     ],
-    "value": "get_help",
-    "label": "View all courses"
+    "value": "buy",
+    "label": "Book a course at your venue"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "buy",
+   "label": "Book a course at your venue"
   },
   "primary_audience": {
    "coder_a": {
@@ -1066,6 +1091,20 @@
        "h": 31
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "View all courses",
+      "valid": true,
+      "kind": "link",
+      "y": 592,
+      "box": {
+       "x": 120,
+       "y": 592,
+       "w": 209,
+       "h": 51
+      },
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -1074,32 +1113,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "Fast Track Course Booking",
+      "ref": "s0",
+      "note": "hero is a course booking form ('I need choose a course') with View all courses; addressed to people booking training",
       "valid": true,
-      "kind": "text",
-      "y": 256,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 808,
-       "y": 256,
-       "w": 303,
-       "h": 31
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "b109",
-      "quote": "Book Your First Aid Course Today",
+      "ref": "b12",
+      "quote": "Select your course and location below to jump straight to the available dates and book.",
       "valid": true,
       "kind": "text",
-      "y": 5737,
+      "y": 292,
       "box": {
-       "x": 485,
-       "y": 5737,
-       "w": 470,
-       "h": 36
+       "x": 777,
+       "y": 292,
+       "w": 471,
+       "h": 40
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -1164,7 +1203,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "photo of a trainer demonstrating CPR on a manikin, darkened behind the headline",
+      "note": "photo of a trainer demonstrating chest compressions on a manikin, left of the booking card",
       "valid": true,
       "kind": "image",
       "y": 145,
@@ -1183,8 +1222,22 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "i3",
+      "note": "photo of a trainer doing chest compressions on a training manikin",
+      "valid": true,
+      "kind": "image",
+      "y": 145,
+      "box": {
+       "x": 0,
+       "y": 145,
+       "w": 835,
+       "h": 600
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "s0",
-      "note": "full-width background photo of a person doing CPR on a training manikin, with a booking card overlaid on the right",
+      "note": "photo fills the left and centre of the hero behind the headline",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1208,7 +1261,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "trainer with lanyard doing chest compressions on a manikin",
+      "note": "trainer demonstrating CPR on a manikin",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1227,8 +1280,22 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "s0",
+      "note": "trainer in a lanyard demonstrating CPR on a manikin",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "i3",
-      "note": "trainer demonstrating CPR on a manikin during a first aid course",
+      "note": "alt: St Andrew's First Aid trainer teaching a first aid course",
       "valid": true,
       "kind": "image",
       "y": 145,
@@ -1251,32 +1318,18 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "trainer teaching CPR",
+      "ref": "s0",
+      "note": "trainer performing CPR demonstration in hero",
       "valid": true,
-      "kind": "image",
-      "y": 145,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 145,
-       "w": 835,
-       "h": 600
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i5",
-      "note": "volunteers in hi-vis at a football final",
-      "valid": true,
-      "kind": "image",
-      "y": 1761,
-      "box": {
-       "x": 180,
-       "y": 1761,
-       "w": 534,
-       "h": 312
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1287,7 +1340,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "trainer doing CPR on a manikin, hero background",
+      "note": "trainer demonstrating CPR",
       "valid": true,
       "kind": "image",
       "y": 145,
@@ -1301,7 +1354,7 @@
      },
      {
       "ref": "i5",
-      "note": "two volunteers in hi-vis vests at Hampden stadium",
+      "note": "two volunteers in hi-vis jackets on duty at Hampden",
       "valid": true,
       "kind": "image",
       "y": 1761,
@@ -1315,7 +1368,7 @@
      },
      {
       "ref": "i21",
-      "note": "cycle responders in hi-vis on mountain bikes",
+      "note": "cycle responders in hi-vis on bikes",
       "valid": true,
       "kind": "image",
       "y": 4071,
@@ -1357,42 +1410,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b97",
-      "quote": "Tony was an excellent trainer",
-      "valid": true,
-      "kind": "text",
-      "y": 5277,
-      "box": {
-       "x": -20,
-       "y": 5277,
-       "w": 211,
-       "h": 82
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b98",
-      "quote": "C Millar, Trustpilot review",
-      "valid": true,
-      "kind": "text",
-      "y": 5441,
-      "box": {
-       "x": -20,
-       "y": 5441,
-       "w": 149,
-       "h": 15
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b101",
+      "ref": "b99",
       "quote": "Fantastic course. Simple, effective and covers many different situations and possibilities.",
       "valid": true,
       "kind": "text",
@@ -1406,8 +1424,29 @@
       "position": "lower"
      },
      {
-      "ref": "b99",
-      "quote": "I’ve learnt more on this course than any other",
+      "ref": "b100",
+      "quote": "Harris Butler-Reid, Trustpilot review",
+      "valid": true,
+      "kind": "text",
+      "y": 5452,
+      "box": {
+       "x": 593,
+       "y": 5452,
+       "w": 236,
+       "h": 16
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b97",
+      "quote": "I’ve learnt more on this course than any other all thanks to the high standard of knowledge from the trainer.",
       "valid": true,
       "kind": "text",
       "y": 5277,
@@ -1416,6 +1455,20 @@
        "y": 5277,
        "w": 225,
        "h": 148
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b98",
+      "quote": "James Ford, Trustpilot review",
+      "valid": true,
+      "kind": "text",
+      "y": 5441,
+      "box": {
+       "x": 293,
+       "y": 5441,
+       "w": 174,
+       "h": 15
       },
       "position": "lower"
      }
@@ -1430,18 +1483,19 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage works as a course shop: a Fast Track booking widget sits in the hero, with course categories and a basket icon.",
-   "Trustpilot score banner above the header and a Trustpilot review carousel act as social proof; I did not count Trustpilot as a ratings seal since it is a customer-review score, and counted reviews as beneficiary voice.",
-   "Funding is framed as 'your course fee supports our work', blending customer and donor roles.",
-   "Several photo tiles in the volunteer gallery and the schools-session image did not render in the screenshot (blank boxes), so children_pictured was coded false.",
-   "Event first aid cover is sold as a paid service to event organisers."
+   "Hero is a transactional course booking widget (select a course, find dates) beside the headline; the page is mostly a training shop.",
+   "Revenue framing: 'Your Course Fee Supports Our Work' presents paid courses as charitable funding.",
+   "Trustpilot review count and stars sit in a bar above the header, and recur as a review carousel.",
+   "Volunteer photo collage (about ten images) forms a major block, with event first aid cover sold as a service.",
+   "Scope is borderline: a charity that sells most of its services, so donor funding is only one strand."
   ],
   "coder_b": [
-   "Mostly a sales page for paid training: the hero holds a course-booking widget, and 'Your Course Fee Supports Our Work' presents buying a course as support for the charity. No code captures earned income or selling services.",
-   "Consumer review signals stand in for charity credentials: a Trustpilot banner at the very top and a carousel of Trustpilot course reviews. I coded the Trustpilot rating as ratings_awards and the reviewers as beneficiary_voice; both are borderline, since Trustpilot is not a charity rater and the reviewers are paying customers.",
-   "Institutional-status claims carry the credibility: 'one of only three Voluntary Aid Societies in the UK', 'co-author the official UK First Aid Manual'. No code covers official or statutory standing.",
-   "A venue map and list of 11 centres works as a service locator. A BSI ISO 9001 badge sits in the footer; I did not count this quality certification as a rating or award.",
-   "primary_cta options fit a paid course poorly: 'View all courses' is neither 'learn' nor really 'get help'. I chose get_help (find services)."
+   "A Trustpilot 'Excellent' banner with a review count runs across the very top: consumer-review credibility rather than a charity rating (not coded as ratings_awards).",
+   "The first screen is built around a course booking engine (Fast Track Course Booking), a commercial service-provider layout unusual for a charity homepage.",
+   "Earned income is framed as giving: 'Your Course Fee Supports Our Work' and event cover 'priced per hour ... every penny goes back into the charity'.",
+   "Heritage and status claims stand in for impact claims: one of three UK Voluntary Aid Societies and co-author of the official UK First Aid Manual.",
+   "A large photo collage of hi-vis volunteers at football matches and festivals carries the volunteer recruitment pitch.",
+   "Trainee reviews were coded as beneficiary_voice because training is the main service; the image alt-texted as a schools session does not visibly show children in the segment."
   ]
  },
  "models": {

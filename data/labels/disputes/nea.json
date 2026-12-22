@@ -1,0 +1,74 @@
+{
+ "site_id": "nea",
+ "disputes": {
+  "claim_money": {
+   "question": "Does the homepage give a money figure about the organisation's scale?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "£8,200,000",
+      "valid": true,
+      "y": 2199,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "How much money we’ve helped people access £8,200,000",
+      "span": [
+       "b33",
+       "b34"
+      ],
+      "valid": true,
+      "y": 2131,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "darkened photo of a person in blue at a window, mostly hidden by the pop-up",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i27",
+      "note": "dimmed photo of a child in a blue jumper with a hand on a misted window, framed by the winter warmth appeal",
+      "valid": true,
+      "y": 237,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

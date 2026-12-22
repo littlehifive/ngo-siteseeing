@@ -6,7 +6,7 @@
 - meta description: SCIAF is the official relief and development agency of the Catholic Church in Scotland.
 - html lang: en
 - page height: 5717 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:08+00:00
+- captured: 2026-12-22T04:06:20+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 14 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

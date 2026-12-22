@@ -4,22 +4,22 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy NGO: b82 says it is a national non-profit working for a better transportation system, with policy proposals and data campaigns.",
-   "coder_b": "Advocacy NGO: b82 says it is 'a national non-profit working to create a transportation system' and the page centres on federal policy proposals and contacting elected leaders."
+   "coder_a": "Policy advocacy organisation: b82 says it is a national non-profit working for a transportation system that connects everyone, and b41 describes its reauthorization proposals.",
+   "coder_b": "Policy advocacy non-profit: b82 calls it a national non-profit working for a safer, more accessible transportation system, and b12 asks visitors to send an SOS to elected leaders."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "Explore the State of the System",
+   "value": "Explore theState of the System",
    "evidence": [
     {
      "ref": "b11",
-     "quote": "Explore the",
+     "quote": "Explore theState of the System",
      "kind": "text",
      "box": {
       "x": 64,
-      "y": 262,
+      "y": 280,
       "w": 522,
       "h": 148
      },
@@ -31,7 +31,7 @@
      "kind": "text",
      "box": {
       "x": 64,
-      "y": 262,
+      "y": 280,
       "w": 522,
       "h": 148
      },
@@ -51,16 +51,16 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b12",
-     "quote": "Explore spending vs. reality in our new State of the System data hub",
+     "ref": "b44",
+     "quote": "reports, data tools, and guides designed to help you understand transportation spending and policy",
      "kind": "text",
      "box": {
-      "x": 64,
-      "y": 431,
-      "w": 657,
-      "h": 105
+      "x": 212,
+      "y": 4164,
+      "w": 911,
+      "h": 68
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
      "ref": "b12",
@@ -68,7 +68,7 @@
      "kind": "text",
      "box": {
       "x": 64,
-      "y": 431,
+      "y": 449,
       "w": 657,
       "h": 105
      },
@@ -80,7 +80,7 @@
      "kind": "text",
      "box": {
       "x": 566,
-      "y": 3579,
+      "y": 3616,
       "w": 658,
       "h": 202
      },
@@ -88,11 +88,11 @@
     },
     {
      "ref": "b44",
-     "quote": "Access T4America’s essential reports, data tools, and guides",
+     "quote": "Access T4America’s essential reports, data tools, and guides designed to help you understand transportation spending and policy",
      "kind": "text",
      "box": {
       "x": 212,
-      "y": 4128,
+      "y": 4164,
       "w": 911,
       "h": 68
      },
@@ -101,37 +101,43 @@
    ]
   },
   "says_where": {
-   "status": "refereed",
-   "reason": "b29 describes the organisation's own annual event, TransportationCamp DC, so a specific city where it works is named (also b9 'TCamp DC' in the menu).",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b9",
-     "quote": "TCamp DC",
+     "ref": "b47",
+     "quote": "Transportation performance across all 50 states",
      "kind": "text",
      "box": {
-      "x": 1112,
-      "y": 80,
-      "w": 95,
-      "h": 24
+      "x": 777,
+      "y": 4324,
+      "w": 408,
+      "h": 94
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i1",
+     "note": "logo reading 'Transportation for America' at top left of the first screen",
+     "kind": "image",
+     "box": {
+      "x": 64,
+      "y": 42,
+      "w": 242,
+      "h": 50
      },
      "position": "first_screen"
     },
     {
-     "ref": "b29",
-     "quote": "Each year, TransportationCamp DC brings together hundreds of transportation professionals",
+     "ref": "b82",
+     "quote": "Transportation for America is a national non-profit",
      "kind": "text",
      "box": {
-      "x": 800,
-      "y": 1960,
-      "w": 424,
-      "h": 343
+      "x": 64,
+      "y": 7857,
+      "w": 550,
+      "h": 103
      },
      "position": "lower"
     }
@@ -144,17 +150,58 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "news",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Explore theState of the System",
+     "kind": "text",
+     "box": {
+      "x": 64,
+      "y": 280,
+      "w": 522,
+      "h": 148
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "our new State of the System data hub",
+     "kind": "text",
+     "box": {
+      "x": 64,
+      "y": 449,
+      "w": 657,
+      "h": 105
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b11",
+     "quote": "Explore theState of the System",
+     "kind": "text",
+     "box": {
+      "x": 64,
+      "y": 280,
+      "w": 522,
+      "h": 148
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "Explore spending vs. reality in our new State of the System data hub",
+     "kind": "text",
+     "box": {
+      "x": 64,
+      "y": 449,
+      "w": 657,
+      "h": 105
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "claim_reach": {
    "status": "agreed",
@@ -248,14 +295,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l5",
+     "ref": "b5",
      "quote": "Donate",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 1301,
-      "y": 28,
-      "w": 75,
-      "h": 35
+      "x": 1309,
+      "y": 34,
+      "w": 59,
+      "h": 22
      },
      "position": "first_screen"
     },
@@ -277,7 +324,7 @@
      "kind": "link",
      "box": {
       "x": 1046,
-      "y": 7791,
+      "y": 7828,
       "w": 59,
       "h": 27
      },
@@ -296,19 +343,7 @@
      "kind": "text",
      "box": {
       "x": 64,
-      "y": 431,
-      "w": 657,
-      "h": 105
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "send up an SOS to your elected leaders",
-     "kind": "text",
-     "box": {
-      "x": 64,
-      "y": 431,
+      "y": 449,
       "w": 657,
       "h": 105
      },
@@ -320,7 +355,31 @@
      "kind": "link",
      "box": {
       "x": 1046,
-      "y": 7909,
+      "y": 7945,
+      "w": 141,
+      "h": 54
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b12",
+     "quote": "send up an SOS to your elected leaders",
+     "kind": "text",
+     "box": {
+      "x": 64,
+      "y": 449,
+      "w": 657,
+      "h": 105
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l44",
+     "quote": "Get started with advocacy",
+     "kind": "link",
+     "box": {
+      "x": 1046,
+      "y": 7945,
       "w": 141,
       "h": 54
      },
@@ -340,14 +399,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b54",
-     "quote": "Sign up for our newsletter",
+     "ref": "b52",
+     "quote": "Insights in your inbox",
      "kind": "text",
      "box": {
-      "x": 850,
-      "y": 5333,
-      "w": 231,
-      "h": 24
+      "x": 800,
+      "y": 5035,
+      "w": 319,
+      "h": 110
      },
      "position": "lower"
     },
@@ -357,7 +416,31 @@
      "kind": "link",
      "box": {
       "x": 800,
-      "y": 5315,
+      "y": 5351,
+      "w": 331,
+      "h": 60
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b52",
+     "quote": "Insights in your inbox",
+     "kind": "text",
+     "box": {
+      "x": 800,
+      "y": 5035,
+      "w": 319,
+      "h": 110
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l30",
+     "quote": "Sign up for our newsletter",
+     "kind": "link",
+     "box": {
+      "x": 800,
+      "y": 5351,
       "w": 331,
       "h": 60
      },
@@ -369,7 +452,7 @@
      "kind": "text",
      "box": {
       "x": 246,
-      "y": 7168,
+      "y": 7204,
       "w": 582,
       "h": 33
      },
@@ -383,14 +466,14 @@
    "label": "Explore our full data hub",
    "evidence": [
     {
-     "ref": "l11",
+     "ref": "b13",
      "quote": "Explore our full data hub",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 64,
-      "y": 570,
-      "w": 319,
-      "h": 60
+      "x": 114,
+      "y": 607,
+      "w": 219,
+      "h": 24
      },
      "position": "first_screen"
     },
@@ -400,7 +483,7 @@
      "kind": "link",
      "box": {
       "x": 64,
-      "y": 570,
+      "y": 589,
       "w": 319,
       "h": 60
      },
@@ -409,26 +492,20 @@
    ]
   },
   "primary_audience": {
-   "status": "refereed",
-   "reason": "The page is mostly blog posts, reports and data 'to help you understand transportation spending and policy' (b19, b44, b67 'new to transportation? Start here'), with no single institutional audience; b44 does not single out funders or partners.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "value": "general",
+   "status": "agreed",
+   "value": "institutions",
    "evidence": [
     {
-     "ref": "b19",
-     "quote": "Explore the latest blog posts from T4A with expert analysis and updates",
+     "ref": "b12",
+     "quote": "Explore spending vs. reality in our new State of the System data hub",
      "kind": "text",
      "box": {
-      "x": 212,
-      "y": 911,
-      "w": 885,
-      "h": 68
+      "x": 64,
+      "y": 449,
+      "w": 657,
+      "h": 105
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b44",
@@ -436,11 +513,23 @@
      "kind": "text",
      "box": {
       "x": 212,
-      "y": 4128,
+      "y": 4164,
       "w": 911,
       "h": 68
      },
      "position": "lower"
+    },
+    {
+     "ref": "s0",
+     "note": "first screen promotes a federal spending data hub and policy statistics; menu offers data hub, insights and resources, membership and a professionals' conference (TCamp DC)",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -468,7 +557,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "headline, button and two stat cards on a pale gradient with faint abstract shapes; no photo",
+     "note": "text on a pastel gradient with two blue stat cards; no photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -480,7 +569,7 @@
     },
     {
      "ref": "s0",
-     "note": "headline and two dark-blue statistic cards (54%, 29%) on a pale abstract shapes background; no photo",
+     "note": "headline and two statistic cards (54%, 79%) on a pastel background of abstract shapes, no photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -498,7 +587,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "two large statistic cards (54%, 29%) on abstract shapes",
+     "note": "headline, button and two statistic cards on abstract flag-coloured shapes",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -510,7 +599,7 @@
     },
     {
      "ref": "s0",
-     "note": "type and data cards over abstract coloured shapes (i10 header-shapes.svg)",
+     "note": "type and statistic cards on abstract coloured shapes",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -523,29 +612,23 @@
    ]
   },
   "people_pictured": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "i3 is a photo of a person seen from behind at a board, visible in s1.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "lower",
    "evidence": [
     {
      "ref": "i3",
-     "note": "TransportationCamp event flyer with a photo of an attendee seen from behind",
+     "note": "TCamp DC promo graphic with a photo of a person seen from behind writing on a board, right side",
      "kind": "image",
      "box": {
       "x": 212,
-      "y": 1979,
-      "w": 488,
-      "h": 255
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i3",
-     "note": "TransportationCamp DC event graphic with a photo of adult attendees, seen from behind, pinning notes on a board",
-     "kind": "image",
-     "box": {
-      "x": 212,
-      "y": 1979,
+      "y": 2016,
       "w": 488,
       "h": 255
      },
@@ -568,25 +651,25 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a data hub with statistic cards about traffic deaths; the problem figures are the lead, not the organisation's results.",
-   "Page is organised around policy products: data hub, three named principles, reauthorization proposals, reports.",
-   "A 'Numbers tell the story' band repeats problem statistics, each linked to a report; no code captures problem statistics as a device.",
-   "Promotes an own conference (TransportationCamp DC) to a professional audience; no donor-style appeals beyond a menu Donate link.",
-   "Donate link in the footer goes to the parent Smart Growth America; the organisation is a program of that body."
+   "First screen pairs a campaign headline with two stat cards (54% of traffic deaths; 79% of voters), both framing a problem or public opinion rather than the organisation's results.",
+   "A 'Numbers tell the story' band repeats the pattern: figures on emissions, lane-miles and displacement are all problem statistics linked to its own reports.",
+   "The page promotes an annual conference (TransportationCamp DC) with a ticket button, an events promotion the codebook only partly captures (buy).",
+   "Its three numbered principles and a reauthorization policy-proposal block present a policy agenda in place of programmes or beneficiaries; no people are shown.",
+   "It is a program of Smart Growth America; the donate link goes to the parent's donate page and the parent logo sits in the footer."
   ],
   "coder_b": [
-   "Problem statistics lead the page: the hero stat cards (54% and 29% of traffic deaths) and a 'Numbers tell the story' band (190MMT, 30,511 lane-miles, over 1M displaced) quantify the policy problem, not the organisation's work. No code records problem statistics.",
-   "The advocacy is pinned to a legislative calendar: the reauthorization law 'expires in September 2026', and the page offers the organisation's own proposals for the replacement bill.",
-   "An onboarding path for newcomers: an outlined 'Start here' button in the nav and a 'Looking for a good starting point?' section near the end.",
-   "T4America is 'a program of Smart Growth America'. The parent's logo sits in the footer and the footer Donate link goes to the parent's donation page. No code records a parent or fiscal-sponsor relationship.",
-   "'Become a member' appears in the top nav. Membership in an advocacy group is neither a donation ask nor volunteering, so no code captures it.",
-   "says_where was coded present from the 'TCamp DC' event name. The US focus is otherwise only implicit (federal spending, the House, 'all 50 states')."
+   "The hero places two large problem statistics (54% of traffic deaths, 79% of voters) beside the headline, and a later 'Numbers tell the story' section repeats the pattern. Every figure on the page describes the transport system, not the organisation's own work.",
+   "The homepage is organised around a legislative calendar: the surface transportation law expiring in September 2026 and the organisation's reauthorization proposals.",
+   "The organisation presents itself as a programme of Smart Growth America. The footer Donate link goes to the parent's donation page, and the parent's logo sits beside its own. No code captures this parent relationship.",
+   "An annual ticketed convening (TransportationCamp DC) gets its own homepage section, which casts the organisation as a convener of professionals.",
+   "A 'Start here' button in the menu and a 'Looking for a good starting point?' section onboard newcomers to the policy area. This is an explainer path, not a giving path.",
+   "People appear mainly as illustrations (drawn figures, cars). No photo shows the people affected by transport policy."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

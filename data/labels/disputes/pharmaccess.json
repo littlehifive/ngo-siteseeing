@@ -1,0 +1,108 @@
+{
+ "site_id": "pharmaccess",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "Building the Future of Healthcare in Africa",
+      "valid": true,
+      "y": 376,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "Building the Future of Healthcare in Africa",
+      "valid": true,
+      "y": 376,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "16.500clinics",
+      "valid": true,
+      "y": 1505,
+      "position": "lower"
+     },
+     {
+      "ref": "b17",
+      "quote": "210million euro",
+      "valid": true,
+      "y": 1505,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "16.500clinics have improved the quality of their services",
+      "span": [
+       "b15",
+       "b16"
+      ],
+      "valid": true,
+      "y": 1505,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "health worker in scrubs takes a baby's temperature while the smiling mother holds the child",
+      "valid": true,
+      "y": 161,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "nurse in scrubs holding a thermometer to a baby on his mother's lap",
+      "valid": true,
+      "y": 161,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

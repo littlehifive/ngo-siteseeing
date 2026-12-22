@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b19 says it runs a youth refuge in Bondi housing up to 10 young people.",
-   "coder_b": "Programme-delivery charity: b19 describes its youth refuge in Bondi housing young people aged 13 to 17, and b40 says it is a registered charity."
+   "coder_a": "Youth homelessness service: b19 describes a refuge housing 13-17 year olds.",
+   "coder_b": "Programme-delivery NGO: b19 says its youth refuge in Bondi houses young people aged 13 to 17, and b13 frames its work as responding to youth homelessness."
   }
  },
  "codes": {
@@ -61,14 +61,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "50 years badge on first screen reads 'Continuing to Support Youth Homelessness'",
-     "kind": "image",
+     "ref": "s0",
+     "note": "drawn text beside 50-years mark: 'Continuing to Support Youth Homelessness'",
+     "kind": "segment",
      "box": {
-      "x": 1181,
-      "y": 671,
-      "w": 211,
-      "h": 181
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
@@ -86,7 +86,7 @@
     },
     {
      "ref": "i2",
-     "note": "badge on the hero photo, bottom right: '50 YEARS Continuing to Support Youth Homelessness'",
+     "note": "50 YEARS badge, bottom right of s0, reads 'Continuing to Support Youth Homelessness'",
      "kind": "image",
      "box": {
       "x": 1181,
@@ -110,7 +110,7 @@
     },
     {
      "ref": "b28",
-     "quote": "male victim-survivors of domestic and family violence across NSW",
+     "quote": "supports male victim-survivors of domestic and family violence across NSW",
      "kind": "text",
      "box": {
       "x": 771,
@@ -183,18 +183,6 @@
      "position": "lower"
     },
     {
-     "ref": "b28",
-     "quote": "across NSW",
-     "kind": "text",
-     "box": {
-      "x": 771,
-      "y": 4138,
-      "w": 562,
-      "h": 50
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b19",
      "quote": "located in Bondi",
      "kind": "text",
@@ -244,7 +232,7 @@
     },
     {
      "ref": "b9",
-     "quote": "Our programs and services help these young people find the help they need",
+     "quote": "Our programs and services help these young people",
      "kind": "text",
      "box": {
       "x": 32,
@@ -288,20 +276,8 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "567 Young people received help from our services in 2023-2024",
+   "value": "567 young people received help from our services in 2023-2024",
    "evidence": [
-    {
-     "ref": "b32",
-     "quote": "567",
-     "kind": "text",
-     "box": {
-      "x": 659,
-      "y": 4610,
-      "w": 122,
-      "h": 92
-     },
-     "position": "lower"
-    },
     {
      "ref": "b33",
      "quote": "Young people received help from our services in 2023-2024",
@@ -345,32 +321,32 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "'50 YEARS' badge bottom right of hero",
-     "kind": "image",
+     "ref": "s0",
+     "note": "50 YEARS mark bottom right of hero",
+     "kind": "segment",
      "box": {
-      "x": 1181,
-      "y": 671,
-      "w": 211,
-      "h": 181
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "b12",
-     "quote": "for over 48 years",
+     "ref": "b30",
+     "quote": "48 yrs",
      "kind": "text",
      "box": {
-      "x": 322,
-      "y": 1417,
-      "w": 796,
-      "h": 119
+      "x": 150,
+      "y": 4610,
+      "w": 201,
+      "h": 92
      },
      "position": "lower"
     },
     {
      "ref": "i2",
-     "note": "hero badge reading '50 YEARS Continuing to Support Youth Homelessness'",
+     "note": "large '50 YEARS' badge at bottom right of the hero in s0",
      "kind": "image",
      "box": {
       "x": 1181,
@@ -413,7 +389,7 @@
    "evidence": [
     {
      "ref": "b44",
-     "quote": "you guys have changed my life for the better",
+     "quote": "changed my life for the better",
      "kind": "text",
      "box": {
       "x": 315,
@@ -425,7 +401,7 @@
     },
     {
      "ref": "b38",
-     "quote": "find a safe place to live and build a better future",
+     "quote": "has helped thousands of young people – residential and non-residential – find a safe place to live",
      "kind": "text",
      "box": {
       "x": 810,
@@ -436,14 +412,14 @@
      "position": "lower"
     },
     {
-     "ref": "b38",
-     "quote": "Caretakers Cottage has helped thousands of young people – residential and non-residential – find a safe place to live",
+     "ref": "b43",
+     "quote": "Without you guys, I may have never fully recovered from my experience in hospital and may not be alive today",
      "kind": "text",
      "box": {
-      "x": 810,
-      "y": 5307,
-      "w": 549,
-      "h": 77
+      "x": 315,
+      "y": 6364,
+      "w": 758,
+      "h": 104
      },
      "position": "lower"
     }
@@ -456,7 +432,7 @@
    "evidence": [
     {
      "ref": "b43",
-     "quote": "Without you guys, I may have never fully recovered from my experience in hospital",
+     "quote": "may not be alive today to share my story",
      "kind": "text",
      "box": {
       "x": 315,
@@ -467,20 +443,8 @@
      "position": "lower"
     },
     {
-     "ref": "b45",
-     "quote": "Vincent",
-     "kind": "text",
-     "box": {
-      "x": 447,
-      "y": 6649,
-      "w": 80,
-      "h": 29
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b43",
-     "quote": "Without you guys, I may have never fully recovered from my experience in hospital",
+     "quote": "I may have never fully recovered from my experience in hospital",
      "kind": "text",
      "box": {
       "x": 315,
@@ -529,17 +493,59 @@
    "evidence": []
   },
   "ratings_awards": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b42",
+     "quote": "Australia Service of Excellence Standard (ASES) accredited",
+     "kind": "text",
+     "box": {
+      "x": 1019,
+      "y": 5955,
+      "w": 341,
+      "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b41",
+     "quote": "accredited by the Office of the Childrens Guardian",
+     "kind": "text",
+     "box": {
+      "x": 547,
+      "y": 5955,
+      "w": 345,
+      "h": 130
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b42",
+     "quote": "Caretakers is Australia Service of Excellence Standard (ASES) accredited",
+     "kind": "text",
+     "box": {
+      "x": 1019,
+      "y": 5955,
+      "w": 341,
+      "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "s3",
+     "note": "ASES Service Excellence Certificate logo on the right-hand accreditation card",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 4500,
+      "w": 1440,
+      "h": 1800
+     },
+     "position": "lower"
+    }
+   ]
   },
   "press": {
    "status": "agreed",
@@ -559,18 +565,6 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l7",
-     "quote": "DONATE",
-     "kind": "link",
-     "box": {
-      "x": 32,
-      "y": 623,
-      "w": 169,
-      "h": 51
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "l6",
      "quote": "DONATE NOW",
      "kind": "link",
@@ -579,6 +573,18 @@
       "y": 26,
       "w": 170,
       "h": 38
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l7",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 32,
+      "y": 623,
+      "w": 169,
+      "h": 51
      },
      "position": "first_screen"
     },
@@ -654,18 +660,6 @@
       "h": 51
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "filled yellow DONATE button under the hero headline, left; 'Watch video' beside it is a plain text link",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -674,28 +668,16 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "b48",
-     "quote": "A small donation can really help our organisation make a huge difference",
-     "kind": "text",
+     "ref": "l7",
+     "quote": "DONATE",
+     "kind": "link",
      "box": {
-      "x": 347,
-      "y": 7061,
-      "w": 745,
-      "h": 50
+      "x": 32,
+      "y": 623,
+      "w": 169,
+      "h": 51
      },
-     "position": "lower"
-    },
-    {
-     "ref": "b48",
-     "quote": "A small donation can really help our organisation make a huge difference in a young persons life.",
-     "kind": "text",
-     "box": {
-      "x": 347,
-      "y": 7061,
-      "w": 745,
-      "h": 50
-     },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "l7",
@@ -706,6 +688,18 @@
       "y": 623,
       "w": 169,
       "h": 51
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l6",
+     "quote": "DONATE NOW",
+     "kind": "link",
+     "box": {
+      "x": 1238,
+      "y": 26,
+      "w": 170,
+      "h": 38
      },
      "position": "first_screen"
     }
@@ -730,7 +724,7 @@
    "evidence": [
     {
      "ref": "b37",
-     "quote": "Laurie and Sara Matthews",
+     "quote": "Laurie and Sara Matthews, together with the help of their family and local community, established",
      "kind": "text",
      "box": {
       "x": 810,
@@ -742,7 +736,7 @@
     },
     {
      "ref": "b37",
-     "quote": "Laurie and Sara Matthews, together with the help of their family and local community, established what would become one of the very first Youth Refuges in New South Wales.",
+     "quote": "Laurie and Sara Matthews, together with the help of their family and local community, established what would become one of the very first Youth Refuges in New South Wales",
      "kind": "text",
      "box": {
       "x": 810,
@@ -760,7 +754,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "full-bleed dark-tinted photo of a young man in a red beanie against a brick wall",
+     "note": "full-bleed photo of a young man in a red beanie against a brick wall",
      "kind": "image",
      "box": {
       "x": 0,
@@ -772,7 +766,7 @@
     },
     {
      "ref": "i1",
-     "note": "full-bleed photo of a young man in a beanie and hooded jacket against a brick wall",
+     "note": "full-screen photo (1440x904) of a young man in a beanie and hoodie against a brick wall",
      "kind": "image",
      "box": {
       "x": 0,
@@ -789,26 +783,26 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "i1",
-     "note": "portrait of a young man looking at camera; stock photo",
-     "kind": "image",
+     "ref": "s0",
+     "note": "young man looking at camera, presented as a young person in need",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": -2,
+      "y": 0,
       "w": 1440,
-      "h": 904
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i1",
-     "note": "a young man (a stock photo) presented as one of the 'young people in need' the headline names",
-     "kind": "image",
+     "ref": "s0",
+     "note": "young man in a red beanie and hooded jacket, right half, beside the headline 'Helping young people in need'",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": -2,
+      "y": 0,
       "w": 1440,
-      "h": 904
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -821,7 +815,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "young man in beanie, hero",
+     "note": "young man in hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -832,26 +826,50 @@
      "position": "first_screen"
     },
     {
-     "ref": "i1",
-     "note": "young man against a brick wall",
-     "kind": "image",
+     "ref": "s2",
+     "note": "program card photos of young people",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": -2,
+      "y": 2700,
       "w": 1440,
-      "h": 904
+      "h": 1800
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "s0",
+     "note": "young man in the hero photo",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i4",
-     "note": "young woman working at a desk",
+     "note": "woman working at a desk",
      "kind": "image",
      "box": {
       "x": 767,
       "y": 1058,
       "w": 289,
       "h": 289
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i7",
+     "note": "teenage boy cooking at a stove",
+     "kind": "image",
+     "box": {
+      "x": 32,
+      "y": 3642,
+      "w": 672,
+      "h": 422
      },
      "position": "lower"
     }
@@ -870,7 +888,7 @@
    "evidence": [
     {
      "ref": "b43",
-     "quote": "Without you guys, I may have never fully recovered from my experience in hospital",
+     "quote": "Without you guys, I may have never fully recovered",
      "kind": "text",
      "box": {
       "x": 315,
@@ -882,7 +900,7 @@
     },
     {
      "ref": "b43",
-     "quote": "Without you guys, I may have never fully recovered from my experience in hospital",
+     "quote": "Without you guys, I may have never fully recovered",
      "kind": "text",
      "box": {
       "x": 315,
@@ -909,25 +927,25 @@
  },
  "observations": {
   "coder_a": [
-   "Many images and the footer logo boxes did not load in the capture (blank areas in s2, s3, s4), so partner or accreditation logos may be missing from the evidence.",
-   "Hero headline is a plain 'Helping young people in need' with a '50 years' badge; first screen has both Donate and Watch Video buttons.",
-   "Hero person is a stock photo (istockphoto filename), not a client.",
-   "Accreditation statements (ACNC, Office of the Children's Guardian, ASES) are text-only; ASES coded as ratings_awards, a borderline call.",
-   "Stats include a demographic share (19.77% Indigenous clients), a diversity/inclusion signal no code captures; footer also has acknowledgement of country and LGBTIQ+ welcome statements."
+   "Hero carries a drawn '50 years' mark while the body text says 48 years; the page is inconsistent.",
+   "Programme cards use per-card colour blocks and stock-style portraits of young people from behind or in profile.",
+   "Demographic stat (19.77% Indigenous clients) is shown as a headline number.",
+   "Includes a statement welcoming LGBTIQ+ people and an Acknowledgement of Country in the footer.",
+   "Some pictured teenagers look about 13 or older; children_pictured set to false."
   ],
   "coder_b": [
-   "Large parts of the page (the programme cards, the About panel, the accreditation strip and the 'Every bit helps' donation panel) are blank in the screenshots, probably scroll-triggered content that never rendered; I coded them from the Blocks text.",
-   "Credibility comes from accreditation statements (ACNC registration, Office of the Children's Guardian, ASES service-excellence standard). I did not count them as ratings, but no code captures quality accreditation.",
-   "A client-demographics figure ('19.77 % of our clients were indigenous') reports who is served, not reach or outcome, and has no code.",
-   "The page reframes its issue ('youth homelessness ... a child protection matter, not simply an accommodation issue'), a reframing move the codebook does not record.",
-   "The footer carries an Acknowledgement of Country and an LGBTIQ+ inclusion pledge, inclusion statements likely common on Australian sites.",
-   "The hero photo is an iStock image (file name), so the person shown as served is a stock model, not a client."
+   "A '50 YEARS' anniversary badge sits on the hero while the text below says 'over 48 years' and '48 yrs', so the page gives two durations.",
+   "The stats strip reports the share of clients who are Indigenous (19.77%), a client-demographics figure no code records.",
+   "Footer and accreditation cards stress inclusion: an Acknowledgement of Country with Aboriginal and Torres Strait Islander flags, and an LGBTIQ+ welcome with pride flags.",
+   "Programme photos show teenagers who look 13 or older (cooking, standing in a park); no one clearly under 13 appears.",
+   "The closing donation block ('EVERY BIT HELPS!') offers only a phone number button rather than a donation link.",
+   "One programme (Safer Pathway) is described as a NSW Government program the charity delivers."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

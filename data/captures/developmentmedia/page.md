@@ -6,7 +6,7 @@
 - meta description: Development Media International (DMI) runs evidence-based media campaigns to change behaviours and improve lives in low-income countries.
 - html lang: en-GB
 - page height: 7882 px (first screen is y < 900)
-- captured: 2026-12-21T23:55:34+00:00
+- captured: 2026-12-22T03:58:17+00:00
 
 ## Segments (screenshots in data/raw/developmentmedia/seg/)
 

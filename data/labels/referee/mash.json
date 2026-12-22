@@ -1,7 +1,14 @@
 {
-  "site_id": "mash",
-  "model": "Claude Opus",
-  "decisions": {
-    "lead_frame": {"choice": "B", "reason": "The headline b14 says what MASH does for whom ('help you to experience good health, safety and emotional wellbeing' for women who sex work), and the hero photo shows outreach, so solution fits better than identity."}
+ "site_id": "mash",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "lead_frame": {
+   "choice": "A",
+   "reason": "b13 'help you to experience good health, safety and emotional wellbeing' says what the organisation does for service users, beyond 'we stand with'."
+  },
+  "primary_cta": {
+   "choice": "B",
+   "reason": "The hero has no button and the large tiles at the fold (b14 'I'd like to visit the MASH drop-in centre') are the most prominent actions, ahead of the small menu Donate."
   }
+ }
 }

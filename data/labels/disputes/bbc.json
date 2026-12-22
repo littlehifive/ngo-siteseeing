@@ -1,0 +1,51 @@
+{
+ "site_id": "bbc",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "news grid of headlines with a central Capitol photo covering about a sixth of the first screen, under the one-third threshold; a Korean Air advert fills the top band",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "lead-story photo of the US Capitol dome, centre of the first screen below the advert and header",
+      "valid": true,
+      "y": 512,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i43",
+      "note": "retro photo collage of a mother and two young children with a red wagon by a Christmas tree, on the Health card",
+      "valid": true,
+      "y": 8873,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

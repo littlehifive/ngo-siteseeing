@@ -1,9 +1,18 @@
 {
-  "site_id": "iyafp",
-  "model": "Claude Opus",
-  "decisions": {
-    "hero_media": {"choice": "A", "reason": "The hero is a static Divi fullwidth header over one background photo (i16); the dots on the right edge (l27-l34, labels 0-7) are the theme's fixed section side-nav (et_pb_side_nav), not slide controls."},
-    "hero_subject": {"choice": "A", "reason": "In s0 the two women wear IYAFP shirts and hold a hand-lettered 'Safe abortion' campaign sign, so they appear as the network's activists campaigning, not as recipients of a service."},
-    "children_pictured": {"choice": "A", "reason": "The girls in i5 (Madagascar CSE post) hold up menstrual pads and look like adolescents of about 13 or older; no image on the page clearly shows anyone under about 13."}
+ "site_id": "iyafp",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "primary_audience": {
+   "choice": "B",
+   "reason": "l9 'Join Us' to a membership of young advocates and b10 network framing address activists."
+  },
+  "hero_subject": {
+   "choice": "A",
+   "reason": "i16 shows two members holding a handwritten 'Safe abortion' sign, i.e. campaigning."
+  },
+  "children_pictured": {
+   "choice": "B",
+   "reason": "s2 Madagascar story photo shows children behind an IYAFP banner."
   }
+ }
 }

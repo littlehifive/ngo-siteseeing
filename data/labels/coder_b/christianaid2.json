@@ -1,0 +1,78 @@
+{
+  "site_id": "christianaid2",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "International development and advocacy NGO: b10 asks donors to help a farmer rebuild her farm, b25 runs a 'make polluters pay' campaign, and b13 says it exists to end poverty."},
+  "codes": {
+    "headline": {"value": "Christmas Appeal", "evidence": [{"ref": "b9", "quote": "Christmas Appeal"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "communities already experiencing poverty face the greatest consequences"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "support a mother like Donnay to rebuild her farm and feed her family"}
+    ]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "Christian Aid exists to create a world where everyone can live a full life, free from poverty."}
+    ]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b9", "quote": "Christmas Appeal"},
+      {"ref": "b10", "quote": "please support a mother like Donnay to rebuild her farm and feed her family"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "please support a mother like Donnay to rebuild her farm and feed her family"},
+      {"ref": "b24", "quote": "Stand with Donnay"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l9", "quote": "Donate now"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "l16", "quote": "Find out more"},
+      {"ref": "l20", "quote": "Take action with us"}
+    ]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "Receive updates about our work"},
+      {"ref": "l36", "quote": "Subscribe"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate now", "evidence": [{"ref": "l9", "quote": "Donate now"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b10", "quote": "please support a mother like Donnay"},
+      {"ref": "l9", "quote": "Donate now"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i8", "note": "full-width header video (1232x692) of two women working a field, appeal box overlaid lower left"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i8", "note": "two women bent over planting in a farm field, presented as farmers like Donnay the appeal supports"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i8", "note": "women farming in the hero video"},
+      {"ref": "i3", "note": "woman standing in the doorway of a mud-brick home, waving"},
+      {"ref": "i5", "note": "group of adults making Christmas craft decorations around a table"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The UK homepage reuses the Irish site's hero (same video, appeal and Donnay framing) but drops all funder and standard logos and every place name, so says_where is absent here.",
+    "Donnay is used across three registers on one page: a donation appeal, a 'Stand with Donnay' craftivism campaign and a petition about polluters paying, tying giving and advocacy to one named person.",
+    "A Christmas TV advert built from children's drawings is promoted as a content item, a brand-campaign signal the codebook does not record.",
+    "'Pray' is a top-level menu item, a faith call no code captures.",
+    "Where the people pictured live appears only in alt text and behind an image-credit (i) icon, so it does not count for says_where."
+  ]
+}

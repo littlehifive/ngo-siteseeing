@@ -1,0 +1,1252 @@
+{
+ "site_id": "mstrust",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Donor-funded UK charity giving information, a helpline and support to people with MS (b16, b30, b43).",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Health support charity: b30 says its helpline gives free, confidential information and support to people affected by MS in the UK.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Expert support.",
+      "valid": true,
+      "kind": "text",
+      "y": 290,
+      "box": {
+       "x": 24,
+       "y": 290,
+       "w": 425,
+       "h": 70
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "For every MS.",
+      "valid": true,
+      "kind": "text",
+      "y": 355,
+      "box": {
+       "x": 24,
+       "y": 355,
+       "w": 361,
+       "h": 70
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Expert support. For every MS. For every day.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Expert support. For every MS. For every day.",
+      "span": [
+       "b13",
+       "b14",
+       "b15"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 290,
+      "box": {
+       "x": 24,
+       "y": 290,
+       "w": 425,
+       "h": 200
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Expert support. For every MS. For every day.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Expert support. For every MS. For every day."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "everyone living with MS",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "everyone living with MS",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b30",
+      "quote": "people affected by multiple sclerosis in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2448,
+      "box": {
+       "x": 48,
+       "y": 2448,
+       "w": 373,
+       "h": 106
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Contact our MS helpline",
+      "valid": true,
+      "kind": "text",
+      "y": 35,
+      "box": {
+       "x": 620,
+       "y": 35,
+       "w": 188,
+       "h": 22
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l2",
+      "quote": "Contact our MS helpline",
+      "valid": true,
+      "kind": "link",
+      "y": 34,
+      "box": {
+       "x": 584,
+       "y": 34,
+       "w": 224,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b30",
+      "quote": "MS Trust's Helpline offers free, confidential information and support for people affected by multiple sclerosis in the UK.",
+      "valid": true,
+      "kind": "text",
+      "y": 2448,
+      "box": {
+       "x": 48,
+       "y": 2448,
+       "w": 373,
+       "h": 106
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "people affected by multiple sclerosis in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2448,
+      "box": {
+       "x": 48,
+       "y": 2448,
+       "w": 373,
+       "h": 106
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "people affected by multiple sclerosis in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2448,
+      "box": {
+       "x": 48,
+       "y": 2448,
+       "w": 373,
+       "h": 106
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "We exist to give everyone living with MS the knowledge and confidence",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "We exist to give everyone living with MS the knowledge and confidence they need to feel more in control of their MS today and every day.",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Expert support.",
+      "valid": true,
+      "kind": "text",
+      "y": 290,
+      "box": {
+       "x": 24,
+       "y": 290,
+       "w": 425,
+       "h": 70
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "We exist to give everyone living with MS",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Expert support. For every MS. For every day.",
+      "span": [
+       "b13",
+       "b14",
+       "b15"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 290,
+      "box": {
+       "x": 24,
+       "y": 290,
+       "w": 425,
+       "h": 200
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "We exist to give everyone living with MS the knowledge and confidence they need",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b53",
+      "quote": "Frances' story",
+      "valid": true,
+      "kind": "text",
+      "y": 3695,
+      "box": {
+       "x": 992,
+       "y": 3695,
+       "w": 216,
+       "h": 43
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b53",
+      "quote": "Frances' story",
+      "valid": true,
+      "kind": "text",
+      "y": 3695,
+      "box": {
+       "x": 992,
+       "y": 3695,
+       "w": 216,
+       "h": 43
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b54",
+      "quote": "Frances was diagnosed with MS and finally found answers to what was causing her difficulties",
+      "valid": true,
+      "kind": "text",
+      "y": 3745,
+      "box": {
+       "x": 992,
+       "y": 3745,
+       "w": 395,
+       "h": 149
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 34,
+      "box": {
+       "x": 1312,
+       "y": 34,
+       "w": 67,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "Give support",
+      "valid": true,
+      "kind": "text",
+      "y": 603,
+      "box": {
+       "x": 218,
+       "y": 603,
+       "w": 114,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 22,
+      "box": {
+       "x": 1276,
+       "y": 22,
+       "w": 140,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l18",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 1778,
+      "box": {
+       "x": 875,
+       "y": 1778,
+       "w": 159,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "there are loads of ways you can fundraise for MS Trust",
+      "valid": true,
+      "kind": "text",
+      "y": 3061,
+      "box": {
+       "x": 520,
+       "y": 3061,
+       "w": 383,
+       "h": 85
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "there are loads of ways you can fundraise for MS Trust",
+      "valid": true,
+      "kind": "text",
+      "y": 3061,
+      "box": {
+       "x": 520,
+       "y": 3061,
+       "w": 383,
+       "h": 85
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l23",
+      "quote": "Find a fundraising event",
+      "valid": true,
+      "kind": "link",
+      "y": 3162,
+      "box": {
+       "x": 520,
+       "y": 3162,
+       "w": 267,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b55",
+      "quote": "Sign up to updates from us",
+      "valid": true,
+      "kind": "text",
+      "y": 4117,
+      "box": {
+       "x": 104,
+       "y": 4117,
+       "w": 505,
+       "h": 49
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b55",
+      "quote": "Sign up to updates from us",
+      "valid": true,
+      "kind": "text",
+      "y": 4117,
+      "box": {
+       "x": 104,
+       "y": 4117,
+       "w": 505,
+       "h": 49
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l28",
+      "quote": "Sign up",
+      "valid": true,
+      "kind": "link",
+      "y": 4118,
+      "box": {
+       "x": 1196,
+       "y": 4118,
+       "w": 140,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Get support",
+      "valid": true,
+      "kind": "link",
+      "y": 591,
+      "box": {
+       "x": 24,
+       "y": 591,
+       "w": 157,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Get support"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Get support",
+      "valid": true,
+      "kind": "link",
+      "y": 591,
+      "box": {
+       "x": 24,
+       "y": 591,
+       "w": 157,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Get support"
+   },
+   "status": "agreed",
+   "value": "get_help",
+   "label": "Get support"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "everyone living with MS",
+      "valid": true,
+      "kind": "text",
+      "y": 499,
+      "box": {
+       "x": 24,
+       "y": 499,
+       "w": 491,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "Get support",
+      "valid": true,
+      "kind": "link",
+      "y": 591,
+      "box": {
+       "x": 24,
+       "y": 591,
+       "w": 157,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Get support",
+      "valid": true,
+      "kind": "link",
+      "y": 591,
+      "box": {
+       "x": 24,
+       "y": 591,
+       "w": 157,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l2",
+      "quote": "Contact our MS helpline",
+      "valid": true,
+      "kind": "link",
+      "y": 34,
+      "box": {
+       "x": 584,
+       "y": 34,
+       "w": 224,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of a woman holding a mug in a living room on the right half of the hero, beside yellow text panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "large photo of a young woman holding a mug at home, right half of the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 216,
+      "box": {
+       "x": 616,
+       "y": 216,
+       "w": 800,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young woman drinking coffee, looking away from camera",
+      "valid": true,
+      "kind": "image",
+      "y": 216,
+      "box": {
+       "x": 616,
+       "y": 216,
+       "w": 800,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "stock-style photo of a young woman drinking coffee, with no caption or role",
+      "valid": true,
+      "kind": "image",
+      "y": 216,
+      "box": {
+       "x": 616,
+       "y": 216,
+       "w": 800,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young woman holding a mug",
+      "valid": true,
+      "kind": "image",
+      "y": 216,
+      "box": {
+       "x": 616,
+       "y": 216,
+       "w": 800,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young woman drinking coffee",
+      "valid": true,
+      "kind": "image",
+      "y": 216,
+      "box": {
+       "x": 616,
+       "y": 216,
+       "w": 800,
+       "h": 500
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i8",
+      "note": "nurse with an older patient in a hospital room",
+      "valid": true,
+      "kind": "image",
+      "y": 1467,
+      "box": {
+       "x": 104,
+       "y": 1467,
+       "w": 691,
+       "h": 420
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Support services (helpline, WhatsApp, drug comparison tool, Facebook group) are shown as four distinct entry points, before the ways to give.",
+   "A seasonal Christmas appeal banner ('gift of independence') interrupts the support content in the middle of the page.",
+   "Gifts in wills is a standalone ask card, with the claim 'no government funding' used as a reason to give.",
+   "The CEO's appointment to chair another body is shown as the first news item; leadership appears only in a news teaser."
+  ],
+  "coder_b": [
+   "The helpline is promoted in the header with its freephone number on every view, a service-first signal for people seeking help.",
+   "Content is segmented by where a person is on the MS journey (worried you have MS, newly diagnosed, treatments), a triage-style layout no code captures.",
+   "Interactive tools sit on the homepage: a disease-modifying-drug comparison aid and a peer-support Facebook group.",
+   "A seasonal Christmas appeal ('Give the gift of independence') is placed between the service sections, not in the hero.",
+   "The legacy card says 'With no government funding', using funding independence as a reason to give.",
+   "Most photos look like stock images (iStock filenames), and only one named person with MS (Frances) appears."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

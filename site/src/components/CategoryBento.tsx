@@ -37,7 +37,9 @@ export default function CategoryBento({ summary, codebook, sites }: { summary: S
               {opts.map((o, i) => (
                 <li key={o.value} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1">
                   <span className="text-[14px] text-muted">{o.label}</span>
-                  <span className="font-mono text-[13px] text-ink tnum">{o.n}</span>
+                  <span className="font-mono text-[13px] text-ink tnum" title={`${o.n} of ${n}`}>
+                    {o.n > 0 && (100 * o.n) / Math.max(n, 1) < 0.5 ? "<1" : Math.round((100 * o.n) / Math.max(n, 1))}%
+                  </span>
                   <span
                     className={`col-span-2 block h-1.5 ${i === 0 ? "bg-accent-fill" : "bg-ink/25"}`}
                     style={{ width: `${(o.n / Math.max(n, 1)) * 100}%` }}

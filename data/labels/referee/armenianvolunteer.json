@@ -1,7 +1,14 @@
 {
   "site_id": "armenianvolunteer",
-  "model": "Claude Opus",
+  "model": "Claude Sonnet",
   "decisions": {
-    "says_who": {"choice": "B", "reason": "b16 'full-service internship and volunteer placement organization' describes the type of organisation, not a population it serves, and volunteers are supporters, which the exclude rules leave out."}
+    "says_who": {
+      "choice": "B",
+      "reason": "b31 volunteers from 58 countries and b19 1,600 partner organisations name the participants and organisations it serves."
+    },
+    "hero_subject": {
+      "choice": "A",
+      "reason": "s0 a volunteer holding seedlings under 'Become a volunteer today' is shown doing the work."
+    }
   }
 }

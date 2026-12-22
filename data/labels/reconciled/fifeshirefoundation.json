@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Local charitable trust giving direct hardship grants to people in Nelson Tasman (b43 'gives assistance to local people in hardship'); borderline grantmaker but mainly direct aid."
+   "reason": "Local charitable trust giving hardship grants directly to people in Nelson Tasman: b43 'assistance to local people in hardship and domestic crisis'; despite 'Foundation' in its name it is not a funder of other charities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Donor-funded local charity that gives hardship grants directly to individuals: b43 'a Charitable Trust that gives assistance to local people in hardship and domestic crisis'; despite the name it is not mainly a funder of other organisations."
+   "reason": "Local hardship-relief charity: b43 'gives assistance to local people in hardship and domestic crisis', with individuals applying to it directly for help (l14 'Apply'), so its grants are direct relief rather than grantmaking to other charities.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "white headline text drawn inside the hero image, right of the Big Give logo",
+      "note": "white text drawn on the hero image, right of the Big Give logo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large white text drawn inside the hero banner image, centre-right over a Christmas tree photo",
+      "note": "white text drawn in the hero image over a Christmas tree photo, right of the 'Big Give' gift graphic",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -101,22 +103,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero banner text 'Helping local families in hardship have a joyful Christmas'",
+      "ref": "s0",
+      "note": "hero image text 'Helping local families in hardship'",
       "valid": true,
-      "kind": "image",
-      "y": 144,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 144,
+       "y": 0,
        "w": 1440,
-       "h": 513
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "b17",
-      "quote": "people in hardship and domestic crisis",
+      "quote": "people in hardship and domestic crisis go directly those in need in Nelson Tasman",
       "valid": true,
       "kind": "text",
       "y": 1298,
@@ -125,20 +127,6 @@
        "y": 1298,
        "w": 771,
        "h": 48
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b43",
-      "quote": "local people in hardship and domestic crisis",
-      "valid": true,
-      "kind": "text",
-      "y": 3519,
-      "box": {
-       "x": 726,
-       "y": 3519,
-       "w": 558,
-       "h": 45
       },
       "position": "lower"
      }
@@ -154,20 +142,6 @@
    "coder_a": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b17",
-      "quote": "100% of donations designated for grants to assist people in hardship",
-      "valid": true,
-      "kind": "text",
-      "y": 1298,
-      "box": {
-       "x": 152,
-       "y": 1298,
-       "w": 771,
-       "h": 48
-      },
-      "position": "lower"
-     },
      {
       "ref": "b22",
       "quote": "Our grants pay for goods and services from local businesses and suppliers",
@@ -252,7 +226,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "Hardship grants helping people across Nelson Tasman",
+      "quote": "across Nelson Tasman",
       "valid": true,
       "kind": "text",
       "y": 918,
@@ -265,16 +239,16 @@
       "position": "lower"
      },
      {
-      "ref": "b17",
-      "quote": "go directly those in need in Nelson Tasman",
+      "ref": "b20",
+      "quote": "helps people in Nelson/Tasman",
       "valid": true,
       "kind": "text",
-      "y": 1298,
+      "y": 1687,
       "box": {
        "x": 152,
-       "y": 1298,
-       "w": 771,
-       "h": 48
+       "y": 1687,
+       "w": 318,
+       "h": 45
       },
       "position": "lower"
      }
@@ -341,7 +315,7 @@
      },
      {
       "ref": "b35",
-      "quote": "Since 1993 our aim remains the same, to help people in crisis, and to help people make longer term changes in their lives.",
+      "quote": "our aim remains the same, to help people in crisis, and to help people make longer term changes in their lives",
       "valid": true,
       "kind": "text",
       "y": 2603,
@@ -367,7 +341,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Christmas appeal headline with large Donate Now button",
+      "note": "hero appeal 'Helping local families in hardship have a joyful Christmas' with a DONATE NOW button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -387,7 +361,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Big Give Christmas appeal banner: 'Helping local families in hardship have a joyful Christmas' with a DONATE NOW button",
+      "note": "Christmas 'Big Give' appeal: 'Helping local families in hardship have a joyful Christmas' with a large DONATE NOW button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -440,7 +414,7 @@
     ],
     "present": true,
     "position": "first_screen",
-    "value": "help more than 16,000 locals since 1993"
+    "value": "16,000+ locals helped since 1993"
    },
    "coder_b": {
     "type": "presence",
@@ -476,12 +450,12 @@
     ],
     "present": true,
     "position": "first_screen",
-    "value": "help more than 16,000 locals since 1993"
+    "value": "more than 16,000 locals since 1993"
    },
    "status": "agreed",
    "present": true,
    "position": "first_screen",
-   "value": "help more than 16,000 locals since 1993"
+   "value": "16,000+ locals helped since 1993"
   },
   "claim_places": {
    "coder_a": {
@@ -675,9 +649,24 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "Thank you so much for your kind help in paying for my teeth to be done, my licence, and food vouchers.",
+      "valid": true,
+      "kind": "text",
+      "y": 3079,
+      "box": {
+       "x": 328,
+       "y": 3079,
+       "w": 794,
+       "h": 279
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -700,7 +689,9 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -899,7 +890,7 @@
      },
      {
       "ref": "s0",
-      "note": "Donate Now button in hero",
+      "note": "DONATE NOW button in hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -934,7 +925,7 @@
      },
      {
       "ref": "s0",
-      "note": "DONATE NOW button drawn in the hero banner, centre",
+      "note": "large 'DONATE NOW' button drawn in the hero image, centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -947,16 +938,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l10",
+      "ref": "b24",
       "quote": "Donate Now",
       "valid": true,
-      "kind": "link",
-      "y": 2001,
+      "kind": "text",
+      "y": 2023,
       "box": {
-       "x": 783,
-       "y": 2001,
-       "w": 333,
-       "h": 70
+       "x": 900,
+       "y": 2023,
+       "w": 99,
+       "h": 24
       },
       "position": "lower"
      }
@@ -1019,20 +1010,6 @@
        "h": 19
       },
       "position": "lower"
-     },
-     {
-      "ref": "l29",
-      "quote": "Sign Up",
-      "valid": true,
-      "kind": "link",
-      "y": 4868,
-      "box": {
-       "x": 1070,
-       "y": 4868,
-       "w": 126,
-       "h": 68
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1083,28 +1060,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large pill button Donate Now in hero image",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "donate",
-    "label": "Donate Now"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "large filled DONATE NOW button in the hero banner below the headline",
+      "note": "large pill button DONATE NOW in the hero image, lower left of the photo panel",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1120,27 +1076,76 @@
     "value": "donate",
     "label": "DONATE NOW"
    },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "magenta 'DONATE NOW' pill in the hero, below the Christmas headline, the largest button on screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l8",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 46,
+      "box": {
+       "x": 1285,
+       "y": 46,
+       "w": 118,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
    "status": "agreed",
    "value": "donate",
-   "label": "Donate Now"
+   "label": "DONATE NOW"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "Donate in any amount",
+      "ref": "s0",
+      "note": "Christmas appeal with DONATE NOW button",
       "valid": true,
-      "kind": "text",
-      "y": 1914,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 152,
-       "y": 1914,
-       "w": 263,
-       "h": 100
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "l8",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 46,
+      "box": {
+       "x": 1285,
+       "y": 46,
+       "w": 118,
+       "h": 52
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1149,32 +1154,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "Donate in any amount",
+      "ref": "s0",
+      "note": "Christmas giving appeal with DONATE NOW, Donate menu button and stats on money given",
       "valid": true,
-      "kind": "text",
-      "y": 1914,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 152,
-       "y": 1914,
-       "w": 263,
-       "h": 100
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
-     },
-     {
-      "ref": "b23",
-      "quote": "ensuring 100% of the money you donate will go where it’s needed",
-      "valid": true,
-      "kind": "text",
-      "y": 2072,
-      "box": {
-       "x": 152,
-       "y": 2072,
-       "w": 530,
-       "h": 45
-      },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1251,7 +1242,7 @@
      },
      {
       "ref": "b23",
-      "quote": "Our administration costs are covered by generous sponsors",
+      "quote": "ensuring 100% of the money you donate will go where it’s needed",
       "valid": true,
       "kind": "text",
       "y": 2072,
@@ -1293,20 +1284,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b40",
-      "quote": "Peter Verstappen (Chair)",
-      "valid": true,
-      "kind": "text",
-      "y": 2971,
-      "box": {
-       "x": 783,
-       "y": 2971,
-       "w": 599,
-       "h": 70
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b37",
       "quote": "Our Trustees",
       "valid": true,
@@ -1317,6 +1294,20 @@
        "y": 2773,
        "w": 232,
        "h": 55
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b40",
+      "quote": "Peter Verstappen (Chair)",
+      "valid": true,
+      "kind": "text",
+      "y": 2971,
+      "box": {
+       "x": 783,
+       "y": 2971,
+       "w": 599,
+       "h": 70
       },
       "position": "lower"
      }
@@ -1369,7 +1360,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "blurred Christmas tree and bauble photo behind headline, right two-thirds",
+      "note": "photo of a Christmas tree bauble and lights behind the appeal text, right two-thirds of the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1388,8 +1379,22 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "i2",
+      "note": "hero banner: Christmas tree photo with overlaid text beside a 'Big Give' gift graphic",
+      "valid": true,
+      "kind": "image",
+      "y": 144,
+      "box": {
+       "x": 0,
+       "y": 144,
+       "w": 1440,
+       "h": 513
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "s0",
-      "note": "wide banner image: photo of a Christmas tree and bauble on the right two-thirds, Big Give gift graphic on the left",
+      "note": "photo occupies the right two-thirds of the hero band, over a third of the screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1413,7 +1418,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "glitter bauble and tree branches, no people",
+      "note": "gold bauble and tree lights, no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1432,16 +1437,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "close-up photo of a gold Christmas bauble and tree lights; no people",
+      "ref": "s0",
+      "note": "close-up of a gold Christmas bauble and fairy lights on a tree, no people",
       "valid": true,
-      "kind": "image",
-      "y": 144,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 144,
+       "y": 0,
        "w": 1440,
-       "h": 513
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1457,7 +1462,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "group photo of volunteers beside golf carts",
+      "note": "group of volunteers and trustees with golf buggies at a fundraising event",
       "valid": true,
       "kind": "image",
       "y": 1480,
@@ -1466,20 +1471,6 @@
        "y": 1480,
        "w": 715,
        "h": 352
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "trustees and team group photo",
-      "valid": true,
-      "kind": "image",
-      "y": 2481,
-      "box": {
-       "x": 37,
-       "y": 2481,
-       "w": 677,
-       "h": 519
       },
       "position": "lower"
      }
@@ -1492,7 +1483,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "photo of five adults standing by golf carts at a club event",
+      "note": "group of people posing with golf carts outside a clubhouse",
       "valid": true,
       "kind": "image",
       "y": 1480,
@@ -1506,7 +1497,7 @@
      },
      {
       "ref": "i4",
-      "note": "group photo of trustees and team in branded T-shirts",
+      "note": "trustees and team in branded T-shirts",
       "valid": true,
       "kind": "image",
       "y": 2481,
@@ -1520,7 +1511,7 @@
      },
      {
       "ref": "i5",
-      "note": "two women standing by Fifeshire banners outside a clubhouse",
+      "note": "two women standing beside Fifeshire banners",
       "valid": true,
       "kind": "image",
       "y": 3397,
@@ -1563,7 +1554,7 @@
     "evidence": [
      {
       "ref": "b41",
-      "quote": "Thank you so much for your kind help in paying for my teeth to be done",
+      "quote": "Life has been such a struggle lately and we appreciate everything you have done for me and my little family.",
       "valid": true,
       "kind": "text",
       "y": 3079,
@@ -1607,20 +1598,19 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a seasonal Christmas appeal with a 'Big Give' campaign logo; the headline exists only inside the hero image.",
-   "A 'Our impact since 1993' stat strip (money, grants count, 100%) sits straight under the hero.",
-   "The 100% of donations to grants claim is repeated several times, with admin costs covered by sponsors.",
-   "Donation tiers are translated into weekly-to-yearly totals ('$5 adds up to $260/year') with what each buys.",
-   "The recipient testimonial is anonymous and unattributed; I counted it as beneficiary voice but not as a story.",
-   "A carousel slide is hidden off-screen per the capture note."
+   "Hero is a seasonal Big Give Christmas appeal; the headline and Donate Now button are drawn into one image, not in Blocks.",
+   "Page stresses that 100% of donations go to grants, because sponsors cover admin costs; a 'where your money goes' claim up front.",
+   "Donation ladder maps $5, $10 and $20 a week to concrete purchases (food, a fridge, glasses).",
+   "Testimonial is an unattributed thank-you from a recipient; coded as story and voice because it recounts what the grant paid for.",
+   "Hyper-local framing (Nelson Tasman, 'locals looking out for locals') rather than a global cause."
   ],
   "coder_b": [
-   "The hero is a seasonal campaign banner ('Big Give' Christmas appeal) with its own campaign logo; seasonal or campaign branding of the hero is not captured by any code.",
-   "The '100% of donations go to grants, admin covered by sponsors' message is repeated three times (stat panel, b17, b23); a zero-overhead promise is a distinct trust signal from published financials.",
-   "A gift ladder ($5/$10/$20 per week, annualised, each mapped to a purchase such as food, a fridge or eye tests) shows what a donation buys; no code records 'what your gift buys' framing.",
-   "Two audiences are served side by side: 'Apply for help' is the first nav item and a closing card, next to the donor asks.",
-   "Strong localism ('Locals looking out for locals', 'Looking out for locals'): local identity is the core message, not a cause or population.",
-   "The only story is an unattributed one-paragraph testimonial (b41); I coded it as both ev_story and beneficiary_voice, but an anonymous quote as a 'story' is borderline."
+   "A seasonal 'Big Give' Christmas campaign graphic takes over the hero, with its headline and button drawn into one image.",
+   "The '100% of donations go to grants' promise, with administration paid by sponsors, appears three times; overhead-free giving is a central selling point.",
+   "A donation ladder turns weekly gifts ($5, $10, $20) into annual totals and concrete purchases (food, a fridge, eye tests and glasses).",
+   "All twelve trustees and team are named in a caption under a group photo, a fuller leadership disclosure than most homepages give.",
+   "Hyper-local framing ('Locals looking out for locals') and 'Apply for help' first in the menu address people in need as well as donors.",
+   "Scope was judged in: the grants go to individuals who apply for hardship help, so this is direct relief, although the name says 'Foundation' and the page also mentions supporting organisations."
   ]
  },
  "models": {

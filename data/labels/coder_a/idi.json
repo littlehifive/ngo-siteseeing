@@ -1,50 +1,230 @@
 {
-  "site_id": "idi",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Multilateral-body arm: b44 says it is part of INTOSAI (the international organisation of national audit institutions) and its clients are government audit offices; borderline, since b35 calls it a not-for-profit implementing body."},
-  "codes": {
-    "headline": {"value": "INTOSAI Development Initiative", "evidence": [{"ref": "b9", "quote": "INTOSAI Development Initiative"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b35", "quote": "Supreme Audit Institutions (SAIs) in developing countries"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b35", "quote": "support Supreme Audit Institutions (SAIs) in developing countries to sustainably enhance their performance and capacity"}, {"ref": "b97", "quote": "A Professional Qualification for SAI Auditors"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b31", "quote": "four Arab region Supreme Audit Institutions"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b9", "quote": "INTOSAI Development Initiative"}, {"ref": "b10", "quote": "Independent, credible, and sustainable Supreme Audit Institutions"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "value": "40th anniversary ... 25th year based in Norway", "evidence": [{"ref": "b13", "quote": "40th anniversary of strengthening Supreme Audit Institutions"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "hero has only the name and a tagline; no button on the first screen"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b35", "quote": "IDI is mandated to support Supreme Audit Institutions (SAIs)"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i17", "note": "full-bleed blurred blue photo of a glass globe on a desk behind the headline"}]},
-    "hero_subject": {"value": "objects", "evidence": [{"ref": "s0", "note": "glass globe showing Africa and Europe, no people"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "photo of a crowd of delegates at an Oslo anniversary event"}, {"ref": "i9", "note": "staff group photo on steps"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "idi",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": false,
+  "reason": "Body attached to an intergovernmental organisation: b44 'We are part of the International Organisation of Supreme Audit Institutions (INTOSAI)', serving government audit offices.",
+  "excluded_as": "government"
+ },
+ "codes": {
+  "headline": {
+   "value": "INTOSAI Development Initiative",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "INTOSAI Development Initiative"
+    }
+   ]
   },
-  "observations": [
-    "The beneficiaries are government audit offices, so the 'people served' framing used by the codebook does not fit; the page speaks only to institutions.",
-    "The hero is the organisation's own name at 115px, with an abstract tagline about 'better societies and improved lives' and no button.",
-    "Large share of the page is a catalogue of about 25 named initiatives (acronyms) and downloadable handbooks, a programme-portfolio style.",
-    "A 40th-anniversary block takes the prime spot below the hero; anniversary framing is a recurring homepage device.",
-    "Footer carries 'Report a Threat' and 'Voice a Concern' whistleblowing links, a safeguarding/accountability signal not in the codebook."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "Supreme Audit Institutions"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b97",
+     "quote": "A Professional Qualification for SAI Auditors"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "four Arab region Supreme Audit Institutions"
+    },
+    {
+     "ref": "b67",
+     "quote": "African Regional Initiative for Strengthening SAI Effectiveness"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "40th anniversary of strengthening Supreme Audit Institutions"
+    },
+    {
+     "ref": "b14",
+     "quote": "40 years of strengthening SAIs worldwide"
+    }
+   ]
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i5",
+     "note": "crowd of delegates at an Oslo event"
+    },
+    {
+     "ref": "i9",
+     "note": "group photo of IDI staff on steps"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "INTOSAI Development Initiative"
+    },
+    {
+     "ref": "b10",
+     "quote": "Independent, credible, and sustainable Supreme Audit Institutions"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no hero button; only menu links on the first screen"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "Supreme Audit Institutions"
+    },
+    {
+     "ref": "l7",
+     "quote": "IDI LMS"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i17",
+     "note": "blue-tinted full-width photo of a glass globe on a desk"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "objects",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "glass globe showing continents, right half"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "The first screen is a name plus tagline over a stock globe photo with no button; the 40th anniversary is the first content block.",
+  "Audience is government audit institutions; the page lists about thirty acronymed initiatives (AQMS, ARISE, PESA) as the programme catalogue.",
+  "Publications are shown as covers with download links, with partners (Transparency International, OECD) visible on the covers.",
+  "No donation, newsletter or volunteer ask; 'Get involved' leads to careers and tenders."
+ ]
 }

@@ -5,7 +5,7 @@
 - title: Y Care International – Putting communities in the driving seat
 - html lang: en-GB
 - page height: 7043 px (first screen is y < 900)
-- captured: 2026-12-22T00:11:29+00:00
+- captured: 2026-12-22T04:11:37+00:00
 
 ## Segments (screenshots in data/raw/ycareinternational/seg/)
 

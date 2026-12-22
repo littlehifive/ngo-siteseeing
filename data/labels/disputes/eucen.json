@@ -1,28 +1,63 @@
 {
  "site_id": "eucen",
  "disputes": {
-  "says_what": {
-   "question": "Does the homepage say concretely what the organisation does?",
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "solution",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "We represent this educational level in Europe through our research, lobbying and activities.",
+      "ref": "b20",
+      "quote": "Strengthening University Lifelong Learning in Europe",
       "valid": true,
-      "y": 680,
+      "y": 276,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Strengthening University Lifelong Learning in Europe",
+      "valid": true,
+      "y": 276,
       "position": "first_screen"
      },
      {
-      "ref": "b78",
-      "quote": "allows us to share exclusive information with our members",
+      "ref": "b21",
+      "quote": "eucen is the largest multidisciplinary association for University Lifelong Learning in Europe",
       "valid": true,
-      "y": 5510,
-      "position": "lower"
+      "y": 680,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three adults bending over a document, smiling, blue duotone",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "adult learners working at a desk with a tutor leaning over them, presented as university lifelong learners",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
      }
     ]
    }

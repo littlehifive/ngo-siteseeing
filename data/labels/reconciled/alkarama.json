@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy organisation: b2 'Combating injustice in the Arab World since 2004' and b16 shows it referring detention cases to the UN."
+   "reason": "Human rights advocacy NGO: b2 says it combats injustice in the Arab World and b15 says it refers detention cases to the UN Human Rights Committee.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Human rights advocacy NGO: b2 'Combating injustice in the Arab World since 2004' and b16 says it refers detention cases to the UN Human Rights Committee."
+   "reason": "Human rights advocacy NGO: b15 'Alkarama refers the arbitrary detention of Judge Béchir Akremi to the UN Human Rights Committee'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -83,7 +85,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b16",
+      "ref": "b15",
       "quote": "Alkarama refers the arbitrary detention of Judge Béchir Akremi to the UN Human Rights Committee",
       "valid": true,
       "kind": "text",
@@ -104,7 +106,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b16",
+      "ref": "b15",
       "quote": "Alkarama refers the arbitrary detention of Judge Béchir Akremi to the UN Human Rights Committee",
       "valid": true,
       "kind": "text",
@@ -118,7 +120,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b47",
+      "ref": "b42",
       "quote": "Alkarama has documented hundreds of cases of enforced disappearance",
       "valid": true,
       "kind": "text",
@@ -145,7 +147,7 @@
     "evidence": [
      {
       "ref": "b2",
-      "quote": "Arab World",
+      "quote": "Combating injustice in the Arab World since 2004",
       "valid": true,
       "kind": "text",
       "y": 14,
@@ -179,7 +181,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b16",
+      "ref": "b15",
       "quote": "TUNISIA: Alkarama refers the arbitrary detention",
       "valid": true,
       "kind": "text",
@@ -222,58 +224,44 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "Featured",
+      "ref": "b2",
+      "quote": "Combating injustice in the Arab World since 2004",
       "valid": true,
       "kind": "text",
-      "y": 269,
+      "y": 14,
       "box": {
-       "x": 135,
-       "y": 269,
-       "w": 104,
-       "h": 33
+       "x": 45,
+       "y": 14,
+       "w": 498,
+       "h": 29
       },
       "position": "first_screen"
      }
     ],
-    "value": "news"
+    "value": "identity"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "Featured",
+      "ref": "b2",
+      "quote": "Combating injustice in the Arab World since 2004",
       "valid": true,
       "kind": "text",
-      "y": 269,
+      "y": 14,
       "box": {
-       "x": 135,
-       "y": 269,
-       "w": 104,
-       "h": 33
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b12",
-      "quote": "Tunisia: Court of Appeal Increases Sentences Against Rached Ghannouchi",
-      "valid": true,
-      "kind": "text",
-      "y": 555,
-      "box": {
-       "x": 135,
-       "y": 555,
-       "w": 228,
-       "h": 77
+       "x": 45,
+       "y": 14,
+       "w": 498,
+       "h": 29
       },
       "position": "first_screen"
      }
     ],
-    "value": "news"
+    "value": "identity"
    },
    "status": "agreed",
-   "value": "news"
+   "value": "identity"
   },
   "claim_reach": {
    "coder_a": {
@@ -416,29 +404,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "Judge Béchir Akremi",
-      "valid": true,
-      "kind": "text",
-      "y": 555,
-      "box": {
-       "x": 668,
-       "y": 555,
-       "w": 227,
-       "h": 77
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b16",
-      "quote": "Alkarama refers the arbitrary detention of Judge Béchir Akremi",
+      "ref": "b15",
+      "quote": "TUNISIA: Alkarama refers the arbitrary detention of Judge Béchir Akremi to the UN Human Rights Committee",
       "valid": true,
       "kind": "text",
       "y": 555,
@@ -451,7 +418,42 @@
       "position": "first_screen"
      },
      {
-      "ref": "b26",
+      "ref": "i4",
+      "note": "portrait of Judge Béchir Akremi on the featured case card",
+      "valid": true,
+      "kind": "image",
+      "y": 350,
+      "box": {
+       "x": 668,
+       "y": 350,
+       "w": 237,
+       "h": 197
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Alkarama refers the arbitrary detention of Judge Béchir Akremi to the UN Human Rights Committee",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 668,
+       "y": 555,
+       "w": 227,
+       "h": 77
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b21",
       "quote": "Yemeni national Mohsen Al-Awlaki regains his freedom after more than five years in detention",
       "valid": true,
       "kind": "text",
@@ -596,7 +598,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l75",
+      "ref": "l71",
       "quote": "Support Us",
       "valid": true,
       "kind": "link",
@@ -610,8 +612,8 @@
       "position": "lower"
      },
      {
-      "ref": "i22",
-      "note": "banner 'Support our work: Donate now to support human rights around the world' in the footer",
+      "ref": "i20",
+      "note": "footer banner reading Support Our Work, Donate now to support human rights around the world",
       "valid": true,
       "kind": "image",
       "y": 2083,
@@ -631,10 +633,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l75",
-      "quote": "Support Us",
+      "ref": "i20",
+      "note": "footer banner 'SUPPORT OUR WORK - DONATE NOW TO SUPPORT HUMAN RIGHTS AROUND THE WORLD'",
       "valid": true,
-      "kind": "link",
+      "kind": "image",
       "y": 2083,
       "box": {
        "x": 135,
@@ -645,10 +647,10 @@
       "position": "lower"
      },
      {
-      "ref": "i22",
-      "note": "footer banner 'SUPPORT OUR WORK - DONATE NOW TO SUPPORT HUMAN RIGHTS AROUND THE WORLD' beside a photo of two girls",
+      "ref": "l71",
+      "quote": "Support Us",
       "valid": true,
-      "kind": "image",
+      "kind": "link",
       "y": 2083,
       "box": {
        "x": 135,
@@ -722,16 +724,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b77",
+      "ref": "l60",
       "quote": "Need Help ?",
       "valid": true,
-      "kind": "text",
-      "y": 266,
+      "kind": "link",
+      "y": 247,
       "box": {
-       "x": 975,
-       "y": 266,
-       "w": 91,
-       "h": 22
+       "x": 935,
+       "y": 247,
+       "w": 171,
+       "h": 60
       },
       "position": "first_screen"
      }
@@ -743,7 +745,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l64",
+      "ref": "l60",
       "quote": "Need Help ?",
       "valid": true,
       "kind": "link",
@@ -769,7 +771,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b11",
+      "ref": "b10",
       "quote": "Featured",
       "valid": true,
       "kind": "text",
@@ -781,15 +783,9 @@
        "h": 33
       },
       "position": "first_screen"
-     }
-    ],
-    "value": "general"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
+     },
      {
-      "ref": "b22",
+      "ref": "b17",
       "quote": "News",
       "valid": true,
       "kind": "text",
@@ -801,18 +797,24 @@
        "h": 45
       },
       "position": "first_screen"
-     },
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
      {
-      "ref": "b79",
-      "quote": "Advocacy",
+      "ref": "s0",
+      "note": "first screen is a Featured news row, a News section by region and an Advocacy news list",
       "valid": true,
-      "kind": "text",
-      "y": 494,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 935,
-       "y": 494,
-       "w": 113,
-       "h": 33
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -879,27 +881,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no hero: three small featured-article thumbnails with text overlays",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "other"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "no hero image: a 'Featured' row of three small news thumbnails, a News list and an Advocacy column of text",
+      "note": "no hero image: a Featured row of three small news cards with headline images under a dark tagline bar and menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -914,7 +896,28 @@
     ],
     "value": "text"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no hero image; a news grid with three small thumbnail cards and text lists",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "agreed",
+   "value": "text"
   },
   "hero_subject": {
    "coder_a": {
@@ -922,7 +925,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "portraits of detained or prosecuted individuals Alkarama works on",
+      "note": "portraits of a political figure and a judge on the featured news cards, plus an illustration of scales",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -935,27 +938,27 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "no single dominant visual; small news thumbnails of individual men",
+      "ref": "i2",
+      "note": "portrait of Rached Ghannouchi, a detainee whose sentence is the subject of the first featured item",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 350,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 135,
+       "y": 350,
+       "w": 237,
+       "h": 197
       },
       "position": "first_screen"
      }
     ],
-    "value": "none"
+    "value": "people_served"
    },
    "status": "dispute"
   },
@@ -964,29 +967,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "three featured photos of named individuals (Ghannouchi, a judge) with Arabic text overlays",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "i2",
-      "note": "portrait of Rached Ghannouchi in a news thumbnail",
+      "note": "portrait photo of Rached Ghannouchi on a featured card",
       "valid": true,
       "kind": "image",
       "y": 350,
@@ -1000,7 +982,42 @@
      },
      {
       "ref": "i4",
-      "note": "photo of Judge Béchir Akremi speaking at a desk",
+      "note": "photo of a judge at a desk",
+      "valid": true,
+      "kind": "image",
+      "y": 350,
+      "box": {
+       "x": 668,
+       "y": 350,
+       "w": 237,
+       "h": 197
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "portrait photo of Rached Ghannouchi",
+      "valid": true,
+      "kind": "image",
+      "y": 350,
+      "box": {
+       "x": 135,
+       "y": 350,
+       "w": 237,
+       "h": 197
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "photo of Judge Béchir Akremi speaking",
       "valid": true,
       "kind": "image",
       "y": 350,
@@ -1025,8 +1042,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "footer banner photo of two young girls",
+      "ref": "i20",
+      "note": "photo of two young girls in the footer Support Our Work banner",
       "valid": true,
       "kind": "image",
       "y": 2083,
@@ -1046,8 +1063,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "two young girls in the 'Support our work' footer banner",
+      "ref": "i20",
+      "note": "footer Support Us banner showing two young girls",
       "valid": true,
       "kind": "image",
       "y": 2083,
@@ -1087,23 +1104,23 @@
  },
  "observations": {
   "coder_a": [
-   "No hero; first screen is a news and case grid sorted by region (Gulf, Maghreb, Mashreq, Nile) and topic.",
-   "Slogan sits in a dark strip above the logo and is the only statement of purpose.",
-   "A prominent orange 'Need Help ?' button addresses victims or families seeking help, not donors.",
-   "Donate banner appears only in the footer; articles are in Arabic, French and English mixed.",
-   "Individual cases are told as news items about named detainees; coded as ev_story, which is a judgement call."
+   "The page is a news and case-update portal arranged by region (Gulf, Maghreb, Mashreq, Nile) and by UN advocacy; the organisation describes itself only through the one-line tagline.",
+   "Content is trilingual (English, French, Arabic) with Arabic-only video cards, signalling a regional audience.",
+   "Individual detainees named in headlines are the main emotional device: each news card carries a named detainee's photo and status (detained, released, abducted).",
+   "A 'Need Help ?' button, aimed at victims of violations and their families, is the most prominent button, ahead of the donation banner at the bottom.",
+   "No impact claims, numbers or credibility signals appear at all."
   ],
   "coder_b": [
-   "The first screen has no hero: it opens on a dated news feed sorted by region (Gulf, Maghreb, Mashreq, Nile), so the regional taxonomy is the main framing device.",
-   "Headline taken as the tagline strip b2; the biggest type is the section label 'News', and the codebook does not say whether section labels can be headlines.",
-   "Named individual detainees (Ghannouchi, Akremi, Al-Awlaki) appear as case files with portraits; release news ('regains his freedom') reads as an outcome but is not attributed to the organisation in the visible text.",
-   "A prominent 'Need Help ?' button addresses victims and families directly on the first screen, while the page otherwise reads as news; a service-user entry point beside a news feed has no code.",
-   "Content is trilingual (English, French, Arabic) and mixed on the page, with Arabic-only video titles and thumbnails.",
-   "The donation ask appears only once, as a footer banner image ('Support our work'), with no donate item in the menu."
+   "News is organised by sub-region (Gulf, Maghreb, Mashreq, Nile), so the homepage reads as a regional case tracker.",
+   "Named individual detainees and their cases fill almost every thumbnail; advocacy is case-based and addressed to UN mechanisms.",
+   "A prominent orange 'Need Help ?' button invites victims to make contact, an intake channel placed above all other content.",
+   "The page is trilingual and the English homepage carries Arabic-only video titles.",
+   "The only donation ask is a single banner above the footer.",
+   "hero_subject: the largest images are thumbnails of detainees, one of them a politician; coded people_served because they are presented as victims of arbitrary detention."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

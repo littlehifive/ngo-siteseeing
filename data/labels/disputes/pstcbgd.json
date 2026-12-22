@@ -1,69 +1,23 @@
 {
  "site_id": "pstcbgd",
  "disputes": {
-  "headline": {
-   "question": "What is the main headline on the first screen?",
-   "A": {
-    "value": "Who we are",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "Who we are",
-      "valid": true,
-      "y": 340,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": null,
-    "evidence": []
-   }
-  },
-  "financials": {
-   "question": "Does the homepage show or link to financial information?",
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
    "A": {
     "present": true,
     "evidence": [
      {
-      "ref": "l21",
-      "quote": "Audit Reports",
+      "ref": "b18",
+      "quote": "PSTC champions sexual and reproductive health, rights, and justice by delivering inclusive, innovative, quality services",
       "valid": true,
-      "y": 3736,
-      "position": "one_click"
+      "y": 2288,
+      "position": "lower"
      }
     ]
    },
    "B": {
     "present": false,
     "evidence": []
-   }
-  },
-  "hero_subject": {
-   "question": "What does the dominant first-screen visual show?",
-   "A": {
-    "value": "graphic",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "type on colour fields; the only images are the tops of two illustrated thematic-area icons",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "none",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "no dominant visual on the first screen",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
    }
   }
  }

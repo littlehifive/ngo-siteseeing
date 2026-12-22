@@ -1,0 +1,17 @@
+{
+ "site_id": "impactinitiatives",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Humanitarian applied-research NGO: b12 'largest independent data provider in crisis contexts' with country operations (b23 Moldova)."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Applied research and data organisation for the aid sector: b12 calls it 'The world's largest independent data provider in crisis contexts', and the rest of the page is research news and a resource centre.",
+    "excluded_as": "think_tank"
+   }
+  }
+ }
+}

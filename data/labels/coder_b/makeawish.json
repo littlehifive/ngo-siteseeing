@@ -1,0 +1,89 @@
+{
+  "site_id": "makeawish",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Children's charity delivering a programme: b70 says it creates 'life-changing wishes for children with critical illnesses', with a referral route (b66 'Apply for a wish')."},
+  "codes": {
+    "headline": {"value": "Every Christmas begins with a wish", "evidence": [{"ref": "b4", "quote": "Every Christmas begins with a wish"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b5", "quote": "critically ill children"},
+      {"ref": "b70", "quote": "children with critical illnesses"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b6", "quote": "help grant more wishes this Christmas"},
+      {"ref": "b70", "quote": "life-changing wishes for children with critical illnesses"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b7", "quote": "around 134,000 children in the UK could be entitled to a wish"},
+      {"ref": "b25", "quote": "Make-A-Wish UK launches"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b4", "quote": "Every Christmas begins with a wish"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b7", "quote": "A wish revives a childhood stolen by critical illness. It brings light and joy to children and their loved ones and leaves a profound and lasting impact on all their lives."}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b35", "quote": "William"},
+      {"ref": "b39", "quote": "William's wish"},
+      {"ref": "b45", "quote": "Noor's wish"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l3", "quote": "Donate"},
+      {"ref": "b1", "quote": "TEXT WISH TO 70111 TO DONATE £3 A MONTH"},
+      {"ref": "l4", "quote": "Donate to help grant more wishes this Christmas"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Volunteer with us"},
+      {"ref": "b15", "quote": "Find a challenge"},
+      {"ref": "b18", "quote": "Fundraise for us"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b75", "quote": "Subscribe to our newsletter"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate to help grant more wishes this Christmas", "evidence": [{"ref": "l4", "quote": "Donate to help grant more wishes this Christmas"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "l4", "quote": "Donate to help grant more wishes this Christmas"},
+      {"ref": "b1", "quote": "TEXT WISH TO 70111 TO DONATE £3 A MONTH"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i14", "note": "autoplaying background video loop of a child in a bobble hat among Christmas lights, under a blue tint"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "a child in a white bobble hat and coat stands centre frame at a lit-up winter rink, presented in a wish appeal for critically ill children"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i14", "note": "hero video of a child in winter clothes"},
+      {"ref": "s1", "note": "cards show a volunteer holding a 'My time grants wishes' sign, marathon runners and fundraisers"},
+      {"ref": "s2", "note": "wish story cards with photos of William, Noor, Thomas and Millie"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i14", "note": "hero video shows a young child in a bobble hat"},
+      {"ref": "s2", "note": "wish cards picture William (11) in the snow and Thomas (3) in a hospital bed"}
+    ]},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "I wish to go on a UK holiday"},
+      {"ref": "b44", "quote": "I wish to be a scientist for the day"}
+    ]}
+  },
+  "observations": [
+    "A text-to-donate shortcode ('TEXT WISH TO 70111 TO DONATE £3 A MONTH') sits in the header and again in the footer.",
+    "Wish story cards label each child with first name, age and diagnosis, a medical framing of the people served.",
+    "The first screen leads with a problem statistic about eligibility ('around 134,000 children in the UK could be entitled to a wish') rather than the charity's own reach.",
+    "A referral route for families and professionals ('Apply for a wish', 'Refer a child') sits at the bottom of the page, separate from the donor asks.",
+    "Gifts in kind (goods, skills or services) are offered as a giving route alongside money, time and fundraising.",
+    "The whole first screen is a seasonal Christmas appeal takeover; lead_frame was coded news for the time-bound campaign slogan."
+  ]
+}

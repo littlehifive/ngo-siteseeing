@@ -1,35 +1,28 @@
 {
  "site_id": "witnessagainsttorture",
  "disputes": {
-  "lead_frame": {
-   "question": "What does the first screen lead with?",
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
    "A": {
-    "value": "news",
+    "value": "video",
     "evidence": [
      {
-      "ref": "b31",
-      "quote": "In Focus",
+      "ref": "s0",
+      "note": "embedded YouTube player with red play button fills the lower right of the first screen",
       "valid": true,
-      "y": 230,
-      "position": "first_screen"
-     },
-     {
-      "ref": "b32",
-      "quote": "Extend a helping hand to Guantanamo survivors",
-      "valid": true,
-      "y": 260,
+      "y": 0,
       "position": "first_screen"
      }
     ]
    },
    "B": {
-    "value": "ask",
+    "value": "text",
     "evidence": [
      {
-      "ref": "b32",
-      "quote": "Extend a helping hand to Guantanamo survivors",
+      "ref": "s0",
+      "note": "grey text panel and news list dominate; the YouTube embed at lower right covers about a quarter of the first screen",
       "valid": true,
-      "y": 260,
+      "y": 0,
       "position": "first_screen"
      }
     ]

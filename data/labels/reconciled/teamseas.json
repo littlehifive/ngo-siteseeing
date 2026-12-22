@@ -1,0 +1,1289 @@
+{
+ "site_id": "teamseas",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Fundraising campaign that passes money to other charities: b7 says 'Donate and support Ocean Conservancy and The Ocean Cleanup'.",
+   "excluded_as": "foundation"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Fundraising campaign for other charities: b7 asks visitors to 'Donate and support Ocean Conservancy and The Ocean Cleanup', the two partners that do the cleanup work.",
+   "excluded_as": "foundation"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "Verified POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Verified POUNDS OF TRASH REMOVED",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "Verified POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "34,080,191 Verified POUNDS OF TRASH REMOVED",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Verified POUNDS OF TRASH REMOVED"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "video title bar at the bottom of the first screen: 'Pounds of Trash Removed From Beaches, Rivers and The Ocean!!'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "Official Ocean and Beaches Partner",
+      "valid": true,
+      "kind": "text",
+      "y": 1940,
+      "box": {
+       "x": 390,
+       "y": 1940,
+       "w": 260,
+       "h": 55
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b9",
+      "quote": "Official Rivers Partner",
+      "valid": true,
+      "kind": "text",
+      "y": 1940,
+      "box": {
+       "x": 820,
+       "y": 1940,
+       "w": 200,
+       "h": 55
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "Verified POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "Verified POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Over 400,000 creators contributed",
+      "valid": true,
+      "kind": "text",
+      "y": 2189,
+      "box": {
+       "x": 192,
+       "y": 2189,
+       "w": 542,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Over 400,000 creators contributed",
+      "valid": true,
+      "kind": "text",
+      "y": 2189,
+      "box": {
+       "x": 192,
+       "y": 2189,
+       "w": 542,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "b5",
+      "quote": "POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "Verified POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "34,080,191",
+      "valid": true,
+      "kind": "text",
+      "y": 321,
+      "box": {
+       "x": 403,
+       "y": 321,
+       "w": 634,
+       "h": 148
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "POUNDS OF TRASH REMOVED",
+      "valid": true,
+      "kind": "text",
+      "y": 472,
+      "box": {
+       "x": 427,
+       "y": 472,
+       "w": 587,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "Ocean Conservancy logo labelled official ocean and beaches partner",
+      "valid": true,
+      "kind": "image",
+      "y": 1807,
+      "box": {
+       "x": 460,
+       "y": 1807,
+       "w": 120,
+       "h": 120
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "The Ocean Cleanup logo labelled official rivers partner",
+      "valid": true,
+      "kind": "image",
+      "y": 1807,
+      "box": {
+       "x": 860,
+       "y": 1807,
+       "w": 120,
+       "h": 120
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "Ocean Conservancy logo captioned 'Official Ocean and Beaches Partner'",
+      "valid": true,
+      "kind": "image",
+      "y": 1807,
+      "box": {
+       "x": 460,
+       "y": 1807,
+       "w": 120,
+       "h": 120
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "The Ocean Cleanup logo captioned 'Official Rivers Partner'",
+      "valid": true,
+      "kind": "image",
+      "y": 1807,
+      "box": {
+       "x": 860,
+       "y": 1807,
+       "w": 120,
+       "h": 120
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Donate and support Ocean Conservancy and The Ocean Cleanup",
+      "valid": true,
+      "kind": "text",
+      "y": 1670,
+      "box": {
+       "x": 262,
+       "y": 1670,
+       "w": 915,
+       "h": 62
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Donate and support Ocean Conservancy and The Ocean Cleanup to keep the movement going.",
+      "valid": true,
+      "kind": "text",
+      "y": 1670,
+      "box": {
+       "x": 262,
+       "y": 1670,
+       "w": 915,
+       "h": 62
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l4",
+      "quote": "OFFICIAL RIVERS PARTNER",
+      "valid": true,
+      "kind": "link",
+      "y": 1807,
+      "box": {
+       "x": 820,
+       "y": 1807,
+       "w": 200,
+       "h": 208
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Stay in Touch",
+      "valid": true,
+      "kind": "link",
+      "y": 3447,
+      "box": {
+       "x": 621,
+       "y": 3447,
+       "w": 198,
+       "h": 47
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "Stay in touch for future #Team projects!",
+      "valid": true,
+      "kind": "text",
+      "y": 3524,
+      "box": {
+       "x": 490,
+       "y": 3524,
+       "w": 460,
+       "h": 28
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Stay in Touch",
+      "valid": true,
+      "kind": "link",
+      "y": 3447,
+      "box": {
+       "x": 621,
+       "y": 3447,
+       "w": 198,
+       "h": 47
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "Stay in touch for future #Team projects!",
+      "valid": true,
+      "kind": "text",
+      "y": 3524,
+      "box": {
+       "x": 490,
+       "y": 3524,
+       "w": 460,
+       "h": 28
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen has only a hamburger menu button and a video player at the bottom edge; no call-to-action button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": ""
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no button on the first screen apart from the hamburger menu; the video's play control sits below the fold",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "agreed",
+   "value": "none",
+   "label": null
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "CONGRATULATIONS TO THE #TEAMSEAS COMMUNITY! 34M POUNDS!!",
+      "valid": true,
+      "kind": "text",
+      "y": 20,
+      "box": {
+       "x": -325,
+       "y": 20,
+       "w": 680,
+       "h": 22
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Donate and support Ocean Conservancy and The Ocean Cleanup",
+      "valid": true,
+      "kind": "text",
+      "y": 1670,
+      "box": {
+       "x": 262,
+       "y": 1670,
+       "w": 915,
+       "h": 62
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l6",
+      "quote": "OUR DONORS",
+      "valid": true,
+      "kind": "link",
+      "y": 2552,
+      "box": {
+       "x": 187,
+       "y": 2552,
+       "w": 130,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "drawn sunset over waves with a large counter 34,080,191 over it; a video player starts at the bottom edge",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "illustration"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-screen drawn night-to-sunset sky over cartoon ocean waves behind the counter",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "illustration"
+   },
+   "status": "agreed",
+   "value": "illustration"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "illustrated sea, sun and clouds",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "illustrated sea, setting sun, clouds and stars; small cut-out photo of two creators upper left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "small sticker with photo of two men at left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i11",
+      "note": "video thumbnail of Mark Rober and MrBeast on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 830,
+      "box": {
+       "x": 150,
+       "y": 830,
+       "w": 1140,
+       "h": 641
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "cut-out photo of Mark Rober and MrBeast in a badge, upper left of the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "video still of Mark Rober and MrBeast on a beach",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i9",
+      "note": "social post of children in TeamSeas shirts holding buckets of collected trash",
+      "valid": true,
+      "kind": "image",
+      "y": 2636,
+      "box": {
+       "x": 764,
+       "y": 2636,
+       "w": 482,
+       "h": 482
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "photo of a group of children holding trash buckets on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 2636,
+      "box": {
+       "x": 764,
+       "y": 2636,
+       "w": 482,
+       "h": 482
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "group of children, about 9 to 12, holding buckets of trash on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 2636,
+      "box": {
+       "x": 764,
+       "y": 2636,
+       "w": 482,
+       "h": 482
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "A scrolling orange banner above the header celebrates the goal; it is a victory notice, not an appeal.",
+   "A giant live-style counter (34,080,191 pounds) dominates the hero in place of a headline; I took the caption as the headline.",
+   "The campaign is fronted by two YouTube creators (Mark Rober, MrBeast) and a leaderboard of donors and teams, a creator-led fundraising model.",
+   "The goal is already met, so the donate ask is reframed as 'the work continues' and routed to two partner charities.",
+   "A creator-video carousel and social feed give user-generated content a large share of the page."
+  ],
+  "coder_b": [
+   "A completed, celebrity YouTuber-led fundraising campaign: the hero is a giant counter of verified pounds of trash removed with an 'Original goal met' badge, and a scrolling congratulations ticker; it could also be read as the archive of a finished project (inactive).",
+   "The cleanup counter doubles as a fundraising total ($1 per pound) but the page never states a money figure; I coded pounds of trash removed as an activity count, not an environmental outcome, which is arguable.",
+   "Community gamification dominates: donor leaderboards (Our Donors, Most Trash, Top Teams) and a carousel of creator videos ('Over 400,000 creators contributed').",
+   "The 'Ocean Conservancy' link under 'Donate and support' points to a petition URL on the partner's action platform; I did not count it as an advocacy ask because the visible text frames it as giving.",
+   "The organisation itself has no menu-visible about, team or finance information; credibility rests on the two named partner charities and the celebrity founders."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

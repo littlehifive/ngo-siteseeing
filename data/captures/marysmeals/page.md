@@ -6,7 +6,7 @@
 - meta description: Mary’s Meals serves nutritious school meals to children living in some of the world’s poorest communities. The promise of a good meal encourages hungry children into the classroom, and gives them energy to learn and thrive.
 - html lang: en
 - page height: 3890 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:28+00:00
+- captured: 2026-12-22T04:02:48+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/marysmeals/seg/)

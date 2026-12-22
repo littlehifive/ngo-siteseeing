@@ -1,22 +1,13 @@
 {
  "site_id": "asiam",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Autism charity running advice, support programmes and advocacy: b27 says it runs support programmes and an information line."
+  "reason": "Autism charity delivering advice, support programmes and advocacy: b27 says it runs child, family and adult support programmes and makes policy submissions."
  },
  "codes": {
-  "headline": {
-   "value": "Learn... As I Am",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Learn..."
-    }
-   ]
-  },
   "says_who": {
    "present": true,
    "evidence": [
@@ -39,23 +30,14 @@
    "present": true,
    "evidence": [
     {
-     "ref": "b1",
-     "quote": "Ireland's Autism Charity"
+     "ref": "b12",
+     "quote": "Ireland’s Autism charity"
     }
    ]
   },
   "mission_statement": {
    "present": false,
    "evidence": []
-  },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "AsIAm is Ireland’s Autism charity"
-    }
-   ]
   },
   "claim_reach": {
    "present": false,
@@ -149,29 +131,6 @@
     }
    ]
   },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Donate"
-    }
-   ],
-   "label": "Donate"
-  },
-  "primary_audience": {
-   "value": "service_users",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "How Can We Help?"
-    },
-    {
-     "ref": "b15",
-     "quote": "Autistic Adult"
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -181,24 +140,11 @@
    "evidence": []
   },
   "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "illustration",
+   "present": true,
    "evidence": [
     {
-     "ref": "s0",
-     "note": "hand-lettered pill shapes reading Learn... As I Am, heart and book line drawings on cream background"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "graphic",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "type and doodle graphics, no photo"
+     "ref": "b89",
+     "quote": "Governance"
     }
    ]
   },
@@ -207,7 +153,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "photo of a woman drawing with a young boy"
+     "note": "mother and young boy drawing together"
     }
    ]
   },
@@ -216,20 +162,87 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "young boy colouring with a woman"
+     "note": "young boy drawing with his mother"
     }
    ]
   },
   "beneficiary_voice": {
    "present": false,
    "evidence": []
+  },
+  "headline": {
+   "value": "Learn... As I Am",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "Learn..."
+    },
+    {
+     "ref": "b11",
+     "quote": "As I Am"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "Learn..."
+    },
+    {
+     "ref": "b11",
+     "quote": "As I Am"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "hand-lettered slogan bubbles on cream background with doodles, no photo"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "coloured speech-bubble type and heart icon"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "advice, resources, and guidance"
+    },
+    {
+     "ref": "b4",
+     "quote": "Advice & Guidance"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "Donate"
+    }
+   ],
+   "label": "Donate"
   }
  },
  "observations": [
-  "Hero is pure playful lettering (Learn... As I Am) with no photo; the brand's hand-drawn style carries the identity.",
-  "Audience routing on the homepage: four 'I am an autistic adult / parent / organisation / employer' tiles.",
-  "Phone line hours (Autism Information Line) are shown in the top bar, a service-access signal.",
-  "Only statistic is a problem stat in a speech bubble (1 in 20 school-going children are Autistic).",
-  "Events widget shows 'No items found', and the resource library promotes multilingual (Mandarin, Ukrainian) booklets."
+  "Audience self-selection tiles ('I Am An... Autistic Adult / Parent / Organisation / Employer') act as a navigation device by who the visitor is.",
+  "Information line hours are in the top bar; practical help (FAQs, resources in Mandarin and Ukrainian, ID card) takes more space than fundraising.",
+  "Autistic-led governance is stated in the About text; a stat about prevalence (1 in 20 school children) sits in a speech bubble.",
+  "Playful hand-lettered typography and bright colour bubbles as brand voice; hero has no photograph.",
+  "Upcoming Events block displays 'No items found.' on the live page."
  ]
 }

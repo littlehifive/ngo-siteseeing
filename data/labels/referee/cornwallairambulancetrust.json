@@ -1,10 +1,18 @@
 {
- "site_id": "cornwallairambulancetrust",
- "model": "Claude Opus",
- "decisions": {
-  "endorsement": {
-   "choice": "B",
-   "reason": "b34-b35 is a donation appeal from the charity's own Critical Care Paramedic, not a third-party notable person, partner or expert praising the organisation."
+  "site_id": "cornwallairambulancetrust",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "says_who": {
+      "choice": "A",
+      "reason": "b23 'people a day... receiving roadside critical care' names people defined by a situation."
+    },
+    "mission_statement": {
+      "choice": "B",
+      "reason": "l7 'Mission' is a listed one-click label (target /about-us/)."
+    },
+    "leadership": {
+      "choice": "A",
+      "reason": "l44 'Meet your crew' goes to /team/, a close variant of Team."
+    }
   }
- }
 }

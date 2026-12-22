@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme NGO: b15 and b26 say it trains family caregivers and health workers through hospitals; has a donate button and 501(c)(3) status."
+   "reason": "Programme-delivery NGO: b15 says it provides caregiver training and education through partner healthcare facilities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b15 says it provides 'essential training and education' to family caregivers in healthcare facilities, and b65 shows it is a 501(c)(3)."
+   "reason": "Programme-delivery health NGO: b15 and b26 say it provides caregiver training and education to families inside partner hospitals in South and Southeast Asia.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -67,67 +69,6 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "caregiver training",
-      "valid": true,
-      "kind": "text",
-      "y": 542,
-      "box": {
-       "x": 90,
-       "y": 542,
-       "w": 263,
-       "h": 106
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "Families and their patients",
-      "valid": true,
-      "kind": "text",
-      "y": 1916,
-      "box": {
-       "x": 1030,
-       "y": 1916,
-       "w": 336,
-       "h": 193
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b29",
-      "quote": "train more than 58 million caregivers and patients",
-      "valid": true,
-      "kind": "text",
-      "y": 6271,
-      "box": {
-       "x": 441,
-       "y": 6271,
-       "w": 557,
-       "h": 63
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen"
-  },
-  "says_what": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b10",
       "quote": "caregiver training and support",
       "valid": true,
       "kind": "text",
@@ -139,10 +80,99 @@
        "h": 106
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "family caregivers",
+      "valid": true,
+      "kind": "text",
+      "y": 3422,
+      "box": {
+       "x": 45,
+       "y": 3422,
+       "w": 631,
+       "h": 254
+      },
+      "position": "lower"
      }
     ],
     "present": true,
     "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Access to caregiver training and support is not.",
+      "valid": true,
+      "kind": "text",
+      "y": 542,
+      "box": {
+       "x": 90,
+       "y": 542,
+       "w": 263,
+       "h": 106
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "family caregivers",
+      "valid": true,
+      "kind": "text",
+      "y": 4175,
+      "box": {
+       "x": 458,
+       "y": 4175,
+       "w": 523,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b29",
+      "quote": "caregivers and patients",
+      "valid": true,
+      "kind": "text",
+      "y": 6278,
+      "box": {
+       "x": 441,
+       "y": 6278,
+       "w": 557,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "provide essential training and education",
+      "valid": true,
+      "kind": "text",
+      "y": 2769,
+      "box": {
+       "x": 47,
+       "y": 2769,
+       "w": 336,
+       "h": 106
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -163,15 +193,29 @@
      },
      {
       "ref": "b15",
-      "quote": "provide essential training and education",
+      "quote": "provide essential training and education as a fundamental right of healthcare",
       "valid": true,
       "kind": "text",
       "y": 2769,
       "box": {
-       "x": 40,
+       "x": 47,
        "y": 2769,
        "w": 336,
        "h": 106
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "creating a scalable program for caregiving education and training within established healthcare systems",
+      "valid": true,
+      "kind": "text",
+      "y": 5604,
+      "box": {
+       "x": 1038,
+       "y": 5604,
+       "w": 330,
+       "h": 171
       },
       "position": "lower"
      }
@@ -227,10 +271,10 @@
       "quote": "expanded across India, Bangladesh, Indonesia, and Nepal",
       "valid": true,
       "kind": "text",
-      "y": 6271,
+      "y": 6278,
       "box": {
        "x": 441,
-       "y": 6271,
+       "y": 6278,
        "w": 557,
        "h": 63
       },
@@ -250,13 +294,13 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "we believe no one should suffer because of a",
+      "quote": "we believe no one should suffer because of a preventable medical condition",
       "valid": true,
       "kind": "text",
-      "y": 1134,
+      "y": 1127,
       "box": {
        "x": 294,
-       "y": 1134,
+       "y": 1127,
        "w": 852,
        "h": 193
       },
@@ -274,10 +318,10 @@
       "quote": "At Noora Health, we believe no one should suffer because of a preventable medical condition.",
       "valid": true,
       "kind": "text",
-      "y": 1134,
+      "y": 1127,
       "box": {
        "x": 294,
-       "y": 1134,
+       "y": 1127,
        "w": 852,
        "h": 193
       },
@@ -372,10 +416,10 @@
       "quote": "train more than 58 million caregivers and patients",
       "valid": true,
       "kind": "text",
-      "y": 6271,
+      "y": 6278,
       "box": {
        "x": 441,
-       "y": 6271,
+       "y": 6278,
        "w": 557,
        "h": 63
       },
@@ -388,12 +432,58 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent",
-    "value": null
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "train more than 58 million caregivers and patients",
+      "valid": true,
+      "kind": "text",
+      "y": 6278,
+      "box": {
+       "x": 441,
+       "y": 6278,
+       "w": 557,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "65",
+      "valid": true,
+      "kind": "text",
+      "y": 6540,
+      "box": {
+       "x": 567,
+       "y": 6540,
+       "w": 69,
+       "h": 72
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b35",
+      "quote": "Caregivers and patients trained",
+      "valid": true,
+      "kind": "text",
+      "y": 6622,
+      "box": {
+       "x": 590,
+       "y": 6622,
+       "w": 260,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "train more than 58 million caregivers and patients; 65 million+ Caregivers and patients trained"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "train more than 58 million caregivers and patients"
   },
   "claim_places": {
    "coder_a": {
@@ -412,20 +502,6 @@
        "h": 72
       },
       "position": "lower"
-     },
-     {
-      "ref": "b38",
-      "quote": "Partner facilities",
-      "valid": true,
-      "kind": "text",
-      "y": 6622,
-      "box": {
-       "x": 1027,
-       "y": 6622,
-       "w": 132,
-       "h": 20
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -437,18 +513,14 @@
     "evidence": [
      {
       "ref": "b36",
-      "quote": "16,400+",
-      "span": [
-       "b36",
-       "b37"
-      ],
+      "quote": "16,400",
       "valid": true,
       "kind": "text",
       "y": 6540,
       "box": {
        "x": 979,
        "y": 6540,
-       "w": 229,
+       "w": 191,
        "h": 72
       },
       "position": "lower"
@@ -521,10 +593,10 @@
       "quote": "Since our start in 2014",
       "valid": true,
       "kind": "text",
-      "y": 6271,
+      "y": 6278,
       "box": {
        "x": 441,
-       "y": 6271,
+       "y": 6278,
        "w": 557,
        "h": 63
       },
@@ -577,20 +649,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l5",
-      "quote": "Impact",
-      "valid": true,
-      "kind": "link",
-      "y": 39,
-      "box": {
-       "x": 578,
-       "y": 39,
-       "w": 46,
-       "h": 16
-      },
-      "position": "one_click"
-     },
-     {
       "ref": "b41",
       "quote": "Decrease in cardiac complications",
       "valid": true,
@@ -603,6 +661,20 @@
        "h": 20
       },
       "position": "lower"
+     },
+     {
+      "ref": "b47",
+      "quote": "Reduction in newborn mortality",
+      "valid": true,
+      "kind": "text",
+      "y": 6890,
+      "box": {
+       "x": 965,
+       "y": 6890,
+       "w": 257,
+       "h": 20
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -611,24 +683,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b39",
-      "quote": "71%",
-      "span": [
-       "b39",
-       "b40"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 6808,
-      "box": {
-       "x": 295,
-       "y": 6808,
-       "w": 104,
-       "h": 72
-      },
-      "position": "lower"
-     },
      {
       "ref": "b41",
       "quote": "Decrease in cardiac complications",
@@ -656,6 +710,20 @@
        "h": 20
       },
       "position": "lower"
+     },
+     {
+      "ref": "l5",
+      "quote": "Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 39,
+      "box": {
+       "x": 578,
+       "y": 39,
+       "w": 46,
+       "h": 16
+      },
+      "position": "one_click"
      }
     ],
     "present": true,
@@ -722,33 +790,15 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "train more than 58 million caregivers and patients",
-      "valid": true,
-      "kind": "text",
-      "y": 6271,
-      "box": {
-       "x": 441,
-       "y": 6271,
-       "w": 557,
-       "h": 63
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b30",
-      "quote": "47,500+",
-      "span": [
-       "b30",
-       "b31"
-      ],
+      "quote": "47,500",
       "valid": true,
       "kind": "text",
       "y": 6540,
       "box": {
        "x": 233,
        "y": 6540,
-       "w": 227,
+       "w": 189,
        "h": 72
       },
       "position": "lower"
@@ -780,6 +830,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b39",
+      "quote": "71",
+      "valid": true,
+      "kind": "text",
+      "y": 6808,
+      "box": {
+       "x": 295,
+       "y": 6808,
+       "w": 57,
+       "h": 72
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b41",
       "quote": "Decrease in cardiac complications",
       "valid": true,
@@ -789,20 +853,6 @@
        "x": 206,
        "y": 6890,
        "w": 282,
-       "h": 20
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b47",
-      "quote": "Reduction in newborn mortality",
-      "valid": true,
-      "kind": "text",
-      "y": 6890,
-      "box": {
-       "x": 965,
-       "y": 6890,
-       "w": 257,
        "h": 20
       },
       "position": "lower"
@@ -816,18 +866,14 @@
     "evidence": [
      {
       "ref": "b39",
-      "quote": "71%",
-      "span": [
-       "b39",
-       "b40"
-      ],
+      "quote": "71",
       "valid": true,
       "kind": "text",
       "y": 6808,
       "box": {
        "x": 295,
        "y": 6808,
-       "w": 104,
+       "w": 57,
        "h": 72
       },
       "position": "lower"
@@ -847,16 +893,16 @@
       "position": "lower"
      },
      {
-      "ref": "b47",
-      "quote": "Reduction in newborn mortality",
+      "ref": "b45",
+      "quote": "18",
       "valid": true,
       "kind": "text",
-      "y": 6890,
+      "y": 6808,
       "box": {
-       "x": 965,
-       "y": 6890,
-       "w": 257,
-       "h": 20
+       "x": 1041,
+       "y": 6808,
+       "w": 59,
+       "h": 72
       },
       "position": "lower"
      }
@@ -891,7 +937,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "Audacious Project logo",
+      "note": "Audacious Project logo beside a TED logo in the blue panel below the hero, shown as supporters",
       "valid": true,
       "kind": "image",
       "y": 3644,
@@ -899,20 +945,6 @@
        "x": 930,
        "y": 3644,
        "w": 133,
-       "h": 60
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "TED logo",
-      "valid": true,
-      "kind": "image",
-      "y": 3644,
-      "box": {
-       "x": 1063,
-       "y": 3644,
-       "w": 167,
        "h": 60
       },
       "position": "lower"
@@ -940,7 +972,7 @@
      },
      {
       "ref": "i4",
-      "note": "Audacious Project and TED logos side by side under 'Our big idea was named as an Audacious Project Grantee'",
+      "note": "The Audacious Project logo beside a TED logo under 'Our big idea was named as an Audacious Project Grantee'",
       "valid": true,
       "kind": "image",
       "y": 3644,
@@ -997,7 +1029,7 @@
      },
      {
       "ref": "i15",
-      "note": "The Lancet Global Health logo",
+      "note": "Lancet Global Health logo in the 'featured in' row, beside Devex and New York Times",
       "valid": true,
       "kind": "image",
       "y": 7287,
@@ -1006,20 +1038,6 @@
        "y": 7287,
        "w": 300,
        "h": 83
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i17",
-      "note": "New York Times logo",
-      "valid": true,
-      "kind": "image",
-      "y": 7308,
-      "box": {
-       "x": 978,
-       "y": 7308,
-       "w": 300,
-       "h": 41
       },
       "position": "lower"
      }
@@ -1046,7 +1064,7 @@
      },
      {
       "ref": "i17",
-      "note": "masthead row: The Hindu, The Lancet Global Health, Devex, The New York Times, Forbes",
+      "note": "The New York Times masthead in the 'featured in' carousel",
       "valid": true,
       "kind": "image",
       "y": 7308,
@@ -1055,6 +1073,20 @@
        "y": 7308,
        "w": 300,
        "h": 41
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i18",
+      "note": "Forbes logo in the 'featured in' carousel",
+      "valid": true,
+      "kind": "image",
+      "y": 7278,
+      "box": {
+       "x": 1386,
+       "y": 7278,
+       "w": 256,
+       "h": 100
       },
       "position": "lower"
      }
@@ -1102,16 +1134,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b50",
-      "quote": "Every contribution counts",
+      "ref": "l25",
+      "quote": "DONATE",
       "valid": true,
-      "kind": "text",
-      "y": 7634,
+      "kind": "link",
+      "y": 7957,
       "box": {
-       "x": 910,
-       "y": 7634,
-       "w": 313,
-       "h": 193
+       "x": 903,
+       "y": 7957,
+       "w": 126,
+       "h": 49
       },
       "position": "lower"
      }
@@ -1137,30 +1169,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b50",
-      "quote": "Every contribution counts",
+      "ref": "b51",
+      "quote": "Every donation entrusted to us goes directly towards building programs",
       "valid": true,
       "kind": "text",
-      "y": 7634,
+      "y": 7842,
       "box": {
-       "x": 910,
-       "y": 7634,
-       "w": 313,
-       "h": 193
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l25",
-      "quote": "DONATE",
-      "valid": true,
-      "kind": "link",
-      "y": 7957,
-      "box": {
-       "x": 910,
-       "y": 7957,
-       "w": 126,
-       "h": 49
+       "x": 903,
+       "y": 7842,
+       "w": 324,
+       "h": 63
       },
       "position": "lower"
      }
@@ -1244,20 +1262,6 @@
        "h": 40
       },
       "position": "lower"
-     },
-     {
-      "ref": "l26",
-      "quote": "SUBMIT",
-      "valid": true,
-      "kind": "link",
-      "y": 8375,
-      "box": {
-       "x": 419,
-       "y": 8375,
-       "w": 101,
-       "h": 39
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1284,20 +1288,6 @@
        "h": 49
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "pink DONATE button top right; no button in the hero",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1319,6 +1309,20 @@
        "h": 49
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled pink DONATE pill at top right is the only button on the first screen; the hero has no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1332,20 +1336,6 @@
    "coder_a": {
     "type": "category",
     "evidence": [
-     {
-      "ref": "b50",
-      "quote": "Every contribution counts",
-      "valid": true,
-      "kind": "text",
-      "y": 7634,
-      "box": {
-       "x": 910,
-       "y": 7634,
-       "w": 313,
-       "h": 193
-      },
-      "position": "lower"
-     },
      {
       "ref": "l8",
       "quote": "DONATE",
@@ -1367,20 +1357,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b51",
-      "quote": "Every donation entrusted to us goes directly towards building programs that equip and train caregivers.",
-      "valid": true,
-      "kind": "text",
-      "y": 7842,
-      "box": {
-       "x": 910,
-       "y": 7842,
-       "w": 324,
-       "h": 63
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l8",
       "quote": "DONATE",
       "valid": true,
@@ -1393,6 +1369,20 @@
        "h": 49
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b50",
+      "quote": "Every contribution counts",
+      "valid": true,
+      "kind": "text",
+      "y": 7634,
+      "box": {
+       "x": 903,
+       "y": 7634,
+       "w": 313,
+       "h": 193
+      },
+      "position": "lower"
      }
     ],
     "value": "donors"
@@ -1456,16 +1446,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "large photo of elderly women in a clinic, one in a headscarf looking at camera",
+      "ref": "s0",
+      "note": "large photo of elderly women in a clinic filling the right two-thirds, headline over it",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
-       "x": 450,
+       "x": 0,
        "y": 0,
-       "w": 990,
-       "h": 990
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1477,7 +1467,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "photo filling the right two-thirds: elderly women in headscarves seated in a clinic waiting area",
+      "note": "large photo filling the right three-quarters of the first screen",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1501,7 +1491,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "elderly women patients and family in a healthcare facility",
+      "note": "elderly women patients and a caregiver in a clinic",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1521,7 +1511,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "older women patients and family members in a health facility, one looking at the camera",
+      "note": "elderly women in headscarves seated in a hospital ward, one holding a walking stick, presented as the families Noora serves",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1545,7 +1535,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "elderly women in a clinic",
+      "note": "photo of elderly women in a clinic",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1566,7 +1556,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "elderly women seated in a clinic",
+      "note": "elderly women seated in a hospital ward",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1580,7 +1570,7 @@
      },
      {
       "ref": "i2",
-      "note": "families walking out of a hospital emergency entrance",
+      "note": "family members walking out of a hospital emergency entrance",
       "valid": true,
       "kind": "image",
       "y": 1608,
@@ -1594,7 +1584,7 @@
      },
      {
       "ref": "i7",
-      "note": "a nurse addressing a crowd of family members in a hospital corridor",
+      "note": "a health worker in a white coat teaching a crowd of family caregivers",
       "valid": true,
       "kind": "image",
       "y": 5375,
@@ -1620,7 +1610,7 @@
     "evidence": [
      {
       "ref": "i19",
-      "note": "woman holding an infant wrapped in a striped blanket",
+      "note": "mother holding an infant",
       "valid": true,
       "kind": "image",
       "y": 7508,
@@ -1641,7 +1631,7 @@
     "evidence": [
      {
       "ref": "i19",
-      "note": "a woman holding an infant wrapped in a striped cloth, beside another woman",
+      "note": "a young woman holding a swaddled baby beside an older woman",
       "valid": true,
       "kind": "image",
       "y": 7508,
@@ -1681,18 +1671,18 @@
  },
  "observations": {
   "coder_a": [
-   "The homepage gives two different reach figures: 58 million in the intro text and 65 million+ in the stat tile.",
-   "The 'featured in' carousel includes The Lancet Global Health with a link to a journal article, but no study is described on the page, so it was coded as press.",
-   "A tenth-anniversary section and a full-width autoplay video ('We are all caregivers') sit mid-page.",
-   "Partnership with the WHO and selection as an Audacious Project grantee are shown as institutional-credibility tiles, not as awards or logos walls."
+   "Headline is a two-sentence contrast (universal desire to help, unequal access) rather than a statement of activity.",
+   "Brand is built on a recurring geometric shape motif and bright colour panels between photo sections.",
+   "Full-width autoplay video section 'We are all caregivers' is the middle of the page; no text explains it.",
+   "Stats grid mixes outputs (people and workers trained) with clinical outcome percentages, each with a pictogram.",
+   "Menu has no leadership, finance or report links; transparency content is minimal."
   ],
   "coder_b": [
-   "The organisation's service is training caregivers and patients, but the codebook sends 'people trained' to ev_activity_numbers, so claim_reach is false even though '65 million+ Caregivers and patients trained' is its main reach figure.",
-   "Two large tiles put institutional affiliations right after the problem section: a WHO partnership and selection as an Audacious Project (TED) grantee. The Audacious selection sits between a funder logo and an award. I coded it as partner_logos, not ratings_awards.",
-   "The page gives two different reach totals: 'more than 58 million caregivers and patients' in the paragraph and '65 million+' in the counter directly below it.",
-   "The problem is framed as a systemic 'power imbalance' in healthcare that leaves families out of patient care, not as a deprived population.",
-   "A full-width autoplaying video ('We are all caregivers') and a tenth-anniversary microsite promo ('A decade of caring together') are major mid-page elements.",
-   "The 'featured in' press row includes The Lancet Global Health logo linking to a journal article. On the page it reads only as coverage, so I did not count it as external evidence."
+   "The hero sets up a contrast ('desire... is universal' / 'access... is not'): the problem sits in the second line, not the headline.",
+   "A rights-based framing recurs ('a power imbalance in our global healthcare system', training 'as a fundamental right of healthcare'), which the codebook does not record.",
+   "The Lancet Global Health appears in the 'featured in' press row linking to an article, with no study described on the page, so it does not count as ev_external.",
+   "Funder and partner prestige is carried by headline-sized tiles (WHO partnership, Audacious Project grantee with TED logo) rather than a logo wall; the Audacious selection could also be read as an award.",
+   "The impact section mixes reach (65 million+ trained) with outcome percentages that give no baseline or source, a pattern worth tracking."
   ]
  },
  "models": {

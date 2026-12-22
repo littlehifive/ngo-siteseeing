@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership association: b77 says it is 'the world's first heads' association' serving heads and staff of independent schools, with a Members zone and membership benefits."
+   "reason": "Membership body: the Heads' Conference is an association of school heads (b14 'Benefits of HMC Membership', b77 'helping its members') whose main work serves its members.",
+   "excluded_as": "membership"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Membership association of independent-school heads: b14 'Benefits of HMC Membership' and b77 'the world’s first heads’ association'."
+   "reason": "Heads' association serving its own members: b14 'Benefits of HMC Membership' and b77 'the world’s first heads’ association' helping its members and their schools.",
+   "excluded_as": "membership"
   },
   "status": "agreed",
   "in_scope": false
@@ -114,7 +116,7 @@
     "evidence": [
      {
       "ref": "b77",
-      "quote": "80 courses and conferences it provides each year",
+      "quote": "the 80 courses and conferences it provides each year",
       "valid": true,
       "kind": "text",
       "y": 6488,
@@ -174,16 +176,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
-      "quote": "Member schools in the British Isles",
+      "ref": "b31",
+      "quote": "Beyond Borders: Strengthening HMC’s Connections in Australia",
       "valid": true,
       "kind": "text",
-      "y": 4210,
+      "y": 2264,
       "box": {
-       "x": 113,
-       "y": 4210,
-       "w": 213,
-       "h": 43
+       "x": 120,
+       "y": 2264,
+       "w": 274,
+       "h": 114
       },
       "position": "lower"
      }
@@ -205,20 +207,6 @@
        "y": 2264,
        "w": 274,
        "h": 114
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b59",
-      "quote": "of UK HMC schools",
-      "valid": true,
-      "kind": "text",
-      "y": 4012,
-      "box": {
-       "x": 632,
-       "y": 4012,
-       "w": 207,
-       "h": 67
       },
       "position": "lower"
      },
@@ -278,9 +266,23 @@
        "h": 44
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Learn more about the key benefits",
+      "valid": true,
+      "kind": "text",
+      "y": 606,
+      "box": {
+       "x": 120,
+       "y": 606,
+       "w": 528,
+       "h": 19
+      },
+      "position": "first_screen"
      }
     ],
-    "value": "other"
+    "value": "solution"
    },
    "coder_b": {
     "type": "category",
@@ -314,9 +316,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "solution"
   },
   "claim_reach": {
    "coder_a": {
@@ -389,70 +392,21 @@
   "claim_places": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b66",
-      "quote": "over 300",
-      "valid": true,
-      "kind": "text",
-      "y": 4153,
-      "box": {
-       "x": 129,
-       "y": 4153,
-       "w": 181,
-       "h": 44
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b67",
-      "quote": "Member schools in the British Isles",
-      "valid": true,
-      "kind": "text",
-      "y": 4210,
-      "box": {
-       "x": 113,
-       "y": 4210,
-       "w": 213,
-       "h": 43
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "over 300 Member schools in the British Isles"
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b66",
-      "quote": "over 300 Member schools in the British Isles",
-      "span": [
-       "b66",
-       "b67"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 4153,
-      "box": {
-       "x": 113,
-       "y": 4153,
-       "w": 213,
-       "h": 100
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "over 300 Member schools in the British Isles"
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "value": "over 300 Member schools in the British Isles"
+   "present": false,
+   "position": "absent"
   },
   "claim_age": {
    "coder_a": {
@@ -481,7 +435,7 @@
     "evidence": [
      {
       "ref": "b77",
-      "quote": "since it was founded as the world’s first heads’ association more than 150 years ago",
+      "quote": "founded as the world’s first heads’ association more than 150 years ago",
       "valid": true,
       "kind": "text",
       "y": 6488,
@@ -523,15 +477,15 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b60",
-      "quote": "over 75",
+      "ref": "b66",
+      "quote": "over 300",
       "valid": true,
       "kind": "text",
-      "y": 4400,
+      "y": 4153,
       "box": {
-       "x": 1156,
-       "y": 4400,
-       "w": 145,
+       "x": 129,
+       "y": 4153,
+       "w": 181,
        "h": 44
       },
       "position": "lower"
@@ -558,6 +512,24 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b66",
+      "quote": "over 300 Member schools in the British Isles",
+      "span": [
+       "b66",
+       "b67"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 4153,
+      "box": {
+       "x": 113,
+       "y": 4153,
+       "w": 213,
+       "h": 100
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b60",
       "quote": "over 75 International HMC members",
       "span": [
@@ -572,24 +544,6 @@
        "y": 4400,
        "w": 202,
        "h": 76
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b66",
-      "quote": "over 300 Member schools",
-      "span": [
-       "b66",
-       "b67"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 4153,
-      "box": {
-       "x": 113,
-       "y": 4153,
-       "w": 213,
-       "h": 100
       },
       "position": "lower"
      }
@@ -818,9 +772,24 @@
   "ratings_awards": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "Cyber Essentials Certified badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 7134,
+      "box": {
+       "x": 90,
+       "y": 7134,
+       "w": 65,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -828,9 +797,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "press": {
    "coder_a": {
@@ -852,24 +819,9 @@
   "endorsement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b72",
-      "quote": "Exceptional courses and conferences to help achieve your career goals and become the best practitioner you can be.",
-      "valid": true,
-      "kind": "text",
-      "y": 6408,
-      "box": {
-       "x": 907,
-       "y": 6408,
-       "w": 310,
-       "h": 189
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -877,7 +829,9 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "donate_ask": {
    "coder_a": {
@@ -952,16 +906,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b16",
+      "ref": "l15",
       "quote": "LEARN MORE",
       "valid": true,
-      "kind": "text",
-      "y": 761,
+      "kind": "link",
+      "y": 744,
       "box": {
-       "x": 141,
-       "y": 761,
-       "w": 90,
-       "h": 12
+       "x": 120,
+       "y": 744,
+       "w": 132,
+       "h": 46
       },
       "position": "first_screen"
      }
@@ -988,7 +942,7 @@
      }
     ],
     "value": "learn",
-    "label": "Learn more"
+    "label": "LEARN MORE"
    },
    "status": "agreed",
    "value": "learn",
@@ -999,18 +953,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b77",
-      "quote": "HMC's Professional Development caters specifically for the needs of leaders and staff in HMC schools",
+      "ref": "b5",
+      "quote": "members",
       "valid": true,
       "kind": "text",
-      "y": 6488,
+      "y": 73,
       "box": {
-       "x": 90,
-       "y": 6488,
-       "w": 593,
-       "h": 163
+       "x": 1263,
+       "y": 73,
+       "w": 66,
+       "h": 12
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Benefits of HMC Membership",
+      "valid": true,
+      "kind": "text",
+      "y": 540,
+      "box": {
+       "x": 120,
+       "y": 540,
+       "w": 636,
+       "h": 44
+      },
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -1033,23 +1001,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b50",
-      "quote": "For our members and more",
+      "ref": "s0",
+      "note": "menu offers School Leaders' Directory, Membership, Professional Development, Conferences and a Members login: written for school heads",
       "valid": true,
-      "kind": "text",
-      "y": 3280,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 90,
-       "y": 3280,
-       "w": 255,
-       "h": 189
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -1108,7 +1077,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo slide with five slide-dot controls at bottom centre; a headteacher sits with pupils on a bench",
+      "note": "full-bleed photo slide with five slide dots at lower centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1128,7 +1097,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed photo slide with five slide dots below the text panel, centre-left",
+      "note": "full-screen photo slide with five slide dots visible in the caption panel, lower centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1137,20 +1106,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l16",
-      "quote": "View slide 1",
-      "valid": true,
-      "kind": "link",
-      "y": 741,
-      "box": {
-       "x": 713,
-       "y": 741,
-       "w": 10,
-       "h": 10
       },
       "position": "first_screen"
      }
@@ -1166,7 +1121,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "suited school head talking with seated pupils in sports kit",
+      "note": "a smiling headteacher in a suit sitting and talking with school pupils on a bench",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1186,7 +1141,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "a teacher in a suit sits on a bench talking with pupils in school uniform",
+      "note": "a teacher in a suit sits on a bench talking with pupils in school uniform along a brick corridor",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1209,10 +1164,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "headteacher and pupils in hero photo",
+      "ref": "i2",
+      "note": "photo of a teacher talking with pupils in school sports uniforms",
       "valid": true,
-      "kind": "segment",
+      "kind": "image",
       "y": 0,
       "box": {
        "x": 0,
@@ -1231,7 +1186,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a teacher talking with pupils",
+      "note": "teacher talking with pupils in school uniform",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1245,7 +1200,7 @@
      },
      {
       "ref": "i3",
-      "note": "woman presenting to a group around a table",
+      "note": "woman giving a presentation to a small group in a meeting room",
       "valid": true,
       "kind": "image",
       "y": 980,
@@ -1270,10 +1225,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "pupils on the left appear about 11 to 13",
+      "ref": "i2",
+      "note": "younger pupils, some who look about 11 to 12, seated beside the teacher",
       "valid": true,
-      "kind": "segment",
+      "kind": "image",
       "y": 0,
       "box": {
        "x": 0,
@@ -1289,18 +1244,64 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "row of boys in school uniform on the left of the hero, some appearing about 11 to 12",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "boys' cricket team in red kit celebrating with a trophy, some appearing under 13",
+      "valid": true,
+      "kind": "image",
+      "y": 980,
+      "box": {
+       "x": 963,
+       "y": 980,
+       "w": 387,
+       "h": 460
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
   },
   "beneficiary_voice": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "Exceptional courses and conferences to help achieve your career goals",
+      "valid": true,
+      "kind": "text",
+      "y": 6408,
+      "box": {
+       "x": 907,
+       "y": 6408,
+       "w": 310,
+       "h": 189
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -1323,23 +1324,25 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   }
  },
  "observations": {
   "coder_a": [
-   "This is a professional body for school heads, not a donor-funded NGO; the whole page sells membership, conferences and courses to members.",
-   "Stats panel (300 schools, 273k students, 95% to higher education) describes member schools' output, not the association's own work; I coded them as claims anyway.",
-   "Footer shows a Cyber Essentials Certified badge; it is not a charity rating, so ratings_awards is false.",
-   "Blog tiles carry bylines with roles (including the Chief Executive) but those are blog teasers, so leadership is false."
+   "Out of scope because it is a professional association of school heads; code values describe a members-first page (member zone, directory, courses).",
+   "Counts of 'our students' and 'our schools' belong to member schools, not the organisation's own programmes; claim_reach and outcome codes are therefore a judgment call.",
+   "Statistics are shown as coloured floating tiles around an 'Our schools' circle, a recurring infographic device.",
+   "Blog cards carry author name and job title on every card, signalling an expert-voice content model."
   ],
   "coder_b": [
-   "Out of scope (a heads' membership association), but the page still reads like an NGO homepage: a stat block, a testimonial and a professional-development pitch.",
-   "Numbers are shown as floating coloured tiles around a circle ('over 300', '273k', '95%', '100%'). They mix member counts, student counts, outcome rates and schools in partnerships, so one block feeds four different codes.",
-   "Most of the upper page is a blog grid where each card carries an author byline and job title (including the Chief Executive). Thought leadership by named staff and outside experts is a recurring device that no code captures; leadership excludes blog bylines.",
-   "The testimonial (b72) comes from a school principal who is both a member and a course participant. I coded it as beneficiary_voice rather than endorsement, but for membership bodies the line between the two is unclear.",
-   "Hero and section photos show secondary-school pupils who look about 13 to 16; I did not code children_pictured.",
-   "The headline 'Benefits of HMC Membership' is a recruitment pitch with only a 'Learn more' button. I coded lead_frame as identity, since none of the frames covers a membership offer."
+   "Out of scope as a heads' association; all codes still coded. The site serves school heads (members), and the pupils pictured belong to member schools.",
+   "A stats panel mixes member counts (over 300 UK, over 75 international), pupil numbers (273k) and a progression rate (95% to higher education); I coded the member-school counts as claim_org_people, not claim_places, since they are members rather than geographic places.",
+   "The blog grid features bylined posts by outside authors and HMC staff with job titles (Chief Executive, Director of Education); leaders appear only as blog bylines, so leadership is false.",
+   "The only testimonial is from a school principal praising HMC courses; I read her as a course participant (someone served) and coded beneficiary_voice, not endorsement.",
+   "A footer Cyber Essentials badge is an IT-security certification rather than a quality rating, so I did not code it as ratings_awards.",
+   "Children_pictured is borderline: the hero pupils and the cricket team look about 11 to 14."
   ]
  },
  "models": {

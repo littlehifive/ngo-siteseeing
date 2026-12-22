@@ -1,79 +1,49 @@
 {
  "site_id": "bylc",
  "disputes": {
-  "lead_frame": {
-   "question": "What does the first screen lead with?",
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
    "A": {
-    "value": "solution",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "hero video promotes the Office of Professional Development: 'OPD', 'Let's connect, learn and grow as', 'Since 2016, BYLC's Office of Professional Development (OPD)'",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "identity",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "hero video shows programme name 'OPD' and slogan 'Let's connect, learn and grow as', plus a line starting 'Since 2016, BYLC's Office of Professional Development (OPD)'",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   }
-  },
-  "claim_reach": {
-   "question": "Does the homepage give a number of people reached, served or helped?",
-   "A": {
-    "present": false,
-    "value": null,
-    "evidence": []
-   },
-   "B": {
     "present": true,
-    "value": "72,329 Youth trained between 2009 and December 2025",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "72,329",
+      "ref": "b23",
+      "quote": "37",
       "valid": true,
-      "y": 1576,
+      "y": 1786,
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "Traction card, bottom left: '37 Youth-led ventures funded and mentored between 2016 and December 2025'",
+      "valid": true,
+      "y": 900,
       "position": "lower"
      }
     ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
    }
   },
-  "primary_cta": {
-   "question": "What is the most prominent call to action on the first screen?",
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
    "A": {
-    "value": "none",
+    "present": true,
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero video has no button; the only button-styled element is the outlined 'BYLCx' sub-brand link in the header",
+      "ref": "s1",
+      "note": "'Developing Changemakers' collage, right side: young children seated on the floor with volunteers (top left tile) and a group of children (bottom right tile)",
       "valid": true,
-      "y": 0,
-      "position": "first_screen"
+      "y": 900,
+      "position": "lower"
      }
     ]
    },
    "B": {
-    "value": "learn",
-    "evidence": [
-     {
-      "ref": "l7",
-      "quote": "BYLCx",
-      "valid": true,
-      "y": 20,
-      "position": "first_screen"
-     }
-    ]
+    "present": false,
+    "evidence": []
    }
   }
  }

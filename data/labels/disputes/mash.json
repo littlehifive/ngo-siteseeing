@@ -4,11 +4,11 @@
   "lead_frame": {
    "question": "What does the first screen lead with?",
    "A": {
-    "value": "identity",
+    "value": "solution",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "We stand with women who sex work",
+      "ref": "b13",
+      "quote": "help you to experience good health, safety and emotional wellbeing",
       "valid": true,
       "y": 298,
       "position": "first_screen"
@@ -16,13 +16,47 @@
     ]
    },
    "B": {
-    "value": "solution",
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.",
+      "valid": true,
+      "y": 298,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Donate",
+      "valid": true,
+      "y": 43,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled dark-blue 'Donate' button at top right beside the white menu pill; the hero has no button and the service cards link below the fold",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "get_help",
     "evidence": [
      {
       "ref": "b14",
-      "quote": "help you to experience good health, safety and emotional wellbeing",
+      "quote": "I’d like to visit the MASH drop-in centre",
       "valid": true,
-      "y": 298,
+      "y": 831,
       "position": "first_screen"
      }
     ]

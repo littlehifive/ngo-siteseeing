@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b28 says it provides financial tools (microfinance) to people in poverty."
+   "reason": "Programme-delivery charity (UK arm of Opportunity International): b25 says it provides financial services to help refugees in Uganda build businesses.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b25 describes its project giving refugees in Uganda financial services and support, and b77 shows it is a registered charity."
+   "reason": "Programme-delivery NGO (microfinance): b25 says it provides financial services and support to help refugees in Uganda build businesses.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -67,7 +69,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "Uganda's refugee settlements",
+      "quote": "two of Uganda's refugee settlements",
       "valid": true,
       "kind": "text",
       "y": 296,
@@ -87,18 +89,18 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "farmers supported by our work",
+      "ref": "b9",
+      "quote": "two of Uganda's refugee settlements",
       "valid": true,
       "kind": "text",
-      "y": 1196,
+      "y": 296,
       "box": {
-       "x": 930,
-       "y": 1196,
-       "w": 248,
-       "h": 25
+       "x": 939,
+       "y": 296,
+       "w": 340,
+       "h": 123
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b25",
@@ -113,10 +115,24 @@
        "h": 184
       },
       "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "global clients working their way out of poverty",
+      "valid": true,
+      "kind": "text",
+      "y": 1199,
+      "box": {
+       "x": 90,
+       "y": 1199,
+       "w": 370,
+       "h": 25
+      },
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
@@ -128,7 +144,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "our financial services",
+      "quote": "With your support and our financial services, people build more than incomes.",
       "valid": true,
       "kind": "text",
       "y": 712,
@@ -139,6 +155,20 @@
        "h": 124
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b25",
+      "quote": "Through financial services and support, we are helping refugees build businesses",
+      "valid": true,
+      "kind": "text",
+      "y": 1490,
+      "box": {
+       "x": 837,
+       "y": 1490,
+       "w": 471,
+       "h": 184
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -172,20 +202,6 @@
        "y": 1490,
        "w": 471,
        "h": 184
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "We provide the financial tools that help people take control of their future.",
-      "valid": true,
-      "kind": "text",
-      "y": 2186,
-      "box": {
-       "x": 110,
-       "y": 2186,
-       "w": 309,
-       "h": 81
       },
       "position": "lower"
      }
@@ -224,7 +240,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "two of Uganda's refugee settlements",
+      "quote": "Uganda's refugee settlements",
       "valid": true,
       "kind": "text",
       "y": 296,
@@ -235,20 +251,6 @@
        "h": 123
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b25",
-      "quote": "refugees in Uganda",
-      "valid": true,
-      "kind": "text",
-      "y": 1490,
-      "box": {
-       "x": 837,
-       "y": 1490,
-       "w": 471,
-       "h": 184
-      },
-      "position": "lower"
      },
      {
       "ref": "b34",
@@ -422,32 +424,6 @@
        "h": 162
       },
       "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "16 Million global clients working their way out of poverty"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b16",
-      "quote": "16 Million",
-      "span": [
-       "b16",
-       "b17"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 1057,
-      "box": {
-       "x": 90,
-       "y": 1057,
-       "w": 354,
-       "h": 162
-      },
-      "position": "lower"
      },
      {
       "ref": "b18",
@@ -462,14 +438,37 @@
        "h": 25
       },
       "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "16 Million global clients working their way out of poverty"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "16 Million global clients working their way out of poverty",
+      "span": [
+       "b16",
+       "b17",
+       "b18"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1057,
+      "box": {
+       "x": 90,
+       "y": 1057,
+       "w": 370,
+       "h": 167
+      },
+      "position": "lower"
      },
      {
       "ref": "b21",
-      "quote": "580k farmers supported by our work",
-      "span": [
-       "b21",
-       "b22"
-      ],
+      "quote": "580k",
       "valid": true,
       "kind": "text",
       "y": 1057,
@@ -477,14 +476,28 @@
        "x": 930,
        "y": 1057,
        "w": 305,
-       "h": 164
+       "h": 162
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b22",
+      "quote": "farmers supported by our work",
+      "valid": true,
+      "kind": "text",
+      "y": 1196,
+      "box": {
+       "x": 930,
+       "y": 1196,
+       "w": 248,
+       "h": 25
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "16 Million global clients working their way out of poverty"
+    "value": "16 Million global clients working their way out of poverty; 580k farmers supported by our work"
    },
    "status": "agreed",
    "present": true,
@@ -501,27 +514,14 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "two of Uganda's refugee settlements",
-      "valid": true,
-      "kind": "text",
-      "y": 296,
-      "box": {
-       "x": 939,
-       "y": 296,
-       "w": 340,
-       "h": 123
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen",
-    "value": "two of Uganda's refugee settlements"
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "claim_age": {
    "coder_a": {
@@ -579,29 +579,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l14",
-      "quote": "See our impact in 2025",
-      "valid": true,
-      "kind": "link",
-      "y": 1287,
-      "box": {
-       "x": 578,
-       "y": 1287,
-       "w": 284,
-       "h": 63
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b12",
-      "quote": "With your support and our financial services, people build more than incomes. They build futures.",
+      "quote": "people build more than incomes. They build futures.",
       "valid": true,
       "kind": "text",
       "y": 712,
@@ -612,20 +591,6 @@
        "h": 124
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b34",
-      "quote": "With support from Opportunity International, Mary is building a brighter future for herself, her family and her community.",
-      "valid": true,
-      "kind": "text",
-      "y": 2722,
-      "box": {
-       "x": 134,
-       "y": 2722,
-       "w": 571,
-       "h": 177
-      },
-      "position": "lower"
      },
      {
       "ref": "l14",
@@ -645,6 +610,41 @@
     "present": true,
     "position": "first_screen"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "See our impact in 2025",
+      "valid": true,
+      "kind": "link",
+      "y": 1287,
+      "box": {
+       "x": 578,
+       "y": 1287,
+       "w": 284,
+       "h": 63
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l39",
+      "quote": "Our 2025 Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 5020,
+      "box": {
+       "x": 410,
+       "y": 5020,
+       "w": 105,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
    "status": "agreed",
    "present": true,
    "position": "first_screen"
@@ -654,16 +654,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b33",
-      "quote": "Meet Mary",
+      "ref": "b34",
+      "quote": "Mary is a businesswoman and farmer living in Malawi",
       "valid": true,
       "kind": "text",
-      "y": 2612,
+      "y": 2722,
       "box": {
        "x": 134,
-       "y": 2612,
-       "w": 352,
-       "h": 96
+       "y": 2722,
+       "w": 571,
+       "h": 177
       },
       "position": "lower"
      },
@@ -862,10 +862,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b1",
+      "ref": "l1",
       "quote": "Give to our Christmas Appeal today - click here",
       "valid": true,
-      "kind": "text",
+      "kind": "link",
       "y": 10,
       "box": {
        "x": 499,
@@ -897,10 +897,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l1",
+      "ref": "b1",
       "quote": "Give to our Christmas Appeal today - click here",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 10,
       "box": {
        "x": 499,
@@ -923,20 +923,6 @@
        "h": 50
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l12",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "link",
-      "y": 932,
-      "box": {
-       "x": 597,
-       "y": 932,
-       "w": 111,
-       "h": 50
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1035,7 +1021,7 @@
      },
      {
       "ref": "b46",
-      "quote": "Sign up to receive a monthly email with all the latest updates, news and inspiring stories",
+      "quote": "Sign up to receive a monthly email",
       "valid": true,
       "kind": "text",
       "y": 4403,
@@ -1093,20 +1079,6 @@
        "h": 50
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "large pink 'Explore now' button in the hero slide panel; the magenta Christmas Appeal banner above the menu is a top strip, coded as a banner",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
@@ -1120,6 +1092,20 @@
    "coder_a": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Give to our Christmas Appeal today - click here",
+      "valid": true,
+      "kind": "link",
+      "y": 10,
+      "box": {
+       "x": 499,
+       "y": 10,
+       "w": 441,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b12",
       "quote": "With your support and our financial services",
@@ -1141,10 +1127,10 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l1",
-      "quote": "Give to our Christmas Appeal today - click here",
+      "ref": "b1",
+      "quote": "Give to our Christmas Appeal today",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 10,
       "box": {
        "x": 499,
@@ -1156,7 +1142,7 @@
      },
      {
       "ref": "b12",
-      "quote": "With your support and our financial services",
+      "quote": "With your support",
       "valid": true,
       "kind": "text",
       "y": 712,
@@ -1241,19 +1227,49 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our people",
+      "valid": true,
+      "kind": "link",
+      "y": 4991,
+      "box": {
+       "x": 90,
+       "y": 4991,
+       "w": 70,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our people",
+      "valid": true,
+      "kind": "link",
+      "y": 4991,
+      "box": {
+       "x": 90,
+       "y": 4991,
+       "w": 70,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
@@ -1261,21 +1277,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo slide with arrows and four dots; smiling woman in front of fabrics",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "slide arrows left and right",
+      "note": "full-width photo slider with left and right arrows and four dots under the image; slide shows a smiling woman among printed fabrics beside a purple text panel",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1295,7 +1297,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero photo slide with left and right arrows and four slide dots below",
+      "note": "hero slide with left and right arrows at the edges and four slide dots at the bottom centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1304,20 +1306,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l10",
-      "quote": "Next slide",
-      "valid": true,
-      "kind": "link",
-      "y": 328,
-      "box": {
-       "x": 1403,
-       "y": 328,
-       "w": 27,
-       "h": 44
       },
       "position": "first_screen"
      }
@@ -1332,16 +1320,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i11",
-      "note": "smiling woman, a client, in front of printed fabrics",
+      "ref": "s0",
+      "note": "smiling woman trader in front of printed fabrics, presented as a client story",
       "valid": true,
-      "kind": "image",
-      "y": 95,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 95,
+       "y": 0,
        "w": 1440,
-       "h": 510
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1353,7 +1341,7 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "smiling woman in a patterned dress in front of rolls of printed fabric, presented as a client in the refugee-settlement exhibition slide",
+      "note": "smiling woman in a printed dress in front of rolls of patterned fabric, presented as one of the exhibition's refugee entrepreneurs",
       "valid": true,
       "kind": "image",
       "y": 95,
@@ -1376,16 +1364,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i11",
-      "note": "smiling woman in hero slide",
+      "ref": "s0",
+      "note": "smiling woman in the hero slide",
       "valid": true,
-      "kind": "image",
-      "y": 95,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 95,
+       "y": 0,
        "w": 1440,
-       "h": 510
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1398,7 +1386,7 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "smiling woman in front of printed fabrics in the hero",
+      "note": "hero photo of a smiling woman in front of fabric rolls",
       "valid": true,
       "kind": "image",
       "y": 95,
@@ -1412,7 +1400,7 @@
      },
      {
       "ref": "i2",
-      "note": "two farmers tending crops in a field",
+      "note": "photo of two farmers working a field",
       "valid": true,
       "kind": "image",
       "y": 1406,
@@ -1426,7 +1414,7 @@
      },
      {
       "ref": "i14",
-      "note": "Mary, a woman in an orange polo shirt, behind the Meet Mary panel",
+      "note": "background photo of Mary in an orange shirt",
       "valid": true,
       "kind": "image",
       "y": 2584,
@@ -1452,7 +1440,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "woman with two young children, in the What we do row",
+      "note": "woman with two small children in a doorway on the What we do card, shown in s1",
       "valid": true,
       "kind": "image",
       "y": 1898,
@@ -1473,7 +1461,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "two young children in school dresses sitting with their grandmother in a doorway",
+      "note": "photo of a grandmother with two young children in school uniforms at a doorway",
       "valid": true,
       "kind": "image",
       "y": 1898,
@@ -1513,19 +1501,19 @@
  },
  "observations": {
   "coder_a": [
-   "Pink Christmas Appeal banner sits above the menu on the first screen, and a separate boxed 'Christmas appeal' menu item.",
-   "Big three-number stat band (16 Million / 75% / 580k) right after the first screen.",
-   "Hero is a rotating slide for a project exhibition rather than the core mission; the persistent message 'One opportunity can change everything' sits below.",
-   "A client profile section ('Meet Mary') is a full-width featured block; footer has 'Choose a Country' links to sister organisations.",
-   "Footer carries Fundraising Regulator and Disability Confident badges, not coded as ratings."
+   "A pink Christmas-appeal bar above the header and a Christmas appeal button in the menu give a seasonal donation push; the hero itself is an online exhibition promo, so lead_frame is news.",
+   "Heavy use of first-name client features (Meet Mary, a refugee journey) in place of numeric impact claims; the stat band is only three figures (16 million clients, 75% women, 580k farmers).",
+   "Footer shows a Fundraising Regulator badge and a Disability Confident Committed badge; I coded neither as ratings_awards (regulator badge, self-declared scheme level).",
+   "A celebrity ambassador (Heather Small MBE) appears only as a news teaser with no quote.",
+   "Family site of a global network: a country chooser in the footer links to six sister organisations."
   ],
   "coder_b": [
-   "A full-width magenta 'Christmas Appeal' strip sits above the menu: a seasonal appeal shown as a persistent banner, separate from the hero.",
-   "The hero promotes an online exhibition about clients in refugee settlements; an exhibition or storytelling microsite as the lead item is a format no code names. I did not count b9's refugee mention for says_who because it is an exhibition teaser, but did count its place for says_where.",
-   "Big stat strip mixes reach with a client demographic ('75% of our clients are women'); a gender-composition figure fits no current code.",
-   "Footer links 'Our 2025 Impact' and 'Our people' are close to annual_report and leadership but are not in those codes' label lists, so I left both false.",
-   "A celebrity ambassador announcement (Heather Small MBE) appears only as a news headline with no quote, so it does not meet endorsement.",
-   "'Two of Uganda's refugee settlements' was counted for claim_places on a literal reading, although it is a small count describing one project rather than a scale claim."
+   "The hero slide promotes an online exhibition ('Seeds of Self-Reliance') on a separate site, so the first screen leads with a cultural product rather than an appeal, while a Christmas Appeal bar and a boxed 'Christmas appeal' menu item carry the ask.",
+   "A stats band reports '75% of our clients are women', a beneficiary-composition figure that no code captures.",
+   "The news cards announce a celebrity ambassador (Heather Small MBE) and quote an interviewee, so notable people appear only through news teasers.",
+   "The footer shows a Disability Confident employer badge beside the Fundraising Regulator badge; neither counts as a rating.",
+   "'Move for Opportunity' and 'Growing Her Future' sit under 'What you can do' but their labels do not say they are fundraising events; ask_volunteer left false.",
+   "This is the UK affiliate of the same network as 'opportunity' and reuses the slogan 'One opportunity can change everything' as a secondary heading, with a country chooser to sister sites."
   ]
  },
  "models": {

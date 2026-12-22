@@ -2,50 +2,229 @@
   "site_id": "pstcbgd",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Non-government not-for-profit in Bangladesh: b10 says it works to improve the quality of life of poor and socially disadvantaged people, with thematic areas in health, youth, gender and skills."},
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Programme NGO: b10 says it works to improve quality of life of the poor; thematic areas in health, youth, gender, skills."
+  },
   "codes": {
-    "headline": {"value": null, "evidence": []},
-    "says_who": {"present": true, "evidence": [{"ref": "b10", "quote": "the poor and socially disadvantaged people"}]},
-    "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b17", "quote": "Mission"}, {"ref": "b18", "quote": "PSTC champions sexual and reproductive health, rights, and justice"}]},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b10", "quote": "is a non-government, not for profit voluntary organization"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "b10", "quote": "started its journey 48 years back"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i7", "note": "grid of development partner and funder logos (Canada, Plan International, Save the Children, USAID, Oxfam, IPPF, EU, Netherlands and others)"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "evidence": [{"ref": "s0", "note": "no button on the first screen apart from the menu"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b23", "quote": "Our Development Partners"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "l19", "quote": "Annual Reports"}]},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "plain red banner with a boxed HOME label, then text; no photo"}]},
-    "hero_subject": {"value": "none", "evidence": [{"ref": "s0", "note": "no dominant visual on the first screen"}]},
-    "people_pictured": {"present": false, "evidence": []},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+    "headline": {
+      "value": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
+      "evidence": [
+        {
+          "ref": "b10",
+          "quote": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization."
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b10",
+          "quote": "the poor and socially disadvantaged people"
+        }
+      ]
+    },
+    "says_what": {
+      "present": false,
+      "evidence": []
+    },
+    "says_where": {
+      "present": false,
+      "evidence": []
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b17",
+          "quote": "Mission"
+        },
+        {
+          "ref": "b18",
+          "quote": "PSTC champions sexual and reproductive health, rights, and justice"
+        }
+      ]
+    },
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [
+        {
+          "ref": "b9",
+          "quote": "Who we are"
+        },
+        {
+          "ref": "b10",
+          "quote": "non-government, not for profit voluntary organization"
+        }
+      ]
+    },
+    "claim_reach": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_places": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_age": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b10",
+          "quote": "48 years back"
+        },
+        {
+          "ref": "b10",
+          "quote": "formed in 1978"
+        }
+      ]
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "i7",
+          "note": "Our Development Partners logo wall: Canada, Plan, Save the Children, USAID, Oxfam, EU, IPPF"
+        }
+      ]
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": false,
+      "evidence": []
+    },
+    "primary_cta": {
+      "value": "none",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "no button on first screen apart from menu"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "institutions",
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "PSTC is the member of different networks"
+        },
+        {
+          "ref": "b23",
+          "quote": "Our Development Partners"
+        }
+      ]
+    },
+    "financials": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l21",
+          "quote": "Audit Reports"
+        }
+      ]
+    },
+    "annual_report": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l19",
+          "quote": "Annual Reports"
+        }
+      ]
+    },
+    "leadership": {
+      "present": false,
+      "evidence": []
+    },
+    "hero_media": {
+      "value": "text",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "red banner with HOME label, then text; no dominant image"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "graphic",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "largest visuals are green flat icon tiles (apple with heart, figures) starting at y~630"
+        }
+      ]
+    },
+    "people_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    }
   },
   "observations": [
-    "The page opens with a 'HOME' banner and an About-style 'Who we are' block instead of a hero; I coded the headline as null because no message headline exists (the largest text is the section heading 'Who we are').",
-    "Thematic areas are shown as five flat icon tiles (health, youth, gender and governance, climate, skills) with programme names only, no description of activities.",
-    "Credibility is carried by affiliations and registrations: IPPF associate membership, a list of networks, and a large wall of donor and government logos.",
-    "Footer lists Policies (safeguarding, whistleblowing, SafeReport), Annual Reports and Audit Reports; I did not count 'Audit Reports' as financials because it is not a listed label, but it is arguably financial information.",
-    "No donation ask, stories, photos or numbers anywhere; the site speaks to partners and institutions.",
-    "The 'Where We Work' menu link names the topic but the homepage names no place apart from the address in the footer."
+    "Homepage is a plain organisational profile: registration history and affiliations (NGO Bureau, IPPF) take the place of a hero message.",
+    "The first screen shows a page-title banner reading HOME and no call to action.",
+    "Five thematic areas are shown as icon tiles with acronyms, with no description of activities.",
+    "A network membership list and a large development-partner logo wall stand in for impact evidence."
   ]
 }

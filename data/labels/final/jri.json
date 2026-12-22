@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery nonprofit: b43 says it runs 100+ residential, outpatient and community programs for children, families and individuals.",
-   "coder_b": "Programme-delivery human-services NGO: b43 '100+ programs that serve over 15,000 children, families and individuals in residential, outpatient, and community-based settings'."
+   "coder_a": "Programme-delivery nonprofit: b41 says it runs 100+ residential, outpatient and community programs for children, families and individuals, and it advocates for social justice.",
+   "coder_b": "Human-services NGO delivering its own programmes: b41 '100+ programs that serve over 15,000 children, families and individuals in residential, outpatient, and community-based settings'."
   }
  },
  "codes": {
@@ -45,7 +45,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b31",
+     "ref": "b29",
      "quote": "those affected by it",
      "kind": "text",
      "box": {
@@ -57,8 +57,32 @@
      "position": "lower"
     },
     {
-     "ref": "b31",
-     "quote": "Address the effects of trauma and ensure stable support for those affected by it",
+     "ref": "b59",
+     "quote": "State Agencies",
+     "kind": "text",
+     "box": {
+      "x": 353,
+      "y": 5973,
+      "w": 240,
+      "h": 37
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b62",
+     "quote": "Educators",
+     "kind": "text",
+     "box": {
+      "x": 886,
+      "y": 5972,
+      "w": 161,
+      "h": 37
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b29",
+     "quote": "Address the effects of trauma and ensure stable support for those affected by it.",
      "kind": "text",
      "box": {
       "x": 790,
@@ -73,34 +97,10 @@
   "says_what": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "b16",
-     "quote": "supportive resources for all communities",
-     "kind": "text",
-     "box": {
-      "x": 320,
-      "y": 471,
-      "w": 653,
-      "h": 63
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b43",
-     "quote": "residential, outpatient, and community-based settings",
-     "kind": "text",
-     "box": {
-      "x": 776,
-      "y": 3175,
-      "w": 376,
-      "h": 52
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b43",
+     "ref": "b41",
      "quote": "programs that serve over 15,000 children, families and individuals in residential, outpatient, and community-based settings",
      "kind": "text",
      "box": {
@@ -112,19 +112,19 @@
      "position": "lower"
     },
     {
-     "ref": "b65",
-     "quote": "training, resources, and tools in trauma-informed practices",
+     "ref": "b41",
+     "quote": "programs that serve over 15,000 children, families and individuals in residential, outpatient, and community-based settings",
      "kind": "text",
      "box": {
-      "x": 805,
-      "y": 6022,
-      "w": 323,
-      "h": 85
+      "x": 776,
+      "y": 3175,
+      "w": 376,
+      "h": 52
      },
      "position": "lower"
     },
     {
-     "ref": "b112",
+     "ref": "b110",
      "quote": "JRI's intensive residential treatment programs, clinics, and community-based services",
      "kind": "text",
      "box": {
@@ -138,43 +138,6 @@
    ]
   },
   "says_where": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b24",
-     "quote": "Bristol County Sheriff’s Office K-9 Unit donates gifts to JRI Foster Care Kids",
-     "kind": "text",
-     "box": {
-      "x": 296,
-      "y": 1477,
-      "w": 496,
-      "h": 181
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b24",
-     "quote": "Bristol County Sheriff’s Office K-9 Unit donates gifts to JRI Foster Care Kids",
-     "kind": "text",
-     "box": {
-      "x": 296,
-      "y": 1477,
-      "w": 496,
-      "h": 181
-     },
-     "position": "lower"
-    }
-   ]
-  },
-  "mission_statement": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
-  },
-  "lead_frame": {
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
@@ -187,6 +150,66 @@
    "value": null,
    "split": true
   },
+  "mission_statement": {
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
+  },
+  "lead_frame": {
+   "status": "agreed",
+   "value": "solution",
+   "evidence": [
+    {
+     "ref": "b15",
+     "quote": "Social Justice",
+     "kind": "text",
+     "box": {
+      "x": 222,
+      "y": 229,
+      "w": 603,
+      "h": 222
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b16",
+     "quote": "Discover paths to healing, learning & empowerment",
+     "kind": "text",
+     "box": {
+      "x": 320,
+      "y": 471,
+      "w": 653,
+      "h": 63
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b15",
+     "quote": "Social JusticeResources forEvery Journey",
+     "kind": "text",
+     "box": {
+      "x": 222,
+      "y": 229,
+      "w": 603,
+      "h": 222
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b16",
+     "quote": "Discover paths to healing, learning & empowerment with supportive resources for all communities.",
+     "kind": "text",
+     "box": {
+      "x": 320,
+      "y": 471,
+      "w": 653,
+      "h": 63
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
   "claim_reach": {
    "status": "agreed",
    "present": true,
@@ -194,8 +217,8 @@
    "value": "programs that serve over 15,000 children, families and individuals",
    "evidence": [
     {
-     "ref": "b43",
-     "quote": "programs that serve over 15,000 children, families and individuals",
+     "ref": "b41",
+     "quote": "serve over 15,000 children, families and individuals",
      "kind": "text",
      "box": {
       "x": 776,
@@ -206,8 +229,8 @@
      "position": "lower"
     },
     {
-     "ref": "b43",
-     "quote": "serve over 15,000 children, families and individuals",
+     "ref": "b41",
+     "quote": "programs that serve over 15,000 children, families and individuals",
      "kind": "text",
      "box": {
       "x": 776,
@@ -232,7 +255,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b39",
+     "ref": "b37",
      "quote": "Over 50 years of advocating for social justice",
      "kind": "text",
      "box": {
@@ -244,7 +267,7 @@
      "position": "lower"
     },
     {
-     "ref": "b39",
+     "ref": "b37",
      "quote": "Over 50 years of advocating for social justice",
      "kind": "text",
      "box": {
@@ -269,7 +292,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b48",
+     "ref": "b46",
      "quote": "2500+",
      "kind": "text",
      "box": {
@@ -281,8 +304,8 @@
      "position": "lower"
     },
     {
-     "ref": "b49",
-     "quote": "employees who individually and collectively",
+     "ref": "b47",
+     "quote": "employees who individually and collectively strengthen",
      "kind": "text",
      "box": {
       "x": 776,
@@ -293,26 +316,18 @@
      "position": "lower"
     },
     {
-     "ref": "b48",
-     "quote": "2500+",
+     "ref": "b46",
+     "span": [
+      "b46",
+      "b47"
+     ],
+     "quote": "2500+ employees",
      "kind": "text",
      "box": {
       "x": 776,
       "y": 3523,
-      "w": 159,
-      "h": 61
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b49",
-     "quote": "employees who individually and collectively strengthen our ability",
-     "kind": "text",
-     "box": {
-      "x": 776,
-      "y": 3596,
       "w": 388,
-      "h": 52
+      "h": 125
      },
      "position": "lower"
     }
@@ -320,58 +335,9 @@
   },
   "outcome_claim": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b46",
-     "quote": "lives impacted through our advocacy leadership",
-     "kind": "text",
-     "box": {
-      "x": 776,
-      "y": 3384,
-      "w": 371,
-      "h": 48
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b69",
-     "quote": "transforms lives",
-     "kind": "text",
-     "box": {
-      "x": 180,
-      "y": 6508,
-      "w": 420,
-      "h": 129
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b46",
-     "quote": "lives impacted through our advocacy leadership",
-     "kind": "text",
-     "box": {
-      "x": 776,
-      "y": 3384,
-      "w": 371,
-      "h": 48
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b69",
-     "quote": "shapes our programs, and transforms lives",
-     "kind": "text",
-     "box": {
-      "x": 180,
-      "y": 6508,
-      "w": 420,
-      "h": 129
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_story": {
    "status": "agreed",
@@ -380,10 +346,17 @@
    "evidence": []
   },
   "ev_activity_numbers": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "ev_outcome_numbers": {
    "status": "agreed",
@@ -404,16 +377,83 @@
    "evidence": []
   },
   "ratings_awards": {
-   "status": "refereed",
-   "reason": "i26 (CARF) and i27 (Joint Commission) are healthcare accreditation badges (b112), not a charity rating, transparency seal or award, and are closer to the excluded regulator badges.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "i26",
+     "note": "CARF accreditation badge in the footer",
+     "kind": "image",
+     "box": {
+      "x": 200,
+      "y": 7957,
+      "w": 50,
+      "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i27",
+     "note": "Joint Commission gold seal in the footer",
+     "kind": "image",
+     "box": {
+      "x": 298,
+      "y": 7957,
+      "w": 50,
+      "h": 48
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b110",
+     "quote": "accredited by the Joint Commission",
+     "kind": "text",
+     "box": {
+      "x": 180,
+      "y": 8027,
+      "w": 192,
+      "h": 91
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i26",
+     "note": "CARF accreditation badge in the footer",
+     "kind": "image",
+     "box": {
+      "x": 200,
+      "y": 7957,
+      "w": 50,
+      "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i27",
+     "note": "Joint Commission gold seal in the footer",
+     "kind": "image",
+     "box": {
+      "x": 298,
+      "y": 7957,
+      "w": 50,
+      "h": 48
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b110",
+     "quote": "are accredited by the Joint Commission",
+     "kind": "text",
+     "box": {
+      "x": 180,
+      "y": 8027,
+      "w": 192,
+      "h": 91
+     },
+     "position": "lower"
+    }
+   ]
   },
   "press": {
    "status": "agreed",
@@ -455,18 +495,6 @@
       "h": 46
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "l63",
-     "quote": "GIVE",
-     "kind": "link",
-     "box": {
-      "x": 585,
-      "y": 7937,
-      "w": 122,
-      "h": 46
-     },
-     "position": "lower"
     }
    ]
   },
@@ -516,18 +544,6 @@
       "h": 53
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "yellow 'BROWSE OUR PROGRAMS' button centred in the hero under the subheading",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -537,7 +553,7 @@
    "evidence": [
     {
      "ref": "b16",
-     "quote": "Discover paths to healing, learning & empowerment",
+     "quote": "supportive resources for all communities",
      "kind": "text",
      "box": {
       "x": 320,
@@ -548,20 +564,20 @@
      "position": "first_screen"
     },
     {
-     "ref": "b17",
+     "ref": "l15",
      "quote": "BROWSE OUR PROGRAMS",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 553,
-      "y": 572,
-      "w": 192,
-      "h": 18
+      "x": 530,
+      "y": 554,
+      "w": 239,
+      "h": 53
      },
      "position": "first_screen"
     },
     {
      "ref": "b16",
-     "quote": "Discover paths to healing, learning & empowerment with supportive resources for all communities.",
+     "quote": "Discover paths to healing, learning & empowerment with supportive resources",
      "kind": "text",
      "box": {
       "x": 320,
@@ -572,16 +588,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b75",
-     "quote": "If you need help finding the information or resources you need",
-     "kind": "text",
+     "ref": "l15",
+     "quote": "BROWSE OUR PROGRAMS",
+     "kind": "link",
      "box": {
-      "x": 344,
-      "y": 7435,
-      "w": 752,
-      "h": 48
+      "x": 530,
+      "y": 554,
+      "w": 239,
+      "h": 53
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -597,7 +613,7 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l37",
+     "ref": "l36",
      "quote": "Annual Reports",
      "kind": "link",
      "box": {
@@ -609,7 +625,7 @@
      "position": "one_click"
     },
     {
-     "ref": "l37",
+     "ref": "l36",
      "quote": "Annual Reports",
      "kind": "link",
      "box": {
@@ -628,7 +644,7 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l35",
+     "ref": "l34",
      "quote": "Our Team",
      "kind": "link",
      "box": {
@@ -640,7 +656,7 @@
      "position": "one_click"
     },
     {
-     "ref": "l35",
+     "ref": "l34",
      "quote": "Our Team",
      "kind": "link",
      "box": {
@@ -659,7 +675,37 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "photo of six smiling young people in a group selfie under sky, lower two-thirds of the hero card",
+     "note": "large rounded photo of six smiling young people, lower half of the first screen, behind the headline",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "rounded hero panel filling most of the screen with a photo of smiling young adults under a cloudy sky",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "hero_subject": {
+   "status": "agreed",
+   "value": "people_other",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "smiling young adults in a group selfie, no stated role",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -671,43 +717,13 @@
     },
     {
      "ref": "i34",
-     "note": "rounded hero panel with a photo of a group of smiling young people taking a selfie under a cloudy sky, behind the headline",
+     "note": "stock-style group selfie of six smiling young adults outdoors, no role shown",
      "kind": "image",
      "box": {
       "x": 180,
       "y": 183,
       "w": 1080,
       "h": 853
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "hero_subject": {
-   "status": "agreed",
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "group of smiling young adults",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "group of six smiling young people across the lower half of the hero panel, presented as the communities the resources are for",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
      },
      "position": "first_screen"
     }
@@ -719,20 +735,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i34",
-     "note": "hero photo of six smiling young people",
-     "kind": "image",
+     "ref": "s0",
+     "note": "group photo of young people in the hero",
+     "kind": "segment",
      "box": {
-      "x": 180,
-      "y": 183,
-      "w": 1080,
-      "h": 853
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i34",
-     "note": "hero photo of a group of smiling young people",
+     "note": "group of smiling young adults in the hero",
      "kind": "image",
      "box": {
       "x": 180,
@@ -744,7 +760,7 @@
     },
     {
      "ref": "i17",
-     "note": "two men in pink T-shirts playing with a child at a sandbox",
+     "note": "two adults and a child playing in a sandbox",
      "kind": "image",
      "box": {
       "x": 576,
@@ -763,7 +779,7 @@
    "evidence": [
     {
      "ref": "i17",
-     "note": "child playing in a sandbox with two adults",
+     "note": "a young child playing in a sandbox with two adults",
      "kind": "image",
      "box": {
       "x": 576,
@@ -775,7 +791,7 @@
     },
     {
      "ref": "i17",
-     "note": "young boy playing in a sandbox with two adults",
+     "note": "young child playing in a sandbox with two adults",
      "kind": "image",
      "box": {
       "x": 576,
@@ -787,7 +803,7 @@
     },
     {
      "ref": "i18",
-     "note": "family of three on stairs including a young girl",
+     "note": "young girl sitting on stairs between two women",
      "kind": "image",
      "box": {
       "x": 274,
@@ -808,26 +824,25 @@
  },
  "observations": {
   "coder_a": [
-   "Heavy social-justice framing ('Leader in Social Justice') for what is mostly a behavioural-health and human-services provider; the language reads like an advocacy brand.",
-   "Rather than services for one group, the page is segmented by audience: families, professionals, state agencies, educators (a 'Who We Serve' grid).",
-   "Accreditation seals (Joint Commission, CARF) sit in the footer; coded as ratings_awards though they are quality accreditations, not charity ratings.",
-   "'Countless' is shown as an impact stat in place of a number, a vague-magnitude pattern.",
-   "Chatbot widget and navigator contact button ('Can't Find What You Need?') foreground help-finding over fundraising; Give is a small header button only.",
-   "Recruitment ('Join the leaders in social justice', 2500+ employees) takes a full section."
+   "The site speaks to four audiences in parallel (families, professionals, state agencies, educators) under 'Who We Serve', so it addresses service users and institutions equally.",
+   "A chatbot bubble ('How may I help you?') and a 'JRI Navigator' contact sit on the page, a service-navigation emphasis.",
+   "Impact figures are mixed with employer pitches: 2,500+ employees and a 'Join the leaders in social justice' recruitment block.",
+   "'Countless lives impacted' is a vague magnitude and was not counted as an outcome or reach figure.",
+   "A 'JRI Circle' (research, training, programs, data) presents a data-driven operating model rather than beneficiary stories."
   ],
   "coder_b": [
-   "The homepage is organised by audience segment ('Who We Serve': families, professionals, state agencies, educators), each with its own entry point; segmenting by visitor type is not captured.",
-   "A live chatbot ('How may I help you?') and a 'Can't find what you need? ... JRI Navigator' block treat the site as a service-navigation tool.",
-   "Recruitment is prominent: 'Join Our Team' is a main menu item and a full-width 'Join the leaders in social justice' careers band sits mid-page.",
-   "Footer shows CARF and Joint Commission accreditation seals; quality-accreditation seals are neither charity ratings nor regulator badges in the codebook, so I did not code them as ratings_awards.",
-   "Impact language is vague by design ('Countless lives impacted', 'transforms lives'); I coded it as an outcome claim but it is borderline.",
-   "A news slide reports a staff member appearing on Boston 25 News; an organisation's own post about its media appearance was not coded as press."
+   "A 'Who We Serve' grid treats families, professionals, state agencies and educators as parallel audiences, so the organisation presents itself as serving systems as well as people.",
+   "Recruitment gets a full section ('Join the leaders in social justice', 'JOIN OUR TEAM') and the 2,500+ staff count is framed as capacity.",
+   "Help-seeking tools sit on the first screen and lower down: a 'How may I help you?' chatbot bubble, 'CONTACT JRI NAVIGATOR' and 'Chat Now'.",
+   "The impact panel includes a non-number ('Countless lives impacted through our advocacy leadership') laid out like a stat card; outcome_claim coded false because no specific change is named.",
+   "The hero image file name ('iStock-...-ai-modified') suggests an AI-edited stock photo, not a photo of people served.",
+   "The footer offers 'Complaints' and 'Record Request' links, an accountability channel for service users that no code captures."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

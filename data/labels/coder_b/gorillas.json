@@ -1,0 +1,133 @@
+{
+  "site_id": "gorillas",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Animal conservation charity: b32 says its projects work with communities in Rwanda, Uganda and DR Congo to protect gorillas, and b87 shows a UK registered charity number."
+  },
+  "codes": {
+    "headline": {
+      "value": "There's just 1,069 mountain gorillas left in the world",
+      "evidence": [{"ref": "b16", "quote": "There's just 1,069 mountain gorillas left in the world"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {"ref": "b16", "quote": "mountain gorillas"},
+        {"ref": "b19", "quote": "gorillas in the Democratic Republic of the Congo"},
+        {"ref": "b32", "quote": "Working with communities in Rwanda, Uganda and DR Congo"}
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b20", "quote": "our dedicated rangers are prepared to leave their loved ones behind to protect vulnerable gorilla families"},
+        {"ref": "b37", "quote": "Supporting Rainforest Rangers in Congo"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b19", "quote": "A deadly Ebola outbreak is threatening gorillas in the Democratic Republic of the Congo."},
+        {"ref": "b32", "quote": "Working with communities in Rwanda, Uganda and DR Congo"},
+        {"ref": "b37", "quote": "Supporting Rainforest Rangers in Congo"}
+      ]
+    },
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {
+      "value": "problem",
+      "evidence": [{"ref": "b16", "quote": "There's just 1,069 mountain gorillas left in the world"}]
+    },
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {
+      "present": true,
+      "evidence": [{"ref": "b49", "quote": "For more than two decades, The Gorilla Organization has worked to save gorillas from extinction."}]
+    },
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {
+      "present": true,
+      "evidence": [
+        {"ref": "b42", "quote": "In insecure areas, charities like The Gorilla Organization end up doing the hard work"},
+        {"ref": "i5", "note": "The Economist masthead beside the quote"}
+      ]
+    },
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l1", "quote": "Donate"},
+        {"ref": "b17", "quote": "Click below to donate"},
+        {"ref": "l15", "quote": "SUPPORT OUR EMERGENCY EBOLA APPEAL"}
+      ]
+    },
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {
+      "present": true,
+      "evidence": [
+        {"ref": "l29", "quote": "Volunteer"},
+        {"ref": "l27", "quote": "Community Fundraising"}
+      ]
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "b52", "quote": "Sign up today to our E-Newsletter"},
+        {"ref": "l21", "quote": "Subscribe"}
+      ]
+    },
+    "primary_cta": {
+      "value": "donate",
+      "label": "Donate",
+      "evidence": [{"ref": "l1", "quote": "Donate"}]
+    },
+    "primary_audience": {
+      "value": "donors",
+      "evidence": [
+        {"ref": "b17", "quote": "Click below to donate"},
+        {"ref": "b18", "quote": "Please don't let this be their last Christmas together"}
+      ]
+    },
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {
+      "present": true,
+      "evidence": [{"ref": "l35", "quote": "Meet our Team"}]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "i1", "note": "full-width close-up photo of a mountain gorilla's face behind the headline, top two-thirds of the first screen"}]
+    },
+    "hero_subject": {
+      "value": "place",
+      "evidence": [{"ref": "s0", "note": "close-up of a gorilla's face on the right, green forest blur on the left; no people"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i3", "note": "rangers in uniform reading papers, Latest Project card"},
+        {"ref": "i6", "note": "people at the edges of a school launch banner"}
+      ]
+    },
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The hero sets a single population count ('1,069') as a giant number badge, then moves straight into a Christmas Ebola appeal framed around gorilla families ('their last Christmas together').",
+    "The header gives four equal yellow pills for giving routes (Donate, Adopt, Legacy, Shop); the footer adds a lottery and sporting events.",
+    "The two embedded videos (i11, i12) render as blank green boxes in s1; coded from the Images list.",
+    "Educational 'Gorilla Facts' content ('Gorillas are 95-99% the same as us!') sits alongside the projects as an equal card.",
+    "An Africa map inset with 'G' pins marks project locations instead of a list of places.",
+    "The Economist quote is the only external validation on the page; no partner logos or ratings appear."
+  ]
+}

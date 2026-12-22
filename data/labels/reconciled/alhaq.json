@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy organisation: the carousel headline b9 is an advocacy call to Europe and the logo reads 'Defending Human Rights'."
+   "reason": "Human rights advocacy and documentation NGO: the page shows investigations, strategic litigation and UN advocacy sections and a General Director's testimony (b22).",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Human rights advocacy NGO: logo tagline 'Defending Human Rights' in s0 and menu sections Advocacy, Documentation and an investigations unit."
+   "reason": "Human rights advocacy and documentation NGO: logo tagline 'Defending Human Rights' and menu items Advocacy, Documentation and FAI Unit.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -104,40 +106,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "A Call to Europe and the International Community",
-      "valid": true,
-      "kind": "text",
-      "y": 673,
-      "box": {
-       "x": 145,
-       "y": 673,
-       "w": 843,
-       "h": 73
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b19",
-      "quote": "UK Arming Israel",
-      "valid": true,
-      "kind": "text",
-      "y": 1579,
-      "box": {
-       "x": 140,
-       "y": 1579,
-       "w": 182,
-       "h": 41
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "mission_statement": {
    "coder_a": {
@@ -182,7 +157,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "No Normalisation Without Accountability",
+      "quote": "A Call to Europe and the International Community",
       "valid": true,
       "kind": "text",
       "y": 673,
@@ -529,7 +504,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "carousel arrows only, no button",
+      "note": "only slider arrows at the bottom right of the hero; no button in the hero or menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -549,26 +524,24 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero slide has only a linked caption headline and previous/next arrows; no button",
+      "ref": "l16",
+      "quote": "No Normalisation Without Accountability: A Call to Europe and the International Community",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "link",
+      "y": 132,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 132,
        "w": 1440,
-       "h": 900
+       "h": 620
       },
       "position": "first_screen"
      }
     ],
-    "value": "none",
-    "label": null
+    "value": "learn",
+    "label": "No Normalisation Without Accountability: A Call to Europe and the International Community"
    },
-   "status": "agreed",
-   "value": "none",
-   "label": null
+   "status": "dispute"
   },
   "primary_audience": {
    "coder_a": {
@@ -596,7 +569,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "No Normalisation Without Accountability",
+      "quote": "A Call to Europe and the International Community",
       "valid": true,
       "kind": "text",
       "y": 673,
@@ -609,23 +582,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b18",
-      "quote": "Media",
+      "ref": "s0",
+      "note": "menu of Advocacy, Documentation, FAI Unit, Publications and Library, with no donor or volunteer asks",
       "valid": true,
-      "kind": "text",
-      "y": 1388,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 130,
-       "y": 1388,
-       "w": 49,
-       "h": 23
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -684,7 +658,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width slide with previous and next arrows at the bottom right",
+      "note": "slider with previous and next arrow buttons beside the slide title, video still of officials at podiums",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -704,7 +678,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width slide photo with caption bar and previous/next arrow buttons at bottom right",
+      "note": "full-width slide with a caption bar and previous/next arrow buttons at its lower right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -728,7 +702,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Israeli ministry press conference with two speakers at lecterns",
+      "note": "two officials at State of Israel Ministry of Foreign Affairs podiums with EU and Israeli flags",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -747,8 +721,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i6",
-      "note": "Israeli and EU officials at podiums at a State of Israel Ministry of Foreign Affairs press event",
+      "ref": "i4",
+      "note": "two officials speaking at Israeli Ministry of Foreign Affairs podiums with EU and Israeli flags",
       "valid": true,
       "kind": "image",
       "y": 132,
@@ -771,29 +745,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "two officials at lecterns marked State of Israel Ministry of Foreign Affairs, hero slide",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i6",
-      "note": "two officials speaking at podiums, a third man in the foreground",
+      "ref": "i4",
+      "note": "hero background of two officials speaking at podiums",
       "valid": true,
       "kind": "image",
       "y": 132,
@@ -804,6 +757,55 @@
        "h": 620
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "video thumbnails of speakers in the media section",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1229
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "officials at a press conference in the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 132,
+      "box": {
+       "x": 0,
+       "y": 132,
+       "w": 1440,
+       "h": 620
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "protest crowd tile and video thumbnails of speakers at the top and middle of s1",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1229
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -850,23 +852,23 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage names no place in text: nothing says Palestine, the West Bank or where the organisation works; only the page title (not visible) does.",
-   "No donation, volunteering, newsletter or other ask anywhere.",
-   "Content is a stream of advocacy, investigation (FAI Unit), UN work and video testimony, shown as thumbnail grids.",
-   "Hero photo shows the opposing party (Israeli officials), not the people the organisation serves.",
-   "Accessibility toolbar (colour modes, pause) at the side; page has no mission or about text at all."
+   "The homepage is almost wordless about the organisation: no mission, no description of services, no figures, no donation or sign-up ask; it behaves as a publication portal for lawyers, diplomats and researchers.",
+   "The hero is a slider of advocacy outputs whose first slide pictures the opponent's officials, not the people the organisation serves.",
+   "Section cards (Investigations, Accountability and Strategic Litigation, United Nations) name the work only by topic, with no explanation.",
+   "A media section of video thumbnails, including a testimony by the General Director, is shown but truncated, so the leader is not clearly named; coded leadership false.",
+   "The page says nothing about Palestine in visible text: the place of work appears only in the page title and logo alt text."
   ],
   "coder_b": [
-   "The homepage gives no statement of who it serves, what it does or since when: 'Palestine' and 'since 1979' appear only in the page title and logo link text, which are not visible.",
-   "The page is a news and media feed: an advocacy carousel, category tiles (Investigations, Strategic Litigation, UN, From the Field) and a video wall; activity is signalled only through section labels.",
-   "says_where coded true from news items naming Europe and UK/Israel; these are advocacy targets rather than places where the organisation delivers work, a case the codebook does not separate.",
-   "A video titled 'Testimony by Shawan Jabarin, General Director' names the leader with his role, but in a media teaser; coded leadership false under the news-teaser exclusion.",
-   "An embedded street map pins the office in Ramallah; an office map is like a footer address and was not coded as a place of work.",
-   "No donation, petition or newsletter ask anywhere; an accessibility widget (monochrome, invert, sepia) floats on the first screen."
+   "The place of work and founding year ('in Palestine since 1979') appear only in the page title and the logo link's hidden label; the visible logo reads just 'Defending Human Rights', so says_where and claim_age were coded false.",
+   "No ask of any kind (donate, act, subscribe): the homepage is a publication and advocacy front.",
+   "An in-house forensic investigation unit (FAI Unit) has its own top-level menu item.",
+   "A Media section of video testimonies and webinars, and an embedded street map of the office, take the lower half of the page.",
+   "Category tiles below the hero carry dates from 2019 and 2022, so the page looks partly unmaintained.",
+   "An accessibility toolbar (monochrome, invert colours, sepia) is offered on the left edge."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy and movement organisation: b3 says SWAN works for social and political change for displaced Shan people."
+   "reason": "Women's rights network: b3 says it works for displaced Shan people and for social and political change in Burma.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Women's rights advocacy NGO: b3 describes a network of Shan women working for social and political change in Burma, and the page lists its reports and press statements on gender-based violence."
+   "reason": "Women's rights advocacy network: b3 says Shan women formed it to respond to the needs of displaced Shan people and work for social and political change in Burma.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b3",
-      "quote": "responding to the needs of displaced Shan people",
+      "quote": "displaced Shan people",
       "valid": true,
       "kind": "text",
       "y": 504,
@@ -175,19 +177,49 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b3",
+      "quote": "with the aim of working together for social and political change in Burma",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 347,
+       "y": 504,
+       "w": 746,
+       "h": 130
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b3",
+      "quote": "with the aim of working together for social and political change in Burma",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 347,
+       "y": 504,
+       "w": 746,
+       "h": 130
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "first_screen"
   },
   "lead_frame": {
    "coder_a": {
@@ -366,9 +398,24 @@
   "claim_org_people": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b3",
+      "quote": "an umbrella organization comprising 13 women’s organizations",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 347,
+       "y": 504,
+       "w": 746,
+       "h": 130
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -376,9 +423,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "outcome_claim": {
    "coder_a": {
@@ -639,20 +684,6 @@
        "h": 53
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "blue filled 'ABOUT US' button under the hero text, beside a grey 'CONTACT US' button",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
@@ -687,6 +718,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b3",
+      "quote": "The Shan Women’s Action Network (SWAN) was established",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 347,
+       "y": 504,
+       "w": 746,
+       "h": 130
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b6",
       "quote": "Latest Updates",
       "valid": true,
@@ -697,20 +742,6 @@
        "y": 1015,
        "w": 231,
        "h": 41
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b21",
-      "quote": "Our Publications",
-      "valid": true,
-      "kind": "text",
-      "y": 2258,
-      "box": {
-       "x": 545,
-       "y": 2258,
-       "w": 350,
-       "h": 55
       },
       "position": "lower"
      }
@@ -777,7 +808,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed darkened group photo of Shan women, many raising fists",
+      "note": "full-bleed dimmed group photo of Shan women raising fists, text overlaid",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -797,7 +828,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "full-width darkened background photo behind the hero text",
+      "note": "full-bleed group photo behind the headline",
       "valid": true,
       "kind": "image",
       "y": 115,
@@ -820,16 +851,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "large group of women gathered outdoors with raised fists",
+      "ref": "i2",
+      "note": "large group of women in traditional dress posing with raised fists",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 115,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 115,
        "w": 1440,
-       "h": 900
+       "h": 865
       },
       "position": "first_screen"
      }
@@ -840,16 +871,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "large group of about forty women posing outdoors, many raising a fist",
+      "ref": "i2",
+      "note": "large group of women posing outdoors with raised fists",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 115,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 115,
        "w": 1440,
-       "h": 900
+       "h": 865
       },
       "position": "first_screen"
      }
@@ -864,16 +895,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "group photo of dozens of women in traditional dress",
+      "ref": "i2",
+      "note": "large group photo of women in traditional dress",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 115,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 115,
        "w": 1440,
-       "h": 900
+       "h": 865
       },
       "position": "first_screen"
      }
@@ -886,7 +917,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "group photo of dozens of women with raised fists",
+      "note": "group photo of dozens of women raising their fists",
       "valid": true,
       "kind": "image",
       "y": 115,
@@ -943,17 +974,17 @@
  },
  "observations": {
   "coder_a": [
-   "The page is almost all publications and a vacancy notice: reports, press releases and statements are the main content, no donation ask at all.",
-   "Founder-membership of an umbrella body (Women's League of Burma, 13 member organisations) is used as credibility; the 13 is the umbrella's count, so I did not code claim_org_people.",
-   "Latest-update card images failed to render (blank grey boxes) in the screenshot.",
-   "Identity framed through movement and age ('quarter century') rather than services."
+   "Hero is a dimmed group photo with a long organisational history paragraph laid over it, which makes the history, not an activity, the main message.",
+   "Update cards have empty image slots (thumbnails not loaded), leaving the lower page text-heavy.",
+   "Homepage is mostly a publications feed (reports, press releases, a vacancy notice) with no ask beyond About and Contact.",
+   "Several footer links (What We Do, Multimedia) point back to the homepage."
   ],
   "coder_b": [
-   "The hero body is a long founding-history paragraph (date, founders, Thai-Burma border), repeated word for word in the footer.",
-   "Below the hero the page is only a publications feed, and the same four items (a vacancy, a report, its press release, an older report) appear twice: once as 'Latest Updates' cards with blank image placeholders, then in an 'Our Publications' carousel. A job vacancy is the featured update.",
-   "There are no asks of any kind: no donate, volunteer, petition or newsletter. The only buttons are 'About us' and 'Contact us', and the header has only a 'Resources' button; the main navigation appears only in the footer.",
-   "Coalition membership is a credibility signal: founding member of the Women's League of Burma, 'comprising 13 women's organizations'. Not coded as claim_org_people because the count describes the umbrella body, not SWAN's own people or partners.",
-   "'with the aim of working together for social and political change' reads like a mission sentence, but 'aim' is not one of the listed framing words, so mission_statement is false."
+   "The homepage is close to a brochure: a founding-history paragraph in the hero (repeated verbatim in the footer), a news feed and a publications carousel, with no ask of any kind (no donate, volunteer, newsletter or action).",
+   "The most prominent news item is a job vacancy, set in larger type than any report.",
+   "The organisation situates itself through network membership: 'one of the founding members of the Women's League of Burma', an umbrella of 13 women's organisations.",
+   "Reports on sexual and gender-based violence appear only as titles; the page never states what the organisation does (documentation, services), so says_what is absent.",
+   "The thumbnails of the four latest-update cards render as blank panels in s1; the visible header menu holds only 'Resources'."
   ]
  },
  "models": {

@@ -1,14 +1,10 @@
 {
- "site_id": "roomtoread",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_who": {
-   "choice": "A",
-   "reason": "b70 'children's literacy and girls' education across Asia and Africa' names children and girls with a regional qualifier."
-  },
-  "ev_story": {
-   "choice": "B",
-   "reason": "b25 'Hafiz's story' is a link label naming a person's story."
+  "site_id": "roomtoread",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "b63 footer line names topics ('children's literacy and girls' education across Asia and Africa') as a bare identity line; children and girls are broad groups with no qualifier."
+    }
   }
- }
 }

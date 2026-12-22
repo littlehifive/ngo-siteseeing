@@ -1,37 +1,23 @@
 {
  "site_id": "armenianvolunteer",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Programme-delivery NGO: b16 says it is a volunteer and internship placement organisation in Armenia."
+  "reason": "Volunteer and internship placement organisation: b16 says it places volunteers with Armenian host organisations; treated as a programme-delivery NGO, borderline."
  },
  "codes": {
-  "headline": {
-   "value": "BECOME A VOLUNTEER TODAY",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "BECOME A VOLUNTEER TODAY"
-    }
-   ]
-  },
   "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "full-service internship and volunteer placement organization"
-    }
-   ]
+   "present": false,
+   "evidence": []
   },
   "says_what": {
    "present": true,
    "evidence": [
     {
-     "ref": "b35",
-     "quote": "AVC provides all logistical support from airport pick-up, to host-family living arrangements, Armenian language classes"
+     "ref": "b16",
+     "quote": "internship and volunteer placement organization"
     }
    ]
   },
@@ -40,7 +26,7 @@
    "evidence": [
     {
      "ref": "b16",
-     "quote": "Armenia"
+     "quote": "Armenia’s premier"
     }
    ]
   },
@@ -48,22 +34,13 @@
    "present": false,
    "evidence": []
   },
-  "lead_frame": {
-   "value": "ask",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "BECOME A VOLUNTEER TODAY"
-    }
-   ]
-  },
   "claim_reach": {
    "present": true,
-   "value": "AVC has welcomed 1,325+ volunteers from 58 different countries",
+   "value": "1,325+ volunteers from 58 different countries",
    "evidence": [
     {
      "ref": "b31",
-     "quote": "AVC has welcomed 1,325+ volunteers from 58 different countries"
+     "quote": "1,325+ volunteers from 58 different countries"
     }
    ]
   },
@@ -98,20 +75,15 @@
    ]
   },
   "outcome_claim": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b42",
-     "quote": "I truly feel I achieved the goals I outlined in my application"
-    }
-   ]
+   "present": false,
+   "evidence": []
   },
   "ev_story": {
    "present": true,
    "evidence": [
     {
-     "ref": "b41",
-     "quote": "Alexander Knight (Czech Republic, EduZone Language Centre)"
+     "ref": "b57",
+     "quote": "AVC Volunteer Story"
     }
    ]
   },
@@ -135,8 +107,8 @@
      "quote": "OUR PARTNERS"
     },
     {
-     "ref": "i11",
-     "note": "AUA Acopian Center for the Environment logo in a row of partner logos"
+     "ref": "i13",
+     "note": "Birthright Armenia logo among partner logos"
     }
    ]
   },
@@ -169,41 +141,14 @@
    "present": true,
    "evidence": [
     {
-     "ref": "b10",
-     "quote": "BECOME A VOLUNTEER TODAY"
-    },
-    {
-     "ref": "l4",
-     "quote": "VOLUNTEER"
+     "ref": "l11",
+     "quote": "BECOME A VOLUNTEER TODAY ›"
     }
    ]
   },
   "ask_newsletter": {
    "present": false,
    "evidence": []
-  },
-  "primary_cta": {
-   "value": "join",
-   "label": "BECOME A VOLUNTEER TODAY",
-   "evidence": [
-    {
-     "ref": "l11",
-     "quote": "BECOME A VOLUNTEER TODAY"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "supporters",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "BECOME A VOLUNTEER TODAY"
-    },
-    {
-     "ref": "b15",
-     "quote": "We Provide all for our Volunteers"
-    }
-   ]
   },
   "financials": {
    "present": false,
@@ -217,30 +162,12 @@
    "present": false,
    "evidence": []
   },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "full-width photo slider with left and right arrows and three dots under the photo"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "workers",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "smiling older woman volunteer holding two potted plants in a greenhouse"
-    }
-   ]
-  },
   "people_pictured": {
    "present": true,
    "evidence": [
     {
      "ref": "i1",
-     "note": "photo of a smiling woman volunteer in a greenhouse"
+     "note": "smiling older woman holding seedlings in a greenhouse"
     }
    ]
   },
@@ -253,16 +180,75 @@
    "evidence": [
     {
      "ref": "b42",
-     "quote": "My time at Eduzone helped me develop my ability to improvise in the classroom"
+     "quote": "I truly feel I achieved the goals I outlined in my application"
     }
    ]
+  },
+  "headline": {
+   "value": "BECOME A VOLUNTEER TODAY ›",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "BECOME A VOLUNTEER TODAY"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "ask",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "BECOME A VOLUNTEER TODAY"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "carousel",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "full-bleed photo with arrows and dots, slide 2 of 3 visible"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "workers",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "volunteer woman holding seedlings in a greenhouse"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "BECOME A VOLUNTEER TODAY"
+    },
+    {
+     "ref": "l10",
+     "quote": "APPLY"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "join",
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "BECOME A VOLUNTEER TODAY ›"
+    }
+   ],
+   "label": "BECOME A VOLUNTEER TODAY ›"
   }
  },
  "observations": [
-  "The organisation serves volunteers and host organisations rather than a beneficiary population; the 'who it serves' codes fit awkwardly. Volunteer and partner testimonials took the place of beneficiary voices and endorsements.",
-  "Stats shown as a map and big counters (alumni, countries, partners); countries are where volunteers come from, so I did not count them as claim_places.",
-  "No donation ask at all; the whole page is an application funnel (Apply in nav, hero, footer).",
-  "Rotating testimonial boxes and videos make up much of the middle of the page.",
-  "'Costs / On a Budget' footer link is about volunteer costs, not organisational finances."
+  "Recruitment-oriented: the whole page sells a volunteering experience (host families, language classes, travel), not a social cause; the volunteer is the beneficiary.",
+  "Diaspora and 'Armenian by choice' framing recurs in videos and blog posts.",
+  "Counts of volunteers, alumni, partner organisations and countries of origin are shown as a stats row and world map; claim_places not coded because the 58 and 62 countries are volunteers' origins.",
+  "Program tiers (Junior, Professional, Senior Corps) segment audiences by age and career stage.",
+  "Testimonials come from both volunteers and host organisations in separate carousels."
  ]
 }

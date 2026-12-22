@@ -1,0 +1,69 @@
+{
+ "site_id": "jugendrettet",
+ "disputes": {
+  "claim_age": {
+   "question": "Does the homepage state the founding year or how long the organisation has worked?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "In 2016, we took a ship called the Iuventa to sea",
+      "valid": true,
+      "y": 1261,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "we pulled more than 23,000 people from the water",
+      "valid": true,
+      "y": 1261,
+      "position": "lower"
+     },
+     {
+      "ref": "b13",
+      "quote": "every defendant walked free",
+      "valid": true,
+      "y": 1261,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "we pulled more than 23,000 people from the water",
+      "valid": true,
+      "y": 1261,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

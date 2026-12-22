@@ -1,8 +1,18 @@
 {
-  "site_id": "globalreporting",
-  "model": "Claude Opus",
-  "decisions": {
-    "says_who": {"choice": "A", "reason": "b15 'We help companies to improve their sustainability reporting' names companies as the clients served, a defined group that excludes most people, unlike generic 'people' or 'communities'."},
-    "says_where": {"choice": "A", "reason": "b28 'Research by GRI and PwC in Japan' is a news item about the organisation's own work that names a country, which the says_where include rule counts."}
+ "site_id": "globalreporting",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "says_where": {
+   "choice": "A",
+   "reason": "b28 reports the organisation's own research conducted in Japan, a news item about its work in a place."
+  },
+  "ev_external": {
+   "choice": "A",
+   "reason": "b28 reports research by GRI and research partner PwC assessing the effect of GRI reporting on market valuations."
+  },
+  "hero_media": {
+   "choice": "A",
+   "reason": "s0 shows the photo at about 29% of the first screen beside a large blue text panel, under one third, so text."
   }
+ }
 }

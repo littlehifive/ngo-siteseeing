@@ -1,24 +1,25 @@
 {
  "site_id": "apc",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Advocacy network NGO: nav and posts show digital-rights and feminist-internet work, with sub-granting to members (b67); it could also be read as a membership network."
+  "reason": "Advocacy network on digital rights: meta description and b67 describe movement-building for social, gender and environmental justice with sub-granting to members."
  },
  "codes": {
-  "headline": {
-   "value": null,
-   "evidence": []
-  },
   "says_who": {
    "present": false,
    "evidence": []
   },
   "says_what": {
-   "present": false,
-   "evidence": []
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b67",
+     "quote": "supported by APC sub-granting"
+    }
+   ]
   },
   "says_where": {
    "present": true,
@@ -32,15 +33,6 @@
   "mission_statement": {
    "present": false,
    "evidence": []
-  },
-  "lead_frame": {
-   "value": "other",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "colourful illustrated banner with no text, then five topic buttons"
-    }
-   ]
   },
   "claim_reach": {
    "present": false,
@@ -119,24 +111,6 @@
     }
    ]
   },
-  "primary_cta": {
-   "value": "none",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "no button on the first screen apart from the menu and five topic filter pills"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "general",
-   "evidence": [
-    {
-     "ref": "b19",
-     "quote": "Seeding change in 2026"
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -149,30 +123,12 @@
    "present": false,
    "evidence": []
   },
-  "hero_media": {
-   "value": "illustration",
-   "evidence": [
-    {
-     "ref": "i2",
-     "note": "wide illustrated banner of colourful hills, plants and small figures"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "graphic",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "abstract illustrated landscape with tiny stylised people"
-    }
-   ]
-  },
   "people_pictured": {
    "present": true,
    "evidence": [
     {
      "ref": "i4",
-     "note": "photo of people working on equipment outdoors"
+     "note": "photo of two people working on equipment outdoors"
     }
    ]
   },
@@ -181,20 +137,68 @@
    "evidence": [
     {
      "ref": "i13",
-     "note": "photo of a girl and younger people around a camera at a training"
+     "note": "photo of a girl and younger children at a table with a camera"
     }
    ]
   },
   "beneficiary_voice": {
    "present": false,
    "evidence": []
+  },
+  "headline": {
+   "value": null,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "news",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no headline; news cards under illustrated banner"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "illustration",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "full-width illustrated banner of hills and small drawn people"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "drawn landscape of hills and plants, tiny figures incidental"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "news, publications and events for digital-rights practitioners"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no button; only theme chips and menu"
+    }
+   ]
   }
  },
  "observations": [
-  "The homepage is a news and publication feed with no hero message, no donation ask and no impact numbers; the topic pills (Human rights, Feminist internet) stand in for a message.",
-  "Hero banner has no text at all, so headline is null.",
-  "Footer lists related programmes (GenderIT.org, Take Back the Tech) as sister projects.",
-  "'Seeding change: 2026 year in review' is a blog post that looks like a report cover; I did not count it as annual_report.",
-  "Children_pictured is uncertain: the Kenya training photo shows a girl who may be a young teenager."
+  "First screen has no headline text: an illustrated banner and five theme chips (Human rights, Internet governance...) lead straight into a news grid.",
+  "Homepage is a feed of dated news, publications and blog posts with authors; no donation or impact framing.",
+  "Illustrated, colourful brand identity with wavy section dividers; 'In Solidarity' band carries member statements (SFLC.in).",
+  "Events listing with dates, format (Hybrid/Onsite) and organiser is a recurring element."
  ]
 }

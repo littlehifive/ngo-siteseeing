@@ -19,6 +19,7 @@ from urllib.parse import urlparse
 from playwright.async_api import Browser, Page, async_playwright
 
 from .paths import DESKTOP, MOBILE, capture_dir, raw_dir
+from .redact import redact
 
 ROBOTS_TOKEN = "ngo-siteseeing"
 MAX_FULL_H = 16000  # CSS px; longer pages are cut here
@@ -147,15 +148,20 @@ REVEAL_JS = r"""
 }
 """
 
+# content-visibility: auto skips painting anything off screen, which left whole sections blank in
+# full-page screenshots (caretakers). Force everything to render.
+RENDER_ALL_CSS = "*{content-visibility:visible !important;contain-intrinsic-size:none !important}"
+
 SCROLL_JS = r"""
 async (maxH) => {
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const step = Math.round(window.innerHeight * 0.8);
+  const step = Math.round(window.innerHeight * 0.6);
   let y = 0;
   while (y < Math.min(document.documentElement.scrollHeight, maxH)) {
     y += step;
     window.scrollTo({ top: y, behavior: 'instant' });
-    await sleep(140);
+    window.dispatchEvent(new Event('scroll'));
+    await sleep(250);
   }
   window.scrollTo({ top: 0, behavior: 'instant' });
   await sleep(500);
@@ -271,6 +277,13 @@ async def dismiss_cookies(page: Page) -> dict:
     return {"clicked": clicks, "hidden_fixed": hidden}
 
 
+async def _render_all(page: Page) -> None:
+    try:
+        await page.add_style_tag(content=RENDER_ALL_CSS)
+    except Exception:
+        pass  # a strict CSP can refuse injected styles; capture as before
+
+
 async def goto(page: Page, url: str) -> None:
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
@@ -295,6 +308,7 @@ async def capture_desktop(browser: Browser, url: str, ua: str, out_raw: Path) ->
             paused = {"error": type(e).__name__}
         await page.wait_for_timeout(200)
         await page.screenshot(path=out_raw / "desktop_first.png", animations="disabled", timeout=60000)
+        await _render_all(page)
         await page.evaluate(SCROLL_JS, MAX_FULL_H)
         await page.wait_for_timeout(2500)  # let scroll-triggered counters finish
         revealed = await page.evaluate(REVEAL_JS)
@@ -328,6 +342,7 @@ async def capture_mobile(browser: Browser, url: str, version: str, out_raw: Path
         cookie = await dismiss_cookies(page)
         await page.wait_for_timeout(800)
         await page.screenshot(path=out_raw / "mobile_first.png", animations="disabled", timeout=60000)
+        await _render_all(page)
         await page.evaluate(SCROLL_JS, MAX_MOBILE_H)
         doc_h = await page.evaluate("Math.max(document.documentElement.scrollHeight, document.body.scrollHeight)")
         kwargs = dict(path=out_raw / "mobile_full.png", full_page=True, animations="disabled", timeout=90000)
@@ -361,7 +376,7 @@ async def capture_one(browser: Browser, row: dict, force: bool) -> dict:
     record["robots"] = robots
     if not robots["allowed"]:
         record["status"] = "robots_disallowed"
-        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
+        record_path.write_text(json.dumps(redact(record), indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
         return {"id": site_id, "status": record["status"]}
 
     version = browser.version
@@ -377,13 +392,13 @@ async def capture_one(browser: Browser, row: dict, force: bool) -> dict:
     except Exception as e:
         record["status"] = "error"
         record["error"] = f"{type(e).__name__}: {str(e).splitlines()[0][:300]}"
-        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
+        record_path.write_text(json.dumps(redact(record), indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
         return {"id": site_id, "status": f"error: {record['error']}"}
     try:
         record["mobile"] = await capture_mobile(browser, record["final_url"], version, out_raw)
     except Exception as e:
         record["mobile"] = {"error": f"{type(e).__name__}: {str(e).splitlines()[0][:300]}"}
-    record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
+    record_path.write_text(json.dumps(redact(record), indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
     d = record["desktop"]
     return {
         "id": site_id,

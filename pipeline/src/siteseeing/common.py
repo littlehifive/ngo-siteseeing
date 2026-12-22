@@ -11,6 +11,7 @@ from pathlib import Path
 import yaml
 
 from .paths import CAPTURES, CODEBOOK_DIR
+from .redact import redact
 
 POSITIONS = ["first_screen", "lower", "one_click", "absent"]
 POSITION_RANK = {p: i for i, p in enumerate(POSITIONS)}
@@ -51,8 +52,9 @@ def read_json(path: Path, default=None):
 
 
 def write_json(path: Path, obj) -> None:
+    """Every committed JSON file goes through here, with credentials redacted (see redact.py)."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
+    path.write_text(json.dumps(redact(obj), indent=1, ensure_ascii=False), encoding="utf-8")
 
 
 def captured_ids() -> list[str]:

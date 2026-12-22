@@ -1,22 +1,13 @@
 {
  "site_id": "asn",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Programme-delivery NGO: b11 says it provides information on clinics and travel and financial help for abortion access."
+  "reason": "Programme-delivery charity: b11 says it provides clinic and travel information and financial help to people who need an abortion in Europe."
  },
  "codes": {
-  "headline": {
-   "value": "We fund abortions",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "We fund abortions"
-    }
-   ]
-  },
   "says_who": {
    "present": true,
    "evidence": [
@@ -31,7 +22,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "our network of supporters provides financial assistance to help with costs"
+     "quote": "We provide information on clinics, travel and accommodation"
     }
    ]
   },
@@ -47,15 +38,6 @@
   "mission_statement": {
    "present": false,
    "evidence": []
-  },
-  "lead_frame": {
-   "value": "solution",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "We fund abortions"
-    }
-   ]
   },
   "claim_reach": {
    "present": false,
@@ -102,7 +84,15 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "BPAS, MSI Reproductive Choices and NUPAS logos with descriptions, a row of referral clinics"
+     "note": "BPAS logo"
+    },
+    {
+     "ref": "i4",
+     "note": "MSI Reproductive Choices logo"
+    },
+    {
+     "ref": "i5",
+     "note": "NUPAS logo"
     }
    ]
   },
@@ -144,29 +134,6 @@
     }
    ]
   },
-  "primary_cta": {
-   "value": "get_help",
-   "evidence": [
-    {
-     "ref": "b15",
-     "quote": "How we can help"
-    }
-   ],
-   "label": "How we can help"
-  },
-  "primary_audience": {
-   "value": "service_users",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Get Help"
-    },
-    {
-     "ref": "b14",
-     "quote": "Find out how ASN works and what help we may be able to offer you."
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -179,24 +146,6 @@
    "present": false,
    "evidence": []
   },
-  "hero_media": {
-   "value": "text",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "white page with a bold headline and paragraph text, no image"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "none",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "no dominant visual"
-    }
-   ]
-  },
   "people_pictured": {
    "present": false,
    "evidence": []
@@ -208,13 +157,72 @@
   "beneficiary_voice": {
    "present": false,
    "evidence": []
+  },
+  "headline": {
+   "value": "We fund abortions",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "We fund abortions"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "solution",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "We fund abortions"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "white page with large bold heading and body text, no image"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "type on white background"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "helps people who need to access a safe abortion"
+    },
+    {
+     "ref": "l3",
+     "quote": "Get Help"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "get_help",
+   "evidence": [
+    {
+     "ref": "l14",
+     "quote": "How we can help"
+    }
+   ],
+   "label": "How we can help"
   }
  },
  "observations": [
-  "Very short, text-only page with a blunt headline ('We fund abortions') and two equal-weight paths: Get Help and Support Us.",
-  "Language selector at the top; the page serves people who need to travel across borders.",
-  "Referral logos (BPAS, MSI, NUPAS) are other providers with their own descriptions, not funders; coded partner_logos as a judgement call.",
-  "Strategic plan cover shown as the main lower content; slogan 'Abortion care. Everywhere, for everyone.' appears only inside that image.",
-  "No photos of people anywhere on the page."
+  "Blunt, service-first headline ('We fund abortions') with two parallel buttons, Get Help and Donate, serving two audiences in equal weight.",
+  "Page is very short and text-only on the first screen; no photographs and no people pictured anywhere.",
+  "Lists other abortion care providers (BPAS, MSI, NUPAS) as referral options rather than as funders; a referral directory is not captured by the codebook.",
+  "Strategic plan presented with a cover image as the one organisational document on the page.",
+  "Inclusion statement ('we don't ask clients how they got pregnant') is a trust cue aimed at service users."
  ]
 }

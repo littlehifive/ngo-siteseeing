@@ -1,50 +1,227 @@
 {
-  "site_id": "t4america",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy NGO: b82 says it is a national non-profit working for a better transportation system, with policy proposals and data campaigns."},
-  "codes": {
-    "headline": {"value": "Explore the State of the System", "evidence": [{"ref": "b11", "quote": "Explore the"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b12", "quote": "Explore spending vs. reality in our new State of the System data hub"}]},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "problem", "evidence": [{"ref": "b15", "quote": "of all traffic deaths occur on federally-funded state roads."}, {"ref": "b12", "quote": "What is federal transportation spending accomplishing?"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l5", "quote": "Donate"}]},
-    "ask_action": {"present": true, "evidence": [{"ref": "b12", "quote": "send up an SOS to your elected leaders"}]},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b54", "quote": "Sign up for our newsletter"}]},
-    "primary_cta": {"value": "learn", "label": "Explore our full data hub", "evidence": [{"ref": "l11", "quote": "Explore our full data hub"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b44", "quote": "Access T4America’s essential reports, data tools, and guides"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "headline, button and two stat cards on a pale gradient with faint abstract shapes; no photo"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "two large statistic cards (54%, 29%) on abstract shapes"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "TransportationCamp event flyer with a photo of an attendee seen from behind"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "t4america",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Policy advocacy organisation: b82 says it is a national non-profit working for a transportation system that connects everyone, and b41 describes its reauthorization proposals."
+ },
+ "codes": {
+  "headline": {
+   "value": "Explore theState of the System",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Explore theState of the System"
+    }
+   ]
   },
-  "observations": [
-    "Hero is a data hub with statistic cards about traffic deaths; the problem figures are the lead, not the organisation's results.",
-    "Page is organised around policy products: data hub, three named principles, reauthorization proposals, reports.",
-    "A 'Numbers tell the story' band repeats problem statistics, each linked to a report; no code captures problem statistics as a device.",
-    "Promotes an own conference (TransportationCamp DC) to a professional audience; no donor-style appeals beyond a menu Donate link.",
-    "Donate link in the footer goes to the parent Smart Growth America; the organisation is a program of that body."
-  ]
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b44",
+     "quote": "reports, data tools, and guides designed to help you understand transportation spending and policy"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b47",
+     "quote": "Transportation performance across all 50 states"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "news",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Explore theState of the System"
+    },
+    {
+     "ref": "b12",
+     "quote": "our new State of the System data hub"
+    }
+   ]
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b5",
+     "quote": "Donate"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "send up an SOS to your elected leaders"
+    },
+    {
+     "ref": "l44",
+     "quote": "Get started with advocacy"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b52",
+     "quote": "Insights in your inbox"
+    },
+    {
+     "ref": "l30",
+     "quote": "Sign up for our newsletter"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "label": "Explore our full data hub",
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "Explore our full data hub"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Explore spending vs. reality in our new State of the System data hub"
+    },
+    {
+     "ref": "b44",
+     "quote": "Access T4America’s essential reports, data tools, and guides"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "text on a pastel gradient with two blue stat cards; no photo"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "headline, button and two statistic cards on abstract flag-coloured shapes"
+    }
+   ]
+  },
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "First screen pairs a campaign headline with two stat cards (54% of traffic deaths; 79% of voters), both framing a problem or public opinion rather than the organisation's results.",
+  "A 'Numbers tell the story' band repeats the pattern: figures on emissions, lane-miles and displacement are all problem statistics linked to its own reports.",
+  "The page promotes an annual conference (TransportationCamp DC) with a ticket button, an events promotion the codebook only partly captures (buy).",
+  "Its three numbered principles and a reauthorization policy-proposal block present a policy agenda in place of programmes or beneficiaries; no people are shown.",
+  "It is a program of Smart Growth America; the donate link goes to the parent's donate page and the parent logo sits in the footer."
+ ]
 }

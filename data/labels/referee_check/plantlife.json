@@ -1,0 +1,22 @@
+{
+  "site_id": "plantlife",
+  "model": "Claude Haiku",
+  "decisions": {
+    "lead_frame": {
+      "choice": "A",
+      "reason": "Headline 'We Have a New Chance to Protect Our Peatlands!' with b10 'Now we need your MP to support...' is an appeal to act."
+    },
+    "outcome_claim": {
+      "choice": "A",
+      "reason": "b21 'Saving 3,000 Plants' is a rescue count, an output, which the codebook treats like animal rescues, not an outcome."
+    },
+    "ev_activity_numbers": {
+      "choice": "A",
+      "reason": "b21 'Saving 3,000 Plants From One of The Odyssey Filming Sites' is a count of things rescued, an output."
+    },
+    "ev_outcome_numbers": {
+      "choice": "A",
+      "reason": "No quantified change in conditions is given; the 3,000 figure is a rescue count (see outcome_claim)."
+    }
+  }
+}

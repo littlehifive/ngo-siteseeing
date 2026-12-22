@@ -1,14 +1,10 @@
 {
- "site_id": "hrw",
- "model": "Claude Sonnet",
- "decisions": {
-  "claim_reach": {
-   "choice": "B",
-   "reason": "b52/b53 '14+ million global audience members' is readership, not people served, helped or recipients."
-  },
-  "ev_outcome_numbers": {
-   "choice": "A",
-   "reason": "b128 is a news headline whose '10 Provinces' is a count of jurisdictions, not a measure of change in people's lives."
+  "site_id": "hrw",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ev_outcome_numbers": {
+      "choice": "B",
+      "reason": "b128 'All 10 Provinces To End Immigration Detention in Jails' gives a count of provinces whose detention practice changed, a number measuring a change in detainees' conditions."
+    }
   }
- }
 }

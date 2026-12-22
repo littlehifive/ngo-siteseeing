@@ -1,0 +1,57 @@
+{
+  "site_id": "atkinsonfoundation",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Grantmaking foundation: b8 'Discover who we fund and how we invest' and b11 'We're a philanthropic organization'.", "excluded_as": "foundation"},
+  "codes": {
+    "headline": {"value": "We're the Atkinson Foundation.", "evidence": [{"ref": "b1", "quote": "We're the Atkinson Foundation."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b2", "quote": "people who live on low incomes"}]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b2", "quote": "Still investing in communities who are creating a more equitable world"},
+      {"ref": "b8", "quote": "Discover who we fund and how we invest"}
+    ]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b11", "quote": "We believe colonization is an economic project led by the settler state and based on land theft"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b1", "quote": "We're the Atkinson Foundation."}, {"ref": "b2", "quote": "Well into our eighties, we're still fighting for justice"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b2", "quote": "Well into our eighties"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "Join our mailing list to stay connected."},
+      {"ref": "b21", "quote": "Sign up for monthly updates"}
+    ]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "full-width photo with the name panel at the bottom; no button on the first screen apart from the search and menu icons"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b1", "quote": "We're the Atkinson Foundation."}, {"ref": "s0", "note": "menu is hidden behind a hamburger icon; the first screen is a photo and a name statement with no ask"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo filling most of the first screen: a mural-painted shipping container lifted by crane onto a rooftop"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i2", "note": "three men guiding a graffiti-painted shipping container onto a building; their role relative to the foundation is not stated"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "men working on a rooftop, one holding up a painted shipping container"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The footer carries a land acknowledgement and an Indigenous-justice statement with three named values (kinship, equity, accompaniment), more text than the main body.",
+    "Segment s1 is blank where Images list the 'Good Fight Prize' video (i4); coded from the Images list.",
+    "The strategy is justified with a research claim ('as little as 3.5 per cent of the population') linked to a commissioned PDF, rather than with results of its own work.",
+    "Navigation sits behind a hamburger icon, and the body uses four sentence-style text links (who we are, what we do, who we fund, stay connected) instead of buttons.",
+    "mission_statement rests on the footer 'We believe colonization is an economic project...': a belief about the world rather than about the organisation's purpose, counted because of the literal framing word.",
+    "hero_subject is uncertain: the labourers could be read as the 'working people' the foundation speaks for."
+  ]
+}

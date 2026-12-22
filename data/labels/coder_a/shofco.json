@@ -2,11 +2,11 @@
   "site_id": "shofco",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b35 says SHOFCO is a community-led nonprofit providing services in urban slums."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Community-led programme NGO: b35 says it provides services, advocacy platforms and education for women and girls in urban slums."},
   "codes": {
     "headline": {"value": "Community power through collective action", "evidence": [{"ref": "b6", "quote": "Community power through collective action"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b35", "quote": "large-scale transformation in urban slums"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b35", "quote": "large-scale transformation in urban slums"}, {"ref": "b35", "quote": "education and leadership development for women and girls"}]},
     "says_what": {"present": true, "evidence": [{"ref": "b35", "quote": "providing critical services for all, community advocacy platforms, and education and leadership development for women and girls"}]},
     "says_where": {"present": true, "evidence": [{"ref": "b7", "quote": "the largest network of social groups in Kenya"}]},
     "mission_statement": {"present": false, "evidence": []},
@@ -30,21 +30,21 @@
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": true, "evidence": [{"ref": "b36", "quote": "Subscribe to our newsletter"}]},
     "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l5", "quote": "Donate"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b9", "quote": "Whether you’re here to give, learn, or spread the word"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "l5", "quote": "Donate"}, {"ref": "b10", "quote": "Donor Hub"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": true, "evidence": [{"ref": "b25", "quote": "2025 Impact Report — People Power"}]},
     "leadership": {"present": true, "evidence": [{"ref": "l21", "quote": "Leadership Team"}]},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "solid blue panel with large white headline fills about two thirds of the first screen; a photo of laughing schoolgirls starts below it"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "headline type on blue field dominates; the photo below is secondary"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "photo of girls in blue school uniforms laughing on a slide, bottom of first screen"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "young schoolchildren in blue uniforms"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i3", "note": "full-width photo of laughing schoolchildren in blue uniforms, bottom third of the first screen below a blue text field"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "three children in blue school uniforms laughing together on a playground slide"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "schoolchildren in blue uniforms"}, {"ref": "i4", "note": "crowd at a ribbon-cutting event"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "young children in school uniforms laughing"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen is a big type panel on blue with a photo cut off below the fold; hero_media is a close call between text and photo.",
-    "The homepage has no numbers at all: no reach, places, money or outcomes, only a link to an impact report.",
-    "A full-width 'Recent Recognition' band about the founder (Kennedy Odede: Mandela Prize, TIME100) personalises the organisation around its founder.",
-    "A 'Quick links' strip sends donors and media to separate hubs (Donor Hub, Media Center), which points to a multi-audience page.",
-    "Priorities are shown as an accordion of five themes (organising, gender, health, economy, resilience) without descriptions visible."
+    "First screen is a solid blue colour field with a very large slogan and a short descriptor beside it; the photo starts only in the lower third.",
+    "Founder Kennedy Odede gets a full-width 'Recent Recognition' band with personal awards (Mandela Prize, TIME100); no programme numbers appear on the page.",
+    "A 'Quick links' band sorts visitors by intent (give, learn, spread the word) with Donor Hub and Media Center.",
+    "Work is organised under five 'priorities' accordions and a programmes list, but the homepage gives names only, no descriptions or figures.",
+    "Hero copy uses movement language ('community-based movement', 'citizen-led change')."
   ]
 }

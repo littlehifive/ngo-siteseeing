@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Faith-linked food relief NGO that runs programmes: b33 says its affiliate network serves over 1 million plant-based meals daily; donor-funded (Donate, EIN).",
-   "coder_b": "Faith-linked food relief NGO that runs programmes: b33 says it heads 'an international network of over 250 affiliate projects in 63 countries serving over 1 million plant-based meals daily'."
+   "coder_a": "Food relief network: b23 says it heads a network of over 250 affiliate projects in 63 countries serving plant-based meals; faith-linked but runs programmes.",
+   "coder_b": "Faith-based food relief network that runs programmes: b27 'network of affiliates provide freshly cooked vegan meals to over 1 million people in need everyday'."
   }
  },
  "codes": {
@@ -41,9 +41,34 @@
   },
   "says_who": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "feeding rescued animals",
+     "kind": "text",
+     "box": {
+      "x": 879,
+      "y": 2432,
+      "w": 528,
+      "h": 42
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b35",
+     "quote": "FYI now also supports feeding rescued animals",
+     "kind": "text",
+     "box": {
+      "x": 879,
+      "y": 2432,
+      "w": 528,
+      "h": 42
+     },
+     "position": "lower"
+    }
+   ]
   },
   "says_what": {
    "status": "agreed",
@@ -51,7 +76,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b37",
+     "ref": "b27",
      "quote": "provide freshly cooked vegan meals to over 1 million people in need everyday",
      "kind": "text",
      "box": {
@@ -75,8 +100,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "b37",
-     "quote": "provide freshly cooked vegan meals to over 1 million people in need everyday",
+     "ref": "b27",
+     "quote": "provide freshly cooked vegan meals to over 1 million people in need everyday!",
      "kind": "text",
      "box": {
       "x": 879,
@@ -87,7 +112,7 @@
      "position": "lower"
     },
     {
-     "ref": "b41",
+     "ref": "b31",
      "quote": "we not only serve healthy meals but conduct nutrition workshops",
      "kind": "text",
      "box": {
@@ -106,7 +131,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b101",
+     "ref": "b91",
      "quote": "West Bengal Approves Annamrita to Expand School Meals Statewide",
      "kind": "text",
      "box": {
@@ -118,7 +143,7 @@
      "position": "lower"
     },
     {
-     "ref": "b101",
+     "ref": "b91",
      "quote": "West Bengal Approves Annamrita to Expand School Meals Statewide",
      "kind": "text",
      "box": {
@@ -149,7 +174,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b33",
+     "ref": "b23",
      "quote": "Our mission is to address the root cause of hunger and other social issues",
      "kind": "text",
      "box": {
@@ -161,7 +186,7 @@
      "position": "lower"
     },
     {
-     "ref": "b33",
+     "ref": "b23",
      "quote": "Our mission is to address the root cause of hunger and other social issues",
      "kind": "text",
      "box": {
@@ -201,18 +226,6 @@
       "h": 203
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "slogan headline over a photo of children eating, with a gold meal counter beneath",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -223,7 +236,7 @@
    "value": "over 1 million people in need everyday",
    "evidence": [
     {
-     "ref": "b37",
+     "ref": "b27",
      "quote": "over 1 million people in need everyday",
      "kind": "text",
      "box": {
@@ -235,7 +248,7 @@
      "position": "lower"
     },
     {
-     "ref": "b37",
+     "ref": "b27",
      "quote": "provide freshly cooked vegan meals to over 1 million people in need everyday",
      "kind": "text",
      "box": {
@@ -252,34 +265,10 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "63 countries",
+   "value": "over 250 affiliate projects in 63 countries",
    "evidence": [
     {
-     "ref": "b33",
-     "quote": "63 countries",
-     "kind": "text",
-     "box": {
-      "x": 636,
-      "y": 1249,
-      "w": 713,
-      "h": 205
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b78",
-     "quote": "63",
-     "kind": "text",
-     "box": {
-      "x": 717,
-      "y": 5259,
-      "w": 56,
-      "h": 58
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b33",
+     "ref": "b23",
      "quote": "over 250 affiliate projects in 63 countries",
      "kind": "text",
      "box": {
@@ -291,7 +280,31 @@
      "position": "lower"
     },
     {
-     "ref": "b78",
+     "ref": "b68",
+     "quote": "63",
+     "kind": "text",
+     "box": {
+      "x": 717,
+      "y": 5259,
+      "w": 56,
+      "h": 58
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b23",
+     "quote": "over 250 affiliate projects in 63 countries",
+     "kind": "text",
+     "box": {
+      "x": 636,
+      "y": 1249,
+      "w": 713,
+      "h": 205
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b68",
      "quote": "63",
      "kind": "text",
      "box": {
@@ -322,7 +335,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b74",
+     "ref": "b64",
      "quote": "3,764",
      "kind": "text",
      "box": {
@@ -334,7 +347,7 @@
      "position": "lower"
     },
     {
-     "ref": "b75",
+     "ref": "b65",
      "quote": "Volunteers",
      "kind": "text",
      "box": {
@@ -346,18 +359,38 @@
      "position": "lower"
     },
     {
-     "ref": "b74",
-     "span": [
-      "b74",
-      "b75"
-     ],
-     "quote": "3,764 Volunteers",
+     "ref": "b23",
+     "quote": "an international network of over 250 affiliate projects",
+     "kind": "text",
+     "box": {
+      "x": 636,
+      "y": 1249,
+      "w": 713,
+      "h": 205
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b64",
+     "quote": "3,764",
      "kind": "text",
      "box": {
       "x": 155,
       "y": 5259,
       "w": 125,
-      "h": 114
+      "h": 58
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b65",
+     "quote": "Volunteers",
+     "kind": "text",
+     "box": {
+      "x": 155,
+      "y": 5350,
+      "w": 102,
+      "h": 23
      },
      "position": "lower"
     }
@@ -393,8 +426,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "b33",
-     "quote": "over 8 billion free meals",
+     "ref": "b23",
+     "quote": "served over 8 billion free meals",
      "kind": "text",
      "box": {
       "x": 636,
@@ -418,7 +451,7 @@
     },
     {
      "ref": "s0",
-     "note": "large gold counter '9,297,702,126' under 'Meals served to date by our affiliates:', centre of the hero",
+     "note": "gold counter '9,297,702,126' under 'Meals served to date by our affiliates', centre",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -429,8 +462,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "b33",
-     "quote": "serving over 1 million plant-based meals daily",
+     "ref": "b23",
+     "quote": "Food Yoga International has served over 8 billion free meals",
      "kind": "text",
      "box": {
       "x": 636,
@@ -460,44 +493,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b70",
-     "quote": "Partners / Sponsors",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 4504,
-      "w": 348,
-      "h": 52
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i6",
-     "note": "Baker McKenzie logo in sponsors row with OM Guarantee and Complement",
-     "kind": "image",
-     "box": {
-      "x": 816,
-      "y": 4613,
-      "w": 143,
-      "h": 50
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b70",
-     "quote": "Partners / Sponsors",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 4504,
-      "w": 348,
-      "h": 52
-     },
-     "position": "lower"
-    },
-    {
      "ref": "i5",
-     "note": "OM Guarantee logo in the partners/sponsors row",
+     "note": "OM Guarantee logo under Partners / Sponsors",
      "kind": "image",
      "box": {
       "x": 807,
@@ -509,13 +506,49 @@
     },
     {
      "ref": "i6",
-     "note": "Baker McKenzie logo in the partners/sponsors row",
+     "note": "Baker McKenzie logo under Partners / Sponsors",
      "kind": "image",
      "box": {
       "x": 816,
       "y": 4613,
       "w": 143,
       "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b60",
+     "quote": "Partners / Sponsors",
+     "kind": "text",
+     "box": {
+      "x": 80,
+      "y": 4504,
+      "w": 348,
+      "h": 52
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i6",
+     "note": "Baker McKenzie logo in the partners row",
+     "kind": "image",
+     "box": {
+      "x": 816,
+      "y": 4613,
+      "w": 143,
+      "h": 50
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i5",
+     "note": "OM Guarantee logo in the partners row",
+     "kind": "image",
+     "box": {
+      "x": 807,
+      "y": 4478,
+      "w": 476,
+      "h": 100
      },
      "position": "lower"
     }
@@ -552,7 +585,7 @@
     },
     {
      "ref": "i17",
-     "note": "GreatNonprofits 2023 Top-Rated badge in the footer",
+     "note": "2023 Top-Rated Nonprofit awards badge in the footer",
      "kind": "image",
      "box": {
       "x": 1029,
@@ -588,7 +621,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b89",
+     "ref": "b79",
      "quote": "Food for Life Global does a tremendous job as the world’s largest food relief organisation.",
      "kind": "text",
      "box": {
@@ -600,7 +633,7 @@
      "position": "lower"
     },
     {
-     "ref": "b82",
+     "ref": "b72",
      "quote": "Nelson Mandela",
      "kind": "text",
      "box": {
@@ -612,19 +645,7 @@
      "position": "lower"
     },
     {
-     "ref": "b89",
-     "quote": "Food for Life Global does a tremendous job as the world’s largest food relief organisation",
-     "kind": "text",
-     "box": {
-      "x": 796,
-      "y": 6002,
-      "w": 308,
-      "h": 114
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b87",
+     "ref": "b77",
      "quote": "The doors are open for Food for Life Global.",
      "kind": "text",
      "box": {
@@ -636,7 +657,19 @@
      "position": "lower"
     },
     {
-     "ref": "b84",
+     "ref": "b79",
+     "quote": "Food for Life Global does a tremendous job as the world’s largest food relief organisation.",
+     "kind": "text",
+     "box": {
+      "x": 796,
+      "y": 6002,
+      "w": 308,
+      "h": 114
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b74",
      "quote": "It is also the spirit of today’s festival organized by Food for Life.",
      "kind": "text",
      "box": {
@@ -655,7 +688,19 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b26",
+     "ref": "l1",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 661,
+      "y": 664,
+      "w": 117,
+      "h": 40
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b16",
      "quote": "Donate",
      "kind": "text",
      "box": {
@@ -667,37 +712,13 @@
      "position": "first_screen"
     },
     {
-     "ref": "b26",
-     "quote": "Donate",
-     "kind": "text",
-     "box": {
-      "x": 705,
-      "y": 674,
-      "w": 53,
-      "h": 22
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b51",
+     "ref": "b41",
      "quote": "Donate Now",
      "kind": "text",
      "box": {
       "x": 186,
       "y": 3107,
       "w": 92,
-      "h": 18
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b118",
-     "quote": "Donate Dollars",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 8431,
-      "w": 97,
       "h": 18
      },
      "position": "lower"
@@ -710,19 +731,19 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b62",
-     "quote": "Become an advocate",
-     "kind": "text",
+     "ref": "l8",
+     "quote": "+ Advocate Now",
+     "kind": "link",
      "box": {
       "x": 425,
-      "y": 3704,
-      "w": 182,
-      "h": 65
+      "y": 3786,
+      "w": 109,
+      "h": 18
      },
      "position": "lower"
     },
     {
-     "ref": "b62",
+     "ref": "b52",
      "quote": "Become an advocate",
      "kind": "text",
      "box": {
@@ -753,7 +774,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b60",
+     "ref": "b50",
      "quote": "Volunteer Opportunities",
      "kind": "text",
      "box": {
@@ -765,7 +786,7 @@
      "position": "lower"
     },
     {
-     "ref": "b56",
+     "ref": "b46",
      "quote": "Fundraise",
      "kind": "text",
      "box": {
@@ -777,7 +798,7 @@
      "position": "lower"
     },
     {
-     "ref": "b56",
+     "ref": "b46",
      "quote": "Fundraise",
      "kind": "text",
      "box": {
@@ -789,19 +810,19 @@
      "position": "lower"
     },
     {
-     "ref": "b60",
-     "quote": "Volunteer Opportunities",
-     "kind": "text",
+     "ref": "l7",
+     "quote": "+ Volunteer Now",
+     "kind": "link",
      "box": {
       "x": 105,
-      "y": 3704,
-      "w": 245,
-      "h": 65
+      "y": 3786,
+      "w": 110,
+      "h": 18
      },
      "position": "lower"
     },
     {
-     "ref": "b67",
+     "ref": "b57",
      "quote": "Become a Volunteer",
      "kind": "text",
      "box": {
@@ -851,14 +872,14 @@
    "label": "Donate",
    "evidence": [
     {
-     "ref": "b26",
+     "ref": "l1",
      "quote": "Donate",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 705,
-      "y": 674,
-      "w": 53,
-      "h": 22
+      "x": 661,
+      "y": 664,
+      "w": 117,
+      "h": 40
      },
      "position": "first_screen"
     },
@@ -876,7 +897,7 @@
     },
     {
      "ref": "s0",
-     "note": "green pill 'Donate' button under the meal counter, centre of the hero",
+     "note": "green 'Donate' pill button centred under the meal counter",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -893,7 +914,19 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "b49",
+     "ref": "l1",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 661,
+      "y": 664,
+      "w": 117,
+      "h": 40
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b39",
      "quote": "Make An Impact",
      "kind": "text",
      "box": {
@@ -905,7 +938,19 @@
      "position": "lower"
     },
     {
-     "ref": "b49",
+     "ref": "s0",
+     "note": "hero offers only a Donate button, a meal counter and a cart icon",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b39",
      "quote": "Make An Impact",
      "kind": "text",
      "box": {
@@ -913,18 +958,6 @@
       "y": 2792,
       "w": 373,
       "h": 67
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b117",
-     "quote": "Ways to Donate",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 8384,
-      "w": 164,
-      "h": 25
      },
      "position": "lower"
     }
@@ -960,18 +993,6 @@
      "position": "one_click"
     },
     {
-     "ref": "l70",
-     "quote": "Financials",
-     "kind": "link",
-     "box": {
-      "x": 977,
-      "y": 8927,
-      "w": 66,
-      "h": 18
-     },
-     "position": "one_click"
-    },
-    {
      "ref": "l64",
      "quote": "Financial Breakdown",
      "kind": "link",
@@ -979,6 +1000,18 @@
       "x": 1029,
       "y": 8475,
       "w": 137,
+      "h": 18
+     },
+     "position": "one_click"
+    },
+    {
+     "ref": "l70",
+     "quote": "Financials",
+     "kind": "link",
+     "box": {
+      "x": 977,
+      "y": 8927,
+      "w": 66,
       "h": 18
      },
      "position": "one_click"
@@ -998,17 +1031,28 @@
    "evidence": []
   },
   "hero_media": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "s0 shows a still photo with a round play control, which the definition counts as video.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "value": "video",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "photo of smiling children eating, with a white round play button at left",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "hero_subject": {
    "status": "agreed",
@@ -1016,7 +1060,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "children eating a meal, girl smiling in foreground",
+     "note": "children eating from a plate in a school yard",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1028,7 +1072,7 @@
     },
     {
      "ref": "s0",
-     "note": "Nepali schoolchildren in uniform eating a meal, a girl grinning at camera in front",
+     "note": "laughing schoolchildren in uniform eating plates of food at a table, right two-thirds",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1046,32 +1090,44 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i19",
-     "note": "background photo of children eating",
-     "kind": "image",
+     "ref": "s0",
+     "note": "children eating in hero",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 1,
+      "y": 0,
       "w": 1440,
       "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i19",
-     "note": "schoolchildren eating a meal",
-     "kind": "image",
+     "ref": "s0",
+     "note": "hero photo of children eating",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 1,
+      "y": 0,
       "w": 1440,
       "h": 900
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "s1",
+     "note": "photo of children and a masked volunteer giving a thumbs-up, left",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 900,
+      "w": 1440,
+      "h": 1800
+     },
+     "position": "lower"
     },
     {
      "ref": "s2",
-     "note": "project tiles with a volunteer and child, Paul McCartney portrait, schoolchildren; cooks in hairnets serving food in the volunteer banner",
+     "note": "volunteers in hairnets serving food from a large pot, bottom left",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1089,40 +1145,28 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i19",
-     "note": "young children eating a meal",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 1,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i19",
-     "note": "hero shows children of about 8 to 12 eating at school",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 1,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s1",
-     "note": "group of young children around a masked volunteer giving a thumbs up, left side",
+     "ref": "s0",
+     "note": "young children eating a meal in hero",
      "kind": "segment",
      "box": {
       "x": 0,
-      "y": 900,
+      "y": 0,
       "w": 1440,
-      "h": 1800
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "young children of about 6 to 10 eating at a school table",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -1135,26 +1179,25 @@
  },
  "observations": {
   "coder_a": [
-   "A live counter of meals served to date (9.3 billion, ticking) sits under the headline on the first screen.",
-   "Celebrity and head-of-state testimonials (Mandela, Mujica, McCartney) are the only quotes; no recipients are quoted.",
-   "Donation channels are many (dollars, crypto, Coinbase, stocks, eBay, PayPal) and crypto gets its own tile.",
-   "Animal rescue and veganism are core parts of the message ('Help People & Animals', Food Yoga philosophy), a values layer no code captures.",
-   "Network model: 'Premier Affiliates' logos and 'Become an Affiliate' replace a single-organisation delivery story.",
-   "A live chat widget ('We're Online') is overlaid on the first screen."
+   "Hero has a live counter of meals served to date (over 9 billion) as the main figure, next to a Donate button.",
+   "Testimonial carousel quotes heads of state and a musician (Mandela, Mujica, McCartney); all counted as endorsements.",
+   "Vegan food philosophy ('Food Yoga', 'Why Vegan Food?') is a major theme with its own menu and a spiritual framing.",
+   "Many giving routes are listed in the footer: crypto, stocks, Coinbase, PayPal, eBay, legacy.",
+   "Play button on the hero has no video in the image list, so hero_media was coded video from s0."
   ],
   "coder_b": [
-   "The hero's centrepiece is a large running counter of meals served 'by our affiliates' (9,297,702,126), rendered digit by digit; output totals credited to an affiliate network rather than to the organisation.",
-   "Testimonials come from heads of state and a celebrity (Nelson Mandela, José Mujica, Paul McCartney), and McCartney's photo also illustrates the 'Become an advocate' tile.",
-   "Many giving channels (crypto, Coinbase, stocks, PayPal Giving Fund, eBay for Charity, monthly, legacy), plus a merchandise shop and cart icon in the header; payment-method variety has no code.",
-   "Lifestyle and philosophy content takes a large share of the page (vegan recipes, 'Food Yoga', food culture by religion); the Hare Krishna link appears only in the capture title, not on the page.",
-   "Recruits new affiliates ('start your own project', 'Become an Affiliate'), a franchise-style network ask that the codebook's volunteer and partner categories do not cover.",
-   "The footer copyright '1995 - 2024' is the only founding-year signal and is excluded; 'Average meal cost 0.50' is a unit cost and not coded as money."
+   "A live meal counter (over 9.29 billion meals served by affiliates) is the centrepiece of the first screen, under a slogan headline.",
+   "Testimonials come from heads of state and celebrities (Nelson Mandela, José Mujica, Paul McCartney, Ilan Chester), not from people served.",
+   "Spiritual and dietary content takes a large share: Food Yoga, food culture in four religions, a veganism policy, recipes and a blog on 'the three modes of food'.",
+   "Giving channels are unusually varied: crypto, Coinbase, stocks, PayPal Giving Fund, eBay for Charity, monthly giving, legacy, plus a merchandise shop and cart icon.",
+   "Branding is in transition: the page title says Food Yoga International while the site name is Hare Krishna Food for Life and the text says 'formerly known as Food for Life Global'; the footer copyright stops at 2024.",
+   "hero_media was coded photo: the play button is a separate control at the left edge and Images lists no video. says_who rests only on 'rescued animals', because the human group served is the generic 'people in need'."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

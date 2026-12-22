@@ -1,267 +1,50 @@
 {
- "site_id": "againstmalaria",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Programme-delivery NGO: b26 'We fund nets and ensure they are distributed and used.'"
- },
- "codes": {
-  "headline": {
-   "value": "Malaria",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "Malaria"
-    }
-   ]
+  "site_id": "againstmalaria",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-funding NGO: b24 says it funds and distributes malaria nets, and b26 says public donations buy long-lasting insecticidal nets."},
+  "codes": {
+    "headline": {"value": "Malaria", "evidence": [{"ref": "b15", "quote": "Malaria"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [{"ref": "b24", "quote": "We fund nets and ensure they are distributed and used."}]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b16", "quote": "Around 625,000 people die each year and 240+ million fall ill"}, {"ref": "b19", "quote": "Malaria is preventable"}]},
+    "claim_reach": {"present": true, "value": "People protected 839,105,883", "evidence": [{"ref": "b6", "quote": "839,105,883"}, {"ref": "b5", "quote": "People protected"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "value": "Funds raised US$1,154,348,442", "evidence": [{"ref": "b2", "quote": "US$1,154,348,442"}, {"ref": "b1", "quote": "Funds raised"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b4", "quote": "466,169,935"}, {"ref": "b3", "quote": "Nets funded"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "b28", "quote": "GiveWell - Top Rated"}, {"ref": "b30", "quote": "The Life You Can Save - Top Rated"}, {"ref": "b31", "quote": "Giving What We Can - Top Rated"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l14", "quote": "Donate"}, {"ref": "b34", "quote": "donate now"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l13", "quote": "Fundraise"}, {"ref": "l27", "quote": "Volunteer"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "donate now", "evidence": [{"ref": "b34", "quote": "donate now"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b34", "quote": "donate now"}, {"ref": "b26", "quote": "100% of public donations buys long-lasting insecticidal nets"}]},
+    "financials": {"present": true, "evidence": [{"ref": "b26", "quote": "100% of public donations buys long-lasting insecticidal nets (LLINs)."}]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l37", "quote": "Trustees"}]},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "slider with < and > buttons under the panel; photo on left half, text panel on right"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i3", "note": "three women and children carrying blue mosquito nets on a rural road"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "photo of women and children carrying nets"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "several small children standing with the women"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": false,
-   "evidence": []
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "We fund nets and ensure they are distributed and used"
-    }
-   ]
-  },
-  "says_where": {
-   "present": false,
-   "evidence": []
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_reach": {
-   "present": true,
-   "value": "People protected 839,100,359",
-   "evidence": [
-    {
-     "ref": "b5",
-     "quote": "People protected"
-    },
-    {
-     "ref": "b6",
-     "quote": "839,100,359"
-    }
-   ]
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_money": {
-   "present": true,
-   "value": "Funds raised US$1,154,342,303",
-   "evidence": [
-    {
-     "ref": "b1",
-     "quote": "Funds raised"
-    },
-    {
-     "ref": "b2",
-     "quote": "US$1,154,342,303"
-    }
-   ]
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_activity_numbers": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b3",
-     "quote": "Nets funded"
-    },
-    {
-     "ref": "b4",
-     "quote": "466,166,866"
-    }
-   ]
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b30",
-     "quote": "GiveWell - Top Rated"
-    },
-    {
-     "ref": "b32",
-     "quote": "The Life You Can Save - Top Rated"
-    }
-   ]
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Donate"
-    },
-    {
-     "ref": "b36",
-     "quote": "donate now"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "Fundraise"
-    },
-    {
-     "ref": "l28",
-     "quote": "Volunteer"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "financials": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b28",
-     "quote": "100% of public donations buys long-lasting insecticidal nets"
-    }
-   ]
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l38",
-     "quote": "Trustees"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "photo of women and children holding mosquito nets, in first carousel slide"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "several young children stand with the women in the first carousel slide"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "problem",
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "Around 625,000 people die each year and 240+ million fall ill"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "b36",
-     "quote": "donate now"
-    }
-   ],
-   "label": "donate now"
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b36",
-     "quote": "donate now"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "two-slide carousel with < > arrows below; photo on left, bullet text on right"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "women and children holding blue mosquito nets"
-    }
-   ]
-  }
- },
- "observations": [
-  "Live running totals (funds, nets, people protected) sit in the page header above the menu, before any headline.",
-  "Hero is a text-heavy slide on malaria deaths with a bullet list; the photo covers only the left half.",
-  "'Nets as gifts' (gift a net in someone's name) is promoted as a product.",
-  "Row of ten icon tiles (donor lists, distribution gallery, videos, search) works as a transparency-by-browsing feature.",
-  "Dated, 2000s-style design; 100% of donations claim appears as a fund-use pledge."
- ]
+  "observations": [
+    "Live counters in the header (funds raised, nets funded, people protected) are the most prominent claims, framed as a running public ledger.",
+    "The 100 percent claim ('100% of public donations buys ... nets', 'An LLIN costs US$2.00') is the core transparency message; coded as financials.",
+    "Three independent-evaluator top-rated badges are shown as a block titled 'What people say about us'.",
+    "A row of icon links (donation to distribution, distribution gallery, 7 Jumbo Jets, World Swim) stresses traceability and community fundraising.",
+    "Dated, text-only, table-like design; the capture ends at 999 px so the footer partners image (i15) was not visible and was not coded as a partner wall."
+  ]
 }

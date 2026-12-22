@@ -1,0 +1,1285 @@
+{
+ "site_id": "edenprojects",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Environmental restoration NGO (501(c)(3)): b9 says it partners with communities to restore landscapes.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Environmental restoration nonprofit: b9 says it partners with communities to restore landscapes, and b82 gives its 501(c)(3) status.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "handwritten-style 'Eden + You!' graphic, largest text, in the dark panel left of the hero; it is an SVG with no text block",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Eden + You!",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white and handwritten 'Eden + You!' drawn as an image at the top of the dark hero text panel, left side",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Eden + You!",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Eden + You!"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "restore carbon-eligible landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 445,
+      "box": {
+       "x": 192,
+       "y": 445,
+       "w": 439,
+       "h": 140
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "Spanning 394,000 hectares in Tanzania's Eastern Arc Mountains",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "partners with communities to restore carbon-eligible landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 445,
+      "box": {
+       "x": 192,
+       "y": 445,
+       "w": 439,
+       "h": 140
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "partners with communities to restore carbon-eligible landscapes through innovative blended finance",
+      "valid": true,
+      "kind": "text",
+      "y": 445,
+      "box": {
+       "x": 192,
+       "y": 445,
+       "w": 439,
+       "h": 140
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "Tanzania's Eastern Arc Mountains",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "conservation impact in Tanzania’s Rubeho Mountains",
+      "valid": true,
+      "kind": "text",
+      "y": 2111,
+      "box": {
+       "x": 560,
+       "y": 2111,
+       "w": 313,
+       "h": 109
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "Africa, Tanzania",
+      "valid": true,
+      "kind": "text",
+      "y": 3185,
+      "box": {
+       "x": 943,
+       "y": 3185,
+       "w": 110,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "The Nature-Based Solution to Climate Change",
+      "valid": true,
+      "kind": "text",
+      "y": 410,
+      "box": {
+       "x": 192,
+       "y": 410,
+       "w": 421,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "brand slogan 'Eden + You!' as the hero headline over an aerial landscape",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "empowering 92,458 people across 40 villages",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "empowering 92,458 people across 40 villages"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "empowering 92,458 people across 40 villages",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "empowering 92,458 people across 40 villages"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "empowering 92,458 people across 40 villages"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "5 landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 1075,
+      "box": {
+       "x": 632,
+       "y": 1075,
+       "w": 175,
+       "h": 33
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b46",
+      "quote": "40 villages",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "5 landscapes under active development or implementation as carbon projects; 40 villages"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "5 landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 1075,
+      "box": {
+       "x": 632,
+       "y": 1075,
+       "w": 175,
+       "h": 33
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b46",
+      "quote": "92,458 people across 40 villages",
+      "valid": true,
+      "kind": "text",
+      "y": 3248,
+      "box": {
+       "x": 943,
+       "y": 3248,
+       "w": 338,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "5 landscapes under active development or implementation as carbon projects"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "5 landscapes under active development or implementation as carbon projects; 40 villages"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "With 20 years of experience in landscape restoration",
+      "valid": true,
+      "kind": "text",
+      "y": 948,
+      "box": {
+       "x": 144,
+       "y": 948,
+       "w": 320,
+       "h": 164
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "With 20 years of experience in landscape restoration",
+      "valid": true,
+      "kind": "text",
+      "y": 948,
+      "box": {
+       "x": 144,
+       "y": 948,
+       "w": 320,
+       "h": 164
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "made remarkable strides in ecosystem restoration, community resilience, and environmental protection",
+      "valid": true,
+      "kind": "text",
+      "y": 2067,
+      "box": {
+       "x": 955,
+       "y": 2067,
+       "w": 315,
+       "h": 223
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "row of five partner logos (Berge Bulk, 8 Billion Trees, Ecologi, Social Impact Fund, Verizon) over a landscape photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "Berge Bulk logo",
+      "valid": true,
+      "kind": "image",
+      "y": 1314,
+      "box": {
+       "x": 176,
+       "y": 1314,
+       "w": 135,
+       "h": 180
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "row of five round partner logos: Berge Bulk, 8 Billion Trees, Ecologi, Social Impact Fund, Verizon",
+      "valid": true,
+      "kind": "image",
+      "y": 1314,
+      "box": {
+       "x": 176,
+       "y": 1314,
+       "w": 135,
+       "h": 180
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "Verizon logo in the partner row",
+      "valid": true,
+      "kind": "image",
+      "y": 1314,
+      "box": {
+       "x": 1129,
+       "y": 1314,
+       "w": 135,
+       "h": 180
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Multiply Your Impact",
+      "valid": true,
+      "kind": "text",
+      "y": 628,
+      "box": {
+       "x": 221,
+       "y": 628,
+       "w": 182,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Multiply Your Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 613,
+      "box": {
+       "x": 192,
+       "y": 613,
+       "w": 240,
+       "h": 53
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l29",
+      "quote": "Individual Giving",
+      "valid": true,
+      "kind": "link",
+      "y": 5503,
+      "box": {
+       "x": 766,
+       "y": 5503,
+       "w": 112,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b102",
+      "quote": "Get project updates and stories from the field.",
+      "valid": true,
+      "kind": "text",
+      "y": 5489,
+      "box": {
+       "x": 1055,
+       "y": 5489,
+       "w": 231,
+       "h": 59
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Multiply Your Impact",
+      "valid": true,
+      "kind": "text",
+      "y": 628,
+      "box": {
+       "x": 221,
+       "y": 628,
+       "w": 182,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Multiply Your Impact"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Multiply Your Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 613,
+      "box": {
+       "x": 192,
+       "y": 613,
+       "w": 240,
+       "h": 53
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Multiply Your Impact"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Multiply Your Impact"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "combining philanthropic support with carbon markets",
+      "valid": true,
+      "kind": "text",
+      "y": 445,
+      "box": {
+       "x": 192,
+       "y": 445,
+       "w": 439,
+       "h": 140
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b2",
+      "quote": "Corporate Partners",
+      "valid": true,
+      "kind": "text",
+      "y": 45,
+      "box": {
+       "x": 504,
+       "y": 45,
+       "w": 163,
+       "h": 15
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Corporate Partners",
+      "valid": true,
+      "kind": "text",
+      "y": 45,
+      "box": {
+       "x": 504,
+       "y": 45,
+       "w": 163,
+       "h": 15
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "combining philanthropic support with carbon markets",
+      "valid": true,
+      "kind": "text",
+      "y": 445,
+      "box": {
+       "x": 192,
+       "y": 445,
+       "w": 439,
+       "h": 140
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "status": "agreed",
+   "value": "institutions"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b91",
+      "quote": "Financial Transparency",
+      "valid": true,
+      "kind": "text",
+      "y": 5727,
+      "box": {
+       "x": 462,
+       "y": 5727,
+       "w": 158,
+       "h": 17
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l26",
+      "quote": "Financial Transparency",
+      "valid": true,
+      "kind": "link",
+      "y": 5727,
+      "box": {
+       "x": 462,
+       "y": 5727,
+       "w": 158,
+       "h": 17
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "2024 End of Year Recap",
+      "valid": true,
+      "kind": "link",
+      "y": 2002,
+      "box": {
+       "x": 955,
+       "y": 2002,
+       "w": 219,
+       "h": 24
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "dispute"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width autoplaying background video of aerial mangrove restoration site",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i21",
+      "note": "main video 1440x768",
+      "valid": true,
+      "kind": "image",
+      "y": 123,
+      "box": {
+       "x": 0,
+       "y": 123,
+       "w": 1440,
+       "h": 768
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i21",
+      "note": "full-width autoplaying background video behind the hero, 1440x768",
+      "valid": true,
+      "kind": "image",
+      "y": 123,
+      "box": {
+       "x": 0,
+       "y": 123,
+       "w": 1440,
+       "h": 768
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "status": "agreed",
+   "value": "video"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "aerial view of young mangrove trees on a mudflat, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "aerial view of young trees on mudflats, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "news card photo with portrait of the new CEO",
+      "valid": true,
+      "kind": "image",
+      "y": 1771,
+      "box": {
+       "x": 144,
+       "y": 1771,
+       "w": 361,
+       "h": 203
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i11",
+      "note": "news card photo of workers at a tree nursery",
+      "valid": true,
+      "kind": "image",
+      "y": 1771,
+      "box": {
+       "x": 935,
+       "y": 1771,
+       "w": 361,
+       "h": 203
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "people loading seedlings at a tree nursery beside a tractor",
+      "valid": true,
+      "kind": "image",
+      "y": 1771,
+      "box": {
+       "x": 935,
+       "y": 1771,
+       "w": 361,
+       "h": 203
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i9",
+      "note": "portrait of Scott Lout in a news card",
+      "valid": true,
+      "kind": "image",
+      "y": 1771,
+      "box": {
+       "x": 144,
+       "y": 1771,
+       "w": 361,
+       "h": 203
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The page is framed in carbon-market and blended-finance language and pitches to corporate buyers and investors as much as donors (b58 'Investment Opportunities').",
+   "The first-screen headline 'Eden + You!' is drawn in an SVG; the b8 line beneath is the only text-block message.",
+   "Impact figures are projections (potential credits, 125x multiplication), not delivered results, so no outcome code applied.",
+   "Navigation is split by funder type (Individuals, Corporate Partners, Foundations, Carbon Markets) rather than by programme.",
+   "Podcast section ('Ground Truth') is a prominent content product with a dark full-width band."
+  ],
+  "coder_b": [
+   "The homepage is built around carbon finance: potential carbon credits, a '125x multiplication of impact' ratio, an 'Investment Opportunities' section and buttons to buy credits or invest. The 125x ratio is a leverage claim, not coded as an outcome number.",
+   "The menu is segmented by funder type (Individuals, Corporate Partners, Foundations, Carbon Markets) rather than by programme or topic.",
+   "A 'Newsletter Signup' footer block promises project updates, but its 'Sign Up Today' button goes to the monthly donation page; ask_newsletter coded false because the link is a donation ask.",
+   "A podcast (Ground Truth) gets its own homepage section, framed around ROI for carbon markets.",
+   "Two news cards name a new and a former CEO; both are teasers, so leadership is false.",
+   "The '2024 End of Year Recap' news card is coded as a yearly review for annual_report; its excerpt is also the only outcome statement on the page."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

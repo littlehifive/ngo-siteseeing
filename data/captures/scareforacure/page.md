@@ -6,7 +6,7 @@
 - meta description: SCARE for a CURE is a 100% volunteer organization that creates extreme, full-contact haunted adventures to raise money for charities in Austin and Central Texas
 - html lang: en
 - page height: 7622 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:05+00:00
+- captured: 2026-12-22T04:06:18+00:00
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/scareforacure/seg/)

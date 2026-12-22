@@ -1,52 +1,26 @@
 {
  "site_id": "orwellfoundation",
  "disputes": {
-  "says_where": {
-   "question": "Does the homepage name a specific place where the organisation works?",
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "photo",
     "evidence": [
-     {
-      "ref": "b27",
-      "quote": "Orwell Prize winners announced at ceremony at University College London",
-      "valid": true,
-      "y": 2245,
-      "position": "lower"
-     }
-    ]
-   }
-  },
-  "primary_cta": {
-   "question": "What is the most prominent call to action on the first screen?",
-   "A": {
-    "value": "donate",
-    "evidence": [
-     {
-      "ref": "b6",
-      "quote": "Donate today",
-      "valid": true,
-      "y": 150,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "subscribe",
-    "evidence": [
-     {
-      "ref": "l8",
-      "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS",
-      "valid": true,
-      "y": 769,
-      "position": "first_screen"
-     },
      {
       "ref": "s0",
-      "note": "black bar with white caps text across the bottom of the hero image is the only call to action in the hero; 'DONATE TODAY' is an outlined box in the header band",
+      "note": "black-and-white photo of two men at a lectern with a microphone, left two-thirds, text overlaid",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "red masthead and a dark text panel dominate; the prize photo graphic (i1, 725x448) covers about a quarter of the first screen",
       "valid": true,
       "y": 0,
       "position": "first_screen"

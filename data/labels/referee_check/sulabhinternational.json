@@ -1,10 +1,14 @@
 {
- "site_id": "sulabhinternational",
- "model": "Claude Sonnet",
- "decisions": {
-  "hero_subject": {
-   "choice": "A",
-   "reason": "s0 photo is dominated by a crowd of men using the Sulabh toilet complex, presented as the people served."
+  "site_id": "sulabhinternational",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_org_people": {
+      "choice": "A",
+      "reason": "b28 '12,099+' sits with the label 'Women Volunteers' (b29), a count of volunteers."
+    },
+    "ratings_awards": {
+      "choice": "B",
+      "reason": "b41 names the founder's national award 'Padma Vibhushan', which the definition counts as an award won by the founder."
+    }
   }
- }
 }

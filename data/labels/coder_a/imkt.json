@@ -1,49 +1,213 @@
 {
-  "site_id": "imkt",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Non-profit trust (borderline infrastructure/research body) that coordinates standards for open access to mathematical literature: b11 'coordinates open, standardized, and machine-readable frameworks'; sponsored by foundation, not a grantmaker or university."},
-  "codes": {
-    "headline": {"value": "International Mathematical Knowledge Trust", "evidence": [{"ref": "b6", "quote": "International Mathematical Knowledge Trust"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b12", "quote": "mathematicians, librarians, publishers, and computer scientists"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b11", "quote": "coordinates open, standardized, and machine-readable frameworks to connect the world’s mathematical literature"}]},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b6", "quote": "International Mathematical Knowledge Trust"}, {"ref": "b7", "quote": "Facilitating the preservation and dissemination of global mathematical heritage."}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i2", "note": "University of Waterloo logo in 'Our Sponsors' row"}, {"ref": "i3", "note": "International Mathematical Union logo"}, {"ref": "i4", "note": "Alfred P. Sloan Foundation logo"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "No button in the hero; only menu links and text"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b12", "quote": "mathematicians, librarians, publishers, and computer scientists"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [{"ref": "i1", "note": "rendered globe with ring of the word Mathematics in many languages on a purple gradient banner"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "computer-rendered globe and ring of text centred on purple banner"}]},
-    "people_pictured": {"present": false, "evidence": []},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "imkt",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": false,
+  "reason": "Standards and infrastructure body for mathematical literature: b11 'coordinates open, standardized, and machine-readable frameworks'; sponsors include IMU and Sloan.",
+  "excluded_as": "think_tank"
+ },
+ "codes": {
+  "headline": {
+   "value": "International Mathematical Knowledge Trust",
+   "evidence": [
+    {
+     "ref": "b6",
+     "quote": "International Mathematical Knowledge Trust"
+    }
+   ]
   },
-  "observations": [
-    "Homepage carries a maintenance note ('site is undergoing reconstruction') as the first body text, before any mission content.",
-    "Closing heading 'Help us shape the future of digital mathematics.' reads as an appeal but has no button or link, so not coded as an ask.",
-    "A 'vision of a Global Digital Mathematics Library' is mentioned in passing; no explicit mission framing.",
-    "Audience is researchers and institutions; no donation or volunteer path at all."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "mathematicians, librarians, publishers, and computer scientists"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "facilitates shared metadata standards, semantic indexing, and sustainable access"
+    }
+   ]
+  },
+  "says_where": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "Primary Objectives"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b19",
+     "quote": "Our Sponsors"
+    },
+    {
+     "ref": "i2",
+     "note": "University of Waterloo logo"
+    },
+    {
+     "ref": "i3",
+     "note": "IMU logo"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b7",
+     "quote": "Facilitating the preservation and dissemination of global mathematical heritage."
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "purple field with a small globe graphic above the name; text dominates"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "3D globe with a ring of the word 'Mathematics' in several scripts"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "label": "",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no button on the first screen apart from the menu"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "mathematicians, librarians, publishers, and computer scientists"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "A maintenance note about the site being rebuilt sits above the main text and shows the site is a work in progress.",
+  "No ask of any kind: no donate, no newsletter, no volunteer invitation; 'Help us shape the future' is a heading without a button.",
+  "Entirely about infrastructure for researchers; no beneficiaries, photos of people or numbers appear."
+ ]
 }

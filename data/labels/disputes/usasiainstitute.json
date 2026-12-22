@@ -1,0 +1,70 @@
+{
+ "site_id": "usasiainstitute",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Policy-dialogue institute whose stated purpose is international understanding rather than a social cause: b10 'Devoted to improving understanding and facilitating conversations between the people and governments of the United States and Asia', with a congressional-staff fellowship and policy events; not research-only, so other rather than think_tank.",
+    "excluded_as": "other"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Non-profit running exchange fellowships, youth programmes and dialogue events (b11, b18); borderline with a policy-dialogue think tank but delivers programmes."
+   }
+  },
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "senior Congressional staff",
+      "valid": true,
+      "y": 1594,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Devoted to improving understanding and facilitating conversations",
+      "valid": true,
+      "y": 518,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b6",
+      "quote": "Events",
+      "valid": true,
+      "y": 46,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "between the people and governments of the United States and Asia",
+      "valid": true,
+      "y": 518,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

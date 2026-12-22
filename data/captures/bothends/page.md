@@ -6,7 +6,7 @@
 - meta description: Both ENDS works in partnership with environmental justice groups from poor and developing countries towards a global economy and society that is inclusive and sustainable.
 - html lang: en
 - page height: 3651 px (first screen is y < 900)
-- captured: 2026-12-21T23:52:22+00:00
+- captured: 2026-12-22T03:56:06+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/bothends/seg/)
@@ -44,17 +44,17 @@ b19 | y=1478 | 23px main | Our newsletter contains updates, knowledge and inform
 b20 | y=1578 | 18px main ->l16 | subscribe to our newsletter
 b21 | y=1664 | 62px h2 main | Latest
 b22 | y=1758 | 23px main | What's new at Both ENDS? Below you will find the latest news, updates, blogs from our staff, the most recent publications and upcoming events.
-b23 | y=2162 | 21px main | News / 15 december 2026
+b23 | y=2162 | 21px main | News / 15 December 2026
 b24 | y=2191 | 28px h3 main ->l17 | Mother Nature Cambodia receives the Dutch Embassy Human Rights Tulip 2026
-b25 | y=2162 | 21px main | Blog / 11 december 2026
+b25 | y=2162 | 21px main | Blog / 11 December 2026
 b26 | y=2191 | 28px h3 main ->l18 | Speed without justice is not real progress
-b27 | y=2175 | 21px main | Publication / 26 november 2026
+b27 | y=2175 | 21px main | Publication / 26 November 2026
 b28 | y=2204 | 28px h3 main ->l19 | Critical Mineral Mining and the Global Just Energy Transition: A Case Study of the Orom-Cross Graphite Project in Uganda
-b29 | y=2777 | 21px main | News / 6 november 2026
+b29 | y=2777 | 21px main | News / 6 November 2026
 b30 | y=2806 | 28px h3 main ->l21 | Both ENDS and partners head to COP31 in Antalya, Türkiye
-b31 | y=2777 | 21px main | Blog / 6 november 2026
+b31 | y=2777 | 21px main | Blog / 6 November 2026
 b32 | y=2806 | 28px h3 main ->l22 | As the Green Climate Fund turns its hopes to the private sector, it must not forget the communities most in need
-b33 | y=2790 | 21px main | Publication / 6 november 2026
+b33 | y=2790 | 21px main | Publication / 6 November 2026
 b34 | y=2819 | 28px h3 main ->l23 | Promoting Agroecology through Small Grants: the PAPeS Small Grants Fund in Senegal
 b35 | y=3099 | 18px main ->l25 | More updates
 b36 | y=3227 | 16px h2 footer | Our mission
@@ -144,24 +144,23 @@ i1 | y=20 | 170x62 | header img ->l1 | Logo Both ENDS | logo2.svg
 i2 | y=61 | 32x22 | header img ->l7 | En | button_en_f2.svg
 i3 | y=61 | 32x22 | header img ->l8 | Nl | button_nl.svg
 i4 | y=90 | 1440x250 | main img | bovenbalk-plaatje.jpg | bovenbalk-plaatje.jpg.jpg
-i5 | y=340 | 1440x250 | main img | bovenbalk-plaatje.jpg | bovenbalk-plaatje.jpg.jpg
-i6 | y=814 | 380x238 | main img | 1Market_Uganda_NeilsPhotography_on_Flickr.jpg | thumbnail.php
-i7 | y=814 | 380x238 | main img | 1Agroecology_workshop_Probioma.jpg | thumbnail.php
-i8 | y=814 | 380x238 | main img | Solar-waterpump-in-Kenya-800x450.jpg | thumbnail.php
-i9 | y=1900 | 380x238 | main img | mediaitem/signal-2026-12-14-05-33-37-149_002 | thumbnail.php
-i10 | y=1900 | 380x238 | main img | mediaitem/just_energy | thumbnail.php
-i11 | y=1900 | 400x250 | main img | document/Screenshot_at_2026-11-26_22-25-49 | thumbnail.php
-i12 | y=2375 | 141x64 | main img ->l20 | Download | button_download.png
-i13 | y=2515 | 380x238 | main img | mediaitem/WhatsApp_Image_2026-11-05_at_11.44.11 | thumbnail.php
-i14 | y=2515 | 380x238 | main img | mediaitem/WhatsApp_Image_2026-11-05_at_11.45.23 | thumbnail.php
-i15 | y=2515 | 400x250 | main img | document/Screenshot_at_2026-11-06_09-36-56 | thumbnail.php
-i16 | y=2958 | 141x64 | main img ->l24 | Download | button_download.png
-i17 | y=3278 | 32x32 | footer img ->l27 | logo Instagram | icon_instagram.svg
-i18 | y=3312 | 32x32 | footer img ->l28 | logo Facebook | icon_facebook.svg
-i19 | y=3346 | 32x32 | footer img ->l29 | logo Bluesky | icon_bluesky2.svg
-i20 | y=3380 | 32x32 | footer img ->l30 | logo Youtube | icon_youtube.svg
-i21 | y=3414 | 32x32 | footer img ->l31 | logo LinkedIn | icon_linkedin.svg
-i22 | y=3504 | 285x55 | footer img ->l38 | Nationale Postcode Loterij | thumbnail.php
-i23 | y=3504 | 74x55 | footer img ->l39 | ISO 9001 | thumbnail.php
-i24 | y=3504 | 146x55 | footer img ->l40 | Partos 9001 | thumbnail.php
-i25 | y=3571 | 80x55 | footer img ->l41 | ANBI | thumbnail.php
+i5 | y=814 | 380x238 | main img | 1Market_Uganda_NeilsPhotography_on_Flickr.jpg | thumbnail.php
+i6 | y=814 | 380x238 | main img | 1Agroecology_workshop_Probioma.jpg | thumbnail.php
+i7 | y=814 | 380x238 | main img | Solar-waterpump-in-Kenya-800x450.jpg | thumbnail.php
+i8 | y=1900 | 380x238 | main img | mediaitem/signal-2026-12-14-05-33-37-149_002 | thumbnail.php
+i9 | y=1900 | 380x238 | main img | mediaitem/just_energy | thumbnail.php
+i10 | y=1900 | 400x250 | main img | document/Screenshot_at_2026-11-26_22-25-49 | thumbnail.php
+i11 | y=2375 | 141x64 | main img ->l20 | Download | button_download.png
+i12 | y=2515 | 380x238 | main img | mediaitem/WhatsApp_Image_2026-11-05_at_11.44.11 | thumbnail.php
+i13 | y=2515 | 380x238 | main img | mediaitem/WhatsApp_Image_2026-11-05_at_11.45.23 | thumbnail.php
+i14 | y=2515 | 400x250 | main img | document/Screenshot_at_2026-11-06_09-36-56 | thumbnail.php
+i15 | y=2958 | 141x64 | main img ->l24 | Download | button_download.png
+i16 | y=3278 | 32x32 | footer img ->l27 | logo Instagram | icon_instagram.svg
+i17 | y=3312 | 32x32 | footer img ->l28 | logo Facebook | icon_facebook.svg
+i18 | y=3346 | 32x32 | footer img ->l29 | logo Bluesky | icon_bluesky2.svg
+i19 | y=3380 | 32x32 | footer img ->l30 | logo Youtube | icon_youtube.svg
+i20 | y=3414 | 32x32 | footer img ->l31 | logo LinkedIn | icon_linkedin.svg
+i21 | y=3504 | 285x55 | footer img ->l38 | Nationale Postcode Loterij | thumbnail.php
+i22 | y=3504 | 74x55 | footer img ->l39 | ISO 9001 | thumbnail.php
+i23 | y=3504 | 146x55 | footer img ->l40 | Partos 9001 | thumbnail.php
+i24 | y=3571 | 80x55 | footer img ->l41 | ANBI | thumbnail.php

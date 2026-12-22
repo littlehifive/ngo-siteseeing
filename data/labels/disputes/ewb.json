@@ -1,0 +1,111 @@
+{
+ "site_id": "ewb",
+ "disputes": {
+  "ev_story": {
+   "question": "Does the homepage tell or link to an individual's story?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "My focus since joining Kwangu-Kwako has been on using my engineering background in product design.",
+      "valid": true,
+      "y": 3472,
+      "position": "lower"
+     },
+     {
+      "ref": "b32",
+      "quote": "Chris Morgan, Long-Term Fellow 2016",
+      "valid": true,
+      "y": 3741,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "ENGINEERING AN EQUITABLE & SUSTAINABLE WORLD",
+      "valid": true,
+      "y": 100,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Learn more",
+      "valid": true,
+      "y": 667,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Learn more",
+      "valid": true,
+      "y": 667,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "group of young people in work overalls and hard hats jumping in the air by a lake",
+      "valid": true,
+      "y": 100,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "young engineers in hard hats and overalls jumping together beside a lake",
+      "valid": true,
+      "y": 100,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "group photo in Zambia with a man holding a toddler in the back row",
+      "valid": true,
+      "y": 5352,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

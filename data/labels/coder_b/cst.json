@@ -2,15 +2,28 @@
   "site_id": "cst",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b86 says donations help it 'provide expert security, protection & advice', and b91 shows it is a registered charity."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Community protection charity: its tagline 'Protecting Our Jewish Community' (l11) and b53 say it provides security, protection and advice, and b51 takes reports of antisemitic incidents."},
   "codes": {
-    "headline": {"value": "Campus antisemitism in Britain 2024-2026", "evidence": [{"ref": "s0", "note": "large white type drawn in the hero background image, left half: 'Campus antisemitism' over 'IN BRITAIN 2024-2026'"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "l11", "quote": "Protecting Our Jewish Community"}, {"ref": "s1", "note": "orange Student Helpline panel, right side: text drawn in image says the helpline is for anyone over 18 who witnesses or experiences antisemitism in higher education"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b86", "quote": "your donation will help us provide expert security, protection & advice"}, {"ref": "b82", "quote": "becoming a fully trained CST volunteer"}, {"ref": "s1", "note": "Student Helpline panel: 'CST's Student Helpline is a dedicated support system' with a phone/WhatsApp number, drawn in image"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b47", "quote": "campus-related antisemitism in Britain"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "l13", "quote": "CST's Mission"}]},
-    "lead_frame": {"value": "problem", "evidence": [{"ref": "s0", "note": "hero headline 'Campus antisemitism in Britain 2024-2026' over torn papers with Star of David drawings"}, {"ref": "b47", "quote": "View the latest figures for campus-related antisemitism in Britain"}]},
+    "headline": {"value": "Campus antisemitism IN BRITAIN 2024-2026", "evidence": [{"ref": "s0", "note": "large white type 'Campus antisemitism' with 'IN BRITAIN 2024-2026' beneath, drawn on the hero image at left"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "l11", "quote": "Protecting Our Jewish Community"},
+      {"ref": "s1", "note": "Student Helpline panel, right: 'a dedicated support system for anyone over 18 who witnesses or experiences antisemitism in higher education'"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b1", "quote": "National Emergency Number (24-hr) 0800 032 3263"},
+      {"ref": "s1", "note": "orange Student Helpline panel: 'Student Helpline for antisemitism in higher education, 07578 201 999, call or WhatsApp'"},
+      {"ref": "b53", "quote": "your donation will help us provide expert security, protection & advice"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "s0", "note": "hero image text 'Campus antisemitism IN BRITAIN 2024-2026'"},
+      {"ref": "b14", "quote": "campus-related antisemitism in Britain"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [
+      {"ref": "s0", "note": "hero headline 'Campus antisemitism IN BRITAIN 2024-2026' over torn paper, naming the problem the new report covers"},
+      {"ref": "b14", "quote": "View the latest figures for campus-related antisemitism in Britain"}
+    ]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -22,29 +35,53 @@
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i8", "note": "JVN badge in footer: 'Endorsed for Good Practice in Volunteer Management' with a tick"}]},
+    "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l53", "quote": "MAKE A DONATION"}, {"ref": "l41", "quote": "Donate"}, {"ref": "b86", "quote": "your donation will help us provide expert security"}]},
-    "ask_action": {"present": true, "evidence": [{"ref": "l52", "quote": "REPORT ANTISEMITISM"}, {"ref": "b78", "quote": "Take Action"}, {"ref": "b84", "quote": "Report antisemitism, antisemitic incidents and hate crimes, or suspicious activity to CST."}]},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l27", "quote": "Volunteer"}, {"ref": "l51", "quote": "JOIN CST"}, {"ref": "b82", "quote": "Join our work against antisemitism by becoming a fully trained CST volunteer."}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l10", "quote": "DONATE"},
+      {"ref": "b13", "quote": "Make ADonation"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "ReportAntisemitism"},
+      {"ref": "b45", "quote": "Take Action"},
+      {"ref": "b51", "quote": "Report antisemitism, antisemitic incidents and hate crimes, or suspicious activity to CST."}
+    ]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "JoinCST"},
+      {"ref": "b49", "quote": "Join our work against antisemitism by becoming a fully trained CST volunteer."}
+    ]},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "join", "label": "JOIN CST", "evidence": [{"ref": "l51", "quote": "JOIN CST"}, {"ref": "s0", "note": "row of three equally sized icon links under the menu (Join CST, Report Antisemitism, Make a Donation); Join CST is first, none is larger or higher-contrast"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b1", "quote": "National Emergency Number (24-hr) 0800 032 3263"}, {"ref": "l52", "quote": "REPORT ANTISEMITISM"}]},
+    "primary_cta": {"value": "join", "label": "JOIN CST", "evidence": [
+      {"ref": "b11", "quote": "JoinCST"},
+      {"ref": "s0", "note": "row of three large equal icon-and-text calls to action under the menu: 'JOIN CST', 'REPORT ANTISEMITISM', 'MAKE A DONATION'; first in reading order taken"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b1", "quote": "National Emergency Number (24-hr)"},
+      {"ref": "b12", "quote": "ReportAntisemitism"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "l14", "quote": "CST's Leadership"}]},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i10", "note": "full-width background photo of torn paper scraps under a dark blue gradient, headline over the left half"}]},
-    "hero_subject": {"value": "objects", "evidence": [{"ref": "s0", "note": "torn paper pieces with drawn Stars of David on a dark floor, right half of the hero"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "speaker at a podium in front of a CST logo screen (Annual Dinner 2026 blog card)"}, {"ref": "i6", "note": "CST security officers in branded jackets talking with young women in a street"}, {"ref": "i4", "note": "crowded banquet hall of diners"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i10", "note": "hero background photo of torn paper scraps on a dark blue field, filling the lower half of the first screen behind the report title"}
+    ]},
+    "hero_subject": {"value": "objects", "evidence": [
+      {"ref": "i10", "note": "torn pieces of paper with drawings, one showing a Star of David"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "speaker at a lectern on stage at the CST Annual Dinner"},
+      {"ref": "i6", "note": "CST security officers in branded jackets on a street"}
+    ]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The header carries a 24-hour National Emergency Number above the menu: the homepage doubles as a crisis service entry point, which no code captures.",
-    "First-screen action strip of three equal icon links (Join, Report, Donate) sits above the hero; I coded primary_cta by reading order since none is more prominent. Reporting antisemitism was coded as ask_action because the page groups it under 'Take Action', but it also works as a service for victims.",
-    "The hero is a report launch (campus antisemitism figures) whose title names a problem; coded lead_frame problem following the 'Conflict in Sudan' example, though news is close.",
-    "Most of the body is a blog/news grid dominated by fundraising events (annual dinners, summer lunch) and incident reports; no numbers or impact claims appear anywhere.",
-    "i6 shows young women who look teenage or older next to CST officers, so children_pictured is false. The JVN volunteer-management endorsement badge was counted as a rating/seal; the Fundraising Regulator badge was not (regulator)."
+    "A 24-hour national emergency number sits in the top bar above the logo, signalling a security service.",
+    "The three largest calls to action (Join, Report, Donate) form a band between the menu and the hero, repeated as cards in a 'Take Action' section at the bottom.",
+    "Reporting antisemitic incidents is a central ask; coded as ask_action because it falls under the 'Take Action' heading, though it also works as a service for victims and witnesses.",
+    "The hero is a research report launch (campus antisemitism figures), and the blog grid mixes incident reports with fundraising dinners.",
+    "The Student Helpline panel's text appears only in the screenshot, not in Blocks; it was cited from s1.",
+    "A footer badge from JVN (Jewish Volunteering Network) has illegible small print, so it was not coded as an accreditation."
   ]
 }

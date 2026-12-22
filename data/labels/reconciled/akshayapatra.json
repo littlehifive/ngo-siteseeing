@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b29 'provides nutritious meals to children studying in government schools'."
+   "reason": "Programme-delivery NGO: b28 says it provides nutritious meals to children in government schools through the mid-day meal programme.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b29 says it 'provides nutritious meals to children studying in government schools'."
+   "reason": "Programme-delivery NGO: b28 says it provides nutritious meals to children in government schools under the Mid-Day Meal Programme.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large hero text drawn inside the carousel image, left half of first screen",
+      "note": "text drawn in the carousel slide image, left half, large yellow and white lettering",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large headline drawn in the hero banner image, left half, above a yellow 'Donate Now' button",
+      "note": "slide text drawn in the banner image, left half of the hero: 'Because every / MOTHER / DESERVES / to be cared for.'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -66,8 +68,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "children studying in government schools",
+      "ref": "b28",
+      "quote": "children studying in government schools and government-aided schools",
       "valid": true,
       "kind": "text",
       "y": 2015,
@@ -87,10 +89,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "l24",
       "quote": "Feeding Homeless Mothers",
       "valid": true,
-      "kind": "text",
+      "kind": "link",
       "y": 1208,
       "box": {
        "x": 1136,
@@ -101,7 +103,7 @@
       "position": "lower"
      },
      {
-      "ref": "b29",
+      "ref": "b28",
       "quote": "children studying in government schools and government-aided schools",
       "valid": true,
       "kind": "text",
@@ -127,8 +129,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "It provides nutritious meals to children studying in government schools",
+      "ref": "b28",
+      "quote": "It provides nutritious meals to children",
       "valid": true,
       "kind": "text",
       "y": 2015,
@@ -148,10 +150,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "l24",
       "quote": "Feeding Homeless Mothers",
       "valid": true,
-      "kind": "text",
+      "kind": "link",
       "y": 1208,
       "box": {
        "x": 1136,
@@ -162,7 +164,7 @@
       "position": "lower"
      },
      {
-      "ref": "b29",
+      "ref": "b28",
       "quote": "It provides nutritious meals to children studying in government schools",
       "valid": true,
       "kind": "text",
@@ -188,7 +190,96 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b31",
+      "ref": "b28",
+      "quote": "headquartered in Bengaluru, India",
+      "valid": true,
+      "kind": "text",
+      "y": 2015,
+      "box": {
+       "x": 654,
+       "y": 2015,
+       "w": 601,
+       "h": 154
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b37",
+      "quote": "16 States and 3 Union Territories",
+      "valid": true,
+      "kind": "text",
+      "y": 2646,
+      "box": {
+       "x": 885,
+       "y": 2646,
+       "w": 126,
+       "h": 75
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "headquartered in Bengaluru, India",
+      "valid": true,
+      "kind": "text",
+      "y": 2015,
+      "box": {
+       "x": 654,
+       "y": 2015,
+       "w": 601,
+       "h": 154
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "No child in India shall be deprived of education because of hunger",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 655,
+       "y": 2235,
+       "w": 230,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 2196,
+      "box": {
+       "x": 655,
+       "y": 2196,
+       "w": 124,
+       "h": 29
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
       "quote": "No child in India shall be deprived of education because of hunger",
       "valid": true,
       "kind": "text",
@@ -210,95 +301,6 @@
     "evidence": [
      {
       "ref": "b29",
-      "quote": "headquartered in Bengaluru, India",
-      "valid": true,
-      "kind": "text",
-      "y": 2015,
-      "box": {
-       "x": 654,
-       "y": 2015,
-       "w": 601,
-       "h": 154
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b31",
-      "quote": "No child in India shall be deprived of education because of hunger",
-      "valid": true,
-      "kind": "text",
-      "y": 2235,
-      "box": {
-       "x": 655,
-       "y": 2235,
-       "w": 230,
-       "h": 70
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b76",
-      "quote": "first centralised kitchen in Bihar",
-      "valid": true,
-      "kind": "text",
-      "y": 4650,
-      "box": {
-       "x": 1305,
-       "y": 4650,
-       "w": 258,
-       "h": 43
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
-  },
-  "mission_statement": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b32",
-      "quote": "Our Mission 2030",
-      "valid": true,
-      "kind": "text",
-      "y": 2196,
-      "box": {
-       "x": 947,
-       "y": 2196,
-       "w": 143,
-       "h": 58
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b33",
-      "quote": "Serve mid-day meals to 3 million children every day",
-      "valid": true,
-      "kind": "text",
-      "y": 2264,
-      "box": {
-       "x": 947,
-       "y": 2264,
-       "w": 190,
-       "h": 118
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b30",
       "quote": "Our Vision",
       "valid": true,
       "kind": "text",
@@ -312,7 +314,7 @@
       "position": "lower"
      },
      {
-      "ref": "b31",
+      "ref": "b30",
       "quote": "No child in India shall be deprived of education because of hunger",
       "valid": true,
       "kind": "text",
@@ -326,7 +328,7 @@
       "position": "lower"
      },
      {
-      "ref": "b32",
+      "ref": "b31",
       "quote": "Our Mission 2030",
       "valid": true,
       "kind": "text",
@@ -352,22 +354,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "Donate Now",
-      "valid": true,
-      "kind": "text",
-      "y": 720,
-      "box": {
-       "x": 307,
-       "y": 720,
-       "w": 102,
-       "h": 23
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "s0",
-      "note": "hero slogan 'Because every mother deserves to be cared for' with a yellow Donate Now button",
+      "note": "slogan 'Because every mother deserves to be cared for' with a yellow Donate Now button below it",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -387,7 +375,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide 'Because every MOTHER DESERVES to be cared for.' with a yellow 'Donate Now' button directly below it",
+      "note": "hero slide 'Because every MOTHER DESERVES to be cared for.' beside elderly women eating from steel plates, Donate Now button below",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -398,33 +386,18 @@
        "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l17",
-      "quote": "Donate Now",
-      "valid": true,
-      "kind": "link",
-      "y": 710,
-      "box": {
-       "x": 288,
-       "y": 710,
-       "w": 140,
-       "h": 44
-      },
-      "position": "first_screen"
      }
     ],
-    "value": "ask"
+    "value": "problem"
    },
-   "status": "agreed",
-   "value": "ask"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
+      "ref": "b35",
       "quote": "Over 2.35 million+ children benefitted",
       "valid": true,
       "kind": "text",
@@ -446,7 +419,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
+      "ref": "b35",
       "quote": "Over 2.35 million+ children benefitted",
       "valid": true,
       "kind": "text",
@@ -474,7 +447,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b37",
+      "ref": "b36",
       "quote": "Reached to over 26,894 schools",
       "valid": true,
       "kind": "text",
@@ -488,43 +461,7 @@
       "position": "lower"
      },
      {
-      "ref": "b38",
-      "quote": "16 States and 3 Union Territories",
-      "valid": true,
-      "kind": "text",
-      "y": 2646,
-      "box": {
-       "x": 885,
-       "y": 2646,
-       "w": 126,
-       "h": 75
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "Reached to over 26,894 schools; 16 States and 3 Union Territories"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b37",
-      "quote": "Reached to over 26,894 schools",
-      "valid": true,
-      "kind": "text",
-      "y": 2646,
-      "box": {
-       "x": 661,
-       "y": 2646,
-       "w": 119,
-       "h": 75
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b38",
       "quote": "16 States and 3 Union Territories",
       "valid": true,
       "kind": "text",
@@ -542,38 +479,59 @@
     "position": "lower",
     "value": "Reached to over 26,894 schools"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "value": "Reached to over 26,894 schools; 16 States and 3 Union Territories"
-  },
-  "claim_age": {
-   "coder_a": {
+   "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
-      "quote": "25-Year Celebration",
+      "ref": "b36",
+      "quote": "Reached to over 26,894 schools",
       "valid": true,
       "kind": "text",
-      "y": 4650,
+      "y": 2646,
       "box": {
-       "x": 195,
-       "y": 4650,
-       "w": 273,
-       "h": 67
+       "x": 661,
+       "y": 2646,
+       "w": 119,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b37",
+      "quote": "16 States and 3 Union Territories",
+      "valid": true,
+      "kind": "text",
+      "y": 2646,
+      "box": {
+       "x": 885,
+       "y": 2646,
+       "w": 126,
+       "h": 75
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "lower",
+    "value": "Reached to over 26,894 schools; 16 States and 3 Union Territories; 76 Locations"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "Reached to over 26,894 schools"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
+      "ref": "b61",
       "quote": "25-Year Celebration",
       "valid": true,
       "kind": "text",
@@ -590,16 +548,14 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "claim_money": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b53",
+      "ref": "b49",
       "quote": "Raised:₹20699270.31",
       "valid": true,
       "kind": "text",
@@ -613,7 +569,7 @@
       "position": "lower"
      },
      {
-      "ref": "b54",
+      "ref": "b50",
       "quote": "Goal: ₹30000000.00",
       "valid": true,
       "kind": "text",
@@ -634,7 +590,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b43",
+      "ref": "b41",
       "quote": "Raised:₹1416370.00",
       "valid": true,
       "kind": "text",
@@ -648,15 +604,15 @@
       "position": "lower"
      },
      {
-      "ref": "b53",
-      "quote": "Raised:₹20699270.31",
+      "ref": "b42",
+      "quote": "Goal: ₹2000000.00",
       "valid": true,
       "kind": "text",
-      "y": 3469,
+      "y": 3490,
       "box": {
-       "x": 891,
-       "y": 3469,
-       "w": 138,
+       "x": 335,
+       "y": 3490,
+       "w": 120,
        "h": 19
       },
       "position": "lower"
@@ -692,7 +648,7 @@
     "evidence": [
      {
       "ref": "l11",
-      "quote": "Impact reports",
+      "quote": "IMPACT REPORTS",
       "valid": true,
       "kind": "link",
       "y": 57,
@@ -722,21 +678,21 @@
     "evidence": [
      {
       "ref": "b24",
-      "quote": "Harsh Rai: An Aspiring IAS with a Strong Mission",
+      "quote": "Anushka Payer: A Dream to Bring English Education to Her Village",
       "valid": true,
       "kind": "text",
       "y": 1507,
       "box": {
-       "x": -579,
+       "x": 573,
        "y": 1507,
-       "w": 719,
+       "w": 602,
        "h": 89
       },
       "position": "lower"
      },
      {
-      "ref": "b26",
-      "quote": "12-year-old Anushka wants to become an English teacher",
+      "ref": "b25",
+      "quote": "12-year-old Anushka wants to become an English teacher in her village.",
       "valid": true,
       "kind": "text",
       "y": 1616,
@@ -756,7 +712,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
+      "ref": "b24",
       "quote": "Anushka Payer: A Dream to Bring English Education to Her Village",
       "valid": true,
       "kind": "text",
@@ -770,7 +726,7 @@
       "position": "lower"
      },
      {
-      "ref": "b26",
+      "ref": "b25",
       "quote": "12-year-old Anushka wants to become an English teacher in her village",
       "valid": true,
       "kind": "text",
@@ -796,7 +752,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b34",
       "quote": "Over 5 billion meals served",
       "valid": true,
       "kind": "text",
@@ -817,7 +773,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b34",
       "quote": "Over 5 billion meals served",
       "valid": true,
       "kind": "text",
@@ -894,7 +850,35 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b73",
+      "ref": "b38",
+      "quote": "kitchens are certified for ISO 22000:2018",
+      "valid": true,
+      "kind": "text",
+      "y": 2646,
+      "box": {
+       "x": 1111,
+       "y": 2646,
+       "w": 130,
+       "h": 148
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "Great Place To Work Certified badge in footer",
+      "valid": true,
+      "kind": "image",
+      "y": 5020,
+      "box": {
+       "x": 1162,
+       "y": 5020,
+       "w": 112,
+       "h": 159
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b67",
       "quote": "Akshaya Patra wins the Food Safety Culture Award",
       "valid": true,
       "kind": "text",
@@ -904,20 +888,6 @@
        "y": 4650,
        "w": 285,
        "h": 43
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i18",
-      "note": "Great Place to Work Certified badge in footer",
-      "valid": true,
-      "kind": "image",
-      "y": 5020,
-      "box": {
-       "x": 1162,
-       "y": 5020,
-       "w": 112,
-       "h": 159
       },
       "position": "lower"
      }
@@ -929,7 +899,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b73",
+      "ref": "b38",
+      "quote": "55 kitchens are certified for ISO 22000:2018",
+      "valid": true,
+      "kind": "text",
+      "y": 2646,
+      "box": {
+       "x": 1111,
+       "y": 2646,
+       "w": 130,
+       "h": 148
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b67",
       "quote": "Akshaya Patra wins the Food Safety Culture Award",
       "valid": true,
       "kind": "text",
@@ -943,8 +927,8 @@
       "position": "lower"
      },
      {
-      "ref": "i18",
-      "note": "footer badge 'Great Place To Work Certified Dec 2025-Dec 2026 India'",
+      "ref": "i14",
+      "note": "Great Place To Work Certified badge in the footer",
       "valid": true,
       "kind": "image",
       "y": 5020,
@@ -986,29 +970,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b61",
-      "quote": "great initiative to address two Sustainable Development Goals",
-      "valid": true,
-      "kind": "text",
-      "y": 3972,
-      "box": {
-       "x": 578,
-       "y": 3972,
-       "w": 592,
-       "h": 115
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b61",
-      "quote": "The level of commitment that Akshaya Patra has showcased under this initiative",
+      "ref": "b56",
+      "quote": "The Akshaya Patra Foundation’s implementation of the Mid-Day Meal Programme is a great initiative",
       "valid": true,
       "kind": "text",
       "y": 3972,
@@ -1021,7 +984,42 @@
       "position": "lower"
      },
      {
-      "ref": "b62",
+      "ref": "b57",
+      "quote": "Ms. Priyadarshini Nigam",
+      "valid": true,
+      "kind": "text",
+      "y": 4105,
+      "box": {
+       "x": 578,
+       "y": 4105,
+       "w": 310,
+       "h": 31
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b56",
+      "quote": "The level of commitment that Akshaya Patra has showcased under this initiative has not only made an outstanding impact",
+      "valid": true,
+      "kind": "text",
+      "y": 3972,
+      "box": {
+       "x": 578,
+       "y": 3972,
+       "w": 592,
+       "h": 115
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
       "quote": "Ms. Priyadarshini Nigam",
       "valid": true,
       "kind": "text",
@@ -1047,16 +1045,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "Donate Now",
+      "ref": "l13",
+      "quote": "DONATE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 67,
+      "kind": "link",
+      "y": 58,
       "box": {
-       "x": 1081,
-       "y": 67,
-       "w": 74,
-       "h": 13
+       "x": 1069,
+       "y": 58,
+       "w": 98,
+       "h": 31
       },
       "position": "first_screen"
      },
@@ -1139,7 +1137,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b58",
+      "ref": "b54",
       "quote": "Create Fundraising Campaign",
       "valid": true,
       "kind": "text",
@@ -1215,6 +1213,20 @@
        "h": 23
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "yellow Donate Now button under the slogan in the slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1262,6 +1274,20 @@
        "h": 23
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "Unlock a Dream — Sponsor a Scholar’s Future",
+      "valid": true,
+      "kind": "text",
+      "y": 3535,
+      "box": {
+       "x": 335,
+       "y": 3535,
+       "w": 213,
+       "h": 38
+      },
+      "position": "lower"
      }
     ],
     "value": "donors"
@@ -1270,32 +1296,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l17",
-      "quote": "Donate Now",
+      "ref": "s0",
+      "note": "hero appeal with yellow Donate Now button and a green DONATE NOW button in the menu",
       "valid": true,
-      "kind": "link",
-      "y": 710,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 288,
-       "y": 710,
-       "w": 140,
-       "h": 44
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b41",
-      "quote": "Campaigns",
-      "valid": true,
-      "kind": "text",
-      "y": 3101,
-      "box": {
-       "x": 605,
-       "y": 3101,
-       "w": 230,
-       "h": 49
-      },
-      "position": "lower"
      }
     ],
     "value": "donors"
@@ -1326,7 +1338,7 @@
     "evidence": [
      {
       "ref": "l11",
-      "quote": "Impact reports",
+      "quote": "IMPACT REPORTS",
       "valid": true,
       "kind": "link",
       "y": 57,
@@ -1372,7 +1384,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l55",
+      "ref": "l52",
       "quote": "Board of Trustees",
       "valid": true,
       "kind": "link",
@@ -1393,7 +1405,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l55",
+      "ref": "l52",
       "quote": "Board of Trustees",
       "valid": true,
       "kind": "link",
@@ -1420,7 +1432,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero banner with left/right slide arrows",
+      "note": "slider with previous and next arrows at left and right edges; teal graphic slide with photo of two women eating",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1440,7 +1452,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width banner slide with previous/next arrows at the left and right edges",
+      "note": "full-width banner slide with previous and next chevrons at the left and right edges",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1464,7 +1476,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two older women eating a meal from steel plates",
+      "note": "two elderly women in white saris eating from steel plates, right half of the slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1483,8 +1495,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "two elderly women in white saris seated on the floor eating from steel meal plates (homeless mothers programme banner)",
+      "ref": "i18",
+      "note": "two elderly women in white saris sitting on the floor eating meals from steel plates (Feeding Homeless Mothers slide)",
       "valid": true,
       "kind": "image",
       "y": 105,
@@ -1508,7 +1520,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two older women in white saris eating from steel plates, hero image",
+      "note": "photo of two women eating in the hero slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1519,6 +1531,20 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "girl Anushka in the story card",
+      "valid": true,
+      "kind": "image",
+      "y": 1518,
+      "box": {
+       "x": 153,
+       "y": 1518,
+       "w": 346,
+       "h": 163
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1528,8 +1554,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "hero banner photo of two elderly women eating meals",
+      "ref": "i18",
+      "note": "elderly women eating meals in the hero banner",
       "valid": true,
       "kind": "image",
       "y": 105,
@@ -1540,6 +1566,20 @@
        "h": 705
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "boy holding a meal plate beside a kitchen worker",
+      "valid": true,
+      "kind": "image",
+      "y": 1973,
+      "box": {
+       "x": 165,
+       "y": 1973,
+       "w": 445,
+       "h": 453
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1554,22 +1594,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s1",
-      "note": "school-age children in the programme circles and the boy beside the kitchen worker at y~2000",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i2",
-      "note": "12-year-old Anushka beside a chalkboard",
+      "note": "12-year-old girl in the impact story card",
       "valid": true,
       "kind": "image",
       "y": 1518,
@@ -1578,6 +1604,20 @@
        "y": 1518,
        "w": 346,
        "h": 163
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "round photos of schoolchildren in the programme row",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1590,7 +1630,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "top of segment: round programme photos of a schoolgirl eating, a boy eating, and a small child with his mother",
+      "note": "round programme photos near the top of s1 show young schoolchildren and a toddler held by his mother",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1603,16 +1643,16 @@
       "position": "lower"
      },
      {
-      "ref": "i2",
-      "note": "12-year-old Anushka beside a chalkboard graphic",
+      "ref": "i3",
+      "note": "young boy holding a plate of food",
       "valid": true,
       "kind": "image",
-      "y": 1518,
+      "y": 1973,
       "box": {
-       "x": 153,
-       "y": 1518,
-       "w": 346,
-       "h": 163
+       "x": 165,
+       "y": 1973,
+       "w": 445,
+       "h": 453
       },
       "position": "lower"
      }
@@ -1644,24 +1684,23 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a campaign banner for feeding homeless mothers, not the core school meals programme; slides rotate between campaigns.",
-   "Live fundraising progress cards (percent, raised vs goal, Donate buttons) are a recurring element; crowdfunding of a kitchen.",
-   "Footer carries a UPI QR code for instant donation.",
-   "Heavy SDG iconography block; ISO 22000 food safety certification quoted among the stats.",
-   "Testimonial section is from corporate (CSR) contributors, aimed at donors rather than beneficiaries.",
-   "Claim_age coded from a news teaser mentioning '25-Year Celebration'; the meta description's 25 years is not visible."
+   "Hero slides are campaign posters (here for feeding homeless mothers, another for a special-occasion donation) rather than a standing message, so the headline is text burned into an image.",
+   "Crowd-funding campaign cards show raised-versus-goal progress bars with Donate Now buttons; a 'Create Fundraising Campaign' link invites supporters to fundraise.",
+   "Sustainable Development Goals icons (Zero Hunger, Quality Education and others) are presented as a framing banner.",
+   "The 25-year anniversary and a president's visit appear only in news teasers; the homepage never states the founding year outright.",
+   "A QR code and UPI id in the footer allow donation by scanning."
   ],
   "coder_b": [
-   "The organisation ties itself to a named government scheme (PM POSHAN / Mid-Day Meal), presenting state partnership as its core identity; government partnership is not captured by partner_logos.",
-   "Live campaign cards show progress bars with raised and goal amounts in rupees, plus a 'Create Fundraising Campaign' peer-fundraising link.",
-   "A row of SDG tiles (Zero Hunger, Quality Education, No Poverty, Good Health, Gender Equality) is shown as a framing device; SDG alignment has no code.",
-   "Lead_frame coded ask: the hero line 'Because every mother deserves to be cared for' is a value statement whose only purpose is the Donate Now button beneath it; it could also be read as identity.",
-   "The page displays a UPI QR code and a WhatsApp chat button for instant giving and contact, a payment-rail pattern likely common on Indian NGO sites.",
-   "outcome_claim coded false: the 'Impact reports' menu link is not one of the listed outcome labels, and the story and testimonials speak of impact only vaguely."
+   "The organisation presents itself as the implementer of a government scheme (PM POSHAN / Mid-Day Meal), which is named in the programme row and the About block.",
+   "Live crowdfunding campaign cards with progress bars and percentage raised sit mid-page.",
+   "A row of Sustainable Development Goal tiles is used to frame the work.",
+   "Donation channels go beyond buttons: a UPI QR code in the footer, a WhatsApp button, and 'Celebrate with Us' occasion giving.",
+   "The testimonial section is titled 'Hear from our Biggest Contributors' and quotes a corporate CSR head.",
+   "lead_frame coded problem: the slogan 'every mother deserves to be cared for' implies an unmet need for homeless mothers; it could also be read as identity."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

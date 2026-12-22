@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Independent hospice charity (not an NHS hospital): b26 and b28 describe end-of-life care delivered at home and on an inpatient unit, funded by donations."
+   "reason": "Hospice charity delivering care mostly in homes (b22) and funded by donations (b2, b36); borderline with a health provider.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Donor-supported hospice charity rather than a hospital: b26 says 85% of its care is delivered in homes across the Isle of Wight, and the page is built around fundraising events and donations."
+   "reason": "Donor-funded hospice charity rather than a hospital: b22 says 85% of its care is delivered in homes across the Isle of Wight, and the page centres on fundraising (b11, b16, b34) and volunteering (b18).",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -83,7 +85,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b22",
       "quote": "of our care delivered in homes across the Isle of Wight",
       "valid": true,
       "kind": "text",
@@ -104,8 +106,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "of our care delivered in homes across the Isle of Wight",
+      "ref": "b22",
+      "quote": "of our care delivered in homes across the Isle of Wight.",
       "valid": true,
       "kind": "text",
       "y": 2386,
@@ -118,8 +120,8 @@
       "position": "lower"
      },
      {
-      "ref": "b28",
-      "quote": "of our care delivered on our inpatient unit and through our day services",
+      "ref": "b24",
+      "quote": "of our care delivered on our inpatient unit and through our day services.",
       "valid": true,
       "kind": "text",
       "y": 2386,
@@ -144,29 +146,43 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "Isle of Wight",
+      "ref": "b11",
+      "quote": "Mountbatten Isle of Wight",
       "valid": true,
       "kind": "text",
-      "y": 2386,
+      "y": 215,
       "box": {
-       "x": 129,
-       "y": 2386,
-       "w": 329,
-       "h": 46
+       "x": 168,
+       "y": 215,
+       "w": 470,
+       "h": 253
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "in homes across the Isle of Wight",
+      "ref": "l1",
+      "quote": "Mountbatten Isle of Wight",
+      "valid": true,
+      "kind": "link",
+      "y": 32,
+      "box": {
+       "x": 104,
+       "y": 32,
+       "w": 406,
+       "h": 110
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "homes across the Isle of Wight",
       "valid": true,
       "kind": "text",
       "y": 2386,
@@ -177,28 +193,14 @@
        "h": 46
       },
       "position": "lower"
-     },
-     {
-      "ref": "b21",
-      "quote": "at Halberry Lane, Newport",
-      "valid": true,
-      "kind": "text",
-      "y": 1872,
-      "box": {
-       "x": 226,
-       "y": 1872,
-       "w": 353,
-       "h": 122
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "mission_statement": {
    "coder_a": {
@@ -221,20 +223,6 @@
    "coder_a": {
     "type": "category",
     "evidence": [
-     {
-      "ref": "b11",
-      "quote": "2026's Christmas Lights in aid of Mountbatten Isle of Wight",
-      "valid": true,
-      "kind": "text",
-      "y": 215,
-      "box": {
-       "x": 168,
-       "y": 215,
-       "w": 470,
-       "h": 253
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b12",
       "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight this Christmas 2026.",
@@ -294,33 +282,11 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "2,500",
-      "valid": true,
-      "kind": "text",
-      "y": 2278,
-      "box": {
-       "x": 1086,
-       "y": 2278,
-       "w": 122,
-       "h": 57
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "2,500 people cared for in any one day"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b29",
-      "quote": "2,500 people cared for in any one day.",
+      "ref": "b25",
+      "quote": "2,500 people cared for in any one day",
       "span": [
-       "b29",
-       "b30"
+       "b25",
+       "b26"
       ],
       "valid": true,
       "kind": "text",
@@ -336,7 +302,43 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "2,500 people cared for in any one day."
+    "value": "2,500 people cared for in any one day"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "2,500",
+      "valid": true,
+      "kind": "text",
+      "y": 2278,
+      "box": {
+       "x": 1086,
+       "y": 2278,
+       "w": 122,
+       "h": 57
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "people cared for in any one day.",
+      "valid": true,
+      "kind": "text",
+      "y": 2386,
+      "box": {
+       "x": 1020,
+       "y": 2386,
+       "w": 253,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "2,500 people cared for in any one day"
    },
    "status": "agreed",
    "present": true,
@@ -388,26 +390,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b36",
-      "quote": "hands nearly £2,000 to Mountbatten Isle of Wight",
-      "valid": true,
-      "kind": "text",
-      "y": 2841,
-      "box": {
-       "x": 760,
-       "y": 2841,
-       "w": 231,
-       "h": 73
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
@@ -533,21 +522,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b46",
-      "quote": "CQC overall rating",
-      "valid": true,
-      "kind": "text",
-      "y": 3546,
-      "box": {
-       "x": 130,
-       "y": 3546,
-       "w": 132,
-       "h": 17
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b47",
+      "ref": "b43",
       "quote": "Outstanding",
       "valid": true,
       "kind": "text",
@@ -568,7 +543,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b34",
+      "ref": "b30",
       "quote": "High Sheriff hands two awards to Mountbatten Isle of Wight teams",
       "valid": true,
       "kind": "text",
@@ -582,7 +557,7 @@
       "position": "lower"
      },
      {
-      "ref": "b46",
+      "ref": "b42",
       "quote": "CQC overall rating",
       "valid": true,
       "kind": "text",
@@ -596,7 +571,7 @@
       "position": "lower"
      },
      {
-      "ref": "b47",
+      "ref": "b43",
       "quote": "Outstanding",
       "valid": true,
       "kind": "text",
@@ -670,7 +645,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b40",
+      "ref": "b36",
       "quote": "Make a donation",
       "valid": true,
       "kind": "text",
@@ -705,7 +680,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b40",
+      "ref": "b36",
       "quote": "Make a donation",
       "valid": true,
       "kind": "text",
@@ -715,20 +690,6 @@
        "y": 3276,
        "w": 224,
        "h": 35
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b39",
-      "quote": "your gift – doubled at no extra cost to you",
-      "valid": true,
-      "kind": "text",
-      "y": 2957,
-      "box": {
-       "x": 1076,
-       "y": 2957,
-       "w": 232,
-       "h": 131
       },
       "position": "lower"
      }
@@ -762,16 +723,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "Where to volunteer with Mountbatten Isle of Wight and how to apply",
+      "ref": "l21",
+      "quote": "Where to volunteer",
       "valid": true,
-      "kind": "text",
-      "y": 1725,
+      "kind": "link",
+      "y": 1328,
       "box": {
-       "x": 858,
-       "y": 1725,
-       "w": 350,
-       "h": 111
+       "x": 736,
+       "y": 1328,
+       "w": 600,
+       "h": 428
       },
       "position": "lower"
      }
@@ -783,30 +744,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l21",
+      "ref": "b18",
       "quote": "Where to volunteer with Mountbatten Isle of Wight and how to apply",
       "valid": true,
-      "kind": "link",
-      "y": 1328,
-      "box": {
-       "x": 736,
-       "y": 1328,
-       "w": 600,
-       "h": 428
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b23",
-      "quote": "Here's how to volunteer with Mountbatten Isle of Wight",
-      "valid": true,
       "kind": "text",
-      "y": 1872,
+      "y": 1725,
       "box": {
        "x": 858,
-       "y": 1872,
+       "y": 1725,
        "w": 350,
-       "h": 71
+       "h": 111
       },
       "position": "lower"
      }
@@ -844,7 +791,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b50",
+      "ref": "b46",
       "quote": "Subscribe to the Mountbatten Isle of Wight mailing list",
       "valid": true,
       "kind": "text",
@@ -870,43 +817,43 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l3",
-      "quote": "Donate",
+      "ref": "l2",
+      "quote": "Refer",
       "valid": true,
       "kind": "link",
       "y": 40,
       "box": {
-       "x": 1221,
+       "x": 1114,
        "y": 40,
-       "w": 115,
+       "w": 103,
        "h": 46
       },
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate"
+    "value": "get_help",
+    "label": "Refer"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l3",
-      "quote": "Donate",
+      "ref": "l2",
+      "quote": "Refer",
       "valid": true,
       "kind": "link",
       "y": 40,
       "box": {
-       "x": 1221,
+       "x": 1114,
        "y": 40,
-       "w": 115,
+       "w": 103,
        "h": 46
       },
       "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "yellow filled 'Donate' button top right beside an identical 'Refer' button; the hero carousel slide has no button",
+      "note": "hero slide has no button; the yellow 'Refer' and 'Donate' header buttons are the only buttons, 'Refer' first",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -919,12 +866,12 @@
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate"
+    "value": "get_help",
+    "label": "Refer"
    },
    "status": "agreed",
-   "value": "donate",
-   "label": "Donate"
+   "value": "get_help",
+   "label": "Refer"
   },
   "primary_audience": {
    "coder_a": {
@@ -932,7 +879,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight",
+      "quote": "in aid of Mountbatten Isle of Wight",
       "valid": true,
       "kind": "text",
       "y": 480,
@@ -943,6 +890,20 @@
        "h": 62
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l3",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 40,
+      "box": {
+       "x": 1221,
+       "y": 40,
+       "w": 115,
+       "h": 46
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -951,32 +912,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "honour the memory of your loved one by dedicating a light",
+      "ref": "b12",
+      "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight this Christmas 2026.",
       "valid": true,
       "kind": "text",
-      "y": 1872,
+      "y": 480,
       "box": {
-       "x": 226,
-       "y": 1872,
-       "w": 353,
-       "h": 122
+       "x": 168,
+       "y": 480,
+       "w": 480,
+       "h": 62
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b40",
-      "quote": "Make a donation",
+      "ref": "b6",
+      "quote": "Support us (Light Up A Life)",
       "valid": true,
       "kind": "text",
-      "y": 3276,
+      "y": 131,
       "box": {
-       "x": 264,
-       "y": 3276,
-       "w": 224,
-       "h": 35
+       "x": 346,
+       "y": 131,
+       "w": 223,
+       "h": 21
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1041,7 +1002,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Four-dot carousel of a lit-up house at night with a grey text panel at left",
+      "note": "Christmas lights photo with text panel and four slide dots at bottom left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1061,7 +1022,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width carousel slide with four dots at bottom left; current slide is a photo of a house covered in Christmas lights",
+      "note": "full-width photo slide with four slide dots below the headline box",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1084,16 +1045,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "Christmas lights displays on houses and gardens at night",
+      "ref": "s0",
+      "note": "house and garden Christmas light displays at night, no people",
       "valid": true,
-      "kind": "image",
-      "y": 174,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 174,
+       "y": 0,
        "w": 1440,
-       "h": 463
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1105,7 +1066,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "house and garden covered in Christmas light displays at night, no people",
+      "note": "a house and garden covered in Christmas light displays at night, no people",
       "valid": true,
       "kind": "image",
       "y": 174,
@@ -1129,7 +1090,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Two people in the High Sheriff campaign banner",
+      "note": "photos of a woman knitting and an older man, High Sheriff campaign card, edge visible at bottom of s0",
       "valid": true,
       "kind": "image",
       "y": 871,
@@ -1140,20 +1101,6 @@
        "h": 425
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "crowd holding candles at Light up a Life",
-      "valid": true,
-      "kind": "image",
-      "y": 1328,
-      "box": {
-       "x": 104,
-       "y": 1328,
-       "w": 600,
-       "h": 428
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1164,7 +1111,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "smiling woman knitting, campaign badge behind",
+      "note": "woman knitting, beside the High Sheriff campaign graphic",
       "valid": true,
       "kind": "image",
       "y": 871,
@@ -1184,20 +1131,6 @@
       "y": 1328,
       "box": {
        "x": 104,
-       "y": 1328,
-       "w": 600,
-       "h": 428
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "two older smiling volunteers",
-      "valid": true,
-      "kind": "image",
-      "y": 1328,
-      "box": {
-       "x": 736,
        "y": 1328,
        "w": 600,
        "h": 428
@@ -1249,20 +1182,18 @@
  },
  "observations": {
   "coder_a": [
-   "Hospice charity; the page mixes referral for patients (Refer button), fundraising and remembrance, so the audience is split between service users, donors and the bereaved.",
-   "Tagline 'Living, dying, remembering' and Light up a Life memorial appeal frame the work around death and remembrance rather than a problem or a number.",
-   "Regulator badges (CQC 'Outstanding' rating from 2017, Fundraising Regulator) are the only credibility marks; CQC coded as a rating.",
-   "Hero carousel promotes a fundraising event (Christmas lights displays) with no button on the slide.",
-   "Stats panel gives care split (85% at home, 15% inpatient) as shares rather than counts; fundraising news items list money raised by supporters (about 2,000 pounds) not coded as claim_money.",
-   "Local, place-bound identity: name and county-level community events (High Sheriff, jazz weekend) dominate."
+   "First screen is led by a seasonal fundraising event (Christmas lights) rather than care services; the care message appears only lower down.",
+   "Memorial fundraising (Light up a Life, dedicate a light to a loved one) is a recurring appeal type specific to hospices.",
+   "CQC rating widget is dated 2017, shown in the footer as a credential.",
+   "Tagline 'Living, dying, remembering' is the only identity statement."
   ],
   "coder_b": [
-   "Scope is debatable: a hospice with an inpatient unit and a CQC rating sits close to the 'hospital' exclusion. I kept it in scope because it is a donor-funded charity and most care is delivered at home.",
-   "Regulator quality rating: the footer shows a CQC 'Outstanding' rating widget with a report link. The codebook excludes regulator badges from ratings_awards without saying where a regulator's quality score goes; I counted it with the High Sheriff awards.",
-   "Remembrance giving is central: 'Light up a Life' invites donors to dedicate a light to a loved one; the tagline is 'Living, dying, remembering'.",
-   "Earned-income arms sit in the main nav ('Shop, Cafe, Hairdressing'), and the hero is a community fundraising event (Christmas lights displays) rather than the care itself.",
-   "Service-user and professional routes share the header: a 'Refer' button as prominent as 'Donate', plus a 24-hour specialist advice line in the footer.",
-   "A civic death-planning campaign fronted by the county High Sheriff ('My Life My Death My Plan') and news on national hospice funding place the charity in local and policy context."
+   "A 'Refer' button sits beside 'Donate' in the header, giving professionals and families a referral route into care as prominent as the donation ask.",
+   "Trading and services are main menu items ('Shop, Cafe, Hairdressing', 'Learn with us'), so the hospice presents itself as a local enterprise and training provider as well as a carer.",
+   "In-memory giving (Light up a Life, dedicating a light to a loved one) and community-run Christmas light displays drive the first screen; the tagline 'Living, dying, remembering' frames the work without naming who is served.",
+   "Statistics split care by setting (85% at home, 15% inpatient and day services) rather than counting outputs.",
+   "The CQC 'Outstanding' rating shown in the footer dates from 22 March 2017.",
+   "Scope was a judgement call: a hospice is a health provider with an inpatient unit, but I treated it as a donor-funded care charity because most care is community-based and the page is mainly about fundraising. primary_cta was coded from the header because the hero carousel has no button."
   ]
  },
  "models": {

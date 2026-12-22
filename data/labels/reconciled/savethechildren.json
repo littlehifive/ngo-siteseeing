@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery and advocacy NGO: b10-b12 describe crisis response for children and b39 reports policy changes achieved."
+   "reason": "Programme-delivery and advocacy NGO: b26 and b48 describe humanitarian responses for children and an Ebola emergency response.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery humanitarian NGO: b12 says donations provide children affected by conflict with warmth, food, healthcare and protection, and b48 says its teams are running an Ebola emergency response."
+   "reason": "International programme-delivery and advocacy NGO: b20 describes winter kits for children, and b48 says its teams are running an Ebola emergency response.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -66,22 +68,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "children affected by conflict and crisis",
+      "ref": "b10",
+      "quote": "children globally are living in conflict zones",
       "valid": true,
       "kind": "text",
-      "y": 992,
+      "y": 802,
       "box": {
        "x": 124,
-       "y": 992,
-       "w": 1123,
+       "y": 802,
+       "w": 1157,
        "h": 63
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -128,7 +130,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "lifesaving winter kits with warm clothing, shoes, socks, mattresses and blankets",
+      "quote": "can help provide lifesaving winter kits with warm clothing, shoes, socks, mattresses and blankets",
       "valid": true,
       "kind": "text",
       "y": 369,
@@ -162,16 +164,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b12",
-      "quote": "provide children affected by conflict and crisis with the warmth, food, healthcare and protection they urgently need",
+      "ref": "b48",
+      "quote": "Our teams are on the ground and launching an emergency response.",
       "valid": true,
       "kind": "text",
-      "y": 992,
+      "y": 2282,
       "box": {
-       "x": 124,
-       "y": 992,
-       "w": 1123,
-       "h": 63
+       "x": 932,
+       "y": 2282,
+       "w": 373,
+       "h": 162
       },
       "position": "lower"
      }
@@ -224,7 +226,7 @@
      },
      {
       "ref": "b48",
-      "quote": "eastern Democratic Republic of the Congo",
+      "quote": "Children and families in eastern Democratic Republic of the Congo",
       "valid": true,
       "kind": "text",
       "y": 2282,
@@ -233,6 +235,20 @@
        "y": 2282,
        "w": 373,
        "h": 162
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "War in Gaza and Escalations in the West Bank",
+      "valid": true,
+      "kind": "text",
+      "y": 2246,
+      "box": {
+       "x": 532,
+       "y": 2246,
+       "w": 364,
+       "h": 65
       },
       "position": "lower"
      }
@@ -293,16 +309,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l4",
-      "quote": "DONATE NOW",
+      "ref": "b9",
+      "quote": "Be the reason a child feels safe this winter.",
       "valid": true,
-      "kind": "link",
-      "y": 551,
+      "kind": "text",
+      "y": 740,
       "box": {
-       "x": 970,
-       "y": 551,
-       "w": 330,
-       "h": 63
+       "x": 124,
+       "y": 740,
+       "w": 449,
+       "h": 29
       },
       "position": "first_screen"
      }
@@ -323,20 +339,6 @@
        "y": 659,
        "w": 758,
        "h": 83
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l4",
-      "quote": "DONATE NOW",
-      "valid": true,
-      "kind": "link",
-      "y": 551,
-      "box": {
-       "x": 970,
-       "y": 551,
-       "w": 330,
-       "h": 63
       },
       "position": "first_screen"
      }
@@ -537,6 +539,20 @@
    "coder_a": {
     "type": "presence",
     "evidence": [
+     {
+      "ref": "b38",
+      "quote": "54",
+      "valid": true,
+      "kind": "text",
+      "y": 1787,
+      "box": {
+       "x": 1126,
+       "y": 1787,
+       "w": 54,
+       "h": 83
+      },
+      "position": "lower"
+     },
      {
       "ref": "b39",
       "quote": "policy changes achieved",
@@ -821,6 +837,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b7",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "text",
+      "y": 26,
+      "box": {
+       "x": 1318,
+       "y": 26,
+       "w": 73,
+       "h": 36
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "l4",
       "quote": "DONATE NOW",
       "valid": true,
@@ -831,20 +861,6 @@
        "y": 551,
        "w": 330,
        "h": 63
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l2",
-      "quote": "DONATE",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 1239,
-       "y": 0,
-       "w": 201,
-       "h": 88
       },
       "position": "first_screen"
      }
@@ -931,16 +947,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l6",
-      "quote": "SIGN THE PLEDGE",
+      "ref": "b43",
+      "quote": "Sign The Pledge",
       "valid": true,
-      "kind": "link",
-      "y": 2468,
+      "kind": "text",
+      "y": 2475,
       "box": {
-       "x": 132,
-       "y": 2468,
-       "w": 227,
-       "h": 50
+       "x": 157,
+       "y": 2475,
+       "w": 161,
+       "h": 36
       },
       "position": "lower"
      },
@@ -998,20 +1014,6 @@
        "y": 3758,
        "w": 153,
        "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l26",
-      "quote": "SIGN UP",
-      "valid": true,
-      "kind": "link",
-      "y": 3927,
-      "box": {
-       "x": 1140,
-       "y": 3927,
-       "w": 143,
-       "h": 48
       },
       "position": "lower"
      }
@@ -1075,20 +1077,6 @@
        "h": 63
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "inline donation form with amounts and teal Donate Now button, right side of hero",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1108,6 +1096,20 @@
        "y": 551,
        "w": 330,
        "h": 63
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "large teal 'DONATE NOW' button at the bottom of the donation form on the right of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1144,6 +1146,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b8",
+      "quote": "Donate to Save Lives this Winter",
+      "valid": true,
+      "kind": "text",
+      "y": 659,
+      "box": {
+       "x": 124,
+       "y": 659,
+       "w": 758,
+       "h": 83
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b13",
       "quote": "YOUR DONATION CAN SAVE A CHILD’S LIFE",
       "valid": true,
@@ -1156,20 +1172,6 @@
        "h": 65
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b12",
-      "quote": "Your donation can help provide children",
-      "valid": true,
-      "kind": "text",
-      "y": 992,
-      "box": {
-       "x": 124,
-       "y": 992,
-       "w": 1123,
-       "h": 63
-      },
-      "position": "lower"
      }
     ],
     "value": "donors"
@@ -1234,7 +1236,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed photo of a toddler in a knitted hat, with donation form overlaid on the right",
+      "note": "full-width photo of a toddler in a knitted hat, with a donation form card on the right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1253,16 +1255,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-width photo of a toddler in a knitted hat fills the hero; a white donation form card sits over its right side",
+      "ref": "i21",
+      "note": "full-width background photo of a toddler in a knitted hat filling the hero behind the donation form",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 89,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 89,
        "w": 1440,
-       "h": 900
+       "h": 635
       },
       "position": "first_screen"
      }
@@ -1278,7 +1280,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up of a young child in winter clothing",
+      "note": "close-up of a toddler in a winter hat and coat",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1297,8 +1299,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "hero background photo of a small child in a winter hat and coat, adults blurred behind",
+      "ref": "i21",
+      "note": "toddler in winter clothing, presented as a child the winter appeal would help",
       "valid": true,
       "kind": "image",
       "y": 89,
@@ -1322,7 +1324,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "toddler in a knitted hat, adults blurred behind",
+      "note": "toddler close-up in the hero photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1342,8 +1344,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "hero photo of a toddler in a winter hat",
+      "ref": "i21",
+      "note": "toddler in a knitted hat",
       "valid": true,
       "kind": "image",
       "y": 89,
@@ -1354,6 +1356,34 @@
        "h": 635
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i12",
+      "note": "infant being fed therapeutic food",
+      "valid": true,
+      "kind": "image",
+      "y": 2030,
+      "box": {
+       "x": 132,
+       "y": 2030,
+       "w": 376,
+       "h": 211
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "health worker in protective gear spraying disinfectant",
+      "valid": true,
+      "kind": "image",
+      "y": 2030,
+      "box": {
+       "x": 932,
+       "y": 2030,
+       "w": 376,
+       "h": 211
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1369,7 +1399,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "toddler in a knitted hat filling the hero",
+      "note": "toddler in the hero photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1389,8 +1419,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "hero photo of a toddler in a winter hat",
+      "ref": "i21",
+      "note": "toddler in the hero photo",
       "valid": true,
       "kind": "image",
       "y": 89,
@@ -1401,6 +1431,34 @@
        "h": 635
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i12",
+      "note": "one-year-old being fed therapeutic food",
+      "valid": true,
+      "kind": "image",
+      "y": 2030,
+      "box": {
+       "x": 132,
+       "y": 2030,
+       "w": 376,
+       "h": 211
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i19",
+      "note": "small girl smiling outdoors beside the newsletter form",
+      "valid": true,
+      "kind": "image",
+      "y": 3720,
+      "box": {
+       "x": 108,
+       "y": 3720,
+       "w": 393,
+       "h": 293
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1430,18 +1488,19 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen is a donation form embedded in the hero (amount buttons, one-time/monthly toggle, payment icons), not a link to a donate page.",
-   "Heavy use of problem statistics (520 million in conflict, 251 million out of school) alongside the organisation's own results panel.",
-   "Seasonal appeal framing (winter) and an emergency-specific appeal (Gaza, Ebola) drive the page.",
-   "A suggested-gift line ties $120 to a concrete winter kit, a unit-price style appeal."
+   "An embedded donation form (one-time/monthly, amounts, payment icons) sits inside the hero, so the first screen is a payment form rather than a message.",
+   "The page leads with problem statistics (13 million child displacements, 520 million in conflict, 4.9 million deaths) before any impact numbers; problem figures are heavily used.",
+   "Rotating emergency cards (hunger, Gaza, Ebola) each carry a different button (Sign, Donate, Learn more): appeals tied to current events.",
+   "A 'policy changes achieved' stat treats advocacy wins as a headline impact metric alongside reach.",
+   "Caption text with children's names and ages exists only as alt text, so story evidence is not visible."
   ],
   "coder_b": [
-   "The first screen carries a full donation form (one-time or monthly toggle, preset amounts, other amount, payment-method logos, 'processed securely') rather than just a button. An embedded giving form may deserve its own code, separate from a donate link.",
-   "Problem statistics come before the organisation's own numbers: 520 million children in conflict, 251 million out of school, 4.9 million under-five deaths.",
-   "A dated impact panel ('Our impact for children in 2025') gives an annual results snapshot with icons. The year framing is distinctive.",
-   "Each of the three 'Ways to get involved' cards (hunger, Gaza, Ebola) pairs a named crisis with a different ask: pledge, donate, learn more.",
-   "Photo subjects are named with ages in alt text only (Majid, Atika and Dwi, Lucy, Milana). Nothing is visible, so no story or caption counts.",
-   "I counted '54 policy changes achieved' as both outcome_claim and ev_outcome_numbers. Policy wins are a change in rights rather than in individual lives, and the codebook could say whether they count."
+   "An embedded donation form with preset amounts ($80 to $500), a one-time/monthly toggle, payment-method logos and a 'processed securely' note sits in the hero, so giving can start without leaving the homepage.",
+   "Problem statistics are stacked heavily ('520 million children are living in conflict', '251 million are out of school', '13 million child displacements') ahead of the organisation's own impact figures.",
+   "The impact strip is dated to a single year ('Our impact for children in 2025'), which ties the headline numbers to a reporting period.",
+   "The 'Ways to get involved' cards pair each named crisis (hunger, Gaza, Ebola) with a different action type: pledge, donate, learn.",
+   "Named children (Majid, Atika and Dwi, Lucy, Milana) appear only in image alt text, with asterisked pseudonyms, so no visible story or voice is coded.",
+   "News cards carry country tags (Peru, Malawi, Fiji, Mozambique, Ukraine) that link to country pages, giving a geographic index of the work."
   ]
  },
  "models": {

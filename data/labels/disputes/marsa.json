@@ -1,0 +1,119 @@
+{
+ "site_id": "marsa",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "Marsa Sexual Health Center advocates for inclusive and equitable access to Sexual and Reproductive Health in Lebanon.",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Marsa Sexual Health Center advocates for inclusive and equitable access to Sexual and Reproductive Health in Lebanon.",
+      "valid": true,
+      "y": 583,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "مرسى Marsa",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "the name drawn in large white graffiti letters, Arabic above Latin, across the centre of the illustrated banner",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Marsa Sexual Health Center advocates for inclusive and equitable access to Sexual and Reproductive Health in Lebanon.",
+      "valid": true,
+      "y": 583,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Voluntary counseling and testing services (VCT)",
+      "valid": true,
+      "y": 626,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "the hero is the organisation's name drawn over cartoon monsters; the service description sits below it",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "Take a moment to learn, share, and help break the stigma!",
+      "valid": true,
+      "y": 3316,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Make a Donation",
+      "valid": true,
+      "y": 16,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Search Website",
+      "valid": true,
+      "y": 815,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled navy 'Search Website' button under the services list, the only button in the hero area; 'Make a Donation' sits in the header bar",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,10 +1,18 @@
 {
-  "site_id": "heifer",
-  "model": "Claude Opus",
-  "decisions": {
-    "says_where": {"choice": "B", "reason": "Footer link l41 'Heifer USA' (to /usa) names Heifer's US country programme, a specific country where it works, and is a programme link rather than an office address."},
-    "outcome_claim": {"choice": "B", "reason": "b16 states as fact, not as an aim, that the gift 'helps a family build a lasting livelihood': a change in people's lives credited to the work."},
-    "annual_report": {"choice": "B", "reason": "The b66 card sits at the clipped right edge of the news carousel, where s2 shows only '2026', so a visitor sees the annual-report title only after clicking Next; the page has no other annual-report link."},
-    "children_pictured": {"choice": "B", "reason": "The i9 card (s2) contains a family photo whose left-hand figure is a young child of about 5 to 7."}
+ "site_id": "heifer",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "ask_action": {
+   "choice": "A",
+   "reason": "l9 'Take Action' goes to /take-action whose footer submenu (l37-l39: Get Involved, Give, Partner) is not all giving, so the generic-menu exception does not apply."
+  },
+  "annual_report": {
+   "choice": "B",
+   "reason": "l26 'Read The Story' is a generic blog teaser label, not an annual report link or cover."
+  },
+  "children_pictured": {
+   "choice": "B",
+   "reason": "i9 greeting-card family photo and the hero-adjacent cards show a young child, small but visible in s2."
   }
+ }
 }

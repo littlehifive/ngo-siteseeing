@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b3 and b9-b10 describe malaria control work such as distributing mosquito nets and diagnostic tests."
+   "reason": "Programme-delivery NGO: b10 and b14 show it distributes nets and tests and delivers malaria case management in Africa and Asia.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b10 and b12 count mosquito nets and diagnostic tests it distributed, and b65 shows a registered UK charity."
+   "reason": "Public-health programme NGO: b9-b10 '7.4 million mosquito nets distributed' and seasonal malaria chemoprevention campaigns it runs.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -78,20 +80,6 @@
        "h": 174
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b39",
-      "quote": "children under five",
-      "valid": true,
-      "kind": "text",
-      "y": 4872,
-      "box": {
-       "x": 50,
-       "y": 4872,
-       "w": 424,
-       "h": 90
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -113,6 +101,20 @@
        "h": 174
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "children targeted for seasonal malaria chemoprevention",
+      "valid": true,
+      "kind": "text",
+      "y": 1609,
+      "box": {
+       "x": 912,
+       "y": 1609,
+       "w": 163,
+       "h": 76
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -162,44 +164,38 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "mosquito nets distributed",
+      "ref": "b9",
+      "quote": "7.4 million mosquito nets distributed",
+      "span": [
+       "b9",
+       "b10"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1609,
+      "y": 1560,
       "box": {
        "x": 72,
-       "y": 1609,
+       "y": 1560,
        "w": 202,
-       "h": 22
+       "h": 71
       },
       "position": "lower"
      },
      {
-      "ref": "b16",
-      "quote": "children targeted for seasonal malaria chemoprevention",
+      "ref": "b15",
+      "quote": "23.5 million children targeted for seasonal malaria chemoprevention",
+      "span": [
+       "b15",
+       "b16"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1609,
+      "y": 1560,
       "box": {
-       "x": 912,
-       "y": 1609,
-       "w": 163,
-       "h": 76
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b46",
-      "quote": "Malaria Consortium is training doctors and local leaders",
-      "valid": true,
-      "kind": "text",
-      "y": 4953,
-      "box": {
-       "x": 961,
-       "y": 4953,
-       "w": 414,
-       "h": 103
+       "x": 892,
+       "y": 1560,
+       "w": 202,
+       "h": 125
       },
       "position": "lower"
      }
@@ -228,20 +224,6 @@
        "h": 130
       },
       "position": "lower"
-     },
-     {
-      "ref": "b50",
-      "quote": "Ethiopia",
-      "valid": true,
-      "kind": "text",
-      "y": 5763,
-      "box": {
-       "x": 234,
-       "y": 5763,
-       "w": 65,
-       "h": 22
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -252,7 +234,7 @@
     "evidence": [
      {
       "ref": "b39",
-      "quote": "among children under five in Chad",
+      "quote": "Reducing morbidity and mortality from severe malaria among children under five in Chad",
       "valid": true,
       "kind": "text",
       "y": 4872,
@@ -266,7 +248,7 @@
      },
      {
       "ref": "b46",
-      "quote": "In Cambodia's remote villages",
+      "quote": "In Cambodia's remote villages, Malaria Consortium is training doctors and local leaders",
       "valid": true,
       "kind": "text",
       "y": 4953,
@@ -366,66 +348,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "11.9 million",
+      "ref": "b15",
+      "quote": "23.5 million",
       "valid": true,
       "kind": "text",
       "y": 1560,
       "box": {
-       "x": 619,
+       "x": 892,
        "y": 1560,
        "w": 202,
        "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b14",
-      "quote": "confirmed malaria cases reached with case management interventions",
-      "valid": true,
-      "kind": "text",
-      "y": 1609,
-      "box": {
-       "x": 614,
-       "y": 1609,
-       "w": 212,
-       "h": 76
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "11.9 million confirmed malaria cases reached with case management interventions"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "11.9 million",
-      "valid": true,
-      "kind": "text",
-      "y": 1560,
-      "box": {
-       "x": 619,
-       "y": 1560,
-       "w": 202,
-       "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b14",
-      "quote": "confirmed malaria cases reached with case management interventions",
-      "valid": true,
-      "kind": "text",
-      "y": 1609,
-      "box": {
-       "x": 614,
-       "y": 1609,
-       "w": 212,
-       "h": 76
       },
       "position": "lower"
      },
@@ -446,12 +378,38 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "11.9 million confirmed malaria cases reached with case management interventions; 23.5 million children targeted for seasonal malaria chemoprevention"
+    "value": "23.5 million children targeted for seasonal malaria chemoprevention"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "23.5 million children targeted for seasonal malaria chemoprevention",
+      "span": [
+       "b15",
+       "b16"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1560,
+      "box": {
+       "x": 892,
+       "y": 1560,
+       "w": 202,
+       "h": 125
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "23.5 million children targeted for seasonal malaria chemoprevention"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "11.9 million confirmed malaria cases reached with case management interventions"
+   "value": "23.5 million children targeted for seasonal malaria chemoprevention"
   },
   "claim_places": {
    "coder_a": {
@@ -529,7 +487,7 @@
     "evidence": [
      {
       "ref": "b3",
-      "quote": "saving lives",
+      "quote": "Improving health and saving lives in malaria-affected communities",
       "valid": true,
       "kind": "text",
       "y": 411,
@@ -540,20 +498,6 @@
        "h": 174
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l5",
-      "quote": "Learn about our work over the last year in our Impact Report",
-      "valid": true,
-      "kind": "link",
-      "y": 2161,
-      "box": {
-       "x": 448,
-       "y": 2161,
-       "w": 545,
-       "h": 45
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -564,7 +508,7 @@
     "evidence": [
      {
       "ref": "b3",
-      "quote": "Improving health and saving lives",
+      "quote": "Improving health and saving lives in malaria-affected communities",
       "valid": true,
       "kind": "text",
       "y": 411,
@@ -670,43 +614,55 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "7.4 million",
+      "quote": "7.4 million mosquito nets distributed",
+      "span": [
+       "b9",
+       "b10"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1560,
       "box": {
-       "x": 84,
+       "x": 72,
+       "y": 1560,
+       "w": 202,
+       "h": 71
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b11",
+      "quote": "14.3 million diagnostic tests distributed",
+      "span": [
+       "b11",
+       "b12"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1560,
+      "box": {
+       "x": 340,
+       "y": 1560,
+       "w": 213,
+       "h": 71
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b17",
+      "quote": "1.2 million health workforce staff reached with capacity strengthening",
+      "span": [
+       "b17",
+       "b18"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1560,
+      "box": {
+       "x": 1177,
        "y": 1560,
        "w": 179,
-       "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b10",
-      "quote": "mosquito nets distributed",
-      "valid": true,
-      "kind": "text",
-      "y": 1609,
-      "box": {
-       "x": 72,
-       "y": 1609,
-       "w": 202,
-       "h": 22
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b18",
-      "quote": "health workforce staff reached with capacity strengthening",
-      "valid": true,
-      "kind": "text",
-      "y": 1609,
-      "box": {
-       "x": 1180,
-       "y": 1609,
-       "w": 174,
-       "h": 76
+       "h": 125
       },
       "position": "lower"
      }
@@ -825,16 +781,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l2",
+      "ref": "b1",
       "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 56,
+      "kind": "text",
+      "y": 67,
       "box": {
-       "x": 927,
-       "y": 56,
-       "w": 131,
-       "h": 45
+       "x": 963,
+       "y": 67,
+       "w": 59,
+       "h": 22
       },
       "position": "first_screen"
      },
@@ -1042,20 +998,6 @@
        "h": 45
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "hero video has no button; the filled 'Donate' button top right is the only call to action on the first screen besides the 'Malaria Consortium U.S.' site link",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1070,18 +1012,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b6",
-      "quote": "Your support helps protect children from malaria",
+      "ref": "b1",
+      "quote": "Donate",
       "valid": true,
       "kind": "text",
-      "y": 1015,
+      "y": 67,
+      "box": {
+       "x": 963,
+       "y": 67,
+       "w": 59,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b4",
+      "quote": "Give the gift of a healthy future",
+      "valid": true,
+      "kind": "text",
+      "y": 892,
       "box": {
        "x": 50,
-       "y": 1015,
-       "w": 783,
-       "h": 49
+       "y": 892,
+       "w": 535,
+       "h": 47
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1090,18 +1046,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b6",
-      "quote": "Your support helps protect children from malaria",
+      "ref": "b4",
+      "quote": "Give the gift of a healthy future",
       "valid": true,
       "kind": "text",
-      "y": 1015,
+      "y": 892,
       "box": {
        "x": 50,
-       "y": 1015,
-       "w": 783,
-       "h": 49
+       "y": 892,
+       "w": 535,
+       "h": 47
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b22",
@@ -1166,6 +1122,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i9",
+      "note": "'Impact Report 2026' banner showing the report cover and an open spread",
+      "valid": true,
+      "kind": "image",
+      "y": 1823,
+      "box": {
+       "x": 0,
+       "y": 1823,
+       "w": 1440,
+       "h": 405
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b19",
       "quote": "Learn about our work over the last year in our Impact Report",
       "valid": true,
@@ -1176,20 +1146,6 @@
        "y": 2172,
        "w": 473,
        "h": 22
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i9",
-      "note": "'Impact Report 2026' banner showing the report cover and spreads",
-      "valid": true,
-      "kind": "image",
-      "y": 1823,
-      "box": {
-       "x": 0,
-       "y": 1823,
-       "w": 1440,
-       "h": 405
       },
       "position": "lower"
      }
@@ -1224,7 +1180,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "autoplaying banner video of health workers and a mother giving medicine to a child, headline overlaid",
+      "note": "autoplaying banner video of health workers treating a child, full width under the header",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1244,7 +1200,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "full-width autoplaying banner video behind the headline",
+      "note": "full-width autoplaying banner video under the headline",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1268,7 +1224,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two health workers in high-visibility vests beside a woman giving medicine to a small child",
+      "note": "two health workers in high-visibility vests with a woman giving medicine to a small child",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1288,7 +1244,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two health workers in hi-vis vests standing over a woman giving medicine to a small child outside a building",
+      "note": "two health workers in hi-vis vests stand over a woman giving medicine to a small child outside a building",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1312,7 +1268,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "banner video of health workers, a mother and a child",
+      "note": "banner video of health workers and a child",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1333,7 +1289,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "hero video: two health workers in hi-vis vests with a woman and child",
+      "note": "hero video of health workers in hi-vis vests with a mother and child",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1347,7 +1303,7 @@
      },
      {
       "ref": "i3",
-      "note": "photo of a woman in a blue headscarf with a toddler on her lap",
+      "note": "photo of a woman in a blue headwrap holding a toddler",
       "valid": true,
       "kind": "image",
       "y": 707,
@@ -1358,6 +1314,20 @@
        "h": 481
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i13",
+      "note": "podoconiosis patients in Ethiopia receiving treatment",
+      "valid": true,
+      "kind": "image",
+      "y": 5509,
+      "box": {
+       "x": 50,
+       "y": 5509,
+       "w": 433,
+       "h": 289
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1373,7 +1343,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "small child receiving medicine in the banner video",
+      "note": "banner video of a woman giving medication to a small child",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1394,7 +1364,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "small child being given medicine in the hero video",
+      "note": "hero video shows a small child held by a woman",
       "valid": true,
       "kind": "image",
       "y": 157,
@@ -1408,7 +1378,7 @@
      },
      {
       "ref": "i3",
-      "note": "toddler sitting on a woman's lap",
+      "note": "toddler in a red top on a woman's lap",
       "valid": true,
       "kind": "image",
       "y": 707,
@@ -1419,6 +1389,20 @@
        "h": 481
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i10",
+      "note": "three young children standing together in Chad",
+      "valid": true,
+      "kind": "image",
+      "y": 4531,
+      "box": {
+       "x": 50,
+       "y": 4531,
+       "w": 429,
+       "h": 321
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1448,19 +1432,19 @@
  },
  "observations": {
   "coder_a": [
-   "First screen is only a banner video with the headline; the campaign appeal ('Give the gift of a healthy future') starts at the bottom edge and runs below.",
-   "A full donation form with preset amounts and Gift Aid sits inline in the middle of the homepage.",
-   "Impact figures are all outputs and target counts, illustrated with icons; no outcome figures.",
-   "Homepage also features non-malaria work (cervical cancer care in Cambodia, podoconiosis in Ethiopia), showing a broader health remit than the name.",
-   "A Fundraising Regulator badge sits in the footer; coded as a regulator badge, not a rating.",
-   "Country tiles under 'Where we work' act as place evidence in a carousel."
+   "The first screen is only a banner video with the headline overlaid; the seasonal 'Give the gift of a healthy future' campaign begins at the fold and the donation form sits mid-page.",
+   "An 'Our impact in 2025/26' band gives five illustrated output counts; none are outcomes.",
+   "A link to the separate Malaria Consortium U.S. site sits beside Donate in the header, showing a split by donor geography.",
+   "The embedded strategy video (2025-2028) is blank in the screenshot but listed in Images.",
+   "The news cards include non-malaria work (cervical cancer in Cambodia), showing a broadened remit."
   ],
   "coder_b": [
-   "A full donation form is embedded on the homepage: currency selector, single/monthly/yearly toggle, preset amounts (£21, £75, £162, £250) and Gift Aid. A homepage donation form versus a donate link is not distinguished by any code.",
-   "Impact figures are dated ('Our impact in 2025/26') and illustrated with icons, mixing outputs (nets, tests) with people reached. The heading says 'impact' but the figures are activity counts.",
-   "A promoted 2025-2028 strategy overview plus footer 'Policies' and 'Modern Slavery Statement' links read as governance transparency signals. The codebook only tracks financials, annual report and leadership.",
-   "A separate 'Malaria Consortium U.S.' entity link sits in the header beside Donate. Country-specific fundraising entities or site choosers recur and could confuse the primary_cta judgement.",
-   "Judgement call: 'saving lives' in the headline (and 'Your donation helps us save lives') was coded as an outcome claim in words. News teasers also show work beyond malaria (cervical cancer in Cambodia, podoconiosis in Ethiopia)."
+   "Impact figures are framed as a single reporting year ('Our impact in 2025/26') with an illustrated icon for each output.",
+   "The organisation's 2025-2028 strategy is promoted as homepage content, with a strategy video and a 'Strategy Overview' button.",
+   "The embedded strategy video (i18) renders as blank white space in segment s2; it was coded from the Images list.",
+   "The header gives a separate button to the US affiliate ('Malaria Consortium U.S.'), styled more boldly than Donate.",
+   "Work shown goes beyond malaria (cervical cancer care in Cambodia, podoconiosis in Ethiopia), which the name and headline do not signal.",
+   "claim_reach rests on children 'targeted' for chemoprevention, not children confirmed reached."
   ]
  },
  "models": {

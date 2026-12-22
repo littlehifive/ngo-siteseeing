@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Footer, Nav } from "@/components/Chrome";
 import SiteDetail from "@/components/site/SiteDetail";
 import { getCodebook, getSite, getSites } from "@/lib/data";
+import { buildPrompt } from "@/lib/prompt";
 
 export function generateStaticParams() {
   return getSites().map((s) => ({ id: s.id }));
@@ -23,7 +24,13 @@ export default async function SitePage({ params }: { params: Promise<{ id: strin
     <>
       <Nav />
       <main>
-        <SiteDetail site={site} codes={codebook.codes} dimensions={codebook.dimensions} firstScreenPx={codebook.first_screen_px} />
+        <SiteDetail
+          site={site}
+          codes={codebook.codes}
+          dimensions={codebook.dimensions}
+          firstScreenPx={codebook.first_screen_px}
+          prompt={buildPrompt(site, codebook)}
+        />
       </main>
       <Footer />
     </>

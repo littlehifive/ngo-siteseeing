@@ -1,0 +1,50 @@
+{
+ "site_id": "braintumor",
+ "disputes": {
+  "claim_money": {
+   "question": "Does the homepage give a money figure about the organisation's scale?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "fundraising thermometer drawn as an image: '64% TO GOAL' of a $400k target, next to 'Help Us Meet Out Goal'",
+      "valid": true,
+      "y": 900,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "beneficiary_voice": {
+   "question": "Is a person served by the organisation quoted in their own words?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Watch Evie’s parents, Eric and Katie, share how advancements in research",
+      "valid": true,
+      "y": 1466,
+      "position": "lower"
+     },
+     {
+      "ref": "i15",
+      "note": "captioned video in which the Sharpe family tell their story",
+      "valid": true,
+      "y": 1639,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

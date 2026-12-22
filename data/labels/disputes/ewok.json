@@ -1,0 +1,89 @@
+{
+ "site_id": "ewok",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "value": "ewok.in",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "ewok.in",
+      "valid": true,
+      "y": 81,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "We believe in a participatory and collaborative model while working on community livelihood issues.",
+      "valid": true,
+      "y": 1095,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen shows only a photo collage, the site title, WordPress sidebar widgets and the section label 'Our Impact'; no headline message is visible",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "ewok.in",
+      "valid": true,
+      "y": 81,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "group photo of women at the EWOK office with a young girl in a pink jacket in front",
+      "valid": true,
+      "y": 3046,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

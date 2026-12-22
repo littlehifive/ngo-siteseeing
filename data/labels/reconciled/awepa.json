@@ -1,0 +1,828 @@
+{
+ "site_id": "awepa",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Not the organisation's homepage: the domain now serves a World of Warcraft guides blog that promotes a paid boost service (b9, b24).",
+   "excluded_as": "not_org_site"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Lapsed domain now serving a World of Warcraft guide blog: b9 'Master Your Game: Direct World of Warcraft Guides and News', with a paid boost-service link (l13), and nothing about the former parliamentarians' organisation.",
+   "excluded_as": "not_org_site"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Master Your Game: Direct World of Warcraft Guides and News",
+      "valid": true,
+      "kind": "text",
+      "y": 360,
+      "box": {
+       "x": 136,
+       "y": 360,
+       "w": 606,
+       "h": 176
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Master Your Game: Direct World of Warcraft Guides and News",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Master Your Game: Direct World of Warcraft Guides and News",
+      "valid": true,
+      "kind": "text",
+      "y": 360,
+      "box": {
+       "x": 136,
+       "y": 360,
+       "w": 606,
+       "h": 176
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Master Your Game: Direct World of Warcraft Guides and News",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Master Your Game: Direct World of Warcraft Guides and News"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "5 Reasons Why a WoW Boost Is Worth It for Casual Players",
+      "valid": true,
+      "kind": "text",
+      "y": 2250,
+      "box": {
+       "x": 268,
+       "y": 2250,
+       "w": 904,
+       "h": 39
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "I provide the exact steps you need to level faster",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 136,
+       "y": 568,
+       "w": 688,
+       "h": 152
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "I provide the exact steps you need to level faster, win more battles, and gear up with ease",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 136,
+       "y": 568,
+       "w": 688,
+       "h": 152
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Direct World of Warcraft Guides and News",
+      "valid": true,
+      "kind": "text",
+      "y": 360,
+      "box": {
+       "x": 136,
+       "y": 360,
+       "w": 606,
+       "h": 176
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Direct World of Warcraft Guides and News",
+      "valid": true,
+      "kind": "text",
+      "y": 360,
+      "box": {
+       "x": 136,
+       "y": 360,
+       "w": 606,
+       "h": 176
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Let’s Talk",
+      "valid": true,
+      "kind": "link",
+      "y": 17,
+      "box": {
+       "x": 1208,
+       "y": 17,
+       "w": 112,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "partner",
+    "label": "Let's Talk"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero has a headline and paragraph but no button; the only button is the orange header 'Let’s Talk', which links back to the homepage",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "dispute"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "my guides help you play with purpose",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 136,
+       "y": 568,
+       "w": 688,
+       "h": 152
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Whether you are pushing your arena rating or just starting your adventure, my guides help you play with purpose.",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 136,
+       "y": 568,
+       "w": 688,
+       "h": 152
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large headline and paragraph on the left; a narrow portrait game-art image on the right covers well under a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large headline and paragraph fill the left; a portrait-format game illustration (i1, about a fifth of the screen) sits on the right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "agreed",
+   "value": "text"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "rendered fantasy character art of an elf mage, a game character",
+      "valid": true,
+      "kind": "image",
+      "y": 185,
+      "box": {
+       "x": 912,
+       "y": 185,
+       "w": 392,
+       "h": 698
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "digital fantasy artwork of a World of Warcraft elf sorceress with glowing orbs",
+      "valid": true,
+      "kind": "image",
+      "y": 185,
+      "box": {
+       "x": 912,
+       "y": 185,
+       "w": 392,
+       "h": 698
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Lapsed or repurposed domain: a personal WoW guides blog with a lorem-ipsum kicker (b8), a mismatched page title, and a sales pitch for a paid boost service linking to wowvendor.com.",
+   "says_who and primary_cta are coded mechanically (casual players; 'Let's Talk' menu button read as an invitation to contact); neither describes a social-impact audience.",
+   "Nothing on the page refers to any charitable purpose."
+  ],
+  "coder_b": [
+   "The domain of AWEPA (a former parliamentarians' network) now carries a first-person gaming blog; only the lowercase 'awepa.' wordmark and the footer name survive.",
+   "The long body essay promotes paying for WoW boost services and links out to a commercial vendor (l13), a typical lapsed-domain SEO pattern.",
+   "The template placeholder 'Sed ut perspiciatis' was left as the eyebrow over the headline.",
+   "The orange header 'Let’s Talk' button links back to '/', so I coded primary_cta none; another coder could read it as the main action.",
+   "The only figures shown are drawn game characters and game screenshots, so people_pictured is false; hero_subject treats the drawn character as a person with no clear role."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

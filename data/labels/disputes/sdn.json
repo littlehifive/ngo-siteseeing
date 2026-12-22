@@ -1,0 +1,51 @@
+{
+ "site_id": "sdn",
+ "disputes": {
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "We aim to reduce the negative environmental impact of the oil and gas sector",
+      "valid": true,
+      "y": 1328,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "illustration",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width screenshot of an interactive emissions map with layers panel, not a photograph",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width slider with neighbouring slide thumbnails peeking at the left ('Climate Smart Agriculture') and right ('2024 report') edges",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

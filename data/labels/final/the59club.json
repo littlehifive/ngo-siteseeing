@@ -4,39 +4,16 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Membership association: b17 and b20 describe a motorcycle club with members and memberships, plus a sticker shop (it also lists a charity number in b42).",
-   "coder_b": "Membership association (a motorcycle club): b12 'A motorcycle Club', the page is built around membership (b19 'Membership', l11 'JOIN TODAY', l13 'Renew membership'), despite the charity number in the footer."
-  }
+   "coder_a": "Motorcycle club serving its own members: b12 'A motorcycle Club' and b20 membership, shop and memorabilia; no beneficiary programmes shown.",
+   "coder_b": "Members' motorcycle club: b12 'A motorcycle Club' and b19-b22 membership sign-up and renewal; its main work serves its own members."
+  },
+  "excluded_as": "membership"
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom.",
+   "value": "The Fifty Nine Club",
    "evidence": [
-    {
-     "ref": "b12",
-     "quote": "A motorcycle Club also known as",
-     "kind": "text",
-     "box": {
-      "x": 470,
-      "y": 332,
-      "w": 500,
-      "h": 37
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "A motorcycle Club also known as",
-     "kind": "text",
-     "box": {
-      "x": 470,
-      "y": 332,
-      "w": 500,
-      "h": 37
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b13",
      "quote": "The Fifty Nine Club",
@@ -48,33 +25,38 @@
       "h": 54
      },
      "position": "first_screen"
-    }
-   ]
-  },
-  "says_who": {
-   "status": "refereed",
-   "reason": "b17 'welcoming all riders on all types and styles of bikes' names motorcycle riders as the people the club serves, a group defined by its activity that excludes most people.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
+    },
     {
-     "ref": "b17",
-     "quote": "welcoming all riders on all types and styles of bikes",
+     "ref": "b12",
+     "span": [
+      "b12",
+      "b13",
+      "b14"
+     ],
+     "quote": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom.",
      "kind": "text",
      "box": {
-      "x": 120,
-      "y": 846,
-      "w": 518,
-      "h": 163
+      "x": 358,
+      "y": 332,
+      "w": 724,
+      "h": 160
      },
      "position": "first_screen"
     }
    ]
+  },
+  "says_who": {
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "says_what": {
    "status": "agreed",
@@ -83,47 +65,17 @@
    "evidence": []
   },
   "says_where": {
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b14",
-     "quote": "with its roots in the United Kingdom",
-     "kind": "text",
-     "box": {
-      "x": 358,
-      "y": 455,
-      "w": 724,
-      "h": 37
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b14",
-     "quote": "with its roots in the United Kingdom",
-     "kind": "text",
-     "box": {
-      "x": 358,
-      "y": 455,
-      "w": 724,
-      "h": 37
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b18",
-     "quote": "the London HQ",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 1027,
-      "w": 522,
-      "h": 163
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "mission_statement": {
    "status": "agreed",
@@ -136,14 +88,14 @@
    "value": "identity",
    "evidence": [
     {
-     "ref": "b12",
-     "quote": "A motorcycle Club also known as",
+     "ref": "b13",
+     "quote": "The Fifty Nine Club",
      "kind": "text",
      "box": {
-      "x": 470,
-      "y": 332,
-      "w": 500,
-      "h": 37
+      "x": 505,
+      "y": 387,
+      "w": 419,
+      "h": 54
      },
      "position": "first_screen"
     },
@@ -303,17 +255,46 @@
    ]
   },
   "primary_audience": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "JOIN TODAY",
+     "kind": "link",
+     "box": {
+      "x": 634,
+      "y": 576,
+      "w": 172,
+      "h": 41
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l11",
+     "quote": "JOIN TODAY",
+     "kind": "link",
+     "box": {
+      "x": 634,
+      "y": 576,
+      "w": 172,
+      "h": 41
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b19",
+     "quote": "Membership",
+     "kind": "text",
+     "box": {
+      "x": 790,
+      "y": 1420,
+      "w": 169,
+      "h": 32
+     },
+     "position": "lower"
+    }
+   ]
   },
   "financials": {
    "status": "agreed",
@@ -339,7 +320,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-width photo of riders in studded leather jackets (left) blended with a black and white photo of a crowd around a racing bike (right)",
+     "note": "full-width photo of riders in studded leather jackets (left) and black-and-white 1960s crowd with racing bike (right)",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -350,14 +331,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "i11",
-     "note": "full-width hero background: colour photo of a rider's studded, badge-covered leather jacket on the left and a black-and-white archive photo of a crowd of rockers with a priest and a racing bike on the right",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-width hero of two photos side by side: a studded leather jacket with patches, and a black-and-white crowd of rockers with a racing bike",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 178,
+      "y": 0,
       "w": 1440,
-      "h": 550
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -367,8 +348,8 @@
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "B",
-    "check": "A"
+    "referee": "A",
+    "check": "B"
    },
    "present": null,
    "position": null,
@@ -382,50 +363,38 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i11",
-     "note": "hero background photo of riders and a crowd",
-     "kind": "image",
+     "ref": "s0",
+     "note": "riders and crowd photos in hero",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 178,
+      "y": 0,
       "w": 1440,
-      "h": 550
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i11",
-     "note": "hero photos of club members in leather jackets and a 1960s crowd with a priest",
-     "kind": "image",
+     "ref": "s0",
+     "note": "club members in leather jackets in the hero photos",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 178,
+      "y": 0,
       "w": 1440,
-      "h": 550
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i2",
-     "note": "group photo of older members in leather jackets on steps outside a brick building",
-     "kind": "image",
-     "box": {
-      "x": 720,
-      "y": 728,
-      "w": 720,
-      "h": 550
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i3",
-     "note": "black-and-white archive photo of young members around a 59 Club cake",
-     "kind": "image",
+     "ref": "s1",
+     "note": "group photo of members outside a brick building and a 1960s black-and-white group shot",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 1278,
-      "w": 720,
-      "h": 550
+      "y": 900,
+      "w": 1440,
+      "h": 1800
      },
      "position": "lower"
     }
@@ -446,23 +415,22 @@
  },
  "observations": {
   "coder_a": [
-   "Motorcycle club (rock and roll, ton-ups, cafe racers) with a charity number in the footer; the homepage is about membership and heritage, not a social cause.",
-   "A shop of stickers with prices takes a large part of the page; no donation ask anywhere.",
-   "Heritage is shown through archival black and white photos and a gallery by decade (1959-1969 to 2023-present), but no founding year is stated in text.",
-   "Authenticity policing: b18 warns that only members with a registered number are real members."
+   "Page is a hobby club: membership, sticker shop and a photo gallery by decade (1959-1969 to present); registered charity number only appears in the footer.",
+   "Heritage and nostalgia (rock and roll, rockers, cafe racers) carry the identity instead of any social purpose.",
+   "Embedded video near the footer shows a blank player in the screenshot."
   ],
   "coder_b": [
-   "Heritage is the main content: decade-by-decade gallery (1959-1969 to present), archive photos and 'rock and roll, ton-ups, rockers and the cafe racers'; the founding year is only implied by the name and gallery labels, so claim_age was coded false.",
-   "A long paragraph warns that the trademarked badge is 'abused and appropriated' and that only members registered at the London HQ are real members: brand-protection messaging no code captures.",
-   "A merchandise shop with item prices takes a large share of the page; there is no donate ask, so selling goods is the only money ask.",
-   "The footer shows 'Registered Charity no. 305953' though nothing else on the page reads as a charity; scope set to membership association. primary_audience coded service_users (prospective and renewing members); 'supporters' was the alternative.",
-   "The 1960s archive photo shows teenagers, none who look under 13."
+   "Heritage dominates: a decade-by-decade photo gallery (1959-1969 to 2023-present) and archive black-and-white images stand in for a founding-year claim, which is never stated in words.",
+   "A long paragraph (b18) warns that the club badge is trademarked and misappropriated, and that only members registered at the London HQ are genuine; brand protection is a homepage theme.",
+   "A merchandise shop with six priced sticker products takes a large share of the page.",
+   "The footer gives a registered charity number although the page presents only a members' club; says_where coded true from 'roots in the United Kingdom', a borderline reading of where it works.",
+   "An uncaptioned 7-minute video player sits near the bottom with no title or context."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

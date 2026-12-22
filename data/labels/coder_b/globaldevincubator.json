@@ -2,25 +2,15 @@
   "site_id": "globaldevincubator",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Non-profit incubator that builds and runs social impact initiatives (b16 'an incubator for transformational social impact ventures'), not a grantmaker or company; borderline because it works through partner ventures."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Nonprofit incubator that builds and runs social-impact initiatives for others: b16 calls GDI an incubator for social impact ventures, and b18 describes hands-on work through each venture's lifecycle; nothing on the page shows grantmaking or only administering money."},
   "codes": {
     "headline": {"value": "GDI was born to build", "evidence": [{"ref": "b8", "quote": "GDI was born to build"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b9", "quote": "We match ambitious leaders, strong ideas, and capital with the implementation power required to launch and scale transformational social impact ventures."},
-      {"ref": "b26", "quote": "Develop leadership teams, pilot interventions with emerging results, build core operating infrastructure"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b36", "quote": "CEO – GDI Africa"},
-      {"ref": "b38", "quote": "CEO – GDI South Asia"},
-      {"ref": "l48", "quote": "Africa"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b9", "quote": "launch and scale transformational social impact ventures"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b9", "quote": "We match ambitious leaders, strong ideas, and capital with the implementation power required to launch and scale transformational social impact ventures."}, {"ref": "b26", "quote": "Develop leadership teams, pilot interventions with emerging results, build core operating infrastructure"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b13", "quote": "Kenya Social Economic Inclusion Project (KSEIP)"}, {"ref": "b36", "quote": "CEO – GDI Africa"}, {"ref": "b38", "quote": "CEO – GDI South Asia"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "solution", "evidence": [
-      {"ref": "b8", "quote": "GDI was born to build"},
-      {"ref": "b9", "quote": "launch and scale transformational social impact ventures"}
-    ]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "GDI was born to build"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -38,43 +28,24 @@
     "donate_ask": {"present": false, "evidence": []},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b104", "quote": "Sign up for GDI updates"},
-      {"ref": "l54", "quote": "Subscribe"}
-    ]},
-    "primary_cta": {"value": "none", "label": null, "evidence": [
-      {"ref": "s0", "note": "hero has only a red down-arrow under the text and the menu; no button"}
-    ]},
-    "primary_audience": {"value": "institutions", "evidence": [
-      {"ref": "b86", "quote": "We’re always looking to hear from changemakers with big ideas."},
-      {"ref": "b24", "quote": "Collaborate with partners and funders to align on theory of change"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b104", "quote": "Sign up for GDI updates"}, {"ref": "l54", "quote": "SUBSCRIBE"}]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "hero has only a headline, a sentence and a red scroll-down arrow; no button or text link apart from the menu"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b9", "quote": "We match ambitious leaders, strong ideas, and capital with the implementation power"}, {"ref": "b24", "quote": "Collaborate with partners and funders"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [
-      {"ref": "b29", "quote": "Our leadership"},
-      {"ref": "b32", "quote": "Founder & Global Coordinator"},
-      {"ref": "i17", "note": "headshot of Andrew Stern, captioned Founder & Global Coordinator"}
-    ]},
-    "hero_media": {"value": "photo", "evidence": [
-      {"ref": "i2", "note": "photo of a hazy high-rise city skyline on a green hillside, right half of the hero"}
-    ]},
-    "hero_subject": {"value": "place", "evidence": [
-      {"ref": "i2", "note": "city skyline and hills, no people"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i17", "note": "headshot of Andrew Stern"},
-      {"ref": "i19", "note": "headshot of Alice Gugelev"}
-    ]},
+    "leadership": {"present": true, "evidence": [{"ref": "b29", "quote": "Our leadership"}, {"ref": "b31", "quote": "Andrew Stern Founder & Global Coordinator"}, {"ref": "l3", "quote": "Team"}]},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "large red headline and text on white fill the left half; the aerial photo on the right covers about 28% of the first screen, under a third"}, {"ref": "i2", "note": "663x546 aerial photo of a construction site"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i2", "note": "aerial view of construction workers in orange laying steel rebar mesh, a metaphor for building rather than the organisation's own staff or clients"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "aerial photo with about a dozen construction workers on a rebar grid"}, {"ref": "i20", "note": "headshot of founder Andrew Stern"}, {"ref": "i22", "note": "headshot of Alice Gugelev"}]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The leadership grid dominates the page: 24 named staff with headshots and titles fill about 40% of the homepage height.",
-    "A five-step process diagram (Prospect, Discover, Design, Build, Exit) explains the operating model instead of results or beneficiaries.",
-    "The 'Featured initiatives' logo wall shows incubated ventures (Aceli Africa, Refugee Investment Network, Convergence...). Coded not partner_logos because they are presented as GDI's own initiatives, but they double as credibility logos; the codebook does not say how to treat portfolio logos.",
-    "The page never names end beneficiaries, a number, or a country outside staff titles; the organisation presents itself as an intermediary, and the people it works with are 'ambitious leaders' and 'changemakers'.",
-    "There is no donate ask at all; the newsletter form requires an 'Organization' field, which signals a professional audience.",
-    "A values list sits in the footer ('We stand on integrity... We're doers, not talkers'); values statements have no code."
+    "The leadership section is the largest part of the page: 24 named staff with headshots and titles, more space than the work itself gets.",
+    "The work is shown as a wall of incubated-initiative logos (Aceli Africa, Refugee Investment Network and others) with no description of what each does; portfolio logos are excluded from partner_logos.",
+    "A five-step incubation process (Prospect, Discover, Design, Build, Exit) is set out as a method diagram, framing the organisation by its process rather than by outcomes.",
+    "There is no donation, volunteer or action ask; the closing calls are news, jobs and 'changemakers with big ideas', addressed to entrepreneurs, funders and partners.",
+    "Regional entities (GDI Africa, Americas, South Asia, East Asia) appear in staff titles and the footer, presenting a federated structure.",
+    "The aerial photo is below a third of the first screen, so hero_media was coded text under the one-third rule although the photo is the only image; s1 also shows an empty band under 'Our work & initiatives' with no matching blocks."
   ]
 }

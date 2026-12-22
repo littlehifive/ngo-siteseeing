@@ -5,7 +5,7 @@
 - title: Population Services and Training Center – PSTC
 - html lang: en-US
 - page height: 4026 px (first screen is y < 900)
-- captured: 2026-12-22T00:03:14+00:00
+- captured: 2026-12-22T04:04:59+00:00
 
 ## Segments (screenshots in data/raw/pstcbgd/seg/)
 

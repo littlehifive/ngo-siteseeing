@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Conservation NGO: b42 says rangers patrol landscapes and stop poachers in East Africa.",
-   "coder_b": "Programme-delivery conservation NGO despite the 'Foundation' name: b42 describes its own rangers patrolling and stopping poachers, and b11 says it partners with local communities."
+   "coder_a": "Wildlife conservation charity: b11 says it partners with local communities to protect iconic species and habitat in the Amboseli ecosystem.",
+   "coder_b": "Conservation NGO that runs its own ranger and community programmes despite the 'Foundation' name: b41 'Rangers are on the front lines, patrolling vast landscapes, stopping poachers'."
   }
  },
  "codes": {
@@ -40,25 +40,43 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b11 names 'local communities' of the Greater Amboseli Ecosystem as Big Life's partners, a group with a place qualifier that it works with.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
     {
+     "ref": "b41",
+     "quote": "elephants, lions, and other endangered species",
+     "kind": "text",
+     "box": {
+      "x": 693,
+      "y": 4257,
+      "w": 593,
+      "h": 119
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b11",
-     "quote": "Partnering with local communities to protect iconic species and conserve habitat in the Greater Amboseli Ecosystem",
+     "quote": "conserve habitat in the Greater Amboseli Ecosystem",
      "kind": "text",
      "box": {
       "x": 383,
       "y": 939,
       "w": 674,
       "h": 123
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b41",
+     "quote": "protect elephants, lions, and other endangered species",
+     "kind": "text",
+     "box": {
+      "x": 693,
+      "y": 4257,
+      "w": 593,
+      "h": 119
      },
      "position": "lower"
     }
@@ -70,14 +88,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b42",
-     "quote": "patrolling vast landscapes, stopping poachers",
+     "ref": "b11",
+     "quote": "protect iconic species and conserve habitat",
      "kind": "text",
      "box": {
-      "x": 693,
-      "y": 4257,
-      "w": 593,
-      "h": 119
+      "x": 383,
+      "y": 939,
+      "w": 674,
+      "h": 123
      },
      "position": "lower"
     },
@@ -94,7 +112,7 @@
      "position": "lower"
     },
     {
-     "ref": "b42",
+     "ref": "b41",
      "quote": "Rangers are on the front lines, patrolling vast landscapes, stopping poachers",
      "kind": "text",
      "box": {
@@ -126,7 +144,7 @@
     },
     {
      "ref": "b11",
-     "quote": "Greater Amboseli Ecosystem",
+     "quote": "the Greater Amboseli Ecosystem",
      "kind": "text",
      "box": {
       "x": 383,
@@ -137,8 +155,8 @@
      "position": "lower"
     },
     {
-     "ref": "b41",
-     "quote": "Wildlife in East Africa faces constant threats",
+     "ref": "b40",
+     "quote": "Wildlife in East Africa",
      "kind": "text",
      "box": {
       "x": 693,
@@ -157,34 +175,17 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "agreed",
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD",
-     "kind": "text",
-     "box": {
-      "x": 198,
-      "y": 224,
-      "w": 402,
-      "h": 159
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b10",
-     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD",
-     "kind": "text",
-     "box": {
-      "x": 198,
-      "y": 224,
-      "w": 402,
-      "h": 159
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "claim_reach": {
    "status": "agreed",
@@ -202,34 +203,9 @@
   },
   "claim_age": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b33",
-     "quote": "IMPACT SINCE 2011",
-     "kind": "text",
-     "box": {
-      "x": 547,
-      "y": 3555,
-      "w": 393,
-      "h": 46
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b33",
-     "quote": "IMPACT SINCE 2011",
-     "kind": "text",
-     "box": {
-      "x": 547,
-      "y": 3555,
-      "w": 393,
-      "h": 46
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "claim_money": {
    "status": "agreed",
@@ -249,7 +225,19 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b37",
+     "ref": "b36",
+     "quote": "Elephants Poached Since 2019",
+     "kind": "text",
+     "box": {
+      "x": 842,
+      "y": 3640,
+      "w": 324,
+      "h": 70
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b36",
      "quote": "0Elephants Poached Since 2019",
      "kind": "text",
      "box": {
@@ -262,18 +250,6 @@
     },
     {
      "ref": "b37",
-     "quote": "0Elephants Poached Since 2019",
-     "kind": "text",
-     "box": {
-      "x": 842,
-      "y": 3640,
-      "w": 324,
-      "h": 70
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b38",
      "quote": "0Rhinos Poached Since 2016",
      "kind": "text",
      "box": {
@@ -287,10 +263,17 @@
    ]
   },
   "ev_story": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "ev_activity_numbers": {
    "status": "agreed",
@@ -298,7 +281,31 @@
    "position": "lower",
    "evidence": [
     {
+     "ref": "b33",
+     "quote": "Kilometers Patrolled",
+     "kind": "text",
+     "box": {
+      "x": 354,
+      "y": 3640,
+      "w": 217,
+      "h": 70
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b34",
+     "quote": "Suspects Arrested",
+     "kind": "text",
+     "box": {
+      "x": 354,
+      "y": 3747,
+      "w": 192,
+      "h": 70
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b33",
      "quote": "5,000,000+Kilometers Patrolled",
      "kind": "text",
      "box": {
@@ -310,31 +317,7 @@
      "position": "lower"
     },
     {
-     "ref": "b35",
-     "quote": "5,000+Suspects Arrested",
-     "kind": "text",
-     "box": {
-      "x": 354,
-      "y": 3747,
-      "w": 192,
-      "h": 70
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b34",
-     "quote": "5,000,000+Kilometers Patrolled",
-     "kind": "text",
-     "box": {
-      "x": 354,
-      "y": 3640,
-      "w": 217,
-      "h": 70
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b35",
      "quote": "5,000+Suspects Arrested",
      "kind": "text",
      "box": {
@@ -346,7 +329,7 @@
      "position": "lower"
     },
     {
-     "ref": "b36",
+     "ref": "b35",
      "quote": "6,000+Tools/Weapons Confiscated",
      "kind": "text",
      "box": {
@@ -365,7 +348,19 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b37",
+     "ref": "b36",
+     "quote": "Elephants Poached Since 2019",
+     "kind": "text",
+     "box": {
+      "x": 842,
+      "y": 3640,
+      "w": 324,
+      "h": 70
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b36",
      "quote": "0Elephants Poached Since 2019",
      "kind": "text",
      "box": {
@@ -378,18 +373,6 @@
     },
     {
      "ref": "b37",
-     "quote": "0Elephants Poached Since 2019",
-     "kind": "text",
-     "box": {
-      "x": 842,
-      "y": 3640,
-      "w": 324,
-      "h": 70
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b38",
      "quote": "0Rhinos Poached Since 2016",
      "kind": "text",
      "box": {
@@ -421,19 +404,7 @@
    "evidence": [
     {
      "ref": "i28",
-     "note": "Charity Navigator four-star, Best in America and Candid Platinum Transparency seals in footer",
-     "kind": "image",
-     "box": {
-      "x": 867,
-      "y": 4552,
-      "w": 111,
-      "h": 111
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i28",
-     "note": "Charity Navigator Four Star badge in the footer",
+     "note": "Charity Navigator Four Star badge",
      "kind": "image",
      "box": {
       "x": 867,
@@ -456,8 +427,32 @@
      "position": "lower"
     },
     {
+     "ref": "l22",
+     "quote": "Charity Navigator Four Star",
+     "kind": "link",
+     "box": {
+      "x": 841,
+      "y": 4664,
+      "w": 163,
+      "h": 24
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i30",
+     "note": "Candid Platinum Transparency 2026 seal in the footer",
+     "kind": "image",
+     "box": {
+      "x": 1177,
+      "y": 4552,
+      "w": 117,
+      "h": 117
+     },
+     "position": "lower"
+    },
+    {
      "ref": "i29",
-     "note": "Best in America seal",
+     "note": "'Best in America' charity badge in the footer",
      "kind": "image",
      "box": {
       "x": 1040,
@@ -521,18 +516,6 @@
       "h": 43
      },
      "position": "lower"
-    },
-    {
-     "ref": "l18",
-     "quote": "DONATE MONTHLY",
-     "kind": "link",
-     "box": {
-      "x": 698,
-      "y": 4407,
-      "w": 238,
-      "h": 46
-     },
-     "position": "lower"
     }
    ]
   },
@@ -578,7 +561,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b26",
+     "ref": "b25",
      "quote": "subscribing to our e-newsletter",
      "kind": "text",
      "box": {
@@ -597,14 +580,14 @@
    "label": "DONATE",
    "evidence": [
     {
-     "ref": "b2",
+     "ref": "l3",
      "quote": "DONATE",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 1137,
-      "y": 37,
-      "w": 84,
-      "h": 27
+      "x": 1113,
+      "y": 33,
+      "w": 132,
+      "h": 36
      },
      "position": "first_screen"
     },
@@ -622,7 +605,7 @@
     },
     {
      "ref": "s0",
-     "note": "filled red 'DONATE' button top right beside a dark green 'GET UPDATES'; the hero video has no button",
+     "note": "filled red 'DONATE' button top right; the video hero has no button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -639,6 +622,18 @@
    "value": "donors",
    "evidence": [
     {
+     "ref": "l3",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 1113,
+      "y": 33,
+      "w": 132,
+      "h": 36
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b16",
      "quote": "DOUBLE MY GIFT",
      "kind": "text",
@@ -651,40 +646,28 @@
      "position": "lower"
     },
     {
-     "ref": "b40",
-     "quote": "JOIN THE HERD",
-     "kind": "text",
-     "box": {
-      "x": 693,
-      "y": 4065,
-      "w": 313,
-      "h": 57
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b28",
-     "quote": "WAYS TO GIVE",
-     "kind": "text",
-     "box": {
-      "x": 535,
-      "y": 2930,
-      "w": 369,
-      "h": 71
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l8",
-     "quote": "DOUBLE MY GIFT",
+     "ref": "l3",
+     "quote": "DONATE",
      "kind": "link",
      "box": {
-      "x": 198,
-      "y": 1916,
-      "w": 215,
-      "h": 43
+      "x": 1113,
+      "y": 33,
+      "w": 132,
+      "h": 36
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "b9",
+     "quote": "GIVING",
+     "kind": "text",
+     "box": {
+      "x": 1168,
+      "y": 110,
+      "w": 59,
+      "h": 22
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -711,20 +694,20 @@
    "value": "video",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "full-bleed autoplay video of elephants walking in file toward Kilimanjaro",
-     "kind": "segment",
+     "ref": "i31",
+     "note": "autoplaying background video of an elephant herd walking toward Kilimanjaro",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 134,
       "w": 1440,
-      "h": 900
+      "h": 744
      },
      "position": "first_screen"
     },
     {
      "ref": "i31",
-     "note": "full-width autoplaying background video, still shows a line of elephants walking across savanna below Kilimanjaro",
+     "note": "full-width autoplaying background video under the headline",
      "kind": "image",
      "box": {
       "x": 0,
@@ -741,20 +724,20 @@
    "value": "place",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "elephants and savanna landscape, no people",
-     "kind": "segment",
+     "ref": "i31",
+     "note": "elephant herd on savanna with Kilimanjaro",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 134,
       "w": 1440,
-      "h": 900
+      "h": 744
      },
      "position": "first_screen"
     },
     {
      "ref": "s0",
-     "note": "savanna landscape with an elephant herd and Kilimanjaro; no people",
+     "note": "aerial view of a line of elephants walking across savanna with Kilimanjaro behind",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -773,7 +756,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "photo of Maasai community members including children",
+     "note": "Maasai children and a woman in red clothing, Supporting the Community card",
      "kind": "image",
      "box": {
       "x": 1034,
@@ -785,25 +768,13 @@
     },
     {
      "ref": "i8",
-     "note": "photo of Maasai women and children in red and blue cloth, 'Supporting the Community' tile",
+     "note": "Maasai women and children in red and blue cloth, 'Supporting the Community' tile",
      "kind": "image",
      "box": {
       "x": 1034,
       "y": 1135,
       "w": 260,
       "h": 195
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "s1",
-     "note": "news tile photo of a crowd of Maasai athletes and spectators at the Maasai Olympics, right of Latest News",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 900,
-      "w": 1440,
-      "h": 1800
      },
      "position": "lower"
     }
@@ -816,7 +787,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "children among the group in Supporting the Community tile",
+     "note": "several children in traditional dress",
      "kind": "image",
      "box": {
       "x": 1034,
@@ -828,7 +799,7 @@
     },
     {
      "ref": "i8",
-     "note": "several young children in front of Maasai women",
+     "note": "a young girl and a toddler carried on a back, 'Supporting the Community' tile",
      "kind": "image",
      "box": {
       "x": 1034,
@@ -849,25 +820,25 @@
  },
  "observations": {
   "coder_a": [
-   "Year-end matching appeal banner ('Double my gift') with a named elephant (Perdita) as the emotional hook.",
-   "Impact block uses zero-poaching counts ('0 elephants poached since 2019') as headline outcome metrics next to enforcement counts.",
-   "Three-country donor entities (USA, Canada, UK) listed in the footer; includes a machine-readable 'Agentic Giving' link.",
-   "Animals, not people, carry the visuals and the appeal; community appears only in the headline and a small tile.",
-   "Monthly giving club (Ranger Club, Join the Herd) is a recurring-gift framing."
+   "Impact is expressed as anti-poaching enforcement statistics (kilometres patrolled, arrests, weapons confiscated, zero poached) rather than as people reached.",
+   "Named individual animal (Perdita) used as the emotional hook in a matched-gift banner with a deadline.",
+   "Giving is segmented into Ranger Club monthly giving, shop and legacy giving, with a branded Ranger Club identity.",
+   "Three national entities (USA, Canada, UK) are listed in the footer with addresses, a multi-country fundraising structure.",
+   "Footer carries three rating and transparency seals side by side."
   ],
   "coder_b": [
-   "Wildlife is the main subject throughout: the matching-gift slide names an elephant ('elephants like Perdita and her family') the way other sites name a beneficiary; ev_story covers only people.",
-   "Impact numbers are law-enforcement metrics (suspects arrested, weapons and ivory confiscated) plus zero-poaching counts; outcome codes are worded for people's lives, so I coded zero poaching as an outcome by extending 'conditions' to wildlife.",
-   "Time-bound year-end matching campaign ('Your gift will be matched through December 31') appears as a large slide below the fold.",
-   "Footer has an 'Agentic Giving' link to a markdown file on the donation site, apparently aimed at AI agents making donations.",
-   "Footer lists separate registered entities in the USA, Canada and the UK, signalling a multi-country fundraising structure.",
-   "Giving is branded into named programmes (Ranger Club for monthly gifts, Tembo Circle for legacies, 'Join the Herd')."
+   "The footer has an 'Agentic Giving' link to a markdown file for AI agents (give.biglife.org/agentic-giving.md), a giving channel aimed at software rather than people.",
+   "The 'Impact since 2011' panel mixes law-enforcement outputs (suspects arrested, weapons and ivory confiscated) with zero-poaching outcomes, an enforcement framing of conservation.",
+   "The headline credits communities ('Conservation succeeds when communities lead'), but the rest of the page centres wildlife and rangers; only one tile covers community support.",
+   "Giving is branded as clubs: monthly donors join the 'Ranger Club' ('Join the Herd') and legacy donors the 'Tembo Circle'.",
+   "Footer addresses for USA, Canada and UK entities show the fundraising arms rather than the field operation in Kenya and Tanzania.",
+   "'Impact since 2011' may or may not mark the start of the organisation; I did not count it as claim_age."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

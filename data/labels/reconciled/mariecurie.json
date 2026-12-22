@@ -1,0 +1,1283 @@
+{
+ "site_id": "mariecurie",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Palliative care charity: b28 says it gives care at home, in hospices and over the phone, funded by donations.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded end-of-life care charity: b12 asks for donations to 'provide expert care to people at the end of life' and b28 describes care 'at home, in our hospices and over the phone', alongside support lines and policy campaigning (b61).",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Give care, comfort and joy for a last Christmas",
+      "valid": true,
+      "kind": "text",
+      "y": 140,
+      "box": {
+       "x": 64,
+       "y": 140,
+       "w": 642,
+       "h": 225
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Give care, comfort and joy for a last Christmas",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Give care, comfort and joy for a last Christmas",
+      "valid": true,
+      "kind": "text",
+      "y": 140,
+      "box": {
+       "x": 64,
+       "y": 140,
+       "w": 642,
+       "h": 225
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Give care, comfort and joy for a last Christmas",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Give care, comfort and joy for a last Christmas"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "people at the end of life and their loved ones",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "people at the end of life and their loved ones",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b29",
+      "quote": "I’m living with a terminal illness",
+      "valid": true,
+      "kind": "text",
+      "y": 1734,
+      "box": {
+       "x": 88,
+       "y": 1734,
+       "w": 229,
+       "h": 70
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "I’m caring for someone with a terminal illness",
+      "valid": true,
+      "kind": "text",
+      "y": 1734,
+      "box": {
+       "x": 422,
+       "y": 1734,
+       "w": 235,
+       "h": 102
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "help provide expert care to people at the end of life",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "the care we give at home, in our hospices and over the phone",
+      "valid": true,
+      "kind": "text",
+      "y": 1475,
+      "box": {
+       "x": 258,
+       "y": 1475,
+       "w": 923,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "help provide expert care to people at the end of life",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "the care we give at home, in our hospices and over the phone",
+      "valid": true,
+      "kind": "text",
+      "y": 1475,
+      "box": {
+       "x": 258,
+       "y": 1475,
+       "w": 923,
+       "h": 20
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b71",
+      "quote": "Practical information and emotional support by phone, email or online chat",
+      "valid": true,
+      "kind": "text",
+      "y": 6838,
+      "box": {
+       "x": 155,
+       "y": 6838,
+       "w": 223,
+       "h": 68
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "the UK’s leading end of life charity",
+      "valid": true,
+      "kind": "text",
+      "y": 1406,
+      "box": {
+       "x": 225,
+       "y": 1406,
+       "w": 991,
+       "h": 53
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "Marie Curie is the UK’s leading end of life charity",
+      "valid": true,
+      "kind": "text",
+      "y": 1406,
+      "box": {
+       "x": 225,
+       "y": 1406,
+       "w": 991,
+       "h": 53
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b60",
+      "quote": "improving end of life care for the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 5286,
+      "box": {
+       "x": 90,
+       "y": 5286,
+       "w": 1261,
+       "h": 53
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Give care, comfort and joy for a last Christmas",
+      "valid": true,
+      "kind": "text",
+      "y": 140,
+      "box": {
+       "x": 64,
+       "y": 140,
+       "w": 642,
+       "h": 225
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 465,
+      "box": {
+       "x": 90,
+       "y": 465,
+       "w": 110,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Give care, comfort and joy for a last Christmas",
+      "valid": true,
+      "kind": "text",
+      "y": 140,
+      "box": {
+       "x": 64,
+       "y": 140,
+       "w": 642,
+       "h": 225
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Make your donation today",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "75 years of experience",
+      "valid": true,
+      "kind": "text",
+      "y": 1475,
+      "box": {
+       "x": 258,
+       "y": 1475,
+       "w": 923,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "We bring 75 years of experience",
+      "valid": true,
+      "kind": "text",
+      "y": 1475,
+      "box": {
+       "x": 258,
+       "y": 1475,
+       "w": 923,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 465,
+      "box": {
+       "x": 90,
+       "y": 465,
+       "w": 110,
+       "h": 23
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 44,
+      "box": {
+       "x": 1267,
+       "y": 44,
+       "w": 59,
+       "h": 20
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 32,
+      "box": {
+       "x": 1241,
+       "y": 32,
+       "w": 135,
+       "h": 44
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l10",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 451,
+      "box": {
+       "x": 64,
+       "y": 451,
+       "w": 162,
+       "h": 51
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Make your donation today",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b52",
+      "quote": "take part in a campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 4094,
+      "box": {
+       "x": 140,
+       "y": 4094,
+       "w": 1161,
+       "h": 20
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l39",
+      "quote": "Fix end of life care",
+      "valid": true,
+      "kind": "link",
+      "y": 5449,
+      "box": {
+       "x": 1074,
+       "y": 5449,
+       "w": 310,
+       "h": 352
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l32",
+      "quote": "Fundraise for Marie Curie",
+      "valid": true,
+      "kind": "link",
+      "y": 4164,
+      "box": {
+       "x": 406,
+       "y": 4164,
+       "w": 310,
+       "h": 352
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b52",
+      "quote": "volunteer",
+      "valid": true,
+      "kind": "text",
+      "y": 4094,
+      "box": {
+       "x": 140,
+       "y": 4094,
+       "w": 1161,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l32",
+      "quote": "Fundraise for Marie Curie",
+      "valid": true,
+      "kind": "link",
+      "y": 4164,
+      "box": {
+       "x": 406,
+       "y": 4164,
+       "w": 310,
+       "h": 352
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l33",
+      "quote": "Collect for Marie Curie this Christmas",
+      "valid": true,
+      "kind": "link",
+      "y": 4164,
+      "box": {
+       "x": 740,
+       "y": 4164,
+       "w": 310,
+       "h": 352
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 465,
+      "box": {
+       "x": 90,
+       "y": 465,
+       "w": 110,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 451,
+      "box": {
+       "x": 64,
+       "y": 451,
+       "w": 162,
+       "h": 51
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled dark-blue 'Donate now' button under the hero text, left of an outlined 'Shop Christmas gifts' button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate now"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Give care, comfort and joy for a last Christmas",
+      "valid": true,
+      "kind": "text",
+      "y": 140,
+      "box": {
+       "x": 64,
+       "y": 140,
+       "w": 642,
+       "h": 225
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Make your donation today",
+      "valid": true,
+      "kind": "text",
+      "y": 373,
+      "box": {
+       "x": 64,
+       "y": 373,
+       "w": 616,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "Christmas donation appeal headline, 'Donate now' button and a single/monthly donation widget fill the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo in a rounded frame, right half: nurse standing with an older woman and family around a Christmas tree",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "photo of a family Christmas at home with a Marie Curie nurse, right half of the yellow hero band; donation-tile photos below",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a nurse attends an older seated woman while family members celebrate around her",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "an older woman in a Christmas jumper and blanket surrounded by family, a uniformed nurse tending her",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "family at Christmas with a nurse caring for an older woman",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "family Christmas scene with a nurse",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "audience cards with photos of patients, carers and nurses",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "a young boy among the family on the right of the hero photo",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "a young boy at the right of the family scene and a small child in the left foreground",
+      "valid": true,
+      "kind": "image",
+      "y": 107,
+      "box": {
+       "x": 748,
+       "y": 107,
+       "w": 612,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Seasonal Christmas donation appeal dominates the hero, with an embedded donation amount picker (single or monthly) on the first screen.",
+   "Each donation tier is framed as what the gift buys in hours of nursing care or support; this is a price-to-service framing the codebook only partly captures.",
+   "Homepage is organised as audience routing: cards for people living with terminal illness, carers, professionals and supporters.",
+   "Large service-user support block (support line, online community, companion, bereavement) sits near the bottom; a phone number is in the header.",
+   "A campaign card ('Fix end of life care') is shown but no action verb; not coded as ask_action.",
+   "Teenagers or adults only elsewhere; a young boy appears in the hero photo."
+  ],
+  "coder_b": [
+   "Self-selection cards route visitors by situation ('I'm living with a terminal illness', 'I'm caring for someone', 'I'm a healthcare professional', 'I want to support Marie Curie').",
+   "A donation widget sits directly under the hero, pricing gifts as units of care (£23 = one hour of nursing, £52 = two hours of bereavement support).",
+   "Much of the page is service provision for patients and carers: an information library, energy-bill help, a local-services finder, a support line, an online community and companion calls.",
+   "Commerce sits beside giving: 'Shop Christmas gifts' is the second hero button and Christmas eCards appear under Get involved.",
+   "Scope call: the charity runs hospices, but the page presents it as a donor-funded care, support and campaigning charity, so it was not coded as a hospital.",
+   "The hero photo covers roughly a quarter of the first screen; with the donation-tile photos it is the only imagery, so hero_media was coded photo rather than text."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

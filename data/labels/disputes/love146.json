@@ -1,21 +1,36 @@
 {
  "site_id": "love146",
  "disputes": {
-  "annual_report": {
-   "question": "Does the homepage show or link to an annual or impact report?",
+  "headline": {
+   "question": "What is the main headline on the first screen?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "Every gift doubled until we raise $146K",
     "evidence": [
      {
-      "ref": "b31",
-      "quote": "annual reports",
+      "ref": "b4",
+      "quote": "Every gift until we raise $146K",
       "valid": true,
-      "y": 3321,
-      "position": "lower"
+      "y": 175,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "the red band at top left reads 'EVERY GIFT DOUBLED UNTIL WE RAISE $146K': 'doubled' is a separate element (b5) set after 'gift', so the DOM order differs from the visible order",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Every gift until we raise $146K doubled",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "Every gift until we raise $146K",
+      "valid": true,
+      "y": 175,
+      "position": "first_screen"
      }
     ]
    }

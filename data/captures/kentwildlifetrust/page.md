@@ -6,8 +6,9 @@
 - meta description: Kent Wildlife Trust is the county’s leading conservation charity. We have over 31,000 members and over 1,000 registered volunteers. We manage and protect over 9,500 acres of land across more than 90 different sites and nature reserves, alongside 2 visitor centres.
 - html lang: en
 - page height: 8430 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:40+00:00
+- captured: 2026-12-22T04:02:07+00:00
 - a cookie notice or site chooser was dismissed before capture
+- 4 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/kentwildlifetrust/seg/)
 
@@ -53,72 +54,68 @@ b25 | y=1978 | 17px main | We cannot deliver #WilderKent 2030 on our own. To ins
 b26 | y=1883 | 32px h2 header ->l21 | Goal 3 - We strengthen and grow
 b27 | y=2016 | 17px main | We will innovate through continual learning from national and international best practice, and create and share it. This will allow us to become a more resilient, demonstrably impactful and sustainable organisation.
 b28 | y=2560 | 16px footer ->l22 | More about what we do
-b29 | y=3873 | 14px main | Dale Sutton/2020vision
-b30 | y=3554 | 19px main | i
-b31 | y=3132 | 41px h2 main | Dive into nature
-b32 | y=3198 | 32px main | Join us in creating a Wilder Kent. We can’t do it without you.
-b33 | y=3318 | 16px main ->l23 | Join now
-b34 | y=3412 | 22px main | Subscribe to our e-mailing list to hear the latest stories and updates about Kent's wildlife and our work to protect it.
-b35 | y=3544 | 16px main ->l24 | Sign up to our newsletter
-b36 | y=3644 | 62px h2 header | Help us deliver Kent’s 30 by 30
-b37 | y=3752 | 19px header | We're committed to realising the global target of 30% of Kent's land area in management for wildlife by 2030. Here are our goals:
-b38 | y=3865 | 120px main | 30%
-b39 | y=4039 | 30px h3 main | of Kent's land and sea showing increased climate resilience & bioabundance
-b40 | y=3865 | 120px main | 2x
-b41 | y=4039 | 30px h3 main | doubling the hectarage of our landholdings, creating quality wildlife habitats
-b42 | y=3865 | 120px main | 25%
-b43 | y=4039 | 30px h3 main | of Kent's population taking action for nature
-b44 | y=4226 | 16px footer ->l25 | Read about our Wilder Kent Strategy
-b45 | y=4473 | 113px h2 header | Our Campaigns
-b46 | y=4802 | 34px h2 header | We work to raise awareness of the issues affecting wildlife
-b47 | y=4897 | 24px main | We campaign for positive change for nature and people and helping local communities to save special places for wildlife. We welcome the support of Kent's communities with these campaigns - together we can work to protect wildlife now and into the future.
-b48 | y=5135 | 16px main ->l26 | Our campaigns
-b49 | y=5375 | 22px h2 header ->l27 | Save the Blean
-b50 | y=5349 | 22px h2 header ->l28 | Biodiversity Net Gain consultation
-b51 | y=5375 | 22px h2 header ->l29 | Rethink Sea Link
-b52 | y=5552 | 41px h2 main | Work with us
-b53 | y=5618 | 32px main | Looking to align your business with a local charity that has a global impact? We're changemakers, but we can't do this alone - we need your support.
-b54 | y=5738 | 16px main ->l30 | How you can support us
-b55 | y=6746 | 80px h2 header ->l31 | Donate
-b56 | y=6851 | 32px main | Your support has enabled us to make a difference to wildlife and their threatened habitats here in Kent for over 60 years.
-b57 | y=6662 | 80px h2 header ->l32 | Become a member
-b58 | y=6851 | 32px main | Join us to create and protect your Wilder Kent. We can’t do it without you.
-b59 | y=6778 | 80px h2 header ->l33 | Volunteer
-b60 | y=6883 | 32px main | Experience beautiful natural landscapes, inspiring conservationists, lasting friendships and the chance to safeguard wild spaces for future generations.
-b61 | y=7046 | 62px h2 header | Our Blog
-b62 | y=7058 | 16px header ->l34 | Go to our blog
-b63 | y=7186 | 22px h2 header ->l35 | Giving nature a voice: meet the people standing up for Kent's wildlife
-b64 | y=7250 | 16px main | We caught up with our Planning and Policy Officers to find out what drives them and why putting nature at the heart of planning matters.
-b65 | y=7186 | 22px h2 header ->l36 | From classroom to nature champions: Sandown Primary School goes wild!
-b66 | y=7250 | 16px main | How do you inspire the next generation to take action for nature? At Sandown Primary School in Deal, pupils have been discovering just how much they can do to help wildlife, thanks to Kent Wildlife Trust’s Wilder Schools Programme.
-b67 | y=7596 | 16px footer ->l38 | Sign up to our newsletter
-b68 | y=7596 | 16px footer ->l39 | Donate now
-b69 | y=7701 | 18px h3 footer | Support
-b70 | y=7741 | 18px footer ->l46 | Join us
-b71 | y=7741 | 18px footer ->l47 | Shop
-b72 | y=7776 | 18px footer ->l48 | Donate
-b73 | y=7776 | 18px footer ->l49 | Fundraise
-b74 | y=7811 | 18px footer ->l50 | Volunteer
-b75 | y=7811 | 18px footer ->l51 | Campaign
-b76 | y=7846 | 18px footer ->l52 | Lottery
-b77 | y=7846 | 18px footer ->l53 | Blog
-b78 | y=7881 | 18px footer ->l54 | News
-b79 | y=7881 | 18px footer ->l55 | Podcast
-b80 | y=7916 | 18px footer ->l56 | Contact
-b81 | y=7916 | 18px footer ->l57 | Events
-b82 | y=7701 | 18px h3 footer | Services
-b83 | y=7741 | 18px footer ->l58 | Adonis Blue Environmental Consultants
-b84 | y=7803 | 18px footer ->l59 | Wilder Carbon
-b85 | y=7701 | 18px h3 footer | Partners & Funders
-b86 | y=7741 | 18px footer ->l60 | Wildwood Trust
-b87 | y=7776 | 18px footer ->l61 | The National Lottery Heritage Fund
-b88 | y=7838 | 18px footer ->l62 | The National Lottery Community Fund
-b89 | y=7701 | 18px h3 footer | Site tools
-b90 | y=7741 | 18px footer ->l63 | Accessibility
-b91 | y=7776 | 18px footer ->l64 | Privacy policy
-b92 | y=7811 | 18px footer ->l65 | Sitemap
-b93 | y=8015 | 16px footer | Copyright © 2026. Protecting Wildlife for the Future - Registered charity number 239992 - Company number 00633098Charity web design by Fat Beehive
-b94 | y=8311 | 16px footer ->l67 | Back to top
+b29 | y=3554 | 19px main | i
+b30 | y=3132 | 41px h2 main | Dive into nature
+b31 | y=3198 | 32px main | Join us in creating a Wilder Kent. We can’t do it without you.
+b32 | y=3318 | 16px main ->l23 | Join now
+b33 | y=3412 | 22px main | Subscribe to our e-mailing list to hear the latest stories and updates about Kent's wildlife and our work to protect it.
+b34 | y=3544 | 16px main ->l24 | Sign up to our newsletter
+b35 | y=3644 | 62px h2 header | Help us deliver Kent’s 30 by 30
+b36 | y=3752 | 19px header | We're committed to realising the global target of 30% of Kent's land area in management for wildlife by 2030. Here are our goals:
+b37 | y=3865 | 120px main | 30%
+b38 | y=4039 | 30px h3 main | of Kent's land and sea showing increased climate resilience & bioabundance
+b39 | y=3865 | 120px main | 2x
+b40 | y=4039 | 30px h3 main | doubling the hectarage of our landholdings, creating quality wildlife habitats
+b41 | y=3865 | 120px main | 25%
+b42 | y=4039 | 30px h3 main | of Kent's population taking action for nature
+b43 | y=4226 | 16px footer ->l25 | Read about our Wilder Kent Strategy
+b44 | y=4473 | 113px h2 header | Our Campaigns
+b45 | y=4802 | 34px h2 header | We work to raise awareness of the issues affecting wildlife
+b46 | y=4897 | 24px main | We campaign for positive change for nature and people and helping local communities to save special places for wildlife. We welcome the support of Kent's communities with these campaigns - together we can work to protect wildlife now and into the future.
+b47 | y=5135 | 16px main ->l26 | Our campaigns
+b48 | y=5375 | 22px h2 header ->l27 | Save the Blean
+b49 | y=5349 | 22px h2 header ->l28 | Biodiversity Net Gain consultation
+b50 | y=5375 | 22px h2 header ->l29 | Rethink Sea Link
+b51 | y=5552 | 41px h2 main | Work with us
+b52 | y=5618 | 32px main | Looking to align your business with a local charity that has a global impact? We're changemakers, but we can't do this alone - we need your support.
+b53 | y=5738 | 16px main ->l30 | How you can support us
+b54 | y=6746 | 80px h2 header ->l31 | Donate
+b55 | y=6662 | 80px h2 header ->l32 | Become a member
+b56 | y=6778 | 80px h2 header ->l33 | Volunteer
+b57 | y=7046 | 62px h2 header | Our Blog
+b58 | y=7058 | 16px header ->l34 | Go to our blog
+b59 | y=7186 | 22px h2 header ->l35 | Giving nature a voice: meet the people standing up for Kent's wildlife
+b60 | y=7250 | 16px main | We caught up with our Planning and Policy Officers to find out what drives them and why putting nature at the heart of planning matters.
+b61 | y=7186 | 22px h2 header ->l36 | From classroom to nature champions: Sandown Primary School goes wild!
+b62 | y=7250 | 16px main | How do you inspire the next generation to take action for nature? At Sandown Primary School in Deal, pupils have been discovering just how much they can do to help wildlife, thanks to Kent Wildlife Trust’s Wilder Schools Programme.
+b63 | y=7596 | 16px footer ->l38 | Sign up to our newsletter
+b64 | y=7596 | 16px footer ->l39 | Donate now
+b65 | y=7701 | 18px h3 footer | Support
+b66 | y=7741 | 18px footer ->l46 | Join us
+b67 | y=7741 | 18px footer ->l47 | Shop
+b68 | y=7776 | 18px footer ->l48 | Donate
+b69 | y=7776 | 18px footer ->l49 | Fundraise
+b70 | y=7811 | 18px footer ->l50 | Volunteer
+b71 | y=7811 | 18px footer ->l51 | Campaign
+b72 | y=7846 | 18px footer ->l52 | Lottery
+b73 | y=7846 | 18px footer ->l53 | Blog
+b74 | y=7881 | 18px footer ->l54 | News
+b75 | y=7881 | 18px footer ->l55 | Podcast
+b76 | y=7916 | 18px footer ->l56 | Contact
+b77 | y=7916 | 18px footer ->l57 | Events
+b78 | y=7701 | 18px h3 footer | Services
+b79 | y=7741 | 18px footer ->l58 | Adonis Blue Environmental Consultants
+b80 | y=7803 | 18px footer ->l59 | Wilder Carbon
+b81 | y=7701 | 18px h3 footer | Partners & Funders
+b82 | y=7741 | 18px footer ->l60 | Wildwood Trust
+b83 | y=7776 | 18px footer ->l61 | The National Lottery Heritage Fund
+b84 | y=7838 | 18px footer ->l62 | The National Lottery Community Fund
+b85 | y=7701 | 18px h3 footer | Site tools
+b86 | y=7741 | 18px footer ->l63 | Accessibility
+b87 | y=7776 | 18px footer ->l64 | Privacy policy
+b88 | y=7811 | 18px footer ->l65 | Sitemap
+b89 | y=8015 | 16px footer | Copyright © 2026. Protecting Wildlife for the Future - Registered charity number 239992 - Company number 00633098Charity web design by Fat Beehive
+b90 | y=8311 | 16px footer ->l67 | Back to top
 
 ## Links and buttons
 

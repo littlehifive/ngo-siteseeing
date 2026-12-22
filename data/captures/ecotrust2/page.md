@@ -5,7 +5,7 @@
 - title: ECOTRUST – The Environmental Conservation Trust of Uganda
 - html lang: en-US
 - page height: 6694 px (first screen is y < 900)
-- captured: 2026-12-21T23:55:54+00:00
+- captured: 2026-12-22T03:58:46+00:00
 
 ## Segments (screenshots in data/raw/ecotrust2/seg/)
 
@@ -33,8 +33,8 @@ b11 | y=140 | 16px nav ->l7 | News
 b12 | y=140 | 16px nav ->l8 | Gallery
 b13 | y=140 | 16px nav ->l9 | Virtual Tours
 b14 | y=140 | 16px nav ->l10 | Contact Us
-b15 | y=722 | 100px main | Conservation of Biodiversity
-b16 | y=481 | 30px main | Dedicated to
+b15 | y=642 | 100px main | Conservation of Biodiversity
+b16 | y=471 | 30px main | Dedicated to
 
 ---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
 
@@ -164,11 +164,11 @@ i3 | y=2821 | 50x65 | main img | (no alt) | icon-05.png
 i4 | y=2821 | 60x64 | main img | (no alt) | icon-04.png
 i5 | y=2821 | 62x63 | main img | (no alt) | icon-06.png
 i6 | y=3981 | 162x129 | main img | (no alt) | Primary-Keystone-badge-768x614.png
-i7 | y=4613 | 253x64 | main img | IUCN logo 2 png version | IUCN-logo-2-png-version-1024x260.png
-i8 | y=4613 | 253x64 | main img | ILF logo slider | ILF-logo-slider-1024x260.png
-i9 | y=4613 | 253x64 | main img | classic africa safaris logo slider | classic-africa-safaris-logo-slider-1024x260.png
-i10 | y=4613 | 253x64 | main img | Nedbank logo slider | Nedbank-logo-slider-1024x260.png
-i11 | y=4613 | 253x64 | main img | IIED slider logo | IIED-slider-logo-1024x260.png
+i7 | y=4613 | 253x64 | main img | USAID logo png | USAID-logo-png-1024x260.png
+i8 | y=4613 | 253x64 | main img | IUCN logo 2 png version | IUCN-logo-2-png-version-1024x260.png
+i9 | y=4613 | 253x64 | main img | ILF logo slider | ILF-logo-slider-1024x260.png
+i10 | y=4613 | 253x64 | main img | classic africa safaris logo slider | classic-africa-safaris-logo-slider-1024x260.png
+i11 | y=4613 | 253x64 | main img | Nedbank logo slider | Nedbank-logo-slider-1024x260.png
 i12 | y=4798 | 197x50 | main img | IFAD logo png | IFAD-logo-png.png
 i13 | y=4798 | 197x50 | main img | IIED slider logo | IIED-slider-logo.png
 i14 | y=4798 | 197x50 | main img | Nedbank logo slider | Nedbank-logo-slider.png

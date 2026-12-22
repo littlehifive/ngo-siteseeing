@@ -1,10 +1,18 @@
 {
-  "site_id": "kakenyasdream",
-  "model": "Claude Opus",
-  "decisions": {
-    "headline": {"choice": "B", "reason": "The hero has only buttons, and b16 (26px h3, y=862) is the largest text on the first screen; its first line is visible at the bottom of s0."},
-    "ev_story": {"choice": "B", "reason": "The i22 newsletter mockup shows a captioned photo headed 'Student Spotlight: Jackline Kantai', a named person presented individually, legible in the screenshot."},
-    "ev_activity_numbers": {"choice": "B", "reason": "b36 'Brings Internet Access to 34 Rural Schools' counts facilities equipped, an output."},
-    "leadership": {"choice": "B", "reason": "The i22 mockup shows a letter signed 'Kakenya Ntaiya, PhD, Founder and President, Kakenya's Dream' with her photo, so name and leadership role are both visible."}
+ "site_id": "kakenyasdream",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "claim_age": {
+   "choice": "A",
+   "reason": "b19 'girls supported... since 2009' gives a start year for the work."
+  },
+  "ev_story": {
+   "choice": "B",
+   "reason": "The 'Student Spotlight' text in s3 is a tiny phone mockup in the subscribe banner, not a story presented on the page."
+  },
+  "ev_activity_numbers": {
+   "choice": "B",
+   "reason": "b36 'Brings Internet Access to 34 Rural Schools' counts schools equipped."
   }
+ }
 }

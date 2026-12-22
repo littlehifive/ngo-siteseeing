@@ -1,0 +1,89 @@
+{
+ "site_id": "wolfson",
+ "disputes": {
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "the ten hospices throughout the UK awarded grants in our summer funding round",
+      "valid": true,
+      "y": 3436,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i18",
+      "note": "360Giving 'We publish open grants data' badge in the footer",
+      "valid": true,
+      "y": 5109,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero has only the slogan; the 'Apply for funding' card starts at the fold but its 'Funding options' button sits wholly below y=900",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "get_help",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Funding options",
+      "valid": true,
+      "y": 949,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "beneficiary_voice": {
+   "question": "Is a person served by the organisation quoted in their own words?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "We’re delighted to have been awarded £70,000 towards the replacement of our building’s rear lift. Thank you so much for your support!",
+      "valid": true,
+      "y": 3477,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

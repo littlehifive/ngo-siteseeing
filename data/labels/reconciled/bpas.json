@@ -1,0 +1,1243 @@
+{
+ "site_id": "bpas",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Clinic provider: b39 says it cares for over 100,000 women a year in 44 clinics and b48 that 97% of treatment is NHS-funded, so it is run as a health provider (it also campaigns).",
+   "excluded_as": "hospital"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Health provider running a network of clinics, mostly NHS-funded: b39 'taking care of over 100,000 women each year in 44 reproductive healthcare clinics' and b48 '97%' of treatment paid by the NHS.",
+   "excluded_as": "hospital"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "If you discover that you have a pregnancy that you feel you are unable to continue with",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "If you discover that you have a pregnancy that you feel you are unable to continue with, we will be here to support you to make a decision that is right for you",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "BPAS - British Pregnancy Advisory Service",
+      "valid": true,
+      "kind": "text",
+      "y": 387,
+      "box": {
+       "x": 110,
+       "y": 387,
+       "w": 512,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "BPAS - British Pregnancy Advisory Service",
+    "value_supported": true
+   },
+   "status": "dispute"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "a pregnancy that you feel you are unable to continue with",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "If you discover that you have a pregnancy that you feel you are unable to continue with",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "women and couples who decide to end a pregnancy",
+      "valid": true,
+      "kind": "text",
+      "y": 980,
+      "box": {
+       "x": 62,
+       "y": 980,
+       "w": 780,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "Find a BPAS clinic in your area:",
+      "valid": true,
+      "kind": "text",
+      "y": 805,
+      "box": {
+       "x": 62,
+       "y": 805,
+       "w": 227,
+       "h": 18
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "caring for women and couples who decide to end a pregnancy",
+      "valid": true,
+      "kind": "text",
+      "y": 980,
+      "box": {
+       "x": 62,
+       "y": 980,
+       "w": 780,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "Abortion treatments",
+      "valid": true,
+      "kind": "link",
+      "y": 598,
+      "box": {
+       "x": 370,
+       "y": 598,
+       "w": 213,
+       "h": 45
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b39",
+      "quote": "We are the leading specialists of abortion advice and treatment in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 1806,
+      "box": {
+       "x": 62,
+       "y": 1806,
+       "w": 625,
+       "h": 66
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "British Pregnancy Advisory Service",
+      "valid": true,
+      "kind": "text",
+      "y": 387,
+      "box": {
+       "x": 110,
+       "y": 387,
+       "w": 512,
+       "h": 33
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b37",
+      "quote": "leading abortion care service",
+      "valid": true,
+      "kind": "text",
+      "y": 1634,
+      "box": {
+       "x": 62,
+       "y": 1634,
+       "w": 529,
+       "h": 68
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "British Pregnancy Advisory Service",
+      "valid": true,
+      "kind": "text",
+      "y": 387,
+      "box": {
+       "x": 110,
+       "y": 387,
+       "w": 512,
+       "h": 33
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b39",
+      "quote": "abortion advice and treatment in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 1806,
+      "box": {
+       "x": 62,
+       "y": 1806,
+       "w": 625,
+       "h": 66
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "we will be here to support you to make a decision that is right for you",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "we will be here to support you to make a decision that is right for you",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "taking care of over 100,000 women each year",
+      "valid": true,
+      "kind": "text",
+      "y": 1806,
+      "box": {
+       "x": 62,
+       "y": 1806,
+       "w": 625,
+       "h": 66
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "over 100,000 women each year in 44 reproductive healthcare clinics nationwide"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "taking care of over 100,000 women each year",
+      "valid": true,
+      "kind": "text",
+      "y": 1806,
+      "box": {
+       "x": 62,
+       "y": 1806,
+       "w": 625,
+       "h": 66
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "over 100,000 women each year"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "over 100,000 women each year in 44 reproductive healthcare clinics nationwide"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b44",
+      "quote": "44 clinics across the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2217,
+      "box": {
+       "x": 495,
+       "y": 2217,
+       "w": 169,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "44 clinics across the UK"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "in 44 reproductive healthcare clinics nationwide",
+      "valid": true,
+      "kind": "text",
+      "y": 1806,
+      "box": {
+       "x": 62,
+       "y": 1806,
+       "w": 625,
+       "h": 66
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "44 clinics across the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2217,
+      "box": {
+       "x": 495,
+       "y": 2217,
+       "w": 169,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "44 reproductive healthcare clinics nationwide"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "44 clinics across the UK"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "for more than 55 years",
+      "valid": true,
+      "kind": "text",
+      "y": 980,
+      "box": {
+       "x": 62,
+       "y": 980,
+       "w": 780,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "for more than 55 years",
+      "valid": true,
+      "kind": "text",
+      "y": 980,
+      "box": {
+       "x": 62,
+       "y": 980,
+       "w": 780,
+       "h": 42
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b43",
+      "quote": "Over 55 years experience",
+      "valid": true,
+      "kind": "text",
+      "y": 2217,
+      "box": {
+       "x": 152,
+       "y": 2217,
+       "w": 115,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "Make a donation",
+      "valid": true,
+      "kind": "text",
+      "y": 18,
+      "box": {
+       "x": 1265,
+       "y": 18,
+       "w": 113,
+       "h": 18
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Make a donation",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 1265,
+       "y": 18,
+       "w": 113,
+       "h": 18
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l50",
+      "quote": "Leaving a gift to BPAS in your will",
+      "valid": true,
+      "kind": "link",
+      "y": 4672,
+      "box": {
+       "x": 626,
+       "y": 4672,
+       "w": 206,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Considering abortion?",
+      "valid": true,
+      "kind": "link",
+      "y": 598,
+      "box": {
+       "x": 110,
+       "y": 598,
+       "w": 228,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Considering abortion?"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Considering abortion?",
+      "valid": true,
+      "kind": "link",
+      "y": 598,
+      "box": {
+       "x": 110,
+       "y": 598,
+       "w": 228,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Considering abortion?"
+   },
+   "status": "agreed",
+   "value": "get_help",
+   "label": "Considering abortion?"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "we will be here to support you",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "If you discover that you have a pregnancy that you feel you are unable to continue with",
+      "valid": true,
+      "kind": "text",
+      "y": 442,
+      "box": {
+       "x": 110,
+       "y": 442,
+       "w": 544,
+       "h": 123
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "Find a clinic",
+      "valid": true,
+      "kind": "link",
+      "y": 790,
+      "box": {
+       "x": 321,
+       "y": 790,
+       "w": 183,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "Full-width photo of a smiling nurse in navy scrubs in a clinic, right half; purple text panel on the left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "full-width photo behind a purple text panel: a smiling nurse in navy scrubs in a clinic room, right half",
+      "valid": true,
+      "kind": "image",
+      "y": 290,
+      "box": {
+       "x": 0,
+       "y": 290,
+       "w": 1440,
+       "h": 480
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "smiling nurse in scrubs in a clinic setting",
+      "valid": true,
+      "kind": "image",
+      "y": 290,
+      "box": {
+       "x": 0,
+       "y": 290,
+       "w": 1440,
+       "h": 480
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "nurse in uniform in a clinical setting",
+      "valid": true,
+      "kind": "image",
+      "y": 290,
+      "box": {
+       "x": 0,
+       "y": 290,
+       "w": 1440,
+       "h": 480
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "smiling nurse in a clinic",
+      "valid": true,
+      "kind": "image",
+      "y": 290,
+      "box": {
+       "x": 0,
+       "y": 290,
+       "w": 1440,
+       "h": 480
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "nurse in navy scrubs smiling at the camera",
+      "valid": true,
+      "kind": "image",
+      "y": 290,
+      "box": {
+       "x": 0,
+       "y": 290,
+       "w": 1440,
+       "h": 480
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i11",
+      "note": "staff member at a reception desk talking to a patient",
+      "valid": true,
+      "kind": "image",
+      "y": 1633,
+      "box": {
+       "x": 748,
+       "y": 1633,
+       "w": 630,
+       "h": 354
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i16",
+      "note": "nurse taking a patient's blood pressure",
+      "valid": true,
+      "kind": "image",
+      "y": 2584,
+      "box": {
+       "x": 62,
+       "y": 2584,
+       "w": 630,
+       "h": 354
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b61",
+      "quote": "I did not feel judged, I felt supported",
+      "valid": true,
+      "kind": "text",
+      "y": 3692,
+      "box": {
+       "x": 236,
+       "y": 3692,
+       "w": 969,
+       "h": 88
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b62",
+      "quote": "BPAS patient",
+      "valid": true,
+      "kind": "text",
+      "y": 3818,
+      "box": {
+       "x": 666,
+       "y": 3818,
+       "w": 107,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b61",
+      "quote": "Absolutely brilliant service. I did not feel judged, I felt supported.",
+      "valid": true,
+      "kind": "text",
+      "y": 3692,
+      "box": {
+       "x": 236,
+       "y": 3692,
+       "w": 969,
+       "h": 88
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b62",
+      "quote": "BPAS patient",
+      "valid": true,
+      "kind": "text",
+      "y": 3818,
+      "box": {
+       "x": 666,
+       "y": 3818,
+       "w": 107,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Quick Exit button (and Esc shortcut) pinned to the right edge for user safety, plus a Text Only version and language selector.",
+   "Headline choice: h1 'BPAS - British Pregnancy Advisory Service' is 28px but visually the 25px message paragraph dominates; I coded the paragraph.",
+   "Funding framing: '97%' of patients NHS-funded and price list shown; donations are only a small top-bar link.",
+   "Testimonial carousel shows anonymous 'BPAS patient' quotes; coded as beneficiary_voice, not ev_story, since no event is narrated in the captured slide text.",
+   "Scope is borderline: 'independent healthcare charity' that also campaigns, but main activity is clinic care."
+  ],
+  "coder_b": [
+   "A 'Quick Exit (or press Esc)' tab redirects to a weather site, a safety feature for visitors who may be watched; no code records it.",
+   "The page explains NHS funding eligibility, refers ineligible visitors to another charity (Abortion Support Network), and links to a price list: cost and eligibility information aimed at patients.",
+   "The identity sentence 'independent healthcare charity which for more than 55 years...' is repeated four times down the page.",
+   "Scope is borderline: BPAS calls itself a charity and campaigns on reproductive rights, but the homepage presents it mainly as an NHS-funded clinic provider, so I excluded it as hospital.",
+   "The patient testimonial carousel shows a different slide in the screenshot than the one in Blocks; I cited the Blocks slide, and coded it as voice, not story, because it gives an opinion of the service rather than telling what happened."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

@@ -1,22 +1,14 @@
 {
  "site_id": "arcworld",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
-  "in_scope": true,
-  "reason": "Secular conservation NGO working with faith groups (b9); note b13 says the organisation closed in 2019 and the site is archived."
+  "in_scope": false,
+  "reason": "Archive site of a closed organisation: b13 'ARC has closed after 23 years ... THIS WEBSITE IS NOW ARCHIVED.'",
+  "excluded_as": "inactive"
  },
  "codes": {
-  "headline": {
-   "value": "ARC Alliance of Religions and Conservation",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "name drawn in large white type on the mountain banner image, top left"
-    }
-   ]
-  },
   "says_who": {
    "present": true,
    "evidence": [
@@ -48,19 +40,6 @@
    "present": false,
    "evidence": []
   },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "banner carries the organisation name; beside it a 'What is ARC?' box"
-    },
-    {
-     "ref": "b8",
-     "quote": "What is ARC?"
-    }
-   ]
-  },
   "claim_reach": {
    "present": false,
    "evidence": []
@@ -74,7 +53,7 @@
    "evidence": [
     {
      "ref": "b13",
-     "quote": "ARC has closed after 23 years"
+     "quote": "after 23 years"
     }
    ]
   },
@@ -91,26 +70,26 @@
    "evidence": [
     {
      "ref": "b24",
-     "quote": "Cambodian government last week created a new wildlife sanctuary"
+     "quote": "wildlife sanctuary covering more than 30,000 hectares"
     }
    ]
   },
   "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b20",
-     "quote": "The story of the Indonesian Muslim Conservation Movement"
-    }
-   ]
+   "present": false,
+   "evidence": []
   },
   "ev_activity_numbers": {
    "present": false,
    "evidence": []
   },
   "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b24",
+     "quote": "30,000 hectares"
+    }
+   ]
   },
   "ev_external": {
    "present": false,
@@ -148,25 +127,6 @@
    "present": false,
    "evidence": []
   },
-  "primary_cta": {
-   "value": "learn",
-   "label": "What is ARC?",
-   "evidence": [
-    {
-     "ref": "l8",
-     "quote": "What is ARC?"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "general",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Recent News:"
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -180,29 +140,11 @@
    "evidence": [
     {
      "ref": "b29",
-     "quote": "ARC's founder gives a rare interview"
+     "quote": "ARC's founder"
     },
     {
      "ref": "b28",
      "quote": "Prince Philip on Creation"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "banner photo of snow mountains and sky with the name overlaid"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "mountain landscape under blue sky"
     }
    ]
   },
@@ -211,7 +153,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "photo of faith leaders in robes walking in a procession"
+     "note": "photo of robed religious leaders and officials in a procession"
     }
    ]
   },
@@ -222,13 +164,66 @@
   "beneficiary_voice": {
    "present": false,
    "evidence": []
+  },
+  "headline": {
+   "value": "ARC ALLIANCE OF RELIGIONS AND CONSERVATION",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "logo-style text across the mountain banner, top left"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "organisation name set large in banner"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "mountain and cloud photo banner with organisation name"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "snowy mountains and sky"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "general",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "news list and information, no clear target"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "only text links; no button"
+    }
+   ]
   }
  },
  "observations": [
-  "The site announces that the organisation closed in 2019 and the site is archived; this is the lead news item, not a hero.",
-  "Dated 2018 to 2022 news is the main content, so the page reads as a historical archive.",
-  "Strong presence of a royal founder (Prince Philip) in quotes, a sermon and a letter, used as authority.",
-  "Programme descriptions are in a side panel titled Key ARC initiatives, written in past tense for some programmes.",
-  "Outcome claim cited is a government sanctuary decision that ARC 'supported', which is a weak attribution."
+  "Closure notice is the first news item, not a banner; the page otherwise reads as a live site with a 2019-2022 news feed.",
+  "Faith-based environmental alliance: the work is brokering links between religious bodies and conservation groups, a theme no code captures.",
+  "Royal figure (Prince Philip) as founder is featured with a quote and interview, and a UN Secretary-General quote about faith communities.",
+  "Legacy framing: programmes are presented as continuing under other bodies (FaithInvest, WWF)."
  ]
 }

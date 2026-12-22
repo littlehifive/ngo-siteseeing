@@ -1,0 +1,238 @@
+{
+ "site_id": "fightbladdercancer",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Patient-support and advocacy charity: b24 says it is a UK bladder cancer charity run by survivors that supports anyone affected."
+ },
+ "codes": {
+  "headline": {
+   "value": "WE ARE HERE FOR YOU!",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "WE ARE HERE FOR YOU!"
+    }
+   ]
+  },
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b24",
+     "quote": "founded and run by bladder cancer survivors and their families"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "join our private forum"
+    },
+    {
+     "ref": "b24",
+     "quote": "campaign to influence policy"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b24",
+     "quote": "UK-based bladder cancer charity"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l10",
+     "quote": "Donate"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l24",
+     "quote": "Volunteering"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l28",
+     "quote": "monthly newsletter"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "collage of photos of people in orange T-shirts"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s2",
+     "note": "mosaic of faces includes a child in costume and a baby, upper right of the face wall"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "solution",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "WE ARE HERE FOR YOU!"
+    },
+    {
+     "ref": "b11",
+     "quote": "join our private forum"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "get_help",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Email us, join our private forum, or call us on 01844 351621."
+    }
+   ],
+   "label": "Email us"
+  },
+  "primary_audience": {
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "WE ARE HERE FOR YOU!"
+    },
+    {
+     "ref": "b12",
+     "quote": "GO STRAIGHT TO THE INFORMATION YOU NEED"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "grid of about 24 snapshots of people in orange T-shirts, fundraisers and supporters"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "supporters",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "collage of people in orange Fight Bladder Cancer shirts at events and challenges"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "Page is built as a support route: three signposts by situation (concerned, just diagnosed, living with it) with plain-language links.",
+  "First screen is a collage of supporter selfies and a green 'We are here for you' band with a phone number, rather than a headline and button.",
+  "'Real Stories' is in the main menu, but only as a generic label, so ev_story is false.",
+  "Footer carries a long medical-disclaimer note and charity registration numbers for Scotland, England and Wales.",
+  "A hand-drawn word cloud of patient worries (good news, sex, work) introduces the private forum."
+ ]
+}

@@ -6,7 +6,7 @@
 - meta description: Microfinance loans, insurance and training empower over 19 million people to work their way out of global poverty. Learn what we do â€“ and how you can help.
 - html lang: en_GB
 - page height: 5367 px (first screen is y < 900)
-- captured: 2026-12-22T00:02:03+00:00
+- captured: 2026-12-22T04:04:05+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 5 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

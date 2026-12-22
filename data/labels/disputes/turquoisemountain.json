@@ -1,0 +1,77 @@
+{
+ "site_id": "turquoisemountain",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "We are supporting craftsmanship, training and health.",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "We are supporting craftsmanship, training and health.",
+      "valid": true,
+      "y": 653,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Turquoise Mountain",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "wordmark 'Turquoise Mountain' with hexagon logo centred over the hero photo; no text block holds it",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_money": {
+   "question": "Does the homepage give a money figure about the organisation's scale?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "$41M",
+      "valid": true,
+      "y": 2417,
+      "position": "lower"
+     },
+     {
+      "ref": "b32",
+      "quote": "In crafts sold",
+      "valid": true,
+      "y": 2481,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "leadership": {
+   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Founded in 2006 by His Majesty King Charles III",
+      "valid": true,
+      "y": 2011,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

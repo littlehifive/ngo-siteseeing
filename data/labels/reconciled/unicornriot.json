@@ -1,0 +1,1099 @@
+{
+ "site_id": "unicornriot",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Non-profit independent news and media outlet: b71 calls it a decentralized, educational non-profit media organization; the page is a news feed, not programme delivery or an advocacy campaign.",
+   "excluded_as": "other"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Non-profit news outlet: b71 calls it an 'educational non-profit media organization' and the homepage is a paginated news feed, not programme delivery or advocacy by the organisation.",
+   "excluded_as": "other"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "Unicorn Riot reports underrepresented stories",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "Unicorn Riot reports underrepresented stories and sheds light on alternative perspectives and systems.",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Water Protector Speaks of Mining and Pipeline Pollution in Wisconsin",
+      "valid": true,
+      "kind": "text",
+      "y": 212,
+      "box": {
+       "x": 1153,
+       "y": 212,
+       "w": 252,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l43",
+      "quote": "Unicorn Riot in Greece",
+      "valid": true,
+      "kind": "link",
+      "y": 1725,
+      "box": {
+       "x": 278,
+       "y": 1725,
+       "w": 200,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "We aim to provide an accessible platform for diverse stories",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "We aim to provide an accessible platform for diverse stories, communities and media makers through free, nonprofit news.",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "agreed",
+   "value": "news"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "Born from the Internet in 2015",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b71",
+      "quote": "Born from the Internet in 2015",
+      "valid": true,
+      "kind": "text",
+      "y": 4258,
+      "box": {
+       "x": 68,
+       "y": 4258,
+       "w": 843,
+       "h": 115
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Your Source For Independent Media – No Ads or Paywalls – Audience Supported",
+      "valid": true,
+      "kind": "link",
+      "y": 15,
+      "box": {
+       "x": 20,
+       "y": 15,
+       "w": 488,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l12",
+      "quote": "DONATE & STORE",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 551,
+       "y": 44,
+       "w": 168,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Your Source For Independent Media – No Ads or Paywalls – Audience Supported",
+      "valid": true,
+      "kind": "link",
+      "y": 15,
+      "box": {
+       "x": 20,
+       "y": 15,
+       "w": 488,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l12",
+      "quote": "DONATE & STORE",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 551,
+       "y": 44,
+       "w": 168,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i43",
+      "note": "full-width purple banner 'PRESERVE FREE PRESS UNICORN RIOT' with a DONATE badge",
+      "valid": true,
+      "kind": "image",
+      "y": 3658,
+      "box": {
+       "x": 120,
+       "y": 3658,
+       "w": 1200,
+       "h": 200
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b73",
+      "quote": "Sign Up for Our Newsletter!",
+      "valid": true,
+      "kind": "text",
+      "y": 4498,
+      "box": {
+       "x": 79,
+       "y": 4498,
+       "w": 255,
+       "h": 31
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b73",
+      "quote": "Sign Up for Our Newsletter!",
+      "valid": true,
+      "kind": "text",
+      "y": 4498,
+      "box": {
+       "x": 79,
+       "y": 4498,
+       "w": 255,
+       "h": 31
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "View UR's Media Gallery with Videos, Films, and Livestream posts",
+      "valid": true,
+      "kind": "link",
+      "y": 273,
+      "box": {
+       "x": 504,
+       "y": 273,
+       "w": 431,
+       "h": 34
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "View UR's Media Gallery with Videos, Films, and Livestream posts"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "View UR's Media Gallery with Videos, Films, and Livestream posts",
+      "valid": true,
+      "kind": "link",
+      "y": 273,
+      "box": {
+       "x": 504,
+       "y": 273,
+       "w": 431,
+       "h": 34
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "View UR's Media Gallery with Videos, Films, and Livestream posts"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "View UR's Media Gallery with Videos, Films, and Livestream posts"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Journalist Covering Spill on Line 5 Pipeline was Arrested and Charged",
+      "valid": true,
+      "kind": "text",
+      "y": 597,
+      "box": {
+       "x": 48,
+       "y": 597,
+       "w": 427,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "strip of five video thumbnails with previous/next arrows above three large story photos",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three large featured-story photos across the middle of the screen, below a thin media-gallery slider strip with arrows",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "security guard and police leading a handcuffed person away",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 48,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "police officers leading away a handcuffed person on a misty road",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 48,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "police and handcuffed person",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 48,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i13",
+      "note": "man in scrubs beside court documents",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 960,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "police officers escorting an arrested person",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 48,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i13",
+      "note": "portrait of a man in scrubs beside charging documents",
+      "valid": true,
+      "kind": "image",
+      "y": 335,
+      "box": {
+       "x": 960,
+       "y": 335,
+       "w": 432,
+       "h": 243
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i20",
+      "note": "a young girl hugging a released man in the Bobo story photo",
+      "valid": true,
+      "kind": "image",
+      "y": 930,
+      "box": {
+       "x": 48,
+       "y": 930,
+       "w": 432,
+       "h": 243
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i20",
+      "note": "photo of Deaunteze Bobo's release with a young girl in the lower left",
+      "valid": true,
+      "kind": "image",
+      "y": 930,
+      "box": {
+       "x": 48,
+       "y": 930,
+       "w": 432,
+       "h": 243
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The homepage is a pure news feed: dated story cards in a grid, with no hero message about the organisation.",
+   "Series and topic landing pages (ICE in Minnesota, Palestine, George Floyd Uprising, far-right investigations) are shown as thumbnail tiles, a topic-led navigation no code captures.",
+   "Donation framing is 'Preserve Free Press' and 'No ads or paywalls - audience supported', an independence-from-corporate-funding pitch.",
+   "Pagination (page 1 of 108) and a merch store link show a media-site structure.",
+   "Footer discloses that all funding comes from grants and the audience and a CC licence, as transparency signals without a financials link."
+  ],
+  "coder_b": [
+   "The homepage is a news index (page 1 of 108) with a media-gallery slider and topic desks (ICE in Minnesota, Palestine, George Floyd Uprising, far-right investigations) instead of a programme description.",
+   "The funding model is the top-bar tagline: 'No Ads or Paywalls – Audience Supported', linked to the donate page; the merch store sits under the same menu item as donations.",
+   "The footer states its legal form (registered 501(c)(3)), its funding sources (grants and audience) and a Creative Commons licence for all its media.",
+   "The page links to nine social and funding platforms (Mastodon, Bluesky, Patreon, RSS and others) at both top and bottom.",
+   "I treated nonprofit journalism as out of scope ('other'); says_where cites the 'Unicorn Riot in Greece' series because the news datelines describe events rather than the organisation's own work."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "site_id": "soulcity",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "fully respects the rights of girls, women and gender minorities",
+      "valid": true,
+      "y": 2558,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "embedded YouTube video titled 'About Soul City Institute for Social Justice' fills the first screen; no page headline above the fold",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is an embedded YouTube video with a small sign-up pop-up; no headline text",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
+   "A": {
+    "present": true,
+    "value": "reached over 80% of South Africa",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "we have reached over 80% of South Africa",
+      "valid": true,
+      "y": 3037,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   }
+  },
+  "ask_newsletter": {
+   "question": "Does the homepage offer an email or newsletter sign-up?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "Be part of the movement",
+      "valid": true,
+      "y": 485,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero is a YouTube player with a 'Watch on YouTube' button at lower right; the centre play control sits behind the small pop-up",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "DONATE",
+      "valid": true,
+      "y": 16,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

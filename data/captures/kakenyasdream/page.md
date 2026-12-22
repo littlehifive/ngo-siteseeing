@@ -6,7 +6,7 @@
 - meta description: Kakenya's Dream invests in girls as agents of change through education, health, and skills development programs. Discover our mission today.
 - html lang: en-US
 - page height: 6343 px (first screen is y < 900)
-- captured: 2026-12-22T00:16:14+00:00
+- captured: 2026-12-22T04:16:38+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

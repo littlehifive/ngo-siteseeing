@@ -5,9 +5,10 @@
 - title: Pratham – Every Child In School and Learning Well
 - html lang: en-US
 - page height: 5848 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:27+00:00
+- captured: 2026-12-22T04:15:58+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 63 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/pratham/seg/)
 
@@ -78,39 +79,37 @@ b52 | y=4419 | 20px h2 main | Pratham named in top-five finalists of MacArthur F
 b53 | y=4490 | 16px main | Pratham’s selection as a top-five finalist highlights TaRL’s potential to address foundational learning challenges across communities and education systems globally.
 b54 | y=4419 | 20px h2 main | The Power of Entrepreneurial Women
 b55 | y=4490 | 16px main | The article highlights Pratham’s Second Chance Programme and the importance of education and skills in expanding opportunities for women.
-b56 | y=4419 | 20px h2 main | Helping Children Learn in a Changing World
-b57 | y=4490 | 16px main | The article explores how TaRL can adapt to diverse contexts while keeping children’s learning levels at the centre of instruction.
-b58 | y=4770 | 26px main ->l31 | View All
-b59 | y=4937 | 42px h2 main | Our Partners
-b60 | y=5193 | 42px h2 main | Other Websites
-b61 | y=5509 | 14px h3 footer | About Us
-b62 | y=5539 | 14px footer ->l35 | Our story
-b63 | y=5569 | 14px footer ->l36 | Board
-b64 | y=5599 | 14px footer ->l37 | Leadership
-b65 | y=5629 | 14px footer ->l38 | Awards & Recognition
-b66 | y=5509 | 14px h3 footer | Programs
-b67 | y=5539 | 14px footer ->l39 | Education
-b68 | y=5569 | 14px footer ->l40 | Pratham-Jameel Second Chance Program
-b69 | y=5619 | 14px footer ->l41 | Youth & Skilling
-b70 | y=5649 | 14px footer ->l42 | Digital Initiatives
-b71 | y=5679 | 14px footer ->l43 | Annual Status of Education Report
-b72 | y=5509 | 14px h3 footer | Get Involved
-b73 | y=5539 | 14px footer ->l44 | Work with Us
-b74 | y=5569 | 14px footer ->l45 | Our Partners
-b75 | y=5618 | 14px h3 footer | Resources
-b76 | y=5648 | 14px footer ->l46 | Stories of Change
-b77 | y=5678 | 14px footer ->l47 | Publications and Reports
-b78 | y=5512 | 14px footer | Delhi Office
-b79 | y=5544 | 14px footer | B- 4/59, Safdarjung Enclave 1st Floor, New Delhi - 110 029 Email: Contact number: 01141651638
-b80 | y=5582 | 14px footer ->l48 | info@pratham.org
-b81 | y=5509 | 14px footer | Mumbai Office
-b82 | y=5539 | 14px footer | Y.B. Chavan Center, 4th Floor, Gen. J. Bhosale Marg. Nariman Point Mumbai, Maharashtra - 400021 Email: Contact number:, , ,
-b83 | y=5596 | 14px footer ->l49 | info@pratham.org
-b84 | y=5634 | 14px footer ->l50 | 022 – 35130731
-b85 | y=5634 | 14px footer ->l51 | 022 – 35130732
-b86 | y=5653 | 14px footer ->l52 | 022 – 35130733
-b87 | y=5653 | 14px footer ->l53 | 022 – 35130734
-b88 | y=5805 | 16px main ->l54 | Privacy Guidelines
+b56 | y=4770 | 26px main ->l31 | View All
+b57 | y=4937 | 42px h2 main | Our Partners
+b58 | y=5193 | 42px h2 main | Other Websites
+b59 | y=5509 | 14px h3 footer | About Us
+b60 | y=5539 | 14px footer ->l35 | Our story
+b61 | y=5569 | 14px footer ->l36 | Board
+b62 | y=5599 | 14px footer ->l37 | Leadership
+b63 | y=5629 | 14px footer ->l38 | Awards & Recognition
+b64 | y=5509 | 14px h3 footer | Programs
+b65 | y=5539 | 14px footer ->l39 | Education
+b66 | y=5569 | 14px footer ->l40 | Pratham-Jameel Second Chance Program
+b67 | y=5619 | 14px footer ->l41 | Youth & Skilling
+b68 | y=5649 | 14px footer ->l42 | Digital Initiatives
+b69 | y=5679 | 14px footer ->l43 | Annual Status of Education Report
+b70 | y=5509 | 14px h3 footer | Get Involved
+b71 | y=5539 | 14px footer ->l44 | Work with Us
+b72 | y=5569 | 14px footer ->l45 | Our Partners
+b73 | y=5618 | 14px h3 footer | Resources
+b74 | y=5648 | 14px footer ->l46 | Stories of Change
+b75 | y=5678 | 14px footer ->l47 | Publications and Reports
+b76 | y=5512 | 14px footer | Delhi Office
+b77 | y=5544 | 14px footer | B- 4/59, Safdarjung Enclave 1st Floor, New Delhi - 110 029 Email: Contact number: 01141651638
+b78 | y=5582 | 14px footer ->l48 | info@pratham.org
+b79 | y=5509 | 14px footer | Mumbai Office
+b80 | y=5539 | 14px footer | Y.B. Chavan Center, 4th Floor, Gen. J. Bhosale Marg. Nariman Point Mumbai, Maharashtra - 400021 Email: Contact number:, , ,
+b81 | y=5596 | 14px footer ->l49 | info@pratham.org
+b82 | y=5634 | 14px footer ->l50 | 022 – 35130731
+b83 | y=5634 | 14px footer ->l51 | 022 – 35130732
+b84 | y=5653 | 14px footer ->l52 | 022 – 35130733
+b85 | y=5653 | 14px footer ->l53 | 022 – 35130734
+b86 | y=5805 | 16px main ->l54 | Privacy Guidelines
 
 ## Links and buttons
 
@@ -193,20 +192,17 @@ i7 | y=3057 | 1440x599 | main img | (no alt) | pratham-01-1536x639.png
 i8 | y=3706 | 244x183 | main img | (no alt) | sanjana.jpg
 i9 | y=3706 | 244x183 | main img | (no alt) | Lata-profile2.jpg
 i10 | y=3706 | 244x183 | main img | (no alt) | case-story-website-profile-photos-2.jpg.jpeg
-i11 | y=5012 | 199x100 | main img | sulzer | sulzer-160x100.jpg
-i12 | y=5012 | 199x100 | main img | 34 | 34-160x100.jpg
-i13 | y=5012 | 199x100 | main img | 33 | 33-160x100.jpg
-i14 | y=5012 | 199x100 | main img | 32 | 32-160x100.jpg
-i15 | y=5012 | 199x100 | main img | 31 | 31-160x100.jpg
-i16 | y=5012 | 199x100 | main img | 30 | 30-160x100.jpg
-i17 | y=5012 | 199x100 | main img | 29 | 29-160x100.jpg
-i18 | y=5012 | 199x100 | main img | 28 | 28-160x100.jpg
-i19 | y=5012 | 199x100 | main img | 27 | 27-160x100.jpg
-i20 | y=5269 | 73x70 | main img ->l32 | aser | aser.jpg
-i21 | y=5269 | 227x70 | main img ->l33 | Pratham Infotech Foundation | info-foundation.png
-i22 | y=5269 | 160x70 | main img | (no alt) | pratham-shah-centre2.png
-i23 | y=5269 | 176x70 | main img ->l34 | Pratham-International | Pratham-International.png
-i24 | y=802 | 553x400 | main video | Pratham&apos;s Mission & Vision – Strong Foundations Begin Here. Strong Futures Begin Now. | PjkunMJyXos
-i25 | y=1268 | 1440x533 | main background | (no alt) | Yellow-bg.webp
-i26 | y=2348 | 1440x1308 | main background | (no alt) | Progresso-o-meter-photo-05-05-05.jpg
-i27 | y=4328 | 1440x552 | main background | (no alt) | Whats-New.jpg
+i11 | y=5012 | 199x100 | main img | 33 | 33-160x100.jpg
+i12 | y=5012 | 199x100 | main img | 32 | 32-160x100.jpg
+i13 | y=5012 | 199x100 | main img | 31 | 31-160x100.jpg
+i14 | y=5012 | 199x100 | main img | 30 | 30-160x100.jpg
+i15 | y=5012 | 199x100 | main img | 29 | 29-160x100.jpg
+i16 | y=5012 | 199x100 | main img | 28 | 28-160x100.jpg
+i17 | y=5269 | 73x70 | main img ->l32 | aser | aser.jpg
+i18 | y=5269 | 227x70 | main img ->l33 | Pratham Infotech Foundation | info-foundation.png
+i19 | y=5269 | 160x70 | main img | (no alt) | pratham-shah-centre2.png
+i20 | y=5269 | 176x70 | main img ->l34 | Pratham-International | Pratham-International.png
+i21 | y=802 | 553x400 | main video | Pratham&apos;s Mission & Vision – Strong Foundations Begin Here. Strong Futures Begin Now. | PjkunMJyXos
+i22 | y=1268 | 1440x533 | main background | (no alt) | Yellow-bg.webp
+i23 | y=2348 | 1440x1308 | main background | (no alt) | Progresso-o-meter-photo-05-05-05.jpg
+i24 | y=4328 | 1440x552 | main background | (no alt) | Whats-New.jpg

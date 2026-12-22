@@ -1,0 +1,96 @@
+{
+ "site_id": "carolinaforkibera",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Empowering youth In Slums for 25 years",
+      "valid": true,
+      "y": 233,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Empowering youth In Slums for 25 years",
+      "valid": true,
+      "y": 233,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ev_story": {
+   "question": "Does the homepage tell or link to an individual's story?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b44",
+      "quote": "Built for Kibera, Led by Kibera: The Story of CreaKids Sports Centre",
+      "valid": true,
+      "y": 2656,
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "Beyond the Statistics, Kenya’s Teenage Mothers Reclaim Their Stories",
+      "valid": true,
+      "y": 3275,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l69",
+      "quote": "Candid & Charity Navigator Rating",
+      "valid": true,
+      "y": 9734,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Read their powerful stories and spread their messages.",
+      "valid": true,
+      "y": 905,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

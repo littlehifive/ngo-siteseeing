@@ -1,0 +1,85 @@
+{
+  "site_id": "ran",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Environmental advocacy NGO: b19 'Take action against the companies and industries driving deforestation' and b61 Community Action Grants for frontline groups."},
+  "codes": {
+    "headline": {"value": "Rainforest Action Network", "evidence": [{"ref": "b15", "quote": "Rainforest Action Network"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b105", "quote": "the fight to protect rainforests"},
+      {"ref": "b32", "quote": "supports Indigenous and frontline communities"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "We leverage our globally-recognized research and reports, peaceful protest, narrative savvy, and high-level corporate negotiations"},
+      {"ref": "b61", "quote": "RAN’s Community Action Grants provides direct and rapid funding for people fighting in their own communities"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b63", "quote": "2023 Asia"},
+      {"ref": "b65", "quote": "2023 South America"},
+      {"ref": "i8", "note": "RAN Japan logo (Rainforest Action Network Japan) over a protest photo, linking to japan.ran.org"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "l38", "quote": "Mission and Values"}]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b15", "quote": "Rainforest Action Network"},
+      {"ref": "b16", "quote": "Fighting for People and Planet"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l2", "quote": "DONATE"},
+      {"ref": "b105", "quote": "Help us raise $100,000 before December 31. And when you give, every dollar will be MATCHED"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "l3", "quote": "TAKE ACTION"},
+      {"ref": "b20", "quote": "Tell Banks & Insurers: Rule out CP2"}
+    ]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b73", "quote": "Join Us."},
+      {"ref": "l34", "quote": "Sign me up!"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "l2", "quote": "DONATE"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b105", "quote": "DOUBLE your impact! Help us raise $100,000 before December 31."},
+      {"ref": "l7", "quote": "Give"}
+    ]},
+    "financials": {"present": true, "evidence": [{"ref": "l51", "quote": "Financial and Annual Reports"}]},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "b53", "quote": "RAN Annual Report 2025"},
+      {"ref": "l51", "quote": "Financial and Annual Reports"}
+    ]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i14", "note": "full-width autoplaying background video behind the name and slogan, dimmed under a donation pop-up that covers well under half the first screen"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "dimmed aerial view of cleared ground with stacked timber behind the pop-up; continues into the top of s1 as a logging yard"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i19", "note": "photo of Waorani leader Nemonte Nenquimo in headdress with other Waorani women"},
+      {"ref": "s6", "note": "grantee photo cards showing community groups, a march and a forest team"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "s6", "note": "Conservación Alto Amazonas card, centre left: group photo with small children sitting in front"}]},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b59", "quote": "Our fight is not just a fight about oil. This is a fight about different ways of living."},
+      {"ref": "b60", "quote": "Waorani Indigenous leader from the Ecuadorian Amazon"}
+    ]}
+  },
+  "observations": [
+    "Campaign cards name corporate and financial targets (banks, insurers, MUFG) rather than governments; the organisation defines itself by the companies it pressures.",
+    "A year-end matched-gift pop-up with preset amounts and a 1-of-4 step form opens over the hero on load.",
+    "A numbered four-step 'Our strategy works. Here's how.' section sets out the theory of change; 'And we win' asserts success without naming any specific result, so outcome_claim was coded false.",
+    "Flagship research reports are promoted as separately branded microsites (Forests & Finance, Banking on Climate Chaos) with their own logos and Visit buttons.",
+    "Regranting to frontline groups appears as a carousel of grantee cards labelled by year and region; the Nemonte Nenquimo quote was coded as a voice of people served because the page frames her as a frontline partner it supports.",
+    "The footer states that staff are unionised ('Union Strong'), an unusual labour signal on an NGO homepage."
+  ]
+}

@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy and citizen-agency NGO: b10 'Twaweza works on enabling citizens to exercise agency and governments to be more open and responsive in Tanzania, Kenya and Uganda'.",
-   "coder_b": "Advocacy and programme NGO: b10 says it works on enabling citizens to exercise agency and governments to be more open in Tanzania, Kenya and Uganda, and it runs programmes such as KiuFunza (b34) and the Sauti za Wananchi survey (b28)."
+   "coder_a": "Advocacy and programme NGO: b10 says it enables citizens' agency and more responsive governments in Tanzania, Kenya and Uganda.",
+   "coder_b": "East African civic advocacy and programme NGO: b10 says it enables citizens to exercise agency and governments to be more open in Tanzania, Kenya and Uganda, and b34 describes its KiuFunza teacher programme."
   }
  },
  "codes": {
@@ -15,7 +15,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "large white heading on the left of the hero photo; the block text 'TRANSFORMATION, POWERED BY CITIZENS' is on another carousel slide not visible",
+     "note": "white bold text 'STRATEGY 2024-2027' over the hero photo, left of centre",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -27,7 +27,7 @@
     },
     {
      "ref": "s0",
-     "note": "carousel slide visible in s0: white 41px text 'STRATEGY 2024-2027' at left over the photo, above a 'READ OUR NEW STRATEGY' button; Blocks hold a different slide (b8)",
+     "note": "large white text 'STRATEGY 2024-2027' over the hero photo, left of centre; Blocks list another slide ('Transformation, powered by citizens')",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -40,16 +40,22 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b10 names 'citizens ... in Tanzania, Kenya and Uganda' and b31 'East African citizens with special attention on women, youth and other marginalised people', groups with a place or situation qualifier that the organisation works for.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
+    {
+     "ref": "b31",
+     "quote": "other marginalised people",
+     "kind": "text",
+     "box": {
+      "x": 540,
+      "y": 2007,
+      "w": 360,
+      "h": 131
+     },
+     "position": "lower"
+    },
     {
      "ref": "b10",
      "quote": "enabling citizens to exercise agency and governments to be more open and responsive in Tanzania, Kenya and Uganda",
@@ -83,7 +89,7 @@
    "evidence": [
     {
      "ref": "b34",
-     "quote": "Motivating teachers through measuring and rewarding individual performance",
+     "quote": "Motivating teachers through measuring and rewarding individual performance - cash for results.",
      "kind": "text",
      "box": {
       "x": 930,
@@ -95,7 +101,7 @@
     },
     {
      "ref": "b28",
-     "quote": "unique access to data that provide insight into the real-time experiences and views of citizens",
+     "quote": "Sauti za Wananchi offers, in particular to policy-makers, the media and the public, unique access to data that provide insight into the real-time experiences and views of citizens.",
      "kind": "text",
      "box": {
       "x": 150,
@@ -126,7 +132,7 @@
    "evidence": [
     {
      "ref": "b10",
-     "quote": "in Tanzania, Kenya and Uganda",
+     "quote": "Tanzania, Kenya and Uganda",
      "kind": "text",
      "box": {
       "x": 150,
@@ -138,7 +144,7 @@
     },
     {
      "ref": "b10",
-     "quote": "in Tanzania, Kenya and Uganda",
+     "quote": "Tanzania, Kenya and Uganda",
      "kind": "text",
      "box": {
       "x": 150,
@@ -162,7 +168,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "'STRATEGY 2024-2027' with a 'READ OUR NEW STRATEGY' button",
+     "note": "'STRATEGY 2024-2027' with a 'Read our new strategy' button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -174,7 +180,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero slide announces 'STRATEGY 2024-2027' with a 'READ OUR NEW STRATEGY' button: a strategy document launch",
+     "note": "hero text 'STRATEGY 2024-2027' with a 'Read our new strategy' button, launching the new strategy",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -243,13 +249,7 @@
    "evidence": []
   },
   "ev_external": {
-   "status": "refereed",
-   "reason": "b19 is a call for proposals inviting firms to bid for a future evaluation, not a reference to an existing independent evaluation or study assessing the work.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_a",
+   "status": "agreed",
    "present": false,
    "position": "absent",
    "evidence": []
@@ -297,35 +297,17 @@
    "evidence": []
   },
   "ask_newsletter": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "l32",
-     "quote": "NEWSLETTER",
-     "kind": "link",
-     "box": {
-      "x": 150,
-      "y": 2569,
-      "w": 263,
-      "h": 40
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l32",
-     "quote": "NEWSLETTER",
-     "kind": "link",
-     "box": {
-      "x": 150,
-      "y": 2569,
-      "w": 263,
-      "h": 40
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "uncertain"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "primary_cta": {
    "status": "agreed",
@@ -334,7 +316,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "white pill button 'READ OUR NEW STRATEGY' under the heading, left of the hero",
+     "note": "white pill button 'READ OUR NEW STRATEGY' under the hero text",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -346,7 +328,7 @@
     },
     {
      "ref": "s0",
-     "note": "white pill button 'READ OUR NEW STRATEGY' under the hero headline at left, the largest button on the first screen",
+     "note": "large white pill button 'READ OUR NEW STRATEGY' under the hero text; not in the Links list",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -363,20 +345,20 @@
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b14",
-     "quote": "Call for Proposals: 2026 External Audit of Twaweza East Africa’s Uganda Office",
+     "ref": "b10",
+     "quote": "governments to be more open and responsive",
      "kind": "text",
      "box": {
       "x": 150,
-      "y": 1387,
-      "w": 779,
-      "h": 31
+      "y": 738,
+      "w": 1118,
+      "h": 52
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b28",
-     "quote": "in particular to policy-makers, the media and the public",
+     "quote": "policy-makers, the media and the public",
      "kind": "text",
      "box": {
       "x": 150,
@@ -387,13 +369,25 @@
      "position": "lower"
     },
     {
-     "ref": "b15",
-     "quote": "invites qualified, independent audit firms to submit proposals",
+     "ref": "s0",
+     "note": "hero promotes the organisation's 2024-2027 strategy document",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b28",
+     "quote": "in particular to policy-makers, the media and the public",
      "kind": "text",
      "box": {
       "x": 150,
-      "y": 1430,
-      "w": 328,
+      "y": 2007,
+      "w": 350,
       "h": 75
      },
      "position": "lower"
@@ -422,6 +416,18 @@
       "h": 18
      },
      "position": "lower"
+    },
+    {
+     "ref": "l26",
+     "quote": "ANNUAL REPORT 2024",
+     "kind": "link",
+     "box": {
+      "x": 540,
+      "y": 2153,
+      "w": 177,
+      "h": 47
+     },
+     "position": "one_click"
     },
     {
      "ref": "b30",
@@ -461,7 +467,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-width photo of two schoolchildren in red jumpers walking on a road beside a truck",
+     "note": "full-width photo of two schoolboys on a road with a truck",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -473,7 +479,7 @@
     },
     {
      "ref": "s0",
-     "note": "full-width photo of two schoolboys in red sweaters walking along a misty road beside a truck, filling the hero; no slide controls visible",
+     "note": "full-width photo of two schoolboys in red sweaters walking along a road beside a truck, top two-thirds of the screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -486,34 +492,17 @@
    ]
   },
   "hero_subject": {
-   "status": "agreed",
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "two schoolchildren in red uniform jumpers",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "two schoolchildren in uniform, matching the education work (KiuFunza) and citizens it serves",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "people_pictured": {
    "status": "agreed",
@@ -522,7 +511,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "two schoolchildren in the hero photo",
+     "note": "two schoolboys in red jumpers walking on a road, full hero photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -534,7 +523,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero photo of two schoolboys in red sweaters with more pupils behind",
+     "note": "hero photo of two schoolboys in uniform",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -546,22 +535,10 @@
     },
     {
      "ref": "i3",
-     "note": "seated crowd of adults at a community meeting",
+     "note": "photo of a crowded community meeting hall",
      "kind": "image",
      "box": {
       "x": 150,
-      "y": 985,
-      "w": 350,
-      "h": 350
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i4",
-     "note": "small child with a backpack walking up a misty dirt road",
-     "kind": "image",
-     "box": {
-      "x": 530,
       "y": 985,
       "w": 350,
       "h": 350
@@ -577,7 +554,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "two schoolchildren in uniform, about 12 to 14 years old",
+     "note": "two schoolboys in uniform with school bags; more pupils in the background",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -589,7 +566,7 @@
     },
     {
      "ref": "s0",
-     "note": "schoolboys in primary-school uniforms in the hero, about 12, with smaller pupils in the background",
+     "note": "hero schoolboys in primary-school uniform who appear about 11 to 12",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -601,7 +578,7 @@
     },
     {
      "ref": "i4",
-     "note": "a young child of about seven walking to school",
+     "note": "small child with a backpack walking up a misty dirt road",
      "kind": "image",
      "box": {
       "x": 530,
@@ -622,24 +599,25 @@
  },
  "observations": {
   "coder_a": [
-   "The hero is a carousel slide about the 2024-2027 strategy; the tagline 'TRANSFORMATION, POWERED BY CITIZENS' sits in a hidden slide, so the headline depends on the capture moment.",
-   "Blog section is full of procurement notices (audit, evaluation, web design consultancy), which makes the page read as written for contractors.",
-   "Abstract language ('citizen agency', 'systems change', 'civic space') with few concrete activities; the ten million figure in the annual report text is a target and not a reach claim.",
-   "No donation ask: funded by institutions, and the page has no supporter calls to action."
+   "Hero text 'STRATEGY 2024-2027' is drawn in the image layer; Blocks list another slide's text (b8 'TRANSFORMATION, POWERED BY CITIZENS') as first, so the hero is likely a slider.",
+   "Page has no donation ask; the blog section shows calls for proposals and consultancies (procurement notices), which signals an institutional audience.",
+   "Highlights section presents three programmes (Sauti za Wananchi, Annual Report, KiuFunza) with data-graphic thumbnails.",
+   "The footer groups social links by country (Tanzania, Kenya, Uganda, Regional) rather than by platform.",
+   "Newsletter link goes to an email archive, not a sign-up form, so ask_newsletter is false."
   ],
   "coder_b": [
-   "The hero is a slider: s0 shows 'STRATEGY 2024-2027', the DOM text (b8) holds 'TRANSFORMATION, POWERED BY CITIZENS', and the full-page capture shows a third slide (a woman at a sewing machine). No controls are visible, so hero_media is photo; the coded headline follows s0.",
-   "The 'From our blog' feed is all procurement notices (external audit, external evaluation, website consultancy), so the newest homepage content speaks to contractors, not donors or citizens.",
-   "ev_external was coded true from a call for proposals for an independent evaluation of KiuFunza: it refers to an evaluation being commissioned, not to findings, a case the codebook does not separate.",
-   "The menu is organised by strategic outcome ('Demonstrating Citizen Agency', 'Amplifying Citizen Voices', 'Protecting Civic Space', 'Learning By Doing') rather than by programme or audience.",
-   "The name is explained in its own language ('Twaweza means \"we can make it happen\" in Swahili'), and the footer splits social channels by country (Tanzania, Kenya, Uganda, Regional).",
-   "No donate ask of any kind; the NEWSLETTER footer link goes to a Mailchimp archive rather than a sign-up form, counted as a newsletter link."
+   "The hero is a slider without visible controls: Blocks hold 'TRANSFORMATION, POWERED BY CITIZENS' while s0 shows 'STRATEGY 2024-2027' and a 'Read our new strategy' button that is missing from the Links list; headline and primary_cta are coded from s0.",
+   "There is no donation ask of any kind; the page addresses policy-makers, media and consultants rather than individual givers.",
+   "The blog strip is all procurement notices (an external audit, an external evaluation of KiuFunza, website development), so 'From our blog' works as a tender board.",
+   "The menu is organised by strategic outcome areas (Demonstrating Citizen Agency, Amplifying Citizen Voices, Protecting Civic Space, Learning By Doing), and the name's Swahili meaning ('we can make it happen') is explained in the intro.",
+   "A KiuFunza highlight image carries a bar chart ('Is my teacher at school?', 66% to 73%) without saying whether the change comes from the programme, so it is not counted as an outcome number.",
+   "Footer social icons for Tanzania, Kenya, Uganda and Regional render as empty boxes (an icon font failure)."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

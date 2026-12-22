@@ -1,0 +1,993 @@
+{
+ "site_id": "atkinsonfoundation",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Grantmaking foundation: b11 calls itself 'a philanthropic organization' and l8 points to 'who we fund and how we invest'.",
+   "excluded_as": "foundation"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Grantmaking foundation: b8 'Discover who we fund and how we invest' and b11 'We're a philanthropic organization'.",
+   "excluded_as": "foundation"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "We're the Atkinson Foundation.",
+      "valid": true,
+      "kind": "text",
+      "y": 795,
+      "box": {
+       "x": 370,
+       "y": 795,
+       "w": 700,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "We're the Atkinson Foundation.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "We're the Atkinson Foundation.",
+      "valid": true,
+      "kind": "text",
+      "y": 795,
+      "box": {
+       "x": 370,
+       "y": 795,
+       "w": 700,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "We're the Atkinson Foundation.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "We're the Atkinson Foundation."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "people who live on low incomes",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "people who live on low incomes",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Still investing in communities who are creating a more equitable world",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "Discover who we fund and how we invest",
+      "valid": true,
+      "kind": "text",
+      "y": 1940,
+      "box": {
+       "x": 512,
+       "y": 1940,
+       "w": 417,
+       "h": 28
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "We believe colonization is an economic project led by the settler state and based on land theft",
+      "valid": true,
+      "kind": "text",
+      "y": 2391,
+      "box": {
+       "x": 88,
+       "y": 2391,
+       "w": 530,
+       "h": 58
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "We're the Atkinson Foundation.",
+      "valid": true,
+      "kind": "text",
+      "y": 795,
+      "box": {
+       "x": 370,
+       "y": 795,
+       "w": 700,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "We're the Atkinson Foundation.",
+      "valid": true,
+      "kind": "text",
+      "y": 795,
+      "box": {
+       "x": 370,
+       "y": 795,
+       "w": 700,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b2",
+      "quote": "Well into our eighties, we're still fighting for justice",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Well into our eighties",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Well into our eighties",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Join our mailing list to stay connected.",
+      "valid": true,
+      "kind": "text",
+      "y": 1998,
+      "box": {
+       "x": 530,
+       "y": 1998,
+       "w": 379,
+       "h": 28
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Join our mailing list to stay connected.",
+      "valid": true,
+      "kind": "text",
+      "y": 1998,
+      "box": {
+       "x": 530,
+       "y": 1998,
+       "w": 379,
+       "h": 28
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "Sign up for monthly updates",
+      "valid": true,
+      "kind": "text",
+      "y": 2237,
+      "box": {
+       "x": 1127,
+       "y": 2237,
+       "w": 190,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no button on the first screen; only search and menu toggles in the header",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": ""
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo with the name panel at the bottom; no button on the first screen apart from the search and menu icons",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "agreed",
+   "value": "none",
+   "label": null
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Still part of the movement for decent work.",
+      "valid": true,
+      "kind": "text",
+      "y": 886,
+      "box": {
+       "x": 342,
+       "y": 886,
+       "w": 755,
+       "h": 125
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "We're the Atkinson Foundation.",
+      "valid": true,
+      "kind": "text",
+      "y": 795,
+      "box": {
+       "x": 370,
+       "y": 795,
+       "w": 700,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "menu is hidden behind a hamburger icon; the first screen is a photo and a name statement with no ask",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of workers hoisting a mural-painted shipping container, filling most of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "full-width photo filling most of the first screen: a mural-painted shipping container lifted by crane onto a rooftop",
+      "valid": true,
+      "kind": "image",
+      "y": 112,
+      "box": {
+       "x": 0,
+       "y": 112,
+       "w": 1440,
+       "h": 788
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "three men lifting a graffiti-painted container in a city lot",
+      "valid": true,
+      "kind": "image",
+      "y": 112,
+      "box": {
+       "x": 0,
+       "y": 112,
+       "w": 1440,
+       "h": 788
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "three men guiding a graffiti-painted shipping container onto a building; their role relative to the foundation is not stated",
+      "valid": true,
+      "kind": "image",
+      "y": 112,
+      "box": {
+       "x": 0,
+       "y": 112,
+       "w": 1440,
+       "h": 788
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo of three men handling a painted container",
+      "valid": true,
+      "kind": "image",
+      "y": 112,
+      "box": {
+       "x": 0,
+       "y": 112,
+       "w": 1440,
+       "h": 788
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "men working on a rooftop, one holding up a painted shipping container",
+      "valid": true,
+      "kind": "image",
+      "y": 112,
+      "box": {
+       "x": 0,
+       "y": 112,
+       "w": 1440,
+       "h": 788
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Very short homepage: one hero, a paragraph and a Good Fight Prize video; the menu is hidden behind a toggle so no nav labels are visible.",
+   "Prominent land acknowledgement and a statement on colonization and Indigenous justice in the footer, with three named values (kinship, equity, accompaniment).",
+   "The page frames itself as part of a movement for decent work, and cites a '3.5 per cent' engagement idea as strategy.",
+   "'We believe colonization is an economic project' uses 'we believe' but states a position, not the mission, so mission_statement is false.",
+   "Good Fight Prize video promoted without text description of what the prize is."
+  ],
+  "coder_b": [
+   "The footer carries a land acknowledgement and an Indigenous-justice statement with three named values (kinship, equity, accompaniment), more text than the main body.",
+   "Segment s1 is blank where Images list the 'Good Fight Prize' video (i4); coded from the Images list.",
+   "The strategy is justified with a research claim ('as little as 3.5 per cent of the population') linked to a commissioned PDF, rather than with results of its own work.",
+   "Navigation sits behind a hamburger icon, and the body uses four sentence-style text links (who we are, what we do, who we fund, stay connected) instead of buttons.",
+   "mission_statement rests on the footer 'We believe colonization is an economic project...': a belief about the world rather than about the organisation's purpose, counted because of the literal framing word.",
+   "hero_subject is uncertain: the labourers could be read as the 'working people' the foundation speaks for."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

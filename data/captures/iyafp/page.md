@@ -5,7 +5,7 @@
 - title: IYAFP | A global network of Young Human Rights Defenders working to advance Sexual and Reproductive Health, Rights, and Justice for young people, everywhere.
 - html lang: en-US
 - page height: 5550 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:32+00:00
+- captured: 2026-12-22T04:01:56+00:00
 - 8 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/iyafp/seg/)

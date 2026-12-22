@@ -1,0 +1,1338 @@
+{
+ "site_id": "scottishspca",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Animal-welfare charity: b34 says it rescues animals from animal fighting and the page runs donation appeals.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Animal-welfare charity that rescues and rehomes animals: b34 'rescue innocent animals from the cruel industry of animal fighting' and b46 adoption service.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "You have the power to end this cruelty",
+      "valid": true,
+      "kind": "text",
+      "y": 394,
+      "box": {
+       "x": 23,
+       "y": 394,
+       "w": 320,
+       "h": 223
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "You have the power to end this cruelty",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "You have the power to end this cruelty",
+      "valid": true,
+      "kind": "text",
+      "y": 394,
+      "box": {
+       "x": 23,
+       "y": 394,
+       "w": 320,
+       "h": 223
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "You have the power to end this cruelty",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "You have the power to end this cruelty"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "animals being forced to fight",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "animals being forced to fight",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "pets, wildlife, and farmed animals",
+      "valid": true,
+      "kind": "text",
+      "y": 1397,
+      "box": {
+       "x": 1038,
+       "y": 1397,
+       "w": 346,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "rescue innocent animals from the cruel industry of animal fighting",
+      "valid": true,
+      "kind": "text",
+      "y": 2532,
+      "box": {
+       "x": 732,
+       "y": 2532,
+       "w": 491,
+       "h": 65
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Help save animals being forced to fight.",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b34",
+      "quote": "rescue innocent animals from the cruel industry of animal fighting",
+      "valid": true,
+      "kind": "text",
+      "y": 2532,
+      "box": {
+       "x": 732,
+       "y": 2532,
+       "w": 491,
+       "h": 65
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b46",
+      "quote": "Our new and improved adoption service",
+      "valid": true,
+      "kind": "text",
+      "y": 3967,
+      "box": {
+       "x": 210,
+       "y": 3967,
+       "w": 671,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Scotland’s vulnerable animals",
+      "valid": true,
+      "kind": "text",
+      "y": 1397,
+      "box": {
+       "x": 53,
+       "y": 1397,
+       "w": 353,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "logo top left reads 'Scottish SPCA'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "Scotland’s vulnerable animals",
+      "valid": true,
+      "kind": "text",
+      "y": 1397,
+      "box": {
+       "x": 53,
+       "y": 1397,
+       "w": 353,
+       "h": 42
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "Glasgow ARRC",
+      "valid": true,
+      "kind": "text",
+      "y": 4436,
+      "box": {
+       "x": 251,
+       "y": 4436,
+       "w": 94,
+       "h": 18
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "You have the power to end this cruelty",
+      "valid": true,
+      "kind": "text",
+      "y": 394,
+      "box": {
+       "x": 23,
+       "y": 394,
+       "w": 320,
+       "h": 223
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Help save animals being forced to fight.",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "You have the power to end this cruelty",
+      "valid": true,
+      "kind": "text",
+      "y": 394,
+      "box": {
+       "x": 23,
+       "y": 394,
+       "w": 320,
+       "h": 223
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Help save animals being forced to fight.",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "How donations made a difference in 2025",
+      "valid": true,
+      "kind": "text",
+      "y": 1670,
+      "box": {
+       "x": 330,
+       "y": 1670,
+       "w": 780,
+       "h": 52
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Your donation saves animal lives",
+      "valid": true,
+      "kind": "text",
+      "y": 2371,
+      "box": {
+       "x": 732,
+       "y": 2371,
+       "w": 378,
+       "h": 100
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "Your donation saves animal lives",
+      "valid": true,
+      "kind": "text",
+      "y": 2371,
+      "box": {
+       "x": 732,
+       "y": 2371,
+       "w": 378,
+       "h": 100
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "104,635",
+      "valid": true,
+      "kind": "text",
+      "y": 1959,
+      "box": {
+       "x": 244,
+       "y": 1959,
+       "w": 235,
+       "h": 77
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "4,227",
+      "valid": true,
+      "kind": "text",
+      "y": 1959,
+      "box": {
+       "x": 514,
+       "y": 1959,
+       "w": 163,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "104,635 Calls to our Helpline",
+      "span": [
+       "b24",
+       "b25"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1959,
+      "box": {
+       "x": 244,
+       "y": 1959,
+       "w": 235,
+       "h": 105
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "4,227 Animals adopted",
+      "span": [
+       "b26",
+       "b27"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1959,
+      "box": {
+       "x": 514,
+       "y": 1959,
+       "w": 163,
+       "h": 105
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "121 Completed special investigations",
+      "span": [
+       "b28",
+       "b29"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1959,
+      "box": {
+       "x": 771,
+       "y": 1959,
+       "w": 148,
+       "h": 129
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l46",
+      "quote": "Cyber Essentials certified",
+      "valid": true,
+      "kind": "link",
+      "y": 5268,
+      "box": {
+       "x": 1312,
+       "y": 5268,
+       "w": 117,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 736,
+      "box": {
+       "x": 12,
+       "y": 736,
+       "w": 160,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l5",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 1351,
+       "y": 18,
+       "w": 77,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 1351,
+       "y": 18,
+       "w": 77,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 736,
+      "box": {
+       "x": 12,
+       "y": 736,
+       "w": 160,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Fundraise",
+      "valid": true,
+      "kind": "text",
+      "y": 1326,
+      "box": {
+       "x": 141,
+       "y": 1326,
+       "w": 140,
+       "h": 39
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Fundraise",
+      "valid": true,
+      "kind": "text",
+      "y": 1326,
+      "box": {
+       "x": 141,
+       "y": 1326,
+       "w": 140,
+       "h": 39
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "Have fun whilst raising vital funds",
+      "valid": true,
+      "kind": "text",
+      "y": 1397,
+      "box": {
+       "x": 53,
+       "y": 1397,
+       "w": 353,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b58",
+      "quote": "Sign up for the Scottish SPCA newsletter today.",
+      "valid": true,
+      "kind": "text",
+      "y": 4686,
+      "box": {
+       "x": 12,
+       "y": 4686,
+       "w": 480,
+       "h": 65
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b58",
+      "quote": "Sign up for the Scottish SPCA newsletter today.",
+      "valid": true,
+      "kind": "text",
+      "y": 4686,
+      "box": {
+       "x": 12,
+       "y": 4686,
+       "w": 480,
+       "h": 65
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l31",
+      "quote": "Sign up",
+      "valid": true,
+      "kind": "link",
+      "y": 4770,
+      "box": {
+       "x": 602,
+       "y": 4770,
+       "w": 542,
+       "h": 65
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 736,
+      "box": {
+       "x": 12,
+       "y": 736,
+       "w": 160,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 736,
+      "box": {
+       "x": 12,
+       "y": 736,
+       "w": 160,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate now"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Help save animals being forced to fight.",
+      "valid": true,
+      "kind": "text",
+      "y": 646,
+      "box": {
+       "x": 22,
+       "y": 646,
+       "w": 302,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "You have the power to end this cruelty",
+      "valid": true,
+      "kind": "text",
+      "y": 394,
+      "box": {
+       "x": 23,
+       "y": 394,
+       "w": 320,
+       "h": 223
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 736,
+      "box": {
+       "x": 12,
+       "y": 736,
+       "w": 160,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "close-up photo of an injured dog's face fills the right half of the first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 146,
+      "box": {
+       "x": 0,
+       "y": 146,
+       "w": 1440,
+       "h": 827
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "close-up photo of an injured dog's face fills the right half of the first screen behind a torn-paper edge",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "injured dog with scarred muzzle (animal)",
+      "valid": true,
+      "kind": "image",
+      "y": 146,
+      "box": {
+       "x": 0,
+       "y": 146,
+       "w": 1440,
+       "h": 827
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "hero photo of a scarred dog with facial wounds, an animal with no person in focus",
+      "valid": true,
+      "kind": "image",
+      "y": 146,
+      "box": {
+       "x": 0,
+       "y": 146,
+       "w": 1440,
+       "h": 827
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "woman in a Scottish SPCA T-shirt with arms raised",
+      "valid": true,
+      "kind": "image",
+      "y": 1056,
+      "box": {
+       "x": 102,
+       "y": 1056,
+       "w": 255,
+       "h": 255
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "woman with arms raised in a Scottish SPCA t-shirt (fundraiser card)",
+      "valid": true,
+      "kind": "image",
+      "y": 1056,
+      "box": {
+       "x": 102,
+       "y": 1056,
+       "w": 255,
+       "h": 255
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "man holding a cat in the impact stats row",
+      "valid": true,
+      "kind": "image",
+      "y": 1744,
+      "box": {
+       "x": 494,
+       "y": 1744,
+       "w": 202,
+       "h": 202
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i13",
+      "note": "staff member holding a puppy",
+      "valid": true,
+      "kind": "image",
+      "y": 3438,
+      "box": {
+       "x": 210,
+       "y": 3438,
+       "w": 324,
+       "h": 214
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Leads with a graphic photo of an injured animal and a single cause (animal fighting), with the Donate button also pinned to the right edge.",
+   "A 'Report a Concern' button sits beside Donate in the header, an action for the public that no code captures.",
+   "Pet adoption listings (named animals with age and centre) form a service block with a carousel.",
+   "Impact figures are tied to 'how donations made a difference', mixing helpline calls, adoptions, investigations and arrivals.",
+   "A second seasonal appeal (Christmas bowls) with a £10 gift amount repeats the ask lower down."
+  ],
+  "coder_b": [
+   "The hero uses a graphic close-up of a wounded dog for an animal-fighting appeal; distressing imagery is a deliberate choice the codebook does not record.",
+   "A pet adoption carousel lists named animals with their rescue centre and age (Cody, Karen), a service listing rather than a story, so ev_story stays false.",
+   "'Report a Concern' is a persistent header button for the public to report cruelty, a public-service channel next to the Donate button.",
+   "Activity counts are framed for donors as 'How donations made a difference in 2025'; donate buttons appear five times plus a floating side tab.",
+   "A 'Campaign' card beside Fundraise and Donate links to a page about the charity's own campaigning, not to an action; coded ask_action false.",
+   "The footer shows a Cyber Essentials certified badge (IT security) next to the OSCR registration; coded neither as a rating nor as a quality accreditation."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

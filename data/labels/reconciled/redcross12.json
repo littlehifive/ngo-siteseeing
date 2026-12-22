@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "National Red Cross society delivering disaster, health and youth programmes: b49 'provides immediate relief to affected populations'."
+   "reason": "National Red Cross society running disaster, health and youth programmes: b46 says it provides immediate relief to affected populations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Humanitarian NGO (national Red Cross society): b49 says its disaster department provides immediate relief to affected populations, and l4 asks for donations."
+   "reason": "National Red Cross society delivering humanitarian programmes: b46 says it provides immediate relief to populations affected by disasters.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b12",
+      "ref": "b11",
       "quote": "Every Event is an Opportunity to Create Change",
       "valid": true,
       "kind": "text",
@@ -41,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b12",
+      "ref": "b11",
       "quote": "Every Event is an Opportunity to Create Change",
       "valid": true,
       "kind": "text",
@@ -66,15 +68,15 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b61",
-      "quote": "special needs of vunerable communities",
+      "ref": "b46",
+      "quote": "immediate relief to affected populations",
       "valid": true,
       "kind": "text",
-      "y": 2554,
+      "y": 2144,
       "box": {
-       "x": 567,
-       "y": 2554,
-       "w": 307,
+       "x": 161,
+       "y": 2144,
+       "w": 308,
        "h": 98
       },
       "position": "lower"
@@ -87,8 +89,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b49",
-      "quote": "immediate relief to affected populations to save lives, protect livelihoods, and strengthen recovery from disasters and crises",
+      "ref": "b46",
+      "quote": "provides immediate relief to affected populations to save lives, protect livelihoods, and strengthen recovery from disasters and crises",
       "valid": true,
       "kind": "text",
       "y": 2144,
@@ -113,7 +115,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b49",
+      "ref": "b46",
       "quote": "provides immediate relief to affected populations to save lives",
       "valid": true,
       "kind": "text",
@@ -134,7 +136,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b49",
+      "ref": "b46",
       "quote": "The department provides immediate relief to affected populations",
       "valid": true,
       "kind": "text",
@@ -148,7 +150,7 @@
       "position": "lower"
      },
      {
-      "ref": "b52",
+      "ref": "b49",
       "quote": "community-based health care",
       "valid": true,
       "kind": "text",
@@ -174,7 +176,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b13",
+      "ref": "b12",
       "quote": "across Kenya",
       "valid": true,
       "kind": "text",
@@ -195,8 +197,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "opportunities to get involved across Kenya",
+      "ref": "b12",
+      "quote": "Kenya Red Cross events that strengthen resilience, promote health, and provide hope to communities across the country",
       "valid": true,
       "kind": "text",
       "y": 640,
@@ -209,18 +211,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b119",
-      "quote": "Refuge in Moyale",
+      "ref": "i2",
+      "note": "Kenya Red Cross logo in the header: the country is in the organisation's own name",
       "valid": true,
-      "kind": "text",
-      "y": 6125,
+      "kind": "image",
+      "y": 113,
       "box": {
-       "x": 167,
-       "y": 6125,
-       "w": 159,
-       "h": 26
+       "x": 120,
+       "y": 113,
+       "w": 129,
+       "h": 64
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -296,7 +298,27 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
+      "ref": "b11",
+      "quote": "Every Event is an Opportunity to Create Change",
+      "valid": true,
+      "kind": "text",
+      "y": 382,
+      "box": {
+       "x": 150,
+       "y": 382,
+       "w": 722,
+       "h": 239
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
       "quote": "Every Event is an Opportunity to Create Change",
       "valid": true,
       "kind": "text",
@@ -310,27 +332,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l12",
-      "quote": "Volunteer Now",
-      "valid": true,
-      "kind": "link",
-      "y": 843,
-      "box": {
-       "x": 380,
-       "y": 843,
-       "w": 202,
-       "h": 60
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "ask"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b13",
+      "ref": "b12",
       "quote": "Join thousands of volunteers, partners, and supporters at Kenya Red Cross events",
       "valid": true,
       "kind": "text",
@@ -342,33 +344,18 @@
        "h": 164
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l12",
-      "quote": "Volunteer Now",
-      "valid": true,
-      "kind": "link",
-      "y": 843,
-      "box": {
-       "x": 380,
-       "y": 843,
-       "w": 202,
-       "h": 60
-      },
-      "position": "first_screen"
      }
     ],
     "value": "ask"
    },
-   "status": "agreed",
-   "value": "ask"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b86",
+      "ref": "b80",
       "quote": "Beneficiaries Supported Annually",
       "valid": true,
       "kind": "text",
@@ -390,55 +377,28 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b84",
-      "quote": "5 M +",
+      "ref": "b78",
+      "quote": "5 M + Beneficiaries Supported Annually",
       "span": [
-       "b84",
-       "b85"
+       "b78",
+       "b79",
+       "b80"
       ],
       "valid": true,
       "kind": "text",
       "y": 3774,
       "box": {
-       "x": 746,
-       "y": 3774,
-       "w": 137,
-       "h": 79
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b86",
-      "quote": "Beneficiaries Supported Annually",
-      "valid": true,
-      "kind": "text",
-      "y": 3856,
-      "box": {
        "x": 692,
-       "y": 3856,
+       "y": 3774,
        "w": 244,
-       "h": 22
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s2",
-      "note": "stats band near the top of the segment: '5M + Beneficiaries Supported Annually'",
-      "valid": true,
-      "kind": "segment",
-      "y": 2700,
-      "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
+       "h": 104
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "5M+ Beneficiaries Supported Annually"
+    "value": "5M + Beneficiaries Supported Annually"
    },
    "status": "agreed",
    "present": true,
@@ -450,7 +410,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b81",
+      "ref": "b75",
       "quote": "County Branches",
       "valid": true,
       "kind": "text",
@@ -462,35 +422,22 @@
        "h": 22
       },
       "position": "lower"
-     },
-     {
-      "ref": "b83",
-      "quote": "Regional Offices",
-      "valid": true,
-      "kind": "text",
-      "y": 3856,
-      "box": {
-       "x": 445,
-       "y": 3856,
-       "w": 119,
-       "h": 22
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "47 County Branches, 8 Regional Offices"
+    "value": "47 County Branches"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b80",
-      "quote": "7 County Branches",
+      "ref": "b73",
+      "quote": "4 7 County Branches",
       "span": [
-       "b80",
-       "b81"
+       "b73",
+       "b74",
+       "b75"
       ],
       "valid": true,
       "kind": "text",
@@ -504,11 +451,11 @@
       "position": "lower"
      },
      {
-      "ref": "b82",
+      "ref": "b76",
       "quote": "8 Regional Offices",
       "span": [
-       "b82",
-       "b83"
+       "b76",
+       "b77"
       ],
       "valid": true,
       "kind": "text",
@@ -520,20 +467,6 @@
        "h": 104
       },
       "position": "lower"
-     },
-     {
-      "ref": "s2",
-      "note": "stats band reads '47 County Branches' and '8 Regional Offices'",
-      "valid": true,
-      "kind": "segment",
-      "y": 2700,
-      "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -543,23 +476,23 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "47 County Branches, 8 Regional Offices"
+   "value": "47 County Branches"
   },
   "claim_age": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "header logo with a large 60 and the word YEARS beside the Kenya Red Cross name",
+      "ref": "s0",
+      "note": "header logo top left reads '60 years' beside Kenya Red Cross",
       "valid": true,
-      "kind": "image",
-      "y": 113,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 120,
-       "y": 113,
-       "w": 129,
-       "h": 64
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -572,7 +505,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "header logo with a large '60' and the word 'YEARS', an anniversary mark",
+      "note": "header logo is a '60 YEARS' anniversary mark: a large '60' with the word YEARS in small capitals beneath it, beside the Kenya Red Cross wordmark",
       "valid": true,
       "kind": "image",
       "y": 113,
@@ -614,7 +547,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b91",
+      "ref": "b85",
       "quote": "Members and Volunteers",
       "valid": true,
       "kind": "text",
@@ -635,26 +568,41 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b90",
-      "quote": "K Members and Volunteers",
+      "ref": "b81",
+      "quote": "2 6 0",
       "span": [
-       "b90",
-       "b91"
+       "b81",
+       "b82",
+       "b83"
       ],
       "valid": true,
       "kind": "text",
       "y": 3774,
       "box": {
-       "x": 1064,
+       "x": 1081,
        "y": 3774,
+       "w": 113,
+       "h": 79
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b85",
+      "quote": "Members and Volunteers",
+      "valid": true,
+      "kind": "text",
+      "y": 3856,
+      "box": {
+       "x": 1064,
+       "y": 3856,
        "w": 183,
-       "h": 104
+       "h": 22
       },
       "position": "lower"
      },
      {
       "ref": "s2",
-      "note": "stats band reads '260K Members and Volunteers'",
+      "note": "navy stats band reads '260K Members and Volunteers', right-most of four figures",
       "valid": true,
       "kind": "segment",
       "y": 2700,
@@ -764,27 +712,13 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b106",
-      "quote": "Our Partners",
-      "valid": true,
-      "kind": "text",
-      "y": 4786,
-      "box": {
-       "x": 576,
-       "y": 4786,
-       "w": 288,
-       "h": 64
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i7",
-      "note": "logo row of Red Cross and Red Crescent societies, ICRC and Australian Aid",
+      "note": "carousel of partner logos under 'Our Partners' (Danish Red Cross, Norwegian Red Cross, British Red Cross, Qatar Red Crescent, ICRC, Australian Aid)",
       "valid": true,
       "kind": "image",
       "y": 4915,
       "box": {
-       "x": -72,
+       "x": 130,
        "y": 4915,
        "w": 172,
        "h": 172
@@ -799,7 +733,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b106",
+      "ref": "b99",
       "quote": "Our Partners",
       "valid": true,
       "kind": "text",
@@ -814,12 +748,12 @@
      },
      {
       "ref": "i7",
-      "note": "logo in the 'Our Partners' carousel, a row showing Danish Red Cross, Norwegian Red Cross, British Red Cross, Qatar Red Crescent, ICRC and Australian Aid",
+      "note": "logo row under 'Our Partners': Danish Red Cross, Norwegian Red Cross, British Red Cross, Qatar Red Crescent, ICRC, Australian Aid",
       "valid": true,
       "kind": "image",
       "y": 4915,
       "box": {
-       "x": -72,
+       "x": 130,
        "y": 4915,
        "w": 172,
        "h": 172
@@ -1079,20 +1013,6 @@
        "h": 60
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "red 'Explore Events' button bottom left of the hero, first of two equal-size buttons; the second is navy 'Volunteer Now'",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
@@ -1107,7 +1027,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
+      "ref": "b12",
       "quote": "Whether you’re looking to volunteer, attend a fundraiser, participate in a training",
       "valid": true,
       "kind": "text",
@@ -1127,7 +1047,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
+      "ref": "b12",
       "quote": "Whether you’re looking to volunteer, attend a fundraiser, participate in a training, or support humanitarian action",
       "valid": true,
       "kind": "text",
@@ -1139,20 +1059,6 @@
        "h": 164
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b72",
-      "quote": "A volunteer is anyone willing to offer their time, skills or resources",
-      "valid": true,
-      "kind": "text",
-      "y": 3213,
-      "box": {
-       "x": 818,
-       "y": 3213,
-       "w": 339,
-       "h": 80
-      },
-      "position": "lower"
      }
     ],
     "value": "supporters"
@@ -1217,7 +1123,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed photo of two women carrying yellow water jerrycans across arid land, text over the left",
+      "note": "full-width photo background; slide dots visible just below the fold (buttons 'Go to slide 1-3')",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1230,11 +1136,25 @@
       "position": "first_screen"
      }
     ],
-    "value": "photo"
+    "value": "carousel"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "s1",
+      "note": "slide indicator dashes (one red, two grey) at the bottom of the hero photo just below the fold",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
      {
       "ref": "l13",
       "quote": "Go to slide 1",
@@ -1248,53 +1168,20 @@
        "h": 4
       },
       "position": "lower"
-     },
-     {
-      "ref": "s1",
-      "note": "slide dots at the bottom edge of the hero, just below the first screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
      }
     ],
     "value": "carousel"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "carousel"
   },
   "hero_subject": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "women carrying water in a dry landscape",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "people_served"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "i19",
-      "note": "hero photo of women carrying yellow jerrycans across dry, rocky scrubland (drought response)",
+      "ref": "i17",
+      "note": "woman carrying yellow water jerrycans across a dry landscape (drought response)",
       "valid": true,
       "kind": "image",
       "y": 198,
@@ -1309,6 +1196,26 @@
     ],
     "value": "people_served"
    },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a woman carrying yellow jerrycans across a dry, rocky landscape, a second woman behind her",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
    "status": "agreed",
    "value": "people_served"
   },
@@ -1317,8 +1224,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i19",
-      "note": "background photo of women carrying water containers",
+      "ref": "i17",
+      "note": "woman carrying jerrycans and a second figure in hero background photo",
       "valid": true,
       "kind": "image",
       "y": 198,
@@ -1338,22 +1245,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i19",
-      "note": "hero background photo of women carrying water containers through arid land",
+      "ref": "s0",
+      "note": "hero photo of a woman carrying jerrycans in a drought area",
       "valid": true,
-      "kind": "image",
-      "y": 198,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 198,
-       "w": 1470,
-       "h": 800
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "i3",
-      "note": "Red Cross volunteers handing a sack of food aid to an elderly woman",
+      "note": "Red Cross volunteers handing a sack of food to an elderly woman",
       "valid": true,
       "kind": "image",
       "y": 1098,
@@ -1376,16 +1283,10 @@
   "children_pictured": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
     "evidence": [
      {
       "ref": "i6",
-      "note": "health worker measuring the arm of a toddler held by its mother",
+      "note": "health worker examining a small child held by a mother in the About Us photo",
       "valid": true,
       "kind": "image",
       "y": 4062,
@@ -1401,7 +1302,30 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "health worker screening a small child held by a woman in a blue headscarf",
+      "valid": true,
+      "kind": "image",
+      "y": 4062,
+      "box": {
+       "x": 730,
+       "y": 4062,
+       "w": 580,
+       "h": 558
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1423,18 +1347,20 @@
  },
  "observations": {
   "coder_a": [
-   "Hero leads with an events and volunteering invitation rather than relief work; the 'Create Change' headline is promotional of events, with 'Explore Events' and 'Volunteer Now' buttons.",
-   "Seven Fundamental Principles of the Red Cross movement get their own large section, a movement-identity element.",
-   "Anonymous 'Report Your Concern Confidentially' banner (whistleblowing and community feedback) is a transparency or accountability element no code captures.",
-   "Hero seems a three-slide carousel, but the slide dots only show just below the first screen, so I coded it as photo."
+   "Hero leads with events and recruitment rather than the organisation's relief work; the drought photo is not tied to the text.",
+   "Seven Fundamental Principles of the Red Cross Movement get a full section, a recurring element on Red Cross sites.",
+   "'60 years' anniversary logo appears in header and footer as a burned-in graphic.",
+   "'Report Your Concern Confidentially' whistleblowing banner is shown as a prominent block (accountability signal not in the codebook).",
+   "Partner carousel is made of other Red Cross societies and donors, shown as 'Supporters | Donors | Wellwishers'.",
+   "A 'Community Feedback Desk' photo near the footer shows a feedback mechanism."
   ],
   "coder_b": [
-   "The first screen sells events and volunteering ('Every Event is an Opportunity to Create Change', Explore Events / Volunteer Now) rather than a crisis or a donation, even though the hero photo shows a drought response.",
-   "Accountability to communities gets its own sections: 'Report Your Concern Confidentially' links to a whistleblowing line, 'Talk To Us' shows a community feedback desk, and there is a '314k + Community Voices' figure. No code covers feedback or complaint mechanisms.",
-   "Paid membership sits beside volunteering as a way to join, and a block lists the 7 Red Cross Fundamental Principles. Both are typical of national Red Cross societies.",
-   "The footer shows an institutional, operational side: Tenders, Supplier Prequalification, Staff Portal, Staff Email, and links to affiliates.",
-   "The hero slide dots sit at y=964, just below the first screen, so they are not visible in s0. I still coded carousel because page.md lists the slide buttons.",
-   "I counted the '60 YEARS' anniversary mark in the logo as claim_age. It is visible, but it is part of the logo, not page text."
+   "The hero carousel slide visible at capture promotes the society's events and volunteer platform rather than its humanitarian response, while the photo behind it shows drought.",
+   "A section sets out the seven Fundamental Principles of the Red Cross Red Crescent Movement; movement identity and principles have no code.",
+   "A full-width 'Report Your Concern Confidentially' banner links to an integrity hotline, and a 'Talk To Us' section shows a community feedback desk: accountability to communities is foregrounded but uncoded.",
+   "Paid membership is offered alongside volunteering ('A member is one who has duly paid the stipulated KRCS membership fees').",
+   "A '314k + Community Voices' figure has no clear unit and was not coded as reach.",
+   "claim_age rests on a '60 YEARS' anniversary logo whose word YEARS is very small; coded true as legible in the desktop capture."
   ]
  },
  "models": {

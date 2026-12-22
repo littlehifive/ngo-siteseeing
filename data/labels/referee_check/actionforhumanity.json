@@ -1,14 +1,18 @@
 {
- "site_id": "actionforhumanity",
- "model": "Claude Sonnet",
- "decisions": {
-  "outcome_claim": {
-   "choice": "B",
-   "reason": "b50 'lives are saved' and b72 'helping families ... rebuild safer' attribute change to the work."
-  },
-  "hero_subject": {
-   "choice": "B",
-   "reason": "i3/s0 centre the young woman in an Action For Humanity scarf, presented as delivering aid to the elderly woman."
+  "site_id": "actionforhumanity",
+  "model": "Claude Haiku",
+  "decisions": {
+    "outcome_claim": {
+      "choice": "A",
+      "reason": "b50 'lives are saved' and b72 'is helping families ... rebuild' describe intended or ongoing work, not an achieved change."
+    },
+    "hero_media": {
+      "choice": "B",
+      "reason": "s0 shows a four-slide carousel with tab controls across the bottom of the hero, which meets the carousel definition."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "s0 shows the larger figure in the Action For Humanity-branded scarf presented as the aid worker, with the older woman as the person served."
+    }
   }
- }
 }

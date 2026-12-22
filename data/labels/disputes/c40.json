@@ -1,0 +1,64 @@
+{
+ "site_id": "c40",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Network of city governments led by mayors, comparable to INTOSAI as an association of government bodies: b11 'Our mayors set the pace for climate action', b38 'To be a member of C40, cities must show measurable progress'.",
+    "excluded_as": "government"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Donor-funded climate network: b38 and b60 show it runs programmes, missions and a knowledge hub for cities and mayors' climate action (borderline membership network, but work is climate programmes and advocacy)."
+   }
+  },
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
+   "A": {
+    "present": true,
+    "value": "120 million+ people are breathing cleaner air across C40 cities",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "120 million+",
+      "valid": true,
+      "y": 1802,
+      "position": "lower"
+     },
+     {
+      "ref": "b15",
+      "quote": "people are breathing cleaner air across C40 cities",
+      "valid": true,
+      "y": 1890,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   }
+  },
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "69 cities are demonstrating",
+      "valid": true,
+      "y": 957,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

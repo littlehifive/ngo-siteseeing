@@ -1,8 +1,10 @@
 {
-  "site_id": "teachfirst",
-  "model": "Claude Opus",
-  "decisions": {
-    "lead_frame": {"choice": "A", "reason": "The h1 b13 'Winter shutdown' with b14 'offices will be closed... from 19 December' is a time-bound organisational announcement, which fits news better than a first screen with no message."},
-    "primary_audience": {"choice": "A", "reason": "The page mainly addresses people who would enter Teach First's teacher training and development (nav 'Become a teacher', 'Develop in school'; b23 'Find the teaching route that's right for you', l4 'Train to teach'), the participants of its programme, not activists or volunteers."}
+ "site_id": "teachfirst",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "lead_frame": {
+   "choice": "A",
+   "reason": "b13 'Winter shutdown' is a site-wide notice and never the lead; the next message b18 'Every child deserves a brilliant teacher' is identity."
   }
+ }
 }

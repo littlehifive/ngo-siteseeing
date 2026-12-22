@@ -1,0 +1,1232 @@
+{
+ "site_id": "bdmlr",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Animal-welfare charity: b1 and b25 show a marine animal rescue hotline and stranding rescues.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Animal-welfare rescue charity: b55 'Dedicated to the rescue of marine life' and b42 describes a 24-hour rescue hotline.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Help us protect them",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 870,
+       "y": 637,
+       "w": 420,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Help us protect them",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Help us protect them",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 870,
+       "y": 637,
+       "w": 420,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Help us protect them",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Help us protect them"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slide text 'help BDMLR protect marine animals'; seal pup pictured",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "You can help whales",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 878,
+       "y": 637,
+       "w": 403,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "text drawn in the hero image, left: 'and help BDMLR protect marine animals'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b55",
+      "quote": "Dedicated to the rescue of marine life",
+      "valid": true,
+      "kind": "text",
+      "y": 2718,
+      "box": {
+       "x": 150,
+       "y": 2718,
+       "w": 1140,
+       "h": 36
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l32",
+      "quote": "Seal Treatment Units",
+      "valid": true,
+      "kind": "link",
+      "y": 2576,
+      "box": {
+       "x": 435,
+       "y": 2576,
+       "w": 156,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "Rescue Hotline:",
+      "valid": true,
+      "kind": "text",
+      "y": 17,
+      "box": {
+       "x": 420,
+       "y": 17,
+       "w": 215,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "Rescue Hotline:",
+      "valid": true,
+      "kind": "text",
+      "y": 17,
+      "box": {
+       "x": 420,
+       "y": 17,
+       "w": 215,
+       "h": 33
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b42",
+      "quote": "Our rescue hotline (01825 765546) is available 24 hours a day",
+      "valid": true,
+      "kind": "text",
+      "y": 2441,
+      "box": {
+       "x": 317,
+       "y": 2441,
+       "w": 807,
+       "h": 33
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b55",
+      "quote": "Dedicated to the rescue of marine life",
+      "valid": true,
+      "kind": "text",
+      "y": 2718,
+      "box": {
+       "x": 150,
+       "y": 2718,
+       "w": 1140,
+       "h": 36
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "Double Stranding for Dorset",
+      "valid": true,
+      "kind": "text",
+      "y": 1867,
+      "box": {
+       "x": 150,
+       "y": 1867,
+       "w": 291,
+       "h": 76
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "round logo reading 'British Divers Marine Life Rescue': Britain in the organisation's name",
+      "valid": true,
+      "kind": "image",
+      "y": 10,
+      "box": {
+       "x": 140,
+       "y": 10,
+       "w": 133,
+       "h": 133
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b25",
+      "quote": "Double Stranding for Dorset",
+      "valid": true,
+      "kind": "text",
+      "y": 1867,
+      "box": {
+       "x": 150,
+       "y": 1867,
+       "w": 291,
+       "h": 76
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b39",
+      "quote": "Entangled Dolphin Rescue in Suffolk",
+      "valid": true,
+      "kind": "text",
+      "y": 2206,
+      "box": {
+       "x": 951,
+       "y": 2206,
+       "w": 258,
+       "h": 114
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Help us protect them",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 870,
+       "y": 637,
+       "w": 420,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Help us protect them",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 870,
+       "y": 637,
+       "w": 420,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "hero image text 'Join Ocean Allies today and help BDMLR protect marine animals'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Total Callouts",
+      "valid": true,
+      "kind": "text",
+      "y": 1010,
+      "box": {
+       "x": 238,
+       "y": 1010,
+       "w": 165,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "4754 Total Callouts",
+      "span": [
+       "b15",
+       "b16"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 914,
+      "box": {
+       "x": 238,
+       "y": 914,
+       "w": 165,
+       "h": 129
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b20",
+      "quote": "38 Courses held",
+      "span": [
+       "b20",
+       "b21"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 914,
+      "box": {
+       "x": 1043,
+       "y": 914,
+       "w": 154,
+       "h": 129
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i2",
+      "note": "seal silhouette under the figure 4568 in the 'How we performed last year' stats band (seals attended)",
+      "valid": true,
+      "kind": "image",
+      "y": 1011,
+      "box": {
+       "x": 435,
+       "y": 1011,
+       "w": 170,
+       "h": 53
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 97,
+      "box": {
+       "x": 789,
+       "y": 97,
+       "w": 67,
+       "h": 28
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 97,
+      "box": {
+       "x": 789,
+       "y": 97,
+       "w": 67,
+       "h": 28
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l30",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 2501,
+      "box": {
+       "x": 435,
+       "y": 2501,
+       "w": 55,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN OCEAN ALLIES",
+      "valid": true,
+      "kind": "link",
+      "y": 712,
+      "box": {
+       "x": 988,
+       "y": 712,
+       "w": 184,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "JOIN OCEAN ALLIES"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN OCEAN ALLIES",
+      "valid": true,
+      "kind": "link",
+      "y": 712,
+      "box": {
+       "x": 988,
+       "y": 712,
+       "w": 184,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "JOIN OCEAN ALLIES"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "JOIN OCEAN ALLIES"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Join Ocean Allies",
+      "valid": true,
+      "kind": "text",
+      "y": 718,
+      "box": {
+       "x": 1008,
+       "y": 718,
+       "w": 144,
+       "h": 22
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero asks visitors to 'Join Ocean Allies today and help BDMLR protect marine animals'; Donate is the highlighted yellow menu item",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l5",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 97,
+      "box": {
+       "x": 789,
+       "y": 97,
+       "w": 67,
+       "h": 28
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l28",
+      "quote": "Meet the Team",
+      "valid": true,
+      "kind": "link",
+      "y": 2614,
+      "box": {
+       "x": 135,
+       "y": 2614,
+       "w": 112,
+       "h": 22
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l29",
+      "quote": "Patrons and Trustees",
+      "valid": true,
+      "kind": "link",
+      "y": 2651,
+      "box": {
+       "x": 135,
+       "y": 2651,
+       "w": 159,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l28",
+      "quote": "Meet the Team",
+      "valid": true,
+      "kind": "link",
+      "y": 2614,
+      "box": {
+       "x": 135,
+       "y": 2614,
+       "w": 112,
+       "h": 22
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l29",
+      "quote": "Patrons and Trustees",
+      "valid": true,
+      "kind": "link",
+      "y": 2651,
+      "box": {
+       "x": 135,
+       "y": 2651,
+       "w": 159,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "framed slide of a white seal pup on rocks with Ocean Allies badges and yellow text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large boxed photo of a white seal pup on seaweed fills the middle of the first screen; no slide controls visible",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "grey seal pup lying on seaweed",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "seal pup lying on a rocky shore, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "two rescuers in orange kit beside a stranded whale on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 1271,
+      "box": {
+       "x": 150,
+       "y": 1271,
+       "w": 740,
+       "h": 551
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "rescuers in hi-vis jackets beside a stranded whale on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 1271,
+      "box": {
+       "x": 150,
+       "y": 1271,
+       "w": 740,
+       "h": 551
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i6",
+      "note": "rescuers kneeling beside a dolphin on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 1272,
+      "box": {
+       "x": 951,
+       "y": 1272,
+       "w": 338,
+       "h": 197
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "four people in formal dress at an award event",
+      "valid": true,
+      "kind": "image",
+      "y": 2009,
+      "box": {
+       "x": 151,
+       "y": 2009,
+       "w": 338,
+       "h": 197
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Two-slide hero carousel (seal pup / Ocean Allies and a whale slide, b12) with no visible arrows or dots in s0, so coded photo not carousel.",
+   "Most prominent first-screen text, 'Join Ocean Allies today', is drawn in the image and absent from Blocks; I coded the h1 block instead.",
+   "A 24-hour rescue hotline number sits at the top of every page, a service-user signal on an animal charity.",
+   "Stats row (total callouts, per-species counts as icons, courses held) has digits in Blocks but species labels only as silhouettes; the 4568/142/44 figures are unlabelled in text.",
+   "Courses and training for volunteer rescuers (medics) are promoted alongside the appeal."
+  ],
+  "coder_b": [
+   "The rescue hotline number is the topmost element, in the header and again in the footer, so the homepage doubles as an emergency contact point for members of the public who find a stranded animal.",
+   "The 'How we performed last year' stats band labels three of its five figures only with animal silhouettes (seal, dolphin, whale) rather than words.",
+   "Trading and training are prominent: Courses and Shop sit in the main menu, and the footer sells pontoon sets and marine mammal medic courses internationally.",
+   "The hero holds two slides in Blocks and Images ('Help us protect them' / 'You can help whales'), but no slide controls are visible, so hero_media was coded photo from the visible slide.",
+   "News teasers about individual dolphin and whale rescues present single, unnamed animals; ev_story was coded false because the codebook asks for a named animal."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

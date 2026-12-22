@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership association: b10 'NpM is a member platform for Dutch inclusive finance investors'; site is also partly archived after merging with another body."
+   "reason": "Archived site: b1 says NpM joined forces with Stichting NAB in April 2021 and 'the NpM website is therefore partly archived'; it was also a member platform for investors.",
+   "excluded_as": "inactive"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Membership association of investors (and now an archived site): b10 'NpM is a member platform for Dutch inclusive finance investors'."
+   "reason": "Partly archived site of a Dutch investor member platform that merged into Stichting NAB in April 2021: b1 'The NpM website is therefore partly archived'.",
+   "excluded_as": "inactive"
   },
   "status": "agreed",
   "in_scope": false
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "member platform for Dutch inclusive finance investors",
+      "quote": "NpM is a member platform for Dutch inclusive finance investors",
       "valid": true,
       "kind": "text",
       "y": 1210,
@@ -134,26 +136,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b10",
-      "quote": "Dutch inclusive finance investors",
-      "valid": true,
-      "kind": "text",
-      "y": 1210,
-      "box": {
-       "x": 336,
-       "y": 1210,
-       "w": 753,
-       "h": 144
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "mission_statement": {
    "coder_a": {
@@ -456,30 +445,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "logo wall under 'OUR MEMBERS' (Actiam, ASN Bank, Cordaid, FMO, Oikocredit, Oxfam Novib and others)",
+      "ref": "b14",
+      "quote": "OUR MEMBERS",
       "valid": true,
-      "kind": "image",
-      "y": 2227,
+      "kind": "text",
+      "y": 2141,
       "box": {
-       "x": 294,
-       "y": 2227,
-       "w": 170,
-       "h": 80
+       "x": 600,
+       "y": 2141,
+       "w": 225,
+       "h": 34
       },
       "position": "lower"
      },
      {
-      "ref": "i14",
-      "note": "'OUR PARTNERS' carousel logos (Centenary Bank, FinDev Gateway, CGAP, RUFI)",
+      "ref": "b16",
+      "quote": "OUR PARTNERS",
       "valid": true,
-      "kind": "image",
-      "y": 3162,
+      "kind": "text",
+      "y": 3081,
       "box": {
-       "x": -61,
-       "y": 3162,
-       "w": 204,
-       "h": 135
+       "x": 596,
+       "y": 3081,
+       "w": 232,
+       "h": 34
       },
       "position": "lower"
      }
@@ -519,16 +508,16 @@
       "position": "lower"
      },
      {
-      "ref": "s2",
-      "note": "'OUR PARTNERS' logo carousel near the top of the segment: Centenary Bank, FinDev Gateway, Social Performance Task Force, RUFI, CGAP",
+      "ref": "i14",
+      "note": "Apollo Agriculture logo in the 'Our partners' carousel, followed by BRAC, Agri-Wallet and FinDev Gateway",
       "valid": true,
-      "kind": "segment",
-      "y": 2700,
+      "kind": "image",
+      "y": 3162,
       "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
+       "x": 163,
+       "y": 3162,
+       "w": 204,
+       "h": 204
       },
       "position": "lower"
      }
@@ -665,7 +654,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Page behind the archive pop-up has no hero button; the pop-up covers less than half the screen",
+      "note": "no hero button behind the notice; the notice's own button is Continue to NpM website",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -686,7 +675,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "the only button, 'Continue to NpM website', belongs to the archive pop-up, which covers well under half the screen; the hero behind it has no button",
+      "note": "behind the welcome pop-up (under a fifth of the screen) the hero has only the slogan, with no button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -732,7 +721,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "By joining our efforts, we increase the effectiveness of our members’ investments and activities.",
+      "quote": "member platform for Dutch inclusive finance investors",
       "valid": true,
       "kind": "text",
       "y": 1210,
@@ -741,20 +730,6 @@
        "y": 1210,
        "w": 753,
        "h": 144
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b14",
-      "quote": "OUR MEMBERS",
-      "valid": true,
-      "kind": "text",
-      "y": 2141,
-      "box": {
-       "x": 600,
-       "y": 2141,
-       "w": 225,
-       "h": 34
       },
       "position": "lower"
      }
@@ -807,54 +782,27 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b18",
-      "quote": "Interview with Mark van Doesburgh and Dirk Elsen, NpM’s Board members",
-      "valid": true,
-      "kind": "text",
-      "y": 3754,
-      "box": {
-       "x": 553,
-       "y": 3754,
-       "w": 330,
-       "h": 89
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b19",
-      "quote": "with Mark as Chairman since 2017",
-      "valid": true,
-      "kind": "text",
-      "y": 3870,
-      "box": {
-       "x": 553,
-       "y": 3870,
-       "w": 342,
-       "h": 284
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i26",
-      "note": "full-bleed photo of old gridded buildings with a woman standing among them, tinted by the pop-up overlay",
+      "ref": "s0",
+      "note": "full-screen faded photo of a woman among glass-block structures, partly covered by a notice box",
       "valid": true,
-      "kind": "image",
-      "y": 56,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 56,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
@@ -867,8 +815,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i26",
-      "note": "full-bleed background photo of a towering structure of glass panels with a woman standing below, arms raised, under a pale blue tint; the archive pop-up sits over the middle",
+      "ref": "i24",
+      "note": "full-screen background photo of a woman among tall lattice racks, washed pale blue by the pop-up overlay",
       "valid": true,
       "kind": "image",
       "y": 56,
@@ -892,7 +840,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large decaying concrete structures dominate; a woman with raised arm is small at lower centre",
+      "note": "glass-block architecture with one woman small in the lower middle",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -911,21 +859,21 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i26",
-      "note": "woman in a headscarf with arms raised among the glass-panel structure, the human focus of the hero photo",
+      "ref": "s0",
+      "note": "a woman in a headscarf reaching up between lattice racks at centre, partly hidden by the pop-up; her role is not stated",
       "valid": true,
-      "kind": "image",
-      "y": 56,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 56,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "status": "dispute"
   },
@@ -934,22 +882,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i26",
-      "note": "woman standing among structures in hero photo",
+      "ref": "s0",
+      "note": "woman in a patterned scarf behind the notice",
       "valid": true,
-      "kind": "image",
-      "y": 56,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 56,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "i21",
-      "note": "photo of a woman in a headscarf with arms raised beside the interview teaser",
+      "ref": "i19",
+      "note": "woman in a headscarf with the NpM logo",
       "valid": true,
       "kind": "image",
       "y": 3739,
@@ -969,8 +917,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i26",
-      "note": "hero background photo of a woman with arms raised",
+      "ref": "i24",
+      "note": "hero photo of a woman among lattice racks",
       "valid": true,
       "kind": "image",
       "y": 56,
@@ -983,8 +931,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i21",
-      "note": "news thumbnail of the same woman reaching up among glass panels",
+      "ref": "i19",
+      "note": "news photo of the same woman with the NpM logo",
       "valid": true,
       "kind": "image",
       "y": 3739,
@@ -1041,18 +989,17 @@
  },
  "observations": {
   "coder_a": [
-   "A large archive/merger notice (pop-up and top banner) says the site is partly archived since the 2021 merger; most of the page is a frozen snapshot.",
-   "Members are investors and funds, so the logo wall is a member list rather than funders; coded as partner_logos.",
-   "Board members Mark van Doesburgh and Dirk Elsen are named with roles only inside a news teaser, so leadership is coded false under the news-item exclusion.",
-   "'EUR 4 billion committed' is a members' investment total, not money the platform itself raised."
+   "A welcome box and a top bar both announce that the site is archived after the merger with NAB; the notice sits over the first screen and offers a link to the successor site.",
+   "The figures (97 countries, EUR 4 billion) are attributed to members, not to the platform's own programmes; I coded them as places and money counts.",
+   "Pages such as Events and Jobs display 'sections are disabled', a sign of a site in archive mode.",
+   "Logo walls of member investors and partners dominate the page; no individual stories, asks or programme content."
   ],
   "coder_b": [
-   "The site is archived after a merger: a top banner and a modal both say NpM joined Stichting NAB in April 2021 and point to the new site, and the page ends with 'Events and Jobs sections are disabled'. No code records defunct, merged or archived status.",
-   "Scale claims are made on behalf of members (97 countries, EUR 4 billion committed), not the organisation itself; I coded claim_places and claim_money on them, but codes do not distinguish own scale from members' scale.",
-   "Two separate logo walls, 'OUR MEMBERS' (large, 15 or so logos) and 'OUR PARTNERS' (carousel), dominate the middle of the page; for a member platform the member wall is the core content, not credibility decoration.",
-   "Leadership coded on a news teaser that names two board members and the chairman; the exclusion for staff named in news items seems not to cover board members presented with their roles, a borderline case.",
-   "A news item thumbnail carries the de Volkskrant masthead, but the section is labelled sector news, so I did not code it as press.",
-   "The hero slogan 'CREATING EQUAL OPPORTUNITIES' is abstract and the only description of the work is 'committed to expanding access to affordable financial services worldwide', so says_what is false."
+   "Both an alert bar and a welcome pop-up tell visitors the site is partly archived after a 2021 merger and point them to the successor's site.",
+   "The scale claims are the members' figures (97 countries, EUR 4 billion committed), presented as the platform's own; coded under claim_places and claim_money.",
+   "An 'Our members' logo wall of banks, investors and NGOs precedes the partner carousel; for a member platform the members double as its backers.",
+   "A placeholder line 'Events and Jobs sections are disabled' is left on the homepage.",
+   "says_where coded absent: 'Dutch' describes the members, not a stated place of work; scope could also be read as membership."
   ]
  },
  "models": {

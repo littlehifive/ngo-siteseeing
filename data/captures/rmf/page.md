@@ -5,8 +5,9 @@
 - title: René Moawad Foundation
 - html lang: en-US
 - page height: 6305 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:26+00:00
+- captured: 2026-12-22T04:05:47+00:00
 - 32 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 9 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/rmf/seg/)
 
@@ -46,39 +47,33 @@ b21 | y=1896 | 60px main | 89,409
 b22 | y=2080 | 36px h2 main | Our Values
 b23 | y=2980 | 36px h1 main | RMF Projects
 b24 | y=3835 | 36px h1 main | News
-b25 | y=4122 | 24px h4 main ->l15 | Educating and Protecting Girls in Bab al-Tabbaneh
-b26 | y=4233 | 17px main | In Bab al-Tabbaneh, one of the most underserved neighborhoods of Tripoli, poverty pushes many girls out of school long before...
-b27 | y=4122 | 24px h4 main ->l16 | RMF Wraps Up Four-Year Livelihoods Project Across North Lebanon and Akkar
-b28 | y=4233 | 17px main | September 15, 2026
-b29 | y=4261 | 17px main | BEIRUT — The René Moawad Foundation (RMF) has concluded its role in a major agricultural livelihoods and food security project that...
-b30 | y=4437 | 17px main ->l17 | Read More
-b31 | y=4122 | 24px h4 main ->l18 | On the Ground in the North: RMF’s Emergency Response to the Displacement Crisis
-b32 | y=4233 | 17px main | September 15, 2026
-b33 | y=4261 | 17px main | As the war continues to displace families across Lebanon, RMF has scaled up its emergency response in North Lebanon and...
-b34 | y=4437 | 17px main ->l19 | Read More
-b35 | y=4122 | 24px h4 main ->l20 | RMF DC Gala 30th Anniversary
-b36 | y=4205 | 17px main | September 15, 2026
-b37 | y=4233 | 17px main | Please join us for an evening of celebration and solidarity as we honor distinguished members of the Lebanese-American diaspora-Lebanon's Lifeline-...
-b38 | y=4437 | 17px main ->l21 | Read More
-b39 | y=4122 | 24px h4 main ->l22 | RMF and NCA Launch New Climate-Smart Agriculture Phase for North Lebanon and Akkar
-b40 | y=4262 | 17px main | September 15, 2026
-b41 | y=4290 | 17px main | The René Moawad Foundation (RMF) and Norwegian Church Aid (NCA) officially launched a new phase of their Economic Development and...
-b42 | y=4437 | 17px main ->l23 | Read More
-b43 | y=4599 | 36px h1 main | Mission
-b44 | y=4672 | 17px main | RMF is a non-profit, non-governmental, and non-political organization with a mission to improve the human condition in Lebanon and the MENA Region. Dedicated to saving and transforming lives, RMF empowers individuals and communities through various sustainable development initiatives promoting education, healthcare, economic growth, and good governance. RMF’s mission is to cultivate lasting positive change and construct a resilient, prosperous, and harmonious society.
-b45 | y=5031 | 36px h1 main | Vision
-b46 | y=5105 | 17px main | Our vision is to contribute to the establishment of a responsible civil society that champions democratic values, justice, and dignity, enabling individuals to thrive and realize their full potential.
-b47 | y=5390 | 36px h1 main | Partners & Donors
-b48 | y=5401 | 15px main ->l30 | Become a Partner
-b49 | y=5656 | 36px h3 main | Subscribe to our newsletter
-b50 | y=5729 | 24px main | Stay-tuned with our latest updates
-b51 | y=5872 | 14px main ->l33 | Subscribe
-b52 | y=6093 | 12px footer | RMF is a non-profit, non-governmental, and non-political organization with a mission to improve the human condition in Lebanon and the MENA Region.
-b53 | y=6073 | 18px footer ->l34 | Projects
-b54 | y=6073 | 18px footer ->l35 | News
-b55 | y=6073 | 18px footer ->l36 | Get Involved
-b56 | y=6073 | 18px footer ->l37 | Contact Us
-b57 | y=6253 | 13px footer | Copyright © 2026 René Moawad Foundation
+b25 | y=4122 | 24px h4 main ->l15 | RMF Wraps Up Four-Year Livelihoods Project Across North Lebanon and Akkar
+b26 | y=4233 | 17px main | September 15, 2026
+b27 | y=4261 | 17px main | BEIRUT — The René Moawad Foundation (RMF) has concluded its role in a major agricultural livelihoods and food security project that...
+b28 | y=4437 | 17px main ->l16 | Read More
+b29 | y=4122 | 24px h4 main ->l17 | On the Ground in the North: RMF’s Emergency Response to the Displacement Crisis
+b30 | y=4233 | 17px main | September 15, 2026
+b31 | y=4261 | 17px main | As the war continues to displace families across Lebanon, RMF has scaled up its emergency response in North Lebanon and...
+b32 | y=4437 | 17px main ->l18 | Read More
+b33 | y=4122 | 24px h4 main ->l19 | RMF DC Gala 30th Anniversary
+b34 | y=4205 | 17px main | September 15, 2026
+b35 | y=4233 | 17px main | Please join us for an evening of celebration and solidarity as we honor distinguished members of the Lebanese-American diaspora-Lebanon's Lifeline-...
+b36 | y=4437 | 17px main ->l20 | Read More
+b37 | y=4599 | 36px h1 main | Mission
+b38 | y=4672 | 17px main | RMF is a non-profit, non-governmental, and non-political organization with a mission to improve the human condition in Lebanon and the MENA Region. Dedicated to saving and transforming lives, RMF empowers individuals and communities through various sustainable development initiatives promoting education, healthcare, economic growth, and good governance. RMF’s mission is to cultivate lasting positive change and construct a resilient, prosperous, and harmonious society.
+b39 | y=5031 | 36px h1 main | Vision
+b40 | y=5105 | 17px main | Our vision is to contribute to the establishment of a responsible civil society that champions democratic values, justice, and dignity, enabling individuals to thrive and realize their full potential.
+b41 | y=5390 | 36px h1 main | Partners & Donors
+b42 | y=5401 | 15px main ->l27 | Become a Partner
+b43 | y=5656 | 36px h3 main | Subscribe to our newsletter
+b44 | y=5729 | 24px main | Stay-tuned with our latest updates
+b45 | y=5872 | 14px main ->l30 | Subscribe
+b46 | y=6093 | 12px footer | RMF is a non-profit, non-governmental, and non-political organization with a mission to improve the human condition in Lebanon and the MENA Region.
+b47 | y=6073 | 18px footer ->l31 | Projects
+b48 | y=6073 | 18px footer ->l32 | News
+b49 | y=6073 | 18px footer ->l33 | Get Involved
+b50 | y=6073 | 18px footer ->l34 | Contact Us
+b51 | y=6253 | 13px footer | Copyright © 2026 René Moawad Foundation
 
 ## Links and buttons
 
@@ -106,32 +101,29 @@ l13 | y=103 | link | Contact Us -> /contact-us/
 ### main
 
 l14 | y=916 | link | READ MORE -> /history/
-l15 | y=4125 | link | Educating and Protecting Girls in Bab al-Tabbaneh -> /2026/12/02/educating-and-protecting-girls-in-bab-al-tabbaneh/
-l16 | y=4125 | link | RMF Wraps Up Four-Year Livelihoods Project Across North Lebanon and Akkar -> /2026/09/15/rmf-wraps-up-four-year-livelihoods-project-across-north-lebanon-and-
-l17 | y=4428 | link | Read More -> /2026/09/15/rmf-wraps-up-four-year-livelihoods-project-across-north-lebanon-and-
-l18 | y=4125 | link | On the Ground in the North: RMF’s Emergency Response to the Displacement Crisis -> /2026/09/15/on-the-ground-in-the-north-rmfs-emergency-response-to-the-displaceme
-l19 | y=4428 | link | Read More -> /2026/09/15/on-the-ground-in-the-north-rmfs-emergency-response-to-the-displaceme
-l20 | y=4125 | link | RMF DC Gala 30th Anniversary -> /2026/09/15/rmf-dc-gala-30th-anniversary/
-l21 | y=4428 | link | Read More -> /2026/09/15/rmf-dc-gala-30th-anniversary/
-l22 | y=4125 | link | RMF and NCA Launch New Climate-Smart Agriculture Phase for North Lebanon and Akkar -> /2026/09/15/rmf-and-nca-launch-new-climate-smart-agriculture-phase-for-north-leb
-l23 | y=4428 | link | Read More -> /2026/09/15/rmf-and-nca-launch-new-climate-smart-agriculture-phase-for-north-leb
-l24 | y=4494 | button | Go to slide 1
-l25 | y=4494 | button | Go to slide 2
-l26 | y=4494 | button | Go to slide 3
-l27 | y=4494 | button | Go to slide 4
-l28 | y=4494 | button | Go to slide 5
-l29 | y=4494 | button | Go to slide 6
-l30 | y=5391 | link | Become a Partner -> /become-a-partner/
-l31 | y=5494 | button | previous arrow
-l32 | y=5494 | button | next arrow
-l33 | y=5863 | button | Subscribe
+l15 | y=4125 | link | RMF Wraps Up Four-Year Livelihoods Project Across North Lebanon and Akkar -> /2026/09/15/rmf-wraps-up-four-year-livelihoods-project-across-north-lebanon-and-
+l16 | y=4428 | link | Read More -> /2026/09/15/rmf-wraps-up-four-year-livelihoods-project-across-north-lebanon-and-
+l17 | y=4125 | link | On the Ground in the North: RMF’s Emergency Response to the Displacement Crisis -> /2026/09/15/on-the-ground-in-the-north-rmfs-emergency-response-to-the-displaceme
+l18 | y=4428 | link | Read More -> /2026/09/15/on-the-ground-in-the-north-rmfs-emergency-response-to-the-displaceme
+l19 | y=4125 | link | RMF DC Gala 30th Anniversary -> /2026/09/15/rmf-dc-gala-30th-anniversary/
+l20 | y=4428 | link | Read More -> /2026/09/15/rmf-dc-gala-30th-anniversary/
+l21 | y=4494 | button | Go to slide 1
+l22 | y=4494 | button | Go to slide 2
+l23 | y=4494 | button | Go to slide 3
+l24 | y=4494 | button | Go to slide 4
+l25 | y=4494 | button | Go to slide 5
+l26 | y=4494 | button | Go to slide 6
+l27 | y=5391 | link | Become a Partner -> /become-a-partner/
+l28 | y=5494 | button | previous arrow
+l29 | y=5494 | button | next arrow
+l30 | y=5863 | button | Subscribe
 
 ### footer
 
-l34 | y=6073 | link | Projects -> /
-l35 | y=6073 | link | News -> /news/
-l36 | y=6073 | link | Get Involved -> /
-l37 | y=6073 | link | Contact Us -> /contact-us/
+l31 | y=6073 | link | Projects -> /
+l32 | y=6073 | link | News -> /news/
+l33 | y=6073 | link | Get Involved -> /
+l34 | y=6073 | link | Contact Us -> /contact-us/
 
 ## Images
 
@@ -149,24 +141,20 @@ i9 | y=3325 | 177x177 | main img | (no alt) | icon4.jpg
 i10 | y=3325 | 177x177 | main img | (no alt) | icon5.jpg
 i11 | y=3502 | 177x177 | main img | (no alt) | icon6.jpg
 i12 | y=3061 | 550x705 | main img | (no alt) | map_final-799x1024.png
-i13 | y=3906 | 360x203 | main img | (no alt) | Screenshot-2026-12-02-at-2.28.15-PM-768x455.png
-i14 | y=3906 | 360x203 | main img | (no alt) | post3-768x773.png
-i15 | y=3906 | 360x203 | main img | (no alt) | post2-768x504.png
-i16 | y=3906 | 360x203 | main img | (no alt) | Mail-Chimp-RMF-DC-Gala-2026-Invitation-1816x1071-1-768x453.j
-i17 | y=3906 | 360x203 | main img | (no alt) | post1-768x513.jpg
-i18 | y=4621 | 550x311 | main img | (no alt) | mission2-1024x579.png
-i19 | y=5022 | 550x289 | main img | (no alt) | vision-1024x538.jpg
-i20 | y=5462 | 300x97 | main img | (no alt) | partners_USAID.jpg
-i21 | y=5462 | 300x97 | main img | (no alt) | partners_kingdomNL.jpg
-i22 | y=5462 | 300x97 | main img | (no alt) | partners_USA-DOL.jpg
-i23 | y=5462 | 300x97 | main img | (no alt) | partners_AECID.jpg
-i24 | y=5462 | 300x97 | main img | (no alt) | partners_OCHA.jpg
-i25 | y=5494 | 32x32 | main img | previous arrow | svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb
-i26 | y=5494 | 32x32 | main img | next arrow | svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb
-i27 | y=5980 | 157x97 | footer img | (no alt) | cropped-logo-4.png
-i28 | y=6193 | 155x82 | footer img | (no alt) | RMF-USA_white.png
-i29 | y=1800 | 80x80 | main svg | (no alt) | 
-i30 | y=1800 | 80x80 | main svg | (no alt) | 
-i31 | y=1800 | 80x80 | main svg | (no alt) | 
-i32 | y=5609 | 1440x341 | main background | (no alt) | cloud.jpeg
-i33 | y=5950 | 1440x354 | footer background | (no alt) | cloud.jpeg
+i13 | y=3906 | 360x203 | main img | (no alt) | post3-768x773.png
+i14 | y=3906 | 360x203 | main img | (no alt) | post2-768x504.png
+i15 | y=3906 | 360x203 | main img | (no alt) | Mail-Chimp-RMF-DC-Gala-2026-Invitation-1816x1071-1-768x453.j
+i16 | y=4621 | 550x311 | main img | (no alt) | mission2-1024x579.png
+i17 | y=5022 | 550x289 | main img | (no alt) | vision-1024x538.jpg
+i18 | y=5462 | 300x97 | main img | (no alt) | partners_kingdomNL.jpg
+i19 | y=5462 | 300x97 | main img | (no alt) | partners_USA-DOL.jpg
+i20 | y=5462 | 300x97 | main img | (no alt) | partners_AECID.jpg
+i21 | y=5494 | 32x32 | main img | previous arrow | svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb
+i22 | y=5494 | 32x32 | main img | next arrow | svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb
+i23 | y=5980 | 157x97 | footer img | (no alt) | cropped-logo-4.png
+i24 | y=6193 | 155x82 | footer img | (no alt) | RMF-USA_white.png
+i25 | y=1800 | 80x80 | main svg | (no alt) | 
+i26 | y=1800 | 80x80 | main svg | (no alt) | 
+i27 | y=1800 | 80x80 | main svg | (no alt) | 
+i28 | y=5609 | 1440x341 | main background | (no alt) | cloud.jpeg
+i29 | y=5950 | 1440x354 | footer background | (no alt) | cloud.jpeg

@@ -6,7 +6,7 @@
 - meta description: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises and helps people to survive and rebuild their lives. Find out how you can help the IRC offer lifesaving care and life-changing assistance to refugees forced to flee from war or disaster.
 - html lang: en
 - page height: 4681 px (first screen is y < 900)
-- captured: 2026-12-22T00:14:26+00:00
+- captured: 2026-12-22T04:15:08+00:00
 
 ## Segments (screenshots in data/raw/rescue/seg/)
 

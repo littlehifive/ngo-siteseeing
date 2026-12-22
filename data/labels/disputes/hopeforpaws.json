@@ -1,0 +1,51 @@
+{
+ "site_id": "hopeforpaws",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "Give Before Year End",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "Give Before Year End",
+      "valid": true,
+      "y": 566,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Join Our Community",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Join Our Community",
+      "valid": true,
+      "y": 145,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b60",
+      "quote": "based in Los Angeles, California",
+      "valid": true,
+      "y": 3555,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

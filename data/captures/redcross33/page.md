@@ -5,7 +5,7 @@
 - title: Zambia Red Cross Society | Zambia Red Cross Society
 - html lang: en
 - page height: 2464 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:03+00:00
+- captured: 2026-12-22T04:05:31+00:00
 
 ## Segments (screenshots in data/raw/redcross33/seg/)
 
@@ -81,5 +81,5 @@ i4 | y=1017 | 383x256 | main img ->l16 | (no alt) | map.pdf_.png.webp
 i5 | y=1405 | 383x256 | main img | (no alt) | 481668609_641369478588319_1244115619944134446_n.jpg.webp
 i6 | y=1366 | 383x216 | main video | ZRCS- Our data our privacy | CTlFha4PZSA
 i7 | y=1017 | 383x216 | main video | ZAMBIA RED CROSS SOCIETY CELEBRATES 61 YEARS OF ZAMBIA’S RESILIENCE AND UNITY | AFChV_oMEk8
-i8 | y=1272 | 383x216 | main video | World First Aid Day 2025 Competition | -WfXtzS5ee0
+i8 | y=1272 | 383x216 | main video | YouTube video player | -WfXtzS5ee0
 i9 | y=1528 | 383x216 | main video | ZRCS CBHR 2 Project | 7H1LMZbdJzI

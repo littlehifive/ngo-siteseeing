@@ -1,0 +1,58 @@
+{
+ "site_id": "female",
+ "disputes": {
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "behind the quiz pop-up the first screen shows only news cards with no button; the pop-up covers under half",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "FEMALE and Beirut Bar Association Discuss Proposed Draft Law No. 278/2026",
+      "valid": true,
+      "y": 562,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "page behind the quiz pop-up has no buttons; the large featured-post headline link at the left is the most prominent link (the pop-up covers about a fifth of the screen)",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "news thumbnail 'From Emergency Relief to Protection' at the top shows a young child's head below adult volunteers",
+      "valid": true,
+      "y": 900,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

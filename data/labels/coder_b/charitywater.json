@@ -2,15 +2,24 @@
   "site_id": "charitywater",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Donor-funded water charity: b22 says every dollar given funds clean water projects, and b53 says it is a 501(c)(3) nonprofit."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Clean-water charity: b18 and b20 say donations fund clean water projects, each reported back with GPS coordinates and photos."},
   "codes": {
-    "headline": {"value": "The perfect gift", "evidence": [{"ref": "b7", "quote": "The perfect gift"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b20", "quote": "100% of your donation directly funds clean water projects"}, {"ref": "b22", "quote": "Every dollar you give funds clean water around the world, and every project you fund comes with proof: GPS coordinates and photos you can see for yourself."}]},
+    "headline": {"value": "THE PERFECT GIFT", "evidence": [{"ref": "s0", "note": "large spaced white capitals 'THE PERFECT GIFT' across the centre of the hero video"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b1", "quote": "Clean water is on the wish list of 696 million people."},
+      {"ref": "b8", "quote": "Behind every number is a name, and a hope for clean and safe drinking water."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "Clean water can change a life every single day after you give it. $40 can bring it to one person"},
+      {"ref": "b18", "quote": "100% of your donation directly funds clean water projects"},
+      {"ref": "b20", "quote": "every project you fund comes with proof: GPS coordinates and photos you can see for yourself"}
+    ]},
     "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "ask", "evidence": [{"ref": "b7", "quote": "The perfect gift"}, {"ref": "l7", "quote": "GIVE NOW"}]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "s0", "note": "hero video of a couple exchanging a gift with 'THE PERFECT GIFT' overlaid and a 'GIVE NOW' button below: giving clean water framed as a holiday gift"}
+    ]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -22,30 +31,59 @@
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i2", "note": "Candid Platinum Seal of Transparency badge in the footer"}, {"ref": "i3", "note": "Charity Navigator Four-Star Rating badge in the footer"}, {"ref": "i4", "note": "Charity Watch Top-Rated badge in the footer"}]},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i3", "note": "Charity Navigator Four-Star Rating badge in the footer"},
+      {"ref": "i2", "note": "Candid Platinum Seal of Transparency in the footer"},
+      {"ref": "i4", "note": "CharityWatch Top-Rated badge in the footer"}
+    ]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l1", "quote": "Give the perfect gift today."}, {"ref": "l6", "quote": "GIVE"}, {"ref": "l7", "quote": "GIVE NOW"}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "Give the perfect gift today."},
+      {"ref": "l6", "quote": "GIVE"},
+      {"ref": "b17", "quote": "GIVE NOW"}
+    ]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l16", "quote": "fundraise"}]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "l15", "quote": "fundraise"}
+    ]},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "donate", "label": "GIVE NOW", "evidence": [{"ref": "l7", "quote": "GIVE NOW"}, {"ref": "s0", "note": "dark 'GIVE NOW' button centred at the bottom of the hero video"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b10", "quote": "This season, give the gift that can change everything for a whole community."}, {"ref": "b18", "quote": "$40 can bring it to one person, $240 to a family, and $10,000 to an entire community."}]},
-    "financials": {"present": true, "evidence": [{"ref": "b20", "quote": "100% of your donation directly funds clean water projects"}, {"ref": "l23", "quote": "see our financials"}]},
+    "primary_cta": {"value": "donate", "label": "GIVE NOW", "evidence": [
+      {"ref": "s0", "note": "dark 'GIVE NOW' button centred at the bottom of the hero video, just above the fold"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b1", "quote": "Give the perfect gift today."},
+      {"ref": "l6", "quote": "GIVE"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "100% of your donation directly funds clean water projects"},
+      {"ref": "l22", "quote": "see our financials"}
+    ]},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "l25", "quote": "meet the executive team"}, {"ref": "l24", "quote": "meet the founder"}]},
-    "hero_media": {"value": "video", "evidence": [{"ref": "i6", "note": "full-screen autoplaying video behind the headline"}]},
-    "hero_subject": {"value": "supporters", "evidence": [{"ref": "s0", "note": "video frame of a stylish couple choosing jewellery at a luxury store counter, presented as gift-givers"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i6", "note": "hero video of a couple and a salesman in a jewellery store"}, {"ref": "i7", "note": "background image of a woman carrying a water container across a field"}, {"ref": "i1", "note": "woman carrying water on her head, framed inside a map-pin shape"}]},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "l24", "quote": "meet the executive team"},
+      {"ref": "l23", "quote": "meet the founder"}
+    ]},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i6", "note": "full-screen autoplaying hero video behind the header"}
+    ]},
+    "hero_subject": {"value": "people_other", "evidence": [
+      {"ref": "s0", "note": "video frame of a smiling couple in a jewellery shop, the woman holding a small gift: models in a luxury-advert style scene"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i6", "note": "hero video showing a woman and a man in a jewellery shop"},
+      {"ref": "i7", "note": "background photo of a woman carrying a water container across a plain"},
+      {"ref": "i1", "note": "woman carrying water seen through a map-pin cut-out"}
+    ]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The whole homepage is one seasonal campaign that parodies luxury gift advertising (a jewellery-store video, 'Irreplaceable / Lasting / Iconic / Timeless' tabs), with almost no standing description of the organisation.",
-    "Proof of delivery is a core promise ('Give clean water. Get proof.'): GPS coordinates and photos for every funded project. That is project-level accountability, which no code captures.",
-    "The 100% model (private donors cover overhead) appears both in the body and in the footer, framed as a trust signal more than as financial disclosure.",
-    "A unit-price ladder ($40 one person, $240 a family, $10,000 a community) makes the ask concrete.",
-    "The 'Take Action' menu and footer column hold only giving options, so it was not coded as an advocacy ask.",
-    "The problem figure '696 million people' is framed as a wish list rather than as a crisis statistic."
+    "The holiday campaign parodies luxury-goods advertising: a jewellery-shop hero video, the tabs 'Irreplaceable / Lasting / Iconic / Timeless', and 'Fine gifts come with a certificate; yours comes with coordinates'.",
+    "A proof-of-delivery promise (GPS coordinates and photos for every funded project) stands in for impact figures; the page gives no count of people served.",
+    "The '100% model' (private donors cover operating costs) is stated twice, in the body and the footer.",
+    "A gift price ladder ties amounts to beneficiary units ($40 one person, $240 a family, $10,000 a community).",
+    "The only statistic is a problem figure (696 million people without clean water), used in both the yellow alert bar and the first section heading.",
+    "The footer lists several branded giving products (The Spring monthly club, Tiny Heroes, Experience Lab, legacy giving via 'The Tributary')."
   ]
 }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Heritage charity doing advocacy, planning advice and public programmes (Doors Open Days): b13 'national voice of Scotland's civic and heritage groups', b19 planning advice; it supports groups but is not a membership body or funder."
+   "reason": "Heritage and civic charity: b26 'national advocates for preserving historic buildings' and it runs programmes (Doors Open Days, planning support, My Place).",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Heritage advocacy and programme charity: b26 'National advocates for preserving historic buildings', and it runs planning support, Doors Open Days and a workshop programme for young migrants (b19, b27, b25). It acts as an umbrella voice for civic groups (b13) but does not present itself as a membership association."
+   "reason": "Heritage charity that advocates for historic buildings and runs public programmes: b26 'National advocates for preserving historic buildings' and b27 coordinates Doors Open Days; it also supports civic groups but its programmes reach the public.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -66,16 +68,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
       "quote": "civic and heritage groups",
       "valid": true,
       "kind": "text",
-      "y": 362,
+      "y": 230,
       "box": {
        "x": 285,
-       "y": 362,
-       "w": 456,
-       "h": 63
+       "y": 230,
+       "w": 831,
+       "h": 120
       },
       "position": "first_screen"
      }
@@ -210,7 +212,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Scotland’s civic and heritage groups",
+      "quote": "national voice of Scotland’s civic and heritage groups",
       "valid": true,
       "kind": "text",
       "y": 230,
@@ -264,20 +266,6 @@
        "h": 120
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b14",
-      "quote": "Discover the wide range of support available",
-      "valid": true,
-      "kind": "text",
-      "y": 362,
-      "box": {
-       "x": 285,
-       "y": 362,
-       "w": 456,
-       "h": 63
-      },
-      "position": "first_screen"
      }
     ],
     "value": "identity"
@@ -322,25 +310,11 @@
        "h": 154
       },
       "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "attended by 3,650+ people",
-      "valid": true,
-      "kind": "text",
-      "y": 1766,
-      "box": {
-       "x": 737,
-       "y": 1766,
-       "w": 289,
-       "h": 185
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "Doors Open Days ... saw 179,147 visitors in 2025"
+    "value": "179,147 visitors in 2025"
    },
    "coder_b": {
     "type": "presence",
@@ -376,12 +350,12 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "which saw 179,147 visitors in 2025"
+    "value": "179,147 visitors in 2025; attended by 3,650+ people"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "Doors Open Days ... saw 179,147 visitors in 2025"
+   "value": "179,147 visitors in 2025"
   },
   "claim_places": {
    "coder_a": {
@@ -429,7 +403,7 @@
     "evidence": [
      {
       "ref": "b26",
-      "quote": "since 1966",
+      "quote": "civic spaces since 1966",
       "valid": true,
       "kind": "text",
       "y": 1766,
@@ -438,20 +412,6 @@
        "y": 1766,
        "w": 289,
        "h": 123
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "Doors Open Days since 1990",
-      "valid": true,
-      "kind": "text",
-      "y": 1766,
-      "box": {
-       "x": 420,
-       "y": 1766,
-       "w": 277,
-       "h": 154
       },
       "position": "lower"
      }
@@ -483,9 +443,24 @@
   "claim_org_people": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "worked with 50 groups nationwide",
+      "valid": true,
+      "kind": "text",
+      "y": 1766,
+      "box": {
+       "x": 737,
+       "y": 1766,
+       "w": 289,
+       "h": 185
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -508,7 +483,9 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "outcome_claim": {
    "coder_a": {
@@ -631,7 +608,7 @@
     "evidence": [
      {
       "ref": "i16",
-      "note": "footer logos of Historic Environment Scotland and European Heritage Days",
+      "note": "footer logo of Historic Environment Scotland, next to a European Heritage Days logo",
       "valid": true,
       "kind": "image",
       "y": 3219,
@@ -666,7 +643,7 @@
      },
      {
       "ref": "i17",
-      "note": "European Heritage Days logo in the footer beside the HES logo",
+      "note": "European Heritage Days logo beside it in the footer",
       "valid": true,
       "kind": "image",
       "y": 3219,
@@ -835,20 +812,6 @@
        "h": 57
       },
       "position": "lower"
-     },
-     {
-      "ref": "l36",
-      "quote": "Subscribe",
-      "valid": true,
-      "kind": "link",
-      "y": 2956,
-      "box": {
-       "x": 1249,
-       "y": 2956,
-       "w": 126,
-       "h": 47
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -910,20 +873,6 @@
        "h": 47
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "magenta button in the hero carousel slide",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "get_help",
@@ -960,7 +909,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "Discover the wide range of support availablefor civic and heritage groups.",
+      "quote": "support availablefor civic and heritage groups",
       "valid": true,
       "kind": "text",
       "y": 362,
@@ -993,23 +942,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b19",
-      "quote": "help you respond to proposals affecting your local area",
+      "ref": "l22",
+      "quote": "Get advice & support",
       "valid": true,
-      "kind": "text",
-      "y": 897,
+      "kind": "link",
+      "y": 539,
       "box": {
-       "x": 256,
-       "y": 897,
-       "w": 401,
-       "h": 108
+       "x": 290,
+       "y": 539,
+       "w": 199,
+       "h": 47
       },
       "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -1068,7 +1018,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "six-slide hero carousel with dots and a pause button, text over a darkened photo of people at an exhibit",
+      "note": "photo carousel with six slide dots and a pause button below the text; first screen dimmed by cookie overlay",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1088,7 +1038,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero band with a dimmed photo behind the headline, six slide dots and a pause control below the button",
+      "note": "full-width photo slide with six slide dots and a pause control at its foot",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1111,28 +1061,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "silhouetted young people looking at a phone or display in a museum-like room",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "people_served"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "i22",
-      "note": "visible slide shows young people seen from behind photographing an exhibition display with a phone",
+      "note": "audience at an event, a smiling woman in glasses applauding",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1145,18 +1075,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
-   "status": "agreed",
-   "value": "people_served"
-  },
-  "people_pictured": {
-   "coder_a": {
-    "type": "presence",
+   "coder_b": {
+    "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "people viewing an exhibit in the hero slide",
+      "note": "background photo of a seated audience at an event, a smiling woman clapping in the centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1165,6 +1091,30 @@
        "y": 0,
        "w": 1440,
        "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i22",
+      "note": "event audience in the hero slide",
+      "valid": true,
+      "kind": "image",
+      "y": 200,
+      "box": {
+       "x": 0,
+       "y": 200,
+       "w": 1440,
+       "h": 421
       },
       "position": "first_screen"
      }
@@ -1176,30 +1126,44 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i22",
-      "note": "hero slide photo of young visitors photographing an exhibit",
+      "ref": "s0",
+      "note": "hero background photo of an event audience",
       "valid": true,
-      "kind": "image",
-      "y": 200,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 200,
+       "y": 0,
        "w": 1440,
-       "h": 421
+       "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "i7",
-      "note": "Diverse Heritage card: a woman in a patterned headwrap holding up a booklet",
+      "ref": "i8",
+      "note": "photo of award winners standing together at the My Place Awards",
       "valid": true,
       "kind": "image",
       "y": 1067,
       "box": {
-       "x": 226,
+       "x": 732,
        "y": 1067,
        "w": 482,
        "h": 224
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i15",
+      "note": "photo of a group of preservation trust representatives",
+      "valid": true,
+      "kind": "image",
+      "y": 2284,
+      "box": {
+       "x": 957,
+       "y": 2284,
+       "w": 426,
+       "h": 426
       },
       "position": "lower"
      }
@@ -1248,19 +1212,19 @@
  },
  "observations": {
   "coder_a": [
-   "The three programme badges in the header (Doors Open Days, My Place, Diverse Heritage) work as sub-brand logos and lead the navigation of the work.",
-   "A strip of four 'since year' claims (1966, 1990, 2018, 2010) uses founding and programme-start dates as credibility.",
-   "Content is about places, buildings and heritage, not people in need; there is no problem framing at all.",
-   "Awards run by the organisation (My Place Awards) are promoted; these are awards given, not won.",
-   "The first-screen capture is dimmed by a modal overlay, but I coded the hero text and carousel behind it."
+   "Serves other organisations (civic and heritage groups) more than individuals; the main button is advice and support for groups.",
+   "A four-icon figures band gives age, visitors, programme scale and award history; each figure is attached to one named programme.",
+   "Programme brands (Doors Open Days, My Place, Diverse Heritage) have their own round logos in the header.",
+   "News items are about awards, a heritage building purchase and history articles rather than people served.",
+   "The first screen was dimmed by the cookie overlay in the capture; coded from the visible text and slide."
   ],
   "coder_b": [
-   "A four-icon 'impact' strip mixes longevity claims with numbers ('since 1966', 'since 1990', 'since 2010', 179,147 visitors). Duration is used as the main credibility signal.",
-   "The organisation runs its own awards (My Place Awards) and leads its news with the winners. The codebook has no code for an NGO acting as an awarder.",
-   "Its own programme sub-brands (Doors Open Days, My Place, Diverse Heritage) appear as logos in the header beside the main logo, which treats them as brands in their own right.",
-   "The audience is organisations (civic and heritage groups) rather than individuals. says_who and primary_audience have no option for organisations as the people served.",
-   "I counted '50 groups' worked with as claim_org_people (partner groups). It could also be read as reach, since the groups are the people served; claim_reach covers only people.",
-   "The young people in the hero slide are seen from behind and could be teenagers; I did not code them as children."
+   "The header carries three sub-brand roundels (Doors Open Days, My Place, Diverse Heritage) beside the main logo, so programmes are branded separately from the trust.",
+   "A four-icon panel frames each programme by its start year ('since 1966', 'since 1990', 'Since 2018', 'since 2010'), a longevity-per-programme pattern.",
+   "The organisation sits between an umbrella body for civic groups and a public heritage charity; coded in scope because its festival, awards and advocacy serve the public.",
+   "News includes a local-history feature article (Glasgow's forgotten railway), content aimed at heritage enthusiasts rather than donors or members.",
+   "All segments appear dimmed by a grey overlay, probably a capture artefact; coding relied on Blocks and Images where contrast was low.",
+   "The My Place Awards are given by the trust, so they do not count as ratings_awards."
   ]
  },
  "models": {

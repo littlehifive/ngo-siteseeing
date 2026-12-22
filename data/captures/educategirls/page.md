@@ -6,7 +6,7 @@
 - meta description: Educate Girls is an NGO improving girls' education in India by enrolling out-of-school girls, strengthening learning, and empowering communities.
 - html lang: en-US
 - page height: 7189 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:29+00:00
+- captured: 2026-12-22T04:16:01+00:00
 
 ## Segments (screenshots in data/raw/educategirls/seg/)
 

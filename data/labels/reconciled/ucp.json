@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Affiliate network of disability service organisations: b13 'our network of affiliates and partners' offers resources, advocacy and programs for people with disabilities."
+   "reason": "Affiliate network for people with cerebral palsy and disabilities: b13 describes advocacy, research, education, resources and programs for people with disabilities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Disability services and advocacy NGO (national office of an affiliate network): b13 'Through advocacy, research, education, and a wide range of resources and programs, we work to promote inclusion'."
+   "reason": "Disability service and advocacy network working for people outside its membership: b13 describes advocacy, research, education and programmes for people with disabilities, and b28 claims 200k people served annually.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -101,18 +103,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b13",
-      "quote": "a world where people with disabilities can live life without limits",
+      "ref": "b52",
+      "quote": "Hip and Wrist Complications in Cerebral Palsy",
       "valid": true,
       "kind": "text",
-      "y": 479,
+      "y": 2857,
       "box": {
-       "x": 150,
-       "y": 479,
-       "w": 741,
-       "h": 108
+       "x": 931,
+       "y": 2857,
+       "w": 334,
+       "h": 92
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
@@ -127,29 +129,29 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b40",
-      "quote": "UCP supports clinical and hands-on research projects",
+      "ref": "b24",
+      "quote": "Our Professional Learning Series offers a quarterly webinar series",
       "valid": true,
       "kind": "text",
-      "y": 1985,
+      "y": 858,
       "box": {
-       "x": 835,
-       "y": 1985,
-       "w": 441,
+       "x": 941,
+       "y": 858,
+       "w": 318,
        "h": 82
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b24",
-      "quote": "Our Professional Learning Series offers a quarterly webinar series on various CP related topics",
+      "quote": "Our Professional Learning Series offers a quarterly webinar series on various CP related topics.",
       "valid": true,
       "kind": "text",
       "y": 858,
@@ -162,16 +164,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b35",
-      "quote": "We can connect you to resources and services in your area",
+      "ref": "b33",
+      "quote": "Provided for Assistive Technology via the Elsie S. Bellows Fund",
       "valid": true,
       "kind": "text",
-      "y": 1604,
+      "y": 1357,
       "box": {
-       "x": 185,
-       "y": 1604,
-       "w": 478,
-       "h": 50
+       "x": 942,
+       "y": 1357,
+       "w": 279,
+       "h": 108
       },
       "position": "lower"
      },
@@ -290,20 +292,6 @@
        "y": 1264,
        "w": 157,
        "h": 85
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b29",
-      "quote": "People Served Annually",
-      "valid": true,
-      "kind": "text",
-      "y": 1357,
-      "box": {
-       "x": 204,
-       "y": 1357,
-       "w": 256,
-       "h": 21
       },
       "position": "lower"
      }
@@ -475,20 +463,6 @@
        "y": 1264,
        "w": 78,
        "h": 85
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b31",
-      "quote": "Affiliates",
-      "valid": true,
-      "kind": "text",
-      "y": 1357,
-      "box": {
-       "x": 656,
-       "y": 1357,
-       "w": 102,
-       "h": 21
       },
       "position": "lower"
      }
@@ -869,66 +843,66 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l11",
-      "quote": "DONATE TODAY",
+      "ref": "l9",
+      "quote": "ABOUT US",
       "valid": true,
       "kind": "link",
       "y": 601,
       "box": {
-       "x": 483,
+       "x": 150,
        "y": 601,
-       "w": 194,
+       "w": 147,
        "h": 46
       },
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "DONATE TODAY"
+    "value": "learn",
+    "label": "About us"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l11",
-      "quote": "DONATE TODAY",
+      "ref": "l9",
+      "quote": "ABOUT US",
       "valid": true,
       "kind": "link",
       "y": 601,
       "box": {
-       "x": 483,
+       "x": 150,
        "y": 601,
-       "w": 194,
+       "w": 147,
        "h": 46
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "three equal hero buttons under the intro text; DONATE TODAY is the only one in a contrasting teal, beside green About us and Contact us",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate Today"
+    "value": "learn",
+    "label": "About us"
    },
    "status": "agreed",
-   "value": "donate",
-   "label": "DONATE TODAY"
+   "value": "learn",
+   "label": "About us"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Find Your UCP Network Affiliate",
+      "valid": true,
+      "kind": "text",
+      "y": 774,
+      "box": {
+       "x": 168,
+       "y": 774,
+       "w": 244,
+       "h": 70
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b18",
       "quote": "Locate an affiliate near you and connect to services.",
@@ -964,18 +938,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b36",
-      "quote": "I want to Find Services Near Me",
+      "ref": "b21",
+      "quote": "Looking for a program or service?",
       "valid": true,
       "kind": "text",
-      "y": 1556,
+      "y": 858,
       "box": {
-       "x": 780,
-       "y": 1556,
-       "w": 303,
-       "h": 19
+       "x": 554,
+       "y": 858,
+       "w": 329,
+       "h": 82
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -1040,7 +1014,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "right side photo of a young man in a power wheelchair with an older man leaning over him, sky background",
+      "note": "photo of a smiling young man in a power wheelchair with an older man leaning over him, right side, against a sky background",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1059,16 +1033,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-width sky photo behind the headline, with a cut-out photo of a young man in a power wheelchair and an older man on the right",
+      "ref": "i16",
+      "note": "cut-out photo of a young man in a power wheelchair with an older man, right side of the hero, over a full-width sky photo (i15)",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 230,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 864,
+       "y": 230,
+       "w": 576,
+       "h": 540
       },
       "position": "first_screen"
      }
@@ -1083,16 +1057,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "man in wheelchair smiling with companion",
+      "ref": "i16",
+      "note": "man in power wheelchair with a companion",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 230,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 864,
+       "y": 230,
+       "w": 576,
+       "h": 540
       },
       "position": "first_screen"
      }
@@ -1104,7 +1078,7 @@
     "evidence": [
      {
       "ref": "i16",
-      "note": "young man in a power wheelchair smiling with an older man leaning over him",
+      "note": "smiling young man in a power wheelchair with an older man leaning over him",
       "valid": true,
       "kind": "image",
       "y": 230,
@@ -1127,16 +1101,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero photo of man in wheelchair and older man",
+      "ref": "i16",
+      "note": "man in power wheelchair with older man",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 230,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 864,
+       "y": 230,
+       "w": 576,
+       "h": 540
       },
       "position": "first_screen"
      }
@@ -1149,7 +1123,7 @@
     "evidence": [
      {
       "ref": "i16",
-      "note": "young man in a power wheelchair with an older man, hero right",
+      "note": "hero photo of a young man in a wheelchair and an older man",
       "valid": true,
       "kind": "image",
       "y": 230,
@@ -1163,27 +1137,13 @@
      },
      {
       "ref": "i2",
-      "note": "two young women walking, one using a crutch",
+      "note": "woman with a crutch walking with a supporting nurse",
       "valid": true,
       "kind": "image",
       "y": 1808,
       "box": {
        "x": 0,
        "y": 1808,
-       "w": 720,
-       "h": 400
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i3",
-      "note": "woman with Down syndrome stepping off a bus",
-      "valid": true,
-      "kind": "image",
-      "y": 2208,
-      "box": {
-       "x": 720,
-       "y": 2208,
        "w": 720,
        "h": 400
       },
@@ -1209,7 +1169,7 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "Instagram tile photo of a young girl using a tablet with a woman",
+      "note": "Instagram tile of a young girl using a tablet beside a woman, 'Assistive technology creates possibilities'",
       "valid": true,
       "kind": "image",
       "y": 3587,
@@ -1247,18 +1207,18 @@
  },
  "observations": {
   "coder_a": [
-   "Three equal hero buttons (About us, Contact us, Donate Today) with donate only distinguished by colour.",
-   "Three service-routing cards (find affiliate, resources, learning series) sit right under the hero, as a directory-style entry point.",
-   "Hero and section titles use very large serif type; Instagram feed used as a 'Community Updates' strip.",
-   "Federated structure: the page speaks for a network of 57 affiliates rather than a single delivery organisation."
+   "Cards on the first screen route visitors to services (affiliate finder, resource directory), so the page works as a referral hub.",
+   "Stat strip mixes a reach figure, an affiliate count and a single fund total.",
+   "Social-media (Instagram) feed is embedded as 'Community Updates'; no code captures social proof of this kind.",
+   "Candid Platinum seal appears only in the footer, small."
   ],
   "coder_b": [
-   "Much of the first screen and the 'Contact UCP National' block route visitors to services (find an affiliate, find resources, request information), more like a help directory than a donor page.",
-   "The organisation presents itself as a federated network ('57 Affiliates'); I coded the affiliate count as claim_org_people rather than claim_places, since affiliates are organisations, not places.",
-   "The news block is health-information content for families (conditions and treatments in cerebral palsy), not stories about the organisation's own work.",
-   "An embedded Instagram feed ('Community Updates') fills a full-width band near the bottom; social feeds like this have no code.",
-   "A greyscale photo collage of many faces sits behind the stats band as texture, which is hard to code as people pictured.",
-   "The primary_cta was a close call: three equal hero buttons (About us, Contact us, Donate Today), with only Donate in a different colour."
+   "The first screen is built around routing visitors to help: three cards (find your affiliate, find resources, a professional learning series) and a 'Contact UCP National' block with three inquiry buttons.",
+   "Hero buttons About us, Contact us and Donate Today are similar in size and contrast; primary_cta takes the first, though Donate Today has a distinct teal colour.",
+   "The blog is health information about cerebral palsy conditions (hip, spine, epilepsy) aimed at parents, which no code captures.",
+   "The hero young man appears to be in his late teens; only an Instagram tile shows a child under 13.",
+   "Research is presented as something UCP funds, not as evidence about its own work, so ev_external is false; the Elsie S. Bellows Fund shows a grantmaking arm inside a service network.",
+   "No place is named at all, apart from the footer address; the network's affiliates are reached through a locator rather than listed."
   ]
  },
  "models": {

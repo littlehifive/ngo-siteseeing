@@ -6,8 +6,9 @@
 - meta description: We are RNID: the national charity supporting more than 18 million people in the UK who are deaf, have hearing loss or tinnitus.
 - html lang: en-GB
 - page height: 6096 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:27+00:00
+- captured: 2026-12-22T04:05:52+00:00
 - a cookie notice or site chooser was dismissed before capture
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/rnid/seg/)
 
@@ -89,27 +90,25 @@ b63 | y=5194 | 24px h2 main | Subscribe to our newsletter
 b64 | y=5244 | 19px main | Get news, stories and updates about our campaigns and research.
 b65 | y=5330 | 19px main ->l33 | Subscribe now
 b66 | y=5537 | 19px main ->l34 | Back to top
-b67 | y=5620 | 16px footer | Facebook
-b68 | y=5687 | 16px footer | This field is for validation purposes and should be left unchanged.
-b69 | y=5630 | 18px footer | Is this page useful?
-b70 | y=5629 | 16px footer | Yes
-b71 | y=5629 | 16px footer | No
-b72 | y=5738 | 36px h2 footer | Social Links
-b73 | y=5804 | 36px h2 footer | Support links
-b74 | y=5805 | 16px footer ->l40 | Accessibility
-b75 | y=5805 | 16px footer ->l41 | Contact us
-b76 | y=5805 | 16px footer ->l42 | Jobs
-b77 | y=5805 | 16px footer ->l43 | Newsletter
-b78 | y=5805 | 16px footer ->l44 | News and stories
-b79 | y=5805 | 16px footer ->l45 | Media centre
-b80 | y=5844 | 36px h2 footer | Legal information links
-b81 | y=5845 | 16px footer ->l46 | Cookies policy
-b82 | y=5845 | 16px footer ->l47 | Modern slavery
-b83 | y=5845 | 16px footer ->l48 | Privacy
-b84 | y=5845 | 16px footer ->l49 | Terms and conditions
-b85 | y=5870 | 16px footer ->l50 | Unreasonable behaviour
-b86 | y=5925 | 16px footer | © RNID is the trading name of the Royal National Institute for Deaf People (RNID). Registered charity in England, Wales (207720) and Scotland (SC038926). Registered company in England and Wales (454169).
-b87 | y=6005 | 16px footer | Registered address: Brightfield Business Hub, Bakewell Road, Orton Southgate, Peterborough, PE2 6XU
+b67 | y=5630 | 18px footer | Is this page useful?
+b68 | y=5629 | 16px footer | Yes
+b69 | y=5629 | 16px footer | No
+b70 | y=5738 | 36px h2 footer | Social Links
+b71 | y=5804 | 36px h2 footer | Support links
+b72 | y=5805 | 16px footer ->l40 | Accessibility
+b73 | y=5805 | 16px footer ->l41 | Contact us
+b74 | y=5805 | 16px footer ->l42 | Jobs
+b75 | y=5805 | 16px footer ->l43 | Newsletter
+b76 | y=5805 | 16px footer ->l44 | News and stories
+b77 | y=5805 | 16px footer ->l45 | Media centre
+b78 | y=5844 | 36px h2 footer | Legal information links
+b79 | y=5845 | 16px footer ->l46 | Cookies policy
+b80 | y=5845 | 16px footer ->l47 | Modern slavery
+b81 | y=5845 | 16px footer ->l48 | Privacy
+b82 | y=5845 | 16px footer ->l49 | Terms and conditions
+b83 | y=5870 | 16px footer ->l50 | Unreasonable behaviour
+b84 | y=5925 | 16px footer | © RNID is the trading name of the Royal National Institute for Deaf People (RNID). Registered charity in England, Wales (207720) and Scotland (SC038926). Registered company in England and Wales (454169).
+b85 | y=6005 | 16px footer | Registered address: Brightfield Business Hub, Bakewell Road, Orton Southgate, Peterborough, PE2 6XU
 
 ## Links and buttons
 

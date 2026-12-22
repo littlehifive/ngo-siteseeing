@@ -2,42 +2,22 @@
   "site_id": "teachfirst",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: a registered charity (b71) that says 'we recruit and train outstanding people to teach in schools serving the most deprived communities' (b21); it trains teachers rather than being a school."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b21 says it recruits and trains people to teach in schools serving the most deprived communities."},
   "codes": {
-    "headline": {"value": "Winter shutdown", "evidence": [{"ref": "b13", "quote": "Winter shutdown"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b21", "quote": "schools serving the most deprived communities"},
-      {"ref": "b26", "quote": "teachers and pupils in the poorest areas"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b21", "quote": "we recruit and train outstanding people to teach in schools serving the most deprived communities"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b19", "quote": "1 in 3 children in the UK"},
-      {"ref": "b37", "quote": "RE trainee, West Midlands"},
-      {"ref": "b41", "quote": "Computer Science teacher, Luton"}
-    ]},
-    "mission_statement": {"present": true, "evidence": [
-      {"ref": "b20", "quote": "we are united in the belief that no child’s educational success should be limited by their socio-economic background"}
-    ]},
-    "lead_frame": {"value": "news", "evidence": [
-      {"ref": "b13", "quote": "Winter shutdown"},
-      {"ref": "b14", "quote": "Teach First offices will be closed for a short break from 19 December and will reopen on 4 January."}
-    ]},
+    "headline": {"value": null, "evidence": []},
+    "says_who": {"present": true, "evidence": [{"ref": "b21", "quote": "schools serving the most deprived communities"}, {"ref": "b32", "quote": "Pupils in the poorest areas"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b21", "quote": "we recruit and train outstanding people to teach in schools serving the most deprived communities"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b19", "quote": "children in the UK"}, {"ref": "b37", "quote": "RE trainee, West Midlands"}, {"ref": "b41", "quote": "Computer Science teacher, Luton"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b20", "quote": "we are united in the belief that no child’s educational success should be limited by their socio-economic background"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b18", "quote": "Every child deserves a brilliant teacher"}]},
     "claim_reach": {"present": false, "value": null, "evidence": []},
     "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "l17", "quote": "Our impact"}
-    ]},
-    "ev_story": {"present": true, "evidence": [
-      {"ref": "b37", "quote": "RE trainee, West Midlands"},
-      {"ref": "l5", "quote": "Read Laetitia's story"},
-      {"ref": "l6", "quote": "Read Eijaz's story"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "l17", "quote": "Our impact"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "l5", "quote": "Read Laetitia's story"}, {"ref": "l6", "quote": "Read Eijaz's story"}]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
@@ -45,45 +25,26 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l2", "quote": "Donate"},
-      {"ref": "b48", "quote": "Fund a future"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l2", "quote": "Donate"}, {"ref": "l16"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
-      {"ref": "l2", "quote": "Donate"}
-    ]},
-    "primary_audience": {"value": "service_users", "evidence": [
-      {"ref": "b23", "quote": "Find the teaching route that's right for you."},
-      {"ref": "l4", "quote": "Train to teach"}
-    ]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l2", "quote": "Donate"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b5", "quote": "Become a teacher"}, {"ref": "b23", "quote": "Find the teaching route that's right for you."}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [
-      {"ref": "i2", "note": "full-width darkened photo of secondary school pupils in uniform sitting in a classroom, with the notice text overlaid on the left"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i2", "note": "pupils in school uniform, the group the charity's teachers serve"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "secondary school pupils in a classroom"},
-      {"ref": "i3", "note": "a teacher celebrating with pupils outdoors"},
-      {"ref": "i4", "note": "portrait of Laetitia, a trainee teacher, in a classroom"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "among the pupils, a boy in the middle row and a girl at the right edge appear about 11 to 12"}
-    ]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+    "leadership": {"present": true, "evidence": [{"ref": "l18", "quote": "Our people"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "darkened full-width classroom photo of secondary school pupils filling the hero behind the winter shutdown notice"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "group of secondary school pupils in uniform sitting in a classroom"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "pupils in uniform in a classroom, hero photo on the first screen"}, {"ref": "i3", "note": "teacher celebrating with smiling pupils"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "several pupils in the hero, including a boy at centre, appear to be about 11 to 12 years old"}]},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b36", "quote": "Nothing beats making a difference in pupils’ lives."}]}
   },
   "observations": [
-    "The hero slot is used for an operational notice ('Winter shutdown', office closure dates, where to raise safeguarding concerns), not a message about the work. lead_frame was coded news, but 'other' is equally defensible. The codebook has no category for administrative notices.",
-    "Recruitment is the main ask: 'Become a teacher' leads the nav, 'Train to teach' is the only body button, and the closing tiles split into four audiences (train, hire, strengthen your school, fund). primary_audience was coded service_users for prospective trainees, but no category fits applicants to a career programme well.",
-    "The quoted people are the charity's trainee and serving teachers ('Nothing beats making a difference in pupils' lives'). They were coded neither beneficiary_voice nor endorsement because they are participants who deliver the work and do not praise the organisation. The codebook does not say how to treat programme participants who are also the workforce.",
-    "A 'Why it matters' block gives four problem statistics (over 2 million children facing disadvantage, 5x more teacher vacancies, and others). No code records problem statistics.",
-    "A Fundraising Regulator badge appears in the footer. It is a regulator registration, so it was not coded as a rating.",
-    "The hero pupils are secondary age. Only a couple look under 13, so children_pictured is borderline."
+    "The whole hero is a 'Winter shutdown' office-closure notice (h1 over the hero photo), so the first screen carries no organisational message; headline coded null and lead_frame coded from the first message below it (b18).",
+    "A 'Why it matters' block of four problem statistics (2 million children facing disadvantage, 5x teacher vacancies) sits high on the page; the problem is quantified but no reach or outcome figures are given anywhere.",
+    "Story carousel features Teach First trainees and teachers, not pupils; I treated trainees as programme participants (served) for ev_story and beneficiary_voice, which is arguable since pupils are the ultimate beneficiaries.",
+    "The homepage is segmented by audience into four tiles: train to teach, hire teachers, strengthen your school, fund a future; recruiting teachers dominates over donating.",
+    "Children in the hero are secondary pupils; some look 11 to 12, others clearly teenagers."
   ]
 }

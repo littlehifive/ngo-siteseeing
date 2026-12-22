@@ -1,0 +1,87 @@
+{
+  "site_id": "ywca",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Women's rights NGO: b9 calls it a non-governmental association and b13 says it empowers women and youth to claim their economic, social and political rights; its projects run for women outside any membership."},
+  "codes": {
+    "headline": {"value": "The YWCA of Palestine is a non-governmental association initiated in 1893 by informal groups of Christian women and was formally established in Jerusalem in 1918.", "evidence": [{"ref": "b9", "quote": "The YWCA of Palestine is a non-governmental association initiated in 1893 by informal groups of Christian women and was formally established in Jerusalem in 1918."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "Support Refugee Women!"},
+      {"ref": "b29", "quote": "Economic Empowerment of Women and Young Women in Palestine"}
+    ]},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo reads 'PALESTINE Y.W.C.A. SINCE 1893'"},
+      {"ref": "b9", "quote": "The YWCA of Palestine"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Our Vision"},
+      {"ref": "b11", "quote": "Women, especially young women as decision-makers, are agents of change and leaders"},
+      {"ref": "b12", "quote": "Our Mission"}
+    ]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b9", "quote": "The YWCA of Palestine is a non-governmental association initiated in 1893"},
+      {"ref": "b8", "quote": "Who We Are"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo includes 'SINCE 1893'"},
+      {"ref": "b9", "quote": "initiated in 1893"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "Our Partners"},
+      {"ref": "i11", "note": "Global Fund for Women logo in the partner carousel"},
+      {"ref": "i12", "note": "UN Women logo in the partner carousel"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l7", "quote": "Support Us"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b50", "quote": "Stay up to date with our news and activities"},
+      {"ref": "l56", "quote": "SUBSCRIBE"}
+    ]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [
+      {"ref": "s0", "note": "hero carousel photo has no button or link text; the only buttons are the equally styled blue menu items"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "first screen shows the hero photo and 'Who We Are' and 'Our Vision' text with no ask or targeted offer"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [
+      {"ref": "s0", "note": "full-width photo slide with left and right arrows and four slide dots at its foot"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i2", "note": "group of young women holding up certificates at a leadership academy graduation"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "hero photo of about twenty young women holding certificates"},
+      {"ref": "i3", "note": "group photo of women seated and standing in a hall, alt 'team'"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i18", "note": "video thumbnail for 'The History of the YWCA of Palestine' shows young school-age children in blue uniforms"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The first screen leads with organisational identity and history (founded 1893 by Christian women, formally established 1918) and a vision statement rather than a hero message; no headline is set over the hero photo.",
+    "'The Latest' shows only procurement notices (bids and consultancies), so the news feed addresses contractors rather than supporters.",
+    "Gift sales are used as a support route: olive wood dolls 'that shed light on Palestinian women's forced displacement' (The Fabric of Our Lives).",
+    "The hero photo's backdrop reads 'She Leads Leadership Academy' only in part at the edge; the programme is never described in text, so I left says_what false.",
+    "I counted 'Support Us' (/support) as a donation ask without seeing the target page; the label is not generic but its destination is unconfirmed.",
+    "The newsletter form asks for organisation and country as well as email, suggesting an institutional audience for updates."
+  ]
+}

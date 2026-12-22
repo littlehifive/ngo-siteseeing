@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b22 says donations provide holistic care to children recovering from trafficking, and b28 describes a prevention curriculum."
+   "reason": "Programme-delivery NGO: b22 and b28 say it gives survivor care and delivers a trafficking prevention curriculum.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b22 and b29 describe survivor care for trafficked children and a prevention curriculum it delivers."
+   "reason": "Programme-delivery anti-trafficking NGO: b22 and b29 describe its survivor care for children recovering from trafficking and its prevention curriculum.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -30,20 +32,6 @@
        "y": 175,
        "w": 453,
        "h": 140
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b5",
-      "quote": "doubled",
-      "valid": true,
-      "kind": "text",
-      "y": 175,
-      "box": {
-       "x": 304,
-       "y": 175,
-       "w": 179,
-       "h": 77
       },
       "position": "first_screen"
      }
@@ -67,13 +55,26 @@
        "h": 140
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "the red band at top left reads 'EVERY GIFT DOUBLED UNTIL WE RAISE $146K': 'doubled' is a separate element (b5) set after 'gift', so the DOM order differs from the visible order",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
-    "value": "Every gift until we raise $146K doubled",
+    "value": "Every gift doubled until we raise $146K",
     "value_supported": true
    },
-   "status": "agreed",
-   "value": "Every gift until we raise $146K doubled"
+   "status": "dispute"
   },
   "says_who": {
    "coder_a": {
@@ -102,7 +103,7 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "Young People in our Survivor Care",
+      "quote": "Stories from Young People in our Survivor Care",
       "valid": true,
       "kind": "text",
       "y": 1669,
@@ -116,7 +117,7 @@
      },
      {
       "ref": "b22",
-      "quote": "a child recovering from trafficking",
+      "quote": "Provide a child recovering from trafficking with holistic care",
       "valid": true,
       "kind": "text",
       "y": 2365,
@@ -141,8 +142,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b10",
+      "quote": "Love146’s prevention curriculum",
+      "valid": true,
+      "kind": "text",
+      "y": 753,
+      "box": {
+       "x": 72,
+       "y": 753,
+       "w": 568,
+       "h": 153
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b22",
-      "quote": "holistic care, journeying alongside them",
+      "quote": "Provide a child recovering from trafficking with holistic care",
       "valid": true,
       "kind": "text",
       "y": 2365,
@@ -156,7 +171,7 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -191,7 +206,7 @@
      },
      {
       "ref": "b29",
-      "quote": "Equip a professional with an up-to-date and research-based child trafficking prevention curriculum, bringing it to youth in schools",
+      "quote": "Equip a professional with an up-to-date and research-based child trafficking prevention curriculum",
       "valid": true,
       "kind": "text",
       "y": 2673,
@@ -217,7 +232,7 @@
     "evidence": [
      {
       "ref": "b39",
-      "quote": "US states have trained facilitators",
+      "quote": "US states have trained facilitators of Love146's Prevention Education curriculum",
       "valid": true,
       "kind": "text",
       "y": 3791,
@@ -226,6 +241,20 @@
        "y": 3791,
        "w": 216,
        "h": 116
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l60",
+      "quote": "Philippines Survivor Care",
+      "valid": true,
+      "kind": "link",
+      "y": 9148,
+      "box": {
+       "x": 493,
+       "y": 9148,
+       "w": 453,
+       "h": 19
       },
       "position": "lower"
      }
@@ -251,7 +280,7 @@
       "position": "lower"
      },
      {
-      "ref": "l62",
+      "ref": "l60",
       "quote": "Philippines Survivor Care",
       "valid": true,
       "kind": "link",
@@ -308,16 +337,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l4",
+      "ref": "b6",
       "quote": "I’M IN →",
       "valid": true,
-      "kind": "link",
-      "y": 330,
+      "kind": "text",
+      "y": 348,
       "box": {
-       "x": 72,
-       "y": 330,
-       "w": 161,
-       "h": 57
+       "x": 108,
+       "y": 348,
+       "w": 89,
+       "h": 21
       },
       "position": "first_screen"
      }
@@ -342,16 +371,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l4",
-      "quote": "I’M IN →",
+      "ref": "b3",
+      "quote": "Last chance to have 2x the impact for children in 2026:",
       "valid": true,
-      "kind": "link",
-      "y": 330,
+      "kind": "text",
+      "y": 146,
       "box": {
        "x": 72,
-       "y": 330,
-       "w": 161,
-       "h": 57
+       "y": 146,
+       "w": 545,
+       "h": 28
       },
       "position": "first_screen"
      }
@@ -381,7 +410,7 @@
      },
      {
       "ref": "b36",
-      "quote": "children reached by Prevention Education and Survivor Care efforts worldwide",
+      "quote": "children reached by Prevention Education and Survivor Care efforts worldwide.",
       "valid": true,
       "kind": "text",
       "y": 3791,
@@ -417,7 +446,7 @@
      },
      {
       "ref": "b36",
-      "quote": "children reached by Prevention Education and Survivor Care efforts worldwide",
+      "quote": "children reached by Prevention Education and Survivor Care efforts worldwide.",
       "valid": true,
       "kind": "text",
       "y": 3791,
@@ -474,7 +503,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "39 US states have trained facilitators"
+    "value": "39 US states have trained facilitators of Love146's Prevention Education curriculum"
    },
    "coder_b": {
     "type": "presence",
@@ -495,7 +524,7 @@
      },
      {
       "ref": "b39",
-      "quote": "US states have trained facilitators",
+      "quote": "US states have trained facilitators of Love146's Prevention Education curriculum",
       "valid": true,
       "kind": "text",
       "y": 3791,
@@ -515,54 +544,24 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "39 US states have trained facilitators"
+   "value": "39 US states have trained facilitators of Love146's Prevention Education curriculum"
   },
   "claim_age": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "A Decade of Research on Child Trafficking Prevention",
-      "valid": true,
-      "kind": "text",
-      "y": 517,
-      "box": {
-       "x": 72,
-       "y": 517,
-       "w": 563,
-       "h": 174
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "A Decade of Research on Child Trafficking Prevention",
-      "valid": true,
-      "kind": "text",
-      "y": 517,
-      "box": {
-       "x": 72,
-       "y": 517,
-       "w": 563,
-       "h": 174
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "claim_money": {
    "coder_a": {
@@ -625,7 +624,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "have found that young people come away with a better understanding of exploitation and more willingness to ask for help",
+      "quote": "young people come away with a better understanding of exploitation and more willingness to ask for help",
       "valid": true,
       "kind": "text",
       "y": 753,
@@ -638,18 +637,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "l67",
-      "quote": "Impact & Programs",
+      "ref": "b48",
+      "quote": "Love146 taught me that I'm not disgusting.",
       "valid": true,
-      "kind": "link",
-      "y": 9268,
+      "kind": "text",
+      "y": 4660,
       "box": {
-       "x": 493,
-       "y": 9268,
-       "w": 453,
-       "h": 19
+       "x": 520,
+       "y": 4660,
+       "w": 400,
+       "h": 24
       },
-      "position": "one_click"
+      "position": "lower"
      }
     ],
     "present": true,
@@ -664,20 +663,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b18",
-      "quote": "ISAIAH",
-      "valid": true,
-      "kind": "text",
-      "y": 1782,
-      "box": {
-       "x": 270,
-       "y": 1782,
-       "w": 152,
-       "h": 51
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b17",
       "quote": "Stories from Young People in our Survivor Care",
       "valid": true,
@@ -688,6 +673,20 @@
        "y": 1669,
        "w": 791,
        "h": 50
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "ISAIAH",
+      "valid": true,
+      "kind": "text",
+      "y": 1782,
+      "box": {
+       "x": 270,
+       "y": 1782,
+       "w": 152,
+       "h": 51
       },
       "position": "lower"
      }
@@ -699,20 +698,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b18",
-      "quote": "ISAIAH",
-      "valid": true,
-      "kind": "text",
-      "y": 1782,
-      "box": {
-       "x": 270,
-       "y": 1782,
-       "w": 152,
-       "h": 51
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b17",
       "quote": "Stories from Young People in our Survivor Care",
       "valid": true,
@@ -723,6 +708,20 @@
        "y": 1669,
        "w": 791,
        "h": 50
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "ISAIAH",
+      "valid": true,
+      "kind": "text",
+      "y": 1782,
+      "box": {
+       "x": 270,
+       "y": 1782,
+       "w": 152,
+       "h": 51
       },
       "position": "lower"
      }
@@ -788,7 +787,7 @@
      },
      {
       "ref": "b10",
-      "quote": "A CDC-funded randomized controlled trial is now underway",
+      "quote": "A CDC-funded randomized controlled trial is now underway.",
       "valid": true,
       "kind": "text",
       "y": 753,
@@ -809,7 +808,21 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "A CDC-funded randomized controlled trial is now underway",
+      "quote": "Independent studies of Love146’s prevention curriculum have found",
+      "valid": true,
+      "kind": "text",
+      "y": 753,
+      "box": {
+       "x": 72,
+       "y": 753,
+       "w": 568,
+       "h": 153
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "A CDC-funded randomized controlled trial is now underway.",
       "valid": true,
       "kind": "text",
       "y": 753,
@@ -823,7 +836,7 @@
      },
      {
       "ref": "b42",
-      "quote": "independent rigorous evaluations are currently underway, 2 of which are supported by the CDC & DOJ",
+      "quote": "independent rigorous evaluations are currently underway, 2 of which are supported by the CDC & DOJ.",
       "valid": true,
       "kind": "text",
       "y": 3792,
@@ -834,20 +847,6 @@
        "h": 115
       },
       "position": "lower"
-     },
-     {
-      "ref": "l5",
-      "quote": "EXPLORE THE RESEARCH",
-      "valid": true,
-      "kind": "link",
-      "y": 942,
-      "box": {
-       "x": 72,
-       "y": 942,
-       "w": 218,
-       "h": 27
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -880,7 +879,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "Charity Navigator four stars, BBB Accredited Charity and Guidestar Platinum seals under 'A trustworthy investment'",
+      "note": "'A trustworthy investment' badges: Charity Navigator four stars, BBB Accredited Charity, GuideStar Platinum Seal",
       "valid": true,
       "kind": "image",
       "y": 3042,
@@ -893,13 +892,13 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "Guidestar seal in footer area",
+      "ref": "i17",
+      "note": "footer Charity Navigator badge",
       "valid": true,
       "kind": "image",
       "y": 7867,
       "box": {
-       "x": 872,
+       "x": 1052,
        "y": 7867,
        "w": 176,
        "h": 132
@@ -915,7 +914,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "Charity Navigator four-star badge, BBB Accredited Charity seal and GuideStar Platinum seal under 'A Trustworthy Investment'",
+      "note": "graphic of Charity Navigator four-star, BBB Accredited Charity and GuideStar Platinum seals under 'A Trustworthy Investment'",
       "valid": true,
       "kind": "image",
       "y": 3042,
@@ -928,13 +927,13 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "GuideStar Platinum seal in the footer, beside Charity Navigator and BBB seals",
+      "ref": "i17",
+      "note": "Charity Navigator four-star badge in the footer, beside GuideStar Platinum and BBB badges",
       "valid": true,
       "kind": "image",
       "y": 7867,
       "box": {
-       "x": 872,
+       "x": 1052,
        "y": 7867,
        "w": 176,
        "h": 132
@@ -988,30 +987,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l1",
+      "ref": "b1",
       "quote": "GIVE",
       "valid": true,
-      "kind": "link",
-      "y": 12,
+      "kind": "text",
+      "y": 19,
       "box": {
-       "x": 1158,
-       "y": 12,
-       "w": 126,
-       "h": 47
+       "x": 1200,
+       "y": 19,
+       "w": 43,
+       "h": 32
       },
       "position": "first_screen"
      },
      {
-      "ref": "l4",
+      "ref": "b6",
       "quote": "I’M IN →",
       "valid": true,
-      "kind": "link",
-      "y": 330,
+      "kind": "text",
+      "y": 348,
       "box": {
-       "x": 72,
-       "y": 330,
-       "w": 161,
-       "h": 57
+       "x": 108,
+       "y": 348,
+       "w": 89,
+       "h": 21
       },
       "position": "first_screen"
      }
@@ -1033,6 +1032,20 @@
        "y": 12,
        "w": 126,
        "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b4",
+      "quote": "Every gift until we raise $146K",
+      "valid": true,
+      "kind": "text",
+      "y": 175,
+      "box": {
+       "x": 72,
+       "y": 175,
+       "w": 453,
+       "h": 140
       },
       "position": "first_screen"
      },
@@ -1098,6 +1111,41 @@
     "evidence": [
      {
       "ref": "b58",
+      "quote": "SEND ME UPDATES & WAYS TO HELP",
+      "valid": true,
+      "kind": "text",
+      "y": 5911,
+      "box": {
+       "x": 1058,
+       "y": 5911,
+       "w": 167,
+       "h": 16
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b56",
+      "quote": "Stay in the Loop",
+      "valid": true,
+      "kind": "text",
+      "y": 5871,
+      "box": {
+       "x": 328,
+       "y": 5871,
+       "w": 154,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b56",
       "quote": "Stay in the Loop",
       "valid": true,
       "kind": "text",
@@ -1111,7 +1159,7 @@
       "position": "lower"
      },
      {
-      "ref": "l21",
+      "ref": "l19",
       "quote": "SEND ME UPDATES & WAYS TO HELP",
       "valid": true,
       "kind": "link",
@@ -1128,60 +1176,39 @@
     "present": true,
     "position": "lower"
    },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "l74",
-      "quote": "SEND ME UPDATES & WAYS TO HELP",
-      "valid": true,
-      "kind": "link",
-      "y": 822,
-      "box": {
-       "x": 895,
-       "y": 822,
-       "w": 401,
-       "h": 40
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b58",
-      "quote": "Stay in the Loop",
-      "valid": true,
-      "kind": "text",
-      "y": 5871,
-      "box": {
-       "x": 328,
-       "y": 5871,
-       "w": 154,
-       "h": 30
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "primary_cta": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l4",
+      "ref": "b6",
       "quote": "I’M IN →",
       "valid": true,
-      "kind": "link",
-      "y": 330,
+      "kind": "text",
+      "y": 348,
       "box": {
-       "x": 72,
-       "y": 330,
-       "w": 161,
-       "h": 57
+       "x": 108,
+       "y": 348,
+       "w": 89,
+       "h": 21
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "white button on the red matching-gift panel, left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1203,6 +1230,20 @@
        "y": 330,
        "w": 161,
        "h": 57
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "white 'I'M IN' button under the matching-gift headline in the red band; it links to /give",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1220,7 +1261,7 @@
     "evidence": [
      {
       "ref": "b3",
-      "quote": "Last chance to have 2x the impact for children in 2026",
+      "quote": "Last chance to have 2x the impact for children in 2026:",
       "valid": true,
       "kind": "text",
       "y": 146,
@@ -1239,6 +1280,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b3",
+      "quote": "Last chance to have 2x the impact for children in 2026:",
+      "valid": true,
+      "kind": "text",
+      "y": 146,
+      "box": {
+       "x": 72,
+       "y": 146,
+       "w": 545,
+       "h": 28
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b21",
       "quote": "when you give, your donation will...",
       "valid": true,
@@ -1248,20 +1303,6 @@
        "x": 373,
        "y": 2262,
        "w": 693,
-       "h": 71
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b30",
-      "quote": "A TRUSTWORTHY INVESTMENT",
-      "valid": true,
-      "kind": "text",
-      "y": 2939,
-      "box": {
-       "x": 449,
-       "y": 2939,
-       "w": 541,
        "h": 71
       },
       "position": "lower"
@@ -1277,22 +1318,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l46",
-      "quote": "Financials",
-      "valid": true,
-      "kind": "link",
-      "y": 8971,
-      "box": {
-       "x": 40,
-       "y": 8971,
-       "w": 453,
-       "h": 19
-      },
-      "position": "one_click"
-     },
-     {
       "ref": "b31",
-      "quote": "independent audits, tax filings, and annual reports",
+      "quote": "You can access more than a decade of independent audits, tax filings, and annual reports",
       "valid": true,
       "kind": "text",
       "y": 3321,
@@ -1303,16 +1330,9 @@
        "h": 46
       },
       "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
+     },
      {
-      "ref": "l46",
+      "ref": "l44",
       "quote": "Financials",
       "valid": true,
       "kind": "link",
@@ -1327,7 +1347,42 @@
      }
     ],
     "present": true,
-    "position": "one_click"
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "You can access more than a decade of independent audits, tax filings, and annual reports here.",
+      "valid": true,
+      "kind": "text",
+      "y": 3321,
+      "box": {
+       "x": 399,
+       "y": 3321,
+       "w": 641,
+       "h": 46
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l44",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 8971,
+      "box": {
+       "x": 40,
+       "y": 8971,
+       "w": 453,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
@@ -1339,7 +1394,7 @@
     "evidence": [
      {
       "ref": "b31",
-      "quote": "annual reports",
+      "quote": "annual reports here",
       "valid": true,
       "kind": "text",
       "y": 3321,
@@ -1357,18 +1412,35 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "independent audits, tax filings, and annual reports here.",
+      "valid": true,
+      "kind": "text",
+      "y": 3321,
+      "box": {
+       "x": 399,
+       "y": 3321,
+       "w": 641,
+       "h": 46
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "leadership": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "l52",
+      "ref": "l50",
       "quote": "Our Team",
       "valid": true,
       "kind": "link",
@@ -1389,7 +1461,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l52",
+      "ref": "l50",
       "quote": "Our Team",
       "valid": true,
       "kind": "link",
@@ -1416,7 +1488,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "dark-tinted photo of children seated on a gym floor fills the right and lower half under the red appeal band",
+      "note": "photo of children seated on a gym floor fills the lower half of the first screen under a dark overlay, with the evidence text",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1436,7 +1508,7 @@
     "evidence": [
      {
       "ref": "i28",
-      "note": "background photo of children sitting on a gym floor filling the lower half of s0 behind the 'A Decade of Research' text",
+      "note": "photo of children sitting on a gym floor fills the lower half of the first screen behind the 'A Decade of Research' text",
       "valid": true,
       "kind": "image",
       "y": 423,
@@ -1445,20 +1517,6 @@
        "y": 423,
        "w": 1440,
        "h": 746
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "red text-only appeal band across the top third, photo below taking more of the screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1473,16 +1531,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "children sitting on a wooden gym floor in a prevention session",
+      "ref": "s0",
+      "note": "children seated and kneeling on a wooden gym floor in a group activity",
       "valid": true,
-      "kind": "image",
-      "y": 423,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 423,
+       "y": 0,
        "w": 1440,
-       "h": 746
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1493,16 +1551,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "children sitting on a gym floor, presented as prevention-education participants",
+      "ref": "s0",
+      "note": "children seen from above sitting on a wooden gym floor, presented with the prevention-education research panel",
       "valid": true,
-      "kind": "image",
-      "y": 423,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 423,
+       "y": 0,
        "w": 1440,
-       "h": 746
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1517,16 +1575,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "photo of children on a gym floor",
+      "ref": "s0",
+      "note": "photo of several children on a gym floor",
       "valid": true,
-      "kind": "image",
-      "y": 423,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 423,
+       "y": 0,
        "w": 1440,
-       "h": 746
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1539,7 +1597,7 @@
     "evidence": [
      {
       "ref": "i28",
-      "note": "photo of children sitting on a wooden gym floor",
+      "note": "children on a gym floor",
       "valid": true,
       "kind": "image",
       "y": 423,
@@ -1552,16 +1610,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "i5",
-      "note": "video still of a young person's clasped hands (Isaiah story)",
+      "ref": "s1",
+      "note": "story video thumbnails for Isaiah, Aubrey and Destiny, lower half",
       "valid": true,
-      "kind": "image",
-      "y": 1838,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 185,
-       "y": 1838,
-       "w": 323,
-       "h": 323
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1578,16 +1636,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "photo of young children on a gym floor",
+      "ref": "s0",
+      "note": "photo of several children on a gym floor",
       "valid": true,
-      "kind": "image",
-      "y": 423,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 423,
+       "y": 0,
        "w": 1440,
-       "h": 746
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1600,7 +1658,7 @@
     "evidence": [
      {
       "ref": "i28",
-      "note": "young children, apparently under 13, sitting on a gym floor",
+      "note": "several children around 7 to 11 years old sitting on the floor",
       "valid": true,
       "kind": "image",
       "y": 423,
@@ -1611,6 +1669,20 @@
        "h": 746
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "young girl with curly hair seen from behind in the 'Aubrey' video thumbnail",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1625,7 +1697,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b49",
+      "ref": "b48",
       "quote": "Love146 taught me that I'm not disgusting.",
       "valid": true,
       "kind": "text",
@@ -1639,16 +1711,16 @@
       "position": "lower"
      },
      {
-      "ref": "b48",
-      "quote": "You showed me that I'm not defined by my past",
+      "ref": "b49",
+      "quote": "AN 11-YEAR-OLD IN OUR SURVIVOR CARE",
       "valid": true,
       "kind": "text",
-      "y": 4660,
+      "y": 4709,
       "box": {
-       "x": -567,
-       "y": 4660,
-       "w": 769,
-       "h": 24
+       "x": 602,
+       "y": 4709,
+       "w": 237,
+       "h": 20
       },
       "position": "lower"
      }
@@ -1661,20 +1733,6 @@
     "evidence": [
      {
       "ref": "b48",
-      "quote": "You showed me that I'm not defined by my past, and you helped me find who I am.",
-      "valid": true,
-      "kind": "text",
-      "y": 4660,
-      "box": {
-       "x": -567,
-       "y": 4660,
-       "w": 769,
-       "h": 24
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b49",
       "quote": "Love146 taught me that I'm not disgusting.",
       "valid": true,
       "kind": "text",
@@ -1684,6 +1742,20 @@
        "y": 4660,
        "w": 400,
        "h": 24
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "AN 11-YEAR-OLD IN OUR SURVIVOR CARE",
+      "valid": true,
+      "kind": "text",
+      "y": 4709,
+      "box": {
+       "x": 602,
+       "y": 4709,
+       "w": 237,
+       "h": 20
       },
       "position": "lower"
      }
@@ -1698,20 +1770,19 @@
  },
  "observations": {
   "coder_a": [
-   "First screen stacks a red matching-gift appeal over an evidence/research hero; the research message sits below the ask.",
-   "Urgency framing about the organisation's own reserves ('fewer financial reserves ... what we raise this month will shape the care we can provide in 2027').",
-   "Trust section bundles three charity seals with a transparency statement and an impact-numbers trio.",
-   "Child images are protected by a stated privacy note (b89): names changed, no identifiable images of children known to be exploited.",
-   "Monthly giving community ('The Counted On') promoted as a branded programme; a named curriculum (Not a Number) gets its own map-based section.",
-   "Matching appeal with a $146K target (tied to the org name) coded as not claim_money since it is a goal, not money raised or delivered."
+   "The first screen is an urgent matching-gift appeal ('Every gift doubled until we raise $146K') with a financial-reserves warning, then an evidence block, so ask and research are both above the fold.",
+   "Heavy emphasis on evidence and trust: a decade of research, an RCT, a 'Trustworthy investment' badge block and 'Effective impact' stats under separate headings.",
+   "A privacy note says no identifiable images are of children known to be exploited, and children's stories are shown through silhouettes and first-name videos.",
+   "A monthly giving community ('The Counted On') is promoted as a branded programme with separate join and increase-gift buttons.",
+   "A hidden email sign-up overlay sits at the top of the page text but is not visible in the first-screen screenshot; coded the visible footer sign-up instead."
   ],
   "coder_b": [
-   "Safeguarding disclaimer (b89): names are changed and no identifiable images show children known to be exploited, so the named stories and pictured children are explicitly not the real clients. No code records this.",
-   "The urgent appeal openly discloses financial strain ('fewer financial reserves to draw on than in previous years'). Candour about the organisation's own finances is not captured anywhere.",
-   "Branded monthly-giving club ('The Counted On') with a separate 'increase your gift' path for existing donors. Recurring-giving programmes may deserve a code.",
-   "The newsletter slide-in (b139/l74, y=772) is in the capture but not visible in s0; I cited it as first screen. The headline is split in the DOM ('doubled' sits in its own block), so the value follows DOM order.",
-   "Judgement calls: 'A Decade of Research' counted as claim_age. The 'annual reports here' link (l13, label 'here') was not counted for annual_report because 'here' is not a listed label.",
-   "Footer carries a national trafficking hotline and a 'Practical parenting tips' banner for caregivers, which serve secondary audiences (people at risk, parents) alongside donors."
+   "The first screen opens with a matching-gift deadline and an 'URGENT NEED' panel that names the charity's low financial reserves, which is unusually frank.",
+   "Evidence is placed second on the first screen ('A Decade of Research'), with an RCT under way presented as a selling point next to the appeal.",
+   "A footer disclaimer says names are changed and no identifiable images are of children known to be exploited, so pictured children may be stand-ins.",
+   "A dedicated 'A Trustworthy Investment' section groups rating seals with a pointer to audits and tax filings: transparency is pitched as a reason to give.",
+   "The page includes myth-correcting articles ('What do you mean you don't rescue?') and a top bar promoting parenting tips, positioning the charity as an educator as well as a provider.",
+   "Blocks list a newsletter slide-in at y=772 on the first screen, but s0 shows the hero text there and no pop-up, so it was not coded as a first-screen signal."
   ]
  },
  "models": {

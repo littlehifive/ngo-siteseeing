@@ -1,0 +1,79 @@
+{
+  "site_id": "internews",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Media-development NGO delivering programmes: b20 'We support independent newsrooms and local media in the hardest places to get information'."},
+  "codes": {
+    "headline": {"value": "Information is Everywhere. Trust isn’t.", "evidence": [{"ref": "b8", "quote": "Information is Everywhere. Trust isn’t."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "people and organizations making a positive impact on the news and information landscape in their communities"},
+      {"ref": "b20", "quote": "independent newsrooms and local media in the hardest places to get information"},
+      {"ref": "b26", "quote": "journalists and information providers in underserved communities"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "We partner with communities to identify who people actually trust, the information they want and need, and then invest in the trustworthy places and platforms they already turn to."},
+      {"ref": "b26", "quote": "We train and mentor journalists and information providers in underserved communities to cover the environment more effectively"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "US Programs"},
+      {"ref": "b31", "quote": "When civil war in South Sudan displaced hundreds of thousands into UN protection sites in 2014"},
+      {"ref": "b33", "quote": "Narikoso village on Fiji's Ono Island"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b8", "quote": "Information is Everywhere. Trust isn’t."}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "in more than 100 countries", "evidence": [{"ref": "b14", "quote": "in more than 100 countries"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b14", "quote": "For 40+ years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b31", "quote": "Among regular listeners, 76% started washing their hands more often and 68% stopped bathing in drainage ditches."},
+      {"ref": "b33", "quote": "Within two months the Prime Minister had inaugurated the relocation site, and the first families moved to safety."}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b31", "quote": "76% started washing their hands more often and 68% stopped bathing in drainage ditches"}]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": true, "evidence": [
+      {"ref": "b37", "quote": "Internews equipment was the first that crossed the Ukrainian border and arrived in occupied Kherson."},
+      {"ref": "b38", "quote": "Oksana Romaniuk, Director of the Institute of Mass Information, Ukraine"}
+    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "DONATE"}, {"ref": "l26", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b45", "quote": "Join our mailing list."},
+      {"ref": "l28", "quote": "SIGN UP"},
+      {"ref": "l23", "quote": "NEWSLETTER SIGN UP"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "l9", "quote": "DONATE"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b10", "quote": "We partner with communities"}, {"ref": "b28", "quote": "How Do We Know It’s Working?"}]},
+    "financials": {"present": true, "evidence": [{"ref": "l25", "quote": "Financials"}]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "large headline and paragraph fill the left half; a photo strip at upper right and a partly visible photo at lower right together cover well under a third of the screen"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i3", "note": "photo strip at upper right: people at a radio discussion around a table under a UNHCR banner, chalkboard listing stories and reporters"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "people seated at a table in a radio discussion, upper right of first screen"},
+      {"ref": "i4", "note": "women and a man with a microphone on a yellow mat, lower right of first screen"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i6", "note": "schoolgirls sitting against a wall"},
+      {"ref": "i5", "note": "young boy in a sports jersey beside a speaker box"},
+      {"ref": "i8", "note": "children around a red three-wheeled vehicle in a camp"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A site-wide banner announces the new website and links to an archived copy of the old one.",
+    "The homepage has a dedicated 'How Do We Know It’s Working?' section: three narrative case vignettes (South Sudan, Fiji, Kentucky) each headed by an outcome slogan, linking to a full impact framework.",
+    "A mailing-list pop-up sits on the first screen; coded behind it because it covers well under half the screen.",
+    "Strong method framing ('listen-first approach', 'We do not force a one-size-fits-all media solution') positions the approach against top-down media aid.",
+    "The single testimonial is from a Ukrainian partner institute's director; coded as endorsement, though the institute may also be a recipient of Internews support.",
+    "Programmes are presented as sub-brands with their own domains (Listening Post Collective, Earth Journalism Network)."
+  ]
+}

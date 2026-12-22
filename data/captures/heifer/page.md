@@ -5,9 +5,10 @@
 - title: Home - Heifer International
 - html lang: en
 - page height: 5875 px (first screen is y < 900)
-- captured: 2026-12-22T00:14:48+00:00
+- captured: 2026-12-22T04:15:19+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 18 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 1 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/heifer/seg/)
 
@@ -88,51 +89,50 @@ b62 | y=3169 | 14px main ->l24 | Read The Story
 b63 | y=3044 | 22px h4 main | How to Give a Donation in Someone’s Honor with Heifer
 b64 | y=3108 | 12px main | December 16, 2026
 b65 | y=3141 | 14px main ->l25 | Read The Story
-b66 | y=3044 | 22px h4 main | 2026 Annual Report Highlights
-b67 | y=3080 | 12px main | December 15, 2026
-b68 | y=3113 | 14px main ->l26 | Read The Story
-b69 | y=2877 | 18px main ->l27 | Next Slide
-b70 | y=3290 | 18px main ->l28 | See All Stories
-b71 | y=3537 | 34px h2 main | The Power of Partnerships
-b72 | y=3667 | 18px main | Heifer is partnership-driven in the countries where we work – with farmer groups, businesses, governments and more – to scale impact and strengthen local ownership.
-b73 | y=3815 | 18px main | We offer a variety of ways to partner with us to improve the lives of farming families.
-b74 | y=3931 | 16px main ->l29 | Partner with Heifer
-b75 | y=4676 | 18px main | All gifts given will be 5X matched until the match limit of $1,700,000 is met. Every $1 you give will be matched with $4 for 5X the impact. Monthly gifts will be matched the first 12 months. Gifts received after the match limit has been met will still directly fund our life-saving work worldwide.
-b76 | y=4798 | 18px main | Under IRS guidelines the estimated value of the benefits received is not substantial; therefore, the full amount of your gift is a deductible contribution. Offer is good for monthly gifts of $20 or more. Please allow 12 weeks for delivery.
-b77 | y=4988 | 30px footer | Sign up for email
-b78 | y=5000 | 18px footer ->l30 | Join
-b79 | y=5130 | 16px footer ->l31 | Our Work
-b80 | y=5177 | 14px footer ->l32 | Our Approach
-b81 | y=5204 | 14px footer ->l33 | Our Focus Areas
-b82 | y=5231 | 14px footer ->l34 | Where We Work
-b83 | y=5258 | 14px footer ->l35 | Our Programs
-b84 | y=5130 | 16px footer ->l36 | Take Action
-b85 | y=5177 | 14px footer ->l37 | Get Involved
-b86 | y=5204 | 14px footer ->l38 | Give
-b87 | y=5231 | 14px footer ->l39 | Partner with Heifer
-b88 | y=5130 | 16px footer | Quick Links
-b89 | y=5177 | 14px footer ->l40 | News & Stories
-b90 | y=5204 | 14px footer ->l41 | Heifer USA
-b91 | y=5231 | 14px footer ->l42 | Careers
-b92 | y=5258 | 14px footer ->l43 | Financial Information
-b93 | y=5132 | 16px footer ->l44 | Heifer International
-b94 | y=5178 | 14px footer | 1 World Avenue
-b95 | y=5202 | 14px footer | Little Rock, AR 72202
-b96 | y=5226 | 14px footer | USA
-b97 | y=5250 | 14px footer | 855.9HUNGER (855.948.6437)
-b98 | y=5324 | 16px footer ->l45 | Live Chat
-b99 | y=5705 | 14px footer ->l51 | Privacy & Donation Policy
-b100 | y=5702 | 18px footer | |
-b101 | y=5705 | 14px footer ->l52 | Communication Preferences
-b102 | y=5702 | 18px footer | |
-b103 | y=5705 | 14px footer ->l53 | Terms of Use
-b104 | y=5702 | 18px footer | |
-b105 | y=5705 | 14px footer ->l54 | Charitable Solicitation Disclosure Statements
-b106 | y=5702 | 18px footer | |
-b107 | y=5705 | 14px footer ->l55 | Site Requirements
-b108 | y=5702 | 18px footer | |
-b109 | y=5744 | 14px footer ->l56 | Designed By Lifeblue
-b110 | y=5791 | 14px footer | Heifer International is a 501(c)(3) nonprofit charity registered in the US under EIN: 35-1019477.
+b66 | y=3080 | 12px main | December 15, 2026
+b67 | y=3113 | 14px main ->l26 | Read The Story
+b68 | y=2877 | 18px main ->l27 | Next Slide
+b69 | y=3290 | 18px main ->l28 | See All Stories
+b70 | y=3537 | 34px h2 main | The Power of Partnerships
+b71 | y=3667 | 18px main | Heifer is partnership-driven in the countries where we work – with farmer groups, businesses, governments and more – to scale impact and strengthen local ownership.
+b72 | y=3815 | 18px main | We offer a variety of ways to partner with us to improve the lives of farming families.
+b73 | y=3931 | 16px main ->l29 | Partner with Heifer
+b74 | y=4676 | 18px main | All gifts given will be 5X matched until the match limit of $1,700,000 is met. Every $1 you give will be matched with $4 for 5X the impact. Monthly gifts will be matched the first 12 months. Gifts received after the match limit has been met will still directly fund our life-saving work worldwide.
+b75 | y=4798 | 18px main | Under IRS guidelines the estimated value of the benefits received is not substantial; therefore, the full amount of your gift is a deductible contribution. Offer is good for monthly gifts of $20 or more. Please allow 12 weeks for delivery.
+b76 | y=4988 | 30px footer | Sign up for email
+b77 | y=5000 | 18px footer ->l30 | Join
+b78 | y=5130 | 16px footer ->l31 | Our Work
+b79 | y=5177 | 14px footer ->l32 | Our Approach
+b80 | y=5204 | 14px footer ->l33 | Our Focus Areas
+b81 | y=5231 | 14px footer ->l34 | Where We Work
+b82 | y=5258 | 14px footer ->l35 | Our Programs
+b83 | y=5130 | 16px footer ->l36 | Take Action
+b84 | y=5177 | 14px footer ->l37 | Get Involved
+b85 | y=5204 | 14px footer ->l38 | Give
+b86 | y=5231 | 14px footer ->l39 | Partner with Heifer
+b87 | y=5130 | 16px footer | Quick Links
+b88 | y=5177 | 14px footer ->l40 | News & Stories
+b89 | y=5204 | 14px footer ->l41 | Heifer USA
+b90 | y=5231 | 14px footer ->l42 | Careers
+b91 | y=5258 | 14px footer ->l43 | Financial Information
+b92 | y=5132 | 16px footer ->l44 | Heifer International
+b93 | y=5178 | 14px footer | 1 World Avenue
+b94 | y=5202 | 14px footer | Little Rock, AR 72202
+b95 | y=5226 | 14px footer | USA
+b96 | y=5250 | 14px footer | 855.9HUNGER (855.948.6437)
+b97 | y=5324 | 16px footer ->l45 | Live Chat
+b98 | y=5705 | 14px footer ->l51 | Privacy & Donation Policy
+b99 | y=5702 | 18px footer | |
+b100 | y=5705 | 14px footer ->l52 | Communication Preferences
+b101 | y=5702 | 18px footer | |
+b102 | y=5705 | 14px footer ->l53 | Terms of Use
+b103 | y=5702 | 18px footer | |
+b104 | y=5705 | 14px footer ->l54 | Charitable Solicitation Disclosure Statements
+b105 | y=5702 | 18px footer | |
+b106 | y=5705 | 14px footer ->l55 | Site Requirements
+b107 | y=5702 | 18px footer | |
+b108 | y=5744 | 14px footer ->l56 | Designed By Lifeblue
+b109 | y=5791 | 14px footer | Heifer International is a 501(c)(3) nonprofit charity registered in the US under EIN: 35-1019477.
 
 ## Links and buttons
 
@@ -219,15 +219,14 @@ i6 | y=1198 | 367x244 | main img | (no alt) | Untitled-design-24.png
 i7 | y=2752 | 407x271 | main img | Farmer Milexi Rodríguez in Olanchito, Honduras. | Honduras_Milexy-15-1.jpg
 i8 | y=2752 | 407x271 | main img | A mother gives her daughter a gift to Heifer International for Christmas. | Family-Tradition_4-scaled-e1797888215129.jpg
 i9 | y=2752 | 407x271 | main img | (no alt) | Homepage-cards-400x300-6.png
-i10 | y=2752 | 407x271 | main img | Two women examine a cacao seedling. | GT202404-019-scaled.jpg
-i11 | y=3498 | 604x427 | main img | (no alt) | HF-corn.png
-i12 | y=3684 | 320x480 | main img | Black woman standing in green dress smiling. | WomanParticipant_original.jpg
-i13 | y=4425 | 206x80 | main img | bbb accredited charity | accredited-charity-seal.jpg
-i14 | y=4425 | 341x80 | main img | Conrad N Hilton Humanitarian Prize | prize-lockup-horz-5e6a1b6f1b1567c1b0807d7fcbb994d9-768x180-1
-i15 | y=4425 | 80x80 | main img | Charity Navigator four star | Four-Star_Rating_Badge_-_Full_Color.png
-i16 | y=4425 | 80x80 | main img | Silver Transparency 2022 | Guide-Star-profile-SILVER2022-seal.png
-i17 | y=5528 | 68x68 | footer img | Seal of Transparency logo | footer-sealoftransparency.png
-i18 | y=5531 | 39x62 | footer img | (no alt) | footer-bbb.svg
-i19 | y=5531 | 72x62 | footer img | (no alt) | footer-compass.svg
-i20 | y=5530 | 174x65 | footer img | (no alt) | footer-hilton.svg
-i21 | y=5534 | 113x56 | footer img | (no alt) | footer-interaction.svg
+i10 | y=3498 | 604x427 | main img | (no alt) | HF-corn.png
+i11 | y=3684 | 320x480 | main img | Black woman standing in green dress smiling. | WomanParticipant_original.jpg
+i12 | y=4425 | 206x80 | main img | bbb accredited charity | accredited-charity-seal.jpg
+i13 | y=4425 | 341x80 | main img | Conrad N Hilton Humanitarian Prize | prize-lockup-horz-5e6a1b6f1b1567c1b0807d7fcbb994d9-768x180-1
+i14 | y=4425 | 80x80 | main img | Charity Navigator four star | Four-Star_Rating_Badge_-_Full_Color.png
+i15 | y=4425 | 80x80 | main img | Silver Transparency 2022 | Guide-Star-profile-SILVER2022-seal.png
+i16 | y=5528 | 68x68 | footer img | Seal of Transparency logo | footer-sealoftransparency.png
+i17 | y=5531 | 39x62 | footer img | (no alt) | footer-bbb.svg
+i18 | y=5531 | 72x62 | footer img | (no alt) | footer-compass.svg
+i19 | y=5530 | 174x65 | footer img | (no alt) | footer-hilton.svg
+i20 | y=5534 | 113x56 | footer img | (no alt) | footer-interaction.svg

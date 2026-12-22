@@ -4,18 +4,18 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy and protection charity: l11 'Protecting Our Jewish Community', security, volunteers and a helpline, funded by donations (l10).",
-   "coder_b": "Programme-delivery charity: b86 says donations help it 'provide expert security, protection & advice', and b91 shows it is a registered charity."
+   "coder_a": "Advocacy and protection charity: b53 says donations fund security, protection and advice for the Jewish community against antisemitism.",
+   "coder_b": "Community protection charity: its tagline 'Protecting Our Jewish Community' (l11) and b53 say it provides security, protection and advice, and b51 takes reports of antisemitic incidents."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "Campus antisemitism IN BRITAIN 2024-2026",
+   "value": "Campus antisemitism in Britain 2024-2026",
    "evidence": [
     {
      "ref": "s0",
-     "note": "large white type over a dark blue photo, left of the hero, not in the block list",
+     "note": "large white type over a dark photo banner below the menu buttons, drawn in the image; no block holds it",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -27,7 +27,7 @@
     },
     {
      "ref": "s0",
-     "note": "large white type drawn in the hero background image, left half: 'Campus antisemitism' over 'IN BRITAIN 2024-2026'",
+     "note": "large white type 'Campus antisemitism' with 'IN BRITAIN 2024-2026' beneath, drawn on the hero image at left",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -70,7 +70,7 @@
     },
     {
      "ref": "s1",
-     "note": "orange Student Helpline panel, right side: text drawn in image says the helpline is for anyone over 18 who witnesses or experiences antisemitism in higher education",
+     "note": "Student Helpline panel, right: 'a dedicated support system for anyone over 18 who witnesses or experiences antisemitism in higher education'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -85,10 +85,10 @@
   "says_what": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b86",
+     "ref": "b53",
      "quote": "provide expert security, protection & advice",
      "kind": "text",
      "box": {
@@ -100,7 +100,43 @@
      "position": "lower"
     },
     {
-     "ref": "b86",
+     "ref": "b51",
+     "quote": "Report antisemitism, antisemitic incidents and hate crimes",
+     "kind": "text",
+     "box": {
+      "x": 772,
+      "y": 2893,
+      "w": 204,
+      "h": 67
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b1",
+     "quote": "National Emergency Number (24-hr) 0800 032 3263",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 20,
+      "w": 424,
+      "h": 19
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s1",
+     "note": "orange Student Helpline panel: 'Student Helpline for antisemitism in higher education, 07578 201 999, call or WhatsApp'",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 900,
+      "w": 1440,
+      "h": 1800
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b53",
      "quote": "your donation will help us provide expert security, protection & advice",
      "kind": "text",
      "box": {
@@ -108,30 +144,6 @@
       "y": 2880,
       "w": 201,
       "h": 92
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b82",
-     "quote": "becoming a fully trained CST volunteer",
-     "kind": "text",
-     "box": {
-      "x": 456,
-      "y": 2893,
-      "w": 220,
-      "h": 67
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "s1",
-     "note": "Student Helpline panel: 'CST's Student Helpline is a dedicated support system' with a phone/WhatsApp number, drawn in image",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 900,
-      "w": 1440,
-      "h": 1800
      },
      "position": "lower"
     }
@@ -143,7 +155,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b47",
+     "ref": "b14",
      "quote": "campus-related antisemitism in Britain",
      "kind": "text",
      "box": {
@@ -155,7 +167,19 @@
      "position": "first_screen"
     },
     {
-     "ref": "b47",
+     "ref": "s0",
+     "note": "hero image text 'Campus antisemitism IN BRITAIN 2024-2026'",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b14",
      "quote": "campus-related antisemitism in Britain",
      "kind": "text",
      "box": {
@@ -170,41 +194,16 @@
   },
   "mission_statement": {
    "status": "agreed",
-   "present": true,
-   "position": "one_click",
-   "evidence": [
-    {
-     "ref": "l13",
-     "quote": "CST’s Mission",
-     "kind": "link",
-     "box": {
-      "x": 328,
-      "y": 177,
-      "w": 323,
-      "h": 39
-     },
-     "position": "one_click"
-    },
-    {
-     "ref": "l13",
-     "quote": "CST's Mission",
-     "kind": "link",
-     "box": {
-      "x": 328,
-      "y": 177,
-      "w": 323,
-      "h": 39
-     },
-     "position": "one_click"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "lead_frame": {
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "A",
-    "check": "B"
+    "referee": "B",
+    "check": "A"
    },
    "present": null,
    "position": null,
@@ -281,29 +280,10 @@
    "evidence": []
   },
   "ratings_awards": {
-   "status": "refereed",
-   "reason": "i8 is a third-party JVN seal 'Endorsed for Good Practice in Volunteer Management' awarded to CST, a quality seal rather than regulator registration (that is the separate Fundraising Regulator badge i7).",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "i8",
-     "note": "JVN badge in footer: 'Endorsed for Good Practice in Volunteer Management' with a tick",
-     "kind": "image",
-     "box": {
-      "x": 1196,
-      "y": 3158,
-      "w": 124,
-      "h": 50
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "press": {
    "status": "agreed",
@@ -323,7 +303,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l53",
+     "ref": "l20",
      "quote": "MAKE A DONATION",
      "kind": "link",
      "box": {
@@ -335,74 +315,68 @@
      "position": "first_screen"
     },
     {
-     "ref": "l53",
-     "quote": "MAKE A DONATION",
+     "ref": "l10",
+     "quote": "DONATE",
      "kind": "link",
      "box": {
-      "x": 1006,
-      "y": 277,
-      "w": 314,
-      "h": 103
+      "x": 1184,
+      "y": -5,
+      "w": 136,
+      "h": 55
      },
      "position": "first_screen"
     },
     {
-     "ref": "l41",
-     "quote": "Donate",
+     "ref": "l10",
+     "quote": "DONATE",
      "kind": "link",
      "box": {
-      "x": 1035,
-      "y": 177,
-      "w": 163,
-      "h": 39
+      "x": 1184,
+      "y": -5,
+      "w": 136,
+      "h": 55
      },
      "position": "first_screen"
     },
     {
-     "ref": "b86",
-     "quote": "your donation will help us provide expert security",
+     "ref": "b13",
+     "quote": "Make ADonation",
      "kind": "text",
      "box": {
-      "x": 1080,
-      "y": 2880,
-      "w": 201,
-      "h": 92
+      "x": 1104,
+      "y": 289,
+      "w": 216,
+      "h": 87
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
   "ask_action": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b45 'Take Action' heads a mixed block (Join, Report, Donate, Contact), not all giving.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b78",
-     "quote": "Take Action",
+     "ref": "b12",
+     "quote": "ReportAntisemitism",
      "kind": "text",
      "box": {
-      "x": 144,
-      "y": 2607,
-      "w": 169,
-      "h": 25
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l52",
-     "quote": "REPORT ANTISEMITISM",
-     "kind": "link",
-     "box": {
-      "x": 473,
-      "y": 277,
-      "w": 372,
-      "h": 103
+      "x": 571,
+      "y": 289,
+      "w": 274,
+      "h": 87
      },
      "position": "first_screen"
     },
     {
-     "ref": "b78",
+     "ref": "b45",
      "quote": "Take Action",
      "kind": "text",
      "box": {
@@ -414,7 +388,7 @@
      "position": "lower"
     },
     {
-     "ref": "b84",
+     "ref": "b51",
      "quote": "Report antisemitism, antisemitic incidents and hate crimes, or suspicious activity to CST.",
      "kind": "text",
      "box": {
@@ -433,43 +407,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l27",
-     "quote": "Volunteer",
-     "kind": "link",
-     "box": {
-      "x": 677,
-      "y": 177,
-      "w": 279,
-      "h": 39
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b82",
-     "quote": "becoming a fully trained CST volunteer",
-     "kind": "text",
-     "box": {
-      "x": 456,
-      "y": 2893,
-      "w": 220,
-      "h": 67
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l27",
-     "quote": "Volunteer",
-     "kind": "link",
-     "box": {
-      "x": 677,
-      "y": 177,
-      "w": 279,
-      "h": 39
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l51",
+     "ref": "l18",
      "quote": "JOIN CST",
      "kind": "link",
      "box": {
@@ -481,7 +419,31 @@
      "position": "first_screen"
     },
     {
-     "ref": "b82",
+     "ref": "b49",
+     "quote": "becoming a fully trained CST volunteer",
+     "kind": "text",
+     "box": {
+      "x": 456,
+      "y": 2893,
+      "w": 220,
+      "h": 67
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b11",
+     "quote": "JoinCST",
+     "kind": "text",
+     "box": {
+      "x": 218,
+      "y": 289,
+      "w": 94,
+      "h": 87
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b49",
      "quote": "Join our work against antisemitism by becoming a fully trained CST volunteer.",
      "kind": "text",
      "box": {
@@ -501,33 +463,75 @@
    "evidence": []
   },
   "primary_cta": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "join",
+   "label": "JOIN CST",
+   "evidence": [
+    {
+     "ref": "l18",
+     "quote": "JOIN CST",
+     "kind": "link",
+     "box": {
+      "x": 120,
+      "y": 277,
+      "w": 192,
+      "h": 103
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b49",
+     "quote": "becoming a fully trained CST volunteer",
+     "kind": "text",
+     "box": {
+      "x": 456,
+      "y": 2893,
+      "w": 220,
+      "h": 67
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b11",
+     "quote": "JoinCST",
+     "kind": "text",
+     "box": {
+      "x": 218,
+      "y": 289,
+      "w": 94,
+      "h": 87
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "row of three large equal icon-and-text calls to action under the menu: 'JOIN CST', 'REPORT ANTISEMITISM', 'MAKE A DONATION'; first in reading order taken",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "primary_audience": {
    "status": "agreed",
    "value": "service_users",
    "evidence": [
     {
-     "ref": "b84",
-     "quote": "Report antisemitism, antisemitic incidents and hate crimes",
-     "kind": "text",
+     "ref": "l19",
+     "quote": "REPORT ANTISEMITISM",
+     "kind": "link",
      "box": {
-      "x": 772,
-      "y": 2893,
-      "w": 204,
-      "h": 67
+      "x": 473,
+      "y": 277,
+      "w": 372,
+      "h": 103
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b1",
@@ -542,14 +546,26 @@
      "position": "first_screen"
     },
     {
-     "ref": "l52",
-     "quote": "REPORT ANTISEMITISM",
-     "kind": "link",
+     "ref": "b1",
+     "quote": "National Emergency Number (24-hr)",
+     "kind": "text",
      "box": {
-      "x": 473,
-      "y": 277,
-      "w": 372,
-      "h": 103
+      "x": 120,
+      "y": 20,
+      "w": 424,
+      "h": 19
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "ReportAntisemitism",
+     "kind": "text",
+     "box": {
+      "x": 571,
+      "y": 289,
+      "w": 274,
+      "h": 87
      },
      "position": "first_screen"
     }
@@ -569,34 +585,9 @@
   },
   "leadership": {
    "status": "agreed",
-   "present": true,
-   "position": "one_click",
-   "evidence": [
-    {
-     "ref": "l14",
-     "quote": "CST's Leadership",
-     "kind": "link",
-     "box": {
-      "x": 328,
-      "y": 216,
-      "w": 323,
-      "h": 39
-     },
-     "position": "one_click"
-    },
-    {
-     "ref": "l14",
-     "quote": "CST's Leadership",
-     "kind": "link",
-     "box": {
-      "x": 328,
-      "y": 216,
-      "w": 323,
-      "h": 39
-     },
-     "position": "one_click"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "hero_media": {
    "status": "agreed",
@@ -604,7 +595,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "dark blue background photo of torn paper scraps, right half",
+     "note": "full-width dark blue photo banner of torn paper scraps, right half, behind the headline",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -616,7 +607,7 @@
     },
     {
      "ref": "i10",
-     "note": "full-width background photo of torn paper scraps under a dark blue gradient, headline over the left half",
+     "note": "hero background photo of torn paper scraps on a dark blue field, filling the lower half of the first screen behind the report title",
      "kind": "image",
      "box": {
       "x": 0,
@@ -634,7 +625,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "torn paper pieces with scrawled slogans, no people",
+     "note": "torn pieces of paper with drawn symbols, right half of the banner",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -645,14 +636,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "torn paper pieces with drawn Stars of David on a dark floor, right half of the hero",
-     "kind": "segment",
+     "ref": "i10",
+     "note": "torn pieces of paper with drawings, one showing a Star of David",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 410,
       "w": 1440,
-      "h": 900
+      "h": 613
      },
      "position": "first_screen"
     }
@@ -664,20 +655,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "s1",
-     "note": "blog card photos of event audiences, a speaker, and uniformed CST volunteers",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 900,
-      "w": 1440,
-      "h": 1800
-     },
-     "position": "lower"
-    },
-    {
      "ref": "i1",
-     "note": "speaker at a podium in front of a CST logo screen (Annual Dinner 2026 blog card)",
+     "note": "speaker on stage at the Annual Dinner 2026",
      "kind": "image",
      "box": {
       "x": 120,
@@ -689,7 +668,7 @@
     },
     {
      "ref": "i6",
-     "note": "CST security officers in branded jackets talking with young women in a street",
+     "note": "uniformed CST volunteers talking with people on a street",
      "kind": "image",
      "box": {
       "x": 960,
@@ -700,11 +679,23 @@
      "position": "lower"
     },
     {
-     "ref": "i4",
-     "note": "crowded banquet hall of diners",
+     "ref": "i1",
+     "note": "speaker at a lectern on stage at the CST Annual Dinner",
      "kind": "image",
      "box": {
       "x": 120,
+      "y": 1053,
+      "w": 360,
+      "h": 252
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i6",
+     "note": "CST security officers in branded jackets on a street",
+     "kind": "image",
+     "box": {
+      "x": 960,
       "y": 1477,
       "w": 360,
       "h": 252
@@ -728,24 +719,25 @@
  },
  "observations": {
   "coder_a": [
-   "A 24-hour emergency number is the top item of the header, before the logo.",
-   "Three large icon links (join, report, donate) sit above the hero and compete with it as the main action.",
-   "An orange Student Helpline band with a phone/WhatsApp number is a service for victims, drawn as an image.",
-   "Footer badges (Fundraising Regulator, JVN) are regulator or network marks; I did not treat them as awards or partners.",
-   "The hero is a campaign/report launch with no donation framing, although the page is mostly a security and reporting service."
+   "The three large first-screen buttons (join, report, donate) sit above the hero and are the page's main navigation by task, ahead of the standard menu.",
+   "A 24-hour emergency phone number heads the page, and a Student Helpline banner (with WhatsApp number) sits mid-page: the page doubles as a service entry point for people facing antisemitism.",
+   "The hero promotes a research report on campus antisemitism; the blog feed is mostly events, dinners and incident reports.",
+   "Reporting an incident is coded here as a service route, not ask_action; a coder could read it as a call to act.",
+   "Footer shows Fundraising Regulator and JVN badges, coded as neither partners nor awards."
   ],
   "coder_b": [
-   "The header carries a 24-hour National Emergency Number above the menu: the homepage doubles as a crisis service entry point, which no code captures.",
-   "First-screen action strip of three equal icon links (Join, Report, Donate) sits above the hero; I coded primary_cta by reading order since none is more prominent. Reporting antisemitism was coded as ask_action because the page groups it under 'Take Action', but it also works as a service for victims.",
-   "The hero is a report launch (campus antisemitism figures) whose title names a problem; coded lead_frame problem following the 'Conflict in Sudan' example, though news is close.",
-   "Most of the body is a blog/news grid dominated by fundraising events (annual dinners, summer lunch) and incident reports; no numbers or impact claims appear anywhere.",
-   "i6 shows young women who look teenage or older next to CST officers, so children_pictured is false. The JVN volunteer-management endorsement badge was counted as a rating/seal; the Fundraising Regulator badge was not (regulator)."
+   "A 24-hour national emergency number sits in the top bar above the logo, signalling a security service.",
+   "The three largest calls to action (Join, Report, Donate) form a band between the menu and the hero, repeated as cards in a 'Take Action' section at the bottom.",
+   "Reporting antisemitic incidents is a central ask; coded as ask_action because it falls under the 'Take Action' heading, though it also works as a service for victims and witnesses.",
+   "The hero is a research report launch (campus antisemitism figures), and the blog grid mixes incident reports with fundraising dinners.",
+   "The Student Helpline panel's text appears only in the screenshot, not in Blocks; it was cited from s1.",
+   "A footer badge from JVN (Jewish Volunteering Network) has illegible small print, so it was not coded as an accreditation."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,0 +1,103 @@
+{
+ "site_id": "iaaspace",
+ "disputes": {
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "the IAA made history by convening 35 heads of space agencies and world leaders",
+      "valid": true,
+      "y": 1156,
+      "position": "lower"
+     },
+     {
+      "ref": "b38",
+      "quote": "The International Academy of Astronautics will hold its 13th conference on Space Traffic",
+      "valid": true,
+      "y": 2032,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b38",
+      "quote": "Austin, TX, USA",
+      "valid": true,
+      "y": 2032,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "1",
+      "valid": true,
+      "y": 840,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "World Ranking of IAA’s Space Research Journal – Acta Astronautica",
+      "valid": true,
+      "y": 976,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "officials",
+    "evidence": [
+     {
+      "ref": "i76",
+      "note": "six men in suits on stage at the IAA Awards Gala Dinner, some holding award folders",
+      "valid": true,
+      "y": 163,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "six men in suits on stage at an awards gala dinner",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

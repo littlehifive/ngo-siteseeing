@@ -1,0 +1,83 @@
+{
+ "site_id": "mfwa",
+ "disputes": {
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
+   "A": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "value": "MFWA trains 90 media practitioners",
+    "evidence": [
+     {
+      "ref": "b56",
+      "quote": "MFWA trains 90 media practitioners",
+      "valid": true,
+      "y": 4702,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b56",
+      "quote": "MFWA trains 90 media practitioners",
+      "valid": true,
+      "y": 4702,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "NGOsource 'Equivalency Determination on File' seal at the top of the header",
+      "valid": true,
+      "y": 6,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "Afrimoney advert graphic in a story card showing a smiling family with young children",
+      "valid": true,
+      "y": 2109,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

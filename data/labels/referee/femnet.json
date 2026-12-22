@@ -1,18 +1,22 @@
 {
  "site_id": "femnet",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
-  "outcome_claim": {
+  "headline": {
    "choice": "A",
-   "reason": "b55 'Years of Advocating & Impacting the Lives of African Women & Girls' names no change in lives, conditions or rights; like 'lives changed', it is reach wording, not an outcome."
+   "reason": "b10 '16 DAYS OF ACTIVISM AGAINST GBV' at 40px is larger than b7 'WELCOME TO FEMNET' at 30px, a greeting label."
   },
-  "ev_activity_numbers": {
+  "lead_frame": {
    "choice": "A",
-   "reason": "b56-b57 '12 Regional & Global Advocacy Spaces Influenced Annually' counts advocacy outputs (forums engaged each year), which fits activity numbers rather than reach or outcomes."
+   "reason": "The largest message b10 is a time-bound campaign, so news."
   },
   "ratings_awards": {
-   "choice": "A",
-   "reason": "i11, the NGOsource 'Equivalency Determination on File' badge, certifies legal charity-equivalency status, which is not a rating, transparency seal or award and is closer to a registration badge."
+   "choice": "B",
+   "reason": "i11 'Equivalency Determination on file' is a grant-eligibility status, not a quality rating or award."
+  },
+  "primary_audience": {
+   "choice": "B",
+   "reason": "s0 addresses policy dialogues and members (l9, b8) and the page is policy briefs and reports, so funders, partners and practitioners."
   }
  }
 }

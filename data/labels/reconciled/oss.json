@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy charity: b55 says it defends village greens, commons and public paths in England and Wales."
+   "reason": "Conservation and advocacy charity: b53 says it defends village greens, commons and public paths and depends on public donations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Advocacy charity: b55 says it is a conservation charity that depends on public donations to keep fighting for village greens, commons and paths, and b1 calls legal action its campaigning tool; membership is offered but it is not a professional or trade body."
+   "reason": "Conservation advocacy charity: b53 says it defends village greens, commons and public paths in England and Wales and depends on public donations.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -64,19 +66,63 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "village green, common or local path",
+      "valid": true,
+      "kind": "text",
+      "y": 734,
+      "box": {
+       "x": 20,
+       "y": 734,
+       "w": 537,
+       "h": 112
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Is your village green, common or local path under threat?",
+      "valid": true,
+      "kind": "text",
+      "y": 734,
+      "box": {
+       "x": 20,
+       "y": 734,
+       "w": 537,
+       "h": 112
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b53",
+      "quote": "fighting for village greens, commons, and public paths",
+      "valid": true,
+      "kind": "text",
+      "y": 3744,
+      "box": {
+       "x": 40,
+       "y": 3744,
+       "w": 394,
+       "h": 198
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "first_screen"
   },
   "says_what": {
    "coder_a": {
@@ -93,20 +139,6 @@
        "y": 10,
        "w": 651,
        "h": 82
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b17",
-      "quote": "We can help you protect them.",
-      "valid": true,
-      "kind": "text",
-      "y": 734,
-      "box": {
-       "x": 20,
-       "y": 734,
-       "w": 537,
-       "h": 112
       },
       "position": "first_screen"
      }
@@ -144,20 +176,6 @@
        "h": 111
       },
       "position": "lower"
-     },
-     {
-      "ref": "b55",
-      "quote": "We’ve been defending the open spaces people love in England and Wales since 1865.",
-      "valid": true,
-      "kind": "text",
-      "y": 3744,
-      "box": {
-       "x": 40,
-       "y": 3744,
-       "w": 394,
-       "h": 198
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -172,16 +190,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b55",
-      "quote": "in England and Wales",
+      "ref": "b22",
+      "quote": "England or Wales",
       "valid": true,
       "kind": "text",
-      "y": 3744,
+      "y": 1425,
       "box": {
-       "x": 40,
-       "y": 3744,
-       "w": 394,
-       "h": 198
+       "x": 204,
+       "y": 1425,
+       "w": 1033,
+       "h": 111
       },
       "position": "lower"
      }
@@ -207,7 +225,7 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
+      "ref": "b48",
       "quote": "We win back common land in Cornwall",
       "valid": true,
       "kind": "text",
@@ -221,8 +239,8 @@
       "position": "lower"
      },
      {
-      "ref": "b55",
-      "quote": "in England and Wales",
+      "ref": "b53",
+      "quote": "in England and Wales since 1865",
       "valid": true,
       "kind": "text",
       "y": 3744,
@@ -310,20 +328,6 @@
        "h": 51
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "Help us fight for the open spaces and paths we all love",
-      "valid": true,
-      "kind": "text",
-      "y": 381,
-      "box": {
-       "x": 413,
-       "y": 381,
-       "w": 613,
-       "h": 32
-      },
-      "position": "first_screen"
      }
     ],
     "value": "ask"
@@ -374,7 +378,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b55",
+      "ref": "b53",
       "quote": "since 1865",
       "valid": true,
       "kind": "text",
@@ -395,8 +399,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b55",
-      "quote": "since 1865",
+      "ref": "b53",
+      "quote": "since 1865. We are Britain’s oldest conservation charity",
       "valid": true,
       "kind": "text",
       "y": 3744,
@@ -436,24 +440,9 @@
   "claim_org_people": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b30",
-      "quote": "Volunteers (42)",
-      "valid": true,
-      "kind": "text",
-      "y": 1709,
-      "box": {
-       "x": 719,
-       "y": 1709,
-       "w": 77,
-       "h": 13
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -461,7 +450,9 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "outcome_claim": {
    "coder_a": {
@@ -469,7 +460,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "Our campaigning works!",
+      "quote": "Our campaigning works! See for yourself.",
       "valid": true,
       "kind": "text",
       "y": 1052,
@@ -482,7 +473,7 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
+      "ref": "b48",
       "quote": "We win back common land in Cornwall",
       "valid": true,
       "kind": "text",
@@ -517,7 +508,7 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
+      "ref": "b48",
       "quote": "We win back common land in Cornwall",
       "valid": true,
       "kind": "text",
@@ -527,6 +518,20 @@
        "y": 3311,
        "w": 234,
        "h": 45
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "b47",
+      "quote": "New village green in Leeds",
+      "valid": true,
+      "kind": "text",
+      "y": 3335,
+      "box": {
+       "x": 401,
+       "y": 3335,
+       "w": 216,
+       "h": 21
       },
       "position": "one_click"
      }
@@ -693,7 +698,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l19",
+      "ref": "l18",
       "quote": "Support our legal-action appeal this autumn",
       "valid": true,
       "kind": "link",
@@ -714,21 +719,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b1",
-      "quote": "Our legal-action fund needs an urgent boost.",
+      "ref": "l1",
+      "quote": "support our legal-action appeal",
       "valid": true,
-      "kind": "text",
-      "y": 10,
+      "kind": "link",
+      "y": 39,
       "box": {
-       "x": 40,
-       "y": 10,
-       "w": 651,
-       "h": 82
+       "x": 345,
+       "y": 39,
+       "w": 305,
+       "h": 24
       },
       "position": "first_screen"
      },
      {
-      "ref": "l19",
+      "ref": "l18",
       "quote": "Support our legal-action appeal this autumn",
       "valid": true,
       "kind": "link",
@@ -740,6 +745,20 @@
        "h": 51
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b53",
+      "quote": "depend on public donations",
+      "valid": true,
+      "kind": "text",
+      "y": 3744,
+      "box": {
+       "x": 40,
+       "y": 3744,
+       "w": 394,
+       "h": 198
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -788,28 +807,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b52",
-      "quote": "Receive the latest news, straight to your inbox",
-      "valid": true,
-      "kind": "text",
-      "y": 3492,
-      "box": {
-       "x": 55,
-       "y": 3492,
-       "w": 490,
-       "h": 28
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b52",
+      "ref": "b50",
       "quote": "Receive the latest news, straight to your inbox",
       "valid": true,
       "kind": "text",
@@ -823,7 +821,42 @@
       "position": "lower"
      },
      {
-      "ref": "l141",
+      "ref": "l56",
+      "quote": "SUBSCRIBE HERE",
+      "valid": true,
+      "kind": "link",
+      "y": 3523,
+      "box": {
+       "x": 1016,
+       "y": 3523,
+       "w": 369,
+       "h": 46
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b51",
+      "quote": "Sign up to our monthly eZine",
+      "valid": true,
+      "kind": "text",
+      "y": 3536,
+      "box": {
+       "x": 55,
+       "y": 3536,
+       "w": 901,
+       "h": 53
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l56",
       "quote": "SUBSCRIBE HERE",
       "valid": true,
       "kind": "link",
@@ -849,10 +882,10 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
+      "ref": "l18",
       "quote": "Support our legal-action appeal this autumn",
       "valid": true,
-      "kind": "text",
+      "kind": "link",
       "y": 277,
       "box": {
        "x": 332,
@@ -871,37 +904,25 @@
     "evidence": [
      {
       "ref": "l18",
-      "quote": "JOIN US",
+      "quote": "Support our legal-action appeal this autumn",
       "valid": true,
       "kind": "link",
-      "y": 152,
+      "y": 277,
       "box": {
-       "x": 1291,
-       "y": 152,
-       "w": 127,
-       "h": 42
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "filled pink 'JOIN US' button at top right of the header is the only styled button; the hero headline is a plain text link and the carousel has no button",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 332,
+       "y": 277,
+       "w": 776,
+       "h": 51
       },
       "position": "first_screen"
      }
     ],
-    "value": "join",
-    "label": "JOIN US"
+    "value": "donate",
+    "label": "Support our legal-action appeal this autumn"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "donate",
+   "label": "Support our legal-action appeal this autumn"
   },
   "primary_audience": {
    "coder_a": {
@@ -928,37 +949,38 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "Is your village green, common or local path under threat?",
+      "ref": "b15",
+      "quote": "Support our legal-action appeal this autumn",
       "valid": true,
       "kind": "text",
-      "y": 734,
+      "y": 277,
       "box": {
-       "x": 20,
-       "y": 734,
-       "w": 537,
-       "h": 112
+       "x": 332,
+       "y": 277,
+       "w": 776,
+       "h": 51
       },
       "position": "first_screen"
      },
      {
-      "ref": "b21",
-      "quote": "Need help? Find your local Open Spaces volunteer or local authority contact details below",
+      "ref": "b1",
+      "quote": "Our legal-action fund needs an urgent boost.",
       "valid": true,
       "kind": "text",
-      "y": 1299,
+      "y": 10,
       "box": {
-       "x": 213,
-       "y": 1299,
-       "w": 1015,
-       "h": 92
+       "x": 40,
+       "y": 10,
+       "w": 651,
+       "h": 82
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "donors"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "donors"
   },
   "financials": {
    "coder_a": {
@@ -1017,7 +1039,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "landscape photo of hills and ruined castle with previous and next arrows at the sides",
+      "note": "photo slider of a hillside and castle with previous and next arrows at left and right edges",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1037,7 +1059,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width landscape photo with previous and next arrows on the left and right edges",
+      "note": "full-width landscape slide of Corfe Castle with previous and next arrows at left and right edges",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1046,20 +1068,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l21",
-      "quote": "next arrow",
-      "valid": true,
-      "kind": "link",
-      "y": 625,
-      "box": {
-       "x": 1368,
-       "y": 625,
-       "w": 72,
-       "h": 72
       },
       "position": "first_screen"
      }
@@ -1075,7 +1083,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hillside landscape with Corfe Castle ruins, no people",
+      "note": "landscape of hills, fields and castle ruins, no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1094,8 +1102,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "rolling green hills and fields with castle ruins (Corfe Castle), no people",
+      "ref": "i1",
+      "note": "landscape photo of green hills and the ruins of Corfe Castle, no people",
       "valid": true,
       "kind": "image",
       "y": 436,
@@ -1119,21 +1127,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "three tile photos of walkers, children playing and two women with an award",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s1",
-      "note": "activity tiles walking, riding, cycling",
+      "note": "three tiles at top of s1 show walkers on a path, children playing football and two women with a certificate",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1153,8 +1147,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i7",
-      "note": "three walkers with backpacks on a woodland path",
+      "ref": "i4",
+      "note": "photo of three walkers with rucksacks on a woodland path",
       "valid": true,
       "kind": "image",
       "y": 927,
@@ -1167,22 +1161,8 @@
       "position": "lower"
      },
      {
-      "ref": "i8",
-      "note": "children running after a ball with a dog on a green",
-      "valid": true,
-      "kind": "image",
-      "y": 927,
-      "box": {
-       "x": 507,
-       "y": 927,
-       "w": 530,
-       "h": 310
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i9",
-      "note": "two women holding a certificate",
+      "ref": "i6",
+      "note": "photo of two women holding a certificate",
       "valid": true,
       "kind": "image",
       "y": 927,
@@ -1191,6 +1171,20 @@
        "y": 927,
        "w": 427,
        "h": 310
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "activity tiles showing walkers, horse riders and a cyclist",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1208,7 +1202,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "tile photo of children playing football with a dog",
+      "note": "middle tile at top of s1: children running with a ball and a dog",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1228,8 +1222,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i8",
-      "note": "several young children running across a grassy green after a football",
+      "ref": "i5",
+      "note": "photo of young children running across a green with a ball and a dog",
       "valid": true,
       "kind": "image",
       "y": 927,
@@ -1269,18 +1263,19 @@
  },
  "observations": {
   "coder_a": [
-   "Top banner and headline both lead with a legal-action appeal, so the ask leads the first screen.",
-   "An interactive map of local volunteers ('correspondents') and local authorities fills a section: a help-finder rather than a story or stat.",
-   "Rights-of-way and open-space activity tiles (walking, horse riding, cycling, parking, planning, events) frame the audience as outdoor users.",
-   "Pink hero caption speaks to the visitor as someone with a threatened local space ('Is your village green... under threat?').",
-   "News grid mixes campaign wins, an obituary and calls for action."
+   "A dark banner above the header carries the appeal and is the real lead; the hero carousel then states the problem as questions to visitors ('Is your village green... under threat?').",
+   "Interactive map of local volunteer 'correspondents' and local authority contacts is a service-finder, offered as help to people with a local dispute.",
+   "Tiles by activity (walking, horse riding, cycling, parking, planning, events) frame the cause around recreational users.",
+   "Latest news is a mosaic of campaign wins and calls to act, with an obituary tile for a long-serving member.",
+   "Footer self-describes as 'Britain's oldest conservation charity', a claim of seniority rather than a bare founding year."
   ],
   "coder_b": [
-   "An embedded Google map of the local volunteer network and local-authority contacts takes up a large share of the page: a help-finding tool for the public that no code captures.",
-   "The organisation speaks for places (commons, greens, paths) rather than for a population, so says_who does not fit an advocacy group like this; I coded it false. The page addresses walkers, riders and cyclists through activity tiles, not as a named group served.",
-   "'Britain's oldest conservation charity' is a heritage and rank claim that goes beyond claim_age's founding year.",
-   "Membership ('JOIN US') is the most prominent button, separate from the legal-action appeal: a paid-membership ask that the codebook folds into join or volunteer.",
-   "News tiles report campaign wins ('We win back common land in Cornwall', 'New village green in Leeds'); the main outcome evidence comes as news headlines."
+   "A site-wide alert bar carries a legal-action appeal, framing litigation itself as the thing donors fund.",
+   "An embedded Google map of local volunteer correspondents and local authority contacts acts as a self-service help tool on the homepage.",
+   "Tiles group open space by the people who use it (walking, horse riding, cycling, parking), positioning the charity as serving recreational users.",
+   "The main menu is phrased as four questions ('What do we fight for?', 'Can we help you?', 'What can you do?', 'Need to know more?').",
+   "The news grid is mostly campaign wins and calls on government, plus an obituary of a supporter.",
+   "The footer leans on heritage: 'Britain's oldest conservation charity' founded in 1865."
   ]
  },
  "models": {

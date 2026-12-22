@@ -1,14 +1,18 @@
 {
  "site_id": "sofn",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
-  "headline": {
+  "says_who": {
    "choice": "B",
-   "reason": "b8 'Sea of Faith Network' is the 64px h1 and the largest type in the s0 hero; b9 is a smaller 48px h2 under it."
+   "reason": "b70 'educational resources ... for out-of-school hours religion and philosophy clubs' names a specific kind of organisation served."
+  },
+  "claim_age": {
+   "choice": "B",
+   "reason": "b42 'published a magazine since 1990' states a duration of the organisation's work."
   },
   "claim_org_people": {
-   "choice": "A",
-   "reason": "b26 '8 steering group members and 3 trustees elected' counts the organisation's own people, and the code has no exclusion for news teasers."
+   "choice": "B",
+   "reason": "b26 '8 steering group members and 3 trustees elected' is a count of the organisation's own people."
   }
  }
 }

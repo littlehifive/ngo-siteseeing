@@ -6,7 +6,7 @@
 - meta description: We are an independent charity working to build a healthier future in the UK and across the world.
 - html lang: en-gb
 - page height: 7084 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:50+00:00
+- captured: 2026-12-22T04:06:08+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 3 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

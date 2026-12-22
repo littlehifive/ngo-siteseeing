@@ -1,0 +1,51 @@
+{
+ "site_id": "rbsa",
+ "disputes": {
+  "partner_logos": {
+   "question": "Are funders, partners or institutional supporters shown as a group?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i17",
+      "note": "Birmingham Heritage Foundation logo in the footer, shown as a supporter",
+      "valid": true,
+      "y": 5019,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width image of a painting behind the pop-up; no slide controls visible",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "illustration",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width painting (a townscape with a red-roofed building) fills the hero band behind the pop-up; no slide controls visible",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

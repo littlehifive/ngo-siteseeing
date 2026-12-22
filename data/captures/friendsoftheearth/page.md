@@ -5,8 +5,9 @@
 - title: Friends of the Earth | Home
 - html lang: en-gb
 - page height: 6345 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:31+00:00
+- captured: 2026-12-22T04:00:05+00:00
 - 19 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 1 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/friendsoftheearth/seg/)
 
@@ -70,48 +71,47 @@ b45 | y=3499 | 16px main | New volunteers to Birmingham Friends of the Earth org
 b46 | y=3683 | 16px main | September 2026
 b47 | y=3456 | 16px main | Actions
 b48 | y=3499 | 16px main ->l21 | Blackwater Valley Friends of the Earth joined Campaign Against Arms Trade (CAAT), the Palestine Solidarity Campaign, local Quakers and others protesting the 5-day Farnborough International Airshow. Many companies exhibiting at the show make weapons that have reportedly been used in Israel's genocide in Gaza and attacks on Lebanon and Yemen. The demo took place each day for the full 5 days.
-b49 | y=3780 | 16px main | July 2026
-b50 | y=3991 | 40px h2 header | Discover more
-b51 | y=4413 | 26px main | Celebrating our wins in 2026
-b52 | y=4459 | 16px main | Thanks to our incredible supporters, partners and groups, we made strides towards a fairer, greener planet this year.
-b53 | y=4557 | 16px main ->l22 | Our 2026 wins
-b54 | y=4413 | 26px main | Have an eco Christmas
-b55 | y=4459 | 16px main | Check out our tips on how to have a sustainable Christmas – from eco-friendly decorations to alternatives to artificial trees.
-b56 | y=4557 | 16px main ->l23 | Get sustainable Christmas tips
-b57 | y=4413 | 26px main | 15 reasons why Heathrow airport expansion is wrong
-b58 | y=4485 | 16px main | Using the government’s own figures, we show why Heathrow expansion would be a disaster.
-b59 | y=4559 | 16px main ->l24 | Why expansion is wrong
-b60 | y=4900 | 40px h2 main | What we've achieved
-b61 | y=5039 | 16px main | From our campaigners and lawyers to local groups and supporters, we push for change on causes that matter to you, like:
-b62 | y=5127 | 16px main | Working with groups to protect local areas and make them more climate friendly.
-b63 | y=5175 | 16px main | Taking government to court over projects that harm our environment.
-b64 | y=5223 | 16px main | Fighting for environmental and social justice globally.
-b65 | y=5305 | 16px main ->l25 | See what we've achieved
-b66 | y=5525 | 30px h5 footer | Never miss a thing...
-b67 | y=5630 | 16px footer | Keep up to date with our campaigns and how you can get involved, including whether you can help with a donation
-b68 | y=5743 | 14px footer | First name
-b69 | y=5829 | 14px footer | Last name
-b70 | y=5914 | 14px footer | Email
-b71 | y=6025 | 16px footer ->l26 | Sign up for news
-b72 | y=5525 | 30px footer ->l27 | About us
-b73 | y=5569 | 20px footer ->l28 | Local action groups
-b74 | y=5599 | 20px footer ->l29 | Policy and insight
-b75 | y=5629 | 20px footer ->l30 | Experiments
-b76 | y=5659 | 20px footer ->l31 | Supporter promise
-b77 | y=5689 | 20px footer ->l32 | Charitable Trust
-b78 | y=5525 | 30px footer ->l33 | Jobs
-b79 | y=5570 | 30px footer ->l34 | eCards
-b80 | y=5616 | 30px footer ->l35 | Shop
-b81 | y=5662 | 30px footer ->l36 | Press
-b82 | y=5707 | 30px footer ->l37 | Contact
-b83 | y=6118 | 13px footer ->l44 | Privacy
-b84 | y=6118 | 13px footer ->l45 | Copyright
-b85 | y=6118 | 13px footer ->l46 | Cookies
-b86 | y=6118 | 13px footer ->l47 | Manage your preferences
-b87 | y=6118 | 13px footer ->l48 | Cookie settings
-b88 | y=6155 | 13px footer | Friends of the Earth Limited (Reg. No. 1012357) is incorporated in England and Wales. Registered office: 1st Floor, The Printworks, 139 Clapham Road, London, SW9 0HP
-b89 | y=6209 | 13px footer | Friends of the Earth Limited (“Friends of the Earth”) receives grants from Friends of the Earth Charitable Trust, a registered charity in England and Wales with charity number 281681
-b90 | y=6264 | 13px footer ->l50 | © Friends of the Earth Limited | Friends of the Earth privacy policy
+b49 | y=3991 | 40px h2 header | Discover more
+b50 | y=4413 | 26px main | Celebrating our wins in 2026
+b51 | y=4459 | 16px main | Thanks to our incredible supporters, partners and groups, we made strides towards a fairer, greener planet this year.
+b52 | y=4557 | 16px main ->l22 | Our 2026 wins
+b53 | y=4413 | 26px main | Have an eco Christmas
+b54 | y=4459 | 16px main | Check out our tips on how to have a sustainable Christmas – from eco-friendly decorations to alternatives to artificial trees.
+b55 | y=4557 | 16px main ->l23 | Get sustainable Christmas tips
+b56 | y=4413 | 26px main | 15 reasons why Heathrow airport expansion is wrong
+b57 | y=4485 | 16px main | Using the government’s own figures, we show why Heathrow expansion would be a disaster.
+b58 | y=4559 | 16px main ->l24 | Why expansion is wrong
+b59 | y=4900 | 40px h2 main | What we've achieved
+b60 | y=5039 | 16px main | From our campaigners and lawyers to local groups and supporters, we push for change on causes that matter to you, like:
+b61 | y=5127 | 16px main | Working with groups to protect local areas and make them more climate friendly.
+b62 | y=5175 | 16px main | Taking government to court over projects that harm our environment.
+b63 | y=5223 | 16px main | Fighting for environmental and social justice globally.
+b64 | y=5305 | 16px main ->l25 | See what we've achieved
+b65 | y=5525 | 30px h5 footer | Never miss a thing...
+b66 | y=5630 | 16px footer | Keep up to date with our campaigns and how you can get involved, including whether you can help with a donation
+b67 | y=5743 | 14px footer | First name
+b68 | y=5829 | 14px footer | Last name
+b69 | y=5914 | 14px footer | Email
+b70 | y=6025 | 16px footer ->l26 | Sign up for news
+b71 | y=5525 | 30px footer ->l27 | About us
+b72 | y=5569 | 20px footer ->l28 | Local action groups
+b73 | y=5599 | 20px footer ->l29 | Policy and insight
+b74 | y=5629 | 20px footer ->l30 | Experiments
+b75 | y=5659 | 20px footer ->l31 | Supporter promise
+b76 | y=5689 | 20px footer ->l32 | Charitable Trust
+b77 | y=5525 | 30px footer ->l33 | Jobs
+b78 | y=5570 | 30px footer ->l34 | eCards
+b79 | y=5616 | 30px footer ->l35 | Shop
+b80 | y=5662 | 30px footer ->l36 | Press
+b81 | y=5707 | 30px footer ->l37 | Contact
+b82 | y=6118 | 13px footer ->l44 | Privacy
+b83 | y=6118 | 13px footer ->l45 | Copyright
+b84 | y=6118 | 13px footer ->l46 | Cookies
+b85 | y=6118 | 13px footer ->l47 | Manage your preferences
+b86 | y=6118 | 13px footer ->l48 | Cookie settings
+b87 | y=6155 | 13px footer | Friends of the Earth Limited (Reg. No. 1012357) is incorporated in England and Wales. Registered office: 1st Floor, The Printworks, 139 Clapham Road, London, SW9 0HP
+b88 | y=6209 | 13px footer | Friends of the Earth Limited (“Friends of the Earth”) receives grants from Friends of the Earth Charitable Trust, a registered charity in England and Wales with charity number 281681
+b89 | y=6264 | 13px footer ->l50 | © Friends of the Earth Limited | Friends of the Earth privacy policy
 
 ## Links and buttons
 

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy network: meta description says it is a global peer-based organisation promoting the health and rights of people who use drugs; b13 describes global advocacy and community-led research."
+   "reason": "Peer-led advocacy network: b7 name and b13 describe global advocacy for people who use drugs.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Peer-led advocacy network for people who use drugs (a network of regional member networks, not a professional body): b13 'global advocacy and community-led research ... challenging cuts to harm reduction funding'."
+   "reason": "Peer-led advocacy network: b15 and b21 show advocacy and research on the health, rights and wellbeing of people who use drugs, aimed at funders such as the Global Fund rather than at serving its member networks.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "International Network of",
+      "quote": "People who Use Drugs",
       "valid": true,
       "kind": "text",
       "y": 330,
@@ -34,7 +36,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "International Network ofPeople who Use Drugs",
+    "value": "International Network of People who Use Drugs",
     "value_supported": true
    },
    "coder_b": {
@@ -59,7 +61,7 @@
     "value_supported": true
    },
    "status": "agreed",
-   "value": "International Network ofPeople who Use Drugs"
+   "value": "International Network of People who Use Drugs"
   },
   "says_who": {
    "coder_a": {
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "International Network ofPeople who Use Drugs",
+      "quote": "People who Use Drugs",
       "valid": true,
       "kind": "text",
       "y": 330,
@@ -101,16 +103,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
-      "quote": "advocating for the rights and well-being of people who use drugs",
+      "ref": "b15",
+      "quote": "the health, rights and wellbeing of people who use drugs",
       "valid": true,
       "kind": "text",
-      "y": 3978,
+      "y": 1325,
       "box": {
-       "x": 703,
-       "y": 3978,
-       "w": 503,
-       "h": 136
+       "x": 682,
+       "y": 1325,
+       "w": 541,
+       "h": 251
       },
       "position": "lower"
      }
@@ -223,7 +225,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "International Network of",
+      "quote": "People who Use Drugs",
       "valid": true,
       "kind": "text",
       "y": 330,
@@ -639,24 +641,10 @@
        "h": 58
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "three equal hero buttons under the title: red 'WHO WE ARE', grey 'OUR WORK', red 'MEMBERS'",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
-    "label": "WHO WE ARE"
+    "label": "Who we are"
    },
    "status": "agreed",
    "value": "learn",
@@ -701,18 +689,18 @@
       "position": "lower"
      },
      {
-      "ref": "b25",
-      "quote": "Latest Resources",
+      "ref": "s0",
+      "note": "first screen offers only Who we are / Our work / Members buttons and a 'What's New?' list of reports",
       "valid": true,
-      "kind": "text",
-      "y": 3443,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 516,
-       "y": 3443,
-       "w": 407,
-       "h": 59
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -754,20 +742,6 @@
        "h": 29
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "annual report cover image",
-      "valid": true,
-      "kind": "image",
-      "y": 936,
-      "box": {
-       "x": 161,
-       "y": 936,
-       "w": 469,
-       "h": 262
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -803,20 +777,6 @@
        "h": 262
       },
       "position": "lower"
-     },
-     {
-      "ref": "l16",
-      "quote": "Have a read and see what we’ve been working on.",
-      "valid": true,
-      "kind": "link",
-      "y": 1114,
-      "box": {
-       "x": 682,
-       "y": 1114,
-       "w": 527,
-       "h": 49
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -848,16 +808,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "dark banner with stylised artwork of a hand holding a red rose and green cannabis leaves, title text over it",
+      "ref": "s0",
+      "note": "dark banner with drawn green cannabis leaf, red rose and a hand, behind the title",
       "valid": true,
-      "kind": "image",
-      "y": 173,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 173,
+       "y": 0,
        "w": 1440,
-       "h": 577
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -869,7 +829,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "dark banner artwork of a grey hand holding up green cannabis leaves and a red flower, behind the title",
+      "note": "full-width black banner with stencil-style artwork of a hand holding cannabis and coca leaves and a red poppy, right of the name",
       "valid": true,
       "kind": "image",
       "y": 173,
@@ -892,28 +852,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "stylised poster artwork of hand, rose and leaves behind the title; no photo",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "graphic"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "i2",
-      "note": "stylised drawn artwork of a hand and plants with the network's name in large type; no photographed people",
+      "note": "stylised graphic artwork of a leaf and a hand holding a rose",
       "valid": true,
       "kind": "image",
       "y": 173,
@@ -928,8 +868,27 @@
     ],
     "value": "graphic"
    },
-   "status": "agreed",
-   "value": "graphic"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "drawn bouquet of drug plants (cannabis, coca, poppy) held up in a fist",
+      "valid": true,
+      "kind": "image",
+      "y": 173,
+      "box": {
+       "x": 0,
+       "y": 173,
+       "w": 1440,
+       "h": 577
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "objects"
+   },
+   "status": "dispute"
   },
   "people_pictured": {
    "coder_a": {
@@ -937,7 +896,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "portraits of the two award winners Yarelix Estrada and Rita Musa",
+      "note": "portraits of the two award winners",
       "valid": true,
       "kind": "image",
       "y": 2048,
@@ -951,7 +910,7 @@
      },
      {
       "ref": "i11",
-      "note": "group photo of the INPUD team around a meeting table",
+      "note": "group photo of the INPUD team",
       "valid": true,
       "kind": "image",
       "y": 4436,
@@ -972,7 +931,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "award announcement graphic with circular photos of two women, Yarelix Estrada and Rita Musa",
+      "note": "award graphic with portrait photos of the two winners, Yarelix Estrada and Rita Musa",
       "valid": true,
       "kind": "image",
       "y": 2048,
@@ -986,7 +945,7 @@
      },
      {
       "ref": "i11",
-      "note": "group photo of about 25 people around a meeting table (team)",
+      "note": "group photo of the INPUD team around a meeting table",
       "valid": true,
       "kind": "image",
       "y": 4436,
@@ -1043,19 +1002,17 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage is a stack of report and brief announcements aimed at Global Fund and HIV policy audiences; almost no direct appeal to the public.",
-   "The 'Get Involved' menu goes only to /contact, with no donate, volunteer or newsletter path.",
-   "Self-description is peer-led: the organisation's name and community are the same group.",
-   "The Jude Byrne award is given by INPUD to others, so it is not coded as an award won.",
-   "Headline block text has no space between 'of' and 'People' because of a line break."
+   "The homepage is a feed of reports, briefs and an award announcement, written for policy and community-sector readers.",
+   "Almost all content concerns the Global Fund and harm-reduction funding cuts; no donation ask appears at all.",
+   "Get Involved links to the contact page, so it offers no route to give or volunteer.",
+   "Hero buttons WHO WE ARE and OUR WORK link back to the homepage itself."
   ],
   "coder_b": [
-   "The homepage is a publications feed: annual report, a survey report in full and summary versions, a policy brief to the Global Fund, a community assessment and two technical guides, several offered in English, Spanish, French and Russian; no code captures multilingual resource offers.",
-   "The organisation speaks as its own constituency ('our community', 'our movement', 'peer-based'): the people served are also the organisation, which says_who and beneficiary_voice do not separate from ordinary service delivery.",
-   "Much of the content addresses one funder, the Global Fund (a brief to its Board, an assessment of its GC7 reprioritisation, CCM engagement): advocacy aimed at a single donor institution.",
-   "Named award recipients with photos appear in a news item about an award INPUD gives; I did not count it as ev_story or ratings_awards, but the codebook has no code for awards the organisation grants to others.",
-   "No donation, volunteer or newsletter ask anywhere; the only CTAs are navigational ('Who we are', 'Our work', 'Members', 'Contact us').",
-   "The first screen already shows the 'What's New?' section starting with the annual report, so a report is the first content item after the hero."
+   "The homepage is a stack of the network's own publications (annual report, a global survey report and summary, a brief to the Global Fund, technical guides), most offered in several languages.",
+   "Much of the content addresses one funder, the Global Fund, and its processes (GC7 reprioritisation, CCM engagement): the network presents itself as a community voice inside a funding system.",
+   "The organisation's name states its constituency outright; the network speaks as people who use drugs rather than for them ('our community', 'our movement').",
+   "The network runs its own award (Jude Byrne Emerging Female Leader Award) and announces winners on the homepage.",
+   "hero_subject coded objects for a drawn bouquet of drug plants, a symbolic image that fits none of the options well."
   ]
  },
  "models": {

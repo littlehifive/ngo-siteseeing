@@ -1,10 +1,14 @@
 {
- "site_id": "communitylinks",
- "model": "Claude Sonnet",
- "decisions": {
-  "lead_frame": {
-   "choice": "B",
-   "reason": "b16 and b17 give an abstract aim ('generating change and improving lives') with no concrete activity, so it reads as identity."
+  "site_id": "communitylinks",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "A",
+      "reason": "b15 'improving lives in East London' names a place, not a population the organisation serves; no specific group is named."
+    },
+    "lead_frame": {
+      "choice": "B",
+      "reason": "b15 'Generating change and improving lives in East London' is an abstract brand-style headline with no concrete activity, so identity."
+    }
   }
- }
 }

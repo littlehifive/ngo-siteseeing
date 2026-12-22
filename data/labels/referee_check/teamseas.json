@@ -1,0 +1,26 @@
+{
+  "site_id": "teamseas",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "The video title and 'Official Partner' labels (b8, b9, s0) name sponsors and partners, not a population the organisation serves."
+    },
+    "outcome_claim": {
+      "choice": "A",
+      "reason": "b4/b5 'pounds of trash removed' counts clean-up output, which is an activity count, not an asserted change in the environment."
+    },
+    "ev_activity_numbers": {
+      "choice": "A",
+      "reason": "b4/b5 '34,080,191 pounds of trash removed' is a count of activity outputs (clean-up)."
+    },
+    "ev_outcome_numbers": {
+      "choice": "A",
+      "reason": "The same b4/b5 figure is an activity count, not a quantified outcome, so the outcome code is absent."
+    },
+    "primary_audience": {
+      "choice": "A",
+      "reason": "The menu link 'OUR DONORS' (l6) and the lower-page 'Donate and support' asks (b7) make the site mainly address donors."
+    }
+  }
+}

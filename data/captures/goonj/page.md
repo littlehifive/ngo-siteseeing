@@ -6,7 +6,7 @@
 - meta description: Goonj, Climate Emergency, Dignified Giving, Rahat Responding to Disasters, Humanity and Circularity for Climate Action
 - html lang: en-US
 - page height: 9285 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:43+00:00
+- captured: 2026-12-22T04:16:04+00:00
 
 ## Segments (screenshots in data/raw/goonj/seg/)
 
@@ -32,9 +32,9 @@ b8 | y=52 | 16px nav ->l8 | Odha Do Zindagi
 b9 | y=126 | 16px main | Rahat Drought – Contribute Today | With Material, Money Matters | Contribute Now
 b10 | y=126 | 16px main | Rahat Drought – Contribute Today | With Material, Money Matters | Contribute Now
 b11 | y=126 | 16px main | Rahat Drought – Contribute Today | With Material, Money Matters | Contribute Now
-b12 | y=428 | 22px main | Stand with communities facing severe drought in many states of India.
-b13 | y=264 | 57px h1 main | RAHAT DROUGHT
-b14 | y=513 | 13px main | Contribute Now
+b12 | y=469 | 21px h6 main | Our latest ground report on Rahat
+b13 | y=207 | 67px h1 main | Reflections from the Ground
+b14 | y=557 | 13px main | Read here
 
 ---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
 
@@ -209,7 +209,7 @@ l63 | y=750 | link | Odha Do Zindagi Campaign is Live -> /odha-do-zindagi/
 Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=8 | 161x103 | header img | Goonj | Goonj-logo-10June20.png
-i2 | y=205 | 852x490 | main img | (no alt) | image-1-8.png
+i2 | y=205 | 852x490 | main img | (no alt) | image-15.png
 i3 | y=876 | 897x444 | main img | (no alt) | our-mission.webp
 i4 | y=1540 | 442x249 | main img | (no alt) | disaster-response-and-mitigation.webp
 i5 | y=1540 | 442x249 | main img | (no alt) | environment.webp

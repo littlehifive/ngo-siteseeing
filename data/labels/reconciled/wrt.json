@@ -1,0 +1,1497 @@
+{
+ "site_id": "wrt",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Environmental charity: b36 says it is an environmental charity that protects the region's watercourses, and b13 says it restores freshwater environments.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Environmental charity: b36 says it is a registered environmental charity, and b13 says it restores and protects the freshwater environments of the Westcountry.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "organisation name set as the largest text over the hero photo, either side of the otter-and-salmon logo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Westcountry Rivers Trust",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "organisation name set as a large white wordmark across the hero photo, centre; no block holds it",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Westcountry Rivers Trust",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Westcountry Rivers Trust"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "rivers, streams, lakes, wetlands and estuaries",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "impact infographic, first-screen part: '260 Farms supported for environmental benefit'",
+      "valid": true,
+      "kind": "image",
+      "y": 604,
+      "box": {
+       "x": 0,
+       "y": 604,
+       "w": 1440,
+       "h": 1018
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "the freshwater environments of the Westcountry",
+      "valid": true,
+      "kind": "text",
+      "y": 1731,
+      "box": {
+       "x": 180,
+       "y": 1731,
+       "w": 1078,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b14",
+      "quote": "the rivers, streams, lakes, wetlands and estuaries of Cornwall, Devon, Somerset and west Dorset",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "impact graphic below the hero lists concrete work: drone surveys, farms supported",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "graphic shows trees planted, fish passes, gravel introduced, wetlands created",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "impact infographic, first-screen part: '8 Drone surveys', '260 Farms supported for environmental benefit'",
+      "valid": true,
+      "kind": "image",
+      "y": 604,
+      "box": {
+       "x": 0,
+       "y": 604,
+       "w": 1440,
+       "h": 1018
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "We restore and protect the freshwater environments of the Westcountry",
+      "valid": true,
+      "kind": "text",
+      "y": 1731,
+      "box": {
+       "x": 180,
+       "y": 1731,
+       "w": 1078,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "infographic continues: '18,802 Trees planted', '4 Fish passes', '29 School sessions delivered to 1,228 children'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "Cornwall, Devon, Somerset and west Dorset",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "hero wordmark 'Westcountry Rivers Trust' names the region in the organisation's name",
+      "valid": true,
+      "kind": "image",
+      "y": 224,
+      "box": {
+       "x": 180,
+       "y": 224,
+       "w": 1080,
+       "h": 214
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Cornwall, Devon, Somerset and west Dorset",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "it aims to preserve, protect, develop and improve the region’s watercourses",
+      "valid": true,
+      "kind": "text",
+      "y": 4158,
+      "box": {
+       "x": 465,
+       "y": 4158,
+       "w": 216,
+       "h": 155
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "it aims to preserve, protect, develop and improve the region’s watercourses",
+      "valid": true,
+      "kind": "text",
+      "y": 4158,
+      "box": {
+       "x": 465,
+       "y": 4158,
+       "w": 216,
+       "h": 155
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name over hero photo with a 'Find out more...' button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero shows only the organisation's name over a river photo with a 'Find out more...' button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "impact graphic: 825 children engaged through activities; 1,228 children in school sessions",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "825 Children engaged through activities"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "infographic, upper left: '29 School sessions delivered to 1,228 children'; lower: '825 Children engaged through activities'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "29 School sessions delivered to 1,228 children"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "825 Children engaged through activities"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "impact graphic: 14 communities at risk of flooding supported",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "14 communities at risk of flooding supported"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "infographic, centre: '14 Communities at risk of flooding supported'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "14 Communities at risk of flooding supported"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "14 communities at risk of flooding supported"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "For 30 years",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "For 30 years",
+      "valid": true,
+      "kind": "text",
+      "y": 1834,
+      "box": {
+       "x": 180,
+       "y": 1834,
+       "w": 1067,
+       "h": 52
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b36",
+      "quote": "Established in 1995",
+      "valid": true,
+      "kind": "text",
+      "y": 4158,
+      "box": {
+       "x": 465,
+       "y": 4158,
+       "w": 216,
+       "h": 155
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three coloured tiles in the impact graphic below the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "infographic on the first screen: '2025' with '£1.6M Protecting rivers', '£1.6M Balancing land use', '£1.1M Engaging people'",
+      "valid": true,
+      "kind": "image",
+      "y": 604,
+      "box": {
+       "x": 0,
+       "y": 604,
+       "w": 1440,
+       "h": 1018
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "impact graphic: 451 Citizen Science Investigations volunteers",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "infographic, top: '590 Volunteers engaged' (number just above the fold) and '451 Citizen Science Investigations volunteers'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "impact graphic: 15.4 km of riverbank protection, 6 wetlands created",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l29",
+      "quote": "Our Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 4518,
+      "box": {
+       "x": 180,
+       "y": 4518,
+       "w": 77,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "infographic, right: '15.4 km of riverbank protection', '6 Wetlands created'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l29",
+      "quote": "Our Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 4518,
+      "box": {
+       "x": 180,
+       "y": 4518,
+       "w": 77,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "impact graphic: 8 drone surveys, 260 farms supported, 29 trail cameras",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "18,802 trees planted, 385 tonnes of spawning gravel introduced",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "infographic on the first screen: '8 Drone surveys', '260 Farms supported for environmental benefit'",
+      "valid": true,
+      "kind": "image",
+      "y": 604,
+      "box": {
+       "x": 0,
+       "y": 604,
+       "w": 1440,
+       "h": 1018
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "infographic: '18,802 Trees planted', '4,445 Water quality spot samples', '385 Tonnes of spawning gravel introduced'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "impact graphic: 15.4 km of riverbank protection",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "infographic, right: '15.4 km of riverbank protection'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 64,
+      "box": {
+       "x": 1278,
+       "y": 64,
+       "w": 142,
+       "h": 59
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 64,
+      "box": {
+       "x": 1278,
+       "y": 64,
+       "w": 142,
+       "h": 59
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "Make a difference",
+      "valid": true,
+      "kind": "link",
+      "y": 2351,
+      "box": {
+       "x": 560,
+       "y": 2351,
+       "w": 225,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b3",
+      "quote": "Sign up to our newsletter",
+      "valid": true,
+      "kind": "text",
+      "y": 13,
+      "box": {
+       "x": 1052,
+       "y": 13,
+       "w": 170,
+       "h": 20
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b3",
+      "quote": "Sign up to our newsletter",
+      "valid": true,
+      "kind": "text",
+      "y": 13,
+      "box": {
+       "x": 1052,
+       "y": 13,
+       "w": 170,
+       "h": 20
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l11",
+      "quote": "Our Newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 3108,
+      "box": {
+       "x": 833,
+       "y": 3108,
+       "w": 344,
+       "h": 85
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Find out more...",
+      "valid": true,
+      "kind": "link",
+      "y": 468,
+      "box": {
+       "x": 596,
+       "y": 468,
+       "w": 248,
+       "h": 58
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Find out more..."
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Find out more...",
+      "valid": true,
+      "kind": "link",
+      "y": 468,
+      "box": {
+       "x": 596,
+       "y": 468,
+       "w": 248,
+       "h": 58
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Find out more..."
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "Find out more..."
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name, hero photo and results graphic with no clear single audience",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen shows the name over a river photo and a year-in-numbers infographic; menu covers about, work, get involved, support, your river",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "infographic breaks 2025 spending down by area: £1.6M protecting rivers, £1.6M balancing land use, £1.1M engaging people",
+      "valid": true,
+      "kind": "image",
+      "y": 604,
+      "box": {
+       "x": 0,
+       "y": 604,
+       "w": 1440,
+       "h": 1018
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 4518,
+      "box": {
+       "x": 180,
+       "y": 4518,
+       "w": 77,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our Impact",
+      "valid": true,
+      "kind": "link",
+      "y": 4518,
+      "box": {
+       "x": 180,
+       "y": 4518,
+       "w": 77,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l37",
+      "quote": "Board of Trustees",
+      "valid": true,
+      "kind": "link",
+      "y": 4548,
+      "box": {
+       "x": 324,
+       "y": 4548,
+       "w": 120,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l37",
+      "quote": "Board of Trustees",
+      "valid": true,
+      "kind": "link",
+      "y": 4548,
+      "box": {
+       "x": 324,
+       "y": 4548,
+       "w": 120,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a wooded river with white name overlay",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "full-width photo of a river running through woodland, upper half of the first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 143,
+      "box": {
+       "x": 0,
+       "y": 143,
+       "w": 1440,
+       "h": 461
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "river and woodland, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "shallow river with rocks under a tree canopy, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "photo of three people at a Salmon Run stall under a gazebo",
+      "valid": true,
+      "kind": "image",
+      "y": 3429,
+      "box": {
+       "x": 902,
+       "y": 3429,
+       "w": 269,
+       "h": 168
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "Salmon Run 2026 news photo of three adults under a gazebo",
+      "valid": true,
+      "kind": "image",
+      "y": 3429,
+      "box": {
+       "x": 902,
+       "y": 3429,
+       "w": 269,
+       "h": 168
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The whole results section is one large infographic image (i3, 'Impact Figures 2025') with about 25 figures; its text is not in Blocks, so most number codes rest on the segments.",
+   "The hero shows only the name and a single button; the message sentence appears about 1,700 px down.",
+   "The footer states the founding year (1995) and aims; a consultancy arm (Westcountry Rivers Ltd) is offered to outside clients.",
+   "A donate button is the largest filled element in the header but the hero button decides the main CTA."
+  ],
+  "coder_b": [
+   "An illustrated 'year in numbers' infographic, starting on the first screen, carries almost all the scale and impact claims (spend by theme, volunteers, trees, wetlands, school sessions); every figure is drawn inside one image and none is in text.",
+   "The hero text is the organisation's wordmark rather than a message; coded as the headline because the name is the largest text, though a strict reading of 'ignore the logo' would give null.",
+   "The footer offers the consultancy arm (Westcountry Rivers Ltd) to clients outside the region, a commercial side no code captures.",
+   "Citizen science (CSI samples, a CSI score, volunteer investigators) is a recurring public-participation theme.",
+   "annual_report rests on an 'Our Impact' footer link whose target is /annual-reviews/; the £ figures by theme were counted both as claim_money and as an expense breakdown for financials.",
+   "A large empty band sits between 'Make a difference' and the 'Take part' buttons in s1 and s2, with no matching Blocks or Images."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

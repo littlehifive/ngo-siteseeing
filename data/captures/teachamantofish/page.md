@@ -5,7 +5,7 @@
 - title: Home
 - html lang: en
 - page height: 6710 px (first screen is y < 900)
-- captured: 2026-12-22T00:07:43+00:00
+- captured: 2026-12-22T04:08:45+00:00
 
 ## Segments (screenshots in data/raw/teachamantofish/seg/)
 

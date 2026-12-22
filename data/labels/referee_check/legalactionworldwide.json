@@ -1,10 +1,14 @@
 {
- "site_id": "legalactionworldwide",
- "model": "Claude Sonnet",
- "decisions": {
-  "ev_story": {
-   "choice": "B",
-   "reason": "b38 headline names Saadia Mosbah and i4 shows her portrait beside the case teaser, so an individual's case is presented."
+  "site_id": "legalactionworldwide",
+  "model": "Claude Haiku",
+  "decisions": {
+    "primary_audience": {
+      "choice": "B",
+      "reason": "The first screen is a dated news update (b14, b15) and the menu leads to cases, news and publications, a general readership with no narrower target."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "i13 is a staged, anonymous photo illustrating detention, with no stated role for the person, so it does not present a person served."
+    }
   }
- }
 }

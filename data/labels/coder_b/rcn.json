@@ -1,0 +1,75 @@
+{
+  "site_id": "rcn",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Funder that also delivers its own support: b13 hardship and education grants paid direct to individual nurses with a signposting service (b26), plus a Compassionate Leadership programme in the menu."},
+  "codes": {
+    "headline": {"value": "Supporting UK nursing and midwifery staff", "evidence": [{"ref": "b10", "quote": "Supporting UK nursing and midwifery staff"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Supporting UK nursing and midwifery staff"},
+      {"ref": "b13", "quote": "Providing grants to nurses, midwives and healthcare support workers for hardship and education"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "Providing grants to nurses, midwives and healthcare support workers for hardship and education"},
+      {"ref": "b26", "quote": "Hardship grants are one-off payments of up to £800, delivered alongside a holistic signposting service"}
+    ]},
+    "says_where": {"present": true, "evidence": [{"ref": "b10", "quote": "Supporting UK nursing and midwifery staff"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b11", "quote": "The RCN Foundation is an independent charity that aims to support and strengthen nursing and midwifery to improve the health and wellbeing of the nation."}]},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b10", "quote": "Supporting UK nursing and midwifery staff"}]},
+    "claim_reach": {"present": true, "value": "621 individuals benefited from hardship grants", "evidence": [{"ref": "s1", "note": "impact graphic, purple circle left of the UK map: '621 individuals benefited from hardship grants'"}]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [{"ref": "b22", "quote": "In 2025 we provided grants for hardship, education and research amounting to over £835,000."}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "Learn more about our impact here"},
+      {"ref": "l12", "quote": "here"}
+    ]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b20", "quote": "We provided a hardship grant to Lily, a single mother and qualified nurse, who was made homeless by her landlord."}]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "s1", "note": "impact graphic, orange circle bottom left of the UK map: '152 education grants were awarded'"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l3", "quote": "Make a Donation"},
+      {"ref": "b39", "quote": "DONATE HERE"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l19", "quote": "Fundraise for us"}]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "Join our mailing list to receive emails from the RCN Foundation"},
+      {"ref": "l21", "quote": "RCN Foundation email newsletter"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Make a Donation", "evidence": [{"ref": "l3", "quote": "Make a Donation"}]},
+    "primary_audience": {"value": "institutions", "evidence": [
+      {"ref": "b11", "quote": "you do not need to be a member of the RCN to benefit from our support"},
+      {"ref": "b6", "quote": "Grants and funding"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "download our 2025 Impact Report"},
+      {"ref": "l13", "quote": "2025 Impact Report"}
+    ]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "large headline and intro text take most of the first screen; the nurse photo at upper right covers well under a third of it"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i20", "note": "photo of a smiling nurse in green scrubs and lanyard in a ward corridor, beside the headline about supporting nursing staff"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i20", "note": "nurse in green scrubs"},
+      {"ref": "i2", "note": "two nursing staff in blue scrubs giving high fives"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "Scope is borderline: the organisation is a grantmaker, but its hardship grants go direct to individual nurses with a signposting service and it runs a leadership programme, so it was coded in scope as a funder that runs its own programmes.",
+    "The video of Lily's story ('in her own words') is blank in s1; coded from Blocks and Images, with no visible quote, so beneficiary_voice is false.",
+    "A members-only charity lottery ('For just £1') is promoted directly under the first screen as a fundraising product.",
+    "Impact figures are drawn in an image (a UK map with three circles) rather than in text, apart from the £835,000 total.",
+    "'100% of your donation will be used to support' nurses appears in repeated Donate Here panels, a pass-through giving claim that no code captures.",
+    "The intro clarifies that you 'do not need to be a member of the RCN to benefit', setting the foundation apart from its parent professional body."
+  ]
+}

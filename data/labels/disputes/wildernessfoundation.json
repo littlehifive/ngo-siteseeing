@@ -1,0 +1,103 @@
+{
+ "site_id": "wildernessfoundation",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Learning Outside, Changing Inside",
+      "valid": true,
+      "y": 354,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Working to Keep People Healthy",
+      "valid": true,
+      "y": 733,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Learning Outside, Changing Inside",
+      "valid": true,
+      "y": 354,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "outdoor facilitation adventures, nature based therapy and mentoring",
+      "valid": true,
+      "y": 892,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "press": {
+   "question": "Does the homepage show press coverage?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b67",
+      "quote": "The full episode shown on Sky Nature",
+      "valid": true,
+      "y": 7469,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b48",
+      "quote": "Make Your Wilderness Pledge Today",
+      "valid": true,
+      "y": 5871,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "financials": {
+   "question": "Does the homepage show or link to financial information?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l60",
+      "quote": "ANNUAL REPORT",
+      "valid": true,
+      "y": 8092,
+      "position": "one_click"
+     }
+    ]
+   }
+  }
+ }
+}

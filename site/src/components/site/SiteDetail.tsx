@@ -10,17 +10,19 @@ import { asset } from "@/lib/asset";
 import { issueUrl } from "@/lib/config";
 import { POSITION_LABEL, formatDate } from "@/lib/format";
 import type { CodeDef, CodeResult, Position, Site } from "@/lib/types";
+import DesignPanel from "./DesignPanel";
 
 interface Props {
   site: Site;
   codes: CodeDef[];
   dimensions: Record<string, string>;
   firstScreenPx: number;
+  prompt: string | null;
 }
 
 const CSS_W = 1440; // evidence boxes are in desktop CSS px
 
-export default function SiteDetail({ site, codes, dimensions, firstScreenPx }: Props) {
+export default function SiteDetail({ site, codes, dimensions, firstScreenPx, prompt }: Props) {
   const [active, setActive] = useState<string | null>(null);
   const viewerRef = useRef<HTMLDivElement>(null);
   const [vw, setVw] = useState(0);
@@ -113,6 +115,14 @@ export default function SiteDetail({ site, codes, dimensions, firstScreenPx }: P
 
         <Measures site={site} />
 
+        {site.design && prompt && (
+          <DesignPanel
+            design={site.design}
+            prompt={prompt}
+            onBand={(y) => viewerRef.current?.scrollTo({ top: Math.max(0, y * scale - 8), behavior: reduce ? "auto" : "smooth" })}
+          />
+        )}
+
         {!site.coded && <p className="mt-10 text-muted">This homepage has not been coded yet.</p>}
 
         {site.coded && (
@@ -133,7 +143,7 @@ export default function SiteDetail({ site, codes, dimensions, firstScreenPx }: P
         )}
 
         <div className="mt-14 border-t border-line pt-6 text-[14px] text-muted">
-          <p>Two AI models labelled this page. Where they disagreed, two AI referees decided, and a label only stands if both picked it. No person has checked these labels.</p>
+          <p>Two AI models labelled this page independently. Two AI referees settled disagreements, and a disputed label stands only if both referees chose it.</p>
           <p className="mt-2">
             <a
               className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
@@ -221,7 +231,7 @@ function CodeRow({ def, res, active, onActive }: { def: CodeDef; res?: CodeResul
             </span>
           )}
           {uncertain && res.reason && <span className="mt-1 block text-[13px] text-faint">{res.reason}</span>}
-          {res.status === "refereed" && <span className="mt-1 block text-[12px] text-faint">The coders disagreed; both referees picked this answer.</span>}
+          {res.status === "refereed" && <span className="mt-1 block text-[12px] text-faint">The coders disagreed. Both referees chose this answer.</span>}
         </span>
         <span className="self-start pr-1 pt-0.5">{right}</span>
       </button>

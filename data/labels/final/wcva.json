@@ -4,9 +4,10 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Membership body: the meta description calls it 'the national membership body for voluntary organisations in Wales' and b14 says it is the national support body; it also offers 'Join WCVA' partner membership.",
-   "coder_b": "Membership umbrella body for voluntary organisations: b14 'the national support body for voluntary organisations in Wales' and b24 'Become a WCVA partner' links to /join-us-as-a-member/; it also distributes grants (b17)."
-  }
+   "coder_a": "Membership or umbrella body: b14 calls WCVA the national support body for voluntary organisations in Wales and l66 'Join WCVA' recruits member organisations.",
+   "coder_b": "National umbrella body for the voluntary sector: b14 'As the national support body for voluntary organisations in Wales', with membership and partnership offers (l66 'Join WCVA')."
+  },
+  "excluded_as": "membership"
  },
  "codes": {
   "headline": {
@@ -58,24 +59,12 @@
     },
     {
      "ref": "b14",
-     "quote": "voluntary organisations in Wales",
+     "quote": "the national support body for voluntary organisations in Wales",
      "kind": "text",
      "box": {
       "x": 260,
       "y": 1025,
       "w": 867,
-      "h": 114
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b17",
-     "quote": "charities, social enterprises and volunteers in Wales",
-     "kind": "text",
-     "box": {
-      "x": 152,
-      "y": 1474,
-      "w": 476,
       "h": 114
      },
      "position": "lower"
@@ -112,14 +101,14 @@
      "position": "lower"
     },
     {
-     "ref": "b22",
-     "quote": "We also host a variety of events for voluntary organisations",
+     "ref": "b21",
+     "quote": "Our training is focused on the needs of voluntary organisations",
      "kind": "text",
      "box": {
       "x": 799,
-      "y": 2372,
-      "w": 451,
-      "h": 82
+      "y": 2196,
+      "w": 487,
+      "h": 146
      },
      "position": "lower"
     }
@@ -132,7 +121,7 @@
    "evidence": [
     {
      "ref": "b14",
-     "quote": "voluntary organisations in Wales",
+     "quote": "in Wales",
      "kind": "text",
      "box": {
       "x": 260,
@@ -244,7 +233,7 @@
    "evidence": [
     {
      "ref": "b17",
-     "quote": "WCVA distributed around £28.9m in funding",
+     "quote": "around £28.9m in funding",
      "kind": "text",
      "box": {
       "x": 152,
@@ -336,19 +325,7 @@
    "evidence": [
     {
      "ref": "i6",
-     "note": "footer: EU Social Fund and Regional Development Fund funder logos beside the Third Sector Support Wales logo",
-     "kind": "image",
-     "box": {
-      "x": 618,
-      "y": 6139,
-      "w": 205,
-      "h": 154
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i6",
-     "note": "EU European Social Fund / Welsh Government funding logo in the footer",
+     "note": "European Social Fund and Welsh Government funder logo in footer",
      "kind": "image",
      "box": {
       "x": 618,
@@ -360,7 +337,7 @@
     },
     {
      "ref": "i7",
-     "note": "EU European Regional Development Fund / Welsh Government funding logo",
+     "note": "European Regional Development Fund and Welsh Government funder logo in footer",
      "kind": "image",
      "box": {
       "x": 839,
@@ -372,12 +349,36 @@
     },
     {
      "ref": "i8",
-     "note": "Third Sector Support Wales partnership logo",
+     "note": "Third Sector Support Wales logo in footer",
      "kind": "image",
      "box": {
       "x": 1061,
       "y": 6139,
       "w": 260,
+      "h": 154
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i6",
+     "note": "footer logo: EU and Welsh Government 'European Social Fund' funding badge",
+     "kind": "image",
+     "box": {
+      "x": 618,
+      "y": 6139,
+      "w": 205,
+      "h": 154
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i7",
+     "note": "footer logo: EU and Welsh Government 'European Regional Development Fund' funding badge",
+     "kind": "image",
+     "box": {
+      "x": 839,
+      "y": 6139,
+      "w": 205,
       "h": 154
      },
      "position": "lower"
@@ -478,47 +479,64 @@
   },
   "primary_cta": {
    "status": "agreed",
-   "value": "none",
-   "label": null,
+   "value": "learn",
+   "label": "Make a bigger difference together",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "carousel with a yellow slide-title box and a small language chooser pop-up; no call-to-action button",
-     "kind": "segment",
+     "ref": "l9",
+     "quote": "Make a bigger difference together",
+     "kind": "link",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 160,
+      "y": 584,
+      "w": 168,
+      "h": 108
      },
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "behind a small language-choice pop-up, the hero carousel has only a yellow headline panel and slide arrows, no button",
-     "kind": "segment",
+     "ref": "l9",
+     "quote": "Make a bigger difference together",
+     "kind": "link",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 160,
+      "y": 584,
+      "w": 168,
+      "h": 108
      },
      "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "voluntary organisations in Wales",
+     "kind": "text",
+     "box": {
+      "x": 260,
+      "y": 1025,
+      "w": 867,
+      "h": 114
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b14",
+     "quote": "the national support body for voluntary organisations in Wales",
+     "kind": "text",
+     "box": {
+      "x": 260,
+      "y": 1025,
+      "w": 867,
+      "h": 114
+     },
+     "position": "lower"
+    }
+   ]
   },
   "financials": {
    "status": "agreed",
@@ -569,7 +587,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "large photo slide with left and right arrows and a yellow title box; language pop-up covers a small part",
+     "note": "photo slider with left and right arrows around a photo of people clinking mugs",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -581,7 +599,7 @@
     },
     {
      "ref": "s0",
-     "note": "photo slide with left and right carousel arrows either side of the hero",
+     "note": "photo slide with left and right carousel arrows at each side of the hero",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -595,17 +613,17 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "people_other",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "diverse group of members and service users clinking mugs around a table",
-     "kind": "image",
+     "ref": "s0",
+     "note": "staff and service users around a table clinking mugs",
+     "kind": "segment",
      "box": {
-      "x": 192,
-      "y": 196,
-      "w": 1080,
-      "h": 701
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
@@ -629,20 +647,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "group of people clinking mugs at a table",
-     "kind": "image",
+     "ref": "s0",
+     "note": "group clinking mugs in the hero photo",
+     "kind": "segment",
      "box": {
-      "x": 192,
-      "y": 196,
-      "w": 1080,
-      "h": 701
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i2",
-     "note": "group clinking mugs around a table",
+     "note": "hero photo of a group of adults clinking mugs around a table",
      "kind": "image",
      "box": {
       "x": 192,
@@ -654,23 +672,11 @@
     },
     {
      "ref": "i3",
-     "note": "group of litter-pickers cheering",
+     "note": "group of litter-pickers posing with bags",
      "kind": "image",
      "box": {
       "x": 753,
       "y": 1371,
-      "w": 535,
-      "h": 535
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i4",
-     "note": "two women and a man talking at an event",
-     "kind": "image",
-     "box": {
-      "x": 152,
-      "y": 2037,
       "w": 535,
       "h": 535
      },
@@ -681,11 +687,11 @@
   "children_pictured": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
      "ref": "i3",
-     "note": "a boy of about 8 among a group of litter pickers",
+     "note": "litter-picking group photo includes a boy of about eight",
      "kind": "image",
      "box": {
       "x": 753,
@@ -696,8 +702,20 @@
      "position": "lower"
     },
     {
+     "ref": "i2",
+     "note": "a small child partly visible at the table below the mugs, centre of the hero photo",
+     "kind": "image",
+     "box": {
+      "x": 192,
+      "y": 196,
+      "w": 1080,
+      "h": 701
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "i3",
-     "note": "a young boy in a checked shirt among the litter-picking group",
+     "note": "a young boy in a checked shirt at the front of the litter-picking group",
      "kind": "image",
      "box": {
       "x": 753,
@@ -718,24 +736,24 @@
  },
  "observations": {
   "coder_a": [
-   "Umbrella body for the voluntary sector: the audience is other charities, so services (funding, training, events, resources) replace a donor ask. There is no Donate button.",
-   "A bilingual Welsh/English language-chooser pop-up sits over the first screen; it covers a small part of the page.",
-   "Funding scheme list (about a dozen named funds) is the longest footer column; WCVA both distributes funds and advises on funding.",
-   "Footer shows EU funder logos with Welsh Government crests, an institutional credibility signal below the page."
+   "A Welsh/English language chooser overlay covers the centre of the first screen; it was treated as a small pop-up and the page behind it coded.",
+   "Bilingual site (CYM/ENG) with login links for sector tools (MAP, PDS) in the top bar.",
+   "Homepage is a service menu for voluntary organisations (funding, training, events, volunteering support, resources), with a 'Become a WCVA partner' membership appeal.",
+   "Footer lists a dozen named funds and EU funder logos, so funding schemes are the main programme content.",
+   "Accessibility toolbar and feedback tab sit on the first screen."
   ],
   "coder_b": [
-   "A bilingual language chooser (Cymraeg / English) opens on load; the footer links Welsh language standards. Language choice as a first-screen element is not captured.",
-   "Member-login links (MAP, PDS) sit in the top bar, marking a portal for member organisations rather than the public.",
-   "The footer lists twelve funding schemes and eleven projects; the page mixes a grant-distributor role with training, events and the Welsh Charity Awards.",
-   "Infrastructure body: its 'population served' is voluntary organisations, not people. I coded says_who true for 'voluntary organisations in Wales'; the codebook does not say whether organisations count.",
-   "The hero has no button; the only clickable hero element is the headline panel linking to /news/. I coded primary_cta none.",
-   "primary_audience is voluntary organisations using its services; I chose service_users, though institutions is defensible."
+   "A bilingual language chooser (Cymraeg / English) overlays the centre of the first screen; the page behind it was coded.",
+   "The hero's only call to action is the slogan box itself, which links to the news page rather than to any service.",
+   "The page is a directory of services for member organisations: funding schemes, training, volunteering resources and a resource bank, each with a 'Read more' button.",
+   "The footer lists about a dozen named grant schemes WCVA administers, showing a large role as a funding intermediary alongside its umbrella function.",
+   "'I want to volunteer' points to volunteering in the sector generally, not with WCVA itself; coded as a volunteer invitation."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

@@ -5,7 +5,7 @@
 - title: Home - ASK NEPAL
 - html lang: en-US
 - page height: 8922 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:45+00:00
+- captured: 2026-12-22T03:55:28+00:00
 - 10 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/asknepal/seg/)

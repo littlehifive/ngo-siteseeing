@@ -6,7 +6,7 @@
 - meta description: Grey Crowned Cranes ‘Umusambi’ is the word for Grey Crowned Crane in the Rwandan language - Kinyarwanda A Unique Conservation Project Umusambi Village is a beautifully restored wetland area, providing a sanctuary for over 50 endangered Grey Crowned Cranes saved from the illegal pet trade. These majestic
 - html lang: en-US
 - page height: 7424 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:26+00:00
+- captured: 2026-12-22T04:09:49+00:00
 
 ## Segments (screenshots in data/raw/umusambivillage/seg/)
 

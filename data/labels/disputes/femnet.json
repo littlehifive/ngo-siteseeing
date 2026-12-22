@@ -1,46 +1,65 @@
 {
  "site_id": "femnet",
  "disputes": {
-  "outcome_claim": {
-   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+  "headline": {
+   "question": "What is the main headline on the first screen?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "16 DAYS OF ACTIVISM AGAINST GBV",
     "evidence": [
      {
-      "ref": "b55",
-      "quote": "Years of Advocating & Impacting the Lives of African Women & Girls",
+      "ref": "b10",
+      "quote": "16 DAYS OF ACTIVISM AGAINST GBV",
       "valid": true,
-      "y": 3333,
-      "position": "lower"
+      "y": 590,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "WELCOME TO FEMNET",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "WELCOME TO FEMNET",
+      "valid": true,
+      "y": 149,
+      "position": "first_screen"
      }
     ]
    }
   },
-  "ev_activity_numbers": {
-   "question": "Does the homepage give numbers for activities or outputs?",
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
    "A": {
-    "present": true,
+    "value": "news",
     "evidence": [
      {
-      "ref": "b56",
-      "quote": "12 Regional & Global Advocacy Spaces Influenced Annually",
-      "span": [
-       "b56",
-       "b57"
-      ],
+      "ref": "b10",
+      "quote": "16 DAYS OF ACTIVISM AGAINST GBV",
       "valid": true,
-      "y": 3235,
-      "position": "lower"
+      "y": 590,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "campaign heading over an embedded virtual exhibition below the welcome carousel",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
      }
     ]
    },
    "B": {
-    "present": false,
-    "evidence": []
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "WELCOME TO FEMNET",
+      "valid": true,
+      "y": 149,
+      "position": "first_screen"
+     }
+    ]
    }
   },
   "ratings_awards": {
@@ -54,10 +73,44 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "NGOsource 'Equivalency Determination on File' seal in footer",
+      "note": "NGOsource 'Equivalency Determination on file' badge under footer heading Certifications",
       "valid": true,
       "y": 5064,
       "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "welcome text describing the network, a campaign exhibition and a menu of HerStory, Strategies, Priority Areas, E-Resources; no donor or service appeal",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "FEMNET MEMBERS",
+      "valid": true,
+      "y": 21,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "key policy dialogues and outcomes",
+      "valid": true,
+      "y": 198,
+      "position": "first_screen"
      }
     ]
    }

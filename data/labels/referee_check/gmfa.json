@@ -1,18 +1,10 @@
 {
- "site_id": "gmfa",
- "model": "Claude Sonnet",
- "decisions": {
-  "in_scope": {
-   "choice": "uncertain",
-   "reason": "s0 'An archive celebrating the legacy of GMFA' is not a live programme homepage, but b21/b27 show it is run by a registered health charity."
-  },
-  "says_what": {
-   "choice": "B",
-   "reason": "b18 'archive, documentary or podcast series' names projects with no description of an activity; b14 'activism' is vague."
-  },
-  "outcome_claim": {
-   "choice": "A",
-   "reason": "b14 says GMFA's activism 'put the autonomy and control back into the hands of the people and communities' affected, an attributed change."
+  "site_id": "gmfa",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_reach": {
+      "choice": "A",
+      "reason": "b21 'supporting over 100,000 people a month' gives a number of people supported."
+    }
   }
- }
 }

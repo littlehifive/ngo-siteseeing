@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy network: b8 says it advocates for integrity in water governance, with training and tools.",
-   "coder_b": "Advocacy NGO: b8 'Join us in advocating for integrity in water governance', with training and tools for the water sector; it invites partners but is not a professional or trade body."
+   "coder_a": "Advocacy network: b8 says it advocates for integrity in water governance, with training, tools and research (b44-b49), serving the sector's public interest rather than its own members.",
+   "coder_b": "Advocacy network working for people outside its membership: b8 asks visitors to join it in advocating for integrity in water governance, and it runs training and integrity tools for the water sector."
   }
  },
  "codes": {
@@ -48,31 +48,31 @@
   "says_what": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "b8",
-     "quote": "Join us in advocating for integrity in water governance",
+     "ref": "b44",
+     "quote": "Get training",
      "kind": "text",
      "box": {
-      "x": 193,
-      "y": 509,
-      "w": 534,
-      "h": 88
+      "x": 210,
+      "y": 3327,
+      "w": 65,
+      "h": 51
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
-     "ref": "b8",
-     "quote": "advocating for integrity in water governance",
+     "ref": "b47",
+     "quote": "ASSESSMENTS",
      "kind": "text",
      "box": {
-      "x": 193,
-      "y": 509,
-      "w": 534,
-      "h": 88
+      "x": 492,
+      "y": 3427,
+      "w": 127,
+      "h": 21
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
      "ref": "b44",
@@ -82,6 +82,18 @@
       "x": 210,
       "y": 3327,
       "w": 65,
+      "h": 51
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b46",
+     "quote": "Understand integrity risks",
+     "kind": "text",
+     "box": {
+      "x": 501,
+      "y": 3327,
+      "w": 112,
       "h": 51
      },
      "position": "lower"
@@ -126,17 +138,34 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b6",
+     "quote": "Clean water needs clean governance",
+     "kind": "text",
+     "box": {
+      "x": 193,
+      "y": 248,
+      "w": 497,
+      "h": 131
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b6",
+     "quote": "Clean water needs clean governance",
+     "kind": "text",
+     "box": {
+      "x": 193,
+      "y": 248,
+      "w": 497,
+      "h": 131
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "claim_reach": {
    "status": "agreed",
@@ -171,29 +200,17 @@
    "evidence": []
   },
   "outcome_claim": {
-   "status": "refereed",
-   "reason": "b29 'How Integrity Tools are Changing Rural Water Services in Bangladesh' credits the organisation's Integrity Tools with a change in people's water services.",
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
     "referee": "B",
-    "check": "B"
+    "check": "A"
    },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b29",
-     "quote": "How Integrity Tools are Changing Rural Water Services in Bangladesh",
-     "kind": "text",
-     "box": {
-      "x": 535,
-      "y": 1924,
-      "w": 351,
-      "h": 48
-     },
-     "position": "lower"
-    }
-   ]
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "ev_story": {
    "status": "agreed",
@@ -226,7 +243,7 @@
    "evidence": [
     {
      "ref": "i16",
-     "note": "scrolling row of partner logos (AquaFed, BaWIN, Cantar Azul and others) below the Partner network section",
+     "note": "strip of eight partner logos (AquaFed, BaWIN, Butterfly Effect, Cantaro Azul and others) under the Partner network section",
      "kind": "image",
      "box": {
       "x": 0,
@@ -238,7 +255,7 @@
     },
     {
      "ref": "s3",
-     "note": "logo strip below the Partner network section: Eau pour Tous, AquaFed, Banka Earth, BaWIN, The Butterfly Effect, Christian Agenda for Development, Cantaro Azul",
+     "note": "row of eight partner logos (Eau pour Tous, AquaFed, Alliance for Water Stewardship, BaWIN, Cantaro Azul and others) below the Partner network section",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -250,7 +267,7 @@
     },
     {
      "ref": "i17",
-     "note": "AquaFed logo in the partner logo row",
+     "note": "AquaFed logo in the partner row",
      "kind": "image",
      "box": {
       "x": 186,
@@ -329,38 +346,50 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b53",
-     "quote": "Sign up to our newsletter",
+     "ref": "b52",
+     "quote": "Newsletter",
      "kind": "text",
      "box": {
       "x": 840,
-      "y": 3718,
-      "w": 211,
-      "h": 24
+      "y": 3593,
+      "w": 244,
+      "h": 58
      },
      "position": "lower"
     },
     {
-     "ref": "b53",
-     "quote": "Sign up to our newsletter",
-     "kind": "text",
-     "box": {
-      "x": 840,
-      "y": 3718,
-      "w": 211,
-      "h": 24
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l56",
+     "ref": "l34",
      "quote": "SUBSCRIBE",
      "kind": "link",
      "box": {
-      "x": 1138,
-      "y": 5234,
-      "w": 210,
-      "h": 35
+      "x": 840,
+      "y": 4011,
+      "w": 145,
+      "h": 40
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b53",
+     "quote": "Sign up to our newsletter",
+     "kind": "text",
+     "box": {
+      "x": 840,
+      "y": 3718,
+      "w": 211,
+      "h": 24
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l34",
+     "quote": "SUBSCRIBE",
+     "kind": "link",
+     "box": {
+      "x": 840,
+      "y": 4011,
+      "w": 145,
+      "h": 40
      },
      "position": "lower"
     }
@@ -402,54 +431,72 @@
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b60",
-     "quote": "Organisations that wish to show their commitment to improving integrity",
+     "ref": "b26",
+     "quote": "What every WASH professional should know",
      "kind": "text",
      "box": {
-      "x": 154,
-      "y": 4435,
-      "w": 483,
-      "h": 105
+      "x": 110,
+      "y": 1900,
+      "w": 351,
+      "h": 72
      },
      "position": "lower"
     },
     {
-     "ref": "b60",
-     "quote": "Organisations that wish to show their commitment to improving integrity in water and sanitation management",
+     "ref": "b61",
+     "quote": "become a formal WIN partner now",
      "kind": "text",
      "box": {
       "x": 154,
-      "y": 4435,
-      "w": 483,
-      "h": 105
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b48",
-     "quote": "Strengthen your work with integrity",
-     "kind": "text",
-     "box": {
-      "x": 785,
-      "y": 3327,
-      "w": 183,
+      "y": 4570,
+      "w": 453,
       "h": 51
      },
      "position": "lower"
+    },
+    {
+     "ref": "l4",
+     "quote": "Academy",
+     "kind": "link",
+     "box": {
+      "x": 672,
+      "y": 52,
+      "w": 134,
+      "h": 38
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l6",
+     "quote": "Integrity Tools",
+     "kind": "link",
+     "box": {
+      "x": 806,
+      "y": 52,
+      "w": 176,
+      "h": 38
+     },
+     "position": "first_screen"
     }
    ]
   },
   "financials": {
-   "status": "refereed",
-   "reason": "Footer link l44 'Latest audit information', under the 'Accountability' heading and pointing to a PDF, names the audited accounts and makes them one click away.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_a",
+   "status": "agreed",
    "present": true,
    "position": "one_click",
    "evidence": [
+    {
+     "ref": "l44",
+     "quote": "Latest audit information",
+     "kind": "link",
+     "box": {
+      "x": 469,
+      "y": 5288,
+      "w": 169,
+      "h": 20
+     },
+     "position": "one_click"
+    },
     {
      "ref": "l44",
      "quote": "Latest audit information",
@@ -506,12 +553,12 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "full-width tinted photo of hands being washed at a tap, text over it",
-     "kind": "segment",
+     "ref": "i2",
+     "note": "full-width photo of hands being washed at a tap, behind the headline",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 3,
       "w": 1440,
       "h": 900
      },
@@ -519,7 +566,7 @@
     },
     {
      "ref": "s0",
-     "note": "full-bleed photo of a person washing their arm under a tap at a sink, with the headline overlaid on the left",
+     "note": "full-bleed photo of hands washing under a tap fills the hero behind the headline",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -532,24 +579,18 @@
    ]
   },
   "hero_subject": {
-   "status": "agreed",
-   "value": "people_served",
+   "status": "refereed",
+   "reason": "i2 is a close-up of arms washing at a tap with no cue that these are people served, so other people.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
+   "value": "people_other",
    "evidence": [
     {
      "ref": "i2",
-     "note": "person washing hands at a simple tap",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 3,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i2",
-     "note": "close-up of a person washing at a simple tap",
+     "note": "close-up of a person's arms washing at a simple tap (stock photo), no role shown",
      "kind": "image",
      "box": {
       "x": 0,
@@ -580,7 +621,7 @@
     },
     {
      "ref": "i2",
-     "note": "hero photo of a person washing at a tap",
+     "note": "person washing hands at a tap",
      "kind": "image",
      "box": {
       "x": 0,
@@ -591,11 +632,11 @@
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "adults in a classroom-style meeting",
+     "ref": "i4",
+     "note": "women drawing water at a well",
      "kind": "image",
      "box": {
-      "x": 90,
+      "x": 727,
       "y": 933,
       "w": 623,
       "h": 350
@@ -603,14 +644,14 @@
      "position": "lower"
     },
     {
-     "ref": "i4",
-     "note": "women drawing water from a well",
+     "ref": "i9",
+     "note": "woman placing notes on a community water map at a workshop",
      "kind": "image",
      "box": {
-      "x": 727,
-      "y": 933,
-      "w": 623,
-      "h": 350
+      "x": 515,
+      "y": 1692,
+      "w": 411,
+      "h": 308
      },
      "position": "lower"
     }
@@ -631,24 +672,24 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage is organised around a blog/news grid with read-time labels and topic tags, directly under the hero.",
-   "Four-way routing block (training, assessments, tools, network) addresses WASH professionals rather than the public.",
-   "Footer 'Accountability' column lists governance documents (audit, donor acceptance policy, salary bands, report a concern), an integrity theme that matches its subject.",
-   "Place names appear only in news headlines (Bangladesh); outcome-style headlines ('Changing Rural Water Services') are titles, so I did not code outcome_claim."
+   "Governance and corruption framing: a water charity whose product is 'integrity', with a tool and training menu aimed at professionals rather than a direct service to communities.",
+   "Content is a news and blog grid (eight posts with read times and category tags) rather than programme descriptions.",
+   "Accountability footer lists strategy, audit, annual report, salary bands, donor acceptance policy and a concern-reporting link: an unusually full transparency block that is mostly policy documents.",
+   "Four icon calls to action (training, assessments, tools, network) describe the service menu in one line each.",
+   "Photo credit in alt text shows the hero is a stock photo (Pexels)."
   ],
   "coder_b": [
-   "A grid of eight blog posts, each with a topic tag and a 'min read' label, takes up most of the page: the homepage reads as a thought-leadership feed for sector professionals.",
-   "Four service tiles (Training, Assessments, Tools, Network) list what the organisation offers to practitioners, like a service catalogue rather than a programme description.",
-   "The footer 'Accountability' column links policy documents no code captures: salary bands, donor acceptance policy, a non-discrimination policy and 'Latest audit information'. I coded financials false because 'audit information' is not in the label list, though it is near-synonymous with audited accounts.",
-   "The page asks organisations to become formal partners ('JOIN WIN') and pre-announces a research report (WIGO) asking readers to share insight, both aimed at institutions rather than individuals.",
-   "outcome_claim rests only on a news teaser, 'Integrity Tools are Changing Rural Water Services in Bangladesh'; a borderline case.",
-   "'Join us in advocating' and 'Stand with us for change' appeal for advocacy with no concrete action or mechanism; I did not code ask_action."
+   "The page is built around a governance and anti-corruption thesis rather than service delivery; its 'activities' are training, risk assessments and tools sold or offered to the water sector.",
+   "A blog grid of eight analysis posts, each tagged by theme and labelled with a reading time, takes the slot that a donor site would give to stories.",
+   "The footer has an 'Accountability' column with unusual disclosures: staff grades and salary bands, a donor acceptance policy, a GESI policy and a 'Report a concern' channel.",
+   "Recruiting formal partner organisations ('JOIN WIN') is a main ask, distinct from donating or volunteering.",
+   "'Join us in advocating for integrity' (b8) and 'Stand with us for change' are calls to support with no concrete action, coded ask_action false. A news headline that tools are 'Changing Rural Water Services in Bangladesh' was not counted as an outcome claim."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

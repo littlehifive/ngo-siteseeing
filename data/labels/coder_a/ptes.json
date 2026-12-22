@@ -2,12 +2,22 @@
   "site_id": "ptes",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
+  "codebook_version": "1.0",
   "scope": {
     "in_scope": false,
-    "reason": "Not an NGO homepage: b6 shows a personal pot-gardening blog, and b25-b30 list casino links, which suggests a repurposed or hijacked domain."
+    "reason": "Lapsed domain now serving a personal pot-gardening blog (b6 'my personal notebook') with casino link spam (b25), not the charity's homepage.",
+    "excluded_as": "not_org_site"
   },
   "codes": {
+    "headline": {
+      "value": "Notes from my pot garden",
+      "evidence": [
+        {
+          "ref": "b5",
+          "quote": "Notes from my pot garden"
+        }
+      ]
+    },
     "says_who": {
       "present": false,
       "evidence": []
@@ -23,6 +33,15 @@
     "mission_statement": {
       "present": false,
       "evidence": []
+    },
+    "lead_frame": {
+      "value": "other",
+      "evidence": [
+        {
+          "ref": "b5",
+          "quote": "Notes from my pot garden"
+        }
+      ]
     },
     "claim_reach": {
       "present": false,
@@ -96,6 +115,24 @@
       "present": false,
       "evidence": []
     },
+    "primary_cta": {
+      "value": "none",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "no button on first screen apart from menu"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [
+        {
+          "ref": "b6",
+          "quote": "Welcome to Ptes, my personal notebook about growing herbs"
+        }
+      ]
+    },
     "financials": {
       "present": false,
       "evidence": []
@@ -108,6 +145,24 @@
       "present": false,
       "evidence": []
     },
+    "hero_media": {
+      "value": "text",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "text-only blog layout on beige background, no images"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "graphic",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "type and colour fields only"
+        }
+      ]
+    },
     "people_pictured": {
       "present": false,
       "evidence": []
@@ -119,66 +174,11 @@
     "beneficiary_voice": {
       "present": false,
       "evidence": []
-    },
-    "headline": {
-      "value": "Notes from my pot garden",
-      "evidence": [
-        {
-          "ref": "b5",
-          "quote": "Notes from my pot garden"
-        }
-      ]
-    },
-    "lead_frame": {
-      "value": "other",
-      "evidence": [
-        {
-          "ref": "b5",
-          "quote": "Notes from my pot garden"
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "none",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "no button on the first screen; only menu links Home, About me, Say hello"
-        }
-      ]
-    },
-    "primary_audience": {
-      "value": "general",
-      "evidence": [
-        {
-          "ref": "b6",
-          "quote": "my personal notebook about growing herbs and vegetables in pots"
-        }
-      ]
-    },
-    "hero_media": {
-      "value": "text",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "dark green header bar and text cards on a beige background, no images"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "none",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "no visual on the page"
-        }
-      ]
     }
   },
   "observations": [
-    "The domain ptes.org.uk belongs to People's Trust for Endangered Species, but the captured page is a personal gardening blog with no reference to the charity.",
-    "A 'Recommended Websites' sidebar holds five outbound links to non-Gamstop casino sites, which looks like paid link insertion or spam.",
-    "There are no images, donation asks, numbers or organisational content, so every presence code is false.",
-    "The page names the UK only as the author's home, so says_where is coded false."
+    "Domain no longer belongs to People's Trust for Endangered Species; it hosts a personal gardening blog.",
+    "A 'Recommended Websites' box carries gambling links (non-Gamstop casinos), a typical sign of a repurposed expired domain.",
+    "Footer and meta description confirm the blog identity."
   ]
 }

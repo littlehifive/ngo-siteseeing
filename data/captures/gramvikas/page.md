@@ -6,7 +6,7 @@
 - meta description: Gram Vikas is a development organisation enabling sustainable and equitable processes for a dignified quality of life of the rural communities.
 - html lang: None
 - page height: 5184 px (first screen is y < 900)
-- captured: 2026-12-22T00:16:04+00:00
+- captured: 2026-12-22T04:16:32+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/gramvikas/seg/)

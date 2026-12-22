@@ -1,0 +1,53 @@
+{
+  "site_id": "dogstrust",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Animal-welfare charity: b75 'As the UK’s largest rehoming charity' and b59 'provide life changing care and forever homes for over 11,000 of our furry friends', funded by donations (b91 registered charity numbers)."
+  },
+  "codes": {
+    "headline": {"value": "Will you help drive dogs to safety?", "evidence": [{"ref": "b13", "quote": "Will you help drive dogs to safety?"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b13", "quote": "drive dogs to safety"}, {"ref": "b55", "quote": "thousands of pooches in the UK are still waiting for their forever to begin"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b59", "quote": "provide life changing care and forever homes for over 11,000 of our furry friends"}, {"ref": "b75", "quote": "the UK’s largest rehoming charity"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b30", "quote": "Canterbury"}, {"ref": "b69", "quote": "we work internationally, as well as across the UK and Ireland"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b13", "quote": "Will you help drive dogs to safety?"}, {"ref": "b14", "quote": "Your gift today could help more dogs find their happy place this Christmas."}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b59", "quote": "forever homes for over 11,000 of our furry friends"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l6", "quote": "Donate"}, {"ref": "l14", "quote": "Donate today"}, {"ref": "b59", "quote": "Your kind donations help us"}]},
+    "ask_action": {"present": true, "evidence": [{"ref": "b56", "quote": "Create and share your own happy place poster."}, {"ref": "l43", "quote": "Speak up on behalf of dogs!"}]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l42", "quote": "Volunteer"}, {"ref": "l44", "quote": "Fundraising"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b92", "quote": "Subscribe to our newsletter"}, {"ref": "l55", "quote": "Subscribe"}]},
+    "primary_cta": {"value": "donate", "label": "Donate today", "evidence": [{"ref": "l14", "quote": "Donate today"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b14", "quote": "Your gift today could help more dogs"}, {"ref": "l14", "quote": "Donate today"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "photo of a staff member in a Santa hat crouching beside a Rottweiler in front of a 'Dog Ambulance' van, right half of s0"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i1", "note": "uniformed Dogs Trust ambulance driver with a rescued Rottweiler beside the ambulance"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "staff member with a dog, first-screen hero"}, {"ref": "i19", "note": "veterinary worker in a WVS shirt hugging a dog"}, {"ref": "i22", "note": "two volunteers chatting at a table"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A full adoption search tool (location, breed, 'Show 572 dog(s)') and a carousel of named dogs with breed, centre and age take up most of the second screen; the listings are not stories.",
+    "The site runs on account features usually found in shops: 'Sign in', 'Favourites' and 'Basket' in the header, and heart buttons to favourite individual dogs.",
+    "Dog-owner advice is a major strand: a 'Behaviour support line' button in the header, illustrated 'Popular topics' on barking and separation anxiety, and a fireworks 'Sound Blanket'.",
+    "A 'happy place' poster generator invites visitors to make and share a poster, a participatory awareness tool; I coded it as an ask for action.",
+    "s2 shows an empty white panel beside 'Will you help dogs?' where an embed probably failed to render; no block or image lists content there."
+  ]
+}

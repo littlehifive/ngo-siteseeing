@@ -1,0 +1,1191 @@
+{
+ "site_id": "tzuchi",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Faith-based humanitarian charity: b16 and news items show relief work for homeless people and refugees in the UK.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Faith-based humanitarian charity running relief programmes: b16 'Crisis response and companion in hardship' and news on winter relief for Edinburgh's homeless and earthquake and refugee relief.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+      "valid": true,
+      "kind": "text",
+      "y": 310,
+      "box": {
+       "x": 560,
+       "y": 310,
+       "w": 323,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+      "valid": true,
+      "kind": "text",
+      "y": 310,
+      "box": {
+       "x": 560,
+       "y": 310,
+       "w": 323,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "CRISIS RESPONSE AND COMPANION IN HARDSHIP"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l66",
+      "quote": "Ukrain Refugee",
+      "valid": true,
+      "kind": "link",
+      "y": 2459,
+      "box": {
+       "x": 1005,
+       "y": 2459,
+       "w": 142,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "Tzu Chi's Winter Relief Efforts for Edinburgh's Homeless",
+      "valid": true,
+      "kind": "text",
+      "y": 802,
+      "box": {
+       "x": 604,
+       "y": 802,
+       "w": 200,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b84",
+      "quote": "All Tzu Chi premises, including hospitals and schools, exclusively serve plant-based meals",
+      "valid": true,
+      "kind": "text",
+      "y": 1619,
+      "box": {
+       "x": 128,
+       "y": 1619,
+       "w": 458,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "Edinburgh's Homeless",
+      "valid": true,
+      "kind": "text",
+      "y": 802,
+      "box": {
+       "x": 604,
+       "y": 802,
+       "w": 200,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b30",
+      "quote": "Nottingham",
+      "valid": true,
+      "kind": "text",
+      "y": 826,
+      "box": {
+       "x": 889,
+       "y": 826,
+       "w": 225,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "TZU CHI FOUNDATION UK",
+      "valid": true,
+      "kind": "text",
+      "y": 280,
+      "box": {
+       "x": 609,
+       "y": 280,
+       "w": 229,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b27",
+      "quote": "Edinburgh's Homeless",
+      "valid": true,
+      "kind": "text",
+      "y": 802,
+      "box": {
+       "x": 604,
+       "y": 802,
+       "w": 200,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b30",
+      "quote": "Tzu Chi UK Making a Difference in Nottingham",
+      "valid": true,
+      "kind": "text",
+      "y": 826,
+      "box": {
+       "x": 889,
+       "y": 826,
+       "w": 225,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+      "valid": true,
+      "kind": "text",
+      "y": 310,
+      "box": {
+       "x": 560,
+       "y": 310,
+       "w": 323,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+      "valid": true,
+      "kind": "text",
+      "y": 310,
+      "box": {
+       "x": 560,
+       "y": 310,
+       "w": 323,
+       "h": 129
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "photo of a volunteer kneeling beside a homeless man's bedding with food",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 100,
+      "box": {
+       "x": 1259,
+       "y": 100,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 100,
+      "box": {
+       "x": 1259,
+       "y": 100,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l64",
+      "quote": "Paypal Donation",
+      "valid": true,
+      "kind": "link",
+      "y": 2407,
+      "box": {
+       "x": 1005,
+       "y": 2407,
+       "w": 142,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l57",
+      "quote": "Global Veg Plege",
+      "valid": true,
+      "kind": "link",
+      "y": 1798,
+      "box": {
+       "x": 126,
+       "y": 1798,
+       "w": 142,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 60,
+      "box": {
+       "x": 1259,
+       "y": 60,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 60,
+      "box": {
+       "x": 1259,
+       "y": 60,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 100,
+      "box": {
+       "x": 1259,
+       "y": 100,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 60,
+      "box": {
+       "x": 1259,
+       "y": 60,
+       "w": 144,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "Volunteer"
+   },
+   "status": "dispute"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "LATEST NEWS",
+      "valid": true,
+      "kind": "text",
+      "y": 563,
+      "box": {
+       "x": 618,
+       "y": 563,
+       "w": 189,
+       "h": 33
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "LATEST NEWS",
+      "valid": true,
+      "kind": "text",
+      "y": 563,
+      "box": {
+       "x": 618,
+       "y": 563,
+       "w": 189,
+       "h": 33
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "CRISIS RESPONSE AND COMPANION IN HARDSHIP",
+      "valid": true,
+      "kind": "text",
+      "y": 310,
+      "box": {
+       "x": 560,
+       "y": 310,
+       "w": 323,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Master Cheng Yen",
+      "valid": true,
+      "kind": "link",
+      "y": 82,
+      "box": {
+       "x": 453,
+       "y": 82,
+       "w": 178,
+       "h": 45
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Master Cheng Yen",
+      "valid": true,
+      "kind": "link",
+      "y": 82,
+      "box": {
+       "x": 453,
+       "y": 82,
+       "w": 178,
+       "h": 45
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "b97",
+      "quote": "When Tzu Chi was first founded, Master Cheng Yen and 30 followers",
+      "valid": true,
+      "kind": "text",
+      "y": 2177,
+      "box": {
+       "x": 860,
+       "y": 2177,
+       "w": 449,
+       "h": 159
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "left third of the hero: volunteer and boy",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "right third of the hero: volunteer with a man sleeping rough",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "photo panel right of the green text panel, matched by a second photo (i2) on the left; with the news thumbnails, photos fill most of the first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "Tzu Chi volunteers in uniform giving aid to a child and a homeless man",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "Tzu Chi volunteer in uniform smiling while handing a backpack to a boy",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "volunteer kneeling beside a homeless man in sleeping bags with food",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "volunteer in Tzu Chi uniform handing a backpack to a boy with a hand puppet",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "volunteer talking to a man sleeping rough",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "volunteer handing a backpack to a boy",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "volunteer with a homeless man on a pavement",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 960,
+       "y": 148,
+       "w": 480,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "boy in a red jumper receiving a backpack",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "boy of about 9 in a red sweater receiving a bag",
+      "valid": true,
+      "kind": "image",
+      "y": 148,
+      "box": {
+       "x": 0,
+       "y": 148,
+       "w": 479,
+       "h": 402
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i28",
+      "note": "young girl pouring coins into a bamboo bank",
+      "valid": true,
+      "kind": "image",
+      "y": 2031,
+      "box": {
+       "x": 0,
+       "y": 2031,
+       "w": 710,
+       "h": 714
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Hero is three panels (photo, green text panel, photo) with no button; the stacked Contact, Volunteer and Donate buttons sit in the header corner.",
+   "Header strip links to sister Tzu Chi foundations (Global, Medical, Education, Culture), a network signal.",
+   "A 'Go Vegan' block promotes plant-based living as part of the mission, an advocacy theme no code captures.",
+   "Donation block uses a founder story (bamboo bank) and a UK bank account number inline rather than a form.",
+   "News carousel is dated 2021 to 2024, so the page looks stale; copyright reads 2020.",
+   "Faith identity is in the name only; the page text barely mentions Buddhism."
+  ],
+  "coder_b": [
+   "The spiritual founder has her own menu item ('Master Cheng Yen') and the founding story of followers saving coins in bamboo banks frames the donation section; a 'Claim a coin bank' link invites small daily giving.",
+   "A 'Go Greener, Go Vegan' section promotes a vegetarian lifestyle with a Global Veg Pledge and recipe groups; coded ask_action on the pledge, though it is a lifestyle pledge rather than a political action.",
+   "Bank account details (sort code and account number) for donations are printed on the homepage alongside PayPal and Gift Aid links.",
+   "The latest news is dated 2024 or earlier, so the homepage looks stale in late 2026; a thumbnail shows a handwritten 'Thank you for bags + meal' note, unattributed and so not counted as beneficiary voice.",
+   "says_who rests only on the 'Ukrain Refugee' donation link; asylum seekers and homeless people appear only in news teaser titles, which the codebook excludes.",
+   "The header links to affiliated Tzu Chi Medical, Education and Culture foundations, presenting the UK branch as part of a global family of bodies."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

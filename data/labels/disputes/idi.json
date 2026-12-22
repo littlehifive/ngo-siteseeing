@@ -1,27 +1,14 @@
 {
  "site_id": "idi",
  "disputes": {
-  "in_scope": {
-   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
-   "A": {
-    "in_scope": false,
-    "reason": "Multilateral-body arm: b44 says it is part of INTOSAI (the international organisation of national audit institutions) and its clients are government audit offices; borderline, since b35 calls it a not-for-profit implementing body."
-   },
-   "B": {
-    "in_scope": true,
-    "reason": "Not-for-profit capacity-development implementer: b35 calls it 'a not-for profit, autonomous implementing body' that supports audit institutions in developing countries. It is affiliated with INTOSAI (b44) but is not itself a government or multilateral body."
-   }
-  },
-  "claim_places": {
-   "question": "Does the homepage give a count of countries, communities, villages or sites?",
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
    "A": {
     "present": false,
-    "value": null,
     "evidence": []
    },
    "B": {
     "present": true,
-    "value": "four Arab region Supreme Audit Institutions",
     "evidence": [
      {
       "ref": "b31",

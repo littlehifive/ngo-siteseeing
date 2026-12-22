@@ -1,0 +1,70 @@
+{
+ "site_id": "jessesjourney",
+ "disputes": {
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "Join John Davidson on June 10",
+      "valid": true,
+      "y": 512,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "event banner with archival photo of Jesse Davidson, who had Duchenne, and his father John, with a crowd of walkers behind",
+      "valid": true,
+      "y": 242,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "event banner: archive photo of a man and a boy walking with a flag, crowd behind, text overlay",
+      "valid": true,
+      "y": 242,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "a boy in a white sun hat in the 1995 walk photo within the banner",
+      "valid": true,
+      "y": 242,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

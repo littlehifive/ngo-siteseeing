@@ -6,7 +6,7 @@
 - meta description: Personal notes on growing herbs and vegetables in pots in the UK, with seasonal jobs, small mistakes and practical lessons.
 - html lang: en-GB
 - page height: 1612 px (first screen is y < 900)
-- captured: 2026-12-22T00:03:25+00:00
+- captured: 2026-12-22T04:05:02+00:00
 
 ## Segments (screenshots in data/raw/ptes/seg/)
 

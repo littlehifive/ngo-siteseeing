@@ -1,260 +1,49 @@
 {
- "site_id": "msf",
- "coder": "coder_a",
- "model": "Claude Sonnet",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Programme-delivery medical humanitarian NGO: b20 says it provides medical assistance to people affected by conflict, epidemics and disasters."
- },
- "codes": {
-  "headline": {
-   "value": "The relocation of refugees puts pressure on essential services in Metché camp",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "The relocation of refugees puts pressure on essential services in Metché camp"
-    }
-   ]
+  "site_id": "msf",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery humanitarian NGO: b18 says it provides medical assistance to people affected by conflict, epidemics and disasters."},
+  "codes": {
+    "headline": {"value": "The relocation of refugees puts pressure on essential services in Metché camp", "evidence": [{"ref": "b12", "quote": "The relocation of refugees puts pressure on essential services in Metché camp"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b18", "quote": "people affected by conflict, epidemics, disasters, or exclusion from healthcare"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b18", "quote": "We provide medical assistance"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b11", "quote": "Chad"}, {"ref": "b15", "quote": "Metché camp in eastern Chad"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b12", "quote": "puts pressure on essential services"}]},
+    "claim_reach": {"present": true, "value": "1.8M patients admitted", "evidence": [{"ref": "b24", "quote": "1.8M"}, {"ref": "b25", "quote": "patients admitted"}]},
+    "claim_places": {"present": true, "value": "72 countries", "evidence": [{"ref": "b26", "quote": "72"}, {"ref": "b27", "quote": "countries"}]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b20", "quote": "17.1M"}, {"ref": "b21", "quote": "outpatient consultations"}, {"ref": "b23", "quote": "Malaria cases treated"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l11", "quote": "DONATE"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "READ MORE", "evidence": [{"ref": "l15", "quote": "READ MORE"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b15", "quote": "As thousands of Sudanese refugees continue to be transferred"}]},
+    "financials": {"present": true, "evidence": [{"ref": "b88", "quote": "79%"}, {"ref": "b89", "quote": "Social mission"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "b28", "quote": "International Activity Report 2025"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-bleed photo of Metché refugee camp: dry ground, white tents, headline over left half"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "i1", "note": "camp landscape with white shelters; a few small figures walking"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "a few small figures walking in the camp, centre right of s0"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i11", "note": "young boy carrying a water jerrycan through displacement tents in Khan Younis"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "Sudanese refugees"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b20",
-     "quote": "We provide medical assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "Chad"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "problem",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "The relocation of refugees puts pressure on essential services in Metché camp"
-    },
-    {
-     "ref": "b17",
-     "quote": "access to water, healthcare, and dignified living conditions remain a major challenge"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "1.8M"
-    }
-   ],
-   "value": "1.8M patients admitted"
-  },
-  "claim_places": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b28",
-     "quote": "72"
-    }
-   ],
-   "value": "72 countries"
-  },
-  "claim_age": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_activity_numbers": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b22",
-     "quote": "17.1M"
-    },
-    {
-     "ref": "b24",
-     "quote": "3.6M"
-    }
-   ]
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l11",
-     "quote": "DONATE"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "primary_cta": {
-   "value": "learn",
-   "evidence": [
-    {
-     "ref": "l16",
-     "quote": "READ MORE"
-    }
-   ],
-   "label": "READ MORE"
-  },
-  "primary_audience": {
-   "value": "general",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "As thousands of Sudanese refugees continue to be transferred from Adré to Metché camp"
-    }
-   ]
-  },
-  "financials": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b89",
-     "quote": "How your donations are used"
-    },
-    {
-     "ref": "b93",
-     "quote": "Social mission"
-    }
-   ]
-  },
-  "annual_report": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l18",
-     "quote": "International Activity Report 2025"
-    }
-   ]
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "Full-bleed photo of a refugee camp with white tents under a hazy sky"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "camp of white shelters across dry earth, a few people walking in the distance"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "a few people walking in the camp"
-    },
-    {
-     "ref": "i10",
-     "note": "MSF nurse in protective equipment"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i11",
-     "note": "young boy carrying a water jerrycan in Khan Younis tents"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Hero is a news-style project update (location tag, date, headline, standfirst) rather than an appeal; news feed, 'In focus' topic cards and a country map dominate the page.",
-  "Donate is a small nav button only; no donation form or appeal copy above the fold.",
-  "Strong political framing in teasers: 'condemns drone attack', 'genocide in Gaza', 'attacks on medical care' (advocacy and witnessing as content).",
-  "Interactive world map of 70+ countries listing every country as a button.",
-  "Expense split (79% social mission, 16% fundraising, 5% admin) shown on dark footer band under 'How your donations are used'.",
-  "Recruitment promo ('What's it like to work with MSF?') with a smiling staff member video thumbnail; people shown are staff."
- ]
+  "observations": [
+    "Homepage is organised like a news site: a rotating news hero, Featured, Latest and In Focus crisis sections, with the programme description only below the first screen.",
+    "Statements about attacks on health workers and condemnations (Sudan drone attack, Gaza) put advocacy and witnessing at the top of the page.",
+    "An interactive country map with a list view stands in for 'where we work' and names 70+ places.",
+    "Spending split (79% social mission, 16% fundraising, 5% admin) sits in a dark band above the footer."
+  ]
 }

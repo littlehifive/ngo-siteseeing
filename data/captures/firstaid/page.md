@@ -6,9 +6,10 @@
 - meta description: Local First Aid Training: From workplace first aid to mental health. We offer courses, event services & supplies. Learn, volunteer & donate to save lives!
 - html lang: en-GB
 - page height: 6755 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:06+00:00
+- captured: 2026-12-22T03:59:47+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 27 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 4 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/firstaid/seg/)
 
@@ -121,37 +122,33 @@ b93 | y=4844 | 15px main ->l49 | Every donation helps us train more lifesavers a
 b94 | y=4952 | 15px main ->l49 | Donate today
 b95 | y=5102 | 12px main | Reviews
 b96 | y=5127 | 30px h2 main | What People Say About Our Training
-b97 | y=5277 | 15px main | I have had first aid training in the past but I think Tony was an excellent trainer… It was an informative and enjoyable session.
-b98 | y=5441 | 14px main | C Millar, Trustpilot review
-b99 | y=5277 | 15px main | Dougie was absolutely amazing he was so knowledgeable in the subject and also delivered the training in a way that was enjoyable… I’ve learnt more on this course than any other all thanks to the high standard of knowledge from the trainer.
-b100 | y=5441 | 14px main | James Ford, Trustpilot review
-b101 | y=5268 | 15px main | Fantastic course. Simple, effective and covers many different situations and possibilities. Colin was an incredible teacher, very clear and concise… Did the full 3 day course for my workplace, and couldn’t have imagined it going better.
-b102 | y=5452 | 14px main | Harris Butler-Reid, Trustpilot review
-b103 | y=5277 | 15px main | I completed my Fire Marshal Training in Edinburgh and found it very beneficial… Ian was brilliant at keeping everyone engaged and involved and brought a lot of experience and great stories to the training.
-b104 | y=5441 | 14px main | Courtney, Trustpilot review
-b105 | y=5277 | 15px main | I really enjoyed the training. Chris was knowledgeable and kept the session engaging throughout… I came away feeling much more confident in my first aid knowledge.
-b106 | y=5441 | 14px main | Rita, Trustpilot review
-b107 | y=5584 | 15px main | Read more reviews on Trustpilot.
-b108 | y=5712 | 12px main | Ready when you are
-b109 | y=5737 | 30px h2 main | Book Your First Aid Course Today
-b110 | y=5786 | 16px main | Search live course dates at your nearest venue, or tell us where to bring the training.
-b111 | y=5875 | 16px main ->l62 | Find a Course Date
-b112 | y=5875 | 16px main ->l63 | Training at Your Workplace
-b113 | y=5934 | 15px main | Not ready to book? Take our free first aid learning resources with you.
-b114 | y=6088 | 18px footer | Head Office,1st Floor,The Culzean,36 Renfield St,Glasgow,G2 1LU0141 332 4031info@firstaid.org.uk
-b115 | y=6088 | 18px footer | St Andrew’s First Aid is the trading name of St Andrew’s Ambulance AssociationReg. Charity No. SC006750
-b116 | y=6348 | 22px h3 footer | Stay connected
-b117 | y=6372 | 18px footer | Sign up for the latest information, updates and first aid tips
-b118 | y=6435 | 18px footer | Email Address*
-b119 | y=6435 | 18px footer | First Name
-b120 | y=6435 | 18px footer | Last Name
-b121 | y=6644 | 18px footer ->l69 | Contact
-b122 | y=6644 | 18px footer ->l70 | Terms & Conditions
-b123 | y=6644 | 18px footer ->l71 | Careers
-b124 | y=6644 | 18px footer ->l72 | Privacy
-b125 | y=6644 | 18px footer ->l73 | Cookies
-b126 | y=6644 | 18px footer ->l74 | Delivery
-b127 | y=6644 | 18px footer ->l75 | Volunteer & Employee Privacy Policy
+b97 | y=5277 | 15px main | Dougie was absolutely amazing he was so knowledgeable in the subject and also delivered the training in a way that was enjoyable… I’ve learnt more on this course than any other all thanks to the high standard of knowledge from the trainer.
+b98 | y=5441 | 14px main | James Ford, Trustpilot review
+b99 | y=5268 | 15px main | Fantastic course. Simple, effective and covers many different situations and possibilities. Colin was an incredible teacher, very clear and concise… Did the full 3 day course for my workplace, and couldn’t have imagined it going better.
+b100 | y=5452 | 14px main | Harris Butler-Reid, Trustpilot review
+b101 | y=5277 | 15px main | I completed my Fire Marshal Training in Edinburgh and found it very beneficial… Ian was brilliant at keeping everyone engaged and involved and brought a lot of experience and great stories to the training.
+b102 | y=5441 | 14px main | Courtney, Trustpilot review
+b103 | y=5584 | 15px main | Read more reviews on Trustpilot.
+b104 | y=5712 | 12px main | Ready when you are
+b105 | y=5737 | 30px h2 main | Book Your First Aid Course Today
+b106 | y=5786 | 16px main | Search live course dates at your nearest venue, or tell us where to bring the training.
+b107 | y=5875 | 16px main ->l62 | Find a Course Date
+b108 | y=5875 | 16px main ->l63 | Training at Your Workplace
+b109 | y=5934 | 15px main | Not ready to book? Take our free first aid learning resources with you.
+b110 | y=6088 | 18px footer | Head Office,1st Floor,The Culzean,36 Renfield St,Glasgow,G2 1LU0141 332 4031info@firstaid.org.uk
+b111 | y=6088 | 18px footer | St Andrew’s First Aid is the trading name of St Andrew’s Ambulance AssociationReg. Charity No. SC006750
+b112 | y=6348 | 22px h3 footer | Stay connected
+b113 | y=6372 | 18px footer | Sign up for the latest information, updates and first aid tips
+b114 | y=6435 | 18px footer | Email Address*
+b115 | y=6435 | 18px footer | First Name
+b116 | y=6435 | 18px footer | Last Name
+b117 | y=6644 | 18px footer ->l69 | Contact
+b118 | y=6644 | 18px footer ->l70 | Terms & Conditions
+b119 | y=6644 | 18px footer ->l71 | Careers
+b120 | y=6644 | 18px footer ->l72 | Privacy
+b121 | y=6644 | 18px footer ->l73 | Cookies
+b122 | y=6644 | 18px footer ->l74 | Delivery
+b123 | y=6644 | 18px footer ->l75 | Volunteer & Employee Privacy Policy
 
 ## Links and buttons
 

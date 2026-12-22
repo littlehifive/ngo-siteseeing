@@ -1,51 +1,180 @@
 {
   "site_id": "actionforhumanity",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery humanitarian NGO: b30 'We have provided humanitarian aid to over 32 million people', funded by individual donations (b113 UK charity registration)."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Humanitarian relief charity: b9 says it has stood alongside communities affected by conflict, disaster and displacement for 15 years, and b30 claims aid to over 32 million people."
+  },
   "codes": {
-    "headline": {"value": "15 YEARS OF HUMANITY IN ACTION", "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b9", "quote": "communities affected by conflict, disaster and displacement"}, {"ref": "b61", "quote": "displaced families, refugees, and vulnerable people"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b19", "quote": "Help families access urgent food, shelter and medical care."}, {"ref": "b53", "quote": "Supplying food and water to over a dozen countries around the globe"}, {"ref": "b56", "quote": "the continued construction and development of housing, shelters, and dozens of camps"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b11", "quote": "GAZA FLOODS"}, {"ref": "b19", "quote": "Renewed fighting in Yemen"}, {"ref": "b56", "quote": "across Syria, Gaza, Lebanon, and Pakistan"}]},
+    "headline": {
+      "value": "15 YEARS OF HUMANITY IN ACTION",
+      "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {"ref": "b9", "quote": "communities affected by conflict, disaster and displacement"},
+        {"ref": "b21", "quote": "HELP INJURED AND WOUNDED PALESTINIANS"},
+        {"ref": "b61", "quote": "displaced families, refugees, and vulnerable people"}
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b19", "quote": "Help families access urgent food, shelter and medical care."},
+        {"ref": "b53", "quote": "This includes bread factories, agricultural development, desalination, pumps, and wells."},
+        {"ref": "b87", "quote": "directly managing hospitals, vaccinations, mobile clinics, and maternity wards"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b11", "quote": "GAZA FLOODS"},
+        {"ref": "b18", "quote": "YEMEN EMERGENCY APPEAL"},
+        {"ref": "b56", "quote": "across Syria, Gaza, Lebanon, and Pakistan"}
+      ]
+    },
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}, {"ref": "b9", "quote": "For 15 years, Action For Humanity has stood alongside communities affected by conflict, disaster and displacement. This is our story."}]},
-    "claim_reach": {"present": true, "value": "32M+ beneficiaries; humanitarian aid to over 32 million people since 2011", "evidence": [{"ref": "b28", "quote": "32M+"}, {"ref": "b30", "quote": "We have provided humanitarian aid to over 32 million people since 2011."}, {"ref": "b64", "quote": "We reached 423,727 people in eight countries this Ramadan"}]},
-    "claim_places": {"present": true, "value": "Working in over 14 countries", "evidence": [{"ref": "b27", "quote": "Working in over 14 countries"}, {"ref": "b64", "quote": "in eight countries this Ramadan"}]},
-    "claim_age": {"present": true, "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}, {"ref": "b30", "quote": "since 2011"}]},
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [
+        {"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"},
+        {"ref": "b9", "quote": "This is our story."}
+      ]
+    },
+    "claim_reach": {
+      "present": true,
+      "value": "We have provided humanitarian aid to over 32 million people since 2011.",
+      "evidence": [
+        {"ref": "b28", "quote": "32M+"},
+        {"ref": "b30", "quote": "We have provided humanitarian aid to over 32 million people since 2011."},
+        {"ref": "b64", "quote": "We reached 423,727 people in eight countries this Ramadan"}
+      ]
+    },
+    "claim_places": {
+      "present": true,
+      "value": "Working in over 14 countries",
+      "evidence": [
+        {"ref": "b27", "quote": "Working in over 14 countries"},
+        {"ref": "b64", "quote": "in eight countries this Ramadan"}
+      ]
+    },
+    "claim_age": {
+      "present": true,
+      "evidence": [
+        {"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"},
+        {"ref": "b9", "quote": "For 15 years, Action For Humanity has stood alongside communities"}
+      ]
+    },
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b50", "quote": "We respond immediately to ensure the most vulnerable are protected, their basic needs are met, and lives are saved."}, {"ref": "b72", "quote": "SMART Housing is helping families affected by flooding in Pakistan rebuild safer, stronger and more sustainable communities"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b78", "quote": "Thirteen years after traversing Aleppo’s ‘road of death’, I returned to Syria’s hospitals"}, {"ref": "b80", "quote": "A British doctor returns to Aleppo, Syria 13 years after delivering aid during the war"}]},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b25", "quote": "2000+"}, {"ref": "b61", "quote": "We delivered 106,491 hot meals"}, {"ref": "b67", "quote": "delivered 1.9 million litres of clean water"}]},
+    "outcome_claim": {
+      "present": true,
+      "evidence": [
+        {"ref": "b50", "quote": "We respond immediately to ensure the most vulnerable are protected, their basic needs are met, and lives are saved."},
+        {"ref": "b72", "quote": "is helping families affected by flooding in Pakistan rebuild safer, stronger and more sustainable communities"}
+      ]
+    },
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {
+      "present": true,
+      "evidence": [
+        {"ref": "b25", "quote": "2000+"},
+        {"ref": "b61", "quote": "We delivered 106,491 hot meals"},
+        {"ref": "b67", "quote": "Hundreds of water trucks delivered 1.9 million litres of clean water"}
+      ]
+    },
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b110", "quote": "PARTNERSHIPS & CONSORTIUMS"}, {"ref": "i25", "note": "ICRC logo in the footer partnerships group, with Bond and CHS Alliance"}]},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i23", "note": "HQAI certification mark for the Core Humanitarian Standard, footer"}]},
+    "partner_logos": {
+      "present": true,
+      "evidence": [
+        {"ref": "b110", "quote": "PARTNERSHIPS & CONSORTIUMS"},
+        {"ref": "i25", "note": "ICRC logo in the partnerships row"},
+        {"ref": "i24", "note": "Bond logo in the partnerships row"}
+      ]
+    },
+    "ratings_awards": {
+      "present": true,
+      "evidence": [{"ref": "i23", "note": "HQAI Core Humanitarian Standard certification mark in the footer"}]
+    },
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l4", "quote": "DONATE"}, {"ref": "s0", "note": "donation form in the hero, right side: single or monthly, £100 / £500 / £600, ADD TO BASKET; plus a fixed Quick Donate bar along the bottom"}]},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l4", "quote": "DONATE"},
+        {"ref": "b95", "quote": "Quick Donate"},
+        {"ref": "s0", "note": "single/monthly donation form with amount buttons and 'Add to basket' at right of the hero"}
+      ]
+    },
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b92", "quote": "GET UPDATES STRAIGHT TO YOUR INBOX"}, {"ref": "l27", "quote": "Sign Up Now"}]},
-    "primary_cta": {"value": "donate", "label": "ADD TO BASKET", "evidence": [{"ref": "s0", "note": "large filled blue ADD TO BASKET button at the bottom of the hero donation form, right side; the only other hero link is a small text LEARN MORE"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b15", "quote": "START DONATING FROM AS LITTLE AS £1"}, {"ref": "b36", "quote": "Your donation today is essential"}]},
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "b92", "quote": "GET UPDATES STRAIGHT TO YOUR INBOX"},
+        {"ref": "l27", "quote": "Sign Up Now"}
+      ]
+    },
+    "primary_cta": {
+      "value": "donate",
+      "label": "ADD TO BASKET",
+      "evidence": [{"ref": "s0", "note": "large blue 'Add to basket' button at the foot of the donation form, right of the hero"}]
+    },
+    "primary_audience": {
+      "value": "donors",
+      "evidence": [
+        {"ref": "b95", "quote": "Quick Donate"},
+        {"ref": "l3", "quote": "ZAKAT"}
+      ]
+    },
     "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "l19", "quote": "Ramadan Feedback Report"}]},
+    "annual_report": {
+      "present": true,
+      "evidence": [
+        {"ref": "l11", "quote": "15 Years Of Humanity In Action"},
+        {"ref": "l19", "quote": "Ramadan Feedback Report"}
+      ]
+    },
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "full-width photo hero with a tab bar of slide controls along its bottom (GAZA FLOODS, WINTER APPEAL, JUMMAH GIVING, 15 YEAR ANNIVERSARY), the last one active"}]},
-    "hero_subject": {"value": "workers", "evidence": [{"ref": "i3", "note": "a young woman wearing an Action For Humanity-branded scarf, centre-right and in focus, laughing with an elderly woman on the left; an aid worker with a recipient"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "hero photo of an aid worker and an elderly woman"}, {"ref": "i7", "note": "boys in rubble with a food parcel"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i4", "note": "small girl of about 4 standing in a crowd, Jummah giving card"}, {"ref": "i7", "note": "young boys sitting in rubble beside a food parcel"}, {"ref": "i16", "note": "primary-school-age girls at a desk, Education panel"}]},
+    "hero_media": {
+      "value": "carousel",
+      "evidence": [
+        {"ref": "s0", "note": "full-width photo slide with a tab bar of four slides (Gaza Floods, Winter Appeal, Jummah Giving, 15 Year Anniversary) across the bottom of the hero"},
+        {"ref": "b14", "quote": "15 YEAR ANNIVERSARY"}
+      ]
+    },
+    "hero_subject": {
+      "value": "workers",
+      "evidence": [{"ref": "i3", "note": "young woman wearing an Action For Humanity branded scarf smiling with an elderly woman in a black headscarf; the aid worker is the larger figure"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i3", "note": "aid worker and elderly woman in the hero"},
+        {"ref": "i4", "note": "small child in a dress at a water point"},
+        {"ref": "i7", "note": "children sitting in rubble with a food parcel"}
+      ]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i4", "note": "small child in a dress in the Jummah giving card"},
+        {"ref": "i7", "note": "young children in rubble with a food parcel"},
+        {"ref": "i16", "note": "young girls at a classroom table, Education panel"}
+      ]
+    },
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Islamic giving routes sit next to the donate button: a ZAKAT button in the menu and weekly automated 'Jummah Sadaqah' from £1. No code captures faith-based or religious giving framing.",
-    "Giving works like a shop: priced gift items (£100 food parcel, £2,700 shelter) with 'ADD TO BASKET', a basket icon in the header, and a Quick Donate bar fixed to the bottom of the screen.",
-    "Anniversary branding runs through the page: the logo reads '15 years on', the headline and a 15-year report PDF. Coded lead_frame identity, though it is also a time-bound campaign (news).",
-    "Results are given for one season ('Your impact in Ramadan 2026', with a Ramadan Feedback Report), separate from lifetime totals. annual_report was coded on this campaign report; the 15-year anniversary report link was not counted because it is not yearly.",
-    "The footer 'Partnerships & Consortiums' group mixes a network (Bond), a partner (ICRC), a certification (HQAI/CHS) and a regulator badge (Fundraising Regulator), which spans partner_logos and ratings_awards.",
-    "An embedded video (i28) and a long stretch below the stats render as blank white space in the screenshots."
+    "Giving is framed as e-commerce: 'Add to basket' buttons, priced aid items (£100 food parcel, £2,700 shelter), a basket icon in the header and a sticky Quick Donate bar.",
+    "Islamic giving vocabulary is built into the navigation and asks: a Zakat button beside Donate, automated Jummah Sadaqah, Ramadan impact figures.",
+    "Anniversary branding runs through the page: the logo reads '15 years on', the headline and an anniversary report PDF.",
+    "Two stat bands with giant red numerals, one lifetime and one for the Ramadan 2026 campaign, carry most of the scale and output claims.",
+    "s1-s2 show a large blank band (about y 2300-3200) where the 15-year video (i28) should render; coded from Images.",
+    "The newsletter panel background shows a teenage girl in a headscarf before a chalkboard (appears about 13 or older)."
   ]
 }

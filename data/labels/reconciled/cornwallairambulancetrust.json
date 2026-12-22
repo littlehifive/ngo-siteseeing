@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Donor-funded charity that delivers an emergency air ambulance service: b25 and b30 give roadside critical care and the cost of keeping helicopters flying."
+   "reason": "Programme-delivery charity: b23 says it gives roadside critical care by helicopter to people in Cornwall, funded by donations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Donor-funded emergency-care charity: b25 says it gives roadside critical care, b27-b29 say it gets £0 of government funding, and b145 gives its registered charity number."
+   "reason": "Donor-funded air ambulance charity: b21-b28 report missions flown and roadside critical care, funded with £0 from government.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b17",
       "quote": "Be the difference this Christmas",
       "valid": true,
       "kind": "text",
@@ -41,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b17",
       "quote": "Be the difference this Christmas",
       "valid": true,
       "kind": "text",
@@ -64,30 +66,15 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b25",
-      "quote": "people a day on average receiving roadside critical care",
-      "valid": true,
-      "kind": "text",
-      "y": 1084,
-      "box": {
-       "x": 314,
-       "y": 1084,
-       "w": 212,
-       "h": 41
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
+      "ref": "b23",
       "quote": "people a day on average receiving roadside critical care",
       "valid": true,
       "kind": "text",
@@ -104,17 +91,15 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "says_what": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "receiving roadside critical care",
+      "ref": "b23",
+      "quote": "people a day on average receiving roadside critical care",
       "valid": true,
       "kind": "text",
       "y": 1084,
@@ -123,20 +108,6 @@
        "y": 1084,
        "w": 212,
        "h": 41
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b34",
-      "quote": "Your donation will keep your helicopter flying.",
-      "valid": true,
-      "kind": "text",
-      "y": 1419,
-      "box": {
-       "x": 760,
-       "y": 1419,
-       "w": 626,
-       "h": 163
       },
       "position": "lower"
      }
@@ -149,21 +120,7 @@
     "evidence": [
      {
       "ref": "b23",
-      "quote": "missions tasked to last year",
-      "valid": true,
-      "kind": "text",
-      "y": 1084,
-      "box": {
-       "x": 81,
-       "y": 1084,
-       "w": 189,
-       "h": 19
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b25",
-      "quote": "receiving roadside critical care",
+      "quote": "people a day on average receiving roadside critical care",
       "valid": true,
       "kind": "text",
       "y": 1084,
@@ -176,7 +133,7 @@
       "position": "lower"
      },
      {
-      "ref": "b30",
+      "ref": "b28",
       "quote": "per year to keep your helicopters flying",
       "valid": true,
       "kind": "text",
@@ -202,8 +159,57 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i11",
+      "note": "header logo reads Cornwall Air Ambulance",
+      "valid": true,
+      "kind": "image",
+      "y": 75,
+      "box": {
+       "x": 128,
+       "y": 75,
+       "w": 180,
+       "h": 63
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b76",
+      "quote": "Find out where our missions take us",
+      "valid": true,
+      "kind": "text",
+      "y": 4863,
+      "box": {
+       "x": 124,
+       "y": 4863,
+       "w": 413,
+       "h": 110
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "header logo reads 'Cornwall Air Ambulance' (place in the organisation's own name)",
+      "valid": true,
+      "kind": "image",
+      "y": 75,
+      "box": {
+       "x": 128,
+       "y": 75,
+       "w": 180,
+       "h": 63
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "s3",
-      "note": "map of Cornwall with mission locations and place names (Redruth, St Ives, Hayle, Falmouth, Portscatho) under 'Find out where our missions take us'",
+      "note": "top: mission-log map of Cornwall with mission dots around St Ives, Hayle, Redruth, Falmouth and Portscatho",
       "valid": true,
       "kind": "segment",
       "y": 4500,
@@ -217,53 +223,18 @@
      }
     ],
     "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b36",
-      "quote": "if it wasn’t for Cornwall Air Ambulance",
-      "valid": true,
-      "kind": "text",
-      "y": 1667,
-      "box": {
-       "x": 760,
-       "y": 1667,
-       "w": 598,
-       "h": 64
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i18",
-      "note": "mission-log map of Cornwall with mission circles over named towns (St Ives, Hayle, Redruth, Falmouth, Portscatho)",
-      "valid": true,
-      "kind": "image",
-      "y": 4589,
-      "box": {
-       "x": 0,
-       "y": 4589,
-       "w": 1440,
-       "h": 426
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "mission_statement": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "l9",
+      "ref": "l7",
       "quote": "Mission",
       "valid": true,
       "kind": "link",
@@ -282,35 +253,18 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l9",
-      "quote": "Mission",
-      "valid": true,
-      "kind": "link",
-      "y": 118,
-      "box": {
-       "x": 488,
-       "y": 118,
-       "w": 63,
-       "h": 27
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "status": "dispute"
   },
   "lead_frame": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b17",
       "quote": "Be the difference this Christmas",
       "valid": true,
       "kind": "text",
@@ -324,8 +278,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "b20",
-      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2",
+      "ref": "b18",
+      "quote": "For every £1 you donate to your lifesaving charity until 31st December",
       "valid": true,
       "kind": "text",
       "y": 666,
@@ -344,7 +298,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b17",
       "quote": "Be the difference this Christmas",
       "valid": true,
       "kind": "text",
@@ -358,8 +312,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "b20",
-      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2 with no extra cost to you!",
+      "ref": "b18",
+      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2",
       "valid": true,
       "kind": "text",
       "y": 666,
@@ -382,7 +336,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
+      "ref": "b23",
       "quote": "people a day on average receiving roadside critical care",
       "valid": true,
       "kind": "text",
@@ -404,7 +358,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
+      "ref": "b23",
       "quote": "people a day on average receiving roadside critical care",
       "valid": true,
       "kind": "text",
@@ -418,7 +372,7 @@
       "position": "lower"
      },
      {
-      "ref": "b26",
+      "ref": "b24",
       "quote": "3",
       "valid": true,
       "kind": "text",
@@ -482,7 +436,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
+      "ref": "b28",
       "quote": "per year to keep your helicopters flying",
       "valid": true,
       "kind": "text",
@@ -503,7 +457,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
+      "ref": "b28",
       "quote": "per year to keep your helicopters flying",
       "valid": true,
       "kind": "text",
@@ -518,7 +472,7 @@
      },
      {
       "ref": "s1",
-      "note": "stat bar at the top of s1: '£9M per year to keep your helicopters flying'",
+      "note": "stats bar, top right: '£9M per year to keep your helicopters flying'",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -560,8 +514,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
-      "quote": "Mia is one of many who have survived with the help of your crew.",
+      "ref": "b34",
+      "quote": "Mia is one of many who have survived with the help of your crew",
       "valid": true,
       "kind": "text",
       "y": 1667,
@@ -581,7 +535,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
+      "ref": "b34",
       "quote": "Mia is one of many who have survived with the help of your crew.",
       "valid": true,
       "kind": "text",
@@ -595,7 +549,7 @@
       "position": "lower"
      },
      {
-      "ref": "b75",
+      "ref": "b73",
       "quote": "Without them I don’t think I’d be here today.",
       "valid": true,
       "kind": "text",
@@ -621,8 +575,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
-      "quote": "Three year old Mia nearly didn’t make it home",
+      "ref": "b34",
+      "quote": "Three year old Mia nearly didn",
       "valid": true,
       "kind": "text",
       "y": 1667,
@@ -635,15 +589,15 @@
       "position": "lower"
      },
      {
-      "ref": "b66",
-      "quote": "Mia’s story",
+      "ref": "l24",
+      "quote": "Read Mia’s story",
       "valid": true,
-      "kind": "text",
-      "y": 4250,
+      "kind": "link",
+      "y": 4455,
       "box": {
-       "x": 307,
-       "y": 4250,
-       "w": 95,
+       "x": 84,
+       "y": 4455,
+       "w": 146,
        "h": 24
       },
       "position": "lower"
@@ -656,8 +610,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
-      "quote": "Three year old Mia nearly didn’t make it home",
+      "ref": "b34",
+      "quote": "Three year old Mia nearly didn’t make it home, if it wasn’t for Cornwall Air Ambulance she may not be celebrating Christmas with her family this year.",
       "valid": true,
       "kind": "text",
       "y": 1667,
@@ -670,29 +624,29 @@
       "position": "lower"
      },
      {
-      "ref": "l26",
-      "quote": "Read Mia’s story",
+      "ref": "b64",
+      "quote": "Mia’s story",
       "valid": true,
-      "kind": "link",
-      "y": 4455,
+      "kind": "text",
+      "y": 4250,
       "box": {
-       "x": 84,
-       "y": 4455,
-       "w": 146,
+       "x": 307,
+       "y": 4250,
+       "w": 95,
        "h": 24
       },
       "position": "lower"
      },
      {
-      "ref": "l28",
-      "quote": "Read John’s story",
+      "ref": "b68",
+      "quote": "John’s story",
       "valid": true,
-      "kind": "link",
-      "y": 4455,
+      "kind": "text",
+      "y": 4250,
       "box": {
-       "x": 534,
-       "y": 4455,
-       "w": 152,
+       "x": 748,
+       "y": 4250,
+       "w": 104,
        "h": 24
       },
       "position": "lower"
@@ -710,7 +664,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b23",
+      "ref": "b21",
       "quote": "missions tasked to last year",
       "valid": true,
       "kind": "text",
@@ -731,7 +685,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b23",
+      "ref": "b21",
       "quote": "missions tasked to last year",
       "valid": true,
       "kind": "text",
@@ -745,16 +699,16 @@
       "position": "lower"
      },
      {
-      "ref": "s1",
-      "note": "stat bar at the top of s1: '962 missions tasked to last year'",
+      "ref": "b22",
+      "quote": "962",
       "valid": true,
-      "kind": "segment",
-      "y": 900,
+      "kind": "text",
+      "y": 987,
       "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
+       "x": 106,
+       "y": 987,
+       "w": 139,
+       "h": 96
       },
       "position": "lower"
      }
@@ -860,61 +814,20 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b34",
-      "quote": "We’ll be working hard this Christmas to help keep families, like yours, together. Your donation will keep your helicopter flying.",
-      "valid": true,
-      "kind": "text",
-      "y": 1419,
-      "box": {
-       "x": 760,
-       "y": 1419,
-       "w": 626,
-       "h": 163
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b35",
-      "quote": "Critical Care Paramedic Martin",
-      "valid": true,
-      "kind": "text",
-      "y": 1613,
-      "box": {
-       "x": 760,
-       "y": 1613,
-       "w": 216,
-       "h": 19
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "donate_ask": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "l13",
-      "quote": "Donate today",
-      "valid": true,
-      "kind": "link",
-      "y": 770,
-      "box": {
-       "x": 64,
-       "y": 770,
-       "w": 145,
-       "h": 56
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l7",
+      "ref": "l5",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -928,16 +841,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b4",
-      "quote": "Support your charity with a monthly donation",
+      "ref": "l11",
+      "quote": "Donate today",
       "valid": true,
-      "kind": "text",
-      "y": 12,
+      "kind": "link",
+      "y": 770,
       "box": {
-       "x": 1234,
-       "y": 12,
-       "w": 320,
-       "h": 19
+       "x": 64,
+       "y": 770,
+       "w": 145,
+       "h": 56
       },
       "position": "first_screen"
      }
@@ -949,7 +862,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l7",
+      "ref": "l5",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -963,8 +876,22 @@
       "position": "first_screen"
      },
      {
-      "ref": "b20",
-      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2",
+      "ref": "b19",
+      "quote": "Donate today",
+      "valid": true,
+      "kind": "text",
+      "y": 788,
+      "box": {
+       "x": 88,
+       "y": 788,
+       "w": 97,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2 with no extra cost to you!",
       "valid": true,
       "kind": "text",
       "y": 666,
@@ -973,20 +900,6 @@
        "y": 666,
        "w": 551,
        "h": 72
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l13",
-      "quote": "Donate today",
-      "valid": true,
-      "kind": "link",
-      "y": 770,
-      "box": {
-       "x": 64,
-       "y": 770,
-       "w": 145,
-       "h": 56
       },
       "position": "first_screen"
      }
@@ -1020,70 +933,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b2",
-      "quote": "Volunteer with us, find out more",
-      "valid": true,
-      "kind": "text",
-      "y": 12,
-      "box": {
-       "x": -66,
-       "y": 12,
-       "w": 226,
-       "h": 19
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b58",
-      "quote": "Become a volunteer",
-      "valid": true,
-      "kind": "text",
-      "y": 3488,
-      "box": {
-       "x": 98,
-       "y": 3488,
-       "w": 142,
-       "h": 19
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b61",
-      "quote": "Organise your own event",
-      "valid": true,
-      "kind": "text",
-      "y": 3480,
-      "box": {
-       "x": 535,
-       "y": 3480,
-       "w": 178,
-       "h": 19
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b59",
-      "quote": "Fundraise to save lives",
-      "valid": true,
-      "kind": "text",
-      "y": 3336,
-      "box": {
-       "x": 535,
-       "y": 3336,
-       "w": 244,
-       "h": 29
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l22",
+      "ref": "l20",
       "quote": "Become a volunteer",
       "valid": true,
       "kind": "link",
@@ -1097,7 +947,7 @@
       "position": "lower"
      },
      {
-      "ref": "l23",
+      "ref": "l21",
       "quote": "Organise your own event",
       "valid": true,
       "kind": "link",
@@ -1114,16 +964,65 @@
     "present": true,
     "position": "lower"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b54",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "text",
+      "y": 3336,
+      "box": {
+       "x": 98,
+       "y": 3336,
+       "w": 110,
+       "h": 29
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l20",
+      "quote": "Become a volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 3486,
+      "box": {
+       "x": 98,
+       "y": 3486,
+       "w": 170,
+       "h": 24
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "Fundraise to save lives",
+      "valid": true,
+      "kind": "text",
+      "y": 3336,
+      "box": {
+       "x": 535,
+       "y": 3336,
+       "w": 244,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "ask_newsletter": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b86",
+      "ref": "b84",
       "quote": "Be the first to hear about events and latest news",
       "valid": true,
       "kind": "text",
@@ -1137,7 +1036,7 @@
       "position": "lower"
      },
      {
-      "ref": "l36",
+      "ref": "l34",
       "quote": "Notify me",
       "valid": true,
       "kind": "link",
@@ -1158,7 +1057,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b86",
+      "ref": "b84",
       "quote": "Be the first to hear about events and latest news",
       "valid": true,
       "kind": "text",
@@ -1172,7 +1071,7 @@
       "position": "lower"
      },
      {
-      "ref": "l36",
+      "ref": "l34",
       "quote": "Notify me",
       "valid": true,
       "kind": "link",
@@ -1198,7 +1097,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
+      "ref": "l11",
       "quote": "Donate today",
       "valid": true,
       "kind": "link",
@@ -1219,22 +1118,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
+      "ref": "b19",
       "quote": "Donate today",
       "valid": true,
-      "kind": "link",
-      "y": 770,
+      "kind": "text",
+      "y": 788,
       "box": {
-       "x": 64,
-       "y": 770,
-       "w": 145,
-       "h": 56
+       "x": 88,
+       "y": 788,
+       "w": 97,
+       "h": 19
       },
       "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "red filled 'Donate today' button at the bottom left of the hero, beside a grey 'Watch our film' button",
+      "note": "red 'Donate today' button under the hero text, left of a grey 'Watch our film' button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1259,8 +1158,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "For every £1 you donate to your lifesaving charity until 31st December, it will turn into £2",
+      "ref": "b18",
+      "quote": "For every £1 you donate to your lifesaving charity until 31st December",
       "valid": true,
       "kind": "text",
       "y": 666,
@@ -1279,7 +1178,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b20",
+      "ref": "b18",
       "quote": "For every £1 you donate to your lifesaving charity",
       "valid": true,
       "kind": "text",
@@ -1293,18 +1192,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b37",
-      "quote": "Together we cansave lives",
+      "ref": "l8",
+      "quote": "Ways to give",
       "valid": true,
-      "kind": "text",
-      "y": 1961,
+      "kind": "link",
+      "y": 118,
       "box": {
-       "x": 80,
-       "y": 1961,
-       "w": 470,
-       "h": 115
+       "x": 620,
+       "y": 118,
+       "w": 102,
+       "h": 27
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1355,21 +1254,34 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l44",
+      "quote": "Meet your crew",
+      "valid": true,
+      "kind": "link",
+      "y": 6627,
+      "box": {
+       "x": 471,
+       "y": 6627,
+       "w": 202,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i16",
-      "note": "full-bleed autoplay Christmas hero video, blurred shop interior with a film camera in the foreground",
+      "ref": "i14",
+      "note": "autoplaying background hero video (christmas-2026-hero-1920w.mp4); s0 shows a blurred film-set scene",
       "valid": true,
       "kind": "image",
       "y": 154,
@@ -1388,8 +1300,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i16",
-      "note": "full-width autoplaying Christmas film behind the headline",
+      "ref": "i14",
+      "note": "full-width autoplaying Christmas film behind the hero text",
       "valid": true,
       "kind": "image",
       "y": 154,
@@ -1413,7 +1325,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "out-of-focus video frame dominated by a vintage film camera; a blurred person behind glass",
+      "note": "blurred scene of a girl and a film camera behind the headline; no clear role",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1426,14 +1338,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "objects"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "video frame dominated by a vintage cine camera in the foreground, with a blurred room and figure behind",
+      "note": "video frame: a blurred girl behind a shop window at centre right, with a film camera in the foreground left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1446,10 +1358,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "objects"
+    "value": "people_other"
    },
    "status": "agreed",
-   "value": "objects"
+   "value": "people_other"
   },
   "people_pictured": {
    "coder_a": {
@@ -1457,7 +1369,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "blurred person visible behind glass in the hero video",
+      "note": "blurred girl in the hero video behind the headline",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1471,7 +1383,42 @@
      },
      {
       "ref": "i2",
-      "note": "father hugging his daughter in Christmas jumpers",
+      "note": "father and daughter hugging",
+      "valid": true,
+      "kind": "image",
+      "y": 1199,
+      "box": {
+       "x": 0,
+       "y": 1199,
+       "w": 712,
+       "h": 669
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i14",
+      "note": "hero video frame showing a blurred girl in a shop",
+      "valid": true,
+      "kind": "image",
+      "y": 154,
+      "box": {
+       "x": 0,
+       "y": 154,
+       "w": 1440,
+       "h": 810
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "photo of a father hugging his daughter",
       "valid": true,
       "kind": "image",
       "y": 1199,
@@ -1485,7 +1432,7 @@
      },
      {
       "ref": "i3",
-      "note": "portrait of patient Mia",
+      "note": "photo of Mia, a young girl",
       "valid": true,
       "kind": "image",
       "y": 3849,
@@ -1501,12 +1448,52 @@
     "present": true,
     "position": "first_screen"
    },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "blurred young girl in hero video, right half",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "young girl hugged by her father",
+      "valid": true,
+      "kind": "image",
+      "y": 1199,
+      "box": {
+       "x": 0,
+       "y": 1199,
+       "w": 712,
+       "h": 669
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "i2",
-      "note": "father in a Christmas jumper hugging his daughter",
+      "note": "girl of about 10 hugged by her father",
       "valid": true,
       "kind": "image",
       "y": 1199,
@@ -1520,26 +1507,12 @@
      },
      {
       "ref": "i3",
-      "note": "young girl Mia smiling",
+      "note": "Mia, a young girl of about 5, smiling",
       "valid": true,
       "kind": "image",
       "y": 3849,
       "box": {
        "x": 114,
-       "y": 3849,
-       "w": 363,
-       "h": 488
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i7",
-      "note": "patient Nikki with air ambulance crew in front of the helicopter",
-      "valid": true,
-      "kind": "image",
-      "y": 3849,
-      "box": {
-       "x": 1013,
        "y": 3849,
        "w": 363,
        "h": 488
@@ -1554,102 +1527,13 @@
    "present": true,
    "position": "first_screen"
   },
-  "children_pictured": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "young girl hugged by her father",
-      "valid": true,
-      "kind": "image",
-      "y": 1199,
-      "box": {
-       "x": 0,
-       "y": 1199,
-       "w": 712,
-       "h": 669
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i3",
-      "note": "young girl, patient Mia",
-      "valid": true,
-      "kind": "image",
-      "y": 3849,
-      "box": {
-       "x": 114,
-       "y": 3849,
-       "w": 363,
-       "h": 488
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "girl of about ten hugged by her father",
-      "valid": true,
-      "kind": "image",
-      "y": 1199,
-      "box": {
-       "x": 0,
-       "y": 1199,
-       "w": 712,
-       "h": 669
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i3",
-      "note": "young child Mia, the patient in the story",
-      "valid": true,
-      "kind": "image",
-      "y": 3849,
-      "box": {
-       "x": 114,
-       "y": 3849,
-       "w": 363,
-       "h": 488
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s1",
-      "note": "Christmas donation card shows a small girl writing at a festive table",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
-  },
   "beneficiary_voice": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
-      "quote": "I don’t know what we would have done without them.",
+      "ref": "b65",
+      "quote": "know what we would have done without them",
       "valid": true,
       "kind": "text",
       "y": 4301,
@@ -1662,8 +1546,8 @@
       "position": "lower"
      },
      {
-      "ref": "b71",
-      "quote": "We cannot do without them.",
+      "ref": "b69",
+      "quote": "We cannot do without them",
       "valid": true,
       "kind": "text",
       "y": 4301,
@@ -1683,35 +1567,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
-      "quote": "I don’t know what we would have done without them.",
-      "valid": true,
-      "kind": "text",
-      "y": 4301,
-      "box": {
-       "x": 84,
-       "y": 4301,
-       "w": 307,
-       "h": 57
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b71",
-      "quote": "We cannot do without them. I can’t thank you all enough.",
-      "valid": true,
-      "kind": "text",
-      "y": 4301,
-      "box": {
-       "x": 534,
-       "y": 4301,
-       "w": 314,
-       "h": 57
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b75",
+      "ref": "b73",
       "quote": "Without them I don’t think I’d be here today.",
       "valid": true,
       "kind": "text",
@@ -1720,6 +1576,20 @@
        "x": 983,
        "y": 4301,
        "w": 294,
+       "h": 57
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b69",
+      "quote": "We cannot do without them. I can’t thank you all enough.",
+      "valid": true,
+      "kind": "text",
+      "y": 4301,
+      "box": {
+       "x": 534,
+       "y": 4301,
+       "w": 314,
        "h": 57
       },
       "position": "lower"
@@ -1735,24 +1605,23 @@
  },
  "observations": {
   "coder_a": [
-   "The whole page is a Christmas match-funding campaign (every pound doubled up to 100k, with terms in small print); the hero never says air ambulance or what the charity does.",
-   "Funding independence is a headline stat: 0 pounds of government funding sits beside 962 missions and 9M annual running cost.",
-   "A live 'on standby' status badge with a helicopter icon in the header is a distinctive element.",
-   "Patient stories are three-up cards with a pull quote and one-line emergency (epilepsy, cardiac arrest), each with a photo; the third card has a raw slug as its text.",
-   "A mission map and 'View Mission Log' section shows where helicopters flew, used as evidence of activity.",
-   "Many giving routes shown in a card grid: monthly, one-off, shops, in-memory tribute, lottery, business partner."
+   "Whole first screen is a time-bound Christmas match-funding appeal (every £1 becomes £2) with T&Cs at b52; match funding is the organising device of the page.",
+   "A stats strip stresses '£0 of government funding' next to '£9M per year', framing dependence on public donations as the reason to give.",
+   "Live 'ON STANDBY' status indicator in the header and a Mission Log map of Cornwall make operations visible in real time.",
+   "Beneficiary stories are shown as quote cards with the medical event as caption (cardiac arrest, status epilepticus).",
+   "Many ways to give are laid out as cards (regular giving, shops, in memory, lottery, wills in the footer)."
   ],
   "coder_b": [
-   "A live 'ON STANDBY' helicopter-status indicator in the header shows the service's current operational status, which no code records.",
-   "The stat bar mixes scale and funding-model claims: '£0 of government funding each year' stresses dependence on donors. It is not an expense split, so financials is false. Only the 'How we're funded' link, which is not on the codebook's list, leads to funding details.",
-   "Possessive community framing runs throughout ('your charity', 'your helicopters', 'your crew').",
-   "The Christmas match-funding campaign (£1 becomes £2, a regular gift's first payment doubled) has T&Cs naming a £100k match cap.",
-   "A rotating top bar holds volunteer and monthly-donation messages, but only 'Shop with us' shows in s0, so I did not cite those slides as first-screen evidence.",
-   "Coding calls: the 'Mission' menu (target /about-us/, submenu about crew, helicopters and missions) counted as a mission link by its label. The staff paramedic's appeal quote counted as an endorsement under the literal definition."
+   "A live 'ON STANDBY' helicopter status indicator sits in the main navigation, a real-time operational signal.",
+   "Match funding drives the whole page ('every £1 ... will turn into £2'), with campaign T&Cs printed on the homepage.",
+   "'£0 of government funding each year' is presented as a headline statistic beside the £9M running cost, framing donors as the sole funders.",
+   "Possessive framing recurs: 'your lifesaving charity', 'your helicopter', 'your crew', 'Your stories your lives'.",
+   "A mission-log map plots call-outs across Cornwall towns, a visual where-we-work device.",
+   "The top menu item 'Mission' goes to /about-us/ and its submenu covers crew, helicopters and call-outs (operational missions), so it was not coded as a mission statement link. Charity shops, a lottery and an online shop with a basket are prominent income channels."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
+  "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  }
 }

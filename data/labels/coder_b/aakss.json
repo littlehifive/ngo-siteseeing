@@ -1,0 +1,149 @@
+{
+  "site_id": "aakss",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Donor-funded service-delivery charity: b15 'We’re your local air ambulance charity' and b24 shows 90% of income from donations and fundraising."
+  },
+  "codes": {
+    "headline": {
+      "value": "Help Fuel Every Lifesaving Mission this Christmas.",
+      "evidence": [
+        {"ref": "b12", "quote": "Help Fuel EveryMission this Christmas."},
+        {"ref": "s0", "note": "headline reads 'Help Fuel Every Lifesaving Mission this Christmas.' across three lines at left; 'Lifesaving' is a separate element (b13) set inside b12"}
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {"ref": "b78", "quote": "We’re here for millions across Kent, Surrey and Sussex."},
+        {"ref": "b80", "quote": "stories from our patients and their families"}
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b15", "quote": "We’re your local air ambulance charity."},
+        {"ref": "b78", "quote": "Every day we respond to 8 emergency calls on average"},
+        {"ref": "b82", "quote": "the helicopters and crews that bring the hospital to the scene"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "i1", "note": "logo in the header reads 'Air Ambulance Charity Kent Surrey Sussex'"},
+        {"ref": "b78", "quote": "across Kent, Surrey and Sussex"}
+      ]
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [
+        {"ref": "b75", "quote": "Our Vision"},
+        {"ref": "b76", "quote": "An end to preventable loss of life from medical emergency"}
+      ]
+    },
+    "lead_frame": {
+      "value": "ask",
+      "evidence": [
+        {"ref": "b12", "quote": "Help Fuel EveryMission this Christmas."},
+        {"ref": "b14", "quote": "Helicopter fuel costs have doubled since last Christmas."}
+      ]
+    },
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {
+      "present": true,
+      "evidence": [
+        {"ref": "b18", "quote": "£21.1M"},
+        {"ref": "b17", "quote": "annual running cost"}
+      ]
+    },
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {
+      "present": true,
+      "evidence": [
+        {"ref": "b29", "quote": "Discover how your local air ambulance saves lives"},
+        {"ref": "b31", "quote": "Saving Lives when Every Second Counts"},
+        {"ref": "b82", "quote": "bring the hospital to the scene and save lives every day"}
+      ]
+    },
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {
+      "present": true,
+      "evidence": [{"ref": "b78", "quote": "Every day we respond to 8 emergency calls on average"}]
+    },
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l2", "quote": "DONATE"},
+        {"ref": "l18", "quote": "DONATE NOW"},
+        {"ref": "b94", "quote": "Choose an amount to give"}
+      ]
+    },
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {
+      "present": true,
+      "evidence": [
+        {"ref": "b34", "quote": "Help save lives at an event."},
+        {"ref": "b85", "quote": "Fundraise for us"},
+        {"ref": "b87", "quote": "Volunteer for us"}
+      ]
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [{"ref": "l70", "quote": "Join E-newsletter"}]
+    },
+    "primary_cta": {
+      "value": "donate",
+      "label": "DONATE NOW",
+      "evidence": [{"ref": "l18", "quote": "DONATE NOW"}]
+    },
+    "primary_audience": {
+      "value": "donors",
+      "evidence": [
+        {"ref": "b12", "quote": "Help Fuel EveryMission this Christmas."},
+        {"ref": "l18", "quote": "DONATE NOW"}
+      ]
+    },
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "i16", "note": "full-width black-and-white photo of two crew members walking towards a helicopter, with falling snowflakes overlaid"}]
+    },
+    "hero_subject": {
+      "value": "workers",
+      "evidence": [{"ref": "i16", "note": "air ambulance crew in flight suits carrying kit to a KSS helicopter"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i16", "note": "hero photo of two crew members walking to a helicopter"},
+        {"ref": "s1", "note": "Book a talk slide: a speaker in a red KSS shirt addressing an audience"}
+      ]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [{"ref": "i5", "note": "shop product photo of a young boy modelling the kids' helicopter T-shirt"}]
+    },
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A stats band directly under the hero gives the annual running cost, the area covered (7,390 km²) and the share of income from donations; area in km² has no code.",
+    "The '90% income from donations and fundraising' figure is an income split, not an expense split, so it was not coded as financials.",
+    "A working shop carousel with prices, size pickers and Add to Cart buttons sits in the middle of the homepage.",
+    "The homepage ends with an embedded donation widget (give once or monthly, preset amounts, '£47 could help to fuel one of our AW169 helicopters').",
+    "Patient stories are promised in link text ('hear powerful patient stories') but no individual patient is shown or quoted on the page.",
+    "The hero is a seasonal appeal tied to a cost increase ('Helicopter fuel costs have doubled since last Christmas')."
+  ]
+}

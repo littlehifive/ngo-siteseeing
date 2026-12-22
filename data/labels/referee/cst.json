@@ -1,18 +1,14 @@
 {
- "site_id": "cst",
- "model": "Claude Opus",
- "decisions": {
-  "lead_frame": {
-   "choice": "A",
-   "reason": "The s0 headline 'Campus antisemitism in Britain 2024-2026' names an injustice as its main message (like 'Conflict in Sudan'); the report link b47 does not make it news, since news is only for messages that are neither problem nor ask."
-  },
-  "ratings_awards": {
-   "choice": "A",
-   "reason": "i8 is a third-party JVN seal 'Endorsed for Good Practice in Volunteer Management' awarded to CST, a quality seal rather than regulator registration (that is the separate Fundraising Regulator badge i7)."
-  },
-  "primary_cta": {
-   "choice": "A",
-   "reason": "The large 40px icon links l51-l53 (Join CST, Report Antisemitism, Make a Donation) dominate s0 while the hero link l54 is cut off at the fold at y=884; Join CST is the first of the three equal links."
+  "site_id": "cst",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "lead_frame": {
+      "choice": "B",
+      "reason": "s0 headline is the title of the latest report (b14 'View the latest figures'), a report launch."
+    },
+    "ask_action": {
+      "choice": "A",
+      "reason": "b45 'Take Action' heads a mixed block (Join, Report, Donate, Contact), not all giving."
+    }
   }
- }
 }

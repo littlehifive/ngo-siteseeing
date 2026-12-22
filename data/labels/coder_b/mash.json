@@ -2,82 +2,52 @@
   "site_id": "mash",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b22 and b29 describe its sexual health clinic, drop-in centre and outreach van for women who sex work, and b86 gives a registered charity number."},
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Registered charity delivering support services: b13 'We stand with women who sex work', with a drop-in centre, outreach van and nurse clinic (b28, b21) and a donation ask (l9)."
+  },
   "codes": {
-    "headline": {"value": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.", "evidence": [{"ref": "b14", "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing."}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b14", "quote": "women who sex work"},
-      {"ref": "b62", "quote": "women who are sex working or thinking about it"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b21", "quote": "I’d like to book a sexual health check"},
-      {"ref": "b22", "quote": "We have our own clinic at MASH run by our fantastic nurse offering full sexual health screenings."},
-      {"ref": "b29", "quote": "from our van which we take out onto the streets on weeknights"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b29", "quote": "from our centre on Fairfield Street, in local saunas"},
-      {"ref": "b37", "quote": "Research into the Prevalence of Sex Work in Wigan"},
-      {"ref": "b63", "quote": "in Manchester city centre"}
-    ]},
+    "headline": {"value": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.", "evidence": [{"ref": "b13", "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b13", "quote": "We stand with women who sex work"}, {"ref": "b61", "quote": "women who are sex working or thinking about it"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b20", "quote": "I’d like to book a sexual health check"}, {"ref": "b21", "quote": "We have our own clinic at MASH run by our fantastic nurse offering full sexual health screenings."}, {"ref": "b28", "quote": "from our van which we take out onto the streets on weeknights"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b28", "quote": "from our centre on Fairfield Street, in local saunas"}, {"ref": "b36", "quote": "Research into the Prevalence of Sex Work in Wigan"}, {"ref": "b62", "quote": "in Manchester city centre"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b14", "quote": "We stand with women who sex work"}]},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b13", "quote": "help you to experience good health, safety and emotional wellbeing"}]},
     "claim_reach": {"present": false, "value": null, "evidence": []},
     "claim_places": {"present": false, "value": null, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "b62", "quote": "For 30 years, MASH has stood by women"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b61", "quote": "For 30 years, MASH has stood by women"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b64", "quote": "Women tell us that MASH helps them to feel safer, listened to, empowered"}]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b63", "quote": "Women tell us that MASH helps them to feel safer, listened to, empowered"}]},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [
-      {"ref": "i3", "note": "Charity Governance Awards Winner 2022 badge in the footer"},
-      {"ref": "i4", "note": "The Queen's Award for Voluntary Service badge in the footer"}
-    ]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "i3", "note": "Charity Governance Awards 'Winner 2022' star badge in the footer"}, {"ref": "i4", "note": "The Queen's Award for Voluntary Service badge in the footer"}]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l10", "quote": "Donate"},
-      {"ref": "l27", "quote": "Please donate now"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate"}, {"ref": "l26", "quote": "Please donate now"}]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [
-      {"ref": "l25", "quote": "Fundraise"},
-      {"ref": "l26", "quote": "Volunteer"}
-    ]},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b69", "quote": "Please sign up to our email community."},
-      {"ref": "l29", "quote": "Sign up"}
-    ]},
-    "primary_cta": {"value": "get_help", "label": "I’d like to visit the MASH drop-in centre", "evidence": [{"ref": "b15", "quote": "I’d like to visit the MASH drop-in centre"}, {"ref": "s0", "note": "four large coloured 'I'd like to...' service tiles across the bottom of the first screen (drop-in, speak to someone, sexual health check, refer); only a small Donate button in the header"}]},
-    "primary_audience": {"value": "service_users", "evidence": [
-      {"ref": "b14", "quote": "help you to experience good health, safety and emotional wellbeing"},
-      {"ref": "b27", "quote": "Welcome to MASH. We’re so glad to see you here."}
-    ]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l24", "quote": "Fundraise"}, {"ref": "l25", "quote": "Volunteer"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b68", "quote": "Please sign up to our email community."}, {"ref": "l28", "quote": "Sign up"}]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l9", "quote": "Donate"}, {"ref": "s0", "note": "filled dark-blue 'Donate' button at top right beside the white menu pill; the hero has no button and the service cards link below the fold"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b13", "quote": "help you to experience good health, safety and emotional wellbeing"}, {"ref": "b14", "quote": "I’d like to visit the MASH drop-in centre"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [
-      {"ref": "b41", "quote": "Jackie Driver, MASH Chair"},
-      {"ref": "l33", "quote": "Our Board"}
-    ]},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i6", "note": "pink duotone photo of a smiling woman at a van window handing something to an outstretched arm, right half of the hero; blue text panel on the left"}]},
-    "hero_subject": {"value": "workers", "evidence": [{"ref": "i2", "note": "MASH outreach worker handing something through the van window (alt text confirms)"}]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "hero photo of a smiling woman at a van window and an outstretched arm"},
-      {"ref": "s1", "note": "photo of two women talking on a sofa in the drop-in centre, right of 'Welcome to MASH'"}
-    ]},
+    "leadership": {"present": true, "evidence": [{"ref": "l32", "quote": "Our Board"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width pink-tinted photo of a MASH worker in the outreach van handing something through the window; a blue panel overlays the left half"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i2", "note": "a smiling woman in the MASH van passing something out through the window"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "outreach worker in the van"}, {"ref": "s1", "note": "photo of two women talking on sofas in the drop-in centre, right of the welcome text"}]},
     "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b44", "quote": "MASH is very nice and a good place to come for a brew and advice"}]}
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b43", "quote": "MASH is very nice and a good place to come for a brew and advice"}, {"ref": "b45", "quote": "MASH Service User"}]}
   },
   "observations": [
-    "A persistent 'Exit this site' quick-exit button sits on the first screen, a safety feature for at-risk service users that no code captures.",
-    "The first screen routes visitors into services with four 'I'd like to...' tiles (visit, speak, book a check, refer), including a referral path for partner agencies. Their links sit just below the fold. I coded primary_cta as get_help from the tiles rather than the small header Donate.",
-    "Harm-reduction offers (needle exchange, condoms, attack alarms, outreach van, saunas) and second-person address to service users ('help you', 'You're never alone') make this a service-user homepage with donors secondary.",
-    "Rights language is attached to the newsletter ('fight for choice, freedom and power for all women') rather than to a petition. Advocacy stance without an action ask is not captured.",
-    "The footer carries governance signals (Our Board, Safeguarding Policies, Complaints Policy, Fundraising Regulator badge), and the news feed includes an invitation to tender for research the organisation is commissioning.",
-    "Leadership: the chair is named and quoted inside a news teaser about Trustees Week. I counted it as a named leader, not as 'staff named in news'."
+    "A fixed 'Exit this site' quick-escape button sits on the first screen, a safety feature for users at risk.",
+    "Four self-selection cards ('I'd like to visit...', '...speak to someone', '...book a sexual health check', '...refer someone') route visitors, including a referral path for partner agencies.",
+    "The page lists harm-reduction services and outreach modes in plain terms: needle exchange, condoms, outreach van on weeknights, saunas, home visits.",
+    "The voice is solidarity and rights ('We stand with women', 'fight for choice, freedom and power for all women') rather than need or rescue.",
+    "A news teaser quotes the chair by name (Jackie Driver, MASH Chair); news teasers do not count for leadership, so it rests on the 'Our Board' footer link."
   ]
 }

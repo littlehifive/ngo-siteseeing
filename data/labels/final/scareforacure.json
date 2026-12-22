@@ -1,18 +1,13 @@
 {
  "site_id": "scareforacure",
  "scope": {
-  "reasons": {
-   "coder_a": "Volunteer-run fundraising charity: b18 says it creates haunted adventures 'to raise money for the Breast Cancer Resource Center and other local charities'; borderline because it runs a ticketed event, but donations are solicited.",
-   "coder_b": "Volunteer-run fundraising group whose main work is staging ticketed haunted shows to fund other charities (b18 'raise money for the Breast Cancer Resource Center and other local charities', b34 'donates to local charities'), closer to a grantmaker than a programme or advocacy NGO, though it also mentors youth."
-  },
-  "referees": {
-   "referee": "A",
-   "check": "A"
-  },
   "in_scope": false,
-  "status": "refereed",
-  "winner": "coder_b",
-  "reason": "Its main work is staging ticketed haunted shows whose proceeds go to other charities (b18 'to raise money for the Breast Cancer Resource Center and other local charities', b27, b34), which makes it a funder of other organisations rather than a programme or advocacy NGO; the youth mentoring is secondary."
+  "status": "agreed",
+  "reasons": {
+   "coder_a": "Volunteer haunted-attraction fundraiser whose main work is raising money for other charities: b18 says it creates haunted adventures to raise money for the Breast Cancer Resource Center and other local charities.",
+   "coder_b": "Volunteer group whose main work is raising money for other charities: b18 says it creates haunted adventures 'to raise money for the Breast Cancer Resource Center and other local charities', and b26 reports its donations to that centre."
+  },
+  "excluded_as": "foundation"
  },
  "codes": {
   "headline": {
@@ -46,16 +41,47 @@
    ]
   },
   "says_who": {
-   "status": "uncertain",
-   "reason": "b31 names a qualified group ('those affected by breast cancer in Travis, Williamson, Bastrop, Hays, and Caldwell counties') under 'Our impact', but as the people the BCRC serves, not Scare for a Cure itself, and the definition does not say whether a funded partner's clients count.",
-   "referees": {
-    "referee": "uncertain",
-    "check": "uncertain"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "those affected by breast cancer",
+     "kind": "text",
+     "box": {
+      "x": 94,
+      "y": 3785,
+      "w": 469,
+      "h": 90
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b18",
+     "quote": "raise money for the Breast Cancer Resource Center and other local charities",
+     "kind": "text",
+     "box": {
+      "x": 375,
+      "y": 2531,
+      "w": 690,
+      "h": 96
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b34",
+     "quote": "Scare for a Cure donates to local charities nominated by our volunteers",
+     "kind": "text",
+     "box": {
+      "x": 857,
+      "y": 4378,
+      "w": 472,
+      "h": 36
+     },
+     "position": "lower"
+    }
+   ]
   },
   "says_what": {
    "status": "agreed",
@@ -76,13 +102,25 @@
     },
     {
      "ref": "b18",
-     "quote": "creates Interactive Haunted Adventures while mentoring youth to raise money for the Breast Cancer Resource Center and other local charities",
+     "quote": "creates Interactive Haunted Adventures while mentoring youth to raise money",
      "kind": "text",
      "box": {
       "x": 375,
       "y": 2531,
       "w": 690,
       "h": 96
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b57",
+     "quote": "Scare has given over $90, 000 in scholarships to volunteers",
+     "kind": "text",
+     "box": {
+      "x": 94,
+      "y": 5490,
+      "w": 443,
+      "h": 54
      },
      "position": "lower"
     }
@@ -174,7 +212,7 @@
     },
     {
      "ref": "b18",
-     "quote": "SCARE for a CURE is a 100% volunteer organization in Central Texas that creates Interactive Haunted Adventures",
+     "quote": "SCARE for a CURE is a 100% volunteer organization in Central Texas that creates Interactive Haunted Adventures while mentoring youth",
      "kind": "text",
      "box": {
       "x": 375,
@@ -256,46 +294,9 @@
   },
   "claim_age": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b27",
-     "quote": "Donated to the Breast Cancer Resource Center since 2007",
-     "kind": "text",
-     "box": {
-      "x": 430,
-      "y": 3335,
-      "w": 580,
-      "h": 24
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b27",
-     "quote": "Donated to the Breast Cancer Resource Center since 2007",
-     "kind": "text",
-     "box": {
-      "x": 430,
-      "y": 3335,
-      "w": 580,
-      "h": 24
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b55",
-     "quote": "Given in Scholarships since 2008",
-     "kind": "text",
-     "box": {
-      "x": 94,
-      "y": 5401,
-      "w": 391,
-      "h": 29
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "claim_money": {
    "status": "agreed",
@@ -315,14 +316,14 @@
      "position": "lower"
     },
     {
-     "ref": "b29",
-     "quote": "$55,555 Raised",
+     "ref": "b27",
+     "quote": "Donated to the Breast Cancer Resource Center since 2007",
      "kind": "text",
      "box": {
-      "x": 94,
-      "y": 3672,
-      "w": 306,
-      "h": 49
+      "x": 430,
+      "y": 3335,
+      "w": 580,
+      "h": 24
      },
      "position": "lower"
     },
@@ -378,46 +379,9 @@
   },
   "ev_story": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b58",
-     "quote": "In Memory of Autumn Rose",
-     "kind": "text",
-     "box": {
-      "x": 599,
-      "y": 5847,
-      "w": 239,
-      "h": 20
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b58",
-     "quote": "In Memory of Autumn Rose",
-     "kind": "text",
-     "box": {
-      "x": 599,
-      "y": 5847,
-      "w": 239,
-      "h": 20
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i15",
-     "note": "portrait photo of Autumn Rose beside the memorial text",
-     "kind": "image",
-     "box": {
-      "x": 300,
-      "y": 5734,
-      "w": 252,
-      "h": 424
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_activity_numbers": {
    "status": "agreed",
@@ -456,7 +420,7 @@
     },
     {
      "ref": "i20",
-     "note": "single sponsor logo, United Site Services, with a View All Sponsors button",
+     "note": "United Site Services sponsor logo",
      "kind": "image",
      "box": {
       "x": 520,
@@ -480,7 +444,7 @@
     },
     {
      "ref": "i20",
-     "note": "United Site Services sponsor logo under the sponsors heading",
+     "note": "United Site Services sponsor logo",
      "kind": "image",
      "box": {
       "x": 520,
@@ -562,6 +526,18 @@
       "h": 40
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "Your donation will help our wonderful volunteers",
+     "kind": "text",
+     "box": {
+      "x": 86,
+      "y": 1112,
+      "w": 552,
+      "h": 48
+     },
+     "position": "lower"
     }
    ]
   },
@@ -577,18 +553,6 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l10",
-     "quote": "Join the Crew",
-     "kind": "link",
-     "box": {
-      "x": 890,
-      "y": 826,
-      "w": 202,
-      "h": 40
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "l3",
      "quote": "VOLUNTEER",
      "kind": "link",
@@ -597,6 +561,18 @@
       "y": 88,
       "w": 182,
       "h": 51
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l10",
+     "quote": "Join the Crew",
+     "kind": "link",
+     "box": {
+      "x": 890,
+      "y": 826,
+      "w": 202,
+      "h": 40
      },
      "position": "first_screen"
     },
@@ -662,18 +638,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "l6",
-     "quote": "DONATE",
-     "kind": "link",
-     "box": {
-      "x": 1136,
-      "y": 94,
-      "w": 147,
-      "h": 39
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "l8",
      "quote": "Grub Shack Donation",
      "kind": "link",
@@ -687,7 +651,7 @@
     },
     {
      "ref": "s0",
-     "note": "three equal red buttons centred under the hero text: Grub Shack Donation (left), Events Calendar, Join the Crew",
+     "note": "three equal red buttons at the bottom of the first screen; 'Grub Shack Donation' is first in reading order",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -716,30 +680,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "b61",
-     "quote": "come join us",
-     "kind": "text",
-     "box": {
-      "x": 450,
-      "y": 6356,
-      "w": 540,
-      "h": 96
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b61",
-     "quote": "If you want to create amazing things, build valuable skills, and help your community, then come join us.",
-     "kind": "text",
-     "box": {
-      "x": 450,
-      "y": 6356,
-      "w": 540,
-      "h": 96
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b7",
      "quote": "Join our volunteer crew!",
      "kind": "text",
@@ -748,6 +688,18 @@
       "y": 672,
       "w": 509,
       "h": 118
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l10",
+     "quote": "Join the Crew",
+     "kind": "link",
+     "box": {
+      "x": 890,
+      "y": 826,
+      "w": 202,
+      "h": 40
      },
      "position": "first_screen"
     }
@@ -777,7 +729,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "wide night photo of the whole volunteer crew in costumes and shirts, under the logo and menu",
+     "note": "wide group photo of the costumed volunteer crew at night, filling the top half of the first screen",
      "kind": "image",
      "box": {
       "x": 0,
@@ -789,7 +741,7 @@
     },
     {
      "ref": "i1",
-     "note": "full-width night-time group photo of the costumed volunteer crew filling the top half of the first screen",
+     "note": "full-width group photo of the costumed volunteer cast filling about half the first screen",
      "kind": "image",
      "box": {
       "x": 0,
@@ -807,7 +759,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "group portrait of volunteers who run the shows",
+     "note": "large group portrait of volunteers in costumes and crew T-shirts",
      "kind": "image",
      "box": {
       "x": 0,
@@ -819,7 +771,7 @@
     },
     {
      "ref": "i1",
-     "note": "large group of volunteers and actors, some in costume and face paint, posed after the show",
+     "note": "the volunteer crew and actors, many in costume and makeup, posing together after the show",
      "kind": "image",
      "box": {
       "x": 0,
@@ -838,7 +790,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "group photo of volunteer crew",
+     "note": "group photo of the volunteer crew",
      "kind": "image",
      "box": {
       "x": 0,
@@ -850,7 +802,7 @@
     },
     {
      "ref": "i1",
-     "note": "group photo of dozens of volunteers, some in costume",
+     "note": "large group photo of costumed volunteers",
      "kind": "image",
      "box": {
       "x": 0,
@@ -859,33 +811,38 @@
       "h": 430
      },
      "position": "first_screen"
-    }
-   ]
-  },
-  "children_pictured": {
-   "status": "refereed",
-   "reason": "In i13 (y=4035) the girl in the red top and glasses, seated in the crowd, looks about 10 to 12.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
+    },
     {
-     "ref": "i13",
-     "note": "seated crowd under a shelter; a girl in a red top and glasses appears to be about 10-12",
+     "ref": "i12",
+     "note": "volunteers presenting a giant cheque to the Breast Cancer Resource Center",
      "kind": "image",
      "box": {
-      "x": 0,
-      "y": 4035,
+      "x": 677,
+      "y": 3527,
       "w": 763,
-      "h": 572
+      "h": 508
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i14",
+     "note": "scholarship recipients holding giant cheques",
+     "kind": "image",
+     "box": {
+      "x": 677,
+      "y": 5189,
+      "w": 763,
+      "h": 509
      },
      "position": "lower"
     }
    ]
+  },
+  "children_pictured": {
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "beneficiary_voice": {
    "status": "agreed",
@@ -896,26 +853,25 @@
  },
  "observations": {
   "coder_a": [
-   "The organisation's product is a seasonal haunted-house event; donations and volunteering are the main asks, with the donation target (a new Grub Shack building) shown as a campaign mid-page.",
-   "Impact is shown as cheques handed over: amounts raised per charity ($55,555, $4,500, six times $750) with grant-cheque photos.",
-   "Scholarships for volunteers ('Over $90,000 given since 2008') are a distinct scale claim no code captures.",
-   "A tribute to a deceased volunteer takes a full block; community and in-memoriam content is unusual.",
-   "Home page has a dark horror aesthetic; the hero is a crew group photo, not beneficiaries.",
-   "Children in crowd photos (s3) were too small to judge, so children_pictured is false."
+   "Scope is out: the organisation raises money for other charities through a haunted-attraction event; coded as foundation, though it could also be read as an events body (other).",
+   "The page is organised around the show season and volunteer crew; money raised is reported per recipient charity with amounts, a fundraiser-style impact format.",
+   "Youth mentoring and scholarships ($90,000+ to volunteers) are a second purpose that no code captures.",
+   "In-memory tribute to a deceased volunteer is placed in the main content area, a community-building element.",
+   "The first screen has three equal buttons (Grub Shack Donation, Events Calendar, Join the Crew) under a thank-you note, so the first-screen call to action was chosen by reading order."
   ],
   "coder_b": [
-   "The organisation reports money passed to other charities as its impact ('Our impact in 2026': $55,555 to BCRC, $750 to each of six volunteer-nominated charities). Funds raised for others are presented as the results.",
-   "Volunteer recruitment is the centre of the page: the same numbered 'Read Up / Sign Up / Show Up' onboarding steps appear twice, with waiver and shift sign-up links.",
-   "A memorial to a deceased volunteer ('In Memory of Autumn Rose') takes a full section. I coded it as ev_story because it is a named individual's story, though it is about a volunteer, not someone served.",
-   "The hero group photo includes several teenagers (youth volunteers) who look 13 or older. I coded children_pictured from a younger girl in a lower crowd photo.",
-   "The three first-screen buttons are styled identically, so primary_cta fell to the leftmost (Grub Shack Donation). The codebook has no tie-break rule for equal buttons.",
-   "Ticketed events, merch and sponsorship ('Become a sponsor and reach thousands') show an earned-income model alongside donations."
+   "Out of scope as a fundraising group for other charities. It also runs youth mentoring and volunteer scholarships, so it sits near the line.",
+   "Money given away is the main scale signal: a cumulative total, per-year totals, and six identical $750 grants to volunteer-nominated charities, each linked to the recipient's site.",
+   "Volunteering is presented as a three-step funnel (Read Up / Sign Up / Show Up) with waiver and shift sign-up links, shown twice on the page.",
+   "A memorial block for a former volunteer stresses the organisation as a community or 'family'.",
+   "'Since 2007' and 'since 2008' mark the donation and scholarship totals, but neither is stated as the founding year, so claim_age is false.",
+   "The group photo includes teenagers who look 13 or older; no younger children are clearly visible."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

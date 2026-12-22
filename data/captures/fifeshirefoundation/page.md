@@ -6,7 +6,7 @@
 - meta description: Local charity helping Nelson Tasman people in hardship and crisis since 1993. Apply for help, donate, or see how 100% of donations reach those in need.
 - html lang: en-US
 - page height: 5014 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:01+00:00
+- captured: 2026-12-22T03:59:33+00:00
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/fifeshirefoundation/seg/)

@@ -4,15 +4,41 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Fiscal sponsor for open source software projects: b2 says it handles administrative tasks so projects need not run their own legal entity; it serves software projects, not a donor-funded social-impact mission.",
-   "coder_b": "Fiscal sponsor for open-source software projects (b2 'founded to act as a fiscal sponsor for organizations that develop open source software'): an administrative umbrella for software projects, not a programme-delivery or advocacy NGO."
-  }
+   "coder_a": "Fiscal sponsor: b2 says SPI acts 'as a fiscal sponsor for organizations that develop open source software and hardware'.",
+   "coder_b": "Fiscal sponsor: b2 says SPI was 'founded to act as a fiscal sponsor for organizations that develop open source software and hardware'."
+  },
+  "excluded_as": "foundation"
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": null,
-   "evidence": []
+   "value": "Software in the Public Interest (SPI) is a non-profit corporation registered in the state of New York founded to act as a fiscal sponsor for organizations that develop open source software and hardware.",
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "Software in the Public Interest (SPI) is a non-profit corporation registered in the state of New York founded to act as a fiscal sponsor for organizations that develop open source software and hardware.",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 154,
+      "w": 996,
+      "h": 111
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b2",
+     "quote": "Software in the Public Interest (SPI) is a non-profit corporation registered in the state of New York founded to act as a fiscal sponsor for organizations that develop open source software and hardware.",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 154,
+      "w": 996,
+      "h": 111
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "says_who": {
    "status": "agreed",
@@ -21,7 +47,7 @@
    "evidence": [
     {
      "ref": "b2",
-     "quote": "fiscal sponsor for organizations that develop open source software and hardware",
+     "quote": "organizations that develop open source software and hardware",
      "kind": "text",
      "box": {
       "x": 220,
@@ -64,7 +90,7 @@
     },
     {
      "ref": "b2",
-     "quote": "handling their non-technical administrative tasks so that they aren't required to operate their own legal entity",
+     "quote": "by handling their non-technical administrative tasks so that they aren't required to operate their own legal entity",
      "kind": "text",
      "box": {
       "x": 220,
@@ -101,7 +127,7 @@
     },
     {
      "ref": "b2",
-     "quote": "Our mission is to help substantial and significant open source projects",
+     "quote": "Our mission is to help substantial and significant open source projects by handling their non-technical administrative tasks",
      "kind": "text",
      "box": {
       "x": 220,
@@ -114,28 +140,17 @@
    ]
   },
   "lead_frame": {
-   "status": "refereed",
-   "reason": "With no headline, the lead text b2 states a concrete activity (fiscal sponsorship that handles projects' non-technical administrative tasks), so it is solution rather than identity, which requires no concrete activity.",
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "B"
    },
-   "winner": "coder_b",
-   "value": "solution",
-   "evidence": [
-    {
-     "ref": "b2",
-     "quote": "founded to act as a fiscal sponsor for organizations that develop open source software and hardware",
-     "kind": "text",
-     "box": {
-      "x": 220,
-      "y": 154,
-      "w": 996,
-      "h": 111
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "claim_reach": {
    "status": "agreed",
@@ -266,6 +281,18 @@
      "position": "first_screen"
     },
     {
+     "ref": "b12",
+     "quote": "See the donations page for details on how to contribute",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 883,
+      "w": 980,
+      "h": 54
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "l4",
      "quote": "Donations",
      "kind": "link",
@@ -278,14 +305,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "l17",
-     "quote": "donations",
-     "kind": "link",
+     "ref": "b12",
+     "quote": "See the donations page for details on how to contribute to an existing associated project.",
+     "kind": "text",
      "box": {
-      "x": 778,
+      "x": 220,
       "y": 883,
-      "w": 88,
-      "h": 25
+      "w": 980,
+      "h": 54
      },
      "position": "first_screen"
     }
@@ -316,7 +343,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "only plain text and menu links, no button",
+     "note": "no button or hero link; only plain menu and text links",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -328,7 +355,7 @@
     },
     {
      "ref": "s0",
-     "note": "plain text page; no button on the first screen, only the text menu at the top right and inline text links",
+     "note": "plain text page with only a menu and in-text links; no button or hero link",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -341,17 +368,34 @@
    ]
   },
   "primary_audience": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "fiscal sponsor for organizations that develop open source software and hardware",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 154,
+      "w": 996,
+      "h": 111
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b3",
+     "quote": "Projects interested in becoming associated with SPI should read the Associated Project HOWTO.",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 289,
+      "w": 990,
+      "h": 54
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "financials": {
    "status": "agreed",
@@ -368,7 +412,7 @@
   "leadership": {
    "status": "agreed",
    "present": true,
-   "position": "one_click",
+   "position": "first_screen",
    "evidence": [
     {
      "ref": "l13",
@@ -381,6 +425,18 @@
       "h": 25
      },
      "position": "one_click"
+    },
+    {
+     "ref": "b8",
+     "quote": "It has a Board of Directors which includes four officers",
+     "kind": "text",
+     "box": {
+      "x": 220,
+      "y": 659,
+      "w": 982,
+      "h": 83
+     },
+     "position": "first_screen"
     },
     {
      "ref": "l13",
@@ -402,7 +458,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "plain white page of text under a small logo and blue menu",
+     "note": "text-only page, small logo top left, no hero image",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -414,7 +470,7 @@
     },
     {
      "ref": "s0",
-     "note": "white page of body text under a small SPI logo and text menu; no image apart from the logo",
+     "note": "white page of body text under a small SPI logo; no image",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -428,11 +484,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "none",
+   "value": "graphic",
    "evidence": [
     {
      "ref": "s0",
-     "note": "no dominant visual, only a small logo top left",
+     "note": "only the SPI logo and body text on white",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -444,7 +500,7 @@
     },
     {
      "ref": "s0",
-     "note": "no visual besides the small logo top left; the screen is paragraphs of text",
+     "note": "only image is the blue and green SPI logo, top left",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -477,23 +533,23 @@
  },
  "observations": {
   "coder_a": [
-   "Plain wiki-style page of dense paragraphs with no hero, photos or calls to action; it reads like an administrative notice board.",
-   "Legal status is foregrounded: incorporation date, IRS 501(c)(3) ruling and tax deductibility explained in prose.",
-   "Governance documents (By-Laws, Certificate of Incorporation, Board of Directors) are linked in the body as the transparency offer.",
-   "Audience is the open source projects it sponsors, not beneficiaries or general donors; 'members' are individuals who join."
+   "Plain text page with no imagery apart from the logo; reads as an administrative reference page.",
+   "Describes legal status in detail (incorporation date, IRS 501(c)(3) ruling, by-laws), as credibility through legal standing.",
+   "Audience is the open source projects it sponsors; donors are secondary and sent to a Donations page.",
+   "Page is a wiki-managed site; footer credits the CMS and licence."
   ],
   "coder_b": [
-   "The homepage is a plain wiki-style text page (ikiwiki): no hero, no headline, no images apart from the logo. I coded headline as null because every line is 19px body text or a small h3 section heading.",
-   "Most of the first screen is legal and governance detail: incorporation date, IRS 501(c)(3) determination with section numbers, by-laws and certificate of incorporation links. Tax-deductibility is presented as a reason to donate (b6).",
-   "b8 names the four officer roles (President, Vice President, Secretary, Treasurer) without names. I did not count 'four officers' as claim_org_people because it describes governance structure, not scale.",
-   "The page addresses two audiences at once: software projects that might join as associated projects, and individuals who might become members or donate. The ask routes donors to the projects rather than to SPI itself (b12).",
-   "The homepage invites edits to itself via git pull request (b14), an open-source transparency gesture no code captures."
+   "The homepage is a plain wiki page that leads with legal identity: incorporation date, IRS 501(c)(3) determination with section numbers, By-Laws and Certificate of Incorporation.",
+   "Governance is described by roles (President, Vice President, Secretary, Treasurer) without names, with the board one click away.",
+   "Individuals are pointed to membership first and to donations for associated projects second, rather than to giving to SPI itself.",
+   "A 'Website' section invites visitors to submit edits as git pull requests, a developer-community convention.",
+   "No images apart from the logo; the page has no hero, story or numbers."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme and advocacy NGO: b84 says it is a registered non-profit and b40 describes goat-rearing support for landless women farmers."
+   "reason": "Programme and advocacy NGO: b40 and b48 describe livelihood and irrigation projects, b60 gender-based violence education, and the page asks for donations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO in India: b56 'Marginalized people reached' and stories such as b40 on women receiving goats through an Oxfam India project."
+   "reason": "Programme-delivery and advocacy NGO: stories such as b40 describe Oxfam India projects giving goats and irrigation to women farmers, and b64 counts people given humanitarian aid.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -78,6 +80,20 @@
        "h": 44
       },
       "position": "lower"
+     },
+     {
+      "ref": "b40",
+      "quote": "landless farmer",
+      "valid": true,
+      "kind": "text",
+      "y": 1846,
+      "box": {
+       "x": 548,
+       "y": 1846,
+       "w": 345,
+       "h": 123
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -111,6 +127,20 @@
        "y": 2482,
        "w": 174,
        "h": 17
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b40",
+      "quote": "all landless farmer",
+      "valid": true,
+      "kind": "text",
+      "y": 1846,
+      "box": {
+       "x": 548,
+       "y": 1846,
+       "w": 345,
+       "h": 123
       },
       "position": "lower"
      }
@@ -149,7 +179,7 @@
     "evidence": [
      {
       "ref": "b31",
-      "quote": "Providing Clean Drinking Water",
+      "quote": "Solar-based IRP: Providing Clean Drinking Water",
       "valid": true,
       "kind": "text",
       "y": 1814,
@@ -163,7 +193,7 @@
      },
      {
       "ref": "b40",
-      "quote": "The group of 10 women received 15 goats",
+      "quote": "The group of 10 women received 15 goats of the Black Bengal Variety (14 female and 1 male) through Project Utthan, an Oxfam India-HDFC Bank project",
       "valid": true,
       "kind": "text",
       "y": 1846,
@@ -172,20 +202,6 @@
        "y": 1846,
        "w": 345,
        "h": 123
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b64",
-      "quote": "People given humanitarian aid",
-      "valid": true,
-      "kind": "text",
-      "y": 2482,
-      "box": {
-       "x": 1134,
-       "y": 2482,
-       "w": 196,
-       "h": 37
       },
       "position": "lower"
      }
@@ -202,6 +218,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "s0",
+      "note": "logo at top left reads OXFAM India (country in the organisation's name)",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b30",
       "quote": "Kalahandi, Odisha",
       "valid": true,
@@ -217,11 +247,25 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
+     {
+      "ref": "i1",
+      "note": "header logo reading 'Oxfam India', a country in the organisation's own name",
+      "valid": true,
+      "kind": "image",
+      "y": 52,
+      "box": {
+       "x": 95,
+       "y": 52,
+       "w": 152,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b30",
       "quote": "Kalahandi, Odisha",
@@ -237,26 +281,26 @@
       "position": "lower"
      },
      {
-      "ref": "b46",
-      "quote": "Nalanda, Bihar",
+      "ref": "b48",
+      "quote": "Amar village in Harnaut Block in Bihar’s Nalanda District",
       "valid": true,
       "kind": "text",
-      "y": 1773,
+      "y": 1870,
       "box": {
-       "x": 1212,
-       "y": 1773,
-       "w": 117,
-       "h": 19
+       "x": 984,
+       "y": 1870,
+       "w": 345,
+       "h": 123
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "mission_statement": {
    "coder_a": {
@@ -294,16 +338,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b15",
-      "quote": "Join Us",
+      "ref": "b18",
+      "quote": "DONATE TODAY",
       "valid": true,
       "kind": "text",
-      "y": 648,
+      "y": 748,
       "box": {
-       "x": 691,
-       "y": 648,
-       "w": 56,
-       "h": 15
+       "x": 556,
+       "y": 748,
+       "w": 328,
+       "h": 47
       },
       "position": "first_screen"
      }
@@ -326,20 +370,6 @@
        "h": 54
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b15",
-      "quote": "Join Us",
-      "valid": true,
-      "kind": "text",
-      "y": 648,
-      "box": {
-       "x": 691,
-       "y": 648,
-       "w": 56,
-       "h": 15
-      },
-      "position": "first_screen"
      }
     ],
     "value": "ask"
@@ -349,28 +379,6 @@
   },
   "claim_reach": {
    "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b56",
-      "quote": "Marginalized people reached",
-      "valid": true,
-      "kind": "text",
-      "y": 2482,
-      "box": {
-       "x": 101,
-       "y": 2482,
-       "w": 213,
-       "h": 17
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "768000 Marginalized people reached"
-   },
-   "coder_b": {
     "type": "presence",
     "evidence": [
      {
@@ -400,25 +408,73 @@
        "h": 17
       },
       "position": "lower"
-     },
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "768000 Marginalized people reached"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
-      "ref": "b62",
-      "quote": "Girls receiving quality education",
+      "ref": "b55",
+      "quote": "768000 Marginalized people reached",
+      "span": [
+       "b55",
+       "b56"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 2482,
+      "y": 2430,
       "box": {
-       "x": 895,
-       "y": 2482,
-       "w": 162,
-       "h": 37
+       "x": 101,
+       "y": 2430,
+       "w": 213,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "4642 Women farmers helped",
+      "span": [
+       "b57",
+       "b58"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2430,
+      "box": {
+       "x": 377,
+       "y": 2430,
+       "w": 174,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b63",
+      "quote": "37452 People given humanitarian aid",
+      "span": [
+       "b63",
+       "b64"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2430,
+      "box": {
+       "x": 1134,
+       "y": 2430,
+       "w": 196,
+       "h": 89
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "768000 Marginalized people reached"
+    "value": "768000 Marginalized people reached; 4642 Women farmers helped; 12044 Girls receiving quality education; 37452 People given humanitarian aid"
    },
    "status": "agreed",
    "present": true,
@@ -501,7 +557,7 @@
     "evidence": [
      {
       "ref": "b48",
-      "quote": "has significantly improved their crop yield",
+      "quote": "The sprinkler irrigation system has significantly improved their crop yield",
       "valid": true,
       "kind": "text",
       "y": 1870,
@@ -573,6 +629,20 @@
        "h": 123
       },
       "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "Stories of Change",
+      "valid": true,
+      "kind": "text",
+      "y": 1356,
+      "box": {
+       "x": 583,
+       "y": 1356,
+       "w": 274,
+       "h": 36
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -583,7 +653,7 @@
     "evidence": [
      {
       "ref": "b48",
-      "quote": "Sujanti and Vinod Kumar are farmers from Amar village in Harnaut Block",
+      "quote": "Sujanti and Vinod Kumar are farmers from Amar village",
       "valid": true,
       "kind": "text",
       "y": 1870,
@@ -608,16 +678,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b60",
-      "quote": "People educated on Gender Based Violence",
+      "ref": "b40",
+      "quote": "received 15 goats of the Black Bengal Variety",
       "valid": true,
       "kind": "text",
-      "y": 2482,
+      "y": 1846,
       "box": {
-       "x": 617,
-       "y": 2482,
-       "w": 205,
-       "h": 37
+       "x": 548,
+       "y": 1846,
+       "w": 345,
+       "h": 123
       },
       "position": "lower"
      }
@@ -630,7 +700,7 @@
     "evidence": [
      {
       "ref": "b40",
-      "quote": "received 15 goats",
+      "quote": "The group of 10 women received 15 goats",
       "valid": true,
       "kind": "text",
       "y": 1846,
@@ -639,34 +709,6 @@
        "y": 1846,
        "w": 345,
        "h": 123
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b59",
-      "quote": "450000",
-      "valid": true,
-      "kind": "text",
-      "y": 2430,
-      "box": {
-       "x": 644,
-       "y": 2430,
-       "w": 152,
-       "h": 45
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b60",
-      "quote": "People educated on Gender Based Violence",
-      "valid": true,
-      "kind": "text",
-      "y": 2482,
-      "box": {
-       "x": 617,
-       "y": 2482,
-       "w": 205,
-       "h": 37
       },
       "position": "lower"
      }
@@ -732,12 +774,12 @@
      },
      {
       "ref": "i10",
-      "note": "corporate partner logo row: Microsoft, Philips, Barclays, Accenture",
+      "note": "Microsoft, Philips, Barclays, Accenture and Thomson Reuters logos in a partner row",
       "valid": true,
       "kind": "image",
       "y": 3683,
       "box": {
-       "x": 255,
+       "x": 158,
        "y": 3683,
        "w": 234,
        "h": 115
@@ -767,12 +809,12 @@
      },
      {
       "ref": "i10",
-      "note": "Microsoft logo, first of a row of corporate partner logos (Philips, Barclays, Accenture, Thomson)",
+      "note": "Microsoft logo, first of a row of corporate partner logos with Philips, Barclays, Accenture and Thomson Reuters",
       "valid": true,
       "kind": "image",
       "y": 3683,
       "box": {
-       "x": 255,
+       "x": 158,
        "y": 3683,
        "w": 234,
        "h": 115
@@ -807,63 +849,19 @@
   "press": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i16",
-      "note": "Oxfam in News row of media logos: Times of India, Hindustan Times, Al Jazeera, TV9 and others",
-      "valid": true,
-      "kind": "image",
-      "y": 4410,
-      "box": {
-       "x": 141,
-       "y": 4410,
-       "w": 95,
-       "h": 39
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b81",
-      "quote": "Oxfam in News",
-      "valid": true,
-      "kind": "text",
-      "y": 4286,
-      "box": {
-       "x": 605,
-       "y": 4286,
-       "w": 229,
-       "h": 36
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i16",
-      "note": "Times of India masthead, first of a row of media logos (Hindustan Times, Dainik Bhaskar, TRT World, Channel 4 News, Al Jazeera, TV9) linking to articles",
-      "valid": true,
-      "kind": "image",
-      "y": 4410,
-      "box": {
-       "x": 141,
-       "y": 4410,
-       "w": 95,
-       "h": 39
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "endorsement": {
    "coder_a": {
@@ -948,6 +946,20 @@
        "h": 47
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l18",
+      "quote": "DONATE TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 1172,
+      "box": {
+       "x": 110,
+       "y": 1172,
+       "w": 138,
+       "h": 34
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -979,14 +991,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l59",
+      "ref": "l52",
       "quote": "Trailwalker",
       "valid": true,
       "kind": "link",
-      "y": 5076,
+      "y": 4990,
       "box": {
        "x": 735,
-       "y": 5076,
+       "y": 4990,
        "w": 72,
        "h": 17
       },
@@ -1001,27 +1013,27 @@
     "evidence": [
      {
       "ref": "b83",
-      "quote": "We would be grateful if you could mobilise more support for us through your friends and families",
+      "quote": "We would be grateful if you could mobilise more support for us through your friends and families.",
       "valid": true,
       "kind": "text",
-      "y": 4555,
+      "y": 4469,
       "box": {
        "x": 0,
-       "y": 4555,
+       "y": 4469,
        "w": 1440,
        "h": 123
       },
       "position": "lower"
      },
      {
-      "ref": "l59",
+      "ref": "l52",
       "quote": "Trailwalker",
       "valid": true,
       "kind": "link",
-      "y": 5076,
+      "y": 4990,
       "box": {
        "x": 735,
-       "y": 5076,
+       "y": 4990,
        "w": 72,
        "h": 17
       },
@@ -1115,47 +1127,47 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "Join Us",
+      "ref": "l15",
+      "quote": "JOIN US",
       "valid": true,
-      "kind": "text",
-      "y": 648,
+      "kind": "link",
+      "y": 635,
       "box": {
-       "x": 691,
-       "y": 648,
-       "w": 56,
-       "h": 15
+       "x": 671,
+       "y": 635,
+       "w": 100,
+       "h": 42
       },
       "position": "first_screen"
      }
     ],
     "value": "join",
-    "label": "Join Us"
+    "label": "JOIN US"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "Join Us",
+      "ref": "l15",
+      "quote": "JOIN US",
       "valid": true,
-      "kind": "text",
-      "y": 648,
+      "kind": "link",
+      "y": 635,
       "box": {
-       "x": 691,
-       "y": 648,
-       "w": 56,
-       "h": 15
+       "x": 671,
+       "y": 635,
+       "w": 100,
+       "h": 42
       },
       "position": "first_screen"
      }
     ],
     "value": "join",
-    "label": "Join Us"
+    "label": "JOIN US"
    },
    "status": "agreed",
    "value": "join",
-   "label": "Join Us"
+   "label": "JOIN US"
   },
   "primary_audience": {
    "coder_a": {
@@ -1172,6 +1184,20 @@
        "y": 748,
        "w": 328,
        "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b19",
+      "quote": "You Can Make A Difference",
+      "valid": true,
+      "kind": "text",
+      "y": 800,
+      "box": {
+       "x": 617,
+       "y": 800,
+       "w": 207,
+       "h": 19
       },
       "position": "first_screen"
      }
@@ -1196,18 +1222,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b65",
-      "quote": "Every Rupee Counts",
+      "ref": "b19",
+      "quote": "You Can Make A Difference",
       "valid": true,
       "kind": "text",
-      "y": 2610,
+      "y": 800,
       "box": {
-       "x": 564,
-       "y": 2610,
-       "w": 313,
-       "h": 36
+       "x": 617,
+       "y": 800,
+       "w": 207,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1234,27 +1260,6 @@
       "position": "lower"
      },
      {
-      "ref": "i9",
-      "note": "pie charts of programme expense 2019-20: 75% programme, 10% administration, 15% fundraising",
-      "valid": true,
-      "kind": "image",
-      "y": 2695,
-      "box": {
-       "x": 133,
-       "y": 2695,
-       "w": 1174,
-       "h": 400
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b66",
       "quote": "How we use our funds",
       "valid": true,
@@ -1267,18 +1272,39 @@
        "h": 19
       },
       "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b65",
+      "quote": "Every Rupee Counts",
+      "valid": true,
+      "kind": "text",
+      "y": 2610,
+      "box": {
+       "x": 564,
+       "y": 2610,
+       "w": 313,
+       "h": 36
+      },
+      "position": "lower"
      },
      {
-      "ref": "i9",
-      "note": "pie charts: programme expenditure 75%, coordination and administration 10%, fundraising cost 15%, plus programme expense split 2019-20",
+      "ref": "s2",
+      "note": "donut chart at top: programme expenditure 75%, coordination and administration 10%, fundraising cost 15%",
       "valid": true,
-      "kind": "image",
-      "y": 2695,
+      "kind": "segment",
+      "y": 2700,
       "box": {
-       "x": 133,
-       "y": 2695,
-       "w": 1174,
-       "h": 400
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1360,7 +1386,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo slider with previous and next arrows, text 'YOU CAN HELP END INEQUALITY' and Join Us button",
+      "note": "full-width photo slider with previous and next arrows, a woman seated among belongings under a bridge",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1380,7 +1406,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo slider across the first screen with left and right arrow controls",
+      "note": "large photo slide with previous and next arrow buttons at left and right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1404,7 +1430,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman in red sari sitting among her belongings under a bridge wall, passers-by blurred",
+      "note": "woman in red sitting among her belongings on a pavement, blurred passers-by",
       "valid": true,
       "kind": "image",
       "y": 120,
@@ -1424,7 +1450,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman in a red sari sitting on a pavement among her belongings, passers-by blurred",
+      "note": "woman in a red sari sitting on a pavement among her belongings while men walk past, presented as someone facing inequality",
       "valid": true,
       "kind": "image",
       "y": 120,
@@ -1448,7 +1474,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero slide photo of a woman in a red sari and passers-by",
+      "note": "woman seated on a pavement and walking passers-by",
       "valid": true,
       "kind": "image",
       "y": 120,
@@ -1469,7 +1495,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman sitting on a pavement with belongings, people walking past",
+      "note": "hero photo of a woman sitting on a pavement and passers-by",
       "valid": true,
       "kind": "image",
       "y": 120,
@@ -1482,18 +1508,32 @@
       "position": "first_screen"
      },
      {
-      "ref": "i5",
-      "note": "group of smiling women and men",
+      "ref": "i6",
+      "note": "woman holding a water pot beside a water point",
       "valid": true,
       "kind": "image",
-      "y": 873,
+      "y": 1477,
       "box": {
-       "x": 948,
-       "y": 873,
-       "w": 397,
-       "h": 231
+       "x": 96,
+       "y": 1477,
+       "w": 375,
+       "h": 278
       },
-      "position": "first_screen"
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "two farmers standing in a field by a sprinkler",
+      "valid": true,
+      "kind": "image",
+      "y": 1477,
+      "box": {
+       "x": 969,
+       "y": 1477,
+       "w": 375,
+       "h": 278
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1540,19 +1580,20 @@
  },
  "observations": {
   "coder_a": [
-   "Indian affiliate framed around inequality, with 'Donate Today' as the first H1 below the carousel and three themed donation cards (education, domestic violence survivors, general support).",
-   "Prominent notice at the foot of the page about the Delhi High Court staying cancellation of the organisation's tax-free (80G) status; unusual legal-status message to donors.",
-   "Story dates are from 2023 while the page is captured in 2026, so the stories section reads as stale.",
-   "Expense breakdown shown as pie-chart infographic of 2019-20 figures; a 'Knowledge Hub' tile block links research papers, strategy and annual reports.",
-   "Trailwalker fundraising event link sits in the footer; 'Join Us' hero button goes to a separate inequality campaign site."
+   "Three donation cards by cause (education, survivors of domestic violence, general support) sit directly under the hero, each with its own Donate Today button: giving is organised by cause.",
+   "A notice about a court stay on tax-exempt status and 80G donor tax relief is shown in the 'Oxfam in News' block, a legal-status disclosure used to reassure donors.",
+   "Expense split shown as two donut charts (programme 75 percent, administration 10 percent, fundraising 15 percent) with a breakdown by programme area.",
+   "Counter band 'People Helped by Oxfam' with five figures, mostly for people reached or educated; some numbers are unrounded.",
+   "Story dates on the featured stories are from 2023, so the stories section is stale in a 2026 capture.",
+   "'Join Us' hero button goes to a separate inequality campaign site, so its purpose is unclear from the homepage."
   ],
   "coder_b": [
-   "Donation 'products' tied to causes (education, survivors of domestic violence, general support) each carry their own DONATE TODAY button, with a footer disclaimer that the products only illustrate activities.",
-   "A long notice about the Delhi High Court staying the cancellation of Oxfam India's tax-free status asks supporters to keep giving: a regulatory or legal-threat message no code captures.",
-   "Stories of Change cards carry district and state datelines (Kalahandi, Odisha; Nalanda, Bihar) and name the corporate funder of a project (HDFC Bank).",
-   "The largest type on the first screen is the 'DONATE TODAY' section heading just below the hero; the hero overlay 'You can help end Inequality' was taken as the headline.",
-   "'450000 People educated on Gender Based Violence' was read as awareness sessions (activity numbers) rather than reach; 'Trailwalker' (a fundraising challenge event) is named without saying it is one.",
-   "The infographic gives only percentages, so it counts for financials but not claim_money; b75 calls itself 'One of the most trusted non-profit organisations in India' without a rating."
+   "Donations are sold as cause 'products' (education, survivors of domestic violence, general support), each with its own donate page, and a footer disclaimer says the products only illustrate activities.",
+   "A long notice reports that the Delhi High Court stayed the cancellation of the charity's tax-exempt status, bringing regulatory pressure onto the homepage.",
+   "The 'People Helped by Oxfam' counter band is blank in s1; claim_reach was coded from Blocks b55 to b64.",
+   "Corporate framing is strong: a corporate partner logo row (Microsoft, Philips, Barclays, Accenture) and a story credited to an Oxfam India-HDFC Bank project.",
+   "Content looks stale: stories dated 2023 with zero likes and shares, and the expense chart labelled 2019-20.",
+   "The hero 'JOIN US' goes to an inequality campaign microsite; it was not counted as ask_action because the label is generic and the target does not show an action."
   ]
  },
  "models": {

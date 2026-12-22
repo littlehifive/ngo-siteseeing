@@ -6,7 +6,7 @@
 - meta description: Little Heroes Foundation supports children experiencing physical and mental illness. Our vision is to fulfill the unmet needs of children experiencing poor physical and mental health
 - html lang: en-AU
 - page height: 3866 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:05+00:00
+- captured: 2026-12-22T04:02:33+00:00
 
 ## Segments (screenshots in data/raw/littleheroesfoundation/seg/)
 
@@ -83,9 +83,9 @@ l11 | y=1810 | link | SLOWDOWN 2027 -> /event/slowdown-2027/
 l12 | y=1810 | link | Conquer Kokoda! -> /event/conquer-kokoda/
 l13 | y=2429 | link | London Marathon 2027 -> /event/london-marathon-2027/
 l14 | y=2429 | link | New York Marathon 2027 -> /event/new-york-marathon-2027/
-l15 | y=3324 | link | Donate -> /donate/
-l16 | y=3324 | link | Become A Volunteer -> /get-involved/become-a-volunteer/
-l17 | y=3324 | link | Be A Fundraiser -> /get-involved/be-a-fundraiser/
+l15 | y=3324 | link | Make a donation -> /donate/
+l16 | y=3324 | link | Volunteer -> /get-involved/become-a-volunteer/
+l17 | y=3324 | link | Host a fundraiser -> /get-involved/be-a-fundraiser/
 l22 | y=910 | link | Back to top -> /
 l23 | y=194 | button | Close dialog
 l24 | y=602 | button | Submit and go next

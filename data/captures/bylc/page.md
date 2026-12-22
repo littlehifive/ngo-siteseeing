@@ -5,7 +5,7 @@
 - title: Home | BYLC
 - html lang: en-US
 - page height: 5584 px (first screen is y < 900)
-- captured: 2026-12-21T23:53:00+00:00
+- captured: 2026-12-22T03:56:19+00:00
 
 ## Segments (screenshots in data/raw/bylc/seg/)
 
@@ -166,14 +166,13 @@ i5 | y=3178 | 239x254 | main img | (no alt) | 2.png
 i6 | y=3734 | 383x215 | main img | (no alt) | cover-3-1024x576.jpg
 i7 | y=3734 | 383x215 | main img | (no alt) | Untitled-design.png
 i8 | y=3734 | 383x215 | main img | (no alt) | 25.png
-i9 | y=4992 | 213x120 | main img | Our Valued Partners-11 | Our-Valued-Partners-11.jpg
-i10 | y=4992 | 213x120 | main img | Our Valued Partners-05 | Our-Valued-Partners-05.png
-i11 | y=4992 | 213x120 | main img | Our Valued Partners-06 | Our-Valued-Partners-06.png
-i12 | y=4992 | 213x120 | main img | Our Valued Partners-07 | Our-Valued-Partners-07.png
-i13 | y=4992 | 213x120 | main img | Our Valued Partners-09 | Our-Valued-Partners-09.png
-i14 | y=4992 | 213x120 | main img | Our Valued Partners-10 | Our-Valued-Partners-10.jpg
-i15 | y=4992 | 213x120 | main img | Our Valued Partners-11 | Our-Valued-Partners-11.jpg
-i16 | y=5252 | 150x50 | footer img | (no alt) | bylc-color-palette-and-brand-guideline-2020-3-12.png
-i17 | y=106 | 1420x609 | main video | (no alt) | Hero-Section-Video_1-1.mp4
-i18 | y=1183 | 1440x228 | main background | (no alt) | H-1.jpg
-i19 | y=3127 | 1440x437 | main background | (no alt) | H-2.jpg
+i9 | y=4992 | 213x120 | main img | Our Valued Partners-05 | Our-Valued-Partners-05.png
+i10 | y=4992 | 213x120 | main img | Our Valued Partners-06 | Our-Valued-Partners-06.png
+i11 | y=4992 | 213x120 | main img | Our Valued Partners-07 | Our-Valued-Partners-07.png
+i12 | y=4992 | 213x120 | main img | Our Valued Partners-09 | Our-Valued-Partners-09.png
+i13 | y=4992 | 213x120 | main img | Our Valued Partners-10 | Our-Valued-Partners-10.jpg
+i14 | y=4992 | 213x120 | main img | Our Valued Partners-11 | Our-Valued-Partners-11.jpg
+i15 | y=5252 | 150x50 | footer img | (no alt) | bylc-color-palette-and-brand-guideline-2020-3-12.png
+i16 | y=106 | 1420x609 | main video | (no alt) | Hero-Section-Video_1-1.mp4
+i17 | y=1183 | 1440x228 | main background | (no alt) | H-1.jpg
+i18 | y=3127 | 1440x437 | main background | (no alt) | H-2.jpg

@@ -1,0 +1,253 @@
+{
+  "site_id": "aotf",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Foundation: b41 and b31 show it awards research grants and scholarships and publishes a journal for the occupational therapy field.",
+    "excluded_as": "foundation"
+  },
+  "codes": {
+    "headline": {
+      "value": "Building Evidence to Improve Practice & Health®",
+      "evidence": [
+        {
+          "ref": "b9",
+          "quote": "Building Evidence to Improve Practice & Health®"
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b34",
+          "quote": "OT/OTA Student / Clinician"
+        }
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b31",
+          "quote": "OTJR is published quarterly by the American Occupational Therapy Foundation"
+        },
+        {
+          "ref": "b33",
+          "quote": "Fund Your OT Research"
+        }
+      ]
+    },
+    "says_where": {
+      "present": false,
+      "evidence": []
+    },
+    "mission_statement": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_reach": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b46",
+          "quote": "1,200+"
+        }
+      ],
+      "value": "1,200+ students funded through our scholarship program"
+    },
+    "claim_places": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_age": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_money": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b40",
+          "quote": "$4.5M+"
+        }
+      ],
+      "value": "$4.5M+ research grants and scholarships awarded"
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_story": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l14",
+          "quote": "STRIDE Researcher Spotlight: Khalilah Johnson, PhD, OTR/L, FAOTA"
+        }
+      ]
+    },
+    "ev_activity_numbers": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b43",
+          "quote": "600+"
+        }
+      ]
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b51",
+          "quote": "I am proud to support AOTF and help advance the science of occupational therapy"
+        }
+      ]
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l10",
+          "quote": "Make a gift"
+        }
+      ]
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l9",
+          "quote": "Volunteer"
+        }
+      ]
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l24",
+          "quote": "Subscribe"
+        }
+      ]
+    },
+    "financials": {
+      "present": false,
+      "evidence": []
+    },
+    "annual_report": {
+      "present": false,
+      "evidence": []
+    },
+    "leadership": {
+      "present": false,
+      "evidence": []
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "hero photo of two caregivers and an older man"
+        }
+      ]
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    },
+    "lead_frame": {
+      "value": "solution",
+      "evidence": [
+        {
+          "ref": "b9",
+          "quote": "Building Evidence to Improve Practice"
+        }
+      ]
+    },
+    "primary_cta": {
+      "value": "join",
+      "label": "Volunteer",
+      "evidence": [
+        {
+          "ref": "l9",
+          "quote": "Volunteer"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "institutions",
+      "evidence": [
+        {
+          "ref": "l3",
+          "quote": "Funding"
+        },
+        {
+          "ref": "l4",
+          "quote": "Research Resources"
+        }
+      ]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "full-width blue-tinted photo of two caregivers helping an older man stand"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "people_served",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "older man being helped up by two caregivers, blue overlay"
+        }
+      ]
+    }
+  },
+  "observations": [
+    "Funding-focused: 'Fund Your OT Research' tiles are split by applicant type (student, postdoc, faculty, doctoral).",
+    "An 'Our Impact At-a-glance' block reports grants, projects and funded students, all output figures.",
+    "Hero photo shows care recipients while the organisation's work is research funding, a mismatch between image and service.",
+    "Top navigation links all point to /null in capture; the menu is JavaScript-driven.",
+    "Events (webinar, summit) and a challenge appeal lead the first screen below the hero.",
+    "Borderline scope: funder that publishes a journal and runs events; coded as foundation."
+  ]
+}

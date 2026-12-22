@@ -4,23 +4,40 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b7 says it works with local youth organisations in the poorest countries to create opportunities for disadvantaged young people.",
-   "coder_b": "Partnership-based development NGO: b7 says it works with local youth organisations to create opportunities for disadvantaged young people, offering technical and financial support. It also fundraises from the public (GIVE button, regular-giving widget), so I did not treat it as a grantmaking foundation."
+   "coder_a": "Development NGO working through partners: b7 says it works with local youth-focused organisations in poor countries to create opportunities for disadvantaged young people.",
+   "coder_b": "Development NGO working through local YMCA partners: b19 says it ensures young people get training, business and life skills and tools of the trade."
   }
  },
  "codes": {
   "headline": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "Y Care International is at its core a partnership-based organisation, working hand in hand with local youth-focused organisations in some of the worlds poorest countries to create opportunities for disadvantaged young women and men.",
+   "evidence": [
+    {
+     "ref": "b7",
+     "quote": "Y Care International is at its core a partnership-based organisation, working hand in hand with local youth-focused organisations in some of the worlds poorest countries to create opportunities for disadvantaged young women and men.",
+     "kind": "text",
+     "box": {
+      "x": 162,
+      "y": 195,
+      "w": 1116,
+      "h": 308
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b7",
+     "quote": "Y Care International is at its core a partnership-based organisation, working hand in hand with local youth-focused organisations in some of the worlds poorest countries to create opportunities for disadvantaged young women and men.",
+     "kind": "text",
+     "box": {
+      "x": 162,
+      "y": 195,
+      "w": 1116,
+      "h": 308
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "says_who": {
    "status": "agreed",
@@ -52,16 +69,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b12",
-     "quote": "young people",
+     "ref": "b7",
+     "quote": "local youth-focused organisations in some of the worlds poorest countries",
      "kind": "text",
      "box": {
-      "x": 81,
-      "y": 2676,
-      "w": 349,
-      "h": 148
+      "x": 162,
+      "y": 195,
+      "w": 1116,
+      "h": 308
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -72,7 +89,7 @@
    "evidence": [
     {
      "ref": "b7",
-     "quote": "Our role is to accompany them and offer support, technical, learning, financial, networking",
+     "quote": "offer support, technical, learning, financial, networking",
      "kind": "text",
      "box": {
       "x": 162,
@@ -127,7 +144,7 @@
     },
     {
      "ref": "b8",
-     "quote": "our partners, YMCA Liberia",
+     "quote": "YMCA Liberia",
      "kind": "text",
      "box": {
       "x": 141,
@@ -195,15 +212,21 @@
    ]
   },
   "lead_frame": {
-   "status": "refereed",
-   "reason": "b7 describes concrete work (partnering with local youth organisations and offering 'technical, learning, financial, networking' support to create opportunities for disadvantaged young people), so the identity option's 'without a concrete problem or activity' does not apply.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "value": "solution",
    "evidence": [
+    {
+     "ref": "b7",
+     "quote": "working hand in hand with local youth-focused organisations",
+     "kind": "text",
+     "box": {
+      "x": 162,
+      "y": 195,
+      "w": 1116,
+      "h": 308
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "b7",
      "quote": "working hand in hand with local youth-focused organisations in some of the worlds poorest countries to create opportunities for disadvantaged young women and men",
@@ -259,20 +282,8 @@
   "ev_story": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
-    {
-     "ref": "b23",
-     "quote": "Witness to growth: Meet Richard at Y Care International",
-     "kind": "text",
-     "box": {
-      "x": 296,
-      "y": 5716,
-      "w": 223,
-      "h": 83
-     },
-     "position": "lower"
-    },
     {
      "ref": "b27",
      "quote": "Transforming Lives in Liberia: Famata Bono’s Journey",
@@ -286,20 +297,20 @@
      "position": "lower"
     },
     {
-     "ref": "i8",
-     "note": "embedded 'No Strings Attached' video showing one young woman in front of her shop, subtitled telling how she started her business",
-     "kind": "image",
+     "ref": "s1",
+     "note": "top of segment: video still of a young Liberian woman with burned-in caption 'I started with a little table with a computer on it.'",
+     "kind": "segment",
      "box": {
-      "x": 142,
-      "y": 573,
-      "w": 1158,
-      "h": 651
+      "x": 0,
+      "y": 900,
+      "w": 1440,
+      "h": 1800
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
      "ref": "b27",
-     "quote": "Famata Bono’s Journey",
+     "quote": "Transforming Lives in Liberia: Famata Bono’s Journey",
      "kind": "text",
      "box": {
       "x": 883,
@@ -359,28 +370,16 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b1",
+     "ref": "l1",
      "quote": "GIVE",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 1277,
-      "y": 18,
-      "w": 43,
-      "h": 21
+      "x": 1238,
+      "y": 0,
+      "w": 122,
+      "h": 58
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b17",
-     "quote": "Will you join us and become a regular giver to Y Care International today?",
-     "kind": "text",
-     "box": {
-      "x": 221,
-      "y": 3035,
-      "w": 911,
-      "h": 25
-     },
-     "position": "lower"
     },
     {
      "ref": "l1",
@@ -403,18 +402,6 @@
       "y": 3035,
       "w": 911,
       "h": 25
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "s2",
-     "note": "embedded donation widget 'Help fulfil potential' with a red 'Donate Now' button, centre",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 2700,
-      "w": 1440,
-      "h": 1800
      },
      "position": "lower"
     }
@@ -476,22 +463,16 @@
    ]
   },
   "primary_cta": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "l1 red 'GIVE' is the only button-styled control; the play button is mostly cut off at the fold.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_a",
    "value": "donate",
    "label": "GIVE",
    "evidence": [
-    {
-     "ref": "b1",
-     "quote": "GIVE",
-     "kind": "text",
-     "box": {
-      "x": 1277,
-      "y": 18,
-      "w": 43,
-      "h": 21
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "l1",
      "quote": "GIVE",
@@ -511,8 +492,20 @@
    "value": "donors",
    "evidence": [
     {
+     "ref": "l1",
+     "quote": "GIVE",
+     "kind": "link",
+     "box": {
+      "x": 1238,
+      "y": 0,
+      "w": 122,
+      "h": 58
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b17",
-     "quote": "Will you join us and become a regular giver to Y Care International today?",
+     "quote": "become a regular giver to Y Care International",
      "kind": "text",
      "box": {
       "x": 221,
@@ -523,28 +516,28 @@
      "position": "lower"
     },
     {
-     "ref": "b17",
-     "quote": "Will you join us and become a regular giver to Y Care International today?",
-     "kind": "text",
+     "ref": "l1",
+     "quote": "GIVE",
+     "kind": "link",
      "box": {
-      "x": 221,
-      "y": 3035,
-      "w": 911,
-      "h": 25
+      "x": 1238,
+      "y": 0,
+      "w": 122,
+      "h": 58
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b8",
-     "quote": "introduces you to our partners, YMCA Liberia",
-     "kind": "text",
+     "ref": "s0",
+     "note": "red GIVE button in the top bar and a Give menu item; campaign video introducing a partner's work",
+     "kind": "segment",
      "box": {
-      "x": 141,
-      "y": 1273,
-      "w": 1142,
-      "h": 68
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -567,30 +560,24 @@
    "evidence": []
   },
   "hero_media": {
-   "status": "agreed",
-   "value": "video",
+   "status": "refereed",
+   "reason": "s0 is mostly text; the video covers under one third of the first screen.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
+   "value": "text",
    "evidence": [
     {
-     "ref": "i8",
-     "note": "embedded YouTube player 'No Strings Attached' filling the lower half of the first screen, showing a smiling young woman outside a shop",
-     "kind": "image",
+     "ref": "s0",
+     "note": "two paragraphs of text fill the upper half; the embedded video starts at y=573 and only its top (about 29% of the first screen) is visible above the fold",
+     "kind": "segment",
      "box": {
-      "x": 142,
-      "y": 573,
-      "w": 1158,
-      "h": 651
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i8",
-     "note": "YouTube player 'No Strings Attached' with play button filling the lower first screen, below the intro paragraph",
-     "kind": "image",
-     "box": {
-      "x": 142,
-      "y": 573,
-      "w": 1158,
-      "h": 651
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -601,26 +588,26 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "video still of a young Liberian woman in a denim vest in front of her stall",
-     "kind": "segment",
+     "ref": "i8",
+     "note": "smiling Liberian woman entrepreneur in front of a market stall",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 142,
+      "y": 573,
+      "w": 1158,
+      "h": 651
      },
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "video still of a smiling young woman standing in front of a market stall, presented as a YMCA Liberia participant",
-     "kind": "segment",
+     "ref": "i8",
+     "note": "video still of a smiling young woman, a programme participant, standing in front of a shop in Liberia",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 142,
+      "y": 573,
+      "w": 1158,
+      "h": 651
      },
      "position": "first_screen"
     }
@@ -633,7 +620,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "video still of a smiling young woman at a market stall",
+     "note": "video still of a woman standing in front of a shop",
      "kind": "image",
      "box": {
       "x": 142,
@@ -644,20 +631,20 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "video still of a smiling young woman in front of a shop",
-     "kind": "segment",
+     "ref": "i8",
+     "note": "video still of a young woman in front of a shop",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 142,
+      "y": 573,
+      "w": 1158,
+      "h": 651
      },
      "position": "first_screen"
     },
     {
      "ref": "i3",
-     "note": "photo of a young woman with a bag standing by a blue wall",
+     "note": "young woman standing in a blue doorway",
      "kind": "image",
      "box": {
       "x": 540,
@@ -669,7 +656,7 @@
     },
     {
      "ref": "i6",
-     "note": "programme photo from Liberia of a young person working with sand and bottles",
+     "note": "young person kneeling and shaping sand-filled bottles",
      "kind": "image",
      "box": {
       "x": 118,
@@ -694,7 +681,7 @@
    "evidence": [
     {
      "ref": "s1",
-     "note": "video subtitle in the embedded player: 'I started with a little table with a computer on it.' spoken by the young woman featured",
+     "note": "video subtitle in the player: 'I started with a little table with a computer on it.' spoken by the woman pictured",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -706,7 +693,7 @@
     },
     {
      "ref": "s1",
-     "note": "burned-in subtitle on the video still, top: the young woman says 'I started with a little table with a computer on it.'",
+     "note": "top of segment: the participant in the campaign video with the burned-in caption 'I started with a little table with a computer on it.'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -721,24 +708,24 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen has no heading: a long intro paragraph (b7) sits above an embedded campaign video, so headline is null; the page opens with identity text rather than a slogan.",
-   "The 'No Strings Attached' campaign explicitly frames the organisation as a partner of local YMCAs and rejects 'colonial development'; this decolonial partnership framing is the main message and no code captures it.",
-   "Beneficiaries are mostly reached through partners (YMCA Liberia), and the page is written as a funder to local partners relationship.",
-   "A donation widget is embedded mid-page (a rotating card about a woman named Vaiter with a Donate Now button), a form-embed ask beyond the menu Give button.",
-   "A pull quote in b10 has no named speaker, so it is not coded as beneficiary_voice or endorsement."
+   "The first screen opens with a long paragraph, not a headline; the video sits below it and is cut at the fold.",
+   "A campaign about decolonising development ('No Strings Attached', cutting the strings of colonial development) is the main framing and appears nowhere in the codebook.",
+   "An embedded donation widget mid-page (a carousel with a story of a woman named Vaiter and a Donate Now button) shows giving inline rather than via a link.",
+   "Blog cards present staff profiles (Richard, Veronica) next to a beneficiary story, mixing supporter and staff stories.",
+   "A girl in the photo near the bottom looks like an early teenager; not coded as a child."
   ],
   "coder_b": [
-   "The first screen has no headline type, only a paragraph-length identity statement above a video. I took its first sentence as the headline.",
-   "The organisation frames itself against colonial aid ('No Strings Attached', 'cutting the strings of colonial development') and gives the spotlight to its local partner YMCA Liberia rather than to itself.",
-   "Regular giving runs through an embedded third-party donation widget, a carousel built around a named woman ('women like Vaiter'). It does not appear in the Links list.",
-   "The pull quote (b10) about the YMCA working with young people has no attribution, so it counts as neither endorsement nor beneficiary voice.",
-   "Two of the three blog cards profile Y Care staff or supporters ('Meet Richard', 'Meet Veronica') instead of participants. Photo i6 shows a teenager or young adult, not coded as a child."
+   "The homepage argues against top-down aid: the 'No Strings Attached' campaign speaks of 'cutting the strings of colonial development' and says local organisations are best placed to understand their communities.",
+   "A regular-giving widget is embedded mid-page, a rotating card that names a participant ('women like Vaiter') beside a Donate Now button.",
+   "Two of the three blog teasers profile the organisation's own staff ('Meet Richard', 'Meet Veronica') rather than people served.",
+   "The video fills only about 29% of the first screen, so hero_media is text. Its cut-off play button was coded as the primary CTA (learn); the red GIVE button in the top bar is the alternative if the play button is not counted.",
+   "The young person in the brick-making photo (i6) looks like a teenager, so is not counted as a child. A problem figure ('over 75m young people are unemployed') frames the second half of the page."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

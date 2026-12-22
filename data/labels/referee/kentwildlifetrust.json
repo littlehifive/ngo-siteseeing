@@ -1,9 +1,18 @@
 {
-  "site_id": "kentwildlifetrust",
-  "model": "Claude Opus",
-  "decisions": {
-    "mission_statement": {"choice": "A", "reason": "b22 'Goal 1 - We defend and restore' (with b23) and b37 'Here are our goals:' (followed by b38-b43) are statements framed by the explicit word 'goal'."},
-    "ev_activity_numbers": {"choice": "A", "reason": "b17 'manage over 9,000 acres of land' counts the land-management work the trust does, an output figure rather than people reached or an outcome."},
-    "hero_media": {"choice": "B", "reason": "i1 (alt 'A graphic showing a nightjar...') is designed collage artwork: a torn-paper cut-out bird over a teal halftone duotone of cranes with graphic wave shapes, not a plain photograph."}
+ "site_id": "kentwildlifetrust",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "says_who": {
+   "choice": "B",
+   "reason": "b17 and b33 name only generic habitats, species and wildlife with no specific group."
+  },
+  "ev_outcome_numbers": {
+   "choice": "B",
+   "reason": "b17 'manage over 9,000 acres' is a scale figure for land managed, not a measured outcome."
+  },
+  "hero_media": {
+   "choice": "A",
+   "reason": "s0 hero is a collage of a nightjar photograph over halftone-treated photographs, not drawn artwork."
   }
+ }
 }

@@ -1,0 +1,1167 @@
+{
+ "site_id": "metabrainz",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Non-profit open-data foundation: b11 says it builds community-maintained databases released in the public domain; borderline because the purpose is not a social cause.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Open-data software non-profit whose main purpose is not social: b11 says it was set up to build community maintained (music) databases and release them openly.",
+   "excluded_as": "other"
+  },
+  "status": "dispute"
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Welcome to MetaBrainz!",
+      "valid": true,
+      "kind": "text",
+      "y": 110,
+      "box": {
+       "x": 150,
+       "y": 110,
+       "w": 362,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Welcome to MetaBrainz!",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Welcome to MetaBrainz!",
+      "valid": true,
+      "kind": "text",
+      "y": 110,
+      "box": {
+       "x": 150,
+       "y": 110,
+       "w": 362,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Welcome to MetaBrainz!",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Welcome to MetaBrainz!"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "build community maintained databases and make them available in the public domain",
+      "valid": true,
+      "kind": "text",
+      "y": 163,
+      "box": {
+       "x": 150,
+       "y": 163,
+       "w": 1140,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "set up to build community maintained databases and make them available in the public domain or under Creative Commons licenses",
+      "valid": true,
+      "kind": "text",
+      "y": 163,
+      "box": {
+       "x": 150,
+       "y": 163,
+       "w": 1140,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "believes in free, open access to data",
+      "valid": true,
+      "kind": "text",
+      "y": 163,
+      "box": {
+       "x": 150,
+       "y": 163,
+       "w": 1140,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "non-profit that believes in free, open access to data",
+      "valid": true,
+      "kind": "text",
+      "y": 163,
+      "box": {
+       "x": 150,
+       "y": 163,
+       "w": 1140,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Welcome to MetaBrainz!",
+      "valid": true,
+      "kind": "text",
+      "y": 110,
+      "box": {
+       "x": 150,
+       "y": 110,
+       "w": 362,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "is a non-profit that believes in free, open access to data",
+      "valid": true,
+      "kind": "text",
+      "y": 163,
+      "box": {
+       "x": 150,
+       "y": 163,
+       "w": 1140,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Welcome to MetaBrainz!",
+      "valid": true,
+      "kind": "text",
+      "y": 110,
+      "box": {
+       "x": 150,
+       "y": 110,
+       "w": 362,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "row of four sponsor logos (last.fm, 90.5 the night, Universal Music Group, ACRCloud) mid-page",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "Sponsored by GitHub",
+      "valid": true,
+      "kind": "text",
+      "y": 993,
+      "box": {
+       "x": 150,
+       "y": 993,
+       "w": 124,
+       "h": 16
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "row of commercial supporter logos (last.fm, 90.5 the night, Universal Music Group, ACRCloud) mid first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 669,
+      "box": {
+       "x": 658,
+       "y": 669,
+       "w": 160,
+       "h": 60
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "last.fm logo in the supporter logo row",
+      "valid": true,
+      "kind": "image",
+      "y": 679,
+      "box": {
+       "x": 188,
+       "y": 679,
+       "w": 160,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "Sponsored by GitHub",
+      "valid": true,
+      "kind": "text",
+      "y": 993,
+      "box": {
+       "x": 150,
+       "y": 993,
+       "w": 124,
+       "h": 16
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 14,
+      "box": {
+       "x": 751,
+       "y": 14,
+       "w": 79,
+       "h": 42
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "end user donations",
+      "valid": true,
+      "kind": "link",
+      "y": 563,
+      "box": {
+       "x": 784,
+       "y": 563,
+       "w": 152,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 14,
+      "box": {
+       "x": 751,
+       "y": 14,
+       "w": 79,
+       "h": 42
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "end user donations",
+      "valid": true,
+      "kind": "link",
+      "y": 563,
+      "box": {
+       "x": 784,
+       "y": 563,
+       "w": 152,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "We encourage all data users to contribute to the data gathering process",
+      "valid": true,
+      "kind": "text",
+      "y": 220,
+      "box": {
+       "x": 150,
+       "y": 220,
+       "w": 1138,
+       "h": 67
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Sign up",
+      "valid": true,
+      "kind": "link",
+      "y": 14,
+      "box": {
+       "x": 1050,
+       "y": 14,
+       "w": 82,
+       "h": 42
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "Sign up"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "Sign up",
+      "valid": true,
+      "kind": "link",
+      "y": 14,
+      "box": {
+       "x": 1050,
+       "y": 14,
+       "w": 82,
+       "h": 42
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "orange filled 'Sign up' button top right of the header; hero has only inline text links and carousel arrows",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "Sign up"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "Sign up"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "commercial supporters are asked to support us",
+      "valid": true,
+      "kind": "text",
+      "y": 220,
+      "box": {
+       "x": 150,
+       "y": 220,
+       "w": 1138,
+       "h": 67
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "To find out more about our datasets",
+      "valid": true,
+      "kind": "text",
+      "y": 299,
+      "box": {
+       "x": 150,
+       "y": 299,
+       "w": 596,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "commercial supporters are asked to support us in order to help fund the project",
+      "valid": true,
+      "kind": "text",
+      "y": 220,
+      "box": {
+       "x": 150,
+       "y": 220,
+       "w": 1138,
+       "h": 67
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "To find out more about our datasets",
+      "valid": true,
+      "kind": "text",
+      "y": 299,
+      "box": {
+       "x": 150,
+       "y": 299,
+       "w": 596,
+       "h": 21
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "status": "agreed",
+   "value": "institutions"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "transparent finances",
+      "valid": true,
+      "kind": "link",
+      "y": 563,
+      "box": {
+       "x": 456,
+       "y": 563,
+       "w": 163,
+       "h": 21
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l30",
+      "quote": "Finances",
+      "valid": true,
+      "kind": "link",
+      "y": 858,
+      "box": {
+       "x": 540,
+       "y": 858,
+       "w": 53,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "transparent finances",
+      "valid": true,
+      "kind": "link",
+      "y": 563,
+      "box": {
+       "x": 456,
+       "y": 563,
+       "w": 163,
+       "h": 21
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l30",
+      "quote": "Finances",
+      "valid": true,
+      "kind": "link",
+      "y": 858,
+      "box": {
+       "x": 540,
+       "y": 858,
+       "w": 53,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l31",
+      "quote": "Archived Annual Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 883,
+      "box": {
+       "x": 540,
+       "y": 883,
+       "w": 145,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l31",
+      "quote": "Archived Annual Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 883,
+      "box": {
+       "x": 540,
+       "y": 883,
+       "w": 145,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l24",
+      "quote": "Team",
+      "valid": true,
+      "kind": "link",
+      "y": 921,
+      "box": {
+       "x": 150,
+       "y": 921,
+       "w": 31,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l24",
+      "quote": "Team",
+      "valid": true,
+      "kind": "link",
+      "y": 921,
+      "box": {
+       "x": 150,
+       "y": 921,
+       "w": 31,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "small MusicBrainz Picard logo slide with left and right arrows, centre of page",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "centre of first screen: slide carousel of project logos (MusicBrainz Picard) with previous/next arrows, below the welcome text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "Picard software logo on a white page",
+      "valid": true,
+      "kind": "image",
+      "y": 333,
+      "box": {
+       "x": 592,
+       "y": 333,
+       "w": 256,
+       "h": 126
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "graphic"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "MusicBrainz Picard software logo, the largest image on the first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 333,
+      "box": {
+       "x": 592,
+       "y": 333,
+       "w": 256,
+       "h": 126
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "graphic"
+   },
+   "status": "agreed",
+   "value": "graphic"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Plain text page with no photos at all; the only imagery is project logos in a carousel and sponsor logos.",
+   "Sign up and Sign in are account functions for data users, so the main button is not a donation or volunteer ask.",
+   "Funding model is explicit: free for non-commercial use, commercial users asked to pay; no code captures this tiering.",
+   "Hero carousel slides advertise sibling software projects (Picard), not the foundation's impact.",
+   "Page is only 1036 px tall; footer link grid starts on the first screen."
+  ],
+  "coder_b": [
+   "The first screen explains the funding model in prose: data is free for non-commercial use, and commercial users are asked to pay as supporters.",
+   "The carousel shows the organisation's software products (a music tagger) rather than people or programmes; the homepage reads like a tech project landing page.",
+   "Volunteers are presented as the producers of the core product (data 'gathered by volunteers and verified by peer review'), not as helpers of a programme.",
+   "Transparency is stated as a belief in the text ('believes in transparent finances') in addition to the finance links.",
+   "The menu offers account 'Sign up' and 'Sign in' as the most prominent buttons, with a 'Shop' link in the footer.",
+   "mission_statement coded true on 'a non-profit that believes in free, open access to data': an identity line, but it uses the framing word 'believes'."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

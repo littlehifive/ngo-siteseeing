@@ -1,12 +1,13 @@
 {
  "site_id": "orwellfoundation",
  "scope": {
-  "in_scope": true,
+  "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Literary charity running prizes, a youth prize and events: b13 says it promotes Orwell's values and raises funds by donations; not a grantmaker (borderline on social impact).",
-   "coder_b": "Donor-funded charity running its own programmes (prizes, events, a youth prize): b13 says it raises all its funding through grants, sponsorship and donations, so despite the name it is not a grantmaking foundation; a borderline cultural charity rather than a development NGO."
-  }
+   "coder_a": "Literary prize body: b13 says it promotes Orwell's values and b15 describes its writing prizes, with no stated social purpose such as inclusion, poverty or rights.",
+   "coder_b": "Literary-prize and events body: b15 says it works through the Orwell Prizes, an events programme and a Youth Prize, and b13 states its purpose as promoting Orwell's values rather than a social aim."
+  },
+  "excluded_as": "other"
  },
  "codes": {
   "headline": {
@@ -15,7 +16,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "large white and red text drawn inside the hero banner image on the left",
+     "note": "largest text in the hero banner image, left side, with '2nd Dec' in large red type; not in Blocks",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -27,7 +28,7 @@
     },
     {
      "ref": "s0",
-     "note": "large white and red type drawn inside the hero image i1, upper left of the image panel: 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec'",
+     "note": "large white and red text 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec' drawn in the hero image at left centre, larger than the 'THE ORWELL FOUNDATION' masthead",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -52,7 +53,7 @@
    "evidence": [
     {
      "ref": "b15",
-     "quote": "our stimulating events programme",
+     "quote": "the prestigious Orwell Prizes, our stimulating events programme, or our innovative Youth Prize",
      "kind": "text",
      "box": {
       "x": 169,
@@ -89,29 +90,10 @@
    ]
   },
   "says_where": {
-   "status": "refereed",
-   "reason": "b27 'Orwell Prize winners announced at ceremony at University College London' is a news item about the organisation's own work (the Orwell Prize) that names a place, which the include rule counts.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b27",
-     "quote": "Orwell Prize winners announced at ceremony at University College London",
-     "kind": "text",
-     "box": {
-      "x": 169,
-      "y": 2245,
-      "w": 317,
-      "h": 72
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "mission_statement": {
    "status": "agreed",
@@ -120,7 +102,7 @@
    "evidence": [
     {
      "ref": "b13",
-     "quote": "The Orwell Foundation exists to promote George Orwell's values of bravery, integrity, decency and fidelity to truth.",
+     "quote": "exists to promote George Orwell's values of bravery, integrity, decency and fidelity to truth",
      "kind": "text",
      "box": {
       "x": 924,
@@ -150,49 +132,25 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "banner 'The Orwell Prizes entries open 2nd Dec'",
+     "note": "hero banner announcing that Orwell Prize entries open on 2 December",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "Sign up to our newsletter for announcements",
-     "kind": "text",
-     "box": {
-      "x": 160,
-      "y": 775,
-      "w": 630,
-      "h": 22
      },
      "position": "first_screen"
     },
     {
      "ref": "s0",
-     "note": "hero image announces 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec'",
+     "note": "hero graphic announces 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec'",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "Sign up to our newsletter for announcements",
-     "kind": "text",
-     "box": {
-      "x": 160,
-      "y": 775,
-      "w": 630,
-      "h": 22
      },
      "position": "first_screen"
     }
@@ -279,7 +237,7 @@
     },
     {
      "ref": "i12",
-     "note": "UCL, Political Quarterly, A M Heath, Argus and Centre for Homelessness Impact logos",
+     "note": "UCL logo in a row of five sponsor and partner logos",
      "kind": "image",
      "box": {
       "x": 320,
@@ -302,20 +260,8 @@
      "position": "lower"
     },
     {
-     "ref": "i11",
-     "note": "Political Quarterly logo in the sponsors and partners row",
-     "kind": "image",
-     "box": {
-      "x": 169,
-      "y": 4036,
-      "w": 99,
-      "h": 62
-     },
-     "position": "lower"
-    },
-    {
      "ref": "i12",
-     "note": "UCL logo; row continues with A.M. Heath, Argus and Centre for Homelessness Impact logos",
+     "note": "UCL logo in a row of five sponsor and partner logos (Political Quarterly, UCL, A.M. Heath, Argus, Centre for Homelessness Impact)",
      "kind": "image",
      "box": {
       "x": 320,
@@ -351,26 +297,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b6",
-     "quote": "Donate today",
-     "kind": "text",
-     "box": {
-      "x": 1192,
-      "y": 150,
-      "w": 70,
-      "h": 42
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l6",
-     "quote": "DONATE",
+     "ref": "l4",
+     "quote": "DONATE TODAY",
      "kind": "link",
      "box": {
-      "x": 625,
-      "y": 271,
-      "w": 122,
-      "h": 49
+      "x": 1182,
+      "y": 117,
+      "w": 89,
+      "h": 111
      },
      "position": "first_screen"
     },
@@ -397,6 +331,18 @@
       "h": 49
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b13",
+     "quote": "Join us as a Friend or Patron today.",
+     "kind": "text",
+     "box": {
+      "x": 924,
+      "y": 431,
+      "w": 312,
+      "h": 272
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -418,13 +364,13 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b12",
-     "quote": "Sign up to our newsletter for announcements",
-     "kind": "text",
+     "ref": "l8",
+     "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS",
+     "kind": "link",
      "box": {
-      "x": 160,
+      "x": 154,
       "y": 775,
-      "w": 630,
+      "w": 644,
       "h": 22
      },
      "position": "first_screen"
@@ -435,20 +381,20 @@
      "kind": "link",
      "box": {
       "x": 154,
-      "y": 769,
+      "y": 775,
       "w": 644,
-      "h": 36
+      "h": 22
      },
      "position": "first_screen"
     },
     {
-     "ref": "b17",
-     "quote": "Sign up to our newsletter",
-     "kind": "text",
+     "ref": "l18",
+     "quote": "SUBSCRIBE TO ORWELL DAILY",
+     "kind": "link",
      "box": {
       "x": 924,
-      "y": 976,
-      "w": 231,
+      "y": 2507,
+      "w": 297,
       "h": 19
      },
      "position": "lower"
@@ -456,13 +402,7 @@
    ]
   },
   "primary_cta": {
-   "status": "refereed",
-   "reason": "On s0 the hero's only call to action is the wide white-on-black bar l8 'SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS'; 'DONATE TODAY' (b6) is a small outlined box in the header chrome, and a header button wins only when the hero has no button.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "value": "subscribe",
    "label": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS",
    "evidence": [
@@ -472,15 +412,27 @@
      "kind": "link",
      "box": {
       "x": 154,
-      "y": 769,
+      "y": 775,
       "w": 644,
-      "h": 36
+      "h": 22
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l8",
+     "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS",
+     "kind": "link",
+     "box": {
+      "x": 154,
+      "y": 775,
+      "w": 644,
+      "h": 22
      },
      "position": "first_screen"
     },
     {
      "ref": "s0",
-     "note": "black bar with white caps text across the bottom of the hero image is the only call to action in the hero; 'DONATE TODAY' is an outlined box in the header band",
+     "note": "black bar with white caps across the bottom of the hero image; the outlined 'DONATE TODAY' box sits in the red masthead",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -497,40 +449,40 @@
    "value": "general",
    "evidence": [
     {
-     "ref": "b15",
-     "quote": "Welcome to the official website of The Orwell Foundation",
+     "ref": "b13",
+     "quote": "Join us as a Friend or Patron today.",
      "kind": "text",
      "box": {
-      "x": 169,
-      "y": 1026,
-      "w": 711,
-      "h": 103
+      "x": 924,
+      "y": 431,
+      "w": 312,
+      "h": 272
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b36",
-     "quote": "we publish a wide range of resources by and about George Orwell",
+     "ref": "b13",
+     "quote": "The Orwell Foundation exists to promote George Orwell's values",
      "kind": "text",
      "box": {
-      "x": 169,
-      "y": 2908,
-      "w": 689,
-      "h": 75
+      "x": 924,
+      "y": 431,
+      "w": 312,
+      "h": 272
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b21",
-     "quote": "News and events",
-     "kind": "text",
+     "ref": "l5",
+     "quote": "RESOURCES",
+     "kind": "link",
      "box": {
-      "x": 169,
-      "y": 1953,
-      "w": 223,
-      "h": 22
+      "x": 455,
+      "y": 271,
+      "w": 170,
+      "h": 49
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -553,42 +505,25 @@
    "evidence": []
   },
   "hero_media": {
-   "status": "agreed",
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "black and white photo of two men at a microphone with text over it, left two-thirds below the header",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i1",
-     "note": "725x448 black-and-white photo of two men at a microphone with large promotional type overlaid; larger than the dark text panel beside it",
-     "kind": "image",
-     "box": {
-      "x": 154,
-      "y": 393,
-      "w": 725,
-      "h": 448
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "officials",
+   "value": "people_other",
    "evidence": [
     {
      "ref": "s0",
-     "note": "two older men speaking at a microphone at an event",
+     "note": "two men speaking at a prize event; no stated role",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -600,7 +535,7 @@
     },
     {
      "ref": "i1",
-     "note": "a man speaking at a microphone at what looks like a prize ceremony, another man behind; speakers' roles not stated",
+     "note": "black-and-white photo of two older men at a microphone, one speaking, roles not stated, overlaid with 'Entries open' text",
      "kind": "image",
      "box": {
       "x": 154,
@@ -618,20 +553,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i1",
-     "note": "photo of two men at a prize event microphone",
-     "kind": "image",
+     "ref": "s0",
+     "note": "photo of two men at a microphone in the hero banner",
+     "kind": "segment",
      "box": {
-      "x": 154,
-      "y": 393,
-      "w": 725,
-      "h": 448
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i1",
-     "note": "two men at a microphone in the hero image",
+     "note": "photo of two men speaking at a microphone",
      "kind": "image",
      "box": {
       "x": 154,
@@ -643,7 +578,7 @@
     },
     {
      "ref": "i2",
-     "note": "archive photo of George Orwell at a BBC microphone",
+     "note": "black-and-white photo of George Orwell at a BBC microphone",
      "kind": "image",
      "box": {
       "x": 169,
@@ -655,7 +590,7 @@
     },
     {
      "ref": "i4",
-     "note": "collage of portrait photos of the prize judges",
+     "note": "collage of judges' portrait photos",
      "kind": "image",
      "box": {
       "x": 546,
@@ -682,23 +617,24 @@
  },
  "observations": {
   "coder_a": [
-   "Culture and writing prize organisation: the people served are writers and readers, so says_who and outcome codes mostly do not apply.",
-   "Content is mostly about George Orwell himself (quote under the title, book covers, resources), a brand-heritage framing that no code captures.",
-   "Membership-style ask ('Become a Friend or Patron') is distinct from donation and volunteering.",
-   "Substack newsletter links appear three times; sponsor logos are institutional (a university, a publisher, a literary agency)."
+   "Identity is carried by a George Orwell quotation under the site name and by Orwell's portrait and book covers; the homepage is heavily about the author's legacy.",
+   "Sections for Orwell's resources, popular books and a Friend or Patron membership banner sell the brand rather than describe an impact.",
+   "Three-tier header: the organisation, the Prizes and the Youth Prize are separate sub-sites in the top bar.",
+   "Page is cut off in the capture: the newsletter embed renders blank white boxes."
   ],
   "coder_b": [
-   "The page is built around a namesake founder figure (George Orwell): a tagline quote from him, his photos, his books and essays. Heritage or namesake branding is not captured by any code.",
-   "Paid supporter tiers ('Friend or Patron') are the main ask after donating: a membership-style giving scheme that is neither donate_ask's one-off gift nor volunteering.",
-   "Much of the homepage is free content for readers (Orwell resources, essays, a book shelf, a Substack 'Orwell Daily'), so the site works as a content library more than a programme showcase.",
-   "Hero subject was a judgement call: a speaker at a prize ceremony could be a winner, a judge or a leader; I coded officials for 'a speech', but the codebook has no option for prize winners or cultural participants.",
-   "Scope is borderline: a literary prize and education charity fits none of the exclusions, but it is a cultural charity rather than a programme-delivery or advocacy NGO in the development sense."
+   "The tagline is a quote from the namesake author ('What I have most wanted to do... is to make political writing into an art'), a legacy framing no code captures.",
+   "Authority rests on the estate, not on results: 'officially licensed by the Orwell Estate' and 'the only website officially sanctioned by the Orwell Estate'.",
+   "The first screen states how the organisation is funded ('raise all of our funding through grants, sponsorship and individual donations'), a funding-model disclosure that is not financials.",
+   "Giving is offered as a 'Friend or Patron' membership, and the header tabs switch between three sub-brands (Foundation, Prizes, Youth Prize).",
+   "Much of the page is cultural content (resources, a 'Popular Orwell books' shelf, a daily Substack), so the homepage works as an author archive as much as a charity page.",
+   "The newsletter panels in s1 (right column) and in the s2 footer are blank white boxes, probably embedded forms that did not render; coded from Blocks and Links."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,0 +1,79 @@
+{
+  "site_id": "yorkcivictrust",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Heritage charity: b43 says it has worked for over 80 years to protect York's heritage, and b45 names conservation, education and advocacy; registered charity 229336 (b49)."},
+  "codes": {
+    "headline": {"value": "Care about York?", "evidence": [{"ref": "b8", "quote": "Care about York?"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b43", "quote": "protect York’s heritage"},
+      {"ref": "b44", "quote": "We champion the city’s historic spaces"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Use our new interactive map to find your next historical hero."},
+      {"ref": "b45", "quote": "Through conservation, education and advocacy"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "logo reads 'York Civic Trust'"},
+      {"ref": "b8", "quote": "Care about York?"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b8", "quote": "Care about York?"},
+      {"ref": "b9", "quote": "Join the people shaping its future."}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "i3", "note": "photo of a plaque reading 'York Civic Trust was founded here on 18th July 1946', legible in s1"},
+      {"ref": "b43", "quote": "For over 80 years, York Civic Trust has worked"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l32", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "join", "label": "Get Involved", "evidence": [
+      {"ref": "l8", "quote": "Get Involved"},
+      {"ref": "b9", "quote": "Join the people shaping its future."}
+    ]},
+    "primary_audience": {"value": "supporters", "evidence": [
+      {"ref": "b9", "quote": "Join the people shaping its future."},
+      {"ref": "l4", "quote": "Join Us"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i10", "note": "full-width background video (1440x617) of an aerial flight over York behind the headline"}
+    ]},
+    "hero_subject": {"value": "place", "evidence": [
+      {"ref": "s0", "note": "aerial view of central York with Clifford's Tower, the river and the Minster; no people visible"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "photo of St Sampson's Church with a cyclist and passers-by on the pavement"},
+      {"ref": "i5", "note": "photo of a brick building on Dalton Terrace with two women walking past"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage is built around heritage discovery content (an interactive map of 'historic people and places', a 'Plaque of the week' and a 'Historic place of the week') rather than around the Trust's own results.",
+    "Membership is the main ask: 'Join Us' sits top right, 'My Account' implies a members' area, and the hero asks visitors to join, while 'Donate' appears only in the footer.",
+    "For a heritage charity I counted 'York's heritage' and 'the city's historic spaces' as says_who, by analogy with the habitat rule for environmental charities; the codebook does not say how heritage charities are handled.",
+    "says_what rests on weak evidence (an interactive map and 'conservation, education and advocacy'); the plaque scheme is shown but never described as the Trust's activity.",
+    "A 'Saved' badge on the St Sampson's Church card is ambiguous (a building rescued, or a bookmark state), so I did not count it as an outcome.",
+    "People appear only incidentally (passers-by in building photos); the visual identity is buildings, maps and aerial views of the city."
+  ]
+}

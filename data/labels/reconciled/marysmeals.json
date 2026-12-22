@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b17 says it provides school meals to children in the world's poorest communities."
+   "reason": "Programme-delivery NGO: b17 says it provides school meals to children in the poorest communities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b17 says it provides school meals to children in poor communities, and b84 shows a registered Scottish charity."
+   "reason": "Programme-delivery NGO: b17 'Mary’s Meals provides life-changing school meals to children living in some of the world’s poorest communities', funded by donations (l10, b77).",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large white text drawn in the hero banner image, left side; image alt reads 'Feed A Child this Christmas Header'",
+      "note": "white text on the hero banner, upper left; drawn in the hero image and not in Blocks",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "'Feed a child this Christmas' drawn in large white type inside the hero image, left half, under a star graphic",
+      "note": "large white text 'Feed a child this Christmas' drawn in the hero image, left half, over a starry blue background",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -99,20 +101,6 @@
        "h": 135
       },
       "position": "lower"
-     },
-     {
-      "ref": "b17",
-      "quote": "brings hungry children into the classroom",
-      "valid": true,
-      "kind": "text",
-      "y": 953,
-      "box": {
-       "x": 88,
-       "y": 953,
-       "w": 779,
-       "h": 135
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -128,7 +116,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "providing 25 million life-changing school meals to children who need them most",
+      "quote": "providing 25 million life-changing school meals to children",
       "valid": true,
       "kind": "text",
       "y": 641,
@@ -139,6 +127,20 @@
        "h": 63
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "Mary’s Meals provides life-changing school meals",
+      "valid": true,
+      "kind": "text",
+      "y": 953,
+      "box": {
+       "x": 88,
+       "y": 953,
+       "w": 779,
+       "h": 135
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -189,7 +191,7 @@
     "evidence": [
      {
       "ref": "b56",
-      "quote": "Africa, Asia, Latin America, the Caribbean and the Middle East",
+      "quote": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East",
       "valid": true,
       "kind": "text",
       "y": 2204,
@@ -198,20 +200,6 @@
        "y": 2204,
        "w": 1248,
        "h": 54
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "a school in Zambia",
-      "valid": true,
-      "kind": "text",
-      "y": 1732,
-      "box": {
-       "x": 424,
-       "y": 1732,
-       "w": 258,
-       "h": 92
       },
       "position": "lower"
      }
@@ -223,6 +211,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b56",
+      "quote": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East",
+      "valid": true,
+      "kind": "text",
+      "y": 2204,
+      "box": {
+       "x": 88,
+       "y": 2204,
+       "w": 1248,
+       "h": 54
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b28",
       "quote": "serve daily meals at a school in Zambia",
       "valid": true,
@@ -233,20 +235,6 @@
        "y": 1732,
        "w": 258,
        "h": 92
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b56",
-      "quote": "across Africa, Asia, Latin America, the Caribbean and the Middle East",
-      "valid": true,
-      "kind": "text",
-      "y": 2204,
-      "box": {
-       "x": 88,
-       "y": 2204,
-       "w": 1248,
-       "h": 54
       },
       "position": "lower"
      }
@@ -281,7 +269,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "'Feed a child this Christmas' with orange 'Get Involved' button beneath",
+      "note": "hero headline 'Feed a child this Christmas' is an appeal to give",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -294,16 +282,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l12",
-      "quote": "GET INVOLVED",
+      "ref": "b14",
+      "quote": "join supporters around the world",
       "valid": true,
-      "kind": "link",
-      "y": 745,
+      "kind": "text",
+      "y": 641,
       "box": {
-       "x": 616,
-       "y": 745,
-       "w": 208,
-       "h": 40
+       "x": 108,
+       "y": 641,
+       "w": 1224,
+       "h": 63
       },
       "position": "first_screen"
      }
@@ -315,7 +303,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero headline 'Feed a child this Christmas' with an orange GET INVOLVED button below",
+      "note": "hero headline 'Feed a child this Christmas', an appeal to give",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -328,16 +316,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l12",
-      "quote": "GET INVOLVED",
+      "ref": "b14",
+      "quote": "join supporters around the world",
       "valid": true,
-      "kind": "link",
-      "y": 745,
+      "kind": "text",
+      "y": 641,
       "box": {
-       "x": 616,
-       "y": 745,
-       "w": 208,
-       "h": 40
+       "x": 108,
+       "y": 641,
+       "w": 1224,
+       "h": 63
       },
       "position": "first_screen"
      }
@@ -368,7 +356,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "more than 3 million children every school day"
+    "value": "We are already serving more than 3 million children every school day"
    },
    "coder_b": {
     "type": "presence",
@@ -395,7 +383,7 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "more than 3 million children every school day"
+   "value": "We are already serving more than 3 million children every school day"
   },
   "claim_places": {
    "coder_a": {
@@ -403,7 +391,7 @@
     "evidence": [
      {
       "ref": "b56",
-      "quote": "works in 16 countries",
+      "quote": "16 countries",
       "valid": true,
       "kind": "text",
       "y": 2204,
@@ -418,7 +406,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
+    "value": "Mary's Meals works in 16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
    },
    "coder_b": {
     "type": "presence",
@@ -440,12 +428,12 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "Mary's Meals works in 16 countries"
+    "value": "works in 16 countries"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
+   "value": "Mary's Meals works in 16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
   },
   "claim_age": {
    "coder_a": {
@@ -501,31 +489,16 @@
   "outcome_claim": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b17",
-      "quote": "Our meals make it possible for hungry children to come to school",
-      "valid": true,
-      "kind": "text",
-      "y": 953,
-      "box": {
-       "x": 88,
-       "y": 953,
-       "w": 779,
-       "h": 135
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b17",
-      "quote": "Our meals make it possible for hungry children to come to school and give them the energy they need to concentrate and participate in class",
+      "quote": "Our meals make it possible for hungry children to come to school and give them the energy they need to concentrate and participate in class.",
       "valid": true,
       "kind": "text",
       "y": 953,
@@ -541,39 +514,37 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ev_story": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "A decade of service - Fatness' story",
+      "ref": "b33",
+      "quote": "When there’s no food at home, hunger makes it difficult for Bright to concentrate at school.",
       "valid": true,
       "kind": "text",
-      "y": 1665,
+      "y": 1732,
       "box": {
-       "x": 424,
-       "y": 1665,
-       "w": 211,
-       "h": 54
+       "x": 743,
+       "y": 1732,
+       "w": 270,
+       "h": 145
       },
       "position": "lower"
      },
      {
-      "ref": "b32",
-      "quote": "Bright’s hope – to learn without hunger",
+      "ref": "l16",
+      "quote": "READ MORE ABOUT BRIGHT’S HOPE",
       "valid": true,
-      "kind": "text",
-      "y": 1665,
+      "kind": "link",
+      "y": 1839,
       "box": {
        "x": 743,
-       "y": 1665,
-       "w": 237,
-       "h": 54
+       "y": 1839,
+       "w": 154,
+       "h": 40
       },
       "position": "lower"
      }
@@ -585,20 +556,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "A decade of service - Fatness' story",
-      "valid": true,
-      "kind": "text",
-      "y": 1665,
-      "box": {
-       "x": 424,
-       "y": 1665,
-       "w": 211,
-       "h": 54
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b32",
       "quote": "Bright’s hope – to learn without hunger",
       "valid": true,
@@ -609,6 +566,20 @@
        "y": 1665,
        "w": 237,
        "h": 54
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "hunger makes it difficult for Bright to concentrate at school",
+      "valid": true,
+      "kind": "text",
+      "y": 1732,
+      "box": {
+       "x": 743,
+       "y": 1732,
+       "w": 270,
+       "h": 145
       },
       "position": "lower"
      }
@@ -623,9 +594,24 @@
   "ev_activity_numbers": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "25 million life-changing school meals",
+      "valid": true,
+      "kind": "text",
+      "y": 641,
+      "box": {
+       "x": 108,
+       "y": 641,
+       "w": 1224,
+       "h": 63
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -633,9 +619,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "ev_outcome_numbers": {
    "coder_a": {
@@ -793,6 +777,20 @@
       "position": "first_screen"
      },
      {
+      "ref": "b77",
+      "quote": "Please give what you can today.",
+      "valid": true,
+      "kind": "text",
+      "y": 3330,
+      "box": {
+       "x": 546,
+       "y": 3330,
+       "w": 347,
+       "h": 35
+      },
+      "position": "lower"
+     },
+     {
       "ref": "l29",
       "quote": "DONATE NOW",
       "valid": true,
@@ -850,16 +848,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b64",
-      "quote": "Volunteer",
+      "ref": "b65",
+      "quote": "Become a Mary’s Meals volunteer",
       "valid": true,
       "kind": "text",
-      "y": 2782,
+      "y": 2849,
       "box": {
        "x": 421,
-       "y": 2782,
-       "w": 99,
-       "h": 32
+       "y": 2849,
+       "w": 262,
+       "h": 92
       },
       "position": "lower"
      }
@@ -885,16 +883,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b64",
-      "quote": "Volunteer",
+      "ref": "b65",
+      "quote": "Become a Mary’s Meals volunteer",
       "valid": true,
       "kind": "text",
-      "y": 2782,
+      "y": 2849,
       "box": {
        "x": 421,
-       "y": 2782,
-       "w": 99,
-       "h": 32
+       "y": 2849,
+       "w": 262,
+       "h": 92
       },
       "position": "lower"
      }
@@ -943,7 +941,7 @@
      }
     ],
     "value": "donate",
-    "label": "Get Involved"
+    "label": "GET INVOLVED"
    },
    "coder_b": {
     "type": "category",
@@ -964,7 +962,7 @@
      },
      {
       "ref": "s0",
-      "note": "orange GET INVOLVED button centred under the hero, linking to the 'Feed a child this Christmas' giving campaign",
+      "note": "large orange 'GET INVOLVED' button centred under the hero; it goes to the 'feed a child this Christmas' giving campaign",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -978,29 +976,43 @@
      }
     ],
     "value": "donate",
-    "label": "GET INVOLVED"
+    "label": "Get Involved"
    },
    "status": "agreed",
    "value": "donate",
-   "label": "Get Involved"
+   "label": "GET INVOLVED"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b77",
-      "quote": "Please give what you can today.",
+      "ref": "b14",
+      "quote": "join supporters around the world",
       "valid": true,
       "kind": "text",
-      "y": 3330,
+      "y": 641,
       "box": {
-       "x": 546,
-       "y": 3330,
-       "w": 347,
-       "h": 35
+       "x": 108,
+       "y": 641,
+       "w": 1224,
+       "h": 63
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "l10",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 110,
+      "box": {
+       "x": 1095,
+       "y": 110,
+       "w": 116,
+       "h": 40
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1009,32 +1021,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b76",
-      "quote": "It costs just £19.15 to feed a child in a place of education for a whole school year.",
+      "ref": "s0",
+      "note": "Christmas giving appeal with Donate and Fundraise buttons and a campaign button",
       "valid": true,
-      "kind": "text",
-      "y": 3223,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 183,
-       "y": 3223,
-       "w": 1073,
-       "h": 84
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
-     },
-     {
-      "ref": "b77",
-      "quote": "Please give what you can today.",
-      "valid": true,
-      "kind": "text",
-      "y": 3330,
-      "box": {
-       "x": 546,
-       "y": 3330,
-       "w": 347,
-       "h": 35
-      },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1079,35 +1077,65 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l33",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 3644,
+      "box": {
+       "x": 412,
+       "y": 3644,
+       "w": 80,
+       "h": 21
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l33",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 3644,
+      "box": {
+       "x": 412,
+       "y": 3644,
+       "w": 80,
+       "h": 21
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "wide banner with a starry blue background and a photo of a smiling girl eating from a plate on the right",
+      "ref": "s0",
+      "note": "wide banner: smiling child eating from a plate, right third, over a starry blue background with the headline",
       "valid": true,
-      "kind": "image",
-      "y": 160,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 160,
+       "y": 0,
        "w": 1440,
-       "h": 450
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1119,7 +1147,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "wide hero photo of a smiling child eating from a plate on the right, starry blue background with headline on the left",
+      "note": "full-width hero photo of a smiling girl eating from a plate, headline text on the left",
       "valid": true,
       "kind": "image",
       "y": 160,
@@ -1142,16 +1170,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "smiling young girl eating a meal with a spoon",
+      "ref": "s0",
+      "note": "smiling child eating a meal",
       "valid": true,
-      "kind": "image",
-      "y": 160,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 160,
+       "y": 0,
        "w": 1440,
-       "h": 450
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1163,7 +1191,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "a young child eating a school meal with a spoon, smiling at the camera",
+      "note": "a young girl eating a school meal with a spoon",
       "valid": true,
       "kind": "image",
       "y": 160,
@@ -1187,28 +1215,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "photo of a smiling girl eating a school meal",
-      "valid": true,
-      "kind": "image",
-      "y": 160,
-      "box": {
-       "x": 0,
-       "y": 160,
-       "w": 1440,
-       "h": 450
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i1",
-      "note": "smiling child eating a meal",
+      "note": "smiling child eating a school meal in the hero banner",
       "valid": true,
       "kind": "image",
       "y": 160,
@@ -1222,7 +1229,42 @@
      },
      {
       "ref": "i2",
-      "note": "group of children looking out of a school building window",
+      "note": "group of children looking out of a window",
+      "valid": true,
+      "kind": "image",
+      "y": 923,
+      "box": {
+       "x": 931,
+       "y": 923,
+       "w": 421,
+       "h": 316
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "girl eating a meal",
+      "valid": true,
+      "kind": "image",
+      "y": 160,
+      "box": {
+       "x": 0,
+       "y": 160,
+       "w": 1440,
+       "h": 450
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "children looking out over a school shelter wall",
       "valid": true,
       "kind": "image",
       "y": 923,
@@ -1248,28 +1290,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "young girl eating a meal",
-      "valid": true,
-      "kind": "image",
-      "y": 160,
-      "box": {
-       "x": 0,
-       "y": 160,
-       "w": 1440,
-       "h": 450
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i1",
-      "note": "young child, apparently under 10, eating from a plate",
+      "note": "child eating a meal in the hero banner",
       "valid": true,
       "kind": "image",
       "y": 160,
@@ -1283,7 +1304,42 @@
      },
      {
       "ref": "i2",
-      "note": "group of young schoolchildren at a window",
+      "note": "group of children at a school building",
+      "valid": true,
+      "kind": "image",
+      "y": 923,
+      "box": {
+       "x": 931,
+       "y": 923,
+       "w": 421,
+       "h": 316
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "girl of about six eating",
+      "valid": true,
+      "kind": "image",
+      "y": 160,
+      "box": {
+       "x": 0,
+       "y": 160,
+       "w": 1440,
+       "h": 450
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "group of young children at a school",
       "valid": true,
       "kind": "image",
       "y": 923,
@@ -1323,19 +1379,18 @@
  },
  "observations": {
   "coder_a": [
-   "First screen is a seasonal appeal (Christmas); the permanent description of the charity starts only below the fold under 'What we do'.",
-   "Headline is drawn inside the banner image, so it is not in the text blocks.",
-   "Single unit cost (GBP 19.15 per child per school year) is repeated twice and anchors the donation ask.",
-   "Story teasers show named individuals (a volunteer cook, a pupil, a teacher) with portrait photos.",
-   "Hero 'Get Involved' button points to a Christmas giving campaign; coded as donate because of the target, although the label is generic.",
-   "Footer 'Our People' link target not clearly leadership; not counted. Tagline 'a simple solution to world hunger' in the logo lockup."
+   "Hero is a seasonal Christmas banner with the headline drawn into the image; the logo carries the tagline 'a simple solution to world hunger'.",
+   "A unit-cost appeal (GBP 19.15 feeds a child for a school year) appears twice, once in the intro and again in a closing donate panel.",
+   "News cards act as stories: profiles of a pupil, a volunteer cook and a teacher, each with a portrait.",
+   "Country selector sends the Donate button to a country chooser, an international-organisation feature.",
+   "Whistleblowing, safeguarding and fraud-awareness links in the footer are a transparency cluster the codebook does not capture."
   ],
   "coder_b": [
-   "A seasonal, time-bound giving campaign ('Feed a child this Christmas') takes over the whole first screen. The hero button is labelled 'GET INVOLVED' but links to the giving campaign, so I coded primary_cta as donate.",
-   "Unit-cost framing ('It costs just £19.15 to feed a child ... for a whole school year') appears twice and is the closing donor pitch. Cost-per-beneficiary is a recurring device that no code captures (claim_money excludes it).",
-   "The footer is dense with governance links (Whistleblowing, Safeguarding, Fraud Awareness, Modern Slavery Policy, Environmental statement), but there is no financials or annual-report link. 'Resources' and 'Our People' were not counted because their labels are not listed.",
-   "Volunteer cooks from the communities served are the heroes of the stories ('Fatness has helped serve daily meals at a school in Zambia'). Community volunteers as deliverers sit between staff and people served.",
-   "'25 million life-changing school meals' is a campaign target ('work towards'), not a delivered count, so I did not code it as an activity number. Donate routes through a country selector and there is a donor account login."
+   "The unit cost is the recurring hook: 'It costs just £19.15' to feed a child for a school year appears in the What we do text and again as the closing donation banner.",
+   "The hero campaign states a target ('working towards providing 25 million life-changing school meals'); a target is not a delivered output, so ev_activity_numbers was coded false.",
+   "Paginated news cards tell community stories from Malawi and Zambia: a volunteer cook, a child and a teacher; only the child's story counts as a served person's story.",
+   "The header carries a one-line positioning tagline, 'a simple solution to world hunger', plus a country selector and account login; Donate routes through the country selector.",
+   "primary_cta was coded donate because the hero 'Get Involved' button goes to the Christmas feeding appeal rather than a general involvement page."
   ]
  },
  "models": {

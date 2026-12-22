@@ -1,49 +1,235 @@
 {
-  "site_id": "itpcglobal",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy coalition: b19 says ITPC is an issue-based coalition advocating for universal treatment access."},
-  "codes": {
-    "headline": {"value": "CREATING LASTING SOLUTIONS THROUGH ROBUST COMMUNITY ENGAGEMENT", "evidence": [{"ref": "b8", "quote": "LASTING SOLUTIONS"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b19", "quote": "We actively advocate for universal treatment access"}]},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "LASTING SOLUTIONS"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": true, "evidence": [{"ref": "b27", "quote": "join over 4,500 activists"}]},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l11", "quote": "Donate"}, {"ref": "b22", "quote": "Donate here!"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b27", "quote": "Sign-up to our email newsletter"}]},
-    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l11", "quote": "Donate"}]},
-    "primary_audience": {"value": "supporters", "evidence": [{"ref": "b23", "quote": "JOIN THE FIGHT!"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [{"ref": "s0", "note": "white line drawing of a person with megaphone and raised fist on black, right half"}]},
-    "hero_subject": {"value": "crowd_action", "evidence": [{"ref": "s0", "note": "line-art activist shouting into a megaphone, fist raised"}]},
-    "people_pictured": {"present": false, "evidence": []},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "itpcglobal",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Advocacy coalition: b19 'We actively advocate for universal treatment access'."
+ },
+ "codes": {
+  "headline": {
+   "value": "CREATINGLASTING SOLUTIONS THROUGH ROBUST COMMUNITY ENGAGEMENT",
+   "evidence": [
+    {
+     "ref": "b8",
+     "quote": "CREATINGLASTING SOLUTIONS"
+    },
+    {
+     "ref": "b9",
+     "quote": "THROUGH ROBUST"
+    },
+    {
+     "ref": "b10",
+     "quote": "COMMUNITY ENGAGEMENT"
+    }
+   ]
   },
-  "observations": [
-    "Hero is a line illustration of an activist with megaphone; no photos of people anywhere above the COVID toolkit thumbnails.",
-    "Four named programme sub-brand logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, Innovation Lab) under Our Work stand in for a description of activities.",
-    "Strategic plan slider below the hero is the only news-like promotion; COVID-19 resources block is a topical content strip.",
-    "Colour-coded headline words (red on 'community engagement') emphasise method rather than who or where."
-  ]
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b19",
+     "quote": "We actively advocate for universal treatment access"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "exploring the lived experience of COVID-19 on access to HIV treatment and care in Malawi"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b27",
+     "quote": "join over 4,500 activists"
+    }
+   ]
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "Donate"
+    },
+    {
+     "ref": "b21",
+     "quote": "every dollar counts"
+    },
+    {
+     "ref": "l19",
+     "quote": "Donate here!"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b27",
+     "quote": "Sign-up to our email newsletter"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b8",
+     "quote": "CREATINGLASTING SOLUTIONS"
+    },
+    {
+     "ref": "b10",
+     "quote": "COMMUNITY ENGAGEMENT"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "label": "Donate",
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "Donate"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "supporters",
+   "evidence": [
+    {
+     "ref": "b27",
+     "quote": "join over 4,500 activists"
+    },
+    {
+     "ref": "b24",
+     "quote": "Join us in the movement"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "illustration",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "black field with white line drawing of a person with a megaphone and raised fist, right half"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "crowd_action",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "line-art figure with megaphone and raised fist, a campaigning pose"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "First screen is a bold black, red and white slogan with line-art illustration and no hero photo; the whole site avoids photographs of people.",
+  "'Our Work' is presented as four branded campaign logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, ITPC Innovation Lab) rather than described activities.",
+  "Resource and toolkit teasers under a COVID-19 heading take the place of news or impact content.",
+  "The donation appeal is aimed at philanthropists and institutional donors ('every dollar counts') and is tied to funding the strategic plan.",
+  "The homepage carries a carousel promoting the 2024-2026 strategic plan."
+ ]
 }

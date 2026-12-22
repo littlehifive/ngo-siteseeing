@@ -1,0 +1,1356 @@
+{
+ "site_id": "ncdhr",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Rights advocacy campaign: b15 says it works in 15 Indian states to end caste-based discrimination against Dalits.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Dalit rights advocacy campaign: b15 says it works to end caste-based discrimination and spread awareness of Dalit rights across 15 Indian states.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "organisation name in white on a red banner image across the top; no other headline text on the first screen, the hero is a drawn video with no text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "National Campaign on Dalit Human Rights",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [],
+    "value": null
+   },
+   "status": "dispute"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "works to spread awareness about Dalit issues and rights",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "header banner reads 'National Campaign on Dalit Human Rights': names Dalits as the people it speaks for",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 15,
+       "y": 0,
+       "w": 1410,
+       "h": 210
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "What we do for Dalit Rights?",
+      "valid": true,
+      "kind": "text",
+      "y": 1160,
+      "box": {
+       "x": 150,
+       "y": 1160,
+       "w": 507,
+       "h": 102
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b19",
+      "quote": "to hold the State accountable for all Human Rights violations committed against Dalits",
+      "valid": true,
+      "kind": "text",
+      "y": 1526,
+      "box": {
+       "x": 150,
+       "y": 1526,
+       "w": 696,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "works to spread awareness about Dalit issues and rights",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "to bring international attention and media coverage to Dalit rights",
+      "valid": true,
+      "kind": "text",
+      "y": 1481,
+      "box": {
+       "x": 150,
+       "y": 1481,
+       "w": 533,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "in 15 states all over India",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "It works in 15 states all over India",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name banner and an illustrated portrait video, no message",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "organisation name in a large red banner above a background video of a sketched portrait of Dr Ambedkar; no other message",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "206400",
+      "valid": true,
+      "kind": "text",
+      "y": 1009,
+      "box": {
+       "x": 670,
+       "y": 1009,
+       "w": 99,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "People Impacted 206400"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "People Impacted 206400",
+      "span": [
+       "b10",
+       "b11"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 999,
+      "box": {
+       "x": 666,
+       "y": 999,
+       "w": 107,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "People Impacted 206400"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "People Impacted 206400"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "in 15 states all over India",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "works in 15 states all over India"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "It works in 15 states all over India",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "It works in 15 states all over India"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "works in 15 states all over India"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "was founded in 1998",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "was founded in 1998",
+      "valid": true,
+      "kind": "text",
+      "y": 1300,
+      "box": {
+       "x": 150,
+       "y": 1300,
+       "w": 734,
+       "h": 71
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Total Volunteers",
+      "valid": true,
+      "kind": "text",
+      "y": 999,
+      "box": {
+       "x": 1142,
+       "y": 999,
+       "w": 115,
+       "h": 15
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b13",
+      "quote": "217",
+      "valid": true,
+      "kind": "text",
+      "y": 1009,
+      "box": {
+       "x": 1181,
+       "y": 1009,
+       "w": 38,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Total Volunteers 217",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 999,
+      "box": {
+       "x": 1142,
+       "y": 999,
+       "w": 115,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "1043",
+      "valid": true,
+      "kind": "text",
+      "y": 1009,
+      "box": {
+       "x": 211,
+       "y": 1009,
+       "w": 57,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Successful projects 1043",
+      "span": [
+       "b8",
+       "b9"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 999,
+      "box": {
+       "x": 173,
+       "y": 999,
+       "w": 134,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "row of six media-partner logos (Indian Express, Mint, The Wire, Dainik Jagran, Dainik Bhaskar, News18) under 'Our Trusted Media Partners'",
+      "valid": true,
+      "kind": "image",
+      "y": 3247,
+      "box": {
+       "x": 160,
+       "y": 3247,
+       "w": 170,
+       "h": 170
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "Our Trusted Media Partners",
+      "valid": true,
+      "kind": "text",
+      "y": 3181,
+      "box": {
+       "x": 150,
+       "y": 3181,
+       "w": 453,
+       "h": 48
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i6",
+      "note": "row of media outlet logos (Indian Express, Mint, The Wire, Dainik Jagran, Dainik Bhaskar, News18) presented as partners",
+      "valid": true,
+      "kind": "image",
+      "y": 3247,
+      "box": {
+       "x": 160,
+       "y": 3247,
+       "w": 170,
+       "h": 170
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b49",
+      "quote": "Help us by DONATING",
+      "valid": true,
+      "kind": "text",
+      "y": 3844,
+      "box": {
+       "x": 773,
+       "y": 3844,
+       "w": 492,
+       "h": 102
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 3989,
+      "box": {
+       "x": 1127,
+       "y": 3989,
+       "w": 138,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 2607,
+      "box": {
+       "x": 0,
+       "y": 2607,
+       "w": 480,
+       "h": 100
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "Help us by DONATING.",
+      "valid": true,
+      "kind": "text",
+      "y": 3844,
+      "box": {
+       "x": 773,
+       "y": 3844,
+       "w": 492,
+       "h": 102
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 3989,
+      "box": {
+       "x": 1127,
+       "y": 3989,
+       "w": 138,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Become a volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 2607,
+      "box": {
+       "x": 480,
+       "y": 2607,
+       "w": 480,
+       "h": 100
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l14",
+      "quote": "Apply Today",
+      "valid": true,
+      "kind": "link",
+      "y": 4238,
+      "box": {
+       "x": 1070,
+       "y": 4238,
+       "w": 138,
+       "h": 57
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "BECOME A VOLUNTEER Join us now",
+      "valid": true,
+      "kind": "link",
+      "y": 2607,
+      "box": {
+       "x": 480,
+       "y": 2607,
+       "w": 480,
+       "h": 100
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b51",
+      "quote": "BECOME A VOLUNTEER AND HELP KEEP HAPPY SMILES EVERYWHERE",
+      "valid": true,
+      "kind": "text",
+      "y": 4248,
+      "box": {
+       "x": 181,
+       "y": 4248,
+       "w": 861,
+       "h": 31
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen holds only the name banner, text menu and a video; no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen shows only the banner, the menu and a background video with no button or play control",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "agreed",
+   "value": "none",
+   "label": null
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "banner, menu and an illustrated video with no clear target",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name banner, generic menu and an Ambedkar video; no first-screen ask or service offer",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "large embedded YouTube video filling the first screen below the menu",
+      "valid": true,
+      "kind": "image",
+      "y": 175,
+      "box": {
+       "x": 0,
+       "y": 175,
+       "w": 1440,
+       "h": 810
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "full-width autoplaying YouTube video filling the first screen below the menu",
+      "valid": true,
+      "kind": "image",
+      "y": 175,
+      "box": {
+       "x": 0,
+       "y": 175,
+       "w": 1440,
+       "h": 810
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "status": "agreed",
+   "value": "video"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "sketch-style animated portrait of Dr Ambedkar filling the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "sketched portrait of Dr B. R. Ambedkar, the Dalit political leader, fills the video frame",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "officials"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "photos of Dalit community members in the Our Movements section",
+      "valid": true,
+      "kind": "image",
+      "y": 1898,
+      "box": {
+       "x": 855,
+       "y": 1898,
+       "w": 300,
+       "h": 261
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "header banner includes a portrait of Dr Ambedkar at top left",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 15,
+       "y": 0,
+       "w": 1410,
+       "h": 210
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i12",
+      "note": "video shows a sketched portrait of Dr Ambedkar",
+      "valid": true,
+      "kind": "image",
+      "y": 175,
+      "box": {
+       "x": 0,
+       "y": 175,
+       "w": 1440,
+       "h": 810
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "photo of villagers gathered around a map on the ground",
+      "valid": true,
+      "kind": "image",
+      "y": 1898,
+      "box": {
+       "x": 855,
+       "y": 1898,
+       "w": 300,
+       "h": 261
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "smiling boy holding sugarcane in the donate banner",
+      "valid": true,
+      "kind": "image",
+      "y": 3726,
+      "box": {
+       "x": 0,
+       "y": 3726,
+       "w": 1440,
+       "h": 447
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo of a craftsman at work with a young child standing at right",
+      "valid": true,
+      "kind": "image",
+      "y": 1875,
+      "box": {
+       "x": 331,
+       "y": 1875,
+       "w": 209,
+       "h": 300
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i5",
+      "note": "photo of a young boy sitting by a stove",
+      "valid": true,
+      "kind": "image",
+      "y": 2249,
+      "box": {
+       "x": 855,
+       "y": 2249,
+       "w": 300,
+       "h": 261
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i15",
+      "note": "background photo of a smiling boy of about ten holding sugarcane",
+      "valid": true,
+      "kind": "image",
+      "y": 3726,
+      "box": {
+       "x": 0,
+       "y": 3726,
+       "w": 1440,
+       "h": 447
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The organisation name is drawn inside a banner image, so the headline is coded from s0 rather than a text block.",
+   "The 'People Impacted' and 'Successful projects' counters carry no unit or period; a Dalit atrocity statistics panel (one crime every 18 minutes) is shown beside them.",
+   "A page-builder artefact '[/vc_column_inner]' is visible in the Our Movements section.",
+   "The Our Movements images and the donate banner use photos of Dalit people at work and children, with no captions or names.",
+   "The map-sized empty grey block near the footer suggests a failed embed."
+  ],
+  "coder_b": [
+   "The org name sits only in a logo banner (image) and no text block appears on the first screen, so headline is null; the banner text is by far the largest type a visitor sees.",
+   "A 'STATS' panel lists crime rates against Dalits (one crime every 18 minutes, 3 Dalit women raped every day), framing the problem in numbers beside the mission text; a pie chart labelled Literacy, Health, Safety has no figures.",
+   "'The objectives of NCDHR are:' introduces a list of aims, but 'objectives' is not a listed framing word, so mission_statement is false.",
+   "Media outlets (Indian Express, The Wire, News18) are labelled 'Our Trusted Media Partners' and coded as partner_logos under the codebook rule, though they may in fact be coverage.",
+   "Dr Ambedkar's image appears twice on the first screen (header portrait and the hero video), using a historical icon rather than people served as the visual anchor.",
+   "Page shows template residue ('[/vc_column_inner][/vc_column_inner]') and every main menu item except COVID-19 points to '/', suggesting an under-maintained site."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

@@ -2,299 +2,48 @@
   "site_id": "nbcf",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {
-    "in_scope": false,
-    "reason": "Research funder: b42 'funding world-class breast cancer research' and over 650 research grants, so its main work is funding other organisations; borderline, since it is donor-funded and fundraises publicly."
-  },
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded health charity: b38 says it funds breast cancer research grants towards Zero Deaths; it raises its own funds and is not an intermediary for other charities."},
   "codes": {
-    "headline": {
-      "value": "MEET THE PINK DOZEN",
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "MEET THE PINK DOZEN"
-        }
-      ]
-    },
-    "says_who": {
-      "present": false,
-      "evidence": []
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b42",
-          "quote": "funding world-class breast cancer research"
-        }
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b42",
-          "quote": "Australia's leading not-for-profit organisation"
-        }
-      ]
-    },
-    "mission_statement": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b41",
-          "quote": "Our vision is Zero Deaths from breast cancer"
-        }
-      ]
-    },
-    "claim_reach": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_places": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_age": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b42",
-          "quote": "Since our inception in 1994"
-        }
-      ]
-    },
-    "claim_money": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b42",
-          "quote": "invested over $250 million"
-        }
-      ]
-    },
-    "claim_org_people": {
-      "present": false,
-      "evidence": []
-    },
-    "outcome_claim": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b50",
-          "quote": "thanks to research she got 15 years"
-        }
-      ]
-    },
-    "ev_story": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b50",
-          "quote": "My mum’s prognosis was five years"
-        },
-        {
-          "ref": "b51",
-          "quote": "Ashliegh, mum passed away 2023"
-        }
-      ]
-    },
-    "ev_activity_numbers": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b42",
-          "quote": "more than 650 world-class research grants"
-        }
-      ]
-    },
-    "ev_outcome_numbers": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_external": {
-      "present": false,
-      "evidence": []
-    },
-    "partner_logos": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b104",
-          "quote": "The partners making it happen"
-        },
-        {
-          "ref": "i4",
-          "note": "Mother's Day Classic logo"
-        },
-        {
-          "ref": "i6",
-          "note": "Estee Lauder Companies logo"
-        }
-      ]
-    },
-    "ratings_awards": {
-      "present": false,
-      "evidence": []
-    },
-    "press": {
-      "present": false,
-      "evidence": []
-    },
-    "endorsement": {
-      "present": false,
-      "evidence": []
-    },
-    "donate_ask": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b23",
-          "quote": "Donate today"
-        },
-        {
-          "ref": "b40",
-          "quote": "Donate Now"
-        }
-      ]
-    },
-    "ask_action": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_volunteer": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l4",
-          "quote": "Fundraise"
-        },
-        {
-          "ref": "b107",
-          "quote": "Create your fundraiser"
-        }
-      ]
-    },
-    "ask_newsletter": {
-      "present": false,
-      "evidence": []
-    },
-    "financials": {
-      "present": false,
-      "evidence": []
-    },
-    "annual_report": {
-      "present": false,
-      "evidence": []
-    },
-    "leadership": {
-      "present": false,
-      "evidence": []
-    },
-    "people_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "two people holding egg cartons in the hero slide"
-        },
-        {
-          "ref": "i2",
-          "note": "mother and her two daughters"
-        }
-      ]
-    },
-    "children_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "i2",
-          "note": "mother with two young daughters"
-        },
-        {
-          "ref": "i3",
-          "note": "parents holding their young daughter"
-        }
-      ]
-    },
-    "beneficiary_voice": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b52",
-          "quote": "Research could be the reason"
-        },
-        {
-          "ref": "b53",
-          "quote": "Cherie, diagnosed 2024"
-        }
-      ]
-    },
-    "lead_frame": {
-      "value": "news",
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "MEET THE PINK DOZEN"
-        },
-        {
-          "ref": "b13",
-          "quote": "Surf Coast Eggs joins NBCF as a Major Partner"
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "donate",
-      "label": "Donate Now",
-      "evidence": [
-        {
-          "ref": "b40",
-          "quote": "Donate Now"
-        },
-        {
-          "ref": "s0",
-          "note": "pink Donate Now button at the bottom of the donation form, right panel"
-        }
-      ]
-    },
-    "primary_audience": {
-      "value": "donors",
-      "evidence": [
-        {
-          "ref": "b23",
-          "quote": "Together we’re stronger. Donate today"
-        }
-      ]
-    },
-    "hero_media": {
-      "value": "carousel",
-      "evidence": [
-        {
-          "ref": "l9",
-          "quote": "Prev"
-        },
-        {
-          "ref": "s0",
-          "note": "slide with pause button, arrows and five dots at bottom of left panel"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "supporters",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "two corporate partner representatives holding egg cartons in front of a Surf Coast Eggs banner"
-        }
-      ]
-    }
+    "headline": {"value": "MEET THE PINK DOZEN", "evidence": [{"ref": "b12", "quote": "MEET THE PINK DOZEN"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [{"ref": "b38", "quote": "funding world-class breast cancer research"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b38", "quote": "across Australia"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b37", "quote": "Our vision is Zero Deaths from breast cancer"}]},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b12", "quote": "MEET THE PINK DOZEN"}, {"ref": "b13", "quote": "Surf Coast Eggs joins NBCF as a Major Partner"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b38", "quote": "Since our inception in 1994"}]},
+    "claim_money": {"present": true, "evidence": [{"ref": "b38", "quote": "invested over $250 million"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b46", "quote": "thanks to research she got 15 years"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b46", "quote": "My mum’s prognosis was five years"}]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b38", "quote": "more than 650 world-class research grants"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [{"ref": "i4", "note": "row of five partner logos (Mother's Day Classic, David Jones, Estee Lauder, ghd, Professionals) under 'The partners making it happen'"}]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l5", "quote": "Donate"}, {"ref": "l11", "quote": "Donate Now"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l4", "quote": "Fundraise"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "Donate Now", "evidence": [{"ref": "l11", "quote": "Donate Now"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b23", "quote": "Together we’re stronger. Donate today"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "hero carousel with pause button, arrows and five dots at bottom left; photo of two partner reps with a Pink Dozen egg carton in the middle"}]},
+    "hero_subject": {"value": "supporters", "evidence": [{"ref": "s0", "note": "photo of two corporate partner representatives holding egg cartons in front of a Surf Coast Eggs banner"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "hero photo of a man and a woman holding egg cartons"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photo of a mother and her two young daughters"}]},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b49", "quote": "Cherie, diagnosed 2024"}, {"ref": "b48", "quote": "Research could be the reason"}]}
   },
   "observations": [
-    "First screen puts a live donation form (frequency, amounts, 'in memory' tick-box) beside the carousel slide: the giving mechanism is the hero.",
-    "Heavy fundraising-event menu (Pink Ribbon Breakfast, Go Pink, Mother's Day Classic, swim and squat challenges) and corporate partner programmes.",
-    "A 'what we're up against' block of problem statistics (3,300 deaths, 9 per day, 56 diagnosed) with two named patient or family testimonial panels.",
-    "Hero slide is a corporate partner announcement, so the first screen leads with a sponsor rather than patients or research.",
-    "Scope is borderline: it funds research grants rather than delivering services."
+    "A donation form (frequency toggle, preset amounts, Donate Now) is embedded in the first-screen hero beside the carousel slide.",
+    "Mega-menu fundraising event calendar (Go Pink June, Pink Ribbon Breakfast Oct, Swim Challenge Nov) shows a seasonal event-driven model of giving.",
+    "Mortality statistics (3,300 deaths, 9 per day) are framed as 'what we're up against', a problem block mid-page rather than in the hero.",
+    "Scope is borderline: NBCF mainly funds research grants, but it fundraises from the public for its own cause, so coded as in scope."
   ]
 }

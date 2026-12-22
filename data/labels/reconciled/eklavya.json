@@ -1,0 +1,976 @@
+{
+ "site_id": "eklavya",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Education NGO: b17 says it runs science and social science teaching programmes in government schools in Madhya Pradesh and publishes children's books and magazines.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Education NGO: b17 says it is a non-government registered society that developed and implemented teaching programmes in government schools.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large text drawn inside the visible carousel slide, centre of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "PUNE BOOK FESTIVAL !",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large dark-blue display type drawn in the carousel slide image, upper centre of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "PUNE BOOK FESTIVAL !",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "PUNE BOOK FESTIVAL !"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "in the government schools of Madhya Pradesh",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "it developed and implemented the innovative Social Science Teaching Programme and the Primary Education Programme (PRASHIKA) in the government schools of Madhya Pradesh",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "government schools of Madhya Pradesh",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "government schools of Madhya Pradesh",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 975,
+      "box": {
+       "x": 672,
+       "y": 975,
+       "w": 94,
+       "h": 33
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "Meaningful education for all to build an egalitarian and just society",
+      "valid": true,
+      "kind": "text",
+      "y": 1016,
+      "box": {
+       "x": 575,
+       "y": 1016,
+       "w": 289,
+       "h": 78
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 975,
+      "box": {
+       "x": 672,
+       "y": 975,
+       "w": 94,
+       "h": 33
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "Meaningful education for all to build an egalitarian and just society on the path of sustainable development.",
+      "valid": true,
+      "kind": "text",
+      "y": 1016,
+      "box": {
+       "x": 575,
+       "y": 1016,
+       "w": 289,
+       "h": 78
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide announcing the Pune Book Festival stall and dates",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide announcing the Pune Book Festival stall, dates and contacts",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "agreed",
+   "value": "news"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Eklavya was set up in 1982",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Eklavya was set up in 1982",
+      "valid": true,
+      "kind": "text",
+      "y": 703,
+      "box": {
+       "x": 298,
+       "y": 703,
+       "w": 962,
+       "h": 106
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l22",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 339,
+      "box": {
+       "x": 1309,
+       "y": 339,
+       "w": 131,
+       "h": 87
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l22",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 339,
+      "box": {
+       "x": 1309,
+       "y": 339,
+       "w": 131,
+       "h": 87
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l43",
+      "quote": "Donate and Support",
+      "valid": true,
+      "kind": "link",
+      "y": 2246,
+      "box": {
+       "x": 1092,
+       "y": 2246,
+       "w": 168,
+       "h": 26
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l20",
+      "quote": "Books",
+      "valid": true,
+      "kind": "link",
+      "y": 339,
+      "box": {
+       "x": 1008,
+       "y": 339,
+       "w": 131,
+       "h": 87
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Books"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l20",
+      "quote": "Books",
+      "valid": true,
+      "kind": "link",
+      "y": 339,
+      "box": {
+       "x": 1008,
+       "y": 339,
+       "w": 131,
+       "h": 87
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Books"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "Books"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "book festival slide plus tiles for books, magazines, buying and donating; no single audience",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is a publications storefront: book-fair slide plus Books, Magazines, Buy Books, Bulk Order, Download Publications List icons",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rotating slide with arrows and dots at the bottom of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "illustrated slide with left/right arrows and nine slide dots at bottom right of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "illustration of two schoolgirls walking, with book covers hanging around",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "illustration of two schoolgirls with satchels walking among hanging children's book covers",
+      "valid": true,
+      "kind": "image",
+      "y": 70,
+      "box": {
+       "x": 0,
+       "y": 70,
+       "w": 1008,
+       "h": 504
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The hero is a promotional carousel for a book festival stall; the homepage works as a publisher's storefront (books, magazines, bulk orders) more than a programme page.",
+   "A six-tile icon panel (Books, Magazines, Donate, Buy, Bulk Order, Download list) sits beside the hero, mixing commerce and donation on equal footing.",
+   "All imagery is illustration and book covers; no photographs of people, so people_pictured and children_pictured are false although drawn children appear.",
+   "The vision, philosophy and welcome blurbs are in a blue band below the fold, with icons, as a three-column value strip."
+  ],
+  "coder_b": [
+   "The first screen works as a publications storefront: six icon buttons (Books, Magazines, Donate, Buy Books at Online Pitara, Bulk Order Publications, Download Publications List) sit beside the hero, and three magazine tiles and a 'New arrival' book banner follow.",
+   "The hero slide carries an event notice with stall number, dates and three staff phone numbers, so the lead is a sales event rather than the organisation's work.",
+   "The only description of the work is a historical account (1982, HSTP, programmes run with the state government); no current programme, figure or result appears.",
+   "All people on the page are drawn (hero schoolgirls, doll logo, Gati banner); the only possible photograph of a person is a child on a tiny Sandarbh magazine cover thumbnail, too small to judge, so people_pictured was coded false.",
+   "says_who rests on 'the government schools of Madhya Pradesh', a borderline case of a served group defined by kind and place; the page otherwise names only 'all children'.",
+   "primary_audience coded service_users because the page addresses buyers and readers of its books and magazines; it could also be read as general."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

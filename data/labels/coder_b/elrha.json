@@ -2,39 +2,23 @@
   "site_id": "elrha",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Grantmaking organisation: b11 'We fund pioneering solutions and robust research', b18 '350+ Research studies and innovation projects funded' and b70 on support for 'our grantees'."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Grantmaking intermediary for humanitarian research: b11 'We fund pioneering solutions and robust research', b18 '350+ Research studies and innovation projects funded', with 'Grant funding' in the menu and a funding-process section for grantees.", "excluded_as": "foundation"},
   "codes": {
     "headline": {"value": "We are Elrha", "evidence": [{"ref": "b7", "quote": "We are Elrha"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b11", "quote": "deliver better outcomes for people affected by crises"},
-      {"ref": "b29", "quote": "Inclusion of people with disabilities and older people"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b11", "quote": "We fund pioneering solutions and robust research to inform and improve humanitarian response."},
-      {"ref": "b26", "quote": "providing funding and support for the generation and uptake of new evidence"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b40", "quote": "mpox patient experiences in Kinshasa’s poorest neighbourhood"},
-      {"ref": "b44", "quote": "conflict-affected populations in eastern Myanmar"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b11", "quote": "deliver better outcomes for people affected by crises"}, {"ref": "b44", "quote": "conflict-affected populations in eastern Myanmar"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b11", "quote": "We fund pioneering solutions and robust research to inform and improve humanitarian response."}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b40", "quote": "mpox patient experiences in Kinshasa’s poorest neighbourhood"}, {"ref": "b44", "quote": "conflict-affected populations in eastern Myanmar"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b7", "quote": "We are Elrha"},
-      {"ref": "b8", "quote": "A global organisation that finds solutions to complex humanitarian problems through research and innovation."}
-    ]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b7", "quote": "We are Elrha"}, {"ref": "b8", "quote": "A global organisation that finds solutions to complex humanitarian problems through research and innovation."}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": true, "evidence": [{"ref": "b21", "quote": "200 Partnerships supported"}]},
     "outcome_claim": {"present": false, "evidence": []},
     "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": true, "evidence": [
-      {"ref": "b13", "quote": "750+ Resources generated"},
-      {"ref": "b17", "quote": "350+ Research studies and innovation projects funded"},
-      {"ref": "b21", "quote": "200 Partnerships supported"}
-    ]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b13", "quote": "750+ Resources generated"}, {"ref": "b17", "quote": "350+ Research studies and innovation projects funded"}]},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
@@ -44,30 +28,23 @@
     "donate_ask": {"present": false, "evidence": []},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b82", "quote": "Get the latest Elrha news and updates"},
-      {"ref": "l74", "quote": "Subscribe"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b77", "quote": "Get the latest Elrha news and updates about our humanitarian research and innovation work"}, {"ref": "l68", "quote": "Subscribe"}]},
     "primary_cta": {"value": "learn", "label": "Find out more", "evidence": [{"ref": "l10", "quote": "Find out more"}]},
-    "primary_audience": {"value": "institutions", "evidence": [
-      {"ref": "b70", "quote": "Interested in how our funding can support your work?"},
-      {"ref": "b15", "quote": "Resources and tools for practitioners and researchers."}
-    ]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b65", "quote": "Interested in how our funding can support your work?"}, {"ref": "b15", "quote": "Resources and tools for practitioners and researchers."}]},
     "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "l76", "quote": "Our annual reviews"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l70", "quote": "Our annual reviews"}]},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "photo of a masked health worker at a desk fills the upper right, cut diagonally by light-blue graphic shapes holding the text on the left"}]},
-    "hero_subject": {"value": "workers", "evidence": [{"ref": "s0", "note": "health worker in a headscarf, face mask and stethoscope working at a desk; b72 footnote describes a community health worker in Myanmar"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "hero photo of a health worker in a mask and headscarf, upper right"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "photo of a masked health worker at a table fills the upper right of s0 behind a diagonal colour panel, about a third of the screen"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "s0", "note": "woman in a headscarf, white coat, face mask and stethoscope working at a table"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "masked health worker in the hero photo, upper right"}, {"ref": "i13", "note": "crowd of people seated at a community gathering (mpox project card)"}, {"ref": "i15", "note": "men seated at a table outdoors (Myanmar project card)"}]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The homepage is built for grant applicants and the humanitarian sector: focus areas, 'What we fund' and 'Our funding process' sections, with no donation ask.",
-    "Headline counters count knowledge products and grants (750+ resources, 350+ projects funded, 200 partnerships) rather than people reached.",
-    "The hero photo's caption and credit appear as a numbered footnote far down the page ('1. A community health worker provides care...').",
-    "Footer links include 'Incident reporting' (safeguarding and fraud reporting for grantees) and a 'Global prioritisation exercise' on research agendas; neither fits a code.",
-    "Scope is borderline: Elrha is a registered charity acting as an intermediary research funder (R2HC, HIF), not an endowed foundation, but its main work on the page is funding others.",
-    "'200 Partnerships supported' is coded both as claim_org_people (partners) and as ev_activity_numbers (grants made); the codebook does not say which a count of funded partnerships belongs to."
+    "The homepage is written for grant applicants, researchers and practitioners: a funding-process section, funding guidance and an 'Incident reporting' footer link for grantees, with no ask to the public.",
+    "Projects, news and events each sit in their own carousel with arrows and dots, so most content below the fold rotates.",
+    "The hero photo is credited only by a numbered footnote far down the page ('1. A community health worker provides care to an elderly person in southeastern Myanmar'), a captioning practice no code captures.",
+    "Focus areas (GBV, disability inclusion, MHPSS, WASH, NCDs) are shown as an icon grid, naming populations and sectors without saying where the work happens.",
+    "Scale claims are counts of outputs the organisation funds or produces (resources, studies, partnerships), not people reached."
   ]
 }

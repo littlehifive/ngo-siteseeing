@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "International peacebuilding organisation working with communities in conflict-affected societies: b7 'has served those affected by conflict by amplifying the voices of communities'.",
-   "coder_b": "International peacebuilding NGO that runs programmes in conflict-affected countries: b7 'Interpeace has served those affected by conflict' and the map of active and past programmes."
+   "coder_a": "Peacebuilding NGO: b7 says it has served those affected by conflict since 1994 and b8 to b17 describe conflict prevention and peace advocacy work.",
+   "coder_b": "International peacebuilding NGO running programmes: b7 says it 'has served those affected by conflict' and the map shows active programmes."
   }
  },
  "codes": {
@@ -46,7 +46,7 @@
    "evidence": [
     {
      "ref": "b7",
-     "quote": "those affected by conflict",
+     "quote": "served those affected by conflict",
      "kind": "text",
      "box": {
       "x": 728,
@@ -58,7 +58,7 @@
     },
     {
      "ref": "b7",
-     "quote": "Interpeace has served those affected by conflict",
+     "quote": "served those affected by conflict",
      "kind": "text",
      "box": {
       "x": 728,
@@ -72,46 +72,9 @@
   },
   "says_what": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b7",
-     "quote": "amplifying the voices of communities, building trust in divided societies",
-     "kind": "text",
-     "box": {
-      "x": 728,
-      "y": 748,
-      "w": 569,
-      "h": 69
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b11",
-     "quote": "we work to identify root causes, create response mechanisms, shift power relations, build resilience, and transform conflicts",
-     "kind": "text",
-     "box": {
-      "x": 42,
-      "y": 1223,
-      "w": 420,
-      "h": 159
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b17",
-     "quote": "act as a node for authorities, civil society, communities, and experts",
-     "kind": "text",
-     "box": {
-      "x": 976,
-      "y": 1193,
-      "w": 417,
-      "h": 159
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "says_where": {
    "status": "agreed",
@@ -211,6 +174,18 @@
      "position": "first_screen"
     },
     {
+     "ref": "b6",
+     "quote": "Three Decades of Transformative Impact",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 813,
+      "w": 467,
+      "h": 33
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b7",
      "quote": "Since its founding in 1994",
      "kind": "text",
@@ -233,6 +208,18 @@
       "h": 33
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b30",
+     "quote": "30 Years of Global Impact",
+     "kind": "text",
+     "box": {
+      "x": 474,
+      "y": 2152,
+      "w": 493,
+      "h": 62
+     },
+     "position": "lower"
     }
    ]
   },
@@ -280,9 +267,58 @@
   },
   "partner_logos": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "In Partnership with the United Nations",
+     "kind": "text",
+     "box": {
+      "x": 1192,
+      "y": 3178,
+      "w": 208,
+      "h": 16
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i1",
+     "note": "small UN emblem in the footer bar",
+     "kind": "image",
+     "box": {
+      "x": 1150,
+      "y": 3171,
+      "w": 42,
+      "h": 29
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b35",
+     "quote": "In Partnership with the United Nations",
+     "kind": "text",
+     "box": {
+      "x": 1192,
+      "y": 3178,
+      "w": 208,
+      "h": 16
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i1",
+     "note": "UN logo beside the partnership line above the footer",
+     "kind": "image",
+     "box": {
+      "x": 1150,
+      "y": 3171,
+      "w": 42,
+      "h": 29
+     },
+     "position": "lower"
+    }
+   ]
   },
   "ratings_awards": {
    "status": "agreed",
@@ -333,7 +369,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "no button in the hero; only the four menu items",
+     "note": "no button on the first screen, only the menu",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -345,7 +381,7 @@
     },
     {
      "ref": "s0",
-     "note": "full-bleed photo with a dark text band at the bottom holding the headline and intro; no button on the first screen",
+     "note": "hero has headline and paragraph over a photo, no button or link apart from the menu",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -375,7 +411,7 @@
     },
     {
      "ref": "b14",
-     "quote": "we embed peacebuilding across institutional mandates",
+     "quote": "Through cross-sectoral integration, conflict-sensitive programming, and strategic partnerships, we embed peacebuilding across institutional mandates.",
      "kind": "text",
      "box": {
       "x": 510,
@@ -422,9 +458,9 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "i3",
-     "note": "full-bleed photo of a large gathering seated under an acacia tree, with armed guards at the edges",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-bleed photo of a crowd seated under an acacia tree, with a text band across the bottom",
+     "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
@@ -435,7 +471,7 @@
     },
     {
      "ref": "i3",
-     "note": "full-bleed photo of a large crowd seated and standing under an acacia tree on dry plain, with armed men in uniform at the edges",
+     "note": "full-bleed photo filling the first screen: a large crowd gathered under an acacia tree on dry ground",
      "kind": "image",
      "box": {
       "x": 0,
@@ -449,11 +485,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "crowd_action",
    "evidence": [
     {
      "ref": "s0",
-     "note": "community meeting of seated and standing people under a tree, centre of the screen",
+     "note": "large community gathering under a tree, some in uniform, in a dry landscape",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -465,7 +501,7 @@
     },
     {
      "ref": "i3",
-     "note": "community members gathered in a circle of plastic chairs under a tree for what looks like a dialogue meeting, ringed by uniformed security men",
+     "note": "community gathering of dozens of people, some seated on plastic chairs, with uniformed armed men at the edges",
      "kind": "image",
      "box": {
       "x": 0,
@@ -484,7 +520,7 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "crowd of community members at an outdoor meeting",
+     "note": "full-bleed photo of a large group of people gathered under a tree",
      "kind": "image",
      "box": {
       "x": 0,
@@ -493,22 +529,10 @@
       "h": 900
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i4",
-     "note": "four smiling young men in the Principles background photo",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 1551,
-      "w": 1440,
-      "h": 528
-     },
-     "position": "lower"
     },
     {
      "ref": "i3",
-     "note": "hero photo of a community gathering under a tree",
+     "note": "crowd gathered under a tree, first screen",
      "kind": "image",
      "box": {
       "x": 0,
@@ -520,7 +544,7 @@
     },
     {
      "ref": "i4",
-     "note": "background photo behind 'Principles' of four young people smiling, one pointing at the camera",
+     "note": "four young people smiling behind the Principles section",
      "kind": "image",
      "box": {
       "x": 0,
@@ -547,19 +571,18 @@
  },
  "observations": {
   "coder_a": [
-   "'30 Years of Global Impact' heading sits over a world map of active and past programmes (yellow and cream dots) with no figures or country names, so no place or reach count is coded.",
-   "Heavy emphasis on principles (Inclusion, Equality, Accountability, Integrity, Impartiality) as a values block.",
-   "'Transformative Impact' appears as a slogan with no stated result.",
-   "'In Partnership with the United Nations' is a single footer logo line, not a partner wall.",
-   "Footer promotes a Strategic Framework 2026-2030 as the one featured document."
+   "The whole homepage is abstract programme language (prevention, responsiveness, diplomacy) with no named countries, numbers or stories in text; the only geographic information is a world map of active and past programmes.",
+   "The three main menu items all link to '/', so menu targets give no information about the site.",
+   "Five principles (Inclusion, Equality, Accountability, Integrity, Impartiality) get a full section over a photo of four men; values are foregrounded over activities.",
+   "UN partnership appears as a footer strip rather than as a logo wall."
   ],
   "coder_b": [
-   "A '30 Years of Global Impact' world map marks active and past programmes with coloured dots but names no country; place information is given only visually, which says_where and claim_places cannot pick up.",
-   "A full section lists five 'Principles' (Inclusion, Equality, Accountability, Integrity, Impartiality) with one-line definitions: values statements are prominent and no code records them.",
-   "The page promotes a 'Strategic Framework 2026-2030' as its closing call-out; strategy documents are a distinct transparency item the codebook does not list.",
-   "'In Partnership with the United Nations' with the UN emblem sits above the footer: a single institutional affiliation, not a logo wall, so partner_logos is false.",
-   "The work is described in peacebuilding jargon ('Peace Responsiveness', 'conflict-sensitive programming', 'node for authorities'); I coded says_what true on b11 but it is borderline against 'abstract aims only'.",
-   "The 'Principles' background photo shows young people who look like older teenagers or young adults, not children."
+   "The homepage is short and institutional: Our Work, five named Principles (Inclusion, Equality, Accountability, Integrity, Impartiality), a world map, and a Strategic Framework 2026-2030 teaser.",
+   "The '30 Years of Global Impact' map marks active and past programmes with dots but names no country and gives no count, so it carries no scale or place claim the codebook can record.",
+   "Activities are described in peacebuilding jargon ('shift power relations', 'act as a node'); coded says_what false because no concrete activity or means is named.",
+   "No donation, volunteer or newsletter ask appears anywhere; the four nav dropdowns all target '/' and their submenus were not captured.",
+   "The hero is a community gathering with soldiers present; coded crowd_action, though it could be read as people_served (dialogue participants).",
+   "The UN partnership line sits in the footer as a legitimacy marker."
   ]
  },
  "models": {

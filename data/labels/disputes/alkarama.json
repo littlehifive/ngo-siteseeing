@@ -1,53 +1,26 @@
 {
  "site_id": "alkarama",
  "disputes": {
-  "hero_media": {
-   "question": "What is the dominant visual on the first screen?",
-   "A": {
-    "value": "text",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "no hero image: a 'Featured' row of three small news thumbnails, a News list and an Advocacy column of text",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "other",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "no hero: three small featured-article thumbnails with text overlays",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   }
-  },
   "hero_subject": {
    "question": "What does the dominant first-screen visual show?",
    "A": {
-    "value": "none",
+    "value": "people_served",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "no single dominant visual; small news thumbnails of individual men",
+      "ref": "i2",
+      "note": "portrait of Rached Ghannouchi, a detainee whose sentence is the subject of the first featured item",
       "valid": true,
-      "y": 0,
+      "y": 350,
       "position": "first_screen"
      }
     ]
    },
    "B": {
-    "value": "people_served",
+    "value": "people_other",
     "evidence": [
      {
       "ref": "s0",
-      "note": "portraits of detained or prosecuted individuals Alkarama works on",
+      "note": "portraits of a political figure and a judge on the featured news cards, plus an illustration of scales",
       "valid": true,
       "y": 0,
       "position": "first_screen"

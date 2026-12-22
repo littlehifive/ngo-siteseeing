@@ -6,7 +6,7 @@
 - meta description: The 59 Club, a motorcycle club also known as The Fifty Nine Club and 'the 9' with it's roots in the United Kingdom.
 - html lang: en-GB
 - page height: 4090 px (first screen is y < 900)
-- captured: 2026-12-22T00:08:17+00:00
+- captured: 2026-12-22T04:09:06+00:00
 
 ## Segments (screenshots in data/raw/the59club/seg/)
 

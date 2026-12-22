@@ -1,0 +1,51 @@
+{
+ "site_id": "wavetrust",
+ "disputes": {
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "over 90,000 children and families have",
+      "valid": true,
+      "y": 1236,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Supporting Victims of Child Sexual Abuse",
+      "valid": true,
+      "y": 388,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "Donate",
+      "valid": true,
+      "y": 116,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

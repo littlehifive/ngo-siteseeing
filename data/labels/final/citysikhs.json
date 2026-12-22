@@ -4,9 +4,10 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Membership association: b5 and b6 describe a professional network of Sikhs with over 10,000 free members, run for networking events (b25).",
-   "coder_b": "Membership association (a professional network): b5 'The UK's largest network of Sikhs', b6 'over 10,000 members', and the page centres on free membership and networking benefits (b19-b28), although b61 shows it is a registered charity."
-  }
+   "coder_a": "Professional membership network: b5 and b6 present a network with over 10,000 members whose benefits (b22, b25) are networking and events for those members.",
+   "coder_b": "Professional membership network: b5 'The UK's largest network of Sikhs' and b19-b28 present its work as member benefits (free membership, networking events, learning)."
+  },
+  "excluded_as": "membership"
  },
  "codes": {
   "headline": {
@@ -46,7 +47,7 @@
    "evidence": [
     {
      "ref": "b5",
-     "quote": "network of Sikhs",
+     "quote": "The UK's largest network of Sikhs.",
      "kind": "text",
      "box": {
       "x": 240,
@@ -89,7 +90,7 @@
     },
     {
      "ref": "b25",
-     "quote": "Most of our events have allocated networking time.",
+     "quote": "Most of our events have allocated networking time. It’s a great opportunity to meet people in your industry as well as others.",
      "kind": "text",
      "box": {
       "x": 302,
@@ -108,7 +109,7 @@
    "evidence": [
     {
      "ref": "b6",
-     "quote": "throughout the UK",
+     "quote": "members throughout the UK",
      "kind": "text",
      "box": {
       "x": 240,
@@ -120,7 +121,7 @@
     },
     {
      "ref": "b5",
-     "quote": "The UK's largest network",
+     "quote": "The UK's largest network of Sikhs.",
      "kind": "text",
      "box": {
       "x": 240,
@@ -132,7 +133,7 @@
     },
     {
      "ref": "b6",
-     "quote": "throughout the UK",
+     "quote": "We have over 10,000 members throughout the UK",
      "kind": "text",
      "box": {
       "x": 240,
@@ -175,18 +176,6 @@
       "y": 200,
       "w": 509,
       "h": 115
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b6",
-     "quote": "We are based on universal values of professionalism, openness and mutual respect.",
-     "kind": "text",
-     "box": {
-      "x": 240,
-      "y": 330,
-      "w": 570,
-      "h": 43
      },
      "position": "first_screen"
     }
@@ -237,7 +226,7 @@
     },
     {
      "ref": "b6",
-     "quote": "We have over 10,000 members",
+     "quote": "We have over 10,000 members throughout the UK from all communities.",
      "kind": "text",
      "box": {
       "x": 240,
@@ -250,29 +239,10 @@
    ]
   },
   "outcome_claim": {
-   "status": "refereed",
-   "reason": "Footer link l25 'Our Story and Impact' names Impact as its topic, so an impact page is one click away, as with compound labels such as 'Annual report and accounts'.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "one_click",
-   "evidence": [
-    {
-     "ref": "l25",
-     "quote": "Our Story and Impact",
-     "kind": "link",
-     "box": {
-      "x": 1034,
-      "y": 3028,
-      "w": 140,
-      "h": 19
-     },
-     "position": "one_click"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_story": {
    "status": "agreed",
@@ -317,7 +287,7 @@
     },
     {
      "ref": "i4",
-     "note": "National Lottery Community Fund logo under Supported by in footer",
+     "note": "National Lottery Community Fund logo under Supported by in the footer",
      "kind": "image",
      "box": {
       "x": 180,
@@ -389,18 +359,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "l12",
-     "quote": "DONATE TODAY",
-     "kind": "link",
-     "box": {
-      "x": 910,
-      "y": 1948,
-      "w": 190,
-      "h": 46
-     },
-     "position": "lower"
-    },
-    {
      "ref": "l1",
      "quote": "Donate",
      "kind": "link",
@@ -411,18 +369,6 @@
       "h": 77
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b38",
-     "quote": "We have donation options ranging from £2 a month to £10 a month.",
-     "kind": "text",
-     "box": {
-      "x": 757,
-      "y": 1835,
-      "w": 495,
-      "h": 67
-     },
-     "position": "lower"
     },
     {
      "ref": "l12",
@@ -474,43 +420,60 @@
      "position": "first_screen"
     },
     {
-     "ref": "l3",
+     "ref": "b7",
      "quote": "BECOME A MEMBER. IT'S FREE.",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 180,
-      "y": 465,
-      "w": 326,
-      "h": 46
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "blue filled button under the blue headline panel in the hero",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 200,
+      "y": 474,
+      "w": 286,
+      "h": 27
      },
      "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "service_users",
+   "evidence": [
+    {
+     "ref": "b7",
+     "quote": "BECOME A MEMBER. IT'S FREE.",
+     "kind": "text",
+     "box": {
+      "x": 200,
+      "y": 474,
+      "w": 286,
+      "h": 27
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b7",
+     "quote": "BECOME A MEMBER. IT'S FREE.",
+     "kind": "text",
+     "box": {
+      "x": 200,
+      "y": 474,
+      "w": 286,
+      "h": 27
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b19",
+     "quote": "Benefits of becoming a member",
+     "kind": "text",
+     "box": {
+      "x": 255,
+      "y": 1125,
+      "w": 388,
+      "h": 36
+     },
+     "position": "lower"
+    }
+   ]
   },
   "financials": {
    "status": "agreed",
@@ -536,7 +499,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "background photo of an audience at an event, a turbaned man in the centre",
+     "note": "full-width background photo of an audience at a talk, with a blue text panel over the left half",
      "kind": "image",
      "box": {
       "x": 120,
@@ -548,7 +511,7 @@
     },
     {
      "ref": "i8",
-     "note": "wide background photo of an audience at an event behind the headline panel",
+     "note": "background photo of an audience seated at an event, filling the hero behind the blue text panel",
      "kind": "image",
      "box": {
       "x": 120,
@@ -565,26 +528,26 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "members sitting in an event audience behind a blue text panel",
-     "kind": "segment",
+     "ref": "i8",
+     "note": "men and women, some turbaned, seated at a networking event",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 120,
+      "y": 77,
+      "w": 1200,
+      "h": 515
      },
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "photo of seated event attendees, several men in turbans, presented as network members at an event",
-     "kind": "segment",
+     "ref": "i8",
+     "note": "network members, including a man in a turban, seated in an event audience",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 120,
+      "y": 77,
+      "w": 1200,
+      "h": 515
      },
      "position": "first_screen"
     }
@@ -597,7 +560,7 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "audience at a networking event",
+     "note": "event audience in the hero photo",
      "kind": "image",
      "box": {
       "x": 120,
@@ -606,22 +569,10 @@
       "h": 515
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i2",
-     "note": "collage of six honoured Sikhs",
-     "kind": "image",
-     "box": {
-      "x": 560,
-      "y": 2242,
-      "w": 320,
-      "h": 200
-     },
-     "position": "lower"
     },
     {
      "ref": "i8",
-     "note": "audience of men and women at an event",
+     "note": "photo of an event audience",
      "kind": "image",
      "box": {
       "x": 120,
@@ -633,22 +584,10 @@
     },
     {
      "ref": "i2",
-     "note": "grid of portrait photos of honours recipients",
+     "note": "grid of portrait photos of Sikhs named in the New Year Honours",
      "kind": "image",
      "box": {
       "x": 560,
-      "y": 2242,
-      "w": 320,
-      "h": 200
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i3",
-     "note": "three portrait photos of honours recipients",
-     "kind": "image",
-     "box": {
-      "x": 940,
       "y": 2242,
       "w": 320,
       "h": 200
@@ -672,24 +611,23 @@
  },
  "observations": {
   "coder_a": [
-   "Not a service or advocacy charity: a free professional networking membership for Sikhs, open to everyone, with the email sign-up framed as joining rather than a newsletter.",
-   "News section celebrates named Sikhs in UK honours lists; individuals' awards are not the organisation's, so no awards code.",
-   "A mostly generic Divi template: 'Our Events' heading sits over three social media icons rather than any events.",
-   "Donation tiers are tiny (2 to 10 pounds a month) and the site says it relies on money and time; the Community Fund logo is the sole funder shown.",
-   "Footer link 'Our Story and Impact' leads to a 10-year page; I did not count it as an Impact link."
+   "The offer is free membership for networking; the form needs only name and email, so it doubles as a mailing list.",
+   "News section is entirely honours lists (CBE, OBE, MBE) for Sikhs, a status-recognition theme no code captures.",
+   "Footer link 'Our Story and Impact' goes to a 10-years page; I did not count it as an impact link.",
+   "Page also sells advertising to organisations that want to reach members."
   ],
   "coder_b": [
-   "The page is built around a free-membership value proposition (it's free, expand your network, keep learning) with an inline sign-up form. Member benefits are not a codebook concept.",
-   "An 'Advertise with us' block offers paid access to members, an earned-income channel next to donations that no code records.",
-   "The news section celebrates Sikhs named in national honours lists: community-pride content rather than news of the organisation's own work.",
-   "Only one funder logo (National Lottery Community Fund) appears, under 'Supported by'. I coded partner_logos true even though the definition speaks of a set.",
-   "A social-media follow block sits high on the page under an 'Our Events' heading, so events are pushed off-site to Facebook, Twitter and LinkedIn."
+   "Free membership is the central offer: the hero button, a benefits list and an embedded registration form, with membership 'open to everyone, not just Sikhs'.",
+   "An 'Advertise with us' panel sells access to the membership, given equal weight with the Donate panel.",
+   "The news section is entirely about Sikhs named in national honours lists, celebrating community achievement rather than the organisation's own activities.",
+   "The 'Our Events' section lists no events; it only points to Facebook, Twitter and LinkedIn.",
+   "Suggested donations are small monthly amounts (£2 to £10 a month)."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
+  "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

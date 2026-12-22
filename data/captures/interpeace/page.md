@@ -5,7 +5,7 @@
 - title: Home - Interpeace
 - html lang: en-US
 - page height: 3253 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:15+00:00
+- captured: 2026-12-22T04:01:44+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/interpeace/seg/)

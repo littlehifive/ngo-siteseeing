@@ -1,265 +1,50 @@
 {
- "site_id": "btfthyroid",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Patient-support charity: b47 says it helps people live better with thyroid disease and funds research; b56 helpline."
- },
- "codes": {
-  "headline": {
-   "value": "Thyroid and pregnancy",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Thyroid and pregnancy"
-    }
-   ]
+  "site_id": "btfthyroid",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Patient-support charity: b56 describes a thyroid query service and helpline, and the site offers information and peer support."},
+  "codes": {
+    "headline": {"value": "Thyroid and pregnancy", "evidence": [{"ref": "b9", "quote": "Thyroid and pregnancy"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b14", "quote": "living better with thyroid disease"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "l1", "quote": "British Thyroid Foundation"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b9", "quote": "Thyroid and pregnancy"}, {"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health"}]},
+    "claim_reach": {"present": true, "value": "2500+ people assisted by our thyroid query service and helpline each year", "evidence": [{"ref": "b55", "quote": "2500+"}, {"ref": "b56", "quote": "people assisted by our thyroid query service and helpline each year"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b61", "quote": "since 1997"}]},
+    "claim_money": {"present": true, "value": "£600k+ invested into research since 1997", "evidence": [{"ref": "b60", "quote": "£600k+"}, {"ref": "b61", "quote": "invested into research since 1997"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [{"ref": "b65", "quote": "Ruby's story - hypothyroidism"}, {"ref": "b66", "quote": "Ruby’s symptoms were dismissed before she was finally diagnosed with hypothyroidism."}]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "b40", "quote": "Volunteer with us"}, {"ref": "b43", "quote": "Fundraise for us"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "Read more", "evidence": [{"ref": "l13", "quote": "Read more"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "teal slide with photo of a smiling pregnant woman on the right, previous and next arrows under the text"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i1", "note": "smiling pregnant woman sitting on a sofa"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "pregnant woman in the hero slide"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "s2", "note": "family photo with a young boy at the top left of the impact section"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "manage your thyroid health during conception, pregnancy and after birth"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Explore information and support to help you manage your thyroid health"
-    },
-    {
-     "ref": "b56",
-     "quote": "people assisted by our thyroid query service and helpline"
-    }
-   ]
-  },
-  "says_where": {
-   "present": false,
-   "evidence": []
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "solution",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Thyroid and pregnancy"
-    },
-    {
-     "ref": "b10",
-     "quote": "Explore information and support to help you manage your thyroid health"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": true,
-   "value": "2500+ people assisted by our thyroid query service and helpline each year",
-   "evidence": [
-    {
-     "ref": "b55",
-     "quote": "2500+"
-    },
-    {
-     "ref": "b56",
-     "quote": "people assisted by our thyroid query service and helpline"
-    }
-   ]
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b61",
-     "quote": "since 1997"
-    }
-   ]
-  },
-  "claim_money": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b60",
-     "quote": "£600k+"
-    },
-    {
-     "ref": "b61",
-     "quote": "invested into research since 1997"
-    }
-   ]
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b65",
-     "quote": "Ruby's story - hypothyroidism"
-    },
-    {
-     "ref": "b66",
-     "quote": "Ruby’s symptoms were dismissed before she was finally diagnosed with hypothyroidism."
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l3",
-     "quote": "Donate"
-    },
-    {
-     "ref": "b46",
-     "quote": "Make a donation"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b40",
-     "quote": "Volunteer with us"
-    },
-    {
-     "ref": "b43",
-     "quote": "Fundraise for us"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "primary_cta": {
-   "value": "learn",
-   "label": "Read more",
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "Read more"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "service_users",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Explore information and support to help you manage your thyroid health"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "teal panel with photo of smiling pregnant woman on the right, next/prev arrow buttons under the text"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "photo of a smiling pregnant woman on a sofa"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "pregnant woman on a sofa"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "s2",
-     "note": "photo of a small boy hugged by two adults, top left of Our impact section"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Hero is a rotating carousel; the first-screen headline is a health topic (pregnancy), not the organisation's identity.",
-  "Charity does not state where it works anywhere visible; UK is only in the meta description and footer registration numbers.",
-  "Personal stories carousel (five named patients) is a major section; the stories are third-person summaries.",
-  "Fundraising Regulator badge in the footer is a regulator registration badge, not a rating.",
-  "Heavy event-fundraising content (three named half marathons) plus a shop and paid membership in the header."
- ]
+  "observations": [
+    "Hero is a rotating feature slide on one health topic (pregnancy); a second headline below states the offer as information, support and research.",
+    "A donation widget with preset amounts (£5 to £50) sits mid-page, plus separate Membership, Donate and Shop buttons in the header.",
+    "Five personal stories are shown in a carousel, each framed as a condition-specific experience, with the condition in the title.",
+    "Events section is all charity half-marathon places, so fundraising events get as much space as services.",
+    "Fundraising Regulator badge in the footer (not counted as a rating)."
+  ]
 }

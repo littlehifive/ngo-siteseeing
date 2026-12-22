@@ -1,0 +1,43 @@
+{
+ "site_id": "navca",
+ "disputes": {
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "Disability Confident Committed badge in footer",
+      "valid": true,
+      "y": 3245,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "If you're looking for a volunteering opportunity",
+      "valid": true,
+      "y": 601,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

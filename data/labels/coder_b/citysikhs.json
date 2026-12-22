@@ -2,49 +2,78 @@
   "site_id": "citysikhs",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Membership association (a professional network): b5 'The UK's largest network of Sikhs', b6 'over 10,000 members', and the page centres on free membership and networking benefits (b19-b28), although b61 shows it is a registered charity."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Professional membership network: b5 'The UK's largest network of Sikhs' and b19-b28 present its work as member benefits (free membership, networking events, learning).", "excluded_as": "membership"},
   "codes": {
     "headline": {"value": "The UK's largest network of Sikhs.", "evidence": [{"ref": "b5", "quote": "The UK's largest network of Sikhs."}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b5", "quote": "The UK's largest network of Sikhs."}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b25", "quote": "Most of our events have allocated networking time."}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b5", "quote": "The UK's largest network"}, {"ref": "b6", "quote": "throughout the UK"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b5", "quote": "The UK's largest network of Sikhs."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b25", "quote": "Most of our events have allocated networking time. It’s a great opportunity to meet people in your industry as well as others."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b5", "quote": "The UK's largest network of Sikhs."},
+      {"ref": "b6", "quote": "We have over 10,000 members throughout the UK"}
+    ]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b5", "quote": "The UK's largest network of Sikhs."}, {"ref": "b6", "quote": "We are based on universal values of professionalism, openness and mutual respect."}]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b5", "quote": "The UK's largest network of Sikhs."}
+    ]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": true, "evidence": [{"ref": "b6", "quote": "We have over 10,000 members"}]},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "l25", "quote": "Our Story and Impact"}]},
+    "claim_org_people": {"present": true, "evidence": [
+      {"ref": "b6", "quote": "We have over 10,000 members throughout the UK from all communities."}
+    ]},
+    "outcome_claim": {"present": false, "evidence": []},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b55", "quote": "Supported by"}, {"ref": "i4", "note": "National Lottery Community Fund logo under 'Supported by' in the footer"}]},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b55", "quote": "Supported by"},
+      {"ref": "i4", "note": "National Lottery Community Fund logo under 'Supported by' in the footer"}
+    ]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l1", "quote": "Donate"}, {"ref": "b38", "quote": "We have donation options ranging from £2 a month to £10 a month."}, {"ref": "l12", "quote": "DONATE TODAY"}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "Donate"},
+      {"ref": "l12", "quote": "DONATE TODAY"}
+    ]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "join", "label": "BECOME A MEMBER. IT'S FREE.", "evidence": [{"ref": "l3", "quote": "BECOME A MEMBER. IT'S FREE."}, {"ref": "s0", "note": "blue filled button under the blue headline panel in the hero"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b19", "quote": "Benefits of becoming a member"}, {"ref": "b25", "quote": "It’s a great opportunity to meet people in your industry as well as others."}]},
+    "primary_cta": {"value": "join", "label": "BECOME A MEMBER. IT'S FREE.", "evidence": [
+      {"ref": "b7", "quote": "BECOME A MEMBER. IT'S FREE."}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b7", "quote": "BECOME A MEMBER. IT'S FREE."},
+      {"ref": "b19", "quote": "Benefits of becoming a member"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i8", "note": "wide background photo of an audience at an event behind the headline panel"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "photo of seated event attendees, several men in turbans, presented as network members at an event"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i8", "note": "audience of men and women at an event"}, {"ref": "i2", "note": "grid of portrait photos of honours recipients"}, {"ref": "i3", "note": "three portrait photos of honours recipients"}]},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i8", "note": "background photo of an audience seated at an event, filling the hero behind the blue text panel"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i8", "note": "network members, including a man in a turban, seated in an event audience"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i8", "note": "photo of an event audience"},
+      {"ref": "i2", "note": "grid of portrait photos of Sikhs named in the New Year Honours"}
+    ]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The page is built around a free-membership value proposition (it's free, expand your network, keep learning) with an inline sign-up form. Member benefits are not a codebook concept.",
-    "An 'Advertise with us' block offers paid access to members, an earned-income channel next to donations that no code records.",
-    "The news section celebrates Sikhs named in national honours lists: community-pride content rather than news of the organisation's own work.",
-    "Only one funder logo (National Lottery Community Fund) appears, under 'Supported by'. I coded partner_logos true even though the definition speaks of a set.",
-    "A social-media follow block sits high on the page under an 'Our Events' heading, so events are pushed off-site to Facebook, Twitter and LinkedIn."
+    "Free membership is the central offer: the hero button, a benefits list and an embedded registration form, with membership 'open to everyone, not just Sikhs'.",
+    "An 'Advertise with us' panel sells access to the membership, given equal weight with the Donate panel.",
+    "The news section is entirely about Sikhs named in national honours lists, celebrating community achievement rather than the organisation's own activities.",
+    "The 'Our Events' section lists no events; it only points to Facebook, Twitter and LinkedIn.",
+    "Suggested donations are small monthly amounts (£2 to £10 a month)."
   ]
 }

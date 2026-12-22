@@ -1,0 +1,22 @@
+{
+  "site_id": "wildernessfoundation",
+  "model": "Claude Haiku",
+  "decisions": {
+    "lead_frame": {
+      "choice": "B",
+      "reason": "The headline (b11) is followed by 'Working to Keep People Healthy' (b12) and the activities in b13, so the first screen states what it does."
+    },
+    "press": {
+      "choice": "A",
+      "reason": "b66-b67 'SKY NATURE' section with 'The full episode shown on Sky Nature' presents a broadcaster's coverage."
+    },
+    "ask_action": {
+      "choice": "B",
+      "reason": "b48 'Make Your Wilderness Pledge Today' is a donation pledge (b35 thanks donors for pledges and donations), so it is giving, not advocacy."
+    },
+    "financials": {
+      "choice": "A",
+      "reason": "l60 'ANNUAL REPORT' is an annual report link, which the exclude rule keeps out of financials unless the label names accounts."
+    }
+  }
+}

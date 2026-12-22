@@ -2,50 +2,97 @@
   "site_id": "combatstress",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Service-delivery charity: b11 'Your Armed Forces, mental health charity', and b17-b18 say it provides treatment for veterans with complex mental health issues, funded by donations (b52)."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Veterans' mental health charity: b13 offers a free 24-hour helpline and b18 says it provides treatment for veterans with complex mental health issues from military service."},
   "codes": {
     "headline": {"value": "Your Armed Forces, mental health charity", "evidence": [{"ref": "b11", "quote": "Your Armed Forces, mental health charity"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b11", "quote": "Your Armed Forces, mental health charity"}, {"ref": "b18", "quote": "For veterans from every service and conflict, focusing on those with complex mental health issues resulting from their experiences during military service."}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b13", "quote": "Free Helpline:0800 138 1619"}, {"ref": "b17", "quote": "We provide life-changing proven treatment"}, {"ref": "b30", "quote": "veterans who've completed our specialist mental health treatment"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "Your Armed Forces, mental health charity"},
+      {"ref": "b18", "quote": "For veterans from every service and conflict, focusing on those with complex mental health issues resulting from their experiences during military service."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "Call ourFree Helpline:0800 138 1619"},
+      {"ref": "b17", "quote": "We provide life-changing proven treatment"}
+    ]},
     "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b11", "quote": "Your Armed Forces, mental health charity"}, {"ref": "b12", "quote": "If you need support, we are here."}]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b11", "quote": "Your Armed Forces, mental health charity"}
+    ]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b17", "quote": "We provide life-changing proven treatment"}, {"ref": "b52", "quote": "We help veterans recover from service-related trauma."}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "l11", "quote": "KEVIN'S STORY: ONE SOLDIER’S PTSD JOURNEY"}, {"ref": "b20", "quote": "THE ROAD TO RECOVERY Andy's story"}]},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "We provide life-changing proven treatment"},
+      {"ref": "b52", "quote": "We help veterans recover from service-related trauma."}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Kevin's Story: One Soldier’s PTSD Journey"},
+      {"ref": "b20", "quote": "THE ROAD TO RECOVERY Andy's story"}
+    ]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i17", "note": "Veterans Gateway logo in a footer row of institutional logos"}, {"ref": "i19", "note": "Cobseo logo in the same footer row"}, {"ref": "i21", "note": "Armed Forces Covenant logo in the same footer row"}]},
-    "ratings_awards": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i20", "note": "Pride in Veterans Standard accreditation badge in the footer"},
+      {"ref": "i21", "note": "Armed Forces Covenant badge with a gold award band in the footer"}
+    ]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l10", "quote": "DONATE"}, {"ref": "b52", "quote": "Your donation makes it possible."}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l10", "quote": "DONATE"},
+      {"ref": "b52", "quote": "Your donation makes it possible."}
+    ]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "b34", "quote": "Support veterans through donations, fundraising, events, volunteering"}, {"ref": "b69", "quote": "Volunteer with us"}, {"ref": "b67", "quote": "Fundraise"}]},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b46", "quote": "sign up for our newsletter"}, {"ref": "l37", "quote": "RECEIVE OUR NEWSLETTER"}]},
-    "primary_cta": {"value": "get_help", "label": "Get Help Now", "evidence": [{"ref": "l15", "quote": "GET HELP NOW"}, {"ref": "s0", "note": "large light-blue 'GET HELP NOW' button under the helpline details in the hero; the orange Donate button is small, in the header"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b12", "quote": "If you need support, we are here."}, {"ref": "b14", "quote": "Available 24 hours a day, 365 days a year."}]},
-    "financials": {"present": true, "evidence": [{"ref": "b77", "quote": "Annual report and accounts"}]},
-    "annual_report": {"present": true, "evidence": [{"ref": "b77", "quote": "Annual report and accounts"}]},
-    "leadership": {"present": true, "evidence": [{"ref": "b76", "quote": "Our team and trustees"}]},
-    "hero_media": {"value": "video", "evidence": [{"ref": "i3", "note": "portrait photo of a veteran filling the left half of the hero, with a play icon and the caption link 'Kevin's story' at its foot, i.e. a still with a play control"}, {"ref": "l11", "quote": "KEVIN'S STORY: ONE SOLDIER’S PTSD JOURNEY"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i3", "note": "veteran Kevin, arms folded against a brick wall, presented through his PTSD story"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "portrait of veteran Kevin"}, {"ref": "i8", "note": "veteran in a red top leaning on a railing"}, {"ref": "i10", "note": "three runners in Combat Stress shirts crossing a finish line"}]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b34", "quote": "Support veterans through donations, fundraising, events, volunteering"},
+      {"ref": "l52", "quote": "Volunteer with us"},
+      {"ref": "l50", "quote": "Fundraise"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b46", "quote": "sign up for our newsletter"},
+      {"ref": "l37", "quote": "RECEIVE OUR NEWSLETTER"}
+    ]},
+    "primary_cta": {"value": "get_help", "label": "GET HELP NOW", "evidence": [
+      {"ref": "b16", "quote": "Get Help Now"},
+      {"ref": "s0", "note": "light-blue 'GET HELP NOW' button under the helpline details, right panel"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b12", "quote": "If you need support, we are here."},
+      {"ref": "l4", "quote": "GET HELP"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "l59", "quote": "Annual report and accounts"}
+    ]},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "l59", "quote": "Annual report and accounts"}
+    ]},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "l58", "quote": "Our team and trustees"}
+    ]},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i3", "note": "large photo of veteran Kevin against a brick wall filling the left half of the hero, with a small play-icon caption link at bottom left"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i3", "note": "veteran Kevin, arms folded, captioned 'Kevin's Story: One Soldier's PTSD Journey'"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "photo of veteran Kevin"},
+      {"ref": "i7", "note": "soldiers in combat gear under a helicopter"},
+      {"ref": "i10", "note": "fundraisers in Combat Stress shirts crossing a finish line"}
+    ]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen is a crisis-line block: free 24/7 helpline number, text number and email, ahead of any donation content. Direct service contact details are not captured by any code.",
-    "An embedded AI assistant chat box ('I'm an AI assistant. Ask me anything about Combat Stress') sits directly under the hero.",
-    "Most of the page is a grid of link cards to sections (strategy, research centre, referrers, media centre, FAQs), addressing several audiences (veterans, referrers, businesses, press) at once.",
-    "Heavy military iconography (medals, RAF badge, uniforms, helicopters) carries the identity more than photos of treatment do.",
-    "The hero photo carries a play icon with 'Kevin's story', so I coded it as a video still. A bare play-icon caption on a photo is a borderline case for photo vs video.",
-    "Its footer logo row mixes partners (Veterans Gateway), a membership body (Cobseo), a government pledge (Armed Forces Covenant), an accreditation and the regulator. I coded partner_logos true, but none of these is clearly a funder."
+    "Crisis access is built into the hero: a free 24-hour helpline number, a text number and an email address sit directly under the headline.",
+    "An embedded AI chat assistant ('I'm an AI assistant. Ask me anything about Combat Stress') appears just below the first screen.",
+    "Imagery leans on military symbols (medals, cap badges, regiments on parade) more than on people receiving treatment.",
+    "A 'Published: September 2026 / Review: September 2027' stamp marks the page as reviewed health information.",
+    "The menu splits audiences: Get Help, Support Us, Referrers (clinicians) and a Partnership hub for businesses.",
+    "The hero photo carries a small play-icon caption link to Kevin's story; coded photo, not video. Footer badges mix regulator and membership marks (Fundraising Regulator, Cobseo) with standards (Pride in Veterans Standard, Armed Forces Covenant); only the standards were coded as ratings_awards."
   ]
 }

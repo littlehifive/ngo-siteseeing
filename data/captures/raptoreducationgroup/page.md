@@ -5,7 +5,7 @@
 - title: Raptor Education Group, Inc.
 - html lang: en-US
 - page height: 1722 px (first screen is y < 900)
-- captured: 2026-12-22T00:03:42+00:00
+- captured: 2026-12-22T04:05:09+00:00
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/raptoreducationgroup/seg/)
@@ -89,9 +89,9 @@ i1 | y=33 | 209x132 | header img ->l1 | Raptor Education Group, Inc. | logo+tran
 i2 | y=0 | 1440x541 | main img | (no alt) | Eagle+Release++%2853%29.JPG
 i3 | y=596 | 479x479 | main img | (no alt) | foster+ghow.jpg
 i4 | y=1410 | 26x37 | footer img | (no alt) | spotlight-poi3.png
-i5 | y=1249 | 256x256 | footer img | (no alt) | vt
+i5 | y=1505 | 256x256 | footer img | (no alt) | vt
 i6 | y=1505 | 256x256 | footer img | (no alt) | vt
-i7 | y=1505 | 256x256 | footer img | (no alt) | vt
+i7 | y=1249 | 256x256 | footer img | (no alt) | vt
 i8 | y=1249 | 256x256 | footer img | (no alt) | vt
 i9 | y=1410 | 26x37 | footer img | (no alt) | transparent.png
 i10 | y=1609 | 66x26 | footer img ->l16 | Google | svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2069%2029%22

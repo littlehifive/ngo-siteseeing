@@ -3,7 +3,7 @@
  "name": "Algerian Red Crescent",
  "source_url": "https://cra.dz/",
  "source": "pilot",
- "captured_at": "2026-12-21T23:54:51+00:00",
+ "captured_at": "2026-12-22T03:57:46+00:00",
  "robots": {
   "allowed": true,
   "note": "allowed by robots.txt"
@@ -22,6 +22,53 @@
   },
   "doc_height": 5953,
   "hidden_offscreen_blocks": 40,
+  "hidden_clipped": 23,
+  "design": {
+   "page_bg": "rgb(255, 0, 0)",
+   "body_font": "-apple-system",
+   "header": {
+    "position": "relative",
+    "height": 281,
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   "sections": [
+    {
+     "y0": 40,
+     "y1": 320,
+     "fill": "gradient"
+    },
+    {
+     "y0": 320,
+     "y1": 840,
+     "fill": "image"
+    },
+    {
+     "y0": 840,
+     "y1": 2360,
+     "fill": "rgb(239, 239, 239)"
+    },
+    {
+     "y0": 2360,
+     "y1": 3120,
+     "fill": "rgb(244, 244, 244)"
+    },
+    {
+     "y0": 3120,
+     "y1": 3600,
+     "fill": "rgb(0, 0, 0)"
+    },
+    {
+     "y0": 3600,
+     "y1": 5320,
+     "fill": "rgb(244, 244, 244)"
+    },
+    {
+     "y0": 5320,
+     "y1": 5960,
+     "fill": "rgb(31, 32, 36)"
+    }
+   ]
+  },
   "blocks": [
    {
     "text": "الإثنين, 21 ديسمبر 2026",
@@ -29,6 +76,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(252, 252, 252)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": null,
     "link_text": false,
@@ -45,6 +96,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": null,
     "link_text": false,
@@ -61,6 +116,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(252, 252, 252)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 0,
     "link_text": true,
@@ -72,107 +131,15 @@
     }
    },
    {
-    "text": "بحث عن",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 1,
-    "link_text": true,
-    "box": {
-     "x": 120,
-     "y": -159968,
-     "w": 24,
-     "h": 53
-    }
-   },
-   {
-    "text": "ملخص الموقع RSS",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 2,
-    "link_text": true,
-    "box": {
-     "x": 139,
-     "y": -159968,
-     "w": 36,
-     "h": 88
-    }
-   },
-   {
-    "text": "انستقرام",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 3,
-    "link_text": true,
-    "box": {
-     "x": 164,
-     "y": -159968,
-     "w": 40,
-     "h": 18
-    }
-   },
-   {
-    "text": "يوتيوب",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 4,
-    "link_text": true,
-    "box": {
-     "x": 196,
-     "y": -159968,
-     "w": 37,
-     "h": 18
-    }
-   },
-   {
-    "text": "تويتر",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 5,
-    "link_text": true,
-    "box": {
-     "x": 237,
-     "y": -159968,
-     "w": 26,
-     "h": 18
-    }
-   },
-   {
-    "text": "فيسبوك",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": 6,
-    "link_text": true,
-    "box": {
-     "x": 256,
-     "y": -159968,
-     "w": 37,
-     "h": 18
-    }
-   },
-   {
     "text": "الهلال الأحمر الجزائري",
     "tag": "a",
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 8,
     "link_text": true,
@@ -189,6 +156,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(10, 10, 10)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 9,
     "link_text": true,
@@ -205,6 +176,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(10, 10, 10)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 10,
     "link_text": true,
@@ -221,6 +196,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(10, 10, 10)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 11,
     "link_text": true,
@@ -237,6 +216,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(10, 10, 10)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 12,
     "link_text": true,
@@ -253,6 +236,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(10, 10, 10)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 13,
     "link_text": true,
@@ -264,45 +251,17 @@
     }
    },
    {
-    "text": "من ولاية أدرار الهلال الأحمر الجزائري يواصل برنامجه المتخصص لتأهيل المشرفين والطلبة بالمدارس القرآنية في مجال الإسعافات الأولية",
-    "tag": "h2",
-    "heading": "h2",
-    "font_px": 20,
-    "font_weight": 600,
-    "region": "main",
-    "link": 16,
-    "link_text": true,
-    "box": {
-     "x": 1336,
-     "y": 1877,
-     "w": 346,
-     "h": 121
-    }
-   },
-   {
-    "text": "الهلال الأحمر الجزائري من ولاية أدرار يطلق الدورة الوطنية لتكوين مكوّني الإسعافات الأولية لفائدة متطوعي ولايات الجنوب الكبير",
-    "tag": "h2",
-    "heading": "h2",
-    "font_px": 20,
-    "font_weight": 600,
-    "region": "main",
-    "link": 18,
-    "link_text": true,
-    "box": {
-     "x": 1366,
-     "y": 2112,
-     "w": 317,
-     "h": 121
-    }
-   },
-   {
     "text": "Uncategorized",
     "tag": "a",
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 20,
+    "link": 16,
     "link_text": true,
     "box": {
      "x": 1187,
@@ -317,8 +276,12 @@
     "heading": "h2",
     "font_px": 35,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 21,
+    "link": 17,
     "link_text": true,
     "box": {
      "x": 572,
@@ -333,8 +296,12 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 23,
+    "link": 19,
     "link_text": true,
     "box": {
      "x": 415,
@@ -349,8 +316,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 24,
+    "link": 20,
     "link_text": true,
     "box": {
      "x": 186,
@@ -365,8 +336,12 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 26,
+    "link": 22,
     "link_text": true,
     "box": {
      "x": 415,
@@ -381,8 +356,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 27,
+    "link": 23,
     "link_text": true,
     "box": {
      "x": 181,
@@ -397,6 +376,10 @@
     "heading": "h3",
     "font_px": 22,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -413,6 +396,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -429,6 +416,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -445,8 +436,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 28,
+    "link": 24,
     "link_text": true,
     "box": {
      "x": 962,
@@ -461,6 +456,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -477,6 +476,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -493,6 +496,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -509,8 +516,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 30,
+    "link": 26,
     "link_text": true,
     "box": {
      "x": 574,
@@ -525,6 +536,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -541,6 +556,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -557,6 +576,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -573,8 +596,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 32,
+    "link": 28,
     "link_text": true,
     "box": {
      "x": 974,
@@ -589,6 +616,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -605,6 +636,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -621,6 +656,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -637,8 +676,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 34,
+    "link": 30,
     "link_text": true,
     "box": {
      "x": 616,
@@ -653,6 +696,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -669,6 +716,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -685,6 +736,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -701,8 +756,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 36,
+    "link": 32,
     "link_text": true,
     "box": {
      "x": 929,
@@ -717,6 +776,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -733,6 +796,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -749,6 +816,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -765,8 +836,12 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 38,
+    "link": 34,
     "link_text": true,
     "box": {
      "x": 580,
@@ -781,6 +856,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(102, 102, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -797,6 +876,10 @@
     "heading": "h2",
     "font_px": 18,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -813,6 +896,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -829,6 +916,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -845,6 +936,10 @@
     "heading": "h2",
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Cairo",
+    "color": "rgb(44, 47, 52)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -861,6 +956,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -877,6 +976,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -893,6 +996,10 @@
     "heading": "h2",
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Cairo",
+    "color": "rgb(44, 47, 52)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -909,6 +1016,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -925,6 +1036,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -941,6 +1056,10 @@
     "heading": "h2",
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Cairo",
+    "color": "rgb(44, 47, 52)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -957,6 +1076,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -973,6 +1096,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -989,6 +1116,10 @@
     "heading": "h2",
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Cairo",
+    "color": "rgb(44, 47, 52)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1005,6 +1136,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1021,6 +1156,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1037,6 +1176,10 @@
     "heading": "h2",
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Cairo",
+    "color": "rgb(44, 47, 52)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1053,6 +1196,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1069,6 +1216,10 @@
     "heading": "h2",
     "font_px": 25,
     "font_weight": 700,
+    "font_family": "Cairo",
+    "color": "rgb(232, 23, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1080,27 +1231,15 @@
     }
    },
    {
-    "text": "من ولاية خنشلة فرسان الهلال الأحمر الجزائري يشاركون في إحياء الذكرى 64 لإستقلال الجزائر .",
-    "tag": "h2",
-    "heading": "h2",
-    "font_px": 20,
-    "font_weight": 600,
-    "region": "main",
-    "link": 41,
-    "link_text": true,
-    "box": {
-     "x": 1352,
-     "y": 4047,
-     "w": 226,
-     "h": 121
-    }
-   },
-   {
     "text": "12 يوليو, 2026",
     "tag": "div",
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1117,8 +1256,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 43,
+    "link": 37,
     "link_text": true,
     "box": {
      "x": 1049,
@@ -1133,6 +1276,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1149,8 +1296,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 45,
+    "link": 39,
     "link_text": true,
     "box": {
      "x": 761,
@@ -1165,6 +1316,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1181,8 +1336,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 47,
+    "link": 41,
     "link_text": true,
     "box": {
      "x": 455,
@@ -1197,6 +1356,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1213,8 +1376,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 49,
+    "link": 43,
     "link_text": true,
     "box": {
      "x": 168,
@@ -1229,6 +1396,10 @@
     "heading": "h3",
     "font_px": 22,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1245,8 +1416,12 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 52,
+    "link": 46,
     "link_text": true,
     "box": {
      "x": 954,
@@ -1261,8 +1436,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 53,
+    "link": 47,
     "link_text": true,
     "box": {
      "x": 934,
@@ -1277,8 +1456,12 @@
     "heading": "h2",
     "font_px": 14,
     "font_weight": 500,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 55,
+    "link": 49,
     "link_text": true,
     "box": {
      "x": 942,
@@ -1293,8 +1476,12 @@
     "heading": "h2",
     "font_px": 14,
     "font_weight": 500,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 57,
+    "link": 51,
     "link_text": true,
     "box": {
      "x": 956,
@@ -1309,6 +1496,10 @@
     "heading": "h3",
     "font_px": 22,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1325,8 +1516,12 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 58,
+    "link": 52,
     "link_text": true,
     "box": {
      "x": 548,
@@ -1341,8 +1536,12 @@
     "heading": "h2",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 59,
+    "link": 53,
     "link_text": true,
     "box": {
      "x": 537,
@@ -1357,8 +1556,12 @@
     "heading": "h2",
     "font_px": 14,
     "font_weight": 500,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 61,
+    "link": 55,
     "link_text": true,
     "box": {
      "x": 528,
@@ -1373,8 +1576,12 @@
     "heading": "h2",
     "font_px": 14,
     "font_weight": 500,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 62,
+    "link": 56,
     "link_text": true,
     "box": {
      "x": 538,
@@ -1389,8 +1596,12 @@
     "heading": "h3",
     "font_px": 14,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 64,
+    "link": 58,
     "link_text": true,
     "box": {
      "x": 203,
@@ -1405,6 +1616,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1421,8 +1636,12 @@
     "heading": "h3",
     "font_px": 14,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 66,
+    "link": 60,
     "link_text": true,
     "box": {
      "x": 174,
@@ -1437,6 +1656,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1453,8 +1676,12 @@
     "heading": "h3",
     "font_px": 14,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 68,
+    "link": 62,
     "link_text": true,
     "box": {
      "x": 178,
@@ -1469,6 +1696,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1485,8 +1716,12 @@
     "heading": "h3",
     "font_px": 14,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 70,
+    "link": 64,
     "link_text": true,
     "box": {
      "x": 170,
@@ -1501,6 +1736,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1517,8 +1756,12 @@
     "heading": "h3",
     "font_px": 14,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 72,
+    "link": 66,
     "link_text": true,
     "box": {
      "x": 185,
@@ -1533,6 +1776,10 @@
     "heading": null,
     "font_px": 11,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(118, 118, 118)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1549,6 +1796,10 @@
     "heading": "h2",
     "font_px": 25,
     "font_weight": 700,
+    "font_family": "Cairo",
+    "color": "rgb(255, 0, 0)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -1565,6 +1816,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -1581,6 +1836,10 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -1592,27 +1851,15 @@
     }
    },
    {
-    "text": "البحث عن:",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 611,
-     "y": -124591,
-     "w": 25,
-     "h": 37
-    }
-   },
-   {
     "text": "بإشتراكك معنا ستتمكن من الحصول على آخر الأخبار التي سيتم نشرها في الموقع",
     "tag": "h4",
     "heading": "h4",
     "font_px": 15,
     "font_weight": 600,
+    "font_family": "Cairo",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -1624,27 +1871,15 @@
     }
    },
    {
-    "text": "أدخل بريدك الإلكتروني",
-    "tag": "label",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 862,
-     "y": -124448,
-     "w": 44,
-     "h": 58
-    }
-   },
-   {
     "text": "كل الحقوق محفوظة لموقع الهلال الأحمر الجزائري - 2026",
     "tag": "div",
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "-apple-system",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -1654,111 +1889,16 @@
      "w": 256,
      "h": 16
     }
-   },
-   {
-    "text": "فيسبوك",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": 75,
-    "link_text": true,
-    "box": {
-     "x": 207,
-     "y": -124117,
-     "w": 30,
-     "h": 16
-    }
-   },
-   {
-    "text": "تويتر",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": 76,
-    "link_text": true,
-    "box": {
-     "x": 192,
-     "y": -124117,
-     "w": 22,
-     "h": 16
-    }
-   },
-   {
-    "text": "يوتيوب",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": 77,
-    "link_text": true,
-    "box": {
-     "x": 159,
-     "y": -124117,
-     "w": 30,
-     "h": 16
-    }
-   },
-   {
-    "text": "انستقرام",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": 78,
-    "link_text": true,
-    "box": {
-     "x": 134,
-     "y": -124117,
-     "w": 33,
-     "h": 16
-    }
-   },
-   {
-    "text": "ملخص الموقع RSS",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "footer",
-    "link": 79,
-    "link_text": true,
-    "box": {
-     "x": 114,
-     "y": -124117,
-     "w": 29,
-     "h": 64
-    }
-   },
-   {
-    "text": "زر الذهاب إلى الأعلى",
-    "tag": "span",
-    "heading": null,
-    "font_px": 13,
-    "font_weight": 400,
-    "region": "main",
-    "link": 80,
-    "link_text": true,
-    "box": {
-     "x": 1,
-     "y": -129027,
-     "w": 28,
-     "h": 121
-    }
    }
   ],
   "images": [
    {
     "kind": "img",
     "alt": "CRA",
-    "src": "https://cdn.cra.dz/wp-content/uploads/2023/07/cropped-LOGO-CRA.png",
+    "src": "https://cdn.cra.dz/wp-content/uploads/2023/07/LOGO-CRA.png",
     "region": "header",
     "link": 7,
+    "radius": "0px",
     "box": {
      "x": 1105,
      "y": 62,
@@ -1772,6 +1912,7 @@
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/08/banner-1.jpg",
     "region": "header",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 135,
      "y": 81,
@@ -1785,6 +1926,7 @@
     "src": "https://cra.dz//wp-content/uploads/2026/05/BILAN-CRA-A4-scaled.jpg",
     "region": "main",
     "link": 14,
+    "radius": "0px",
     "box": {
      "x": 166,
      "y": 909,
@@ -1797,7 +1939,8 @@
     "alt": "صورة بالأغلبية المطلقة الهلال الأحمر الجزائري ينتخب نائباً للأمين العام للمنظمة العربية للهلال الأحمر والصليب الأحمر.",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/07/741619941_1501623914984579_8859350958097244122_n-220x150.jpg",
     "region": "main",
-    "link": 29,
+    "link": 25,
+    "radius": "15px",
     "box": {
      "x": 1163,
      "y": 2568,
@@ -1810,7 +1953,8 @@
     "alt": "صورة رئيسة الهلال الأحمر الجزائري تشجع و تحفز المقبلين على اجتياز امتحان شهادة الباكالوريا",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/716858986_1502956945207919_7150811431162260211_n-220x150.jpg",
     "region": "main",
-    "link": 31,
+    "link": 27,
+    "radius": "15px",
     "box": {
      "x": 789,
      "y": 2568,
@@ -1823,7 +1967,8 @@
     "alt": "صورة من ولاية عين تمونشت الإحتفال باليوم العالمي للطفولة مع الأطفال",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/710756130_1497379485765665_7877786578028589138_n-220x150.jpg",
     "region": "main",
-    "link": 33,
+    "link": 29,
+    "radius": "15px",
     "box": {
      "x": 1163,
      "y": 2751,
@@ -1836,7 +1981,8 @@
     "alt": "صورة من ولاية عين الدفلى الإحتفال باليوم العالمي للطفولة مع الأطفال",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/710755622_1497271145776499_4451946599506020521_n-220x150.jpg",
     "region": "main",
-    "link": 35,
+    "link": 31,
+    "radius": "15px",
     "box": {
      "x": 789,
      "y": 2751,
@@ -1849,7 +1995,8 @@
     "alt": "صورة من ولاية أم البواقي الإحتفال باليوم العالمي للطفولة رفقة أشبال الهلال الأحمر الجزائري",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/710756338_1497339405769673_9189840637543446824_n-220x150.jpg",
     "region": "main",
-    "link": 37,
+    "link": 33,
+    "radius": "15px",
     "box": {
      "x": 1163,
      "y": 2935,
@@ -1862,7 +2009,8 @@
     "alt": "صورة من ولاية الشلف الإحتفال باليوم العالمي للطفولة بالشراكة مع موبيليس",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/712432236_1497193212450959_6739033108300528312_n-220x150.jpg",
     "region": "main",
-    "link": 39,
+    "link": 35,
+    "radius": "15px",
     "box": {
      "x": 789,
      "y": 2935,
@@ -1876,6 +2024,7 @@
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/08/sidbar2.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 135,
      "y": 2359,
@@ -1888,7 +2037,8 @@
     "alt": "صورة من ولاية أدرار الهلال الأحمر الجزائري يواصل برنامجه المتخصص لتأهيل المشرفين والطلبة بالمدارس القرآنية في مجال الإسعافات الأولية",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/07/742011542_1080064684685089_5835711573139330827_n-390x220.jpg",
     "region": "main",
-    "link": 52,
+    "link": 46,
+    "radius": "15px",
     "box": {
      "x": 929,
      "y": 4343,
@@ -1901,7 +2051,8 @@
     "alt": "صورة من ولاية أدرار الهلال الأحمر الجزائري يطلق برنامجًا متخصصا لتكوين المؤطرين والطلبة بالمدارس القرآنية في مجال الإسعافات الأولية",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/07/741409498_1038852635321699_8631093860321803522_n-220x150.jpg",
     "region": "main",
-    "link": 54,
+    "link": 48,
+    "radius": "15px",
     "box": {
      "x": 1195,
      "y": 4701,
@@ -1914,7 +2065,8 @@
     "alt": "صورة بالأغلبية المطلقة الهلال الأحمر الجزائري ينتخب نائباً للأمين العام للمنظمة العربية للهلال الأحمر والصليب الأحمر.",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/07/741619941_1501623914984579_8859350958097244122_n-220x150.jpg",
     "region": "main",
-    "link": 56,
+    "link": 50,
+    "radius": "15px",
     "box": {
      "x": 1195,
      "y": 4804,
@@ -1927,7 +2079,8 @@
     "alt": "صورة المفوضية السامية للأمم المتحدة لشؤون اللاجئين تثمن مجهودات الهلال الأحمر الجزائري",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/730628634_1550710169785080_491041308266559523_n-390x220.jpg",
     "region": "main",
-    "link": 58,
+    "link": 52,
+    "radius": "15px",
     "box": {
      "x": 523,
      "y": 4343,
@@ -1940,7 +2093,8 @@
     "alt": "صورة الدورة التكوينية في الإسعافات الأولية المتخصصة بالشراكة مع مصلحة الإنعاش بالمؤسسة الاستشفائية الجامعية مصطفى باشا",
     "src": "https://cdn.cra.dz/wp-content/uploads/2026/06/726970086_1053812033976937_8018904547886975276_n-220x150.jpg",
     "region": "main",
-    "link": 60,
+    "link": 54,
+    "radius": "15px",
     "box": {
      "x": 789,
      "y": 4673,
@@ -1953,7 +2107,8 @@
     "alt": "صورة إنطلاق أولى المساعدات الإنسانية نحو قطاع غزة",
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/10/20231021_185719-220x150.jpg",
     "region": "main",
-    "link": 63,
+    "link": 57,
+    "radius": "15px",
     "box": {
      "x": 364,
      "y": 4372,
@@ -1966,7 +2121,8 @@
     "alt": "صورة فتح باب الانخراط من جديد في الهلال الأحمر الجزائري أمام كل فئات المجتمع",
     "src": "https://cdn.cra.dz/wp-content/uploads/2022/06/287156709_3192710827645385_6285084200472926803_n-220x150.jpg",
     "region": "main",
-    "link": 65,
+    "link": 59,
+    "radius": "15px",
     "box": {
      "x": 364,
      "y": 4461,
@@ -1979,7 +2135,8 @@
     "alt": "صورة رئيسة الهلال الأحمر الجزائري في زيارة عمل لولاية باتنة",
     "src": "https://cdn.cra.dz/wp-content/uploads/2024/08/signal-2024-08-12-13-19-41-588-220x150.jpg",
     "region": "main",
-    "link": 67,
+    "link": 61,
+    "radius": "15px",
     "box": {
      "x": 364,
      "y": 4556,
@@ -1992,7 +2149,8 @@
     "alt": "صورة جيجل: تدخل فرسان الهلال الاحمر في تقديم يد المساعدة في اطفاء الحرائق",
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/09/371822536_702120495291572_571245463485429819_n-220x150.jpg",
     "region": "main",
-    "link": 69,
+    "link": 63,
+    "radius": "15px",
     "box": {
      "x": 364,
      "y": 4645,
@@ -2005,7 +2163,8 @@
     "alt": "صورة الهلال الأحمر الجزائري يفتح أبواب التبرعات لفائدة فلسطين",
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/10/393755080_739570494879905_5528625393772149247_n-220x150.jpg",
     "region": "main",
-    "link": 71,
+    "link": 65,
+    "radius": "15px",
     "box": {
      "x": 364,
      "y": 4740,
@@ -2019,6 +2178,7 @@
     "src": "https://cra.dz//wp-content/uploads/2023/08/ifrc-1.png",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 830,
      "y": 5089,
@@ -2032,6 +2192,7 @@
     "src": "https://cra.dz//wp-content/uploads/2023/08/crc-1.png",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 260,
      "y": 5089,
@@ -2045,6 +2206,7 @@
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/07/LOGO-CRA-B.png",
     "region": "footer",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 1050,
      "y": 5398,
@@ -2058,6 +2220,7 @@
     "src": "https://cdn.cra.dz/wp-content/uploads/2023/08/algerie1-1.png",
     "region": "footer",
     "link": null,
+    "radius": "15px",
     "box": {
      "x": 135,
      "y": 5398,
@@ -2112,7 +2275,7 @@
     "link": null,
     "box": {
      "x": 25,
-     "y": 105,
+     "y": -75,
      "w": 1390,
      "h": 697
     }
@@ -2130,6 +2293,16 @@
      "y": 34,
      "w": 412,
      "h": 16
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    },
    {
@@ -2143,6 +2316,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2156,6 +2339,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2169,6 +2362,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2182,6 +2385,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2195,6 +2408,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2208,6 +2431,16 @@
      "y": 25,
      "w": 30,
      "h": 35
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(252, 252, 252)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 16
     }
    },
    {
@@ -2221,6 +2454,16 @@
      "y": 62,
      "w": 200,
      "h": 200
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    },
    {
@@ -2234,6 +2477,16 @@
      "y": 267,
      "w": 197,
      "h": 39
+    },
+    "style": {
+     "bg": "rgb(255, 33, 33)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2247,6 +2500,16 @@
      "y": 267,
      "w": 155,
      "h": 39
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(10, 10, 10)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2260,6 +2523,16 @@
      "y": 267,
      "w": 195,
      "h": 39
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(10, 10, 10)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2273,6 +2546,16 @@
      "y": 267,
      "w": 115,
      "h": 39
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(10, 10, 10)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2286,6 +2569,16 @@
      "y": 267,
      "w": 195,
      "h": 39
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(10, 10, 10)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2299,6 +2592,16 @@
      "y": 267,
      "w": 91,
      "h": 39
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(10, 10, 10)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "uppercase",
+     "font": "Cairo",
+     "size": 18
     }
    },
    {
@@ -2312,58 +2615,16 @@
      "y": 1291,
      "w": 1108,
      "h": 16
-    }
-   },
-   {
-    "kind": "link",
-    "text": "من ولاية أدرار الهلال الأحمر الجزائري يواصل برنامجه المتخصص لتأهيل المشرفين والطلبة بالمدارس القرآنية في مجال الإسعافات الأولية",
-    "href": "https://cra.dz/%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%a3%d8%af%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-4/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1305,
-     "y": 1778,
-     "w": 398,
-     "h": 231
-    }
-   },
-   {
-    "kind": "link",
-    "text": "من ولاية أدرار الهلال الأحمر الجزائري يواصل برنامجه المتخصص لتأهيل المشرفين والطلبة بالمدارس القرآنية في مجال الإسعافات الأولية",
-    "href": "https://cra.dz/%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%a3%d8%af%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-4/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1336,
-     "y": 1877,
-     "w": 346,
-     "h": 121
-    }
-   },
-   {
-    "kind": "link",
-    "text": "الهلال الأحمر الجزائري من ولاية أدرار يطلق الدورة الوطنية لتكوين مكوّني الإسعافات الأولية لفائدة متطوعي ولايات الجنوب الكبير",
-    "href": "https://cra.dz/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%a3%d8%af%d8%b1%d8%a7%d8%b1/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1305,
-     "y": 2013,
-     "w": 398,
-     "h": 231
-    }
-   },
-   {
-    "kind": "link",
-    "text": "الهلال الأحمر الجزائري من ولاية أدرار يطلق الدورة الوطنية لتكوين مكوّني الإسعافات الأولية لفائدة متطوعي ولايات الجنوب الكبير",
-    "href": "https://cra.dz/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%a3%d8%af%d8%b1%d8%a7%d8%b1/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1366,
-     "y": 2112,
-     "w": 317,
-     "h": 121
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    },
    {
@@ -2377,6 +2638,16 @@
      "y": 1778,
      "w": 768,
      "h": 466
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    },
    {
@@ -2390,6 +2661,16 @@
      "y": 1798,
      "w": 113,
      "h": 22
+    },
+    "style": {
+     "bg": "rgb(255, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "35px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 12
     }
    },
    {
@@ -2416,6 +2697,16 @@
      "y": 1778,
      "w": 398,
      "h": 231
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    },
    {
@@ -2429,6 +2720,16 @@
      "y": 1798,
      "w": 113,
      "h": 22
+    },
+    "style": {
+     "bg": "rgb(255, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "35px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 12
     }
    },
    {
@@ -2637,32 +2938,6 @@
      "y": 2935,
      "w": 110,
      "h": 75
-    }
-   },
-   {
-    "kind": "link",
-    "text": "من ولاية خنشلة فرسان الهلال الأحمر الجزائري يشاركون في إحياء الذكرى 64 لإستقلال الجزائر .",
-    "href": "https://cra.dz/%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%ae%d9%86%d8%b4%d9%84%d8%a9-%d9%81%d8%b1%d8%b3%d8%a7%d9%86-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1309,
-     "y": 3744,
-     "w": 289,
-     "h": 440
-    }
-   },
-   {
-    "kind": "link",
-    "text": "من ولاية خنشلة فرسان الهلال الأحمر الجزائري يشاركون في إحياء الذكرى 64 لإستقلال الجزائر .",
-    "href": "https://cra.dz/%d9%85%d9%86-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d8%ae%d9%86%d8%b4%d9%84%d8%a9-%d9%81%d8%b1%d8%b3%d8%a7%d9%86-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%ac/",
-    "internal": true,
-    "region": "main",
-    "box": {
-     "x": 1352,
-     "y": 4047,
-     "w": 226,
-     "h": 121
     }
    },
    {
@@ -3170,6 +3445,16 @@
      "y": 965,
      "w": 35,
      "h": 35
+    },
+    "style": {
+     "bg": "rgb(255, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "35px",
+     "weight": 400,
+     "transform": "none",
+     "font": "-apple-system",
+     "size": 13
     }
    }
   ],
@@ -3178,9 +3463,9 @@
    "apis": [
     "slick"
    ],
-   "timers": 154
+   "timers": 169
   },
-  "load_seconds": 2.48,
+  "load_seconds": 3.59,
   "cookie_banner": {
    "clicked": [],
    "hidden_fixed": 0

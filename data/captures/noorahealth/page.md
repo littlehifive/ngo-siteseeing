@@ -6,7 +6,7 @@
 - meta description: Noora Health collaborates with local hospitals, healthcare experts, and families to improve health outcomes and save lives. Discover family caregiving!
 - html lang: en-US
 - page height: 8583 px (first screen is y < 900)
-- captured: 2026-12-22T00:14:14+00:00
+- captured: 2026-12-22T04:15:02+00:00
 
 ## Segments (screenshots in data/raw/noorahealth/seg/)
 
@@ -34,7 +34,7 @@ b10 | y=542 | 18px main | Access to caregiver training and support is not. For m
 
 ---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
 
-b11 | y=1134 | 55px h2 main | At Noora Health, we believe no one should suffer because of a preventable medical condition.
+b11 | y=1127 | 55px h2 main | At Noora Health, we believe no one should suffer because of a preventable medical condition.
 b12 | y=1819 | 55px h2 main | What drives us
 b13 | y=1916 | 18px main | There is a power imbalance in our global healthcare system where those who care most for patients — their loved ones — are left out of patient healing. Families and their patients often leave healthcare facilities anxious, confused, and ill-equipped to care for their loved ones, leading to preventable complications and, in some cases, death.
 b14 | y=2673 | 55px h2 main | It takes a family
@@ -51,8 +51,8 @@ b24 | y=4831 | 75px h2 main | We are all caregivers
 b25 | y=5508 | 55px h2 main | How it works
 b26 | y=5604 | 18px main | By creating a scalable program for caregiving education and training within established healthcare systems, our model provides basic yet vital care knowledge through trusted providers. This model expands the care umbrella to include those closest to the patient — their family and community.
 b27 | y=5834 | 14px main ->l18 | where we work
-b28 | y=6124 | 55px h2 main | Our progress & outcomes
-b29 | y=6271 | 18px main | Since our start in 2014, we have expanded across India, Bangladesh, Indonesia, and Nepal to train more than 58 million caregivers and patients, impacting millions of lives.
+b28 | y=6131 | 55px h2 main | Our progress & outcomes
+b29 | y=6278 | 18px main | Since our start in 2014, we have expanded across India, Bangladesh, Indonesia, and Nepal to train more than 58 million caregivers and patients, impacting millions of lives.
 b30 | y=6540 | 64px main | 47,500
 b31 | y=6540 | 64px main | +
 b32 | y=6622 | 18px h3 main | Health workers trained
@@ -174,4 +174,4 @@ i18 | y=7278 | 256x100 | main img ->l24 | featured in | noora-health-forbes.png
 i19 | y=7508 | 720x630 | main img | Every contribution counts | feature-family-noora-health-768x672.webp
 i20 | y=26 | 145x41 | header svg ->l1 | (no alt) | 
 i21 | y=4475 | 1440x810 | main video | (no alt) | 1080p
-i22 | y=1140 | 900x308 | main background | (no alt) | noora-health-mark.svg
+i22 | y=1133 | 900x308 | main background | (no alt) | noora-health-mark.svg

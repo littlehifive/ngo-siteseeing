@@ -1,0 +1,96 @@
+{
+  "site_id": "dementiauk",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b17 calls it the specialist dementia nursing charity whose Admiral Nurses give free support and advice to anyone affected by dementia."},
+  "codes": {
+    "headline": {"value": "We're here whatever Christmas brings", "evidence": [{"ref": "b13", "quote": "We're here whatever Christmas brings"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "help more families get the support of an Admiral Nurse, so no one has to face dementia alone"},
+      {"ref": "b17", "quote": "anyone affected by dementia"},
+      {"ref": "b47", "quote": "families affected by dementia"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "Your donation could help more families get the support of an Admiral Nurse"},
+      {"ref": "b17", "quote": "Our nurses, known as Admiral Nurses, provide free, life-changing support and advice to anyone affected by dementia."},
+      {"ref": "b44", "quote": "free, life-changing support from our national Helpline"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo reading 'DementiaUK': the country is in the organisation's own name"},
+      {"ref": "b16", "quote": "We are Dementia UK"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "We believe that no one should have to face dementia alone"}
+    ]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b13", "quote": "We're here whatever Christmas brings"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b53", "quote": "with the support of an Admiral Nurse and Dementia UK, families facing the fear and confusion of dementia know they’re not alone"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l12", "quote": "Donate"},
+      {"ref": "l13", "quote": "Donate this Christmas"},
+      {"ref": "b37", "quote": "Donate today"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Fundraise, campaign or volunteer with us."},
+      {"ref": "l27", "quote": "Campaign with us"}
+    ]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Fundraise, campaign or volunteer with us."},
+      {"ref": "l26", "quote": "Take part in an event"},
+      {"ref": "b47", "quote": "Challenge yourself and raise vital funds for families affected by dementia."}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b56", "quote": "Stay up to date with our latest news, campaigns and events"},
+      {"ref": "l30", "quote": "Sign up to our email"},
+      {"ref": "l65", "quote": "Sign up to our email updates"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate this Christmas", "evidence": [
+      {"ref": "l13", "quote": "Donate this Christmas"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b14", "quote": "Your donation could help more families get the support of an Admiral Nurse"},
+      {"ref": "l13", "quote": "Donate this Christmas"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i2", "note": "full-width photo filling the first screen below the header, with the pink headline panel over its left side"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i2", "note": "a woman in a Christmas jumper arranging a wreath at home; the same scene is reused for the 'Christmas activities for people living with dementia' teaser (i13)"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "hero photo of a woman arranging a Christmas wreath"},
+      {"ref": "i3", "note": "older woman reading a leaflet"},
+      {"ref": "i4", "note": "a young man with his mother and a nurse"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A 'How can we help you?' panel sorts visitors by intent with three first-person cards ('I would like to speak to a specialist dementia nurse', '...find information', '...help ensure that no one has to face dementia alone'), each with its own button.",
+    "The dementia helpline number sits in the top utility bar on every screen, next to the Donate button.",
+    "The donation widget turns a gift into units of service ('£30 ... could help pay for 15 people affected by dementia to get free, life-changing support from our national Helpline'): unit-cost framing that no code captures.",
+    "The homepage is built around a named service brand, 'Admiral Nurses', rather than the organisation's own programmes.",
+    "Disease-information cards (what dementia is, its types and stages) make part of the homepage a health-information portal.",
+    "The headline is a seasonal appeal slogan with a donation sentence beneath it; I coded lead_frame as identity because the headline itself makes no appeal. outcome_claim rests on a single general sentence (b53), which is borderline."
+  ]
+}

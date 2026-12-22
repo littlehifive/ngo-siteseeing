@@ -1,29 +1,40 @@
 {
  "site_id": "sofn",
  "disputes": {
-  "headline": {
-   "question": "What is the main headline on the first screen?",
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
    "A": {
-    "value": "Exploring and promoting religion and worldviews as valuable human creations",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "Exploring and promoting religion and worldviews as valuable human creations",
-      "valid": true,
-      "y": 315,
-      "position": "first_screen"
-     }
-    ]
+    "present": false,
+    "evidence": []
    },
    "B": {
-    "value": "Sea of Faith Network",
+    "present": true,
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "Sea of Faith Network",
+      "ref": "b70",
+      "quote": "educational resources and materials for out-of-school hours religion and philosophy clubs",
       "valid": true,
-      "y": 214,
-      "position": "first_screen"
+      "y": 5006,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "claim_age": {
+   "question": "Does the homepage state the founding year or how long the organisation has worked?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "The Network has published a magazine since 1990.",
+      "valid": true,
+      "y": 3037,
+      "position": "lower"
      }
     ]
    }
@@ -31,6 +42,10 @@
   "claim_org_people": {
    "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
    "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
     "present": true,
     "evidence": [
      {
@@ -41,10 +56,6 @@
       "position": "lower"
      }
     ]
-   },
-   "B": {
-    "present": false,
-    "evidence": []
    }
   }
  }

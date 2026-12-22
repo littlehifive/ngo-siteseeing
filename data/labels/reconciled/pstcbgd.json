@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Non-government not-for-profit in Bangladesh: b10 says it works to improve the quality of life of poor and socially disadvantaged people, with thematic areas in health, youth, gender and skills."
+   "reason": "Programme NGO: b10 says it works to improve quality of life of the poor; thematic areas in health, youth, gender, skills.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b10 'a non-government, not for profit voluntary organization', and b18 says it delivers sexual and reproductive health services and advocacy."
+   "reason": "Programme-delivery NGO: b10 calls it a not-for-profit voluntary organization working for poor and disadvantaged people, and b18 says it delivers sexual and reproductive health services and advocacy.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -18,31 +20,48 @@
   "headline": {
    "coder_a": {
     "type": "text",
-    "evidence": [],
-    "value": null
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
+      "valid": true,
+      "kind": "text",
+      "y": 419,
+      "box": {
+       "x": 150,
+       "y": 419,
+       "w": 1140,
+       "h": 87
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
+    "value_supported": true
    },
    "coder_b": {
     "type": "text",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "Who we are",
+      "ref": "b10",
+      "quote": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
       "valid": true,
       "kind": "text",
-      "y": 340,
+      "y": 419,
       "box": {
        "x": 150,
-       "y": 340,
-       "w": 297,
-       "h": 63
+       "y": 419,
+       "w": 1140,
+       "h": 87
       },
       "position": "first_screen"
      }
     ],
-    "value": "Who we are",
+    "value": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
     "value_supported": true
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization."
   },
   "says_who": {
    "coder_a": {
@@ -100,13 +119,26 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "PSTC champions sexual and reproductive health, rights, and justice by delivering inclusive, innovative, quality services",
+      "valid": true,
+      "kind": "text",
+      "y": 2288,
+      "box": {
+       "x": 198,
+       "y": 2288,
+       "w": 1044,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "says_where": {
    "coder_a": {
@@ -205,8 +237,22 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b9",
+      "quote": "Who we are",
+      "valid": true,
+      "kind": "text",
+      "y": 340,
+      "box": {
+       "x": 150,
+       "y": 340,
+       "w": 297,
+       "h": 63
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b10",
-      "quote": "is a non-government, not for profit voluntary organization",
+      "quote": "non-government, not for profit voluntary organization",
       "valid": true,
       "kind": "text",
       "y": 419,
@@ -225,22 +271,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "Who we are",
-      "valid": true,
-      "kind": "text",
-      "y": 340,
-      "box": {
-       "x": 150,
-       "y": 340,
-       "w": 297,
-       "h": 63
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b10",
-      "quote": "is a non-government, not for profit voluntary organization",
+      "quote": "Population Services and Traning Center (PSTC) is a non-government, not for profit voluntary organization.",
       "valid": true,
       "kind": "text",
       "y": 419,
@@ -302,7 +334,21 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "started its journey 48 years back",
+      "quote": "48 years back",
+      "valid": true,
+      "kind": "text",
+      "y": 419,
+      "box": {
+       "x": 150,
+       "y": 419,
+       "w": 1140,
+       "h": 87
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "formed in 1978",
       "valid": true,
       "kind": "text",
       "y": 419,
@@ -468,7 +514,7 @@
     "evidence": [
      {
       "ref": "i7",
-      "note": "grid of development partner and funder logos (Canada, Plan International, Save the Children, USAID, Oxfam, IPPF, EU, Netherlands and others)",
+      "note": "Our Development Partners logo wall: Canada, Plan, Save the Children, USAID, Oxfam, EU, IPPF",
       "valid": true,
       "kind": "image",
       "y": 2751,
@@ -503,7 +549,7 @@
      },
      {
       "ref": "i7",
-      "note": "logo wall: Canada, Government of Bangladesh, Plan International, SMC, Women Win, Standard Chartered, Save the Children, Simavi, Oxfam, USAID, IPPF, EU Humanitarian Aid, Kingdom of the Netherlands and government department seals",
+      "note": "logo wall of development partners: Canada, Plan International, Save the Children, USAID, Oxfam, IPPF, EU Humanitarian Aid, Kingdom of the Netherlands and government seals",
       "valid": true,
       "kind": "image",
       "y": 2751,
@@ -648,7 +694,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button on the first screen apart from the menu",
+      "note": "no button on first screen apart from menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -669,7 +715,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button on the first screen: a red 'HOME' title band, the 'Who we are' paragraph and the top of the thematic-area tiles",
+      "note": "first screen shows a 'HOME' page label, a 'Who we are' paragraph and the 'Thematic Areas' heading; no button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -694,6 +740,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b22",
+      "quote": "PSTC is the member of different networks",
+      "valid": true,
+      "kind": "text",
+      "y": 2526,
+      "box": {
+       "x": 150,
+       "y": 2526,
+       "w": 1132,
+       "h": 110
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b23",
       "quote": "Our Development Partners",
       "valid": true,
@@ -714,6 +774,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b10",
+      "quote": "It is Registered with the Directorate of Social Welfare in 1995 and with NGO Bureau in 1996",
+      "valid": true,
+      "kind": "text",
+      "y": 419,
+      "box": {
+       "x": 150,
+       "y": 419,
+       "w": 1140,
+       "h": 87
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b23",
       "quote": "Our Development Partners",
       "valid": true,
@@ -726,20 +800,6 @@
        "h": 63
       },
       "position": "lower"
-     },
-     {
-      "ref": "b22",
-      "quote": "PSTC is the member of different networks",
-      "valid": true,
-      "kind": "text",
-      "y": 2526,
-      "box": {
-       "x": 150,
-       "y": 2526,
-       "w": 1132,
-       "h": 110
-      },
-      "position": "lower"
      }
     ],
     "value": "institutions"
@@ -750,9 +810,24 @@
   "financials": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l21",
+      "quote": "Audit Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 3736,
+      "box": {
+       "x": 730,
+       "y": 3736,
+       "w": 265,
+       "h": 21
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -775,7 +850,9 @@
     "present": true,
     "position": "one_click"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
   },
   "annual_report": {
    "coder_a": {
@@ -847,7 +924,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "plain red banner with a boxed HOME label, then text; no photo",
+      "note": "red banner with HOME label, then text; no dominant image",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -867,7 +944,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "red title band with 'HOME', then 'Who we are' heading and paragraph on white; the green icon tiles only start at the bottom",
+      "note": "red 'HOME' band, then headings and a paragraph on white; only the tops of two icon tiles show at the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -891,27 +968,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no dominant visual on the first screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "none"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "type on colour fields; the only images are the tops of two illustrated thematic-area icons",
+      "note": "largest visuals are green flat icon tiles (apple with heart, figures) starting at y~630",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -926,7 +983,28 @@
     ],
     "value": "graphic"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "green thematic-area icon tile with a white apple and heart, cut off at the fold",
+      "valid": true,
+      "kind": "image",
+      "y": 632,
+      "box": {
+       "x": 234,
+       "y": 632,
+       "w": 402,
+       "h": 402
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "graphic"
+   },
+   "status": "agreed",
+   "value": "graphic"
   },
   "people_pictured": {
    "coder_a": {
@@ -982,20 +1060,18 @@
  },
  "observations": {
   "coder_a": [
-   "The page opens with a 'HOME' banner and an About-style 'Who we are' block instead of a hero; I coded the headline as null because no message headline exists (the largest text is the section heading 'Who we are').",
-   "Thematic areas are shown as five flat icon tiles (health, youth, gender and governance, climate, skills) with programme names only, no description of activities.",
-   "Credibility is carried by affiliations and registrations: IPPF associate membership, a list of networks, and a large wall of donor and government logos.",
-   "Footer lists Policies (safeguarding, whistleblowing, SafeReport), Annual Reports and Audit Reports; I did not count 'Audit Reports' as financials because it is not a listed label, but it is arguably financial information.",
-   "No donation ask, stories, photos or numbers anywhere; the site speaks to partners and institutions.",
-   "The 'Where We Work' menu link names the topic but the homepage names no place apart from the address in the footer."
+   "Homepage is a plain organisational profile: registration history and affiliations (NGO Bureau, IPPF) take the place of a hero message.",
+   "The first screen shows a page-title banner reading HOME and no call to action.",
+   "Five thematic areas are shown as icon tiles with acronyms, with no description of activities.",
+   "A network membership list and a large development-partner logo wall stand in for impact evidence."
   ],
   "coder_b": [
-   "The first screen is a registration record: legal status, predecessor organisation, registration with the Directorate of Social Welfare and the NGO Bureau, and IPPF associate membership. Regulatory credentials like these have no code.",
-   "Coalition memberships are listed in prose under 'Our Networks' (Girls Not Brides, Share Net, NEARS and others), separate from the development-partner logo wall.",
-   "A footer 'Policies' column links safeguarding, gender, whistleblowing and SHaPE policies and a SafeReport channel: compliance signals aimed at institutional donors that no code captures.",
-   "No donation, volunteer or newsletter ask anywhere; the page reads as an About page for funders. Work is presented only as five thematic-area icon tiles with acronyms (PHN, YAD, GAG, CCA, SET).",
-   "Bangladesh appears only inside network names and the footer address, so says_where was coded false; says_what false because the mission names only 'quality services' and 'rights-based advocacy'. says_who rests on 'the poor and socially disadvantaged', a borderline group.",
-   "financials counted from the footer link 'Audit Reports', which is not an exact label in the codebook list but means audited accounts."
+   "The first screen opens with registration and affiliation credentials (NGO Bureau, Directorate of Social Welfare, IPPF associate membership, founding in 1978), a compliance-style self-introduction.",
+   "There is no donation ask anywhere on the homepage; the large development-partners logo wall signals institutional funding.",
+   "Thematic areas appear as icon tiles with acronyms (PHN, YAD, GAG, CCA, SET); there are no photos of people on the page.",
+   "A prose list of network memberships (Girls Not Brides, Share Net, NEARS and others) is shown in place of a logo row.",
+   "Bangladesh is named only in network names and the footer address, so says_where was coded false although the work is plainly in Bangladesh.",
+   "A 'Values' block is listed in Blocks but not visible in the segment beside the Mission card; footer policy links (safeguarding, whistleblowing, SHaPE) are integrity signals no code captures."
   ]
  },
  "models": {

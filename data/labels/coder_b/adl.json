@@ -1,0 +1,68 @@
+{
+  "site_id": "adl",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Anti-hate advocacy organisation: b17 says ADL protects, advocates and educates against antisemitism, and it runs programmes for congregations and advocates."},
+  "codes": {
+    "headline": {"value": "Make 2X the difference against antisemitism and hate", "evidence": [{"ref": "b13", "quote": "Make 2X the difference against antisemitism and hate"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "protect Jewish communities, support students facing antisemitism"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b34", "quote": "grassroots accelerator that helps community-based advocates scale their efforts to fight antisemitism"},
+      {"ref": "b40", "quote": "ADL’s national synagogue engagement program, empowering congregations to address antisemitism through education, community engagement and advocacy"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b29", "quote": "Partnership to Counter Antisemitism and Antizionism Across the U.S."}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b13", "quote": "Make 2X the difference against antisemitism and hate"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b17", "quote": "Founded in 1913"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l11", "quote": "Give"},
+      {"ref": "l13", "quote": "Give Now"},
+      {"ref": "i8", "note": "lightbox pop-up 'Double your year-end impact' with a '2X MY GIFT' button over the hero"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Take Action"},
+      {"ref": "b47", "quote": "Be Heard in Congress"}
+    ]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "l29", "quote": "Newsletter Signup"}]},
+    "primary_cta": {"value": "donate", "label": "Give Now", "evidence": [{"ref": "l13", "quote": "Give Now"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b13", "quote": "Make 2X the difference against antisemitism and hate"},
+      {"ref": "s0", "note": "matching-gift headline, Give Now button, a Give button in the header and a match pop-up"}
+    ]},
+    "financials": {"present": true, "evidence": [{"ref": "l27", "quote": "Financials"}]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "large headline on a blue field; the only image behind the pop-up is a small 'Double your year-end impact' graphic at upper right"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "i1", "note": "orange and white graphic with the words 'Double your year-end impact'"}]},
+    "people_pictured": {"present": false, "evidence": []},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A year-end 2x match runs through the first screen three times: the headline, a hero graphic and a lightbox pop-up (about a sixth of the screen, so the page behind was coded) that repeats the same graphic with a '2X MY GIFT' button.",
+    "'Report an Incident' appears in the utility bar and the Take Action cards: an incident-reporting service for people who face antisemitism, which no presence code captures.",
+    "No photographs of people appear anywhere; imagery is logos, programme graphics and a campus scene.",
+    "'Latest from ADL' is all press releases, which welcome policy wins (the Pray Safe Act, a shareholder vote) without claiming them as outcomes of ADL's work.",
+    "A large empty light-blue band in s2 (about y 3200 to 3770) and 30 omitted carousel blocks suggest content that did not render; coded from Blocks and Images.",
+    "ask_action cites the nav label 'Take Action'; its submenu is collapsed, but the on-page Take Action cards (incident reporting, Congress, careers) show it is not all giving."
+  ]
+}

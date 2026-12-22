@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b26 'We fund nets and ensure they are distributed and used.'",
-   "coder_b": "Programme-delivery charity: b26 'We fund nets and ensure they are distributed and used', funding a commodity and its distribution rather than granting to other organisations."
+   "coder_a": "Programme-funding NGO: b24 says it funds and distributes malaria nets, and b26 says public donations buy long-lasting insecticidal nets.",
+   "coder_b": "Programme NGO that funds and monitors bed-net distributions: b24 'We fund nets and ensure they are distributed and used'."
   }
  },
  "codes": {
@@ -14,7 +14,7 @@
    "value": "Malaria",
    "evidence": [
     {
-     "ref": "b17",
+     "ref": "b15",
      "quote": "Malaria",
      "kind": "text",
      "box": {
@@ -26,7 +26,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b17",
+     "ref": "b15",
      "quote": "Malaria",
      "kind": "text",
      "box": {
@@ -51,8 +51,8 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b26",
-     "quote": "We fund nets and ensure they are distributed and used",
+     "ref": "b24",
+     "quote": "We fund nets and ensure they are distributed and used.",
      "kind": "text",
      "box": {
       "x": 239,
@@ -63,7 +63,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b26",
+     "ref": "b24",
      "quote": "We fund nets and ensure they are distributed and used",
      "kind": "text",
      "box": {
@@ -93,7 +93,7 @@
    "value": "problem",
    "evidence": [
     {
-     "ref": "b18",
+     "ref": "b16",
      "quote": "Around 625,000 people die each year and 240+ million fall ill",
      "kind": "text",
      "box": {
@@ -105,19 +105,19 @@
      "position": "first_screen"
     },
     {
-     "ref": "b17",
-     "quote": "Malaria",
+     "ref": "b19",
+     "quote": "Malaria is preventable",
      "kind": "text",
      "box": {
-      "x": 720,
-      "y": 197,
-      "w": 88,
-      "h": 33
+      "x": 740,
+      "y": 325,
+      "w": 151,
+      "h": 20
      },
      "position": "first_screen"
     },
     {
-     "ref": "b18",
+     "ref": "b16",
      "quote": "Around 625,000 people die each year and 240+ million fall ill",
      "kind": "text",
      "box": {
@@ -134,8 +134,32 @@
    "status": "agreed",
    "present": true,
    "position": "first_screen",
-   "value": "People protected 839,100,359",
+   "value": "People protected 839,105,883",
    "evidence": [
+    {
+     "ref": "b6",
+     "quote": "839,105,883",
+     "kind": "text",
+     "box": {
+      "x": 1109,
+      "y": 94,
+      "w": 77,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b5",
+     "quote": "People protected",
+     "kind": "text",
+     "box": {
+      "x": 967,
+      "y": 94,
+      "w": 106,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "b5",
      "quote": "People protected",
@@ -150,28 +174,12 @@
     },
     {
      "ref": "b6",
-     "quote": "839,100,359",
+     "quote": "839,105,883",
      "kind": "text",
      "box": {
       "x": 1109,
       "y": 94,
       "w": 77,
-      "h": 18
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b5",
-     "span": [
-      "b5",
-      "b6"
-     ],
-     "quote": "People protected 839,100,359",
-     "kind": "text",
-     "box": {
-      "x": 967,
-      "y": 94,
-      "w": 219,
       "h": 18
      },
      "position": "first_screen"
@@ -197,6 +205,30 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "b2",
+     "quote": "US$1,154,348,442",
+     "kind": "text",
+     "box": {
+      "x": 1073,
+      "y": 58,
+      "w": 113,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b1",
+     "quote": "Funds raised",
+     "kind": "text",
+     "box": {
+      "x": 967,
+      "y": 58,
+      "w": 78,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b1",
      "quote": "Funds raised",
      "kind": "text",
@@ -210,28 +242,12 @@
     },
     {
      "ref": "b2",
-     "quote": "US$1,154,342,303",
+     "quote": "US$1,154,348,442",
      "kind": "text",
      "box": {
       "x": 1073,
       "y": 58,
       "w": 113,
-      "h": 18
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b1",
-     "span": [
-      "b1",
-      "b2"
-     ],
-     "quote": "Funds raised US$1,154,342,303",
-     "kind": "text",
-     "box": {
-      "x": 967,
-      "y": 58,
-      "w": 219,
       "h": 18
      },
      "position": "first_screen"
@@ -262,6 +278,30 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "b4",
+     "quote": "466,169,935",
+     "kind": "text",
+     "box": {
+      "x": 1109,
+      "y": 76,
+      "w": 77,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b3",
+     "quote": "Nets funded",
+     "kind": "text",
+     "box": {
+      "x": 967,
+      "y": 76,
+      "w": 76,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b3",
      "quote": "Nets funded",
      "kind": "text",
@@ -275,28 +315,12 @@
     },
     {
      "ref": "b4",
-     "quote": "466,166,866",
+     "quote": "466,169,935",
      "kind": "text",
      "box": {
       "x": 1109,
       "y": 76,
       "w": 77,
-      "h": 18
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b3",
-     "span": [
-      "b3",
-      "b4"
-     ],
-     "quote": "Nets funded 466,166,866",
-     "kind": "text",
-     "box": {
-      "x": 967,
-      "y": 76,
-      "w": 219,
       "h": 18
      },
      "position": "first_screen"
@@ -317,7 +341,7 @@
   },
   "partner_logos": {
    "status": "refereed",
-   "reason": "i16 in the footer (desktop_full.png, y=903) shows a row of logos under 'Principal partners': PwC, Citi, Sumitomo Chemical, Speedo, Allen & Overy, Microsoft, Vestergaard, Ensono.",
+   "reason": "i15 logo strip under 'Principal partners' is on the homepage.",
    "referees": {
     "referee": "B",
     "check": "B"
@@ -327,8 +351,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "i16",
-     "note": "footer logo strip under 'Principal partners': PwC, Citi, Sumitomo Chemical, Speedo, Allen & Overy, Microsoft, Vestergaard, Ensono",
+     "ref": "i15",
+     "note": "partners_homepage.png logo strip under the footer heading 'Principal partners', just below the first screen",
      "kind": "image",
      "box": {
       "x": 240,
@@ -346,7 +370,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b30",
+     "ref": "b28",
      "quote": "GiveWell - Top Rated",
      "kind": "text",
      "box": {
@@ -358,7 +382,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b32",
+     "ref": "b30",
      "quote": "The Life You Can Save - Top Rated",
      "kind": "text",
      "box": {
@@ -370,7 +394,19 @@
      "position": "first_screen"
     },
     {
-     "ref": "b30",
+     "ref": "b31",
+     "quote": "Giving What We Can - Top Rated",
+     "kind": "text",
+     "box": {
+      "x": 739,
+      "y": 631,
+      "w": 189,
+      "h": 33
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b28",
      "quote": "GiveWell - Top Rated",
      "kind": "text",
      "box": {
@@ -382,7 +418,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b32",
+     "ref": "b30",
      "quote": "The Life You Can Save - Top Rated 2012 to 2025 (every year)",
      "kind": "text",
      "box": {
@@ -413,19 +449,19 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b12",
+     "ref": "l14",
      "quote": "Donate",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 754,
-      "y": 125,
-      "w": 45,
-      "h": 18
+      "x": 742,
+      "y": 118,
+      "w": 69,
+      "h": 32
      },
      "position": "first_screen"
     },
     {
-     "ref": "b36",
+     "ref": "b34",
      "quote": "donate now",
      "kind": "text",
      "box": {
@@ -449,7 +485,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l29",
+     "ref": "l28",
      "quote": "donate now",
      "kind": "link",
      "box": {
@@ -474,19 +510,19 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b11",
+     "ref": "l13",
      "quote": "Fundraise",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 669,
-      "y": 125,
-      "w": 60,
-      "h": 18
+      "x": 657,
+      "y": 118,
+      "w": 84,
+      "h": 32
      },
      "position": "first_screen"
     },
     {
-     "ref": "l28",
+     "ref": "l27",
      "quote": "Volunteer",
      "kind": "link",
      "box": {
@@ -510,7 +546,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l28",
+     "ref": "l27",
      "quote": "Volunteer",
      "kind": "link",
      "box": {
@@ -535,7 +571,7 @@
    "label": "donate now",
    "evidence": [
     {
-     "ref": "b36",
+     "ref": "b34",
      "quote": "donate now",
      "kind": "text",
      "box": {
@@ -547,7 +583,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l29",
+     "ref": "l28",
      "quote": "donate now",
      "kind": "link",
      "box": {
@@ -565,7 +601,7 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "b36",
+     "ref": "b34",
      "quote": "donate now",
      "kind": "text",
      "box": {
@@ -577,38 +613,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l29",
-     "quote": "donate now",
-     "kind": "link",
-     "box": {
-      "x": 989,
-      "y": 578,
-      "w": 187,
-      "h": 37
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b26",
-     "quote": "We show you where the nets go",
-     "kind": "text",
-     "box": {
-      "x": 239,
-      "y": 545,
-      "w": 209,
-      "h": 108
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "financials": {
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b28",
      "quote": "100% of public donations buys long-lasting insecticidal nets",
      "kind": "text",
      "box": {
@@ -620,7 +625,38 @@
      "position": "first_screen"
     },
     {
-     "ref": "b28",
+     "ref": "s0",
+     "note": "funds-raised counters, Fundraise and Donate highlighted in the menu under a 'How you can help!' arrow, red 'donate now' button",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "financials": {
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "evidence": [
+    {
+     "ref": "b26",
+     "quote": "100% of public donations buys long-lasting insecticidal nets (LLINs).",
+     "kind": "text",
+     "box": {
+      "x": 489,
+      "y": 545,
+      "w": 197,
+      "h": 144
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b26",
      "quote": "100% of public donations buys long-lasting insecticidal nets (LLINs)",
      "kind": "text",
      "box": {
@@ -645,7 +681,7 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l38",
+     "ref": "l37",
      "quote": "Trustees",
      "kind": "link",
      "box": {
@@ -657,7 +693,7 @@
      "position": "one_click"
     },
     {
-     "ref": "l38",
+     "ref": "l37",
      "quote": "Trustees",
      "kind": "link",
      "box": {
@@ -676,7 +712,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "two-slide carousel with < > arrows below; photo on left, bullet text on right",
+     "note": "slider with < and > buttons under the panel; photo on left half, text panel on right",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -688,7 +724,7 @@
     },
     {
      "ref": "s0",
-     "note": "slider panel with photo left and 'Malaria' text right, with < > slide arrows below it on the right",
+     "note": "photo-and-text slide with < > slide arrows at its lower right",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -705,14 +741,14 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "women and children holding blue mosquito nets",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "three women and children carrying blue mosquito nets on a rural road",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 240,
+      "y": 167,
+      "w": 480,
+      "h": 265
      },
      "position": "first_screen"
     },
@@ -737,7 +773,7 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "photo of women and children holding mosquito nets, in first carousel slide",
+     "note": "photo of women and children carrying nets",
      "kind": "image",
      "box": {
       "x": 240,
@@ -749,7 +785,7 @@
     },
     {
      "ref": "i3",
-     "note": "photo of women and children holding blue bed nets",
+     "note": "women and children holding bed nets",
      "kind": "image",
      "box": {
       "x": 240,
@@ -768,7 +804,7 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "several young children stand with the women in the first carousel slide",
+     "note": "several small children standing with the women",
      "kind": "image",
      "box": {
       "x": 240,
@@ -780,7 +816,7 @@
     },
     {
      "ref": "i3",
-     "note": "several small children standing in front of the women",
+     "note": "several small children standing with the women",
      "kind": "image",
      "box": {
       "x": 240,
@@ -801,25 +837,25 @@
  },
  "observations": {
   "coder_a": [
-   "Live running totals (funds, nets, people protected) sit in the page header above the menu, before any headline.",
-   "Hero is a text-heavy slide on malaria deaths with a bullet list; the photo covers only the left half.",
-   "'Nets as gifts' (gift a net in someone's name) is promoted as a product.",
-   "Row of ten icon tiles (donor lists, distribution gallery, videos, search) works as a transparency-by-browsing feature.",
-   "Dated, 2000s-style design; 100% of donations claim appears as a fund-use pledge."
+   "Live counters in the header (funds raised, nets funded, people protected) are the most prominent claims, framed as a running public ledger.",
+   "The 100 percent claim ('100% of public donations buys ... nets', 'An LLIN costs US$2.00') is the core transparency message; coded as financials.",
+   "Three independent-evaluator top-rated badges are shown as a block titled 'What people say about us'.",
+   "A row of icon links (donation to distribution, distribution gallery, 7 Jumbo Jets, World Swim) stresses traceability and community fundraising.",
+   "Dated, text-only, table-like design; the capture ends at 999 px so the footer partners image (i15) was not visible and was not coded as a partner wall."
   ],
   "coder_b": [
-   "Live running totals (funds raised, nets funded, people protected) sit in the header above the menu, higher than the hero; a header ticker is a pattern worth a code.",
-   "The unit cost is stated as a link ('An LLIN costs US$2.00') next to a 100%-of-donations pledge; unit-cost framing has no code of its own.",
-   "says_who coded false: 'We protect people from malaria' names no qualified group; the hero bullets name children under 5 and pregnant women only as malaria statistics.",
-   "Distribution traceability is a selling point ('We show you where the nets go', donor can see 'pictures and video' of where gift nets went); donor-facing traceability is not captured.",
-   "A row of ten icon tiles (latest fundraisers, milestones, distribution gallery, 7 Jumbo Jets) works as a second navigation layer below the fold.",
-   "Scope is borderline: AMF funds nets delivered by distribution partners; coded in scope as a commodity-funding charity, not a grantmaker to organisations."
+   "Live running totals (funds raised, nets funded, people protected) sit at the very top, above the menu.",
+   "Unit cost and pass-through are the core pitch: 'An LLIN costs US$2.00' and '100% of public donations buys' nets.",
+   "Traceability is offered as a feature ('We show you where the nets go'), with tiles for donor lists, distribution gallery and donation-to-distribution tracking.",
+   "Donors and fundraisers are recognised publicly on the homepage (latest participants, sponsors, fundraising milestones).",
+   "says_who coded false: 'We protect people from malaria' names no population beyond 'people'; 'children under 5' appears only as a problem statistic.",
+   "Dated table-style layout with small type; the 'Principal partners' logo strip falls just below the captured screenshot."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

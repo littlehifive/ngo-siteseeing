@@ -6,7 +6,7 @@
 - meta description: Our mission is to strengthen collective organising towards building a transformative movement to ensure that the internet and digital technologies enable social, gender and environmental justice for all people.
 - html lang: en
 - page height: 3985 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:19+00:00
+- captured: 2026-12-22T03:55:07+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

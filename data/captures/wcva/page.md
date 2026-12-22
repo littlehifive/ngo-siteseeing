@@ -6,7 +6,7 @@
 - meta description: Our purpose is to enable voluntary organisations in Wales to make a bigger difference together. WCVA is the national membership body for voluntary organisations in Wales
 - html lang: en-GB
 - page height: 6483 px (first screen is y < 900)
-- captured: 2026-12-22T00:10:10+00:00
+- captured: 2026-12-22T04:10:19+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/wcva/seg/)

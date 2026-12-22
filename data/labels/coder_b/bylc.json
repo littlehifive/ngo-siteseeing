@@ -1,51 +1,106 @@
 {
   "site_id": "bylc",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO for youth: b27 says it offers leadership development, skills training and support for youth-led initiatives, and b65 shows donor logos (USAID, IKEA Foundation, Netherlands)."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Youth-development NGO: b27 says it offers leadership development, professional skills training and support for youth-led initiatives, funded by donors shown under 'Our Valued Supporters' (USAID, Kingdom of the Netherlands)."},
   "codes": {
-    "headline": {"value": "OPD Let's connect, learn and grow as", "evidence": [{"ref": "s0", "note": "text animated inside the hero video, left half: large 'OPD', then 'Let's connect, learn and grow as' assembling word by word, with 'Since 2016, BYLC's Office of Professional Development (OPD)' beneath"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b18", "quote": "BYLC programs operate nationally across Bangladesh, attracting participants from all major divisions"}, {"ref": "s1", "note": "Traction tile: 'Youth trained through instructor-led leadership, SRHR, professional development and soft skills for NEET programs'"}, {"ref": "b27", "quote": "BYLC empowers young people"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "s1", "note": "Traction tiles: 'Youth trained between 2009 and December 2025', 'Youth-led ventures funded and mentored'"}, {"ref": "b27", "quote": "offering leadership development, professional skills training, career pathways, and support for youth-led initiatives"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b18", "quote": "BYLC programs operate nationally across Bangladesh"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b66", "quote": "exists to build connections among youth from diverse backgrounds, equip them with leadership skills"}]},
-    "lead_frame": {"value": "solution", "evidence": [{"ref": "s0", "note": "hero video promotes the Office of Professional Development: 'OPD', 'Let's connect, learn and grow as', 'Since 2016, BYLC's Office of Professional Development (OPD)'"}]},
-    "claim_reach": {"present": false, "evidence": []},
+    "headline": {"value": null, "evidence": []},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "s1", "note": "Traction card, top right: 'Youth trained through instructor-led leadership, SRHR, professional development and soft skills for NEET programs'"},
+      {"ref": "b18", "quote": "BYLC programs operate nationally across Bangladesh, attracting participants from all major divisions"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "s1", "note": "Traction cards: 'Youth trained between 2009 and December 2025', 'Youth-led ventures funded and mentored between 2016 and December 2025'"},
+      {"ref": "b27", "quote": "offering leadership development, professional skills training, career pathways, and support for youth-led initiatives"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo 'BYLC' with the full name 'Bangladesh Youth Leadership Center' beside it"},
+      {"ref": "b18", "quote": "BYLC programs operate nationally across Bangladesh"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b66", "quote": "exists to build connections among youth from diverse backgrounds, equip them with leadership skills"}
+    ]},
+    "lead_frame": {"value": "other", "evidence": [
+      {"ref": "s0", "note": "hero is a video frame of a blue textured field with no text; only the section label 'Our Core Programs' sits below it"}
+    ]},
+    "claim_reach": {"present": true, "value": "72,329 Youth trained between 2009 and December 2025", "evidence": [
+      {"ref": "b20", "quote": "72,329"},
+      {"ref": "s1", "note": "Traction card, top left: '72,329 Youth trained between 2009 and December 2025'; also '54,214 Youth completed online courses' and '8,209 Youth received leadership training'"}
+    ]},
     "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "s0", "note": "hero video text, left: 'Since 2016, BYLC's Office of Professional Development (OPD)'"}, {"ref": "s1", "note": "Traction tiles: 'Youth trained between 2009 and December 2025'"}]},
+    "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b24", "quote": "3,465"}, {"ref": "s1", "note": "Traction tile: '3,465 Youth placed in full-time and part-time jobs between 2016 and December 2025'"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b53", "quote": "In his second year of university, Mobin realized that studying science under the national curriculum comes with its own hurdles."}]},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b20", "quote": "72,329"}, {"ref": "s1", "note": "Traction tiles: '72,329 Youth trained between 2009 and December 2025', '37 Youth-led ventures funded and mentored', '8,209 Youth received leadership training'"}, {"ref": "b23", "quote": "37"}]},
-    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b24", "quote": "3,465"}, {"ref": "s1", "note": "Traction tile: '3,465 Youth placed in full-time and part-time jobs'"}]},
+    "claim_org_people": {"present": true, "evidence": [
+      {"ref": "b23", "quote": "37"},
+      {"ref": "s1", "note": "Traction card, bottom left: '37 Youth-led ventures funded and mentored between 2016 and December 2025'"}
+    ]},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "3,465"},
+      {"ref": "s1", "note": "Traction card, bottom middle: '3,465 Youth placed in full-time and part-time jobs between 2016 and December 2025'"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b53", "quote": "In his second year of university, Mobin realized that studying science under the national curriculum comes with its own hurdles."}
+    ]},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b23", "quote": "37"},
+      {"ref": "s1", "note": "Traction card, bottom left: '37 Youth-led ventures funded and mentored'"}
+    ]},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "3,465"},
+      {"ref": "s1", "note": "Traction card, bottom middle: '3,465 Youth placed in full-time and part-time jobs'"}
+    ]},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b65", "quote": "Our Valued Supporters"}, {"ref": "i10", "note": "logo row: Kingdom of the Netherlands, IKEA Foundation, Nuffic, a US government seal, GFA Consulting Group, USAID"}]},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b65", "quote": "Our Valued Supporters"},
+      {"ref": "i9", "note": "row of supporter logos: Kingdom of the Netherlands, IKEA Foundation, Nuffic, a US government seal, GFA Consulting Group, USAID"}
+    ]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "b62", "quote": "Support Our Mission"}, {"ref": "b63", "quote": "Invest in the youth, ideas, and systems that build a more just, resilient, and inclusive Bangladesh."}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "b62", "quote": "Support Our Mission"},
+      {"ref": "b63", "quote": "Invest in the youth, ideas, and systems that build a more just, resilient, and inclusive Bangladesh."}
+    ]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "b59", "quote": "Volunteer with Us"}]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b59", "quote": "Volunteer with Us"}
+    ]},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "hero video has no button; the only button-styled element is the outlined 'BYLCx' sub-brand link in the header"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b9", "quote": "Our Core Programs"}, {"ref": "s0", "note": "hero video invites young professionals: 'Let's connect, learn and grow'"}]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [
+      {"ref": "s0", "note": "no button in the hero video; the only button is the outlined 'BYLCx' link in the header menu"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b9", "quote": "Our Core Programs"},
+      {"ref": "l2", "quote": "Programs"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "b42", "quote": "Ejaj AhmadFounder and Executive Chairperson"}, {"ref": "b41", "quote": "Young people can and must be empowered to be agents of change"}]},
-    "hero_media": {"value": "video", "evidence": [{"ref": "i17", "note": "autoplaying hero video, full width: blue background with animated text and two cut-out young people"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "right half: a young woman in a pink hijab and a young man in a suit, gesturing as if speaking, presented as programme participants"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i17", "note": "young woman and young man in the hero video"}, {"ref": "i2", "note": "schoolgirls in uniform standing in a hall"}]},
-    "children_pictured": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "b42", "quote": "Ejaj AhmadFounder and Executive Chairperson"}
+    ]},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i16", "note": "autoplaying hero video filling most of the first screen"}
+    ]},
+    "hero_subject": {"value": "graphic", "evidence": [
+      {"ref": "s0", "note": "captured video frame is almost entirely a blue crumpled-paper texture; only part of a person's arm in a green T-shirt shows at the far right edge"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i16", "note": "hero video frame shows part of a person in a green T-shirt at the right edge"},
+      {"ref": "s1", "note": "'Developing Changemakers' photo collage at right: volunteers in green T-shirts with children and young people"},
+      {"ref": "i2", "note": "SheStrikes photo: rows of schoolgirls in uniform facing a speaker"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "s1", "note": "'Developing Changemakers' collage, right side: young children seated on the floor with volunteers (top left tile) and a group of children (bottom right tile)"}
+    ]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The hero headline is animated text inside a video and was caught mid-animation ('Let's connect, learn and grow as'), so the visible headline depends on when the page is seen.",
-    "The Traction tiles show only the numbers as text; their labels ('Youth trained...', 'Youth placed in jobs...') exist only in the screenshot, so I cited s1 for the meaning.",
-    "The founder and executive chairperson appears with a photo and a quote in the middle of the page, a leader-voice element with no code of its own.",
-    "The organisation frames itself as 'the country's first leadership institute', a first-mover claim the codebook does not capture.",
-    "'Stories of Impact' are youth-led projects (SheStrikes, EcoRevolution, Sugar Cycle), not individuals. The SheStrikes photo shows adolescent schoolgirls who look about 13 or older, so children_pictured was coded absent.",
-    "The donation ask is an institutional 'Support Our Mission / Invest in the youth' card whose button is a mailto 'Contact us', not a donate button."
+    "A 'Traction' stats panel reports cumulative counts with explicit reporting windows ('between 2009 and December 2025'); the stat labels appear only in the screenshot, not in Blocks.",
+    "The founder's portrait and quote about empowering young people stand alone as a mid-page section, giving the founder a prominent voice.",
+    "Sub-brands and spin-offs (BYLCx online courses, OPD, BYLC Ventures, Y-Space, the BGN alumni network) fill the menu and footer, presenting the organisation as a family of programmes.",
+    "Segment s1 is blank where b18 ('BYLC programs operate nationally across Bangladesh...') sits over a background image; coded from Blocks.",
+    "The hero video was captured mid-transition, so the first screen shows a near-empty blue field with no headline or button.",
+    "All three 'Get involved' cards (partner, volunteer, support) end in the same 'Contact us' email link rather than a form or donation page; the Mobin news teaser (b53) was coded as an individual story although its card title is about gender-based violence."
   ]
 }

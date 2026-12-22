@@ -1,0 +1,53 @@
+{
+ "site_id": "icsgraduateschool",
+ "disputes": {
+  "claim_places": {
+   "question": "Does the homepage give a count of countries, communities, villages or sites?",
+   "A": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "value": "more than 10 vacancies a year at 4 universities in the Netherlands",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "at 4 universities in the Netherlands",
+      "valid": true,
+      "y": 1694,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "audience seen from behind at a lecture",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "crowd_action",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "rows of seated attendees gathered for a lecture, seen from behind",
+      "valid": true,
+      "y": 143,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

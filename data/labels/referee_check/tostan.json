@@ -1,10 +1,14 @@
 {
- "site_id": "tostan",
- "model": "Claude Sonnet",
- "decisions": {
-  "primary_audience": {
-   "choice": "A",
-   "reason": "The first screen (b10, b11) addresses the general reader about the programme; the institutional training text in b47 is lower on the page."
+  "site_id": "tostan",
+  "model": "Claude Haiku",
+  "decisions": {
+    "lead_frame": {
+      "choice": "B",
+      "reason": "The sub-line b11 \"We implement an education program...\" names a concrete activity, so the first screen leads with what it does."
+    },
+    "primary_audience": {
+      "choice": "B",
+      "reason": "The first-screen \"How to support\" button and Donate tab, with impact stories (s0, l5), address donors; b47 (training for organisations) is lower on the page."
+    }
   }
- }
 }

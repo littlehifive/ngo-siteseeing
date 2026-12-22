@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Conservation charity: b16 says it protects, manages and preserves Jersey's nature and historic places; runs membership, volunteering and donations."
+   "reason": "Heritage and nature conservation charity (National Trust for Jersey): b16 says it protects Jersey's natural beauty, wildlife and historic places.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Conservation charity that manages land and historic buildings: b16 'We protect, manage and preserve Jersey’s natural beauty, rich wildlife and historic places', funded by members and donations (l3 'Donate now')."
+   "reason": "Environmental and heritage charity: b16 says it protects, manages and preserves Jersey's natural beauty, wildlife and historic places.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -64,27 +66,10 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
-  },
-  "says_what": {
-   "coder_a": {
-    "type": "presence",
     "evidence": [
      {
       "ref": "b16",
-      "quote": "We protect, manage and preserve Jersey’s natural beauty",
+      "quote": "wetlands to wildflower meadows",
       "valid": true,
       "kind": "text",
       "y": 731,
@@ -105,7 +90,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "We protect, manage and preserve Jersey’s natural beauty, rich wildlife and historic places",
+      "quote": "From clifftops to coast, wetlands to wildflower meadows, landscapes to historic buildings",
       "valid": true,
       "kind": "text",
       "y": 731,
@@ -125,13 +110,74 @@
    "present": true,
    "position": "first_screen"
   },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "We protect, manage and preserve Jersey’s natural beauty, rich wildlife and historic places.",
+      "valid": true,
+      "kind": "text",
+      "y": 731,
+      "box": {
+       "x": 199,
+       "y": 731,
+       "w": 1042,
+       "h": 259
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "We protect, manage and preserve Jersey’s natural beauty, rich wildlife and historic places.",
+      "valid": true,
+      "kind": "text",
+      "y": 731,
+      "box": {
+       "x": 199,
+       "y": 731,
+       "w": 1042,
+       "h": 259
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b45",
+      "quote": "From coastline preservation to hedgerow cultivation",
+      "valid": true,
+      "kind": "text",
+      "y": 3668,
+      "box": {
+       "x": 40,
+       "y": 3668,
+       "w": 663,
+       "h": 79
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
   "says_where": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Jersey is a special place",
+      "quote": "Jersey is a special place.",
       "valid": true,
       "kind": "text",
       "y": 324,
@@ -152,7 +198,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Jersey is a special place",
+      "quote": "Jersey is a special place.",
       "valid": true,
       "kind": "text",
       "y": 324,
@@ -166,7 +212,7 @@
      },
      {
       "ref": "b16",
-      "quote": "keep our island special, wild and beautiful",
+      "quote": "Jersey’s natural beauty",
       "valid": true,
       "kind": "text",
       "y": 731,
@@ -206,7 +252,7 @@
      },
      {
       "ref": "b41",
-      "quote": "to protect and enhance our natural environment",
+      "quote": "the Trust has remained steadfast in its aims to protect and enhance our natural environment",
       "valid": true,
       "kind": "text",
       "y": 3017,
@@ -241,7 +287,7 @@
      },
      {
       "ref": "b41",
-      "quote": "the Trust has remained steadfast in its aims to protect and enhance our natural environment, and to act as a guardian of our historic places",
+      "quote": "the Trust has remained steadfast in its aims to protect and enhance our natural environment, and to act as a guardian of our historic places.",
       "valid": true,
       "kind": "text",
       "y": 3017,
@@ -286,37 +332,24 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "Become a member from as little as £35 a year, and help us keep it that way.",
+      "ref": "b12",
+      "quote": "Discover. Enjoy. Protect.",
       "valid": true,
       "kind": "text",
-      "y": 324,
+      "y": 154,
       "box": {
        "x": 50,
-       "y": 324,
-       "w": 652,
-       "h": 54
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l5",
-      "quote": "Become a member",
-      "valid": true,
-      "kind": "link",
-      "y": 421,
-      "box": {
-       "x": 50,
-       "y": 421,
-       "w": 244,
-       "h": 67
+       "y": 154,
+       "w": 446,
+       "h": 149
       },
       "position": "first_screen"
      }
     ],
-    "value": "ask"
+    "value": "identity"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "identity"
   },
   "claim_reach": {
    "coder_a": {
@@ -595,32 +628,18 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l3",
+      "ref": "b11",
       "quote": "Donate now",
       "valid": true,
-      "kind": "link",
-      "y": 16,
-      "box": {
-       "x": 1184,
-       "y": 16,
-       "w": 176,
-       "h": 60
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b48",
-      "quote": "Donate",
-      "valid": true,
       "kind": "text",
-      "y": 4017,
+      "y": 36,
       "box": {
-       "x": 104,
-       "y": 4017,
-       "w": 55,
+       "x": 1226,
+       "y": 36,
+       "w": 92,
        "h": 20
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -654,20 +673,6 @@
        "y": 4017,
        "w": 55,
        "h": 20
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l41",
-      "quote": "Donations",
-      "valid": true,
-      "kind": "link",
-      "y": 6368,
-      "box": {
-       "x": 615,
-       "y": 6368,
-       "w": 67,
-       "h": 17
       },
       "position": "lower"
      }
@@ -713,20 +718,6 @@
        "h": 20
       },
       "position": "lower"
-     },
-     {
-      "ref": "l47",
-      "quote": "Fundraising",
-      "valid": true,
-      "kind": "link",
-      "y": 6647,
-      "box": {
-       "x": 615,
-       "y": 6647,
-       "w": 77,
-       "h": 17
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -750,7 +741,7 @@
       "position": "lower"
      },
      {
-      "ref": "l31",
+      "ref": "l30",
       "quote": "Volunteering",
       "valid": true,
       "kind": "link",
@@ -764,7 +755,7 @@
       "position": "lower"
      },
      {
-      "ref": "l47",
+      "ref": "l45",
       "quote": "Fundraising",
       "valid": true,
       "kind": "link",
@@ -807,30 +798,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l5",
+      "ref": "b14",
       "quote": "Become a member",
       "valid": true,
-      "kind": "link",
-      "y": 421,
+      "kind": "text",
+      "y": 444,
       "box": {
-       "x": 50,
-       "y": 421,
-       "w": 244,
-       "h": 67
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "green 'Become a member' button under the hero text, left",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 100,
+       "y": 444,
+       "w": 144,
+       "h": 20
       },
       "position": "first_screen"
      }
@@ -852,6 +829,20 @@
        "y": 421,
        "w": 244,
        "h": 67
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled green 'Become a member' button under the hero headline at left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -869,7 +860,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Become a member from as little as",
+      "quote": "Become a member from as little as £35 a year",
       "valid": true,
       "kind": "text",
       "y": 324,
@@ -878,20 +869,6 @@
        "y": 324,
        "w": 652,
        "h": 54
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l3",
-      "quote": "Donate now",
-      "valid": true,
-      "kind": "link",
-      "y": 16,
-      "box": {
-       "x": 1184,
-       "y": 16,
-       "w": 176,
-       "h": 60
       },
       "position": "first_screen"
      }
@@ -903,7 +880,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Become a member from as little as £35 a year",
+      "quote": "Become a member from as little as £35 a year, and help us keep it that way.",
       "valid": true,
       "kind": "text",
       "y": 324,
@@ -992,7 +969,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width sunset photo of a white stone barn on a clifftop, text on the left",
+      "note": "full-width sunset photo of a white stone building on the coast",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1012,7 +989,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "full-width photo of a white-roofed stone building silhouetted against an orange sunset sky",
+      "note": "full-width photo of a whitewashed coastal building silhouetted against an orange sunset",
       "valid": true,
       "kind": "image",
       "y": 93,
@@ -1036,7 +1013,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "sunset over a historic whitewashed building, no people",
+      "note": "historic building against sunset over the sea, no people",
       "valid": true,
       "kind": "image",
       "y": 93,
@@ -1055,16 +1032,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero photo shows a historic coastal building at sunset; no people",
+      "ref": "i2",
+      "note": "historic white house on the Jersey coast at sunset, no people",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 93,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 93,
        "w": 1440,
-       "h": 900
+       "h": 464
       },
       "position": "first_screen"
      }
@@ -1080,7 +1057,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "girl in a red dress holding paper garlands at a workshop",
+      "note": "girl in a red dress holding paper garlands, event card in s1",
       "valid": true,
       "kind": "image",
       "y": 2181,
@@ -1093,8 +1070,8 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "adults and children in hi-vis vests rockpooling",
+      "ref": "i15",
+      "note": "children and teacher rockpooling",
       "valid": true,
       "kind": "image",
       "y": 5686,
@@ -1115,7 +1092,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "event card photo of a young girl in a red dress holding paper garlands",
+      "note": "girl in a red dress holding paper garlands, events card",
       "valid": true,
       "kind": "image",
       "y": 2181,
@@ -1129,7 +1106,7 @@
      },
      {
       "ref": "i10",
-      "note": "wedding couple under a flower arch at Le Câtel Fort",
+      "note": "wedding couple under a flower arch at a historic fort",
       "valid": true,
       "kind": "image",
       "y": 4595,
@@ -1142,8 +1119,8 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "children in hard hats and hi-vis vests with a teacher, rockpooling",
+      "ref": "i15",
+      "note": "children in hard hats and hi-vis vests rockpooling with an adult",
       "valid": true,
       "kind": "image",
       "y": 5686,
@@ -1169,7 +1146,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "young girl holding paper garlands",
+      "note": "young girl with garlands",
       "valid": true,
       "kind": "image",
       "y": 2181,
@@ -1182,8 +1159,8 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "group of children in helmets and hi-vis vests rockpooling",
+      "ref": "i15",
+      "note": "group of children in hard hats rockpooling",
       "valid": true,
       "kind": "image",
       "y": 5686,
@@ -1204,7 +1181,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "girl of about six or seven holding garlands",
+      "note": "young girl, about six, in a red dress holding garlands",
       "valid": true,
       "kind": "image",
       "y": 2181,
@@ -1217,8 +1194,8 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "young children rockpooling with a teacher",
+      "ref": "i15",
+      "note": "group of primary-age children rockpooling with a teacher",
       "valid": true,
       "kind": "image",
       "y": 5686,
@@ -1258,17 +1235,18 @@
  },
  "observations": {
   "coder_a": [
-   "Membership is the lead ask: the hero button and subtext sell membership at a stated price (GBP 35) rather than donations.",
-   "Heavy visitor-economy content: events listings, historic properties for hire and weddings sit alongside the conservation message.",
-   "A job vacancy (Marketing and Events Manager) gets a full section high on the homepage.",
-   "Patron (HM King Charles III) appears only in the logo strapline."
+   "Membership is the lead product: a price ('from as little as £35 a year') sits in the hero subtext, and the menu has two filled buttons (member, donate).",
+   "Visitor-economy content takes much of the page: events calendar, venues for hire (weddings, holidays) and places to visit.",
+   "A full recruitment block (named job, contract, closing date) sits near the top of the page, above events.",
+   "Menu groups such as Our work, About Us and Support Us are collapsed dropdowns, so leadership or accounts links may exist but are not visible in the capture.",
+   "Site is for Jersey; the 'National Trust' name is not the England and Wales body."
   ],
   "coder_b": [
-   "Membership, not donation, is the lead ask: 'Become a member' is the filled header button, the hero button and repeated below, with a price point ('from as little as £35 a year'). Coded lead_frame ask because the hero's only concrete message besides the slogan is the membership appeal.",
-   "A large share of the page sells earned-income services: holiday lets, venue and wedding hire ('Hire our historic properties'), plus a leisure events listing (workshops, walks). No code captures commercial or visitor offers.",
-   "A job vacancy ('We are recruiting!') takes the second full section of the page, above events and the vision statement.",
-   "The logo carries a royal patronage line ('Patron: HM King Charles III'), visible only in the image; patronage is not captured by ratings_awards or endorsement.",
-   "A link to the organisation's strategy document (PDF) sits under 'Our Vision'; strategy publications are not captured by any transparency code."
+   "Membership, not donation, is the main ask: the hero button and the top filled button are 'Become a member', priced 'from as little as £35 a year'.",
+   "A large block directly below the fold advertises a staff vacancy (Marketing and Events Manager), an unusual use of prime homepage space.",
+   "Commercial offers are prominent: holiday lets, wedding venues and historic properties for hire get their own section with three property cards.",
+   "The page reads like a visitor guide (Things to do, upcoming family workshops, walks, outdoor education) as much as a conservation charity.",
+   "The logo strapline names a royal patron (HM King Charles III); the vision section points to a new strategy ahead of the centenary."
   ]
  },
  "models": {

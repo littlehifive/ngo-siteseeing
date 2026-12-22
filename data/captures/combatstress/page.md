@@ -6,7 +6,7 @@
 - meta description: The UK's leading Armed Forces mental health charity: specialist treatment for veterans with PTSD and military trauma. Free 24-hour Helpline 0800 138 1619.
 - html lang: en-GB
 - page height: 6163 px (first screen is y < 900)
-- captured: 2026-12-21T23:54:22+00:00
+- captured: 2026-12-22T03:57:16+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -76,35 +76,35 @@ b49 | y=5036 | 18px main | Search form
 b50 | y=5177 | 16px main | Published: September 2026
 b51 | y=5209 | 16px main | Review: September 2027
 b52 | y=5350 | 18px main | We help veterans recover from service-related trauma. Your donation makes it possible.
-b53 | y=5348 | 16px main | Donate
+b53 | y=5348 | 16px main ->l38 | Donate
 b54 | y=5461 | 18px h2 footer | Get Help
-b55 | y=5517 | 16px footer | Do I need support?
-b56 | y=5553 | 16px footer | How we help
-b57 | y=5589 | 16px footer | Get support
-b58 | y=5625 | 16px footer | Accessing our services
-b59 | y=5661 | 16px footer | Family support services
-b60 | y=5697 | 16px footer | Peer support
-b61 | y=5733 | 16px footer | Self-help guides
+b55 | y=5517 | 16px footer ->l39 | Do I need support?
+b56 | y=5553 | 16px footer ->l40 | How we help
+b57 | y=5589 | 16px footer ->l41 | Get support
+b58 | y=5625 | 16px footer ->l42 | Accessing our services
+b59 | y=5661 | 16px footer ->l43 | Family support services
+b60 | y=5697 | 16px footer ->l44 | Peer support
+b61 | y=5733 | 16px footer ->l45 | Self-help guides
 b62 | y=5461 | 18px h2 footer | Support Us
-b63 | y=5517 | 16px footer | Gifts in wills
-b64 | y=5553 | 16px footer | Challenge yourself
-b65 | y=5589 | 16px footer | Your support matters
-b66 | y=5625 | 16px footer | Donate
-b67 | y=5661 | 16px footer | Fundraise
-b68 | y=5697 | 16px footer | Shop and give
-b69 | y=5733 | 16px footer | Volunteer with us
-b70 | y=5769 | 16px footer | Partner with us
+b63 | y=5517 | 16px footer ->l46 | Gifts in wills
+b64 | y=5553 | 16px footer ->l47 | Challenge yourself
+b65 | y=5589 | 16px footer ->l48 | Your support matters
+b66 | y=5625 | 16px footer ->l49 | Donate
+b67 | y=5661 | 16px footer ->l50 | Fundraise
+b68 | y=5697 | 16px footer ->l51 | Shop and give
+b69 | y=5733 | 16px footer ->l52 | Volunteer with us
+b70 | y=5769 | 16px footer ->l53 | Partner with us
 b71 | y=5461 | 18px h2 footer | Who we are
-b72 | y=5517 | 16px footer | Who we are
-b73 | y=5553 | 16px footer | Media centre
-b74 | y=5589 | 16px footer | Press releases
-b75 | y=5625 | 16px footer | Strategy 2026
-b76 | y=5661 | 16px footer | Our team and trustees
-b77 | y=5697 | 16px footer | Annual report and accounts
-b78 | y=5757 | 16px footer | Work for us
-b79 | y=5793 | 16px footer | Policies, terms and accessibility
+b72 | y=5517 | 16px footer ->l54 | Who we are
+b73 | y=5553 | 16px footer ->l55 | Media centre
+b74 | y=5589 | 16px footer ->l56 | Press releases
+b75 | y=5625 | 16px footer ->l57 | Strategy 2026
+b76 | y=5661 | 16px footer ->l58 | Our team and trustees
+b77 | y=5697 | 16px footer ->l59 | Annual report and accounts
+b78 | y=5757 | 16px footer ->l60 | Work for us
+b79 | y=5793 | 16px footer ->l61 | Policies, terms and accessibility
 b80 | y=5461 | 18px h2 footer | Connect
-b81 | y=5521 | 16px footer | Sign me up
+b81 | y=5521 | 16px footer ->l62 | Sign me up
 b82 | y=5911 | 14px footer | © 2026 Combat Stress. All rights reserved.
 b83 | y=5949 | 14px footer | Combat Stress. Company registered in England and Wales No 00256353, Charity No 206002, Charity Scotland No SC038828. Registered Office: Combat Stress, Tyrwhitt House, Oaklawn Road, Leatherhead, Surrey, KT22 0BX.
 b84 | y=6035 | 14px footer | If you would like to reproduce any content shown across our website, please contact digital@combatstress.org.uk.
@@ -158,14 +158,40 @@ l17 | y=1342 | link | RECOVERY FROM PTSD -> /about-us/media-centre/articles/andy
 l18 | y=1747 | link | FIND OUT MORE -> /military-trauma/
 l36 | y=5004 | link | SELF-HELP RESOURCES -> /self-help-guides/
 l37 | y=5004 | link | RECEIVE OUR NEWSLETTER -> /about-us/newsletter/
+l38 | y=5342 | link | DONATE -> donate.combatstress.org.uk/mydonation/~my-donation
 
 ### footer
 
-l38 | y=5977 | link | Veterans Gateway -> gov.uk/government/collections/find-support-for-veterans-and-their-families
-l39 | y=5981 | link | Fundraising Regulator -> fundraisingregulator.org.uk/code
-l40 | y=5981 | link | Cobseo -> cobseo.org.uk/members/directory/combat-stress/
-l41 | y=5977 | link | Pride in Veterans Standards -> fightingwithpride.org.uk
-l42 | y=5969 | link | Armed Forces Covenant -> armedforcescovenant.gov.uk
+l39 | y=5517 | link | Do I need support? -> /get-help/do-i-need-support/
+l40 | y=5553 | link | How we help -> /get-help/how-we-help/
+l41 | y=5589 | link | Get support -> /get-help/get-support/
+l42 | y=5625 | link | Accessing our services -> /get-help/accessing-services/
+l43 | y=5661 | link | Family support services -> /get-help/families-support-services/
+l44 | y=5697 | link | Peer support -> /get-help/get-support/peer-support/
+l45 | y=5733 | link | Self-help guides -> /self-help-guides/
+l46 | y=5517 | link | Gifts in wills -> /support-us/give-a-gift/
+l47 | y=5553 | link | Challenge yourself -> /support-us/fundraise/challenge-yourself/
+l48 | y=5589 | link | Your support matters -> /support-us/your-support-matters/
+l49 | y=5625 | link | Donate -> donate.combatstress.org.uk
+l50 | y=5661 | link | Fundraise -> /support-us/fundraise/
+l51 | y=5697 | link | Shop and give -> /support-us/ways-to-support/shop-and-give/
+l52 | y=5733 | link | Volunteer with us -> /support-us/volunteer-with-us/
+l53 | y=5769 | link | Partner with us -> /partnership-hub/
+l54 | y=5517 | link | Who we are -> /about-us/who-we-are/
+l55 | y=5553 | link | Media centre -> /about-us/media-centre/
+l56 | y=5589 | link | Press releases -> /press-releases/
+l57 | y=5625 | link | Strategy 2026 -> /about-us/strategy-2026/
+l58 | y=5661 | link | Our team and trustees -> /about-us/who-we-are/our-team-and-trustees/
+l59 | y=5697 | link | Annual report and accounts -> /about-us/who-we-are/annual-report-and-accounts/
+l60 | y=5757 | link | Work for us -> /careers/
+l61 | y=5793 | link | Policies, terms and accessibility -> /about-us/policy-terms-and-accessibility/
+l62 | y=5514 | link | SIGN ME UP -> /about-us/newsletter/
+l63 | y=6059 | link | digital@combatstress.org.uk -> mailto:
+l64 | y=5977 | link | Veterans Gateway -> gov.uk/government/collections/find-support-for-veterans-and-their-families
+l65 | y=5981 | link | Fundraising Regulator -> fundraisingregulator.org.uk/code
+l66 | y=5981 | link | Cobseo -> cobseo.org.uk/members/directory/combat-stress/
+l67 | y=5977 | link | Pride in Veterans Standards -> fightingwithpride.org.uk
+l68 | y=5969 | link | Armed Forces Covenant -> armedforcescovenant.gov.uk
 
 ## Images
 
@@ -187,8 +213,8 @@ i13 | y=3683 | 612x392 | nav img ->l30 | RAF military badge | 20251001-_NM_7553-
 i14 | y=4223 | 612x392 | nav img ->l32 | Royal Navy Sailor Wearing Medals at a Parade | 45156275-1192x764.webp
 i15 | y=4223 | 612x392 | nav img ->l34 | Medals | 20251001-_NM_6842-1192x764.webp
 i16 | y=4780 | 1440x346 | main img | (no alt) | 20251001-_NM_6726-1536x1024.webp
-i17 | y=5977 | 97x80 | footer img ->l38 | Veterans Gateway | veterans_gateway.webp
-i18 | y=5981 | 135x72 | footer img ->l39 | Fundraising Regulator | fundraising_regulator.webp
-i19 | y=5981 | 135x72 | footer img ->l40 | Cobseo | Cobseo.webp
-i20 | y=5977 | 65x80 | footer img ->l41 | Pride in Veterans Standards | pvs.webp
-i21 | y=5969 | 50x96 | footer img ->l42 | Armed Forces Covenant | armed_forces_covenant.webp
+i17 | y=5977 | 97x80 | footer img ->l64 | Veterans Gateway | veterans_gateway.webp
+i18 | y=5981 | 135x72 | footer img ->l65 | Fundraising Regulator | fundraising_regulator.webp
+i19 | y=5981 | 135x72 | footer img ->l66 | Cobseo | Cobseo.webp
+i20 | y=5977 | 65x80 | footer img ->l67 | Pride in Veterans Standards | pvs.webp
+i21 | y=5969 | 50x96 | footer img ->l68 | Armed Forces Covenant | armed_forces_covenant.webp

@@ -2,39 +2,21 @@
   "site_id": "onetoonechildrensfund",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b19 says its Mentor Mothers provide in-home healthcare in Mankosi, and b22 describes leadership programmes for young refugees it runs."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO despite 'Fund' in its name: b19 says its Mentor Mothers provide in-home healthcare in Mankosi, and b22 describes leadership programmes for refugees."},
   "codes": {
-    "headline": {"value": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…", "evidence": [{"ref": "b8", "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b10", "quote": "young refugees and asylum seekers in the UK"},
-      {"ref": "b19", "quote": "vulnerable mothers and babies"},
-      {"ref": "b26", "quote": "teenagers living with HIV"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b19", "quote": "Our Mentor Mothers provide in-home healthcare and support"},
-      {"ref": "b22", "quote": "Leadership programmes for world changers from refugee & asylum seeker backgrounds"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b10", "quote": "the rural Eastern Cape Province of South Africa"},
-      {"ref": "b19", "quote": "Mankosi, South Africa"}
-    ]},
+    "headline": {"value": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…", "evidence": [{"ref": "b8", "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b10", "quote": "young refugees and asylum seekers in the UK"}, {"ref": "b19", "quote": "vulnerable mothers and babies"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b19", "quote": "Our Mentor Mothers provide in-home healthcare and support"}, {"ref": "b22", "quote": "Leadership programmes for world changers from refugee & asylum seeker backgrounds"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b10", "quote": "the rural Eastern Cape Province of South Africa"}, {"ref": "b19", "quote": "Mankosi, South Africa"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b8", "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…"},
-      {"ref": "b9", "quote": "One to One Children’s Fund has been dedicated to improving the health, education, and livelihoods"}
-    ]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [
-      {"ref": "b9", "quote": "since 2001"},
-      {"ref": "b12", "quote": "our 25 year anniversary celebrations"}
-    ]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b9", "quote": "since 2001"}, {"ref": "b12", "quote": "our 25 year anniversary celebrations"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b19", "quote": "is transforming the lives of vulnerable mothers and babies"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b19", "quote": "transforming the lives of vulnerable mothers and babies"}]},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
@@ -43,49 +25,27 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l5", "quote": "DONATE"},
-      {"ref": "l11", "quote": "DONATE TO THE 25 YEAR ANNIVERSARY FUND"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l5", "quote": "DONATE"}, {"ref": "l11", "quote": "DONATE TO THE 25 YEAR ANNIVERSARY FUND"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b37", "quote": "Subscribe"},
-      {"ref": "b38", "quote": "Sign up with your email address to receive news and updates."}
-    ]},
-    "primary_cta": {"value": "learn", "label": "READ OUR STORY", "evidence": [
-      {"ref": "l8", "quote": "READ OUR STORY"},
-      {"ref": "s0", "note": "filled green 'READ OUR STORY' button centred at the bottom of the first screen; the menu Donate is only an outlined box"}
-    ]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "l11", "quote": "DONATE TO THE 25 YEAR ANNIVERSARY FUND"},
-      {"ref": "s3", "note": "Instagram tiles promote a 'Triple-It' donation matching appeal ('our target has been met', 'Now you can Triple-It')"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b38", "quote": "Sign up with your email address to receive news and updates."}, {"ref": "l20", "quote": "SIGN UP"}]},
+    "primary_cta": {"value": "learn", "label": "READ OUR STORY", "evidence": [{"ref": "l8", "quote": "READ OUR STORY"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b8", "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE"}, {"ref": "l5", "quote": "DONATE"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "video", "evidence": [
-      {"ref": "i12", "note": "1440x642 background video across the top of the first screen, showing a close-up of a boy's face behind the headline"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "s0", "note": "close-up of a young boy's face in the hero video, under the headline 'THE CHILDREN WHO NEED US'"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i12", "note": "hero video close-up of a boy's face"},
-      {"ref": "i3", "note": "two women, one in a green uniform, seated in a home"},
-      {"ref": "i4", "note": "group of young people holding certificates"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i12", "note": "hero video shows a boy who appears about 11 or 12"},
-      {"ref": "i6", "note": "two small children, toddlers or pre-schoolers, in a home (Bright Start)"}
-    ]},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i12", "note": "autoplaying background video filling the top half of the first screen behind the headline"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "background video shows a close-up of a laughing child's face, centre of the hero"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i12", "note": "hero video showing a close-up of a laughing child"}, {"ref": "i3", "note": "photo of a Mentor Mother in a green shirt with a woman"}, {"ref": "i4", "note": "group photo of Future Leaders participants holding certificates"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i12", "note": "hero video shows a laughing young child close up"}, {"ref": "i6", "note": "photo of two small children sitting indoors, Bright Start"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Large 'cycle of saving lives' infographic (i2) shows the programme model as a chain of interventions from pregnancy to government adoption; a theory-of-change diagram no code captures.",
-    "Programmes are split into current work and 'Graduated Projects', presenting finished projects as a track record.",
-    "The 25-year anniversary is a recurring hook (headline link, 'Stardust 2026' event, anniversary donation fund); anniversaries work as both an age claim and a fundraising campaign.",
-    "Two embedded YouTube videos (i13, i14) rendered as blank space in the capture, so their content could not be coded.",
-    "An embedded Instagram feed carries fundraising-campaign messaging (Triple-It matching) that appears nowhere in the page text."
+    "The page is built around a 25-year anniversary (Stardust 2026 celebrations, an anniversary video and a 'Donate to the 25 year anniversary fund' button), so organisational age doubles as a fundraising hook.",
+    "A 'Graduated Projects' section presents finished programmes (Better Together, Bright Start) alongside current ones, framing past work as handed on rather than ended.",
+    "A lifecycle diagram (i2) maps the Mentor Mother model onto stages from pregnancy to early childhood and ends in 'Government adoption and scale up', a scale-through-government theory of change no code captures.",
+    "The Instagram feed tiles carry match-campaign text ('Triple-It', 'our target has been met') that reads as a second, unlabelled donation appeal.",
+    "s1 is blank where the anniversary video (i13, y=1075) sits; coded from Images.",
+    "lead_frame coded identity: the headline 'The children who need us to go the extra mile' implies need but names no concrete problem."
   ]
 }

@@ -1,0 +1,59 @@
+{
+ "site_id": "edt",
+ "disputes": {
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "partner",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Contact us",
+      "valid": true,
+      "y": 72,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero has only a headline, source line and a scroll-down arrow; the only button is the outlined 'Contact us' in the header menu",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-bleed close-up photo of an eye with three slide dots under the headline",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "full-bleed background photo filling the first screen below the header",
+      "valid": true,
+      "y": 126,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

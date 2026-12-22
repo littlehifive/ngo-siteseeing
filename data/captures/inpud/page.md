@@ -6,7 +6,7 @@
 - meta description: INPUD is a global peer-based organisation that seeks to promote the health and defend the rights of people who use drugs.
 - html lang: en-US
 - page height: 5355 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:13+00:00
+- captured: 2026-12-22T04:01:39+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 4 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -133,10 +133,10 @@ i1 | y=18 | 325x137 | nav img ->l2 | INPUD logo | INPUD-FinalLogoEForWeb-e164291
 i2 | y=173 | 1440x577 | main img | International Network of People who Use Drugs | Consensus-Statement-Banner-for-Website.jpg
 i3 | y=936 | 469x262 | main img | Annual Report 2025 | INPUD-Annual-Report-2025.jpg
 i4 | y=1291 | 469x320 | main img | The Human Cost of Policy Shifts | Human-Cost-of-Policy-Shifts-2.0.jpg
-i5 | y=1705 | 469x250 | main img | Human Cost one pager | svg%3E
+i5 | y=1705 | 469x250 | main img | Human Cost one pager | 1-pager-The-Human-Costs-of-Policy-Shifts-2026-1.jpg
 i6 | y=2048 | 469x250 | main img | 2026 Jude Byrne Award Winners | JBEFLA-Announcement-2026.jpg
-i7 | y=2391 | 469x291 | main img | Integration without erasure | svg%3E
+i7 | y=2391 | 469x291 | main img | Integration without erasure | Integration-without-erasure.jpg
 i8 | y=2807 | 469x250 | main img | The Canary in the Coal Mine Cover Page | The-Canary-in-the-Coal-Mine-Cover-Page-970x1024.jpg
 i9 | y=3596 | 492x262 | main img | Country Coordinating Mechanism (CCM) engagement - a technical brief | female_power.webp
-i10 | y=3945 | 492x262 | main img | Community-led Monitoring for People who Use Drugs | svg%3E
+i10 | y=3945 | 492x262 | main img | Community-led Monitoring for People who Use Drugs | CLM-image-website-1-1024x370.png
 i11 | y=4436 | 589x441 | main img | INPUD team | 87874827_2730079423696181_8679797303675977728_o.jpg

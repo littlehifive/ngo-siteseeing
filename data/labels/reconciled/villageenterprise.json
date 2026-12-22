@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b12 says it equips first-time entrepreneurs in Africa with resources and skills to start businesses and savings groups."
+   "reason": "Programme-delivery NGO: b12 says it equips first-time entrepreneurs in Africa to start businesses and savings groups.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO (US 501(c)3): b12 'equips first-time entrepreneurs in Africa with resources and skills to start income-generating businesses and savings groups'."
+   "reason": "Programme-delivery NGO: b12 says it equips first-time entrepreneurs in Africa with resources and skills to start businesses and savings groups.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -66,41 +68,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "lifts families out of extreme poverty",
-      "valid": true,
-      "kind": "text",
-      "y": 1016,
-      "box": {
-       "x": 347,
-       "y": 1016,
-       "w": 716,
-       "h": 71
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b13",
-      "quote": "women, refugees, and youth in rural Africa",
-      "valid": true,
-      "kind": "text",
-      "y": 1250,
-      "box": {
-       "x": 347,
-       "y": 1250,
-       "w": 740,
-       "h": 71
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b12",
       "quote": "first-time entrepreneurs in Africa",
       "valid": true,
@@ -127,18 +94,39 @@
        "h": 71
       },
       "position": "lower"
-     },
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
-      "ref": "b40",
-      "quote": "families living in extreme poverty",
+      "ref": "b11",
+      "quote": "lifts families out of extreme poverty",
       "valid": true,
       "kind": "text",
-      "y": 4923,
+      "y": 1016,
       "box": {
-       "x": 791,
-       "y": 4923,
-       "w": 412,
-       "h": 97
+       "x": 347,
+       "y": 1016,
+       "w": 716,
+       "h": 71
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b13",
+      "quote": "we work with women, refugees, and youth in rural Africa",
+      "valid": true,
+      "kind": "text",
+      "y": 1250,
+      "box": {
+       "x": 347,
+       "y": 1250,
+       "w": 740,
+       "h": 71
       },
       "position": "lower"
      }
@@ -203,7 +191,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "entrepreneurs in Africa",
+      "quote": "first-time entrepreneurs in Africa",
       "valid": true,
       "kind": "text",
       "y": 1120,
@@ -212,20 +200,6 @@
        "y": 1120,
        "w": 731,
        "h": 97
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b13",
-      "quote": "rural Africa",
-      "valid": true,
-      "kind": "text",
-      "y": 1250,
-      "box": {
-       "x": 347,
-       "y": 1250,
-       "w": 740,
-       "h": 71
       },
       "position": "lower"
      }
@@ -251,21 +225,7 @@
       "position": "lower"
      },
      {
-      "ref": "b35",
-      "quote": "World Bank Kenya Social and Economic Inclusion Project",
-      "valid": true,
-      "kind": "text",
-      "y": 3977,
-      "box": {
-       "x": 772,
-       "y": 3977,
-       "w": 417,
-       "h": 305
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b50",
+      "ref": "b48",
       "quote": "she arrived at Bidi Bidi Refugee Settlement",
       "valid": true,
       "kind": "text",
@@ -292,7 +252,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "We believe it is possible to end extreme poverty.",
+      "quote": "We believe it is possible to end extreme poverty",
       "valid": true,
       "kind": "text",
       "y": 1016,
@@ -305,8 +265,8 @@
       "position": "lower"
      },
      {
-      "ref": "b33",
-      "quote": "Our goal is to end extreme poverty for 20 million people in Africa by 2035.",
+      "ref": "b31",
+      "quote": "Our goal is to end extreme poverty for 20 million people in Africa by 2035",
       "valid": true,
       "kind": "text",
       "y": 3657,
@@ -340,7 +300,7 @@
       "position": "lower"
      },
      {
-      "ref": "b33",
+      "ref": "b31",
       "quote": "Our goal is to end extreme poverty for 20 million people in Africa by 2035.",
       "valid": true,
       "kind": "text",
@@ -378,20 +338,6 @@
        "h": 159
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b8",
-      "quote": "Give Today",
-      "valid": true,
-      "kind": "text",
-      "y": 594,
-      "box": {
-       "x": 322,
-       "y": 594,
-       "w": 101,
-       "h": 24
-      },
-      "position": "first_screen"
      }
     ],
     "value": "solution"
@@ -410,20 +356,6 @@
        "y": 236,
        "w": 368,
        "h": 159
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "dark green hero panel on the left over drone video; headline names the approach, followed by a Charity Navigator line and a Give Today button",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -468,7 +400,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "Village Enterprise has impacted the lives of more than 2 million people like Margaret and her family."
+    "value": "more than 2 million people"
    },
    "coder_b": {
     "type": "presence",
@@ -504,16 +436,34 @@
        "h": 86
       },
       "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "396,872 Entrepreneurs trained",
+      "span": [
+       "b21",
+       "b22"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2532,
+      "box": {
+       "x": 178,
+       "y": 2532,
+       "w": 184,
+       "h": 86
+      },
+      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "impacted the lives of more than 2 million people; 2,478,065 Lives transformed"
+    "value": "Village Enterprise has impacted the lives of more than 2 million people"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "Village Enterprise has impacted the lives of more than 2 million people like Margaret and her family."
+   "value": "more than 2 million people"
   },
   "claim_places": {
    "coder_a": {
@@ -604,30 +554,16 @@
       "position": "one_click"
      },
      {
-      "ref": "b17",
-      "quote": "Entrepreneurship not only changed her life",
+      "ref": "b11",
+      "quote": "a solution that lifts families out of extreme poverty",
       "valid": true,
       "kind": "text",
-      "y": 1657,
+      "y": 1016,
       "box": {
-       "x": 151,
-       "y": 1657,
-       "w": 293,
-       "h": 201
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "Increase in income",
-      "valid": true,
-      "kind": "text",
-      "y": 2599,
-      "box": {
-       "x": 1342,
-       "y": 2599,
-       "w": 153,
-       "h": 19
+       "x": 347,
+       "y": 1016,
+       "w": 716,
+       "h": 71
       },
       "position": "lower"
      }
@@ -668,7 +604,7 @@
      },
      {
       "ref": "b20",
-      "quote": "it is possible to sustainably and cost-effectively increase income, savings, assets, food consumption, and overall well-being",
+      "quote": "increase income, savings, assets, food consumption, and overall well-being",
       "valid": true,
       "kind": "text",
       "y": 2205,
@@ -707,16 +643,16 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
-      "quote": "When Viola fled the war in South Sudan",
+      "ref": "b49",
+      "quote": "Read Viola's story",
       "valid": true,
       "kind": "text",
-      "y": 6799,
+      "y": 7015,
       "box": {
        "x": 208,
-       "y": 6799,
-       "w": 438,
-       "h": 175
+       "y": 7015,
+       "w": 125,
+       "h": 20
       },
       "position": "lower"
      }
@@ -729,7 +665,7 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "Meet tata Margaret. Entrepreneurship not only changed her life",
+      "quote": "Meet tata Margaret.",
       "valid": true,
       "kind": "text",
       "y": 1657,
@@ -742,7 +678,7 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
+      "ref": "b48",
       "quote": "When Viola fled the war in South Sudan",
       "valid": true,
       "kind": "text",
@@ -782,30 +718,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "396,872",
+      "ref": "b23",
+      "quote": "120,609",
       "valid": true,
       "kind": "text",
       "y": 2532,
       "box": {
-       "x": 178,
+       "x": 566,
        "y": 2532,
-       "w": 184,
+       "w": 181,
        "h": 61
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b22",
-      "quote": "Entrepreneurs trained",
-      "valid": true,
-      "kind": "text",
-      "y": 2599,
-      "box": {
-       "x": 178,
-       "y": 2599,
-       "w": 180,
-       "h": 19
       },
       "position": "lower"
      },
@@ -830,24 +752,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b21",
-      "quote": "396,872 Entrepreneurs trained",
-      "span": [
-       "b21",
-       "b22"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 2532,
-      "box": {
-       "x": 178,
-       "y": 2532,
-       "w": 184,
-       "h": 86
-      },
-      "position": "lower"
-     },
      {
       "ref": "b23",
       "quote": "120,609 Businesses started",
@@ -880,7 +784,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "$5.34 in benefits for every $1 invested",
+      "quote": "return on investment of $5.34 in benefits for every $1 invested",
       "valid": true,
       "kind": "text",
       "y": 2205,
@@ -889,20 +793,6 @@
        "y": 2205,
        "w": 744,
        "h": 97
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "145%",
-      "valid": true,
-      "kind": "text",
-      "y": 2532,
-      "box": {
-       "x": 1342,
-       "y": 2532,
-       "w": 123,
-       "h": 61
       },
       "position": "lower"
      }
@@ -915,7 +805,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "$5.34 in benefits for every $1 invested",
+      "quote": "return on investment of $5.34 in benefits for every $1 invested",
       "valid": true,
       "kind": "text",
       "y": 2205,
@@ -924,24 +814,6 @@
        "y": 2205,
        "w": 744,
        "h": 97
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "145% Increase in income",
-      "span": [
-       "b27",
-       "b28"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 2532,
-      "box": {
-       "x": 1342,
-       "y": 2532,
-       "w": 153,
-       "h": 86
       },
       "position": "lower"
      }
@@ -959,7 +831,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "two independent randomized controlled trials",
+      "quote": "Results from two independent randomized controlled trials of the Village Enterprise program",
       "valid": true,
       "kind": "text",
       "y": 2205,
@@ -1005,8 +877,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
-      "quote": "USAID Nawiri to reduce malnutrition, World Bank Kenya Social and Economic Inclusion Project, and UN Women",
+      "ref": "b33",
+      "quote": "DREAMS for refugees, USAID Nawiri to reduce malnutrition, World Bank Kenya Social and Economic Inclusion Project",
       "valid": true,
       "kind": "text",
       "y": 3977,
@@ -1026,7 +898,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b33",
       "quote": "DREAMS for refugees, USAID Nawiri to reduce malnutrition, World Bank Kenya Social and Economic Inclusion Project, and UN Women Economic Empowerment through Climate-Smart Agriculture",
       "valid": true,
       "kind": "text",
@@ -1066,16 +938,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
-      "quote": "Recognition for Impact and Innovation",
+      "ref": "s2",
+      "note": "grid of ten rating and award badges (Candid, Charity Navigator, Founders Pledge, TLYCS, Drucker Prize and others)",
       "valid": true,
-      "kind": "text",
-      "y": 2955,
+      "kind": "segment",
+      "y": 2700,
       "box": {
-       "x": 429,
-       "y": 2955,
-       "w": 582,
-       "h": 41
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1102,7 +974,7 @@
      },
      {
       "ref": "s2",
-      "note": "'Recognition for Impact and Innovation' wall of ten seals and awards: GreatNonprofits Top-Rated, Candid Platinum, Charity Navigator, The Life You Can Save, Founders Pledge, Million Lives Collective, Drucker Prize, Impact Matters, Larsen Lam award, Fast Company World Changing Ideas",
+      "note": "'Recognition for Impact and Innovation' wall of ten seals and awards (Top-Rated, Candid Platinum, Charity Navigator, The Life You Can Save, Founders Pledge, Fast Company World Changing Ideas), upper part of segment",
       "valid": true,
       "kind": "segment",
       "y": 2700,
@@ -1115,8 +987,8 @@
       "position": "lower"
      },
      {
-      "ref": "i21",
-      "note": "'A Perfect Score and four stars from Charity Navigator' graphic with the Charity Navigator four-star badge",
+      "ref": "i20",
+      "note": "graphic 'A Perfect Score and four stars from Charity Navigator' with Charity Navigator Four-Star badge",
       "valid": true,
       "kind": "image",
       "y": 5371,
@@ -1189,16 +1061,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b8",
+      "ref": "l7",
       "quote": "Give Today",
       "valid": true,
-      "kind": "text",
-      "y": 594,
+      "kind": "link",
+      "y": 583,
       "box": {
-       "x": 322,
-       "y": 594,
-       "w": 101,
-       "h": 24
+       "x": 209,
+       "y": 583,
+       "w": 326,
+       "h": 47
       },
       "position": "first_screen"
      }
@@ -1234,20 +1106,6 @@
        "y": 583,
        "w": 326,
        "h": 47
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b7",
-      "quote": "Give with confidence knowing your donation is going to one of the world’s highest rated nonprofits",
-      "valid": true,
-      "kind": "text",
-      "y": 406,
-      "box": {
-       "x": 193,
-       "y": 406,
-       "w": 357,
-       "h": 123
       },
       "position": "first_screen"
      }
@@ -1298,7 +1156,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b52",
+      "ref": "b50",
       "quote": "Sign up today.",
       "valid": true,
       "kind": "text",
@@ -1319,8 +1177,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b52",
-      "quote": "Discover how entrepreneurship can end extreme poverty. Sign up today.",
+      "ref": "b50",
+      "quote": "Sign up today.",
       "valid": true,
       "kind": "text",
       "y": 7269,
@@ -1345,16 +1203,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b8",
+      "ref": "l7",
       "quote": "Give Today",
       "valid": true,
-      "kind": "text",
-      "y": 594,
+      "kind": "link",
+      "y": 583,
       "box": {
-       "x": 322,
-       "y": 594,
-       "w": 101,
-       "h": 24
+       "x": 209,
+       "y": 583,
+       "w": 326,
+       "h": 47
       },
       "position": "first_screen"
      }
@@ -1376,20 +1234,6 @@
        "y": 583,
        "w": 326,
        "h": 47
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "wide filled teal 'Give Today' button in a white box at the bottom of the hero panel",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1427,7 +1271,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "Give with confidence knowing your donation is going to one of the world’s highest rated nonprofits",
+      "quote": "Give with confidence knowing your donation is going to one of the world’s highest rated nonprofits.",
       "valid": true,
       "kind": "text",
       "y": 406,
@@ -1481,20 +1325,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b39",
-      "quote": "Our 2025 Annual Report",
-      "valid": true,
-      "kind": "text",
-      "y": 4861,
-      "box": {
-       "x": 791,
-       "y": 4861,
-       "w": 365,
-       "h": 41
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l21",
       "quote": "Read the 2025 Annual Report",
       "valid": true,
@@ -1510,13 +1340,13 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b39",
+      "ref": "b37",
       "quote": "Our 2025 Annual Report",
       "valid": true,
       "kind": "text",
@@ -1573,8 +1403,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i31",
-      "note": "full-width autoplaying background video of a village path, text panel on the left",
+      "ref": "i30",
+      "note": "full-bleed autoplaying background video of a village path seen from above",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1593,8 +1423,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i31",
-      "note": "full-width autoplaying background video behind the hero panel, drone footage over a green village",
+      "ref": "i30",
+      "note": "full-width autoplaying background video, drone shot over a rural village and dirt road",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1618,7 +1448,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "aerial view of dirt path, banana trees and huts; a few small figures and animals walking",
+      "note": "aerial view of green farmland and a dirt road; a few tiny figures walking with goats",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1638,7 +1468,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "aerial view of a dirt path through banana groves and farmland, with a few small figures and goats; people are incidental",
+      "note": "aerial view of green farmland, houses and a red dirt road; a few tiny figures walk with goats on the right, incidental",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1675,16 +1505,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "s1",
-      "note": "smiling girl on video thumbnail under Breaking the cycle of poverty",
+      "ref": "i4",
+      "note": "video still of a smiling girl",
       "valid": true,
-      "kind": "segment",
-      "y": 900,
+      "kind": "image",
+      "y": 1472,
       "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
+       "x": 541,
+       "y": 1472,
+       "w": 899,
+       "h": 578
       },
       "position": "lower"
      }
@@ -1696,22 +1526,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i31",
-      "note": "hero drone video shows small figures walking with goats on a dirt path",
+      "ref": "s0",
+      "note": "small figures of people walking with goats on the dirt road, right side of hero video",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 737
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "i4",
-      "note": "video still of a smiling girl in a red dress with a play button",
+      "note": "video still of a smiling girl in a red dress for Margaret's story",
       "valid": true,
       "kind": "image",
       "y": 1472,
@@ -1725,15 +1555,15 @@
      },
      {
       "ref": "i19",
-      "note": "woman in a red headscarf seated with others",
+      "note": "woman in beaded collar holding produce on the annual report cover",
       "valid": true,
       "kind": "image",
-      "y": 3763,
+      "y": 4758,
       "box": {
        "x": 153,
-       "y": 3763,
-       "w": 794,
-       "h": 735
+       "y": 4758,
+       "w": 552,
+       "h": 552
       },
       "position": "lower"
      }
@@ -1751,7 +1581,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "mother holding an infant on the Lives transformed card",
+      "note": "impact card at the bottom shows a baby held by a woman; the video still above shows a girl who looks about 12",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1771,22 +1601,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s1",
-      "note": "'Lives transformed' card in the impact carousel shows a woman holding a baby",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i4",
-      "note": "video still of a smiling girl who appears to be about ten",
+      "note": "video still of a young girl, apparently under 13, smiling in a field",
       "valid": true,
       "kind": "image",
       "y": 1472,
@@ -1795,6 +1611,20 @@
        "y": 1472,
        "w": 899,
        "h": 578
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "woman holding a baby on the 'Lives transformed' card",
+      "valid": true,
+      "kind": "image",
+      "y": 2342,
+      "box": {
+       "x": 929,
+       "y": 2342,
+       "w": 358,
+       "h": 181
       },
       "position": "lower"
      }
@@ -1826,19 +1656,19 @@
  },
  "observations": {
   "coder_a": [
-   "Hero text panel pushes a Charity Navigator perfect score and a 'give with confidence' pitch above any description of the work; rating is the lead credibility claim.",
-   "A full band of ten rating and award logos ('Recognition for Impact and Innovation') plus a repeat of the Charity Navigator score in News & Awards.",
-   "Cost-effectiveness framed as a return ($5.34 per $1) alongside RCT evidence; a 2035 target of 20 million people.",
-   "Partners appear only as names in prose (USAID, World Bank, UN Women), not as a logo wall; coded partner_logos true on that basis. 'Take Action' nav not coded as ask_action because its target was unclear and it contains giving pages.",
-   "Individual stories (Margaret video, Viola) are told in the third person without a direct quote."
+   "Charity Navigator perfect score is the hero's body text, so the first screen pitches donor confidence before any programme detail.",
+   "A whole section of ten rating and award badges, plus a news card promoting the perfect score: ratings are a recurring theme.",
+   "Impact counter cards (entrepreneurs trained, businesses started, lives transformed) sit beside a return-on-investment figure from RCTs.",
+   "Named partner programmes (USAID, World Bank, UN Women) appear as text in a collective-action section, not as logos; coded as partner_logos on a judgement call.",
+   "Goal stated as a number and date (20 million people by 2035)."
   ],
   "coder_b": [
-   "The first screen sells trust before the cause: the hero text under the headline is about Charity Navigator's perfect score ('Give with confidence'). Later a wall of ten seals and awards claims it is 'the only nonprofit in the world' recognised by all ten.",
-   "A forward-looking target ('end extreme poverty for 20 million people in Africa by 2035') has no code. It is neither reach nor an outcome achieved.",
-   "The team is presented as a credential ('World-Class African Team', '97% of whom are African'). Localisation and staff-origin claims have no code.",
-   "Partnerships are shown as named initiatives with multilaterals and donors (USAID, World Bank, UN Women) in running text rather than as a logo wall. I coded this as partner_logos, but it is a borderline case.",
-   "The nav 'Take Action' (target /take-action/) seems to lead to giving: 'Other Ways to Give' sits under it at /take-action/ways-to-give/, but no submenu is visible. I coded ask_action false.",
-   "'Entrepreneurs trained' counts the programme's participants, but the codebook routes 'people trained' to ev_activity_numbers rather than claim_reach. For a livelihoods NGO this splits one beneficiary count across two codes."
+   "The Charity Navigator 'perfect score' is the hero's only supporting line and is repeated in the News & Awards block; the rating, not the programme, is the main reason given to give.",
+   "A 'Recognition' wall of ten rating and award logos sits mid-page and is repeated as a seal row in the footer.",
+   "The page states a forward target ('end extreme poverty for 20 million people in Africa by 2035'), a goal-scale claim no code captures.",
+   "Staff composition is presented as a credential: 'World-Class African Team', '97% of whom are African'.",
+   "partner_logos rests on named partnership initiatives in carousel text (USAID Nawiri, World Bank, UN Women) rather than a logo wall; ask_action is coded absent because the 'Take Action' menu's only visible child is /take-action/ways-to-give/.",
+   "A second 48px h1 ('Ending extreme poverty. Building a sustainable future for all.') starts at the fold; the boxed hero heading was taken as the headline."
   ]
  },
  "models": {

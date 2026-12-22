@@ -1,14 +1,18 @@
 {
- "site_id": "sofn",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "B",
-   "reason": "b8 'Sea of Faith Network' is the largest type (64px h1) in s0; b9 is the strapline below it."
-  },
-  "claim_org_people": {
-   "choice": "A",
-   "reason": "b26 '8 steering group members and 3 trustees elected' is a count of the organisation's own people."
+  "site_id": "sofn",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "b70 'out-of-school hours religion and philosophy clubs' names a specific group served with a qualifier."
+    },
+    "claim_age": {
+      "choice": "B",
+      "reason": "b42 'The Network has published a magazine since 1990' states how long the Network's work has run."
+    },
+    "claim_org_people": {
+      "choice": "B",
+      "reason": "b26 '8 steering group members and 3 trustees elected' counts the organisation's own people."
+    }
   }
- }
 }

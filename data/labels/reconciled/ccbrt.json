@@ -1,0 +1,1398 @@
+{
+ "site_id": "ccbrt",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Hospital run as a health provider: the page is branded 'CCBRT Hospital' and leads with appointment booking (b12), working hours (b13), private services (b26) and accepted insurers (b80), although it also offers a Donate button and subsidised care.",
+   "excluded_as": "hospital"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Hospital run as a health provider: the page is branded 'CCBRT Hospital' and leads with b13 'Hospital Working Hours', l16 'Book an Appointment', b32 'Our Clinical Services' and a wall of accepted insurers (b81 'We accept:').",
+   "excluded_as": "hospital"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white slogan text on the dark panel at left of the hero, not present in Blocks",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Changing Lives Changing Communities",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Serving the community and the most vulnerable",
+      "valid": true,
+      "kind": "text",
+      "y": 255,
+      "box": {
+       "x": 735,
+       "y": 255,
+       "w": 504,
+       "h": 117
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Serving the community and the most vulnerable",
+    "value_supported": true
+   },
+   "status": "dispute"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "subsidised care for vulnerable patients",
+      "valid": true,
+      "kind": "text",
+      "y": 736,
+      "box": {
+       "x": 750,
+       "y": 736,
+       "w": 478,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b23",
+      "quote": "Patients get access to specialised health services at a subsidized rate",
+      "valid": true,
+      "kind": "text",
+      "y": 511,
+      "box": {
+       "x": 923,
+       "y": 511,
+       "w": 322,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Patients get access to specialised health services at a subsidized rate.",
+      "valid": true,
+      "kind": "text",
+      "y": 511,
+      "box": {
+       "x": 923,
+       "y": 511,
+       "w": 322,
+       "h": 37
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b29",
+      "quote": "Book for a consultation at Private Polyclinic",
+      "valid": true,
+      "kind": "text",
+      "y": 824,
+      "box": {
+       "x": 750,
+       "y": 824,
+       "w": 315,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Patients get access to specialised health services at a subsidized rate",
+      "valid": true,
+      "kind": "text",
+      "y": 511,
+      "box": {
+       "x": 923,
+       "y": 511,
+       "w": 322,
+       "h": 37
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b32",
+      "quote": "Our Clinical Services",
+      "valid": true,
+      "kind": "text",
+      "y": 1112,
+      "box": {
+       "x": 496,
+       "y": 1112,
+       "w": 447,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Dialysis (Kidney Health)",
+      "valid": true,
+      "kind": "text",
+      "y": 1332,
+      "box": {
+       "x": 212,
+       "y": 1332,
+       "w": 183,
+       "h": 25
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b99",
+      "quote": "CCBRT Moshi",
+      "valid": true,
+      "kind": "text",
+      "y": 5130,
+      "box": {
+       "x": 405,
+       "y": 5130,
+       "w": 107,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "CCBRT logo in the header; its ring reads 'Comprehensive Community Based Rehabilitation in Tanzania'",
+      "valid": true,
+      "kind": "image",
+      "y": 50,
+      "box": {
+       "x": 15,
+       "y": 50,
+       "w": 90,
+       "h": 90
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b99",
+      "quote": "CCBRT Moshi",
+      "valid": true,
+      "kind": "text",
+      "y": 5130,
+      "box": {
+       "x": 405,
+       "y": 5130,
+       "w": 107,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "We aim that the quality of treatment itself for all patients is identical",
+      "valid": true,
+      "kind": "text",
+      "y": 398,
+      "box": {
+       "x": 735,
+       "y": 398,
+       "w": 532,
+       "h": 92
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slogan 'Changing Lives Changing Communities' beside a photo of two smiling children with prosthetic legs",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "overlay covering most of the first screen with the slogan 'Changing Lives Changing Communities' beside a photo of two children with prosthetic legs",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b53",
+      "quote": "179",
+      "valid": true,
+      "kind": "text",
+      "y": 2310,
+      "box": {
+       "x": 230,
+       "y": 2310,
+       "w": 80,
+       "h": 79
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b55",
+      "quote": "Patients Served",
+      "valid": true,
+      "kind": "text",
+      "y": 2392,
+      "box": {
+       "x": 230,
+       "y": 2392,
+       "w": 131,
+       "h": 26
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "179K+ Patients Served"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b53",
+      "quote": "179 K+ Patients Served",
+      "span": [
+       "b53",
+       "b54",
+       "b55"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2310,
+      "box": {
+       "x": 230,
+       "y": 2310,
+       "w": 131,
+       "h": 108
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b65",
+      "quote": "20 K+ Pediatric Patients",
+      "span": [
+       "b65",
+       "b66",
+       "b67"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2309,
+      "box": {
+       "x": 1047,
+       "y": 2309,
+       "w": 147,
+       "h": 108
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "179 K+ Patients Served"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "179K+ Patients Served"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b69",
+      "quote": "Impact we have made",
+      "valid": true,
+      "kind": "text",
+      "y": 2574,
+      "box": {
+       "x": 165,
+       "y": 2574,
+       "w": 218,
+       "h": 25
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b79",
+      "quote": "I am very happy my surgery went well",
+      "valid": true,
+      "kind": "text",
+      "y": 3014,
+      "box": {
+       "x": 925,
+       "y": 3014,
+       "w": 326,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "Hansigari | Spine Bifida",
+      "valid": true,
+      "kind": "text",
+      "y": 2963,
+      "box": {
+       "x": 165,
+       "y": 2963,
+       "w": 304,
+       "h": 36
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b75",
+      "quote": "Manka diagnosed with cerebral palsy",
+      "valid": true,
+      "kind": "text",
+      "y": 2962,
+      "box": {
+       "x": 545,
+       "y": 2962,
+       "w": 302,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b78",
+      "quote": "Thomson | Cleft Lip",
+      "valid": true,
+      "kind": "text",
+      "y": 2961,
+      "box": {
+       "x": 925,
+       "y": 2961,
+       "w": 250,
+       "h": 36
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "Hansigari | Spine Bifida",
+      "valid": true,
+      "kind": "text",
+      "y": 2963,
+      "box": {
+       "x": 165,
+       "y": 2963,
+       "w": 304,
+       "h": 36
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b75",
+      "quote": "Manka diagnosed with cerebral palsy",
+      "valid": true,
+      "kind": "text",
+      "y": 2962,
+      "box": {
+       "x": 545,
+       "y": 2962,
+       "w": 302,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b78",
+      "quote": "Thomson | Cleft Lip",
+      "valid": true,
+      "kind": "text",
+      "y": 2961,
+      "box": {
+       "x": 925,
+       "y": 2961,
+       "w": 250,
+       "h": 36
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b59",
+      "quote": "12",
+      "valid": true,
+      "kind": "text",
+      "y": 2309,
+      "box": {
+       "x": 620,
+       "y": 2309,
+       "w": 51,
+       "h": 79
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b61",
+      "quote": "Surgeries Performed",
+      "valid": true,
+      "kind": "text",
+      "y": 2391,
+      "box": {
+       "x": 620,
+       "y": 2391,
+       "w": 172,
+       "h": 26
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b59",
+      "quote": "12 K+ Surgeries Performed",
+      "span": [
+       "b59",
+       "b60",
+       "b61"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2309,
+      "box": {
+       "x": 620,
+       "y": 2309,
+       "w": 172,
+       "h": 108
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b62",
+      "quote": "16 K+ Devices Distributed",
+      "span": [
+       "b62",
+       "b63",
+       "b64"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2309,
+      "box": {
+       "x": 842,
+       "y": 2309,
+       "w": 159,
+       "h": 108
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 77,
+      "box": {
+       "x": 1234,
+       "y": 77,
+       "w": 102,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 77,
+      "box": {
+       "x": 1234,
+       "y": 77,
+       "w": 102,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 77,
+      "box": {
+       "x": 1234,
+       "y": 77,
+       "w": 102,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 77,
+      "box": {
+       "x": 1234,
+       "y": 77,
+       "w": 102,
+       "h": 37
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled yellow 'Donate' button at the right of the menu bar; the overlay hero has no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "Book for a consultation at Private Polyclinic",
+      "valid": true,
+      "kind": "text",
+      "y": 824,
+      "box": {
+       "x": 750,
+       "y": 824,
+       "w": 315,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Hospital Working Hours",
+      "valid": true,
+      "kind": "text",
+      "y": 35,
+      "box": {
+       "x": 604,
+       "y": 35,
+       "w": 222,
+       "h": 22
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Hospital Working Hours",
+      "valid": true,
+      "kind": "text",
+      "y": 35,
+      "box": {
+       "x": 604,
+       "y": 35,
+       "w": 222,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l16",
+      "quote": "Book an Appointment",
+      "valid": true,
+      "kind": "link",
+      "y": 61,
+      "box": {
+       "x": 328,
+       "y": 61,
+       "w": 135,
+       "h": 51
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of two smiling children with prosthetic legs on a bench fills the right half, with a dark text panel at left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a dark overlay panel with a photo of two children covers the page from just below the menu to about y 750, more than half the first screen; it is not in Blocks or Images",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "other"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two children fitted with prosthetic legs",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "overlay photo, right half: two smiling children sitting on a bench wearing prosthetic legs, presented as patients",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two smiling children on a bench in the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two children with prosthetic legs in the overlay photo, right half",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i22",
+      "note": "story card photo of a woman holding a toddler with a health worker",
+      "valid": true,
+      "kind": "image",
+      "y": 2697,
+      "box": {
+       "x": 545,
+       "y": 2697,
+       "w": 350,
+       "h": 234
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i21",
+      "note": "story card photo of a man in a workshop",
+      "valid": true,
+      "kind": "image",
+      "y": 2697,
+      "box": {
+       "x": 165,
+       "y": 2697,
+       "w": 350,
+       "h": 235
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two young children with prosthetic legs in the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two young children with prosthetic legs in the overlay photo, right half",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i22",
+      "note": "toddler held by a woman in the Manka story card",
+      "valid": true,
+      "kind": "image",
+      "y": 2697,
+      "box": {
+       "x": 545,
+       "y": 2697,
+       "w": 350,
+       "h": 234
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b79",
+      "quote": "I am very happy my surgery went well",
+      "valid": true,
+      "kind": "text",
+      "y": 3014,
+      "box": {
+       "x": 925,
+       "y": 3014,
+       "w": 326,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b79",
+      "quote": "I am very happy my surgery went well",
+      "valid": true,
+      "kind": "text",
+      "y": 3014,
+      "box": {
+       "x": 925,
+       "y": 3014,
+       "w": 326,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The site presents as a hospital: appointment booking, working and visiting hours, a helpline number and a wall of accepted insurers lead the page; donation is only a nav button.",
+   "The hero slogan is drawn in a slider, while the first text block (b20, 'Serving the community and the most vulnerable') is hidden behind the slider overlay in s0.",
+   "Subsidised social-impact care is financed by private paying patients ('all surplus ... reinvested in subsidised care'), a cross-subsidy model that no code captures.",
+   "Insurer and corporate logos (NHIF, Jubilee, Unilever, Puma) are accepted payers, not funders, so I did not code partner_logos. The footer has leftover template contact details (info@company.com, London UK)."
+  ],
+  "coder_b": [
+   "The first screen is covered by a dark panel reading 'Changing Lives Changing Communities' with a photo of two children; it appears in neither Blocks nor Images and sits over the page's own hero (b20), so it was coded as a pop-up covering more than half the screen. If it is instead a hero banner, the headline would be that slogan, read from s0.",
+   "The page explains a cross-subsidy model: surplus from private, fee-paying services is reinvested in subsidised care for vulnerable patients (b26-b28), alongside a '55% Subsidized Patients' stat.",
+   "A logo wall of 15 insurers and corporate health schemes sits under 'We accept:'. These are payers, not funders or partners, so partner_logos is false.",
+   "Operational hospital information dominates the top and footer: working hours, ward visiting hours, phone lines, appointment booking and a list of 19 clinical departments.",
+   "The contact block keeps theme placeholder text ('info@company.com', '012-3456-789', a London Piccadilly address), which contradicts the Tanzanian addresses in the footer.",
+   "Scope is borderline: CCBRT is a Tanzanian NGO that also runs development programmes, but this homepage presents it as a hospital, so it was excluded as one. says_who rests on 'vulnerable patients', a group defined only by being patients."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

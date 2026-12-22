@@ -1,0 +1,902 @@
+{
+ "site_id": "mutek",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Arts festival: b6 'MUTEK Festival returns to Montréal' and b9 'non-profit organization dedicated to digital creativity' show an arts and events body with no social purpose stated.",
+   "excluded_as": "other"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Arts festival body with no stated social purpose: b9 describes a non-profit dedicated to digital creativity, and b6 promotes its electronic music festival.",
+   "excluded_as": "other"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "MUTEKMontréalEdition28",
+      "valid": true,
+      "kind": "text",
+      "y": 281,
+      "box": {
+       "x": 158,
+       "y": 281,
+       "w": 625,
+       "h": 134
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "MUTEKMontréalEdition28",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "MUTEKMontréalEdition28",
+      "valid": true,
+      "kind": "text",
+      "y": 281,
+      "box": {
+       "x": 158,
+       "y": 281,
+       "w": 625,
+       "h": 134
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "MUTEK Montréal Edition 28",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "MUTEKMontréalEdition28"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "MUTEK Festival returns to Montréal from August 24 to 29, 2027, for a new exploration into sound, image, and electronic creation.",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "returns to Montréal from August 24 to 29, 2027",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "MontréalBarcelonaBuenos AiresDubaiMexicoSantiagoTokyo",
+      "valid": true,
+      "kind": "text",
+      "y": 52,
+      "box": {
+       "x": 474,
+       "y": 52,
+       "w": 562,
+       "h": 20
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "MUTEK is a Montréal-based non-profit organization",
+      "valid": true,
+      "kind": "text",
+      "y": 898,
+      "box": {
+       "x": 40,
+       "y": 898,
+       "w": 526,
+       "h": 19
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "MUTEKMontréalEdition28",
+      "valid": true,
+      "kind": "text",
+      "y": 281,
+      "box": {
+       "x": 158,
+       "y": 281,
+       "w": 625,
+       "h": 134
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b6",
+      "quote": "MUTEK Festival returns to Montréal from August 24 to 29, 2027",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "MUTEKMontréalEdition28",
+      "valid": true,
+      "kind": "text",
+      "y": 281,
+      "box": {
+       "x": 158,
+       "y": 281,
+       "w": 625,
+       "h": 134
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b6",
+      "quote": "MUTEK Festival returns to Montréal from August 24 to 29, 2027",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "agreed",
+   "value": "news"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "Learn More",
+      "valid": true,
+      "kind": "link",
+      "y": 519,
+      "box": {
+       "x": 158,
+       "y": 519,
+       "w": 191,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Learn More"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "Learn More",
+      "valid": true,
+      "kind": "link",
+      "y": 519,
+      "box": {
+       "x": 158,
+       "y": 519,
+       "w": 191,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Learn More"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "Learn More"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "for a new exploration into sound, image, and electronic creation",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "MUTEK Festival returns to Montréal from August 24 to 29, 2027",
+      "valid": true,
+      "kind": "text",
+      "y": 432,
+      "box": {
+       "x": 158,
+       "y": 432,
+       "w": 377,
+       "h": 62
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "full-bleed photo of a performer silhouetted on stage in coloured smoke",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 843
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "full-bleed concert photo of a performer silhouetted at a microphone in coloured stage haze",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 843
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "silhouetted performer singing into a microphone at a stage, full screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "a festival performer on stage, shown as an artist rather than as someone served",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 843
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "performer on stage",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 843
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "performer at a microphone and a second musician in the haze, left",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 843
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Site is a festival brand hub: the header lists seven city editions (Montréal to Tokyo) as the primary navigation.",
+   "Whole homepage is one 900px hero with three teaser tiles; menu is collapsed behind 'Open menu'.",
+   "Date-stamped event announcement is the lead; no donation, volunteer or transparency content on the page."
+  ],
+  "coder_b": [
+   "The homepage is a single screen: a festival announcement, a header switcher for seven city editions (Montréal, Barcelona, Buenos Aires, Dubai, Mexico, Santiago, Tokyo) and three teaser tiles.",
+   "'Edition 28' signals longevity through an edition count rather than a founding year, so claim_age is coded false.",
+   "No giving, membership or ticket ask is visible on the first screen; the menu is collapsed behind 'Open menu'.",
+   "A cookie consent card covers the lower right of the hero and was ignored."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

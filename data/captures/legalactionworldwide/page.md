@@ -5,16 +5,15 @@
 - title: Home - Legal Action Worldwide
 - meta description: Explore Home LAW is a women-led frontline legal organisation. Our aim is to ensure justice for victims and accountability of the perpetrators.
 - html lang: en-US
-- page height: 6235 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:02+00:00
-- 12 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- page height: 6107 px (first screen is y < 900)
+- captured: 2026-12-22T04:02:18+00:00
 
 ## Segments (screenshots in data/raw/legalactionworldwide/seg/)
 
 - `s0` y 0 to 900 (first screen, before scrolling)
 - `s1` y 900 to 2700
 - `s2` y 2700 to 4500
-- `s3` y 4500 to 6235
+- `s3` y 4500 to 6107
 
 ## Blocks
 
@@ -131,9 +130,21 @@ b105 | y=5523 | 16px main | Questions, partnership enquiries or media requests �
 b106 | y=5604 | 15px main ->l72 | info@legalactionworldwide.org
 b107 | y=5642 | 15px main | Rue de Varembé 3, 1202 Genève
 b108 | y=5886 | 14px footer | An independent non-profit of human rights lawyers and jurists working in fragile and conflict-affected areas.
-b109 | y=6183 | 13px footer | © 2026 Legal Action Worldwide. Registered in Switzerland.
-b110 | y=6185 | 13px footer ->l73 | Complaint and Feedback
-b111 | y=6185 | 13px footer ->l74 | Data Protection & Privacy Policy
+b109 | y=5811 | 12px footer | Our work
+b110 | y=5857 | 14px footer ->l73 | Where we work
+b111 | y=5894 | 14px footer ->l74 | What we do
+b112 | y=5930 | 14px footer ->l75 | Our approach
+b113 | y=5966 | 14px footer ->l76 | Cases map
+b114 | y=5811 | 12px footer | Organisation
+b115 | y=5857 | 14px footer ->l77 | About us
+b116 | y=5894 | 14px footer ->l78 | Careers
+b117 | y=5930 | 14px footer ->l79 | Reports
+b118 | y=5811 | 12px footer | Engage
+b119 | y=5857 | 14px footer ->l80 | Latest
+b120 | y=5894 | 14px footer ->l81 | Contact
+b121 | y=6055 | 13px footer | © 2026 Legal Action Worldwide. Registered in Switzerland.
+b122 | y=6057 | 13px footer ->l82 | Complaint and Feedback
+b123 | y=6057 | 13px footer ->l83 | Data Protection & Privacy Policy
 
 ## Links and buttons
 
@@ -222,8 +233,17 @@ l72 | y=5601 | link | info@legalactionworldwide.org -> mailto:
 
 ### footer
 
-l73 | y=6185 | link | Complaint and Feedback -> /complaints/
-l74 | y=6185 | link | Data Protection & Privacy Policy -> /data-protection-privacy-policy/
+l73 | y=5857 | link | Where we work -> /where-we-work/
+l74 | y=5894 | link | What we do -> /what-we-do/
+l75 | y=5930 | link | Our approach -> /our-approach/
+l76 | y=5966 | link | Cases map -> /law-cases-map/
+l77 | y=5857 | link | About us -> /about-us/
+l78 | y=5894 | link | Careers -> /careers/
+l79 | y=5930 | link | Reports -> /latest/reports/
+l80 | y=5857 | link | Latest -> /latest/
+l81 | y=5894 | link | Contact -> /contact-us/
+l82 | y=6057 | link | Complaint and Feedback -> /complaints/
+l83 | y=6057 | link | Data Protection & Privacy Policy -> /data-protection-privacy-policy/
 
 ## Images
 
@@ -239,7 +259,7 @@ i7 | y=4222 | 40x40 | main img | Justice for children victims | Justice-for-chil
 i8 | y=4222 | 40x40 | main img | Accountability & Rule of Law | Accountability-Rule-of-Law.png
 i9 | y=4597 | 40x40 | main img | Transformative justice | Transformative-justice.png
 i10 | y=4597 | 40x40 | main img | Attacks against aid workers | Attacks-against-aid-workers.png
-i11 | y=5818 | 3000x40 | footer img | (no alt) | law-logo-white-2048x768.png
+i11 | y=5818 | 107x40 | footer img | (no alt) | law-logo-white-300x112.png
 i12 | y=2381 | 764x425 | main svg | Map of countries where LAW works | 
 i13 | y=77 | 1440x720 | main background | (no alt) | ITE00997-scaled.png
 i14 | y=4903 | 1469x449 | main background | (no alt) | LAW_ROHINGYA_10_2025-00288.jpg

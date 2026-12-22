@@ -1,0 +1,126 @@
+{
+ "site_id": "sim",
+ "first_screen_px": 900,
+ "blocks": {
+  "b1": {
+   "text": "It looks like you're in the USA",
+   "box": {
+    "x": 422,
+    "y": 207,
+    "w": 597,
+    "h": 58
+   },
+   "region": "main",
+   "nav_label": false,
+   "link": null,
+   "font_px": 46,
+   "heading": "h1"
+  },
+  "b2": {
+   "text": "Where would you like to go?",
+   "box": {
+    "x": 610,
+    "y": 282,
+    "w": 220,
+    "h": 23
+   },
+   "region": "main",
+   "nav_label": false,
+   "link": null,
+   "font_px": 18,
+   "heading": null
+  },
+  "b3": {
+   "text": "Take me to the SIM USA website",
+   "box": {
+    "x": 295,
+    "y": 587,
+    "w": 336,
+    "h": 30
+   },
+   "region": "main",
+   "nav_label": true,
+   "link": "l2",
+   "font_px": 24,
+   "heading": null
+  },
+  "b4": {
+   "text": "Take me to the SIM Global website",
+   "box": {
+    "x": 783,
+    "y": 587,
+    "w": 362,
+    "h": 30
+   },
+   "region": "main",
+   "nav_label": true,
+   "link": "l3",
+   "font_px": 24,
+   "heading": null
+  }
+ },
+ "links": {
+  "l1": {
+   "text": "SIM International",
+   "href": "https://www.sim.org/",
+   "kind": "link",
+   "region": "main",
+   "box": {
+    "x": 612,
+    "y": 102,
+    "w": 216,
+    "h": 78
+   },
+   "internal": true
+  },
+  "l2": {
+   "text": "Take me to the SIM USA website",
+   "href": "https://www.simusa.org/",
+   "kind": "link",
+   "region": "main",
+   "box": {
+    "x": 295,
+    "y": 346,
+    "w": 336,
+    "h": 272
+   },
+   "internal": false
+  },
+  "l3": {
+   "text": "Take me to the SIM Global website",
+   "href": "https://www.sim.org/?redirect=success",
+   "kind": "link",
+   "region": "main",
+   "box": {
+    "x": 783,
+    "y": 346,
+    "w": 362,
+    "h": 272
+   },
+   "internal": true
+  }
+ },
+ "images": {
+  "i1": {
+   "kind": "img",
+   "alt": "SIM International",
+   "src": "https://www.sim.org/wp-content/uploads/2025/11/Image-Mark_SIM_By-Prayer_Red_Updated.png",
+   "region": "main",
+   "box": {
+    "x": 612,
+    "y": 102,
+    "w": 216,
+    "h": 78
+   },
+   "link": "l1"
+  }
+ },
+ "segments": {
+  "s0": {
+   "id": "s0",
+   "y0": 0,
+   "y1": 900,
+   "note": "first screen, before scrolling"
+  }
+ }
+}

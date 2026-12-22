@@ -1,0 +1,1271 @@
+{
+ "site_id": "emiratesrc",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Donor-funded humanitarian society: b13 and b27 describe donations, aid delivery, emergency response and volunteers.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Humanitarian national society (Red Crescent): b27 describes emergency response and aid delivery, and the page asks for donations to humanitarian cases.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large red and grey text inside the visible carousel slide, right side of the hero, with Arabic above",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Humanitarian Cases",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "red English text under larger Arabic 'حالات إنسانية', drawn in the carousel slide image at right of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Humanitarian Cases",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Humanitarian Cases"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "Total Number of Beneficiaries of the Orphans Sponsorship Program",
+      "valid": true,
+      "kind": "text",
+      "y": 1550,
+      "box": {
+       "x": 865,
+       "y": 1550,
+       "w": 223,
+       "h": 56
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "helping deliver aid, organize initiatives, and directly support people in need",
+      "valid": true,
+      "kind": "text",
+      "y": 822,
+      "box": {
+       "x": 1176,
+       "y": 822,
+       "w": 157,
+       "h": 355
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "Volunteers contribute to humanitarian campaigns, emergency response efforts, and community support activities — helping deliver aid",
+      "valid": true,
+      "kind": "text",
+      "y": 822,
+      "box": {
+       "x": 1176,
+       "y": 822,
+       "w": 157,
+       "h": 355
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Emirates Red Crescent",
+      "valid": true,
+      "kind": "text",
+      "y": 227,
+      "box": {
+       "x": 79,
+       "y": 227,
+       "w": 259,
+       "h": 20
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo reading 'Emirates Red Crescent', the country in the organisation's own name",
+      "valid": true,
+      "kind": "image",
+      "y": 18,
+      "box": {
+       "x": 80,
+       "y": 18,
+       "w": 176,
+       "h": 80
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "Al Ghadeer UAE Crafts",
+      "valid": true,
+      "kind": "text",
+      "y": 2114,
+      "box": {
+       "x": 490,
+       "y": 2114,
+       "w": 154,
+       "h": 49
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide titled Humanitarian Cases over photos of a hospital hand-hold and a person on crutches",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slide titled 'Humanitarian Cases' over a photo of a hospital patient on crutches beside a bed",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "status": "agreed",
+   "value": "problem"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "27,000+",
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 146,
+       "y": 928,
+       "w": 51,
+       "h": 16
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "8.9 Million",
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 403,
+       "y": 1513,
+       "w": 122,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "27,000+ lives helped; 8.9 million people supported through international aid"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Lives helped 27,000+",
+      "span": [
+       "b15",
+       "b16"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 120,
+       "y": 928,
+       "w": 78,
+       "h": 37
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b32",
+      "quote": "Total Number of People Supported Through International Aid 8.9 Million",
+      "span": [
+       "b32",
+       "b33"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 376,
+       "y": 1513,
+       "w": 177,
+       "h": 93
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "27,000+ Lives helped; 8.9 Million Total Number of People Supported Through International Aid"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "27,000+ lives helped; 8.9 million people supported through international aid"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "150+",
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 393,
+       "y": 928,
+       "w": 32,
+       "h": 16
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "150+ countries reached"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "Countries reached 150+",
+      "span": [
+       "b19",
+       "b20"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 371,
+       "y": 928,
+       "w": 64,
+       "h": 53
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "150+ Countries reached"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "150+ countries reached"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "AED 16.24 Billion",
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 110,
+       "y": 1513,
+       "w": 197,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "Total International Aid Amounts Provided AED 16.24 Billion",
+      "span": [
+       "b30",
+       "b31"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 110,
+       "y": 1513,
+       "w": 197,
+       "h": 73
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "980+",
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 264,
+       "y": 928,
+       "w": 32,
+       "h": 16
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b39",
+      "quote": "199.2 Thousand",
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 1139,
+       "y": 1513,
+       "w": 188,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Health & care projects 980+",
+      "span": [
+       "b17",
+       "b18"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 928,
+      "box": {
+       "x": 245,
+       "y": 928,
+       "w": 87,
+       "h": 53
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b38",
+      "quote": "Total Number of Projects Implemented 199.2 Thousand",
+      "span": [
+       "b38",
+       "b39"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1513,
+      "box": {
+       "x": 1135,
+       "y": 1513,
+       "w": 195,
+       "h": 73
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "round seal with four gold stars beside the logo in the header; reads as a quality or excellence rating, text not legible",
+      "valid": true,
+      "kind": "image",
+      "y": 18,
+      "box": {
+       "x": 276,
+       "y": 18,
+       "w": 75,
+       "h": 80
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "round badge beside the logo with four gold stars, apparently the UAE Global Star Rating System for Services",
+      "valid": true,
+      "kind": "image",
+      "y": 18,
+      "box": {
+       "x": 276,
+       "y": 18,
+       "w": 75,
+       "h": 80
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 574,
+      "box": {
+       "x": 121,
+       "y": 574,
+       "w": 85,
+       "h": 19
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 558,
+      "box": {
+       "x": 96,
+       "y": 558,
+       "w": 163,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Donation",
+      "valid": true,
+      "kind": "text",
+      "y": 739,
+      "box": {
+       "x": 184,
+       "y": 739,
+       "w": 104,
+       "h": 29
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "text",
+      "y": 775,
+      "box": {
+       "x": 1176,
+       "y": 775,
+       "w": 113,
+       "h": 29
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "text",
+      "y": 775,
+      "box": {
+       "x": 1176,
+       "y": 775,
+       "w": 113,
+       "h": 29
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 558,
+      "box": {
+       "x": 96,
+       "y": 558,
+       "w": 163,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 558,
+      "box": {
+       "x": 96,
+       "y": 558,
+       "w": 163,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate now"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 574,
+      "box": {
+       "x": 121,
+       "y": 574,
+       "w": 85,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Your donation goes where it's needed most",
+      "valid": true,
+      "kind": "text",
+      "y": 796,
+      "box": {
+       "x": 120,
+       "y": 796,
+       "w": 317,
+       "h": 67
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide with red 'Donate now' button, a Donation card, and a donation bag icon in the header",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rounded hero slide with three dots and a pause button below it",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "wide photo slide with three dots and a pause control below the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "faded photos of a patient's hand held by a carer and a person on crutches",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "hospital patient with an IV line and a person on crutches beside a bed, slide titled Humanitarian Cases",
+      "valid": true,
+      "kind": "image",
+      "y": 226,
+      "box": {
+       "x": 80,
+       "y": 226,
+       "w": 1280,
+       "h": 400
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "hero photos of a patient's hand held and a person on crutches",
+      "valid": true,
+      "kind": "image",
+      "y": 226,
+      "box": {
+       "x": 80,
+       "y": 226,
+       "w": 1280,
+       "h": 400
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "hospital patient and a person on crutches",
+      "valid": true,
+      "kind": "image",
+      "y": 226,
+      "box": {
+       "x": 80,
+       "y": 226,
+       "w": 1280,
+       "h": 400
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "group of smiling children making peace signs",
+      "valid": true,
+      "kind": "image",
+      "y": 690,
+      "box": {
+       "x": 520,
+       "y": 690,
+       "w": 392,
+       "h": 488
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "photo of smiling children reaching toward the camera, Donation card",
+      "valid": true,
+      "kind": "image",
+      "y": 690,
+      "box": {
+       "x": 520,
+       "y": 690,
+       "w": 392,
+       "h": 488
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "smiling young children, apparently under 13, crowding the camera",
+      "valid": true,
+      "kind": "image",
+      "y": 690,
+      "box": {
+       "x": 520,
+       "y": 690,
+       "w": 392,
+       "h": 488
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Beside the hero sits a three-card panel (Donation, Request Assistance, Volunteer) that addresses donors, service users and volunteers at once, with donation given the largest card.",
+   "A strip of national-scale totals (AED 16.24 Billion, 8.9 Million, 439,058 orphan beneficiaries) sits under a large 'lasting change' statement; the figures are cumulative since founding but no founding year is stated.",
+   "The page links to branded sub-platforms (Neama, Ataya, Nahr Al Hayat, Al Ghadeer) as app-style tiles; they are the organisation's own sub-brands.",
+   "Lead_frame is a judgement call: the slide title 'Humanitarian Cases' names a need with a Donate button, with no explicit appeal or problem statement. The header four-star seal is unidentified; coded as a rating."
+  ],
+  "coder_b": [
+   "The site is built like an e-commerce store: favourites, a donation bag (cart) and account icons in the header, and 'Our Services' leading to a donations catalogue.",
+   "State affiliation is prominent: the UAE national emblem sits top right and a government service star-rating badge beside the logo; the organisation was kept in scope as a Red Crescent national society, but it sits close to the 'body attached to a government' line.",
+   "The page combines three audiences in one panel: Donation, Request Assistance (for people seeking aid) and Volunteer.",
+   "A second stats band gives large cumulative international-aid figures (AED 16.24 billion, 23.23 million beneficiaries, 439,058 orphan sponsorship beneficiaries) separate from the smaller stats under the donation card.",
+   "An 'Open Data' menu item and links to separate project platforms (Neama, Ataya, Nahr Al Hayat, Al Ghadeer UAE Crafts) suggest a portfolio of sub-brands rather than one programme story.",
+   "The hero text is bilingual, with the Arabic set larger than the English even on the English site; headline was coded from the English line."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

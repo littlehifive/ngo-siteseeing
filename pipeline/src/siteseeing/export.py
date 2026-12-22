@@ -4,13 +4,15 @@ from __future__ import annotations
 
 import csv
 import shutil
+import zipfile
 import statistics
 from urllib.parse import urlparse
 
 from PIL import Image
 
+from . import design
 from .common import POSITIONS, captured_ids, code_map, codebook, read_json, write_json
-from .paths import CAPTURES, LABELS, SITE_DATA, SITE_SHOTS, SOURCES, capture_dir, raw_dir
+from .paths import CAPTURES, LABELS, ROOT, SITE, SITE_DATA, SITE_SHOTS, SOURCES, capture_dir, raw_dir
 
 Image.MAX_IMAGE_PIXELS = None
 FULL_W = 960
@@ -20,6 +22,14 @@ def _shots(site_id: str) -> dict:
     src = raw_dir(site_id)
     out = SITE_SHOTS / site_id
     out.mkdir(parents=True, exist_ok=True)
+    done = out / "full.webp"
+    if done.exists() and done.stat().st_mtime > (src / "desktop_full.png").stat().st_mtime:
+        h = Image.open(done).height
+        shots = {"thumb": f"shots/{site_id}/thumb.webp", "first": f"shots/{site_id}/first.webp",
+                 "full": f"shots/{site_id}/full.webp", "full_h_px": h}
+        if (out / "mobile.webp").exists():
+            shots["mobile"] = f"shots/{site_id}/mobile.webp"
+        return shots
     first = Image.open(src / "desktop_first.png").convert("RGB")
     first.resize((480, 300), Image.LANCZOS).save(out / "thumb.webp", quality=72, method=6)
     first.resize((1200, 750), Image.LANCZOS).save(out / "first.webp", quality=80, method=6)
@@ -33,6 +43,38 @@ def _shots(site_id: str) -> dict:
         Image.open(mob).convert("RGB").resize((390, 844), Image.LANCZOS).save(out / "mobile.webp", quality=75, method=6)
         shots["mobile"] = f"shots/{site_id}/mobile.webp"
     return shots
+
+
+ATLAS_W, ATLAS_H, ATLAS_COLS = 96, 60, 42  # 42 x 96 = 4032 px, under the common 4096 texture limit
+
+
+def _atlas(ids: list[str]) -> None:
+    """Every thumbnail, small, in one image: the wall loads one texture instead of a thousand."""
+    rows = max(1, -(-len(ids) // ATLAS_COLS))
+    sheet = Image.new("RGB", (ATLAS_COLS * ATLAS_W, rows * ATLAS_H), (128, 128, 128))
+    for i, sid in enumerate(ids):
+        im = Image.open(SITE_SHOTS / sid / "thumb.webp").convert("RGB").resize((ATLAS_W, ATLAS_H), Image.LANCZOS)
+        sheet.paste(im, ((i % ATLAS_COLS) * ATLAS_W, (i // ATLAS_COLS) * ATLAS_H))
+    sheet.save(SITE_SHOTS / "atlas.webp", quality=78, method=6)
+    write_json(SITE_DATA / "atlas.json", {"src": "shots/atlas.webp", "cols": ATLAS_COLS, "w": ATLAS_W, "h": ATLAS_H,
+                                          "width": sheet.width, "height": sheet.height,
+                                          "index": {sid: i for i, sid in enumerate(ids)}})
+
+
+SKILL = "ngo-homepage-design"
+
+
+def skill_zip() -> None:
+    """Zip the companion skill with its folder at the top level, as Claude's skill upload expects."""
+    src = ROOT / "skill" / SKILL
+    out = SITE / "public" / "skill" / f"{SKILL}.zip"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in sorted(src.rglob("*")):
+            if f.is_file() and not f.name.startswith("."):
+                info = zipfile.ZipInfo(f"{SKILL}/{f.relative_to(src).as_posix()}", date_time=(2026, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED
+                z.writestr(info, f.read_bytes())
 
 
 def _evidence(items: list[dict]) -> list[dict]:
@@ -50,6 +92,11 @@ def _evidence(items: list[dict]) -> list[dict]:
 MIN_WORDS = 60  # below this a "homepage" is an error page, placeholder, parked domain or blank render
 # out-of-scope kinds that the method page counts apart, because they are not organisations in the frame
 OWN_REASON = ("not_org_site", "inactive")
+
+
+# Captures that failed in a way the automatic checks miss. mollyrosefoundation's first screen was
+# recorded scrolled part way down the page, so its hero codes describe the wrong part of the page.
+CAPTURE_FAULTS = {"mollyrosefoundation"}
 
 
 def set_aside_reason(final: dict | None, comp: dict) -> str | None:
@@ -137,6 +184,8 @@ def run() -> None:
         final = read_json(LABELS / "final" / f"{sid}.json")
         comp = read_json(capture_dir(sid) / "computed.json") or {}
         reason = set_aside_reason(final, comp)
+        if not reason and sid in CAPTURE_FAULTS:
+            reason = "capture_failed"
         if not reason and sid in dupes:
             reason = "duplicate"
             print(f"  {sid} landed on the same page as {dupes[sid]}")
@@ -175,10 +224,13 @@ def run() -> None:
                 "donate_first_screen", "colors_first_screen", "colorfulness_first_screen",
                 "lightness_first_screen", "complexity_kb_first_screen", "largest_font_first_screen")},
             "codes": codes_out,
+            "design": design.build(rec, comp, codes_out),
         })
         print(f"exported {sid}")
     sites.sort(key=lambda s: s["name"].lower())
     write_json(SITE_DATA / "sites.json", sites)
+    _atlas([s["id"] for s in sites])
+    skill_zip()
 
     cb = codebook()
     write_json(SITE_DATA / "codebook.json", {

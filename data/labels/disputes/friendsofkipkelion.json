@@ -1,0 +1,58 @@
+{
+ "site_id": "friendsofkipkelion",
+ "disputes": {
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "red 'GIVE TODAY' button in header banner",
+      "valid": true,
+      "y": 60,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "embedded YouTube video 'Eradicating FGM in Kipkelion' with a large red play button in the centre; the only hero control",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "a smaller red 'GIVE TODAY' button sits in the header banner, top right",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "financials": {
+   "question": "Does the homepage show or link to financial information?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "our charity has hardly any overheads, so nearly all the money we raise is spent on implementing projects in Kenya",
+      "valid": true,
+      "y": 879,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "site_id": "cadasta",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Previous slide",
+      "valid": true,
+      "y": 564,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "dark blue hero with circular photo at right; slide arrows and dots exist at y 564-822 per Links though not visible in s0",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white headline on a dark blue patterned field; the only photo is a circle at right covering well under a third of the screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

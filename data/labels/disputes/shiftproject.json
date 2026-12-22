@@ -1,0 +1,58 @@
+{
+ "site_id": "shiftproject",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "We advise companies across sectors and geographies",
+      "valid": true,
+      "y": 1596,
+      "position": "lower"
+     },
+     {
+      "ref": "b25",
+      "quote": "We work with investors and lenders",
+      "valid": true,
+      "y": 1599,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "industrial worker in hard hat and hi-vis overalls, arms crossed; presented as a worker in a value chain whose rights Shift seeks to protect",
+      "valid": true,
+      "y": 80,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "portrait of an industrial worker with arms crossed; role relative to the organisation is not shown",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

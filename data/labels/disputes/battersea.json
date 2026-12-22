@@ -1,0 +1,32 @@
+{
+ "site_id": "battersea",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo of a brown dog with a blue collar fills the right half of the hero",
+      "valid": true,
+      "y": 82,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "purple text panel and a white text section dominate; the dog photo at top right fills about a fifth of the first screen, under the one-third threshold",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

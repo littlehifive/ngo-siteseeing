@@ -1,0 +1,80 @@
+{
+  "site_id": "macularsociety",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Patient-support and research charity: b26 'Are you living with macular disease? Find out how we can help' and a free helpline (b52), alongside research funding."},
+  "codes": {
+    "headline": {"value": "Together, we will Beat Macular Disease", "evidence": [{"ref": "b13", "quote": "Together, we will Beat Macular Disease"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "Are you living with macular disease? Find out how we can help."},
+      {"ref": "b27", "quote": "Are you supporting someone with macular disease? We are here to help."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b5", "quote": "Helpline"},
+      {"ref": "b52", "quote": "Our free helpline is open Monday - Friday 9am - 5pm."},
+      {"ref": "b35", "quote": "Just answer five simple questions and we'll estimate your risk of age-related macular degeneration"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b30", "quote": "Nearly 1.5m people in the UK have macular disease."}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "Together, we will Beat Macular Disease"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b19", "quote": "Read Diana's story."},
+      {"ref": "b46", "quote": "Contorted faces, flashing lights and a kaleidoscope of colourful patterns were among the strange and disturbing visions Liz suddenly experienced"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i16", "note": "AMRC 2025 expert review audit badge in the footer"},
+      {"ref": "i17", "note": "Patient Information Forum 'Trusted Information Creator' mark in the footer"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l10", "quote": "Donate"},
+      {"ref": "b23", "quote": "You can bring a cure closer for Diana and countless others. Please donate today."}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b50", "quote": "Sign up to our free email newsletter"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Explore our research", "evidence": [{"ref": "l16", "quote": "Explore our research"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "s0", "note": "hero is the 'shine a light appeal' (badge drawn lower right) about funding research, with yellow Donate and Join buttons in the header"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "photo of a researcher pipetting in a lab fills the hero behind a yellow text panel"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i22", "note": "researcher in a lab coat and gloves working with a pipette"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i22", "note": "hero photo of a researcher in a lab"},
+      {"ref": "i11", "note": "photo of Scott with his grandmother Sheila"},
+      {"ref": "i12", "note": "photo of support group member Liz on a sofa"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "Through every bit of darkness, there is some light"},
+      {"ref": "b44", "quote": "You can only be less frightened by Charles Bonnet syndrome if you know about it"}
+    ]}
+  },
+  "observations": [
+    "A holiday-hours notice bar sits above the header; the helpline number is set in large type beside the logo, as prominent as the Donate button.",
+    "'How we can help you' sorts visitors by stage: newly diagnosed, living with the condition, or caring for someone.",
+    "An interactive risk checker ('Check your risk') offers a self-assessment tool on the homepage.",
+    "The charity doubles as a membership body for people affected ('Join', 'Member log in', 'Become a member'), a pattern no code captures.",
+    "Seasonal appeal branding: a 'shine a light appeal' badge drawn on the hero photo and a Christmas hat on the logo.",
+    "says_where rests only on a problem statistic for the UK (b30); no place of work is named directly."
+  ]
+}

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery conservation NGO: b19 says it delivers conservation finance to smallholders restoring land, and b18 calls it a not-for-profit conservation organization."
+   "reason": "Environmental conservation NGO: b18 and b19 say it is a not-for-profit working on biodiversity and delivering conservation finance to smallholders in Uganda.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Conservation and livelihoods NGO: b18 calls it a not-for-profit conservation organization and b19 says it delivers conservation finance to smallholders undertaking restoration."
+   "reason": "Environmental conservation NGO running its own programmes: b44 'Trees for Global Benefits (TGB) is ECOTRUST’s flagship community carbon programme, linking smallholder farmers to carbon finance'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large white 'ECOTRUST' over the soil-and-seedling photo, centre, with 'The Environmental Conservation Trust of Uganda' above it; the slide text is drawn in the carousel and not in the block list",
+      "note": "large white wordmark ECOTRUST centred over the planting photo, with the subtitle 'The Environmental Conservation Trust of Uganda' above it; the visible slide is not in Blocks",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large white 'ECOTRUST' centred on the hero slide, under the line 'The Environmental Conservation Trust of Uganda'; not in Blocks",
+      "note": "large white 'ECOTRUST' centred on the carousel slide visible in s0, under 'The Environmental Conservation Trust of Uganda'; Blocks hold a different slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -67,7 +69,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "thousands of smallholders undertaking restoration",
+      "quote": "thousands of smallholders undertaking restoration as a business in rural communities",
       "valid": true,
       "kind": "text",
       "y": 1502,
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "thousands of smallholders undertaking restoration as a business in rural communities",
+      "quote": "to thousands of smallholders undertaking restoration as a business in rural communities",
       "valid": true,
       "kind": "text",
       "y": 1502,
@@ -128,7 +130,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "We deliver conservation finance",
+      "quote": "We deliver conservation finance “where it matters most” – to thousands of smallholders undertaking restoration as a business",
       "valid": true,
       "kind": "text",
       "y": 1502,
@@ -137,6 +139,20 @@
        "y": 1502,
        "w": 729,
        "h": 75
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "linking smallholder farmers to carbon finance while restoring degraded landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 3916,
+      "box": {
+       "x": 552,
+       "y": 3916,
+       "w": 473,
+       "h": 192
       },
       "position": "lower"
      }
@@ -149,7 +165,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "We deliver conservation finance “where it matters most” – to thousands of smallholders undertaking restoration as a business",
+      "quote": "We deliver conservation finance",
       "valid": true,
       "kind": "text",
       "y": 1502,
@@ -210,7 +226,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero line 'The Environmental Conservation Trust of Uganda' above the large ECOTRUST text",
+      "note": "slide text 'The Environmental Conservation Trust of Uganda' centred above 'ECOTRUST'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -223,8 +239,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "b18",
+      "quote": "established in Uganda in 1999",
+      "valid": true,
+      "kind": "text",
+      "y": 1390,
+      "box": {
+       "x": 33,
+       "y": 1390,
+       "w": 723,
+       "h": 103
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b39",
-      "quote": "ECOTRUST operates across Uganda with a focus on three main landscapes: Queen Elizabeth National Park landscape",
+      "quote": "Queen Elizabeth National Park landscape and Murchison-Semliki landscape",
       "valid": true,
       "kind": "text",
       "y": 3471,
@@ -263,27 +293,6 @@
       "position": "one_click"
      },
      {
-      "ref": "b28",
-      "quote": "Our overall goal over the next period will be",
-      "valid": true,
-      "kind": "text",
-      "y": 2507,
-      "box": {
-       "x": 433,
-       "y": 2507,
-       "w": 573,
-       "h": 149
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b24",
       "quote": "Our mission",
       "valid": true,
@@ -296,7 +305,14 @@
        "h": 24
       },
       "position": "one_click"
-     },
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
       "ref": "b28",
       "quote": "Our overall goal over the next period will be",
@@ -325,7 +341,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "organisation name 'ECOTRUST' and full name over a tree-planting photo, no problem, activity or ask stated",
+      "note": "organisation name ECOTRUST as the largest text on the first screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -345,7 +361,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide shows only the name 'ECOTRUST' and 'The Environmental Conservation Trust of Uganda' with 'Play a Part +' and 'About Us +' buttons",
+      "note": "hero slide shows only the name 'ECOTRUST' and 'The Environmental Conservation Trust of Uganda' over a seedling photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -369,7 +385,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "over 54,000 smallholder farmers",
+      "quote": "has grown to reach over 54,000 smallholder farmers",
       "valid": true,
       "kind": "text",
       "y": 3916,
@@ -384,7 +400,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "over 54,000 smallholder farmers"
+    "value": "reach over 54,000 smallholder farmers"
    },
    "coder_b": {
     "type": "presence",
@@ -406,31 +422,17 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "TGB has grown to reach over 54,000 smallholder farmers"
+    "value": "over 54,000 smallholder farmers"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "over 54,000 smallholder farmers"
+   "value": "reach over 54,000 smallholder farmers"
   },
   "claim_places": {
    "coder_a": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b39",
-      "quote": "three main landscapes",
-      "valid": true,
-      "kind": "text",
-      "y": 3471,
-      "box": {
-       "x": 433,
-       "y": 3471,
-       "w": 574,
-       "h": 201
-      },
-      "position": "lower"
-     },
      {
       "ref": "b28",
       "quote": "33 Districts of Uganda",
@@ -448,14 +450,14 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "three main landscapes; 33 Districts of Uganda (target)"
+    "value": "33 Districts of Uganda"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b39",
-      "quote": "with a focus on three main landscapes",
+      "quote": "ECOTRUST operates across Uganda with a focus on three main landscapes",
       "valid": true,
       "kind": "text",
       "y": 3471,
@@ -470,31 +472,17 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "ECOTRUST operates across Uganda with a focus on three main landscapes"
+    "value": "three main landscapes"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "three main landscapes; 33 Districts of Uganda (target)"
+   "value": "33 Districts of Uganda"
   },
   "claim_age": {
    "coder_a": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "i1",
-      "note": "header logo badge '27 YEARS 1999-2026'",
-      "valid": true,
-      "kind": "image",
-      "y": 17,
-      "box": {
-       "x": 621,
-       "y": 17,
-       "w": 200,
-       "h": 66
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b18",
       "quote": "established in Uganda in 1999",
@@ -511,14 +499,14 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "i1",
-      "note": "header logo with a '27 years 1999-2026' badge",
+      "note": "header logo with '27 YEARS 1999-2026' anniversary badge",
       "valid": true,
       "kind": "image",
       "y": 17,
@@ -541,20 +529,6 @@
        "y": 1390,
        "w": 723,
        "h": 103
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b47",
-      "quote": "for the last 17 years",
-      "valid": true,
-      "kind": "text",
-      "y": 4368,
-      "box": {
-       "x": 163,
-       "y": 4368,
-       "w": 1114,
-       "h": 175
       },
       "position": "lower"
      }
@@ -606,7 +580,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "7.5 million tonnes",
+      "quote": "34,285 hectares under forestry and agroforestry systems and more than 7.5 million tonnes of CO₂ sequestered",
       "valid": true,
       "kind": "text",
       "y": 3916,
@@ -627,7 +601,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "more than 7.5 million tonnes of CO",
+      "quote": "with 34,285 hectares under forestry and agroforestry systems and more than 7.5 million tonnes of CO₂ sequestered",
       "valid": true,
       "kind": "text",
       "y": 3916,
@@ -650,24 +624,9 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b51",
-      "quote": "Rwentumba Communal Land Association Conservation Journey Through Bee Keeping",
-      "valid": true,
-      "kind": "text",
-      "y": 5794,
-      "box": {
-       "x": 200,
-       "y": 5794,
-       "w": 256,
-       "h": 70
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -675,54 +634,26 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b44",
-      "quote": "34,285 hectares",
-      "valid": true,
-      "kind": "text",
-      "y": 3916,
-      "box": {
-       "x": 552,
-       "y": 3916,
-       "w": 473,
-       "h": 192
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b44",
-      "quote": "34,285 hectares under forestry and agroforestry systems",
-      "valid": true,
-      "kind": "text",
-      "y": 3916,
-      "box": {
-       "x": 552,
-       "y": 3916,
-       "w": 473,
-       "h": 192
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "ev_outcome_numbers": {
    "coder_a": {
@@ -730,7 +661,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "7.5 million tonnes",
+      "quote": "34,285 hectares under forestry and agroforestry systems and more than 7.5 million tonnes of CO₂ sequestered",
       "valid": true,
       "kind": "text",
       "y": 3916,
@@ -751,7 +682,21 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "more than 7.5 million tonnes of CO",
+      "quote": "more than 7.5 million tonnes of CO₂ sequestered",
+      "valid": true,
+      "kind": "text",
+      "y": 3916,
+      "box": {
+       "x": 552,
+       "y": 3916,
+       "w": 473,
+       "h": 192
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "34,285 hectares under forestry and agroforestry systems",
       "valid": true,
       "kind": "text",
       "y": 3916,
@@ -793,20 +738,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i7",
-      "note": "logo wall over a world map under 'Our Networks': IUCN, ILF, Nedbank, IIED, IFAD, USAID, UNDP",
-      "valid": true,
-      "kind": "image",
-      "y": 4613,
-      "box": {
-       "x": 1159,
-       "y": 4613,
-       "w": 253,
-       "h": 64
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b46",
       "quote": "Our Networks",
       "valid": true,
@@ -819,6 +750,20 @@
        "h": 48
       },
       "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "USAID logo in the logo wall with IUCN, IFAD, UNDP and Nedbank",
+      "valid": true,
+      "kind": "image",
+      "y": 4613,
+      "box": {
+       "x": 1159,
+       "y": 4613,
+       "w": 253,
+       "h": 64
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -829,7 +774,7 @@
     "evidence": [
      {
       "ref": "i7",
-      "note": "IUCN logo in the partner logo wall",
+      "note": "USAID logo in a logo wall over a world map with IUCN, Nedbank, Classic Africa Safaris, IFAD, IIED and UNDP",
       "valid": true,
       "kind": "image",
       "y": 4613,
@@ -842,30 +787,16 @@
       "position": "lower"
      },
      {
-      "ref": "i15",
-      "note": "USAID logo in the partner logo wall",
+      "ref": "b47",
+      "quote": "ECOTRUST maintains a strong strategic relationship with all key donors",
       "valid": true,
-      "kind": "image",
-      "y": 4798,
+      "kind": "text",
+      "y": 4368,
       "box": {
-       "x": 918,
-       "y": 4798,
-       "w": 197,
-       "h": 50
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s3",
-      "note": "logo wall at top of segment: IIED, Nedbank, Classic Africa Safaris, Lifeline, IUCN, IFAD, USAID, UNDP",
-      "valid": true,
-      "kind": "segment",
-      "y": 4500,
-      "box": {
-       "x": 0,
-       "y": 4500,
-       "w": 1440,
-       "h": 1800
+       "x": 163,
+       "y": 4368,
+       "w": 1114,
+       "h": 175
       },
       "position": "lower"
      }
@@ -883,7 +814,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "'Earthly Keystone' certification badge beside the Trees for Global Benefits project",
+      "note": "Earthly Keystone badge beside the Trees for Global Benefits project",
       "valid": true,
       "kind": "image",
       "y": 3981,
@@ -904,7 +835,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "'Earthly Keystone' rating badge beside the Trees for Global Benefits project",
+      "note": "'Earthly Keystone' project-quality badge beside the Trees for Global Benefits feature",
       "valid": true,
       "kind": "image",
       "y": 3981,
@@ -1032,7 +963,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "green filled hero button 'Play a Part +' beside outlined 'About Us +', bottom centre of the slide",
+      "note": "filled green hero button 'Play a Part +' left of an outlined 'About Us +' button; no target in Links",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1043,9 +974,23 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l1",
+      "quote": "Take A Tour",
+      "valid": true,
+      "kind": "link",
+      "y": 23,
+      "box": {
+       "x": 1223,
+       "y": 23,
+       "w": 176,
+       "h": 55
+      },
+      "position": "first_screen"
      }
     ],
-    "value": "join",
+    "value": "learn",
     "label": "Play a Part +"
    },
    "coder_b": {
@@ -1053,7 +998,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "filled green 'Play a Part +' button in the hero, beside an outlined 'About Us +' button; neither is in the Links list",
+      "note": "filled green 'Play a Part +' button bottom centre of the hero, beside an outlined 'About Us +' button; its target is not in Links",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1069,17 +1014,29 @@
     "value": "join",
     "label": "Play a Part +"
    },
-   "status": "agreed",
-   "value": "join",
-   "label": "Play a Part +"
+   "status": "dispute"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
+      "ref": "b19",
+      "quote": "We deliver conservation finance",
+      "valid": true,
+      "kind": "text",
+      "y": 1502,
+      "box": {
+       "x": 33,
+       "y": 1502,
+       "w": 729,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b47",
-      "quote": "international private sector buyers in the voluntary carbon market",
+      "quote": "ECOTRUST has established strong customer relations and contracts with a broad range of international private sector buyers",
       "valid": true,
       "kind": "text",
       "y": 4368,
@@ -1098,22 +1055,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b33",
-      "quote": "Investment Partnerships with Private Forest Owners, Government, Communities and Other Stakeholders",
+      "ref": "b19",
+      "quote": "We deploy conservation incentives in ways that enable ECOTRUST to consider investments that others can’t.",
       "valid": true,
       "kind": "text",
-      "y": 2885,
+      "y": 1502,
       "box": {
-       "x": 661,
-       "y": 2885,
-       "w": 209,
-       "h": 249
+       "x": 33,
+       "y": 1502,
+       "w": 729,
+       "h": 75
       },
       "position": "lower"
      },
      {
       "ref": "b47",
-      "quote": "ECOTRUST has established strong customer relations and contracts with a broad range of international private sector buyers",
+      "quote": "strong customer relations and contracts with a broad range of international private sector buyers in the voluntary carbon market",
       "valid": true,
       "kind": "text",
       "y": 4368,
@@ -1218,7 +1175,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo slide with small arrows at left and right edges",
+      "note": "full-bleed planting photo with small arrow controls at the left and right edges; Blocks list a different slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1238,7 +1195,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width hero slider with arrow controls at the far left and right edges; slide shows a hand planting a seedling",
+      "note": "full-width photo slider with small arrow controls at the left and right edges, mid-height",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1262,7 +1219,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up of a seedling in soil with an arm partly visible at right",
+      "note": "close-up of a tree seedling in soil with a person's arm and hand at the right, planting",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1282,7 +1239,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up of a tree seedling in bare soil with a person's hand and forearm planting it",
+      "note": "close-up of a seedling in bare soil with a hand planting it; the person is not otherwise shown",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1306,7 +1263,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "arm and hand planting a seedling in the hero photo",
+      "note": "arm and hand of a person planting a seedling",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1319,8 +1276,57 @@
       "position": "first_screen"
      },
      {
+      "ref": "i26",
+      "note": "man in a woollen hat holding tree seedlings in a nursery",
+      "valid": true,
+      "kind": "image",
+      "y": 1098,
+      "box": {
+       "x": 15,
+       "y": 1098,
+       "w": 1410,
+       "h": 636
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a person's hand and forearm planting a seedling, hero photo right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i26",
+      "note": "man in a cap holding tree seedlings in a nursery",
+      "valid": true,
+      "kind": "image",
+      "y": 1098,
+      "box": {
+       "x": 15,
+       "y": 1098,
+       "w": 1410,
+       "h": 636
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i17",
-      "note": "three people in protective gear at a bee-keeping site",
+      "note": "people in beekeeping suits in a field",
       "valid": true,
       "kind": "image",
       "y": 5545,
@@ -1335,41 +1341,6 @@
     ],
     "present": true,
     "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i26",
-      "note": "man in a woolly hat holding tree seedlings in a nursery",
-      "valid": true,
-      "kind": "image",
-      "y": 1098,
-      "box": {
-       "x": 15,
-       "y": 1098,
-       "w": 1410,
-       "h": 636
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i17",
-      "note": "three people in beekeeping suits in a field",
-      "valid": true,
-      "kind": "image",
-      "y": 5545,
-      "box": {
-       "x": 180,
-       "y": 5545,
-       "w": 313,
-       "h": 209
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
    },
    "status": "agreed",
    "present": true,
@@ -1412,20 +1383,19 @@
  },
  "observations": {
   "coder_a": [
-   "The hero slide text (ECOTRUST, 'Dedicated to', 'Conservation of Biodiversity') animates, and the block list holds text the screenshot does not show. I took the headline from what s0 shows.",
-   "The 'Play a Part +' hero button has no target in the Links list, so I could not tell whether it leads to donating, volunteering or partnering. I coded it as join.",
-   "The featured project is a carbon-credit programme (Trees for Global Benefits) that sells to international buyers. Giving is not the model, so there is no donation ask. 'Conservation finance' and carbon markets are a framing the codebook does not capture.",
-   "One blog teaser is 'Statement from ECOTRUST on Politiken Article', a defensive reply to press coverage of its flagship programme.",
-   "The strategic-objectives section is long and dense, with a 5-year goal of '16.5 million people' and '60,000ha' stated as targets, not results.",
-   "The page offers a Virtual Tour of projects, both as a header button and a mid-page block."
+   "Strategy is stated as a 5-year goal with big targets (16.5 million people, 60,000 ha, 33 districts) that read like claims but are future aims; only the Trees for Global Benefits block gives achieved numbers.",
+   "A carbon-market flagship ('Eradicating Poverty One Ton of CO2 at a Time!') is the featured project, and a blog item responds to a newspaper article about it, so the page defends itself without saying why.",
+   "The hero button 'Play a Part +' has no target in the capture, so whether it is an ask or a link to information is unclear; no donation ask appears anywhere.",
+   "A thematic diagram (biodiversity, climate, livelihoods) is shown as the organising model, and vision, mission and goal sit in collapsed panels.",
+   "Page is aimed at buyers, funders and partners (logo wall of USAID, IUCN, UNDP; carbon buyers) more than public donors."
   ],
   "coder_b": [
-   "The visible hero slide ('ECOTRUST', 'Play a Part +', 'About Us +') is missing from Blocks and Links; first-screen blocks b15 and b16 ('Dedicated to', 'Conservation of Biodiversity') belong to a slide not shown in s0.",
-   "A '5 Year Strategic Direction' section gives future targets (16.5 million people, 60,000 ha, 33 districts); no code captures forward-looking targets, so they are not coded as reach or places.",
-   "The carbon market is central: smallholders are paid through carbon finance and ECOTRUST cites contracts with private buyers in the voluntary carbon market. Its 'Earthly Keystone' project badge is coded as a rating.",
-   "A long 'Our Networks' paragraph lists coalition memberships and leadership roles (UNFCCC CSO Network, ACBA policy unit, NARC-G chair) as credibility; no code covers network memberships.",
-   "The blog includes 'Statement from ECOTRUST on Politiken Article', a public response to critical press coverage, and the site promotes virtual tours of its projects.",
-   "There is no donate link anywhere; the hero's 'Play a Part +' target is unknown, coded join. In the hero photo only a hand is visible, so people_pictured cites lower photos."
+   "Market language frames the work: 'restoration as a business', 'conservation finance', 'customer relations and contracts' with carbon-market buyers, and a tagline 'Eradicating Poverty One Ton of CO2 at a Time!'.",
+   "Virtual tours of projects are a headline feature ('Take A Tour' button in the header, a menu item and a mid-page band), an engagement device no code captures.",
+   "The blog row includes an 'Official Statement from ECOTRUST on Politiken Article', a public response to critical press about its carbon programme.",
+   "Carousel mismatch: s0 shows an 'ECOTRUST' name slide with 'Play a Part +' and 'About Us +' buttons, while Blocks hold a 'Dedicated to Conservation of Biodiversity' slide; I coded from s0, so the CTA target could not be checked.",
+   "Network memberships and coalition leadership roles (UNFCCC CSO Network, Africa CSOs Biodiversity Alliance, NARC-G chair) are listed as credibility, outside the partner-logo and award codes.",
+   "I counted the Earthly 'Keystone' badge as a project-quality rating; the 16.5 million people and 60,000 ha figures in b28 are five-year targets, so I did not code them as reach or outcomes."
   ]
  },
  "models": {

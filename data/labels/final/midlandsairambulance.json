@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Donor-funded service-delivery charity: b43 says the air ambulance charity receives no government funding for daily missions.",
-   "coder_b": "Donor-funded service-delivery charity: b43 says it runs a lifesaving air ambulance service with no government funding and relies on local supporters."
+   "coder_a": "Donor-funded emergency medical charity: b43 says it relies entirely on local people and businesses to run its air ambulances and critical care cars.",
+   "coder_b": "Donor-funded air ambulance charity delivering emergency care, not a hospital or clinic: b43 says it receives no government funding and relies on local supporters."
   }
  },
  "codes": {
@@ -40,19 +40,25 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b28 names the people served as patients needing emergency critical care ('reaching patients in remote areas and congested urban centers'), a group defined by its situation and specific enough to exclude most people.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
     {
      "ref": "b28",
-     "quote": "reaching patients in remote areas and congested urban centers",
+     "quote": "reaching patients in remote areas and congested urban centers alike",
+     "kind": "text",
+     "box": {
+      "x": 832,
+      "y": 1129,
+      "w": 587,
+      "h": 94
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b28",
+     "quote": "reaching patients in remote areas and congested urban centers alike",
      "kind": "text",
      "box": {
       "x": 832,
@@ -70,6 +76,18 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "b21",
+     "quote": "Average missions flown per year",
+     "kind": "text",
+     "box": {
+      "x": 812,
+      "y": 643,
+      "w": 186,
+      "h": 46
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b28",
      "quote": "our crews deliver critical care interventions that ground ambulances cannot provide",
      "kind": "text",
@@ -82,18 +100,14 @@
      "position": "lower"
     },
     {
-     "ref": "b20",
-     "span": [
-      "b20",
-      "b21"
-     ],
-     "quote": "4,000+ Average missions flown per year",
+     "ref": "b21",
+     "quote": "Average missions flown per year",
      "kind": "text",
      "box": {
       "x": 812,
-      "y": 568,
-      "w": 196,
-      "h": 121
+      "y": 643,
+      "w": 186,
+      "h": 46
      },
      "position": "first_screen"
     },
@@ -114,11 +128,11 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
      "ref": "b74",
-     "quote": "across Gloucestershire, Herefordshire, Shropshire",
+     "quote": "Gloucestershire, Herefordshire, Shropshire, Staffordshire, West Midlands, and Worcestershire",
      "kind": "text",
      "box": {
       "x": 96,
@@ -129,16 +143,16 @@
      "position": "lower"
     },
     {
-     "ref": "b51",
-     "quote": "Former Patient – Staffordshire",
-     "kind": "text",
+     "ref": "i27",
+     "note": "header logo reading 'Midlands Air Ambulance Charity', region in the organisation's name",
+     "kind": "image",
      "box": {
-      "x": 784,
-      "y": 3538,
-      "w": 220,
-      "h": 22
+      "x": 40,
+      "y": 73,
+      "w": 160,
+      "h": 42
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b74",
@@ -215,30 +229,6 @@
    "evidence": [
     {
      "ref": "b17",
-     "quote": "This Christmas, help us be there when every second counts.",
-     "kind": "text",
-     "box": {
-      "x": 96,
-      "y": 322,
-      "w": 504,
-      "h": 327
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l17",
-     "quote": "Donate now",
-     "kind": "link",
-     "box": {
-      "x": 96,
-      "y": 694,
-      "w": 175,
-      "h": 52
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b17",
      "quote": "help us be there when every second counts",
      "kind": "text",
      "box": {
@@ -250,14 +240,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "l17",
-     "quote": "DONATE NOW",
-     "kind": "link",
+     "ref": "b17",
+     "quote": "This Christmas, help us be there when every second counts.",
+     "kind": "text",
      "box": {
       "x": 96,
-      "y": 694,
-      "w": 175,
-      "h": 52
+      "y": 322,
+      "w": 504,
+      "h": 327
      },
      "position": "first_screen"
     }
@@ -290,7 +280,7 @@
    "evidence": [
     {
      "ref": "b43",
-     "quote": "Each year it costs £20 million",
+     "quote": "Each year it costs £20 million to maintain the three aircraft",
      "kind": "text",
      "box": {
       "x": 96,
@@ -302,7 +292,7 @@
     },
     {
      "ref": "b43",
-     "quote": "Each year it costs £20 million to maintain the three aircraft, critical care cars and the provision of a lifesaving service.",
+     "quote": "Each year it costs £20 million to maintain the three aircraft, critical care cars and the provision of a lifesaving service",
      "kind": "text",
      "box": {
       "x": 96,
@@ -338,20 +328,8 @@
      "position": "lower"
     },
     {
-     "ref": "b27",
-     "quote": "Saving lives through rapid medical response",
-     "kind": "text",
-     "box": {
-      "x": 832,
-      "y": 981,
-      "w": 548,
-      "h": 125
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b49",
-     "quote": "their actions saved my life",
+     "quote": "I’m acutely aware that their actions saved my life",
      "kind": "text",
      "box": {
       "x": 784,
@@ -369,14 +347,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b50",
-     "quote": "Kirk Williams",
+     "ref": "b48",
+     "quote": "I remember realising that I’d lost control and that I was going to crash",
      "kind": "text",
      "box": {
       "x": 784,
-      "y": 3511,
-      "w": 111,
-      "h": 24
+      "y": 3237,
+      "w": 495,
+      "h": 155
      },
      "position": "lower"
     },
@@ -394,7 +372,7 @@
     },
     {
      "ref": "b48",
-     "quote": "I remember realising that I'd lost control and that I was going to crash",
+     "quote": "I remember realising that I’d lost control and that I was going to crash",
      "kind": "text",
      "box": {
       "x": 784,
@@ -448,18 +426,38 @@
      "position": "first_screen"
     },
     {
+     "ref": "b21",
+     "quote": "Average missions flown per year",
+     "kind": "text",
+     "box": {
+      "x": 812,
+      "y": 643,
+      "w": 186,
+      "h": 46
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b20",
-     "span": [
-      "b20",
-      "b21"
-     ],
-     "quote": "4,000+ Average missions flown per year",
+     "quote": "4,000+",
      "kind": "text",
      "box": {
       "x": 812,
       "y": 568,
       "w": 196,
-      "h": 121
+      "h": 77
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b21",
+     "quote": "Average missions flown per year",
+     "kind": "text",
+     "box": {
+      "x": 812,
+      "y": 643,
+      "w": 186,
+      "h": 46
      },
      "position": "first_screen"
     }
@@ -485,9 +483,34 @@
   },
   "ratings_awards": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "s4",
+     "note": "footer badge row: CQC 'Outstanding' rating badge, Investing in Volunteers mark, Institute of Fundraising",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 6300,
+      "w": 1440,
+      "h": 1576
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "s4",
+     "note": "footer badge row, left: Care Quality Commission 'Inspected and rated Outstanding' badge; far right: Investing in Volunteers accreditation mark",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 6300,
+      "w": 1440,
+      "h": 1576
+     },
+     "position": "lower"
+    }
+   ]
   },
   "press": {
    "status": "agreed",
@@ -553,18 +576,6 @@
       "h": 52
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b102",
-     "quote": "Donate today",
-     "kind": "text",
-     "box": {
-      "x": 96,
-      "y": 6366,
-      "w": 315,
-      "h": 65
-     },
-     "position": "lower"
     }
    ]
   },
@@ -592,14 +603,14 @@
      "position": "lower"
     },
     {
-     "ref": "b44",
+     "ref": "l32",
      "quote": "Fundraising",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 570,
-      "y": 2819,
-      "w": 137,
-      "h": 33
+      "x": 544,
+      "y": 2284,
+      "w": 388,
+      "h": 727
      },
      "position": "lower"
     },
@@ -626,6 +637,18 @@
       "h": 727
      },
      "position": "lower"
+    },
+    {
+     "ref": "l97",
+     "quote": "Volunteering",
+     "kind": "link",
+     "box": {
+      "x": 1099,
+      "y": 6764,
+      "w": 94,
+      "h": 22
+     },
+     "position": "lower"
     }
    ]
   },
@@ -635,8 +658,20 @@
    "position": "lower",
    "evidence": [
     {
+     "ref": "b106",
+     "quote": "Stay connected to the mission",
+     "kind": "text",
+     "box": {
+      "x": 96,
+      "y": 6911,
+      "w": 352,
+      "h": 33
+     },
+     "position": "lower"
+    },
+    {
      "ref": "l80",
-     "quote": "wpforms-submit",
+     "quote": "SUBSCRIBE",
      "kind": "link",
      "box": {
       "x": 359,
@@ -659,26 +694,14 @@
      "position": "lower"
     },
     {
-     "ref": "b107",
-     "quote": "Get mission updates from the frontline.",
-     "kind": "text",
+     "ref": "l80",
+     "quote": "SUBSCRIBE",
+     "kind": "link",
      "box": {
-      "x": 96,
-      "y": 6963,
-      "w": 287,
-      "h": 22
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b110",
-     "quote": "Subscribe",
-     "kind": "text",
-     "box": {
-      "x": 381,
-      "y": 7023,
-      "w": 95,
-      "h": 23
+      "x": 359,
+      "y": 7010,
+      "w": 139,
+      "h": 48
      },
      "position": "lower"
     }
@@ -715,7 +738,7 @@
     },
     {
      "ref": "s0",
-     "note": "red filled 'DONATE NOW' button under the hero headline, beside an outline 'Discover our Christmas appeal' button",
+     "note": "red filled 'DONATE NOW' hero button under the headline, first of two hero buttons",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -733,19 +756,7 @@
    "evidence": [
     {
      "ref": "b17",
-     "quote": "help us be there when every second counts",
-     "kind": "text",
-     "box": {
-      "x": 96,
-      "y": 322,
-      "w": 504,
-      "h": 327
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b17",
-     "quote": "help us be there when every second counts",
+     "quote": "help us be there",
      "kind": "text",
      "box": {
       "x": 96,
@@ -766,6 +777,30 @@
       "h": 65
      },
      "position": "lower"
+    },
+    {
+     "ref": "b17",
+     "quote": "help us be there when every second counts",
+     "kind": "text",
+     "box": {
+      "x": 96,
+      "y": 322,
+      "w": 504,
+      "h": 327
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l11",
+     "quote": "Ways to give",
+     "kind": "link",
+     "box": {
+      "x": 514,
+      "y": 82,
+      "w": 95,
+      "h": 24
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -781,9 +816,9 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "b161",
+     "ref": "l122",
      "quote": "Annual Reports",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 726,
       "y": 7721,
@@ -793,9 +828,9 @@
      "position": "one_click"
     },
     {
-     "ref": "b161",
+     "ref": "l122",
      "quote": "Annual Reports",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 726,
       "y": 7721,
@@ -812,9 +847,9 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "b145",
+     "ref": "l108",
      "quote": "Our team",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 830,
       "y": 7112,
@@ -824,9 +859,9 @@
      "position": "one_click"
     },
     {
-     "ref": "b145",
+     "ref": "l108",
      "quote": "Our team",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 830,
       "y": 7112,
@@ -842,26 +877,26 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "i1",
-     "note": "Full-width photo of two critical care crew walking toward a red helicopter",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-bleed photo of two critical care crew walking toward a red helicopter, with headline and stats over it",
+     "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 810
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i1",
-     "note": "full-bleed photo of two critical care crew walking towards the red air ambulance helicopter",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-bleed photo of two crew members walking towards a red helicopter, behind the headline",
+     "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 810
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -872,20 +907,20 @@
    "value": "workers",
    "evidence": [
     {
-     "ref": "i1",
-     "note": "critical care team walking towards helicopter",
-     "kind": "image",
+     "ref": "s0",
+     "note": "two crew members in red flight suits marked Critical Care Team holding helmets",
+     "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 810
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i1",
-     "note": "critical care team in flight suits carrying helmets, walking to the helicopter",
+     "note": "critical care team in flight suits walking towards the air ambulance helicopter",
      "kind": "image",
      "box": {
       "x": 0,
@@ -904,7 +939,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "critical care team walking towards helicopter",
+     "note": "critical care team walking toward the helicopter",
      "kind": "image",
      "box": {
       "x": 0,
@@ -913,18 +948,6 @@
       "h": 810
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i10",
-     "note": "Kirk Williams, former patient, beside a crew member",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 3091,
-      "w": 712,
-      "h": 610
-     },
-     "position": "lower"
     },
     {
      "ref": "i1",
@@ -940,25 +963,13 @@
     },
     {
      "ref": "i10",
-     "note": "former patient Kirk Williams standing with a crew member by the helicopter",
+     "note": "former patient Kirk Williams beside a crew member and the helicopter",
      "kind": "image",
      "box": {
       "x": 0,
       "y": 3091,
       "w": 712,
       "h": 610
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i11",
-     "note": "pilot Nick Cunningham in the cockpit",
-     "kind": "image",
-     "box": {
-      "x": 96,
-      "y": 3817,
-      "w": 376,
-      "h": 585
      },
      "position": "lower"
     }
@@ -988,8 +999,20 @@
      "position": "lower"
     },
     {
+     "ref": "b48",
+     "quote": "I remember realising that I’d lost control and that I was going to crash",
+     "kind": "text",
+     "box": {
+      "x": 784,
+      "y": 3237,
+      "w": 495,
+      "h": 155
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b49",
-     "quote": "I'm eternally grateful to everyone who helped me that day",
+     "quote": "I’m eternally grateful to everyone who helped me that day",
      "kind": "text",
      "box": {
       "x": 784,
@@ -998,44 +1021,31 @@
       "h": 70
      },
      "position": "lower"
-    },
-    {
-     "ref": "b51",
-     "quote": "Former Patient – Staffordshire",
-     "kind": "text",
-     "box": {
-      "x": 784,
-      "y": 3538,
-      "w": 220,
-      "h": 22
-     },
-     "position": "lower"
     }
    ]
   }
  },
  "observations": {
   "coder_a": [
-   "Hero overlays three service stats (missions per year, 365 days, 10 minute response) on a photo of the crew, framing the charity by speed of service.",
-   "Heavy cost transparency in the ask: cost per mission (£2,950 air, £288 car) and the line that it receives no government funding.",
-   "Seasonal Christmas appeal in the hero; 'Ways to give' carousel lists lottery, legacies, recycling and charity shops as giving routes.",
-   "Named crew profile cards (pilots, paramedic) are a recurring human-face section; not leadership.",
-   "Footer logo row (i20-i26) and footer links not visible in screenshot (blank), so partner logos could not be judged.",
-   "Map of six counties with county links is a regional service-area block."
+   "Cost-per-mission figures (£2,950 per air mission, £288 per car mission) and the no-government-funding statement are used as a funding appeal; no code captures unit costs or funding-model disclosure.",
+   "Hero stat strip (4,000+ missions, 365 days, 10 minutes) sits on the photo and works as an operational credibility claim.",
+   "Crew are presented by name and role with portraits in a carousel, a 'meet the staff' pattern separate from leadership.",
+   "Many revenue streams are shown as equal tiles (lottery, wills, shops, recycling, payroll giving).",
+   "Seasonal Christmas appeal drives the headline and a second hero button."
   ],
   "coder_b": [
-   "Independence from the state is stressed twice: 'does not receive funding from the Government' and 'receives no government funding', which turns local giving into the whole case for support.",
-   "Unit costs appear as plain facts ('Each air ambulance mission costs an average of £2,950', critical care car £288). No code captures cost-per-unit transparency.",
-   "The first screen carries operational performance metrics (365 days a year, 10-minute average response time) beside the missions count; there is no code for service-level or speed claims.",
-   "A 'Meet the crew' carousel names pilots and paramedics with portraits: frontline staff made visible, but not as leadership.",
-   "Strong local and regional identity: a county map, a 'Your area' menu, and many local income streams (lottery, charity shops, venue hire, collection tins, Cash4Coins).",
-   "The footer did not render in screenshot s4 (blank white), so footer links and seven unlabelled footer logos (i20-i26) could not be checked by eye; I coded footer text from Blocks and left the logos uncoded."
+   "The first screen carries an operational stats strip (4,000+ missions a year, 365 days, 10-minute average response) drawn over the hero with a heartbeat-line motif.",
+   "The page repeats that the charity gets no government funding and gives unit costs per mission (£2,950 by air, £288 by car) to make the case for giving.",
+   "'Meet the crew' is a carousel of named pilots and paramedics: frontline staff are presented as the face of the charity.",
+   "Income channels are unusually varied: lottery, charity shops, online store, venue hire, Cash4Coins, payroll giving, collection tins, gifts in wills.",
+   "The footer badge row mixes a regulator rating (CQC Outstanding) with registration and membership badges and giving-platform logos (JustGiving, Give as you Live); only the rating and accreditation are coded.",
+   "Scope judgement: an air ambulance is emergency health provision but not a hospital or clinic; coded in scope as a donor-funded service charity."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

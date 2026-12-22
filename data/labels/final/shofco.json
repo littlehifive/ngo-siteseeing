@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b35 says SHOFCO is a community-led nonprofit providing services in urban slums.",
-   "coder_b": "Community-based programme-delivery NGO: b7 says it mobilizes social groups in Kenya to provide services, and b35 calls it a nonprofit providing services in urban slums."
+   "coder_a": "Community-led programme NGO: b35 says it provides services, advocacy platforms and education for women and girls in urban slums.",
+   "coder_b": "Programme-delivery NGO: b35 says it provides 'critical services for all, community advocacy platforms, and education and leadership development for women and girls' in urban slums in Kenya."
   }
  },
  "codes": {
@@ -58,7 +58,19 @@
     },
     {
      "ref": "b35",
-     "quote": "catalyzes large-scale transformation in urban slums",
+     "quote": "education and leadership development for women and girls",
+     "kind": "text",
+     "box": {
+      "x": 156,
+      "y": 4399,
+      "w": 344,
+      "h": 62
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b35",
+     "quote": "catalyzes large-scale transformation in urban slums by providing critical services for all",
      "kind": "text",
      "box": {
       "x": 156,
@@ -73,7 +85,7 @@
   "says_what": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
      "ref": "b35",
@@ -88,20 +100,8 @@
      "position": "lower"
     },
     {
-     "ref": "b7",
-     "quote": "mobilizing the largest network of social groups in Kenya to provide holistic, needs-driven services",
-     "kind": "text",
-     "box": {
-      "x": 932,
-      "y": 305,
-      "w": 346,
-      "h": 103
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b35",
-     "quote": "education and leadership development for women and girls",
+     "quote": "providing critical services for all, community advocacy platforms, and education and leadership development for women and girls",
      "kind": "text",
      "box": {
       "x": 156,
@@ -132,7 +132,7 @@
     },
     {
      "ref": "b7",
-     "quote": "social groups in Kenya",
+     "quote": "the largest network of social groups in Kenya",
      "kind": "text",
      "box": {
       "x": 932,
@@ -370,14 +370,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b9",
-     "quote": "Whether you’re here to give",
-     "kind": "text",
+     "ref": "l28",
+     "quote": "Donate",
+     "kind": "link",
      "box": {
-      "x": 156,
-      "y": 1458,
-      "w": 406,
-      "h": 113
+      "x": 641,
+      "y": 4564,
+      "w": 38,
+      "h": 15
      },
      "position": "lower"
     }
@@ -454,40 +454,58 @@
       "h": 45
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "hero has no button; blue filled pill 'Donate' button in the header, top right",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
-   "status": "refereed",
-   "reason": "Apart from the nav Donate button, the page is general information (b16-b17 how we work, b25 impact report, b30-b33 recognition), and b9 'Whether you're here to give, learn, or spread the word' speaks to several audiences, with Donor Hub (b10) as only one of two quick links.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_a",
-   "value": "general",
+   "status": "agreed",
+   "value": "donors",
    "evidence": [
     {
-     "ref": "b9",
-     "quote": "Whether you’re here to give, learn, or spread the word",
+     "ref": "l5",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 1138,
+      "y": 21,
+      "w": 87,
+      "h": 45
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b10",
+     "quote": "Donor Hub",
      "kind": "text",
      "box": {
-      "x": 156,
-      "y": 1458,
-      "w": 406,
-      "h": 113
+      "x": 738,
+      "y": 1482,
+      "w": 80,
+      "h": 21
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l5",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 1138,
+      "y": 21,
+      "w": 87,
+      "h": 45
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b10",
+     "quote": "Donor Hub",
+     "kind": "text",
+     "box": {
+      "x": 738,
+      "y": 1482,
+      "w": 80,
+      "h": 21
      },
      "position": "lower"
     }
@@ -563,29 +581,29 @@
   },
   "hero_media": {
    "status": "agreed",
-   "value": "text",
+   "value": "photo",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "solid blue panel with large white headline fills about two thirds of the first screen; a photo of laughing schoolgirls starts below it",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "full-width photo of laughing schoolchildren in blue uniforms, bottom third of the first screen below a blue text field",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 441,
       "w": 1440,
-      "h": 900
+      "h": 990
      },
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "large blue colour field with the white headline fills the upper two-thirds; a photo strip of schoolgirls fills only the bottom third",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "full-width photo of laughing schoolgirls on a slide filling the lower half of the first screen, below a blue headline panel",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 441,
       "w": 1440,
-      "h": 900
+      "h": 990
      },
      "position": "first_screen"
     }
@@ -593,11 +611,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "graphic",
+   "value": "people_served",
    "evidence": [
     {
      "ref": "s0",
-     "note": "headline type on blue field dominates; the photo below is secondary",
+     "note": "three children in blue school uniforms laughing together on a playground slide",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -608,14 +626,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "dominant element is the giant uppercase headline on a flat blue panel",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "schoolgirls in blue uniforms laughing on a playground slide (file name KSG-Girls)",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 441,
       "w": 1440,
-      "h": 900
+      "h": 990
      },
      "position": "first_screen"
     }
@@ -628,7 +646,7 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "photo of girls in blue school uniforms laughing on a slide, bottom of first screen",
+     "note": "schoolchildren in blue uniforms",
      "kind": "image",
      "box": {
       "x": 0,
@@ -639,8 +657,20 @@
      "position": "first_screen"
     },
     {
+     "ref": "i4",
+     "note": "crowd at a ribbon-cutting event",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 2249,
+      "w": 1440,
+      "h": 729
+     },
+     "position": "lower"
+    },
+    {
      "ref": "i3",
-     "note": "laughing schoolgirls in blue uniforms on a playground slide, bottom of the first screen",
+     "note": "schoolgirls in blue uniforms",
      "kind": "image",
      "box": {
       "x": 0,
@@ -652,7 +682,7 @@
     },
     {
      "ref": "i5",
-     "note": "young woman and man in SHOFCO t-shirts celebrating",
+     "note": "two young people celebrating in SHOFCO t-shirts",
      "kind": "image",
      "box": {
       "x": 0,
@@ -683,7 +713,7 @@
    "evidence": [
     {
      "ref": "i3",
-     "note": "young schoolchildren in blue uniforms",
+     "note": "young children in school uniforms laughing",
      "kind": "image",
      "box": {
       "x": 0,
@@ -695,7 +725,7 @@
     },
     {
      "ref": "i3",
-     "note": "primary-school-age girls in uniform on a slide",
+     "note": "young schoolgirls who appear under 13",
      "kind": "image",
      "box": {
       "x": 0,
@@ -716,25 +746,25 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen is a big type panel on blue with a photo cut off below the fold; hero_media is a close call between text and photo.",
-   "The homepage has no numbers at all: no reach, places, money or outcomes, only a link to an impact report.",
-   "A full-width 'Recent Recognition' band about the founder (Kennedy Odede: Mandela Prize, TIME100) personalises the organisation around its founder.",
-   "A 'Quick links' strip sends donors and media to separate hubs (Donor Hub, Media Center), which points to a multi-audience page.",
-   "Priorities are shown as an accordion of five themes (organising, gender, health, economy, resilience) without descriptions visible."
+   "First screen is a solid blue colour field with a very large slogan and a short descriptor beside it; the photo starts only in the lower third.",
+   "Founder Kennedy Odede gets a full-width 'Recent Recognition' band with personal awards (Mandela Prize, TIME100); no programme numbers appear on the page.",
+   "A 'Quick links' band sorts visitors by intent (give, learn, spread the word) with Donor Hub and Media Center.",
+   "Work is organised under five 'priorities' accordions and a programmes list, but the homepage gives names only, no descriptions or figures.",
+   "Hero copy uses movement language ('community-based movement', 'citizen-led change')."
   ],
   "coder_b": [
-   "A full-width 'Recent Recognition' band is given to one person, Kennedy Odede (UN Nelson Mandela Prize, TIME100), with a large portrait, but the page never states his role: the founder works as the brand. I coded TIME100 as an award rather than press.",
-   "A 'Quick links' router sorts visitors by role: a 'Donor Hub' for existing donors and a 'Media Center' for journalists.",
-   "The organisation frames itself as a movement ('community-based movement', 'citizen-led change', 'Nothing for Us Without Us') rather than a charity.",
-   "There are no figures anywhere on the homepage; scale appears only as the superlative 'the largest network of social groups in Kenya'.",
-   "hero_media judgement: the blue text panel sits above the photo and takes more of the first screen, so coded text/graphic, although the photo of schoolgirls is visually striking.",
-   "says_who rests on the footer's 'in urban slums' (a population defined by where it lives); the hero names only 'social groups', and the 'Our Priorities' accordion items link to '/'."
+   "A full-width 'Recent Recognition' band gives the founder's name in 72px type with his UN and TIME100 honours, putting founder fame at the centre of credibility; his role is not stated on the homepage.",
+   "A 'Quick links' band sorts visitors into donors and media ('Donor Hub', 'Media Center'), routing by audience.",
+   "The organisation calls itself a 'community-based movement' and 'citizen-led change' rather than a charity or service provider.",
+   "The 'Our Priorities' accordion items all link to '/', so the homepage names priority areas without describing them.",
+   "There are no numbers anywhere on the homepage: no reach, place, money or activity figures, despite an impact report teaser.",
+   "First-screen b7 names 'social groups in Kenya' as the network SHOFCO mobilises. I did not count that as the population served; says_who rests on the footer's 'urban slums'."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

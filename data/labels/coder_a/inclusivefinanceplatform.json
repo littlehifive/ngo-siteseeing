@@ -1,49 +1,220 @@
 {
-  "site_id": "inclusivefinanceplatform",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Membership association: b10 'NpM is a member platform for Dutch inclusive finance investors'; site is also partly archived after merging with another body."},
-  "codes": {
-    "headline": {"value": "CREATING EQUAL OPPORTUNITIES", "evidence": [{"ref": "b8", "quote": "CREATING EQUAL OPPORTUNITIES"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b10", "quote": "member platform for Dutch inclusive finance investors"}]},
-    "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "CREATING EQUAL OPPORTUNITIES"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": true, "value": "ACTIVE IN OVER 97 COUNTRIES", "evidence": [{"ref": "b12", "quote": "ACTIVE IN OVER 97 COUNTRIES"}]},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": true, "value": "COMMITTED MORE THAN EUR 4 BILLION TO THE INCLUSIVE FINANCE SECTOR", "evidence": [{"ref": "b12", "quote": "COMMITTED MORE THAN EUR 4 BILLION"}]},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i2", "note": "logo wall under 'OUR MEMBERS' (Actiam, ASN Bank, Cordaid, FMO, Oikocredit, Oxfam Novib and others)"}, {"ref": "i14", "note": "'OUR PARTNERS' carousel logos (Centenary Bank, FinDev Gateway, CGAP, RUFI)"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "Page behind the archive pop-up has no hero button; the pop-up covers less than half the screen"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b10", "quote": "member platform for Dutch inclusive finance investors"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i26", "note": "full-bleed photo of old gridded buildings with a woman standing among them, tinted by the pop-up overlay"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "large decaying concrete structures dominate; a woman with raised arm is small at lower centre"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i26", "note": "woman standing among structures in hero photo"}, {"ref": "i21", "note": "photo of a woman in a headscarf with arms raised beside the interview teaser"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "inclusivefinanceplatform",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": false,
+  "reason": "Archived site: b1 says NpM joined forces with Stichting NAB in April 2021 and 'the NpM website is therefore partly archived'; it was also a member platform for investors.",
+  "excluded_as": "inactive"
+ },
+ "codes": {
+  "headline": {
+   "value": "CREATING EQUAL OPPORTUNITIES",
+   "evidence": [
+    {
+     "ref": "b8",
+     "quote": "CREATING EQUAL OPPORTUNITIES"
+    }
+   ]
   },
-  "observations": [
-    "A large archive/merger notice (pop-up and top banner) says the site is partly archived since the 2021 merger; most of the page is a frozen snapshot.",
-    "Members are investors and funds, so the logo wall is a member list rather than funders; coded as partner_logos.",
-    "Board members Mark van Doesburgh and Dirk Elsen are named with roles only inside a news teaser, so leadership is coded false under the news-item exclusion.",
-    "'EUR 4 billion committed' is a members' investment total, not money the platform itself raised."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "member platform for Dutch inclusive finance investors"
+    }
+   ]
+  },
+  "says_what": {
+   "present": false,
+   "evidence": []
+  },
+  "says_where": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "ACTIVE IN OVER 97 COUNTRIES"
+    }
+   ],
+   "value": "ACTIVE IN OVER 97 COUNTRIES"
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "COMMITTED MORE THAN EUR 4 BILLION"
+    }
+   ]
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "OUR MEMBERS"
+    },
+    {
+     "ref": "b16",
+     "quote": "OUR PARTNERS"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "woman in a patterned scarf behind the notice"
+    },
+    {
+     "ref": "i19",
+     "note": "woman in a headscarf with the NpM logo"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b8",
+     "quote": "CREATING EQUAL OPPORTUNITIES"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "full-screen faded photo of a woman among glass-block structures, partly covered by a notice box"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "glass-block architecture with one woman small in the lower middle"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "label": "",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no hero button behind the notice; the notice's own button is Continue to NpM website"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "member platform for Dutch inclusive finance investors"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "A welcome box and a top bar both announce that the site is archived after the merger with NAB; the notice sits over the first screen and offers a link to the successor site.",
+  "The figures (97 countries, EUR 4 billion) are attributed to members, not to the platform's own programmes; I coded them as places and money counts.",
+  "Pages such as Events and Jobs display 'sections are disabled', a sign of a site in archive mode.",
+  "Logo walls of member investors and partners dominate the page; no individual stories, asks or programme content."
+ ]
 }

@@ -1,0 +1,1415 @@
+{
+ "site_id": "ncqa",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Standards and accreditation body: b11 says it exists to improve healthcare quality, but its work is accreditation, HEDIS measures, a product store and paid training (l2, b21), not donor-funded programmes.",
+   "excluded_as": "think_tank"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Healthcare standards and accreditation body: first-screen links 'Health Plan Accreditation' and 'HEDIS Measures' (l13, l14) and a store selling technical specifications (b24) show its main work is setting and certifying standards.",
+   "excluded_as": "think_tank"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Technical Specifications for Health Plans",
+      "valid": true,
+      "kind": "text",
+      "y": 695,
+      "box": {
+       "x": 1015,
+       "y": 695,
+       "w": 253,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Technical Specifications for Health Plans.",
+      "valid": true,
+      "kind": "text",
+      "y": 695,
+      "box": {
+       "x": 1015,
+       "y": 695,
+       "w": 253,
+       "h": 35
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b65",
+      "quote": "enabled healthcare organizations to design processes and manage care",
+      "valid": true,
+      "kind": "text",
+      "y": 2199,
+      "box": {
+       "x": 170,
+       "y": 2199,
+       "w": 228,
+       "h": 198
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Join NCQA’s AI Learning Collaborative to connect with peers",
+      "valid": true,
+      "kind": "text",
+      "y": 719,
+      "box": {
+       "x": 235,
+       "y": 719,
+       "w": 262,
+       "h": 108
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Health Plan Accreditation",
+      "valid": true,
+      "kind": "link",
+      "y": 486,
+      "box": {
+       "x": 540,
+       "y": 486,
+       "w": 360,
+       "h": 120
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b68",
+      "quote": "11,000+ accredited, recognized, or certified entities.",
+      "span": [
+       "b68",
+       "b69"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 1046,
+       "y": 2193,
+       "w": 184,
+       "h": 125
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "400+ full-time, remote employees from across the US.",
+      "span": [
+       "b72",
+       "b73"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2510,
+      "box": {
+       "x": 466,
+       "y": 2510,
+       "w": 186,
+       "h": 148
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "exists to improve the quality of healthcare",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "exists to improve the quality of healthcare.",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b74",
+      "quote": "with a vision to measure quality to give patients better healthcare, better choices and better health.",
+      "valid": true,
+      "kind": "text",
+      "y": 2516,
+      "box": {
+       "x": 1010,
+       "y": 2516,
+       "w": 228,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "exists to improve the quality of healthcare",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "We work for better healthcare, better choices and better health.",
+      "valid": true,
+      "kind": "text",
+      "y": 440,
+      "box": {
+       "x": 429,
+       "y": 440,
+       "w": 583,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.",
+      "valid": true,
+      "kind": "text",
+      "y": 412,
+      "box": {
+       "x": 283,
+       "y": 412,
+       "w": 874,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "228 Million",
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 756,
+       "y": 2193,
+       "w": 168,
+       "h": 93
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "228 Million people enrolled in health plans that report HEDIS results to NCQA."
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "228 Million people enrolled in health plans that report HEDIS results to NCQA.",
+      "span": [
+       "b66",
+       "b67"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 756,
+       "y": 2193,
+       "w": 172,
+       "h": 190
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "228 Million people enrolled in health plans that report HEDIS results to NCQA."
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "228 Million people enrolled in health plans that report HEDIS results to NCQA."
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b65",
+      "quote": "For more than 36 years",
+      "valid": true,
+      "kind": "text",
+      "y": 2199,
+      "box": {
+       "x": 170,
+       "y": 2199,
+       "w": 228,
+       "h": 198
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b74",
+      "quote": "founded NCQA in 1990",
+      "valid": true,
+      "kind": "text",
+      "y": 2516,
+      "box": {
+       "x": 1010,
+       "y": 2516,
+       "w": 228,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b65",
+      "quote": "For more than 36 years",
+      "valid": true,
+      "kind": "text",
+      "y": 2199,
+      "box": {
+       "x": 170,
+       "y": 2199,
+       "w": 228,
+       "h": 198
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b74",
+      "quote": "Margaret E. O’Kane founded NCQA in 1990",
+      "valid": true,
+      "kind": "text",
+      "y": 2516,
+      "box": {
+       "x": 1010,
+       "y": 2516,
+       "w": 228,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b72",
+      "quote": "400+",
+      "valid": true,
+      "kind": "text",
+      "y": 2510,
+      "box": {
+       "x": 466,
+       "y": 2510,
+       "w": 97,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b68",
+      "quote": "11,000+ accredited, recognized, or certified entities.",
+      "span": [
+       "b68",
+       "b69"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 1046,
+       "y": 2193,
+       "w": 184,
+       "h": 125
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b72",
+      "quote": "400+ full-time, remote employees",
+      "span": [
+       "b72",
+       "b73"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2510,
+      "box": {
+       "x": 466,
+       "y": 2510,
+       "w": 186,
+       "h": 148
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b65",
+      "quote": "enabled healthcare organizations to design processes and manage care to deliver better outcomes for patients.",
+      "valid": true,
+      "kind": "text",
+      "y": 2199,
+      "box": {
+       "x": 170,
+       "y": 2199,
+       "w": 228,
+       "h": 198
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b68",
+      "quote": "11,000+",
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 1046,
+       "y": 2193,
+       "w": 146,
+       "h": 51
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b70",
+      "quote": "58,000+",
+      "valid": true,
+      "kind": "text",
+      "y": 2510,
+      "box": {
+       "x": 176,
+       "y": 2510,
+       "w": 159,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b68",
+      "quote": "11,000+ accredited, recognized, or certified entities.",
+      "span": [
+       "b68",
+       "b69"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2193,
+      "box": {
+       "x": 1046,
+       "y": 2193,
+       "w": 184,
+       "h": 125
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b70",
+      "quote": "58,000+ clinicians in NCQA recognized practices.",
+      "span": [
+       "b70",
+       "b71"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2510,
+      "box": {
+       "x": 176,
+       "y": 2510,
+       "w": 159,
+       "h": 125
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "ISO/IEC 27001:2022 MSECB certified badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 2926,
+      "box": {
+       "x": 1205,
+       "y": 2926,
+       "w": 90,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "footer badge: ISO/IEC 27001:2022 management system certification (MSECB)",
+      "valid": true,
+      "kind": "image",
+      "y": 2926,
+      "box": {
+       "x": 1205,
+       "y": 2926,
+       "w": 90,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Stay Informed",
+      "valid": true,
+      "kind": "text",
+      "y": 952,
+      "box": {
+       "x": 310,
+       "y": 952,
+       "w": 146,
+       "h": 31
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l18",
+      "quote": "Submit",
+      "valid": true,
+      "kind": "link",
+      "y": 956,
+      "box": {
+       "x": 1139,
+       "y": 956,
+       "w": 77,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Stay Informed",
+      "valid": true,
+      "kind": "text",
+      "y": 952,
+      "box": {
+       "x": 310,
+       "y": 952,
+       "w": 146,
+       "h": 31
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b27",
+      "quote": "Get pressing updates, announcements and trending topics.",
+      "valid": true,
+      "kind": "text",
+      "y": 982,
+      "box": {
+       "x": 310,
+       "y": 982,
+       "w": 152,
+       "h": 62
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "Patient-Centered Medical Home (PCMH)",
+      "valid": true,
+      "kind": "link",
+      "y": 486,
+      "box": {
+       "x": 180,
+       "y": 486,
+       "w": 360,
+       "h": 120
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Patient-Centered Medical Home (PCMH)"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "Patient-Centered Medical Home (PCMH)",
+      "valid": true,
+      "kind": "link",
+      "y": 486,
+      "box": {
+       "x": 180,
+       "y": 486,
+       "w": 360,
+       "h": 120
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Patient-Centered Medical Home (PCMH)"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "Patient-Centered Medical Home (PCMH)"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Patient-Centered Medical Home (PCMH)",
+      "valid": true,
+      "kind": "text",
+      "y": 513,
+      "box": {
+       "x": 248,
+       "y": 513,
+       "w": 224,
+       "h": 65
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b24",
+      "quote": "Technical Specifications for Health Plans",
+      "valid": true,
+      "kind": "text",
+      "y": 695,
+      "box": {
+       "x": 1015,
+       "y": 695,
+       "w": 253,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen offers accreditation programmes, HEDIS measures, a professional learning collaborative, a training course and technical specifications for health plans",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "status": "agreed",
+   "value": "institutions"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b74",
+      "quote": "Margaret E. O’Kane founded NCQA in 1990",
+      "valid": true,
+      "kind": "text",
+      "y": 2516,
+      "box": {
+       "x": 1010,
+       "y": 2516,
+       "w": 228,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b74",
+      "quote": "Margaret E. O’Kane founded NCQA in 1990",
+      "valid": true,
+      "kind": "text",
+      "y": 2516,
+      "box": {
+       "x": 1010,
+       "y": 2516,
+       "w": 228,
+       "h": 109
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "portrait photo of founder Margaret E. O'Kane beside the founding text",
+      "valid": true,
+      "kind": "image",
+      "y": 2484,
+      "box": {
+       "x": 720,
+       "y": 2484,
+       "w": 260,
+       "h": 212
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a smiling woman holding a baby facing a blurred clinician",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "full-width background photo behind the headline, about 40% of the first screen height",
+      "valid": true,
+      "kind": "image",
+      "y": 131,
+      "box": {
+       "x": 0,
+       "y": 131,
+       "w": 1440,
+       "h": 415
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "mother and baby with a doctor in the foreground, a patient visit",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "smiling mother holding a baby facing a grey-haired doctor seen from behind, presented as patients",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero photo of a mother, baby and clinician",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "hero photo of a woman with a baby and a doctor",
+      "valid": true,
+      "kind": "image",
+      "y": 131,
+      "box": {
+       "x": 0,
+       "y": 131,
+       "w": 1440,
+       "h": 415
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i6",
+      "note": "photo of a group of people working in an office",
+      "valid": true,
+      "kind": "image",
+      "y": 2167,
+      "box": {
+       "x": 430,
+       "y": 2167,
+       "w": 260,
+       "h": 288
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "portrait of Margaret E. O'Kane",
+      "valid": true,
+      "kind": "image",
+      "y": 2484,
+      "box": {
+       "x": 720,
+       "y": 2484,
+       "w": 260,
+       "h": 212
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "baby held by the woman at right of the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "baby held by the woman at right of the hero photo",
+      "valid": true,
+      "kind": "image",
+      "y": 131,
+      "box": {
+       "x": 0,
+       "y": 131,
+       "w": 1440,
+       "h": 415
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Homepage sells and registers: Purchase Today, Register Now, a product store and a Log in link show a customer relationship with health plans and providers.",
+   "Big-number 'At a Glance' panel measures reach by plans enrolled and entities accredited, not by patients helped.",
+   "News list reports grants received from foundations (Hartford, Helmsley) as achievements.",
+   "Newsletter form sits just below the first screen with a '53k+ professionals' social-proof line.",
+   "Scope is borderline between standards body and health-quality nonprofit; coded out as a standards body."
+  ],
+  "coder_b": [
+   "Commercial offers sit on the first screen: 'Shop Our Products', 'Register Now' for a paid course and 'Purchase Today' for HEDIS specifications.",
+   "Grants received from named foundations (John A. Hartford, Helmsley) are announced as news items, a funding signal outside partner_logos.",
+   "The 'At a Glance' panel mixes scale figures of different kinds (people enrolled in reporting plans, accredited entities, clinicians, employees) with a 'Last updated December 2026' stamp.",
+   "The hero photo shows a patient and baby although the organisation's clients are health plans and providers; the imagery addresses end beneficiaries while the text addresses professionals.",
+   "'228 Million people enrolled in health plans that report HEDIS results' was coded as claim_reach, though these people are reached only indirectly through plans that report to NCQA."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

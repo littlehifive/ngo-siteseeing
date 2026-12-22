@@ -1,0 +1,110 @@
+{
+ "site_id": "vpm",
+ "disputes": {
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b82",
+      "quote": "Quick hits on the stories shaping Virginia — from our reporters, straight to you.",
+      "valid": true,
+      "y": 3215,
+      "position": "lower"
+     },
+     {
+      "ref": "b76",
+      "quote": "News from across the Commonwealth every weekday morning.",
+      "valid": true,
+      "y": 1849,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b89",
+      "quote": "What awards did VPM win in 2026?",
+      "valid": true,
+      "y": 3709,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "MORE VPM NEWS",
+      "valid": true,
+      "y": 803,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "outlined 'MORE VPM NEWS' button under the side news list, bottom right; the filled header 'DONATE' is a menu button and does not win",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "DONATE",
+      "valid": true,
+      "y": 18,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "side-list thumbnail for the Medicaid autism story shows a woman holding a young child, second thumbnail on the right",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "Head Start story thumbnail shows small children on a classroom rug, left column",
+      "valid": true,
+      "y": 900,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

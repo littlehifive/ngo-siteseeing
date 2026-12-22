@@ -5,7 +5,7 @@
 - title: One to One Children's Fund
 - html lang: en-US
 - page height: 6342 px (first screen is y < 900)
-- captured: 2026-12-22T00:01:55+00:00
+- captured: 2026-12-22T04:03:59+00:00
 
 ## Segments (screenshots in data/raw/onetoonechildrensfund/seg/)
 

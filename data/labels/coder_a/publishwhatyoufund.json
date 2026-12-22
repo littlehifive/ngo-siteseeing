@@ -2,19 +2,59 @@
   "site_id": "publishwhatyoufund",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
+  "codebook_version": "1.0",
   "scope": {
     "in_scope": true,
-    "reason": "Advocacy organisation: b3 and b20 describe a global campaign for aid and development transparency (registered charity in footer b83)."
+    "reason": "Advocacy campaign: b3 'The Global Campaign for Aid and Development Transparency' publishes indexes ranking donors."
   },
   "codes": {
+    "headline": {
+      "value": "We envisage a world where aid and development information is transparent, available and used for effective decision-making, public accountability and lasting change for all citizens.",
+      "evidence": [
+        {
+          "ref": "b20",
+          "quote": "We envisage a world where aid and development information is transparent, available and used"
+        }
+      ]
+    },
     "says_who": {
       "present": false,
       "evidence": []
     },
-    "mission_statement": {
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "Assessing the transparency of the world's major aid donors."
+        },
+        {
+          "ref": "b27",
+          "quote": "Ranking the world’s leading development finance institutions"
+        }
+      ]
+    },
+    "says_where": {
       "present": false,
       "evidence": []
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b20",
+          "quote": "We envisage a world where aid and development information is transparent"
+        }
+      ]
+    },
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [
+        {
+          "ref": "b20",
+          "quote": "We envisage a world where aid and development information is transparent"
+        }
+      ]
     },
     "claim_reach": {
       "present": false,
@@ -84,13 +124,80 @@
       "present": false,
       "evidence": []
     },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l8",
+          "quote": "NEWSLETTER"
+        },
+        {
+          "ref": "b56",
+          "quote": "Sign up for our newsletter"
+        }
+      ]
+    },
+    "primary_cta": {
+      "value": "learn",
+      "label": "WEBSITE",
+      "evidence": [
+        {
+          "ref": "b23",
+          "quote": "Website"
+        },
+        {
+          "ref": "b24",
+          "quote": "Report"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "institutions",
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "Assessing the transparency of the world's major aid donors."
+        },
+        {
+          "ref": "b27",
+          "quote": "Ranking the world’s leading development finance institutions"
+        }
+      ]
+    },
     "financials": {
       "present": false,
       "evidence": []
     },
+    "annual_report": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b41",
+          "quote": "2026 year in review"
+        }
+      ]
+    },
     "leadership": {
       "present": false,
       "evidence": []
+    },
+    "hero_media": {
+      "value": "illustration",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "two large graphic index cards (Aid Transparency Index 2026, DFI Transparency Index 2025) fill the first screen below the vision text"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "graphic",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "type, data-bar graphics and colour fields on the two index cards; no photo"
+        }
+      ]
     },
     "people_pictured": {
       "present": false,
@@ -103,112 +210,13 @@
     "beneficiary_voice": {
       "present": false,
       "evidence": []
-    },
-    "headline": {
-      "value": "Aid Transparency Index 2026",
-      "evidence": [
-        {
-          "ref": "b21",
-          "quote": "Aid Transparency Index 2026"
-        }
-      ]
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b22",
-          "quote": "Assessing the transparency of the world's major aid donors."
-        }
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b35",
-          "quote": "How is aid data being used in Liberia?"
-        }
-      ]
-    },
-    "lead_frame": {
-      "value": "news",
-      "evidence": [
-        {
-          "ref": "b21",
-          "quote": "Aid Transparency Index 2026"
-        },
-        {
-          "ref": "b27",
-          "quote": "Ranking the world’s leading development finance institutions"
-        }
-      ]
-    },
-    "ask_newsletter": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l8",
-          "quote": "NEWSLETTER"
-        },
-        {
-          "ref": "b64",
-          "quote": "Sign up for our newsletter"
-        }
-      ]
-    },
-    "annual_report": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b41",
-          "quote": "2026 year in review"
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "learn",
-      "label": "WEBSITE",
-      "evidence": [
-        {
-          "ref": "l20",
-          "quote": "WEBSITE"
-        }
-      ]
-    },
-    "primary_audience": {
-      "value": "institutions",
-      "evidence": [
-        {
-          "ref": "b22",
-          "quote": "Assessing the transparency of the world's major aid donors."
-        }
-      ]
-    },
-    "hero_media": {
-      "value": "illustration",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "two large designed index banners (dark teal Aid Transparency Index 2026, blue DFI Transparency Index 2025) with pixel and line graphics, no photo"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "graphic",
-      "evidence": [
-        {
-          "ref": "i13",
-          "note": "report-branding graphics with titles, no photo"
-        }
-      ]
     }
   },
   "observations": [
-    "First screen is two large banners promoting flagship indices (Aid Transparency Index, DFI Transparency Index) with Website and Report buttons; the organisation's identity is built around its rankings rather than people or places.",
-    "No people, photos or beneficiaries appear; the only imagery is report branding and small content-type icons.",
-    "The opening vision sentence uses 'We envisage a world where...' which has no listed framing word, so I did not count it as a mission statement.",
-    "Page shows an embedded LinkedIn feed widget and a launch event promo ('Book now', dimmed in the capture) alongside Case Studies and News columns.",
-    "Audience is aid donors, development banks and data users; there is no donate ask at all, only newsletter, training and event promos."
+    "The first screen is a vision sentence over two promotional cards for flagship indexes (Aid Index, DFI Index), each with Website and Report buttons.",
+    "Rankings and indexes of other organisations are the main output; the audience is donors and development institutions, not individual givers.",
+    "Training, case studies and an event promo (Aid Transparency Index launch) show a capacity-building and data-use emphasis.",
+    "No donation ask anywhere; the only ask is newsletter sign-up.",
+    "The page imagery is entirely graphic, with no photos of people."
   ]
 }

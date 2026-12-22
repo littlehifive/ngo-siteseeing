@@ -5,8 +5,9 @@
 - title: Home | Tostan International
 - html lang: en-US
 - page height: 6231 px (first screen is y < 900)
-- captured: 2026-12-22T00:16:03+00:00
+- captured: 2026-12-22T04:16:24+00:00
 - 79 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 9 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/tostan/seg/)
 
@@ -87,45 +88,43 @@ b62 | y=4034 | 15px main | Mariétou Baldé once helped women give birth in Sene
 b63 | y=4176 | 18px main ->l29 | Read More
 b64 | y=4420 | 32px main ->l30 | In the Media
 b65 | y=4441 | 18px main ->l31 | Explore More
-b66 | y=4685 | 20px h3 main | Genitalverstümmelung in Gambia: Wider die Rasierklinge
-b67 | y=4661 | 20px h3 main | Senegal group finds some success in stopping genital mutilation in African communities
-b68 | y=4604 | 18px main ->l32 | Read more
-b69 | y=4685 | 20px h3 main | Why women have an especially tough time in Senegal's prisons
-b70 | y=4628 | 18px main ->l33 | Read more
-b71 | y=4685 | 20px h3 main | Au Sénégal, village après village, la longue lutte contre l’excision
-b72 | y=4628 | 18px main ->l34 | Read more
-b73 | y=4661 | 20px h3 main | Fistule obstétricale: prévention et prise en charge dans la région de Kolda, en Casamance
-b74 | y=4604 | 18px main ->l35 | Read more
-b75 | y=4685 | 20px h3 main | Bénin : le pari de la cohésion sociale avec Tostan
-b76 | y=4907 | 14px main | our Supporters
-b77 | y=5249 | 32px h4 main | Sheriff Abba Sanyang
-b78 | y=5310 | 24px h5 main | Governor of the Central River Region in The Gambia, 2021
-b79 | y=5382 | 14px main | “I have never seen such an impactful program intervention. It is transforming people’s understanding of critical issues affecting their lives and empowering them to mobilize and initiate actions to solve them. Communities are now approaching different government service sectors to share their needs. Tostan’s program is building the capacity of people to rethink what they previously believed was impossible.”
-b80 | y=5896 | 16px footer | Tostan is a 501(c)(3) organization with EIN number 98-0118876
-b81 | y=5961 | 16px footer | Follow us
-b82 | y=-164011 | 17px footer ->l40 | Facebook-f
-b83 | y=-164011 | 17px footer ->l41 | X-twitter
-b84 | y=-164011 | 17px footer ->l42 | Instagram
-b85 | y=-164011 | 17px footer ->l43 | Linkedin
-b86 | y=-164011 | 17px footer ->l44 | Youtube
-b87 | y=5819 | 24px h2 footer | Useful Links
-b88 | y=5870 | 16px footer ->l45 | About Us
-b89 | y=5907 | 16px footer ->l46 | Our Work
-b90 | y=5944 | 16px footer ->l47 | Join Us
-b91 | y=5981 | 16px footer ->l48 | Contact
-b92 | y=6018 | 16px footer ->l49 | News & Blog
-b93 | y=5819 | 24px h2 footer | Contacts
-b94 | y=5867 | 17px h2 footer | Headquarters
-b95 | y=5900 | 14px footer | Tostan, Quartier Silmang Route de Tassette, Thiès, Senegal
-b96 | y=5946 | 14px footer ->l50 | info@tostan.org
-b97 | y=5867 | 17px h2 footer | USA Address
-b98 | y=5900 | 14px footer | 2300 N Street NW, Ste 501A Washington DC, 20037
-b99 | y=5946 | 14px footer ->l51 | +1 (202) 540-8214
-b100 | y=5998 | 14px footer | Be part of a movement! Join Our Newsletter
-b101 | y=6008 | 16px footer ->l52 | Subscribe
-b102 | y=6195 | 16px footer | © 2026 Tostan, All rights reserved
-b103 | y=6195 | 16px footer ->l53 | Privacy policy
-b104 | y=6195 | 16px footer ->l54 | PEAS/Fraud Report
+b66 | y=4661 | 20px h3 main | Senegal group finds some success in stopping genital mutilation in African communities
+b67 | y=4604 | 18px main ->l32 | Read more
+b68 | y=4685 | 20px h3 main | Why women have an especially tough time in Senegal's prisons
+b69 | y=4628 | 18px main ->l33 | Read more
+b70 | y=4685 | 20px h3 main | Au Sénégal, village après village, la longue lutte contre l’excision
+b71 | y=4628 | 18px main ->l34 | Read more
+b72 | y=4661 | 20px h3 main | Fistule obstétricale: prévention et prise en charge dans la région de Kolda, en Casamance
+b73 | y=4604 | 18px main ->l35 | Read more
+b74 | y=4907 | 14px main | our Supporters
+b75 | y=5249 | 32px h4 main | Sheriff Abba Sanyang
+b76 | y=5310 | 24px h5 main | Governor of the Central River Region in The Gambia, 2021
+b77 | y=5382 | 14px main | “I have never seen such an impactful program intervention. It is transforming people’s understanding of critical issues affecting their lives and empowering them to mobilize and initiate actions to solve them. Communities are now approaching different government service sectors to share their needs. Tostan’s program is building the capacity of people to rethink what they previously believed was impossible.”
+b78 | y=5896 | 16px footer | Tostan is a 501(c)(3) organization with EIN number 98-0118876
+b79 | y=5961 | 16px footer | Follow us
+b80 | y=-164011 | 17px footer ->l40 | Facebook-f
+b81 | y=-164011 | 17px footer ->l41 | X-twitter
+b82 | y=-164011 | 17px footer ->l42 | Instagram
+b83 | y=-164011 | 17px footer ->l43 | Linkedin
+b84 | y=-164011 | 17px footer ->l44 | Youtube
+b85 | y=5819 | 24px h2 footer | Useful Links
+b86 | y=5870 | 16px footer ->l45 | About Us
+b87 | y=5907 | 16px footer ->l46 | Our Work
+b88 | y=5944 | 16px footer ->l47 | Join Us
+b89 | y=5981 | 16px footer ->l48 | Contact
+b90 | y=6018 | 16px footer ->l49 | News & Blog
+b91 | y=5819 | 24px h2 footer | Contacts
+b92 | y=5867 | 17px h2 footer | Headquarters
+b93 | y=5900 | 14px footer | Tostan, Quartier Silmang Route de Tassette, Thiès, Senegal
+b94 | y=5946 | 14px footer ->l50 | info@tostan.org
+b95 | y=5867 | 17px h2 footer | USA Address
+b96 | y=5900 | 14px footer | 2300 N Street NW, Ste 501A Washington DC, 20037
+b97 | y=5946 | 14px footer ->l51 | +1 (202) 540-8214
+b98 | y=5998 | 14px footer | Be part of a movement! Join Our Newsletter
+b99 | y=6008 | 16px footer ->l52 | Subscribe
+b100 | y=6195 | 16px footer | © 2026 Tostan, All rights reserved
+b101 | y=6195 | 16px footer ->l53 | Privacy policy
+b102 | y=6195 | 16px footer ->l54 | PEAS/Fraud Report
 
 ## Links and buttons
 
@@ -203,23 +202,20 @@ Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=25 | 125x47 | header img | (no alt) | On-White-Background.svg
 i2 | y=947 | 549x400 | main img | (no alt) | Prison-Project-Press-Release-2.png
-i3 | y=947 | 549x400 | main img | (no alt) | Tostan-Website-Home-Hero-Banner-1536x678.jpg
-i4 | y=4633 | 109x77 | main img | (no alt) | PBS_News_logo_2024.svg.webp
-i5 | y=4654 | 109x36 | main img | (no alt) | National_Public_Radio_logo.svg.png
-i6 | y=4659 | 109x25 | main img | (no alt) | Le_Monde.svg.png
-i7 | y=4617 | 109x109 | main img | (no alt) | RFI_logo_2013.svg.png
-i8 | y=5004 | 136x42 | main img | (no alt) | Being-logo-Positive-1-1024x318.png
-i9 | y=4991 | 136x70 | main img | (no alt) | logo__FMJC_jpeg40-1024x768.jpg
-i10 | y=5004 | 163x43 | main img | (no alt) | canada-wordmark-colour.png
-i11 | y=4993 | 136x65 | main img | (no alt) | GCClogo-f1000-1024x486.png
-i12 | y=4987 | 136x77 | main img | (no alt) | Laiterie-du-Berger-1-1024x576.png
-i13 | y=4996 | 136x60 | main img | (no alt) | Tostan-Canada-Logo-Principal-White-Dark-1024x449.png
-i14 | y=4996 | 136x60 | main img | (no alt) | Tostan-Logo-Deutschland-Principal-White-Dark-1024x449.png
-i15 | y=5004 | 136x42 | main img | (no alt) | Being-logo-Positive-1-1024x318.png
-i16 | y=5485 | 110x110 | main img | (no alt) | Flag_of_The_Gambia.svg
-i17 | y=5822 | 144x54 | footer img | (no alt) | On-Green-Background.svg
-i18 | y=6039 | 75x75 | footer img | (no alt) | Four-Star-Rating-Badge_2026-1024x1024.png
-i19 | y=25 | 1440x810 | main video | How Change Happens in Tostan's partner Communities | ygw1ODlb4Jc
-i20 | y=116 | 1440x628 | main background | (no alt) | maxresdefault.jpg
-i21 | y=2453 | 1440x615 | main background | (no alt) | Tostan-Website-Trainig-Program-scaled.jpg
-i22 | y=5209 | 1280x447 | main background | (no alt) | Tostan-Website-Background-Quote.jpg
+i3 | y=4633 | 109x77 | main img | (no alt) | PBS_News_logo_2024.svg.webp
+i4 | y=4654 | 109x36 | main img | (no alt) | National_Public_Radio_logo.svg.png
+i5 | y=4659 | 109x25 | main img | (no alt) | Le_Monde.svg.png
+i6 | y=4617 | 109x109 | main img | (no alt) | RFI_logo_2013.svg.png
+i7 | y=4991 | 136x70 | main img | (no alt) | logo__FMJC_jpeg40-1024x768.jpg
+i8 | y=5004 | 163x43 | main img | (no alt) | canada-wordmark-colour.png
+i9 | y=4993 | 136x65 | main img | (no alt) | GCClogo-f1000-1024x486.png
+i10 | y=4987 | 136x77 | main img | (no alt) | Laiterie-du-Berger-1-1024x576.png
+i11 | y=4996 | 136x60 | main img | (no alt) | Tostan-Canada-Logo-Principal-White-Dark-1024x449.png
+i12 | y=4996 | 136x60 | main img | (no alt) | Tostan-Logo-Deutschland-Principal-White-Dark-1024x449.png
+i13 | y=5485 | 110x110 | main img | (no alt) | Flag_of_The_Gambia.svg
+i14 | y=5822 | 144x54 | footer img | (no alt) | On-Green-Background.svg
+i15 | y=6039 | 75x75 | footer img | (no alt) | Four-Star-Rating-Badge_2026-1024x1024.png
+i16 | y=25 | 1440x810 | main video | How Change Happens in Tostan's partner Communities | ygw1ODlb4Jc
+i17 | y=116 | 1440x628 | main background | (no alt) | maxresdefault.jpg
+i18 | y=2453 | 1440x615 | main background | (no alt) | Tostan-Website-Trainig-Program-scaled.jpg
+i19 | y=5209 | 1280x447 | main background | (no alt) | Tostan-Website-Background-Quote.jpg

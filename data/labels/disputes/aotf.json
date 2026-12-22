@@ -1,0 +1,85 @@
+{
+ "site_id": "aotf",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "header logo at top left reads 'The American Occupational Therapy Foundation'",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b31",
+      "quote": "This peer-reviewed journal is based in the United States",
+      "valid": true,
+      "y": 1985,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Building Evidence to Improve Practice & Health®",
+      "valid": true,
+      "y": 456,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Building Evidence to Improve Practice",
+      "valid": true,
+      "y": 456,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "two caregivers helping an elderly man rise from a bed",
+      "valid": true,
+      "y": 96,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "older man being helped up by two caregivers, blue overlay",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,50 +1,279 @@
 {
-  "site_id": "rescue",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Humanitarian programme-delivery NGO: b17 says it provides emergency relief and helps communities rebuild."},
-  "codes": {
-    "headline": {"value": "Make 5X the impact for families in need", "evidence": [{"ref": "b13", "quote": "Make 5X the impact for families in need"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b14", "quote": "displaced families around the world"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b17", "quote": "we provide emergency relief wherever it's urgently needed"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b17", "quote": "across the United States"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "ask", "evidence": [{"ref": "b13", "quote": "Make 5X the impact for families in need"}, {"ref": "l19", "quote": "Match your gift"}]},
-    "claim_reach": {"present": true, "value": "2.5 million people supported with improved water supply services", "evidence": [{"ref": "b20", "quote": "2.5 million"}]},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "value": "For over 90 years", "evidence": [{"ref": "b17", "quote": "For over 90 years"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b16", "quote": "We help people survive, recover and rebuild their lives"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "b29", "quote": "With a 4-star rating and a 96% score from Charity Navigator"}, {"ref": "i12", "note": "Charity Navigator four-star seal in footer"}]},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l19", "quote": "Match your gift"}, {"ref": "l18", "quote": "Donate"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l5", "quote": "Volunteer"}]},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b66", "quote": "Subscribe"}]},
-    "primary_cta": {"value": "donate", "label": "Match your gift", "evidence": [{"ref": "l19", "quote": "Match your gift"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b14", "quote": "your tax-deductible gift will be matched 5X"}]},
-    "financials": {"present": true, "evidence": [{"ref": "b26", "quote": "Our commitment to cost efficiency"}, {"ref": "b61", "quote": "86% Program services"}]},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "photo filling the right half: woman holding a child among rubble"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "a Palestinian mother carries her child past a destroyed building in Gaza"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "photo of a mother carrying a child among rubble"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "toddler held by his mother"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "rescue",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Humanitarian programme NGO: b17 says it provides emergency relief and helps communities rebuild after conflict and disaster."
+ },
+ "codes": {
+  "headline": {
+   "value": "Make 5X the impact for families in need",
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "Make 5X the impact for families in need"
+    }
+   ]
   },
-  "observations": [
-    "Time-limited 5X matching appeal dominates the first screen: hero button plus a sticky bottom banner with a 12/31 deadline.",
-    "Efficiency is argued with a spending donut chart ('86% Program services') presented twice, and charity-rating seals appear both in text and in the footer logo row.",
-    "A 'Crisis watch / Emergency Watchlist' of at-risk countries is a recurring top bar item and a featured story, a research-style product used for attention and as a news hook.",
-    "Several figures read as reach (people supported, admitted, served) with no outcomes behind them; I put them all in claim_reach.",
-    "outcome_claim is borderline: 'We help people survive, recover and rebuild their lives' is a general claim, not a measured result."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "displaced families around the world"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b17",
+     "quote": "we provide emergency relief wherever it's urgently needed"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b17",
+     "quote": "across the United States"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "ask",
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "Make 5X the impact for families in need"
+    },
+    {
+     "ref": "b15",
+     "quote": "Match your gift"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b18",
+     "quote": "602,500+"
+    },
+    {
+     "ref": "b20",
+     "quote": "2.5 million"
+    }
+   ],
+   "value": "602,500+ children and youth supported in learning programs; 2.5 million people supported with improved water supply services"
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b17",
+     "quote": "For over 90 years"
+    }
+   ]
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b29",
+     "quote": "4-star rating and a 96% score from Charity Navigator"
+    },
+    {
+     "ref": "i12",
+     "note": "Charity Navigator four-star badge in the footer"
+    }
+   ]
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Donate"
+    },
+    {
+     "ref": "b15",
+     "quote": "Match your gift"
+    },
+    {
+     "ref": "b83",
+     "quote": "ALL GIFTS MATCHED 5X"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b5",
+     "quote": "Volunteer"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b65",
+     "quote": "Join our mailing list"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "label": "Match your gift",
+   "evidence": [
+    {
+     "ref": "b15",
+     "quote": "Match your gift"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "your tax-deductible gift will be matched 5X"
+    },
+    {
+     "ref": "b15",
+     "quote": "Match your gift"
+    }
+   ]
+  },
+  "financials": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "donut chart of FY25 efficiency: 86% program services, 8% management, 6% fundraising"
+    },
+    {
+     "ref": "b26",
+     "quote": "Our commitment to cost efficiency"
+    }
+   ]
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "right-hand half of the first screen is a photo of a woman carrying a child through rubble"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "mother carrying a toddler and a bundle past destroyed buildings"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "photo of a woman carrying a small child in rubble"
+    },
+    {
+     "ref": "i8",
+     "note": "man and woman looking at the camera in the Volunteer card"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "toddler carried by a woman in the hero photo"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "A sticky black bar at the bottom of the first screen repeats the 5X match with its own Donate now button, so the match appeal appears three times (hero, button, bar).",
+  "A 'Crisis watch' link above the menu points to a 10-country risk list, and the news block is led by an Emergency Watchlist feature, a recurring annual product.",
+  "An efficiency donut chart (86% programmes) appears twice, in the body and the footer, framed as 'Our commitment to cost efficiency'.",
+  "Footer carries four certification and rating seals (CHS, BBB, Candid, Charity Navigator).",
+  "Four stats under 'In 2025 alone' use icons and counts of people supported, a recurring stat-strip pattern."
+ ]
 }

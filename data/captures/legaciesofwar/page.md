@@ -6,7 +6,7 @@
 - meta description: Legacies of War (LoW) is an educational and advocacy organization building more awareness about the American Secret War in Laos and Vietnam War era conflicts in neighboring Cambodia and Vietnam. We advocate for funds to remove bombs in Laos, Cambodia and Vietnam and funding for victim assistance.
 - html lang: en
 - page height: 7097 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:56+00:00
+- captured: 2026-12-22T04:02:14+00:00
 - 2 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/legaciesofwar/seg/)
@@ -41,7 +41,7 @@ b14 | y=1563 | 18px main | More than 50 years later, UXO continue to claim and i
 b15 | y=1688 | 16px main ->l6 | Learn more about the history
 b16 | y=1951 | 28px h2 main ->l7 | Reflecting on our work together in 2026
 b17 | y=2031 | 16px main | Dear friend, We've once again found ourselves at the end of a year. And while many of our talks start with "We are still at the beginning of this work…," we recognize the importance of drawing a line: celebrating what we've accomplished together and renewing our commitment as we step into the new. What will they care to read about? How much detail is necessary? Am I crazy to leave the fundraising ask for the very end? These are the questions I asked myself before writing to y
-b18 | y=1914 | 12px main | 15 hours ago
+b18 | y=1914 | 12px main | 19 hours ago
 b19 | y=1914 | 12px main | 4 min read
 b20 | y=2324 | 28px h2 main ->l8 | This Too Is a Legacy of That War
 b21 | y=2404 | 16px main | From the desk of Lois Foehringer, former Mennonite Central Committee Country Director in the Lao PDR; Legacies of War trip delegate to Xieng Khouang, 2025 For me, thinking of Laos always brings on a deep nostalgia. I am carried back forty years to a time just ten years after the culmination of the Lao revolution when my husband and I served as Country Representatives with the Mennonite Central Committee (MCC) in Laos. The Lao PDR was a fragile nation then, sitting isolated be

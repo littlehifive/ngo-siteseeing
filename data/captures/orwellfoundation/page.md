@@ -6,7 +6,7 @@
 - meta description: Official home of The Orwell Foundation, which uses the work of George Orwell to celebrate honest writing and reporting, uncover hidden lives and confront uncomfortable truths. The foundation awards the prestigious Orwell Prize for political writing.
 - html lang: en-GB
 - page height: 4613 px (first screen is y < 900)
-- captured: 2026-12-22T00:02:04+00:00
+- captured: 2026-12-22T04:04:07+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 3 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -98,7 +98,7 @@ l4 | y=117 | link | DONATE TODAY -> /the-orwell-foundation/support-us/
 l5 | y=271 | link | RESOURCES -> /the-orwell-foundation/orwell/resources-guide/
 l6 | y=271 | link | DONATE -> /the-orwell-foundation/support-us/
 l7 | y=271 | link | CONTACT -> /the-orwell-foundation/contact/
-l8 | y=769 | link | SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS -> orwellfoundation.substack.com
+l8 | y=775 | link | SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS -> orwellfoundation.substack.com
 l9 | y=1162 | link | Show more -> /
 l10 | y=1304 | link | GET INVOLVED -> /the-orwell-foundation/support-us/
 l11 | y=1435 | link | BECOME A FRIEND OR PATRON OF THE ORWELL FOUNDATION -> /the-orwell-foundation/support-us/

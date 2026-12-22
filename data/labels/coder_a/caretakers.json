@@ -1,50 +1,275 @@
 {
-  "site_id": "caretakers",
-  "coder": "coder_a",
-  "model": "claude-sonnet-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b19 says it runs a youth refuge in Bondi housing up to 10 young people."},
-  "codes": {
-    "headline": {"value": "Helping young people in need", "evidence": [{"ref": "b7", "quote": "Helping"}, {"ref": "b8", "quote": "young people in need"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "i2", "note": "50 years badge on first screen reads 'Continuing to Support Youth Homelessness'"}, {"ref": "b13", "quote": "youth homelessness"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b19", "quote": "houses up to 10 young people between 13 and 17 years old"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b19", "quote": "located in Bondi"}, {"ref": "b28", "quote": "across NSW"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "solution", "evidence": [{"ref": "b7", "quote": "Helping"}, {"ref": "b9", "quote": "Our programs and services help these young people find the help they need"}]},
-    "claim_reach": {"present": true, "value": "567 Young people received help from our services in 2023-2024", "evidence": [{"ref": "b32", "quote": "567"}, {"ref": "b33", "quote": "Young people received help from our services in 2023-2024"}]},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "i2", "note": "'50 YEARS' badge bottom right of hero"}, {"ref": "b12", "quote": "for over 48 years"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b44", "quote": "you guys have changed my life for the better"}, {"ref": "b38", "quote": "find a safe place to live and build a better future"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b43", "quote": "Without you guys, I may have never fully recovered from my experience in hospital"}, {"ref": "b45", "quote": "Vincent"}]},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "b42", "quote": "Caretakers is Australia Service of Excellence Standard (ASES) accredited"}]},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l7", "quote": "DONATE"}, {"ref": "l6", "quote": "DONATE NOW"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "l7", "quote": "DONATE"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b48", "quote": "A small donation can really help our organisation make a huge difference"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "b37", "quote": "Laurie and Sara Matthews"}]},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-bleed dark-tinted photo of a young man in a red beanie against a brick wall"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "portrait of a young man looking at camera; stock photo"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "young man in beanie, hero"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b43", "quote": "Without you guys, I may have never fully recovered from my experience in hospital"}]}
+ "site_id": "caretakers",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Youth homelessness service: b19 describes a refuge housing 13-17 year olds."
+ },
+ "codes": {
+  "headline": {
+   "value": "Helping young people in need",
+   "evidence": [
+    {
+     "ref": "b7",
+     "quote": "Helping"
+    },
+    {
+     "ref": "b8",
+     "quote": "young people in need"
+    }
+   ]
   },
-  "observations": [
-    "Many images and the footer logo boxes did not load in the capture (blank areas in s2, s3, s4), so partner or accreditation logos may be missing from the evidence.",
-    "Hero headline is a plain 'Helping young people in need' with a '50 years' badge; first screen has both Donate and Watch Video buttons.",
-    "Hero person is a stock photo (istockphoto filename), not a client.",
-    "Accreditation statements (ACNC, Office of the Children's Guardian, ASES) are text-only; ASES coded as ratings_awards, a borderline call.",
-    "Stats include a demographic share (19.77% Indigenous clients), a diversity/inclusion signal no code captures; footer also has acknowledgement of country and LGBTIQ+ welcome statements."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "drawn text beside 50-years mark: 'Continuing to Support Youth Homelessness'"
+    },
+    {
+     "ref": "b13",
+     "quote": "youth homelessness"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b19",
+     "quote": "houses up to 10 young people between 13 and 17 years old"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b19",
+     "quote": "located in Bondi"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "solution",
+   "evidence": [
+    {
+     "ref": "b7",
+     "quote": "Helping"
+    },
+    {
+     "ref": "b9",
+     "quote": "Our programs and services help these young people"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": true,
+   "value": "567 young people received help from our services in 2023-2024",
+   "evidence": [
+    {
+     "ref": "b33",
+     "quote": "Young people received help from our services in 2023-2024"
+    }
+   ]
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "50 YEARS mark bottom right of hero"
+    },
+    {
+     "ref": "b30",
+     "quote": "48 yrs"
+    }
+   ]
+  },
+  "outcome_claim": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b44",
+     "quote": "changed my life for the better"
+    }
+   ]
+  },
+  "ev_story": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b43",
+     "quote": "may not be alive today to share my story"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b42",
+     "quote": "Australia Service of Excellence Standard (ASES) accredited"
+    },
+    {
+     "ref": "b41",
+     "quote": "accredited by the Office of the Childrens Guardian"
+    }
+   ]
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l6",
+     "quote": "DONATE NOW"
+    },
+    {
+     "ref": "l7",
+     "quote": "DONATE"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "label": "DONATE",
+   "evidence": [
+    {
+     "ref": "l7",
+     "quote": "DONATE"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "l7",
+     "quote": "DONATE"
+    }
+   ]
+  },
+  "leadership": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b37",
+     "quote": "Laurie and Sara Matthews, together with the help of their family and local community, established"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "full-bleed photo of a young man in a red beanie against a brick wall"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "young man looking at camera, presented as a young person in need"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "young man in hero"
+    },
+    {
+     "ref": "s2",
+     "note": "program card photos of young people"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b43",
+     "quote": "Without you guys, I may have never fully recovered"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "Hero carries a drawn '50 years' mark while the body text says 48 years; the page is inconsistent.",
+  "Programme cards use per-card colour blocks and stock-style portraits of young people from behind or in profile.",
+  "Demographic stat (19.77% Indigenous clients) is shown as a headline number.",
+  "Includes a statement welcoming LGBTIQ+ people and an Acknowledgement of Country in the footer.",
+  "Some pictured teenagers look about 13 or older; children_pictured set to false."
+ ]
 }

@@ -6,7 +6,7 @@
 - meta description: HMC is a forward-thinking and dynamic assocation that has been helping its members since it was founded as the world’s first heads’ association over 150 years ago.
 - html lang: en-US
 - page height: 7384 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:17+00:00
+- captured: 2026-12-22T04:00:49+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 3 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -205,5 +205,5 @@ i17 | y=7128 | 41x41 | footer img ->l45 | LinkedIn icon | footer-linkedin.svg
 i18 | y=7128 | 41x41 | footer img ->l46 | Instagram icon | footer-instagram.svg
 i19 | y=7128 | 41x41 | footer img ->l47 | Flickr icon | footer-flickr.svg
 i20 | y=50 | 96x102 | main svg ->l2 | (no alt) | 
-i21 | y=4092 | 782x782 | main svg | (no alt) | 
+i21 | y=4173 | 619x619 | main svg | (no alt) | 
 i22 | y=7018 | 144x153 | footer svg ->l48 | (no alt) | 

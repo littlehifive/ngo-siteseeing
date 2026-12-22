@@ -1,49 +1,248 @@
 {
-  "site_id": "infrastructuretransparency",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Registered-charity transparency and accountability initiative: b32 'publishing, validating and interpreting data on infrastructure projects so that decision makers are held to account'; donor and government funded, not a grantmaker."},
-  "codes": {
-    "headline": {"value": "Making integrity business as usual", "evidence": [{"ref": "s0", "note": "large text inside the visible carousel slide image, left side: 'INSIGHTS FROM IACC 2026 / Making integrity business as usual'"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b37", "quote": "government, civil society, private sector and media representatives trained"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b32", "quote": "publishing, validating and interpreting data on infrastructure projects"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b30", "quote": "Zambiaʼs Electricity Sector"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "news", "evidence": [{"ref": "s0", "note": "carousel slide promoting 'Insights from IACC 2026' conference coverage"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "l7", "quote": "Impact"}, {"ref": "b39", "quote": "government actions taken in response to CoST's work"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b35", "quote": "projects published using CoST IDS or OC4IDS"}, {"ref": "b37", "quote": "government, civil society, private sector and media representatives trained"}]},
-    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b39", "quote": "government actions taken in response to CoST's work"}]},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i8", "note": "FCDO UK logo in 'Our supporters' footer row"}, {"ref": "i12", "note": "World Bank logo in supporters row"}, {"ref": "i13", "note": "BMZ and GIZ logos in supporters row"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b43", "quote": "Get the latest news, updates, and insights directly to your inbox."}, {"ref": "l33", "quote": "Subscribe"}]},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "only the slideshow arrows and a 'Pause slideshow' control; no call to action beyond the menu"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b32", "quote": "decision makers are held to account"}]},
-    "financials": {"present": true, "evidence": [{"ref": "b28", "quote": "2025 Audited Financial Statements"}]},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "banner slideshow with previous/next arrows and a Pause slideshow button"}]},
-    "hero_subject": {"value": "officials", "evidence": [{"ref": "s0", "note": "conference collage: panelists on stage, group selfie of delegates, lineup of suited officials at an anti-corruption conference"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "photo collage of conference speakers and delegates in the carousel slide"}, {"ref": "i2", "note": "news card photo of staff in Christmas hats"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "infrastructuretransparency",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Transparency and accountability advocacy NGO (UK charity): b31 'publishing, validating and interpreting data on infrastructure projects so that decision makers are held to account'."
+ },
+ "codes": {
+  "headline": {
+   "value": "Making integrity business as usual",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "slide banner text 'Making integrity business as usual' drawn inside the carousel image, left side"
+    }
+   ]
   },
-  "observations": [
-    "Homepage is organised as a feed: news and insights, then resources, then an achievements block with four numbers.",
-    "Audited financial statements are surfaced as featured resource cards, a stronger transparency signal than a footer link.",
-    "Ranked as an organisation whose own subject is transparency, but the hero is conference news, not its mission.",
-    "'US$76.78 billion of public infrastructure investment made more transparent' is a scale figure that fits neither claim_money nor claim_reach; left uncoded."
-  ]
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "publishing, validating and interpreting data on infrastructure projects"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b29",
+     "quote": "Enhancing Revenue Side Transparency in Zambia"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b36",
+     "quote": "government, civil society, private sector and media representatives trained"
+    }
+   ],
+   "value": "15,260 government, civil society, private sector and media representatives trained"
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l6",
+     "quote": "Impact"
+    },
+    {
+     "ref": "b38",
+     "quote": "government actions taken in response to CoST's work"
+    }
+   ]
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b33",
+     "quote": "100,244"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b37",
+     "quote": "112"
+    },
+    {
+     "ref": "b39",
+     "quote": "US$76.78 billion"
+    }
+   ]
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b52",
+     "quote": "Our supporters"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b41",
+     "quote": "Stay Connected!"
+    },
+    {
+     "ref": "l32",
+     "quote": "Subscribe"
+    }
+   ]
+  },
+  "financials": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l25",
+     "quote": "2025 Audited Financial Statements"
+    }
+   ]
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "conference panel and delegates in the banner"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "news",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "slide 'Insights from IACC 2026' about a conference"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "carousel",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "slideshow banner with previous/next arrows and a Pause slideshow button"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "officials",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "panel of speakers on a conference stage and a group selfie of delegates"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "label": "",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "only slideshow controls and search; no call-to-action button on the first screen"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "so that decision makers are held to account"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "The first-screen banner is a designed graphic announcing a conference insight, with text burned into the image; the real headline is in the picture, not in the page text.",
+  "Four 'achievements since 2020' stat cards sit on a dotted world map; they mix outputs, training counts and a money-scale outcome.",
+  "Supporters are governments and development banks (FCDO, US State Department, World Bank, GIZ); no individual-donor ask appears.",
+  "Page includes a 'Join' menu item aimed at prospective member organisations (a membership model not captured by a code)."
+ ]
 }

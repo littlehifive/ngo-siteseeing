@@ -1,10 +1,18 @@
 {
- "site_id": "akshayapatra",
- "model": "Claude Sonnet",
- "decisions": {
-  "outcome_claim": {
-   "choice": "A",
-   "reason": "l11 'Impact reports' is a menu link labelled with 'Impact', which counts as one click away."
+  "site_id": "akshayapatra",
+  "model": "Claude Haiku",
+  "decisions": {
+    "lead_frame": {
+      "choice": "B",
+      "reason": "The headline 'Because every mother deserves to be cared for' (s0) states a need; the Donate Now button under it does not make the lead an ask, since the headline decides."
+    },
+    "claim_age": {
+      "choice": "B",
+      "reason": "b61 '25-Year Celebration' states how long the organisation has worked."
+    },
+    "outcome_claim": {
+      "choice": "A",
+      "reason": "l11 'IMPACT REPORTS' is a one-click link to /impact-reports, a close variant of 'Impact' whose target confirms the topic."
+    }
   }
- }
 }

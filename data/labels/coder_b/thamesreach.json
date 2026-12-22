@@ -2,90 +2,49 @@
   "site_id": "thamesreach",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b13 calls it 'a leading London homeless charity supporting vulnerable people across the capital', and it is a registered charity (b68)."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Service-delivery homelessness charity: b13 says Thames Reach supports vulnerable people facing homelessness across London, and b68 gives a charity number."},
   "codes": {
     "headline": {"value": "Off the Streets. What Next?", "evidence": [{"ref": "b9", "quote": "Off the Streets. What Next?"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b10", "quote": "everyone sleeping rough"},
-      {"ref": "b13", "quote": "help those facing homelessness in London"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b10", "quote": "everyone sleeping rough"}, {"ref": "b13", "quote": "those facing homelessness in London"}]},
     "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b12", "quote": "we’re here to end rough sleeping in London"},
-      {"ref": "b13", "quote": "Thames Reach is a leading London homeless charity"}
-    ]},
+    "says_where": {"present": true, "evidence": [{"ref": "b12", "quote": "we’re here to end rough sleeping in London"}, {"ref": "b13", "quote": "those facing homelessness in London"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "problem", "evidence": [
-      {"ref": "b9", "quote": "Off the Streets. What Next?"},
-      {"ref": "b10", "quote": "But finding somewhere safe to sleep is only the beginning."}
-    ]},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b9", "quote": "Off the Streets. What Next?"}, {"ref": "b10", "quote": "finding somewhere safe to sleep is only the beginning"}]},
     "claim_reach": {"present": false, "value": null, "evidence": []},
     "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": true, "evidence": [
-      {"ref": "b29", "quote": "First Reach Across London night walk raises £7,000"}
-    ]},
+    "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": true, "evidence": [
-      {"ref": "l11", "quote": "Rachel’s story"},
-      {"ref": "l14", "quote": "Gordon’s story"}
-    ]},
+    "ev_story": {"present": true, "evidence": [{"ref": "l11", "quote": "Rachel’s story"}, {"ref": "l14", "quote": "Gordon’s story"}]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [
-      {"ref": "b33", "quote": "Thames Reach is ranked Very Good by Best Companies to Work For."},
-      {"ref": "i14", "note": "Best Companies 'Very Good to work for 2025' one-star badge under the footer heading 'Awards and accreditation'"}
-    ]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "b33", "quote": "Thames Reach is ranked Very Good by Best Companies to Work For."}, {"ref": "i14", "note": "Best Companies 'Very Good to work for 2025' one-star badge under 'Awards and accreditation' in the footer"}]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l6", "quote": "Donate"},
-      {"ref": "b10", "quote": "Please donate to Thames Reach and help us be there for what comes next."},
-      {"ref": "l7", "quote": "Support us this Christmas"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l6", "quote": "Donate"}, {"ref": "b10", "quote": "Please donate to Thames Reach"}, {"ref": "l7", "quote": "Support us this Christmas"}]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "Run a marathon or half marathon and help end rough sleeping."},
-      {"ref": "l25", "quote": "Volunteer"},
-      {"ref": "l26", "quote": "Fundraise"}
-    ]},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b46", "quote": "Sign up to our newsletter"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "Support us this Christmas", "evidence": [
-      {"ref": "l7", "quote": "Support us this Christmas"}
-    ]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b10", "quote": "Please donate to Thames Reach"},
-      {"ref": "b35", "quote": "Support us today"}
-    ]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "b16", "quote": "Run a marathon or half marathon and help end rough sleeping."}, {"ref": "l25", "quote": "Volunteer"}, {"ref": "l26", "quote": "Fundraise"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b46", "quote": "Sign up to our newsletter"}]},
+    "primary_cta": {"value": "donate", "label": "Support us this Christmas", "evidence": [{"ref": "l7", "quote": "Support us this Christmas"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b10", "quote": "Please donate to Thames Reach"}, {"ref": "l7", "quote": "Support us this Christmas"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [
-      {"ref": "s0", "note": "split hero: a slanted photo of a man in a dark jacket fills about 42% of the width on the left; the white text panel with the 92px headline, body and button fills the larger right side"}
-    ]},
-    "hero_subject": {"value": "graphic", "evidence": [
-      {"ref": "s0", "note": "the larger right panel is type: headline 'Off the Streets. What Next?', appeal text and a yellow button"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i1", "note": "hero photo of a man with stubble in a dark jacket on a city street, the kind of person the charity serves"},
-      {"ref": "i2", "note": "Rachel smiling in a kitchen"},
-      {"ref": "i3", "note": "Gordon, a man with grey hair in a red jacket"}
-    ]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "angled photo panel filling the left half of the first screen"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "a man in a dark jacket sitting by street railings in London, looking at the camera"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "man sitting on a London street in the hero photo"}, {"ref": "i2", "note": "Rachel smiling in a kitchen"}, {"ref": "i3", "note": "Gordon in a red jacket in front of a mural"}]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The hero hangs its appeal on a government policy ('the Government has offered everyone sleeping rough a route off the streets') and positions the charity for what comes after. That framing is reactive to policy, which no code records.",
-    "A 'Do you need help?' button sits in the header beside Donate, and the footer repeats 'Do you need homelessness help?'. The page addresses people seeking services as well as donors.",
-    "Recruitment gets its own band ('Start your new career today') and 'Work for us' is in the main nav. Employer accreditations (Disability Confident, Mindful Employer, Best Companies) fill the footer 'Awards and accreditation' slot, not charity ratings.",
-    "hero_media was coded text under the split-panel rule, since the photo is about 42% of the width. A portrait of a man who appears to be a rough sleeper is still the strongest image on the first screen. The rule loses that.",
-    "says_what was coded false: the page says the charity 'supports vulnerable people' and helps 'people into a life off the streets' but never names a concrete service (outreach, hostels, housing). A screen-reader-only h1 (b8) is not visible and was not cited.",
-    "'We're here to end rough sleeping in London' reads as a mission but uses none of the listed framing words, so mission_statement was coded false."
+    "The Christmas appeal is framed around Government policy ('the Government has offered everyone sleeping rough a route off the streets') and positions the charity as what comes after.",
+    "The page never says concretely what Thames Reach does (no outreach, hostels or tenancy support named); activity is described only as 'supporting' people.",
+    "A 'Do you need help?' button sits beside Donate in the header, with a second help link in the footer, addressing people experiencing homelessness directly.",
+    "Recruitment features prominently ('Start your new career today') with employer accreditations (Best Companies, Disability Confident, Mindful Employer) under 'Awards and accreditation'.",
+    "A news teaser reports a night walk that 'raises £7,000'; I did not count this single-event total as a scale money figure."
   ]
 }

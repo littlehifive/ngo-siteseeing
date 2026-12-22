@@ -1,18 +1,14 @@
 {
  "site_id": "ibby",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
   "says_who": {
    "choice": "B",
-   "reason": "The i5 tile visible in s0 reads 'IBBY Children in Crisis Fund', naming children in crisis, a group defined by its situation, as the people the fund serves."
+   "reason": "s0 first carousel tile 'IBBY CHILDREN IN CRISIS FUND' over a photo of children names children in crisis, a group defined by situation."
   },
-  "ask_volunteer": {
+  "primary_audience": {
    "choice": "B",
-   "reason": "l11 'Scarves for IBBY' is not a volunteer or fundraise label and does not invite visitors to raise money from others; no other volunteer or fundraising invitation is on the page."
-  },
-  "hero_subject": {
-   "choice": "B",
-   "reason": "Both answers identify the i2 drawing of a cat as the hero; an animal with no people fits place, and a figurative cat is not an abstract graphic, logo, data or type."
+   "reason": "The menu and carousel (awards, national sections, Bookbird, member Login) address professionals and members of the children's book field."
   }
  }
 }

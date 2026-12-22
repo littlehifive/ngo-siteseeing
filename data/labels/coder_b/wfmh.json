@@ -1,0 +1,52 @@
+{
+  "site_id": "wfmh",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Hosting error page, not the organisation's homepage: b1 'SORRY!' and b3 'It is possible you have reached this page because:' on a cPanel default page.",
+    "excluded_as": "not_org_site"
+  },
+  "codes": {
+    "headline": {"value": "SORRY!", "evidence": [{"ref": "b1", "quote": "SORRY!"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "other", "evidence": [{"ref": "b1", "quote": "SORRY!"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "error page with only a webmaster email link and a DNS help link; no call to action"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b2", "quote": "If you are the owner of this website, please contact your hosting provider"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "large grey 'SORRY!' text over white, with a dark band of three server-error icons"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "type and icons only: error message and three circular server icons"}]},
+    "people_pictured": {"present": false, "evidence": []},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The capture is a cPanel 'Default Web Site Page' (the URL resolved to /cgi-sys/defaultwebpage.cgi), so nothing about the organisation is visible.",
+    "The page blames DNS, server misconfiguration or a server move, which suggests a hosting lapse rather than a closed organisation; the organisation may still be active elsewhere.",
+    "The page is a single 900px screen with no navigation, logos or organisational content."
+  ]
+}

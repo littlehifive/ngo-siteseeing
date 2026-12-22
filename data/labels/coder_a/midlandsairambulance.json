@@ -1,286 +1,50 @@
 {
- "site_id": "midlandsairambulance",
- "coder": "coder_a",
- "model": "Claude Sonnet",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Donor-funded service-delivery charity: b43 says the air ambulance charity receives no government funding for daily missions."
- },
- "codes": {
-  "headline": {
-   "value": "This Christmas, help us be there when every second counts.",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "This Christmas, help us be there when every second counts."
-    }
-   ]
+  "site_id": "midlandsairambulance",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded emergency medical charity: b43 says it relies entirely on local people and businesses to run its air ambulances and critical care cars."},
+  "codes": {
+    "headline": {"value": "This Christmas, help us be there when every second counts.", "evidence": [{"ref": "b17", "quote": "This Christmas, help us be there when every second counts."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b28", "quote": "reaching patients in remote areas and congested urban centers alike"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b21", "quote": "Average missions flown per year"}, {"ref": "b28", "quote": "our crews deliver critical care interventions that ground ambulances cannot provide"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b74", "quote": "Gloucestershire, Herefordshire, Shropshire, Staffordshire, West Midlands, and Worcestershire"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b26", "quote": "Our mission"}, {"ref": "b28", "quote": "We exist to bridge the gap between emergency and survival"}]},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b17", "quote": "help us be there when every second counts"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "value": "Each year it costs £20 million to maintain the three aircraft, critical care cars and the provision of a lifesaving service", "evidence": [{"ref": "b43", "quote": "Each year it costs £20 million to maintain the three aircraft"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b49", "quote": "their actions saved my life"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b48", "quote": "I remember realising that I’d lost control and that I was going to crash"}, {"ref": "l34", "quote": "READ THE FULL STORY"}]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b20", "quote": "4,000+"}, {"ref": "b21", "quote": "Average missions flown per year"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "s4", "note": "footer badge row: CQC 'Outstanding' rating badge, Investing in Volunteers mark, Institute of Fundraising"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l16", "quote": "DONATE NOW"}, {"ref": "l17", "quote": "DONATE NOW"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l23", "quote": "Volunteering"}, {"ref": "l32", "quote": "Fundraising"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b106", "quote": "Stay connected to the mission"}, {"ref": "l80", "quote": "SUBSCRIBE"}]},
+    "primary_cta": {"value": "donate", "label": "DONATE NOW", "evidence": [{"ref": "l17", "quote": "DONATE NOW"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b17", "quote": "help us be there"}, {"ref": "b30", "quote": "Ways to give"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [{"ref": "l122", "quote": "Annual Reports"}]},
+    "leadership": {"present": true, "evidence": [{"ref": "l108", "quote": "Our team"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-bleed photo of two critical care crew walking toward a red helicopter, with headline and stats over it"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "s0", "note": "two crew members in red flight suits marked Critical Care Team holding helmets"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "critical care team walking toward the helicopter"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b49", "quote": "I’m eternally grateful to everyone who helped me that day"}]}
   },
-  "says_who": {
-   "present": false,
-   "evidence": []
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b28",
-     "quote": "our crews deliver critical care interventions that ground ambulances cannot provide"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b74",
-     "quote": "across Gloucestershire, Herefordshire, Shropshire"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "Our mission"
-    },
-    {
-     "ref": "b28",
-     "quote": "We exist to bridge the gap between emergency and survival"
-    }
-   ]
-  },
-  "lead_frame": {
-   "value": "ask",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "This Christmas, help us be there when every second counts."
-    },
-    {
-     "ref": "l17",
-     "quote": "Donate now"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_money": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b43",
-     "quote": "Each year it costs £20 million"
-    }
-   ],
-   "value": "Each year it costs £20 million to maintain the three aircraft, critical care cars and the provision of a lifesaving service"
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b49",
-     "quote": "their actions saved my life"
-    }
-   ]
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b50",
-     "quote": "Kirk Williams"
-    },
-    {
-     "ref": "l34",
-     "quote": "READ THE FULL STORY"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b20",
-     "quote": "4,000+"
-    }
-   ]
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l16",
-     "quote": "DONATE NOW"
-    },
-    {
-     "ref": "l17",
-     "quote": "DONATE NOW"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l23",
-     "quote": "Volunteering"
-    },
-    {
-     "ref": "b44",
-     "quote": "Fundraising"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l80",
-     "quote": "wpforms-submit"
-    },
-    {
-     "ref": "b107",
-     "quote": "Get mission updates from the frontline."
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "l17",
-     "quote": "DONATE NOW"
-    }
-   ],
-   "label": "DONATE NOW"
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "help us be there when every second counts"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b161",
-     "quote": "Annual Reports"
-    }
-   ]
-  },
-  "leadership": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b145",
-     "quote": "Our team"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "Full-width photo of two critical care crew walking toward a red helicopter"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "workers",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "critical care team walking towards helicopter"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "critical care team walking towards helicopter"
-    },
-    {
-     "ref": "i10",
-     "note": "Kirk Williams, former patient, beside a crew member"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": false,
-   "evidence": []
-  },
-  "beneficiary_voice": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b49",
-     "quote": "I’m eternally grateful to everyone who helped me that day"
-    }
-   ]
-  }
- },
- "observations": [
-  "Hero overlays three service stats (missions per year, 365 days, 10 minute response) on a photo of the crew, framing the charity by speed of service.",
-  "Heavy cost transparency in the ask: cost per mission (£2,950 air, £288 car) and the line that it receives no government funding.",
-  "Seasonal Christmas appeal in the hero; 'Ways to give' carousel lists lottery, legacies, recycling and charity shops as giving routes.",
-  "Named crew profile cards (pilots, paramedic) are a recurring human-face section; not leadership.",
-  "Footer logo row (i20-i26) and footer links not visible in screenshot (blank), so partner logos could not be judged.",
-  "Map of six counties with county links is a regional service-area block."
- ]
+  "observations": [
+    "Cost-per-mission figures (£2,950 per air mission, £288 per car mission) and the no-government-funding statement are used as a funding appeal; no code captures unit costs or funding-model disclosure.",
+    "Hero stat strip (4,000+ missions, 365 days, 10 minutes) sits on the photo and works as an operational credibility claim.",
+    "Crew are presented by name and role with portraits in a carousel, a 'meet the staff' pattern separate from leadership.",
+    "Many revenue streams are shown as equal tiles (lottery, wills, shops, recycling, payroll giving).",
+    "Seasonal Christmas appeal drives the headline and a second hero button."
+  ]
 }

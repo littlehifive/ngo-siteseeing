@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Faith-based programme NGO: b43 says it works with partners in 45 countries on disaster response, food, water, health, education and peace."
+   "reason": "Faith-based relief, development and peace NGO: b40 says it responds to disasters and provides food, water, health and education.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Faith-based relief and development NGO: b43 says it works with partners in 45 countries to respond to disasters and provide food, water, health and education."
+   "reason": "Faith-based relief and development NGO that runs programmes: b40 'In 45 countries, we work with partners to respond to disasters; provide food, water, health and education; and promote peace'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -83,7 +85,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b43",
+      "ref": "b40",
       "quote": "respond to disasters; provide food, water, health and education; and promote peace",
       "valid": true,
       "kind": "text",
@@ -104,8 +106,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b43",
-      "quote": "respond to disasters; provide food, water, health and education",
+      "ref": "b40",
+      "quote": "respond to disasters; provide food, water, health and education; and promote peace where conflict divides",
       "valid": true,
       "kind": "text",
       "y": 2569,
@@ -130,28 +132,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
-      "quote": "British Columbia",
-      "valid": true,
-      "kind": "text",
-      "y": 2097,
-      "box": {
-       "x": 579,
-       "y": 2097,
-       "w": 102,
-       "h": 21
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b30",
+      "ref": "b27",
       "quote": "British Columbia",
       "valid": true,
       "kind": "text",
@@ -165,7 +146,42 @@
       "position": "lower"
      },
      {
-      "ref": "b37",
+      "ref": "b34",
+      "quote": "Canada",
+      "valid": true,
+      "kind": "text",
+      "y": 2097,
+      "box": {
+       "x": 1230,
+       "y": 2097,
+       "w": 48,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "British Columbia",
+      "valid": true,
+      "kind": "text",
+      "y": 2097,
+      "box": {
+       "x": 579,
+       "y": 2097,
+       "w": 102,
+       "h": 21
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b34",
       "quote": "Canada",
       "valid": true,
       "kind": "text",
@@ -222,16 +238,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l13",
+      "ref": "b16",
       "quote": "Give a gift today",
       "valid": true,
-      "kind": "link",
-      "y": 410,
+      "kind": "text",
+      "y": 407,
       "box": {
        "x": 560,
-       "y": 410,
-       "w": 96,
-       "h": 48
+       "y": 407,
+       "w": 88,
+       "h": 53
       },
       "position": "first_screen"
      }
@@ -241,6 +257,20 @@
    "coder_b": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Christmas gifts that matter",
+      "valid": true,
+      "kind": "text",
+      "y": 283,
+      "box": {
+       "x": 20,
+       "y": 283,
+       "w": 333,
+       "h": 267
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b14",
       "quote": "This Christmas, give gifts that bring joy and comfort",
@@ -252,20 +282,6 @@
        "y": 563,
        "w": 417,
        "h": 85
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l13",
-      "quote": "Give a gift today",
-      "valid": true,
-      "kind": "link",
-      "y": 410,
-      "box": {
-       "x": 560,
-       "y": 410,
-       "w": 96,
-       "h": 48
       },
       "position": "first_screen"
      }
@@ -299,7 +315,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b43",
+      "ref": "b40",
       "quote": "In 45 countries",
       "valid": true,
       "kind": "text",
@@ -321,7 +337,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b43",
+      "ref": "b40",
       "quote": "In 45 countries",
       "valid": true,
       "kind": "text",
@@ -336,16 +352,15 @@
      },
      {
       "ref": "b43",
-      "quote": "45 Countries",
-      "reanchored_from": "b46",
+      "quote": "45",
       "valid": true,
       "kind": "text",
-      "y": 2569,
+      "y": 2830,
       "box": {
-       "x": 775,
-       "y": 2569,
-       "w": 425,
-       "h": 101
+       "x": 195,
+       "y": 2830,
+       "w": 85,
+       "h": 103
       },
       "position": "lower"
      }
@@ -428,7 +443,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b48",
+      "ref": "b45",
       "quote": "353",
       "valid": true,
       "kind": "text",
@@ -443,15 +458,15 @@
      },
      {
       "ref": "b49",
-      "quote": "Partners",
+      "quote": "1,150",
       "valid": true,
       "kind": "text",
-      "y": 2930,
+      "y": 2830,
       "box": {
-       "x": 489,
-       "y": 2930,
-       "w": 68,
-       "h": 26
+       "x": 1077,
+       "y": 2830,
+       "w": 159,
+       "h": 103
       },
       "position": "lower"
      }
@@ -463,12 +478,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b48",
-      "quote": "353 Partners",
-      "span": [
-       "b48",
-       "b49"
-      ],
+      "ref": "b45",
+      "quote": "353",
       "valid": true,
       "kind": "text",
       "y": 2830,
@@ -476,17 +487,13 @@
        "x": 489,
        "y": 2830,
        "w": 128,
-       "h": 126
+       "h": 103
       },
       "position": "lower"
      },
      {
-      "ref": "b52",
-      "quote": "1,150 Workers",
-      "span": [
-       "b52",
-       "b53"
-      ],
+      "ref": "b49",
+      "quote": "1,150",
       "valid": true,
       "kind": "text",
       "y": 2830,
@@ -494,7 +501,7 @@
        "x": 1077,
        "y": 2830,
        "w": 159,
-       "h": 126
+       "h": 103
       },
       "position": "lower"
      }
@@ -558,8 +565,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
-      "quote": "Now I feel more strong, more confident",
+      "ref": "b25",
+      "quote": "\"Now I feel more strong, more confident\"",
       "valid": true,
       "kind": "text",
       "y": 2018,
@@ -572,7 +579,7 @@
       "position": "lower"
      },
      {
-      "ref": "b36",
+      "ref": "b33",
       "quote": "A birthday that keeps giving back",
       "valid": true,
       "kind": "text",
@@ -593,7 +600,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
+      "ref": "b25",
       "quote": "\"Now I feel more strong, more confident\"",
       "valid": true,
       "kind": "text",
@@ -603,6 +610,20 @@
        "y": 2018,
        "w": 322,
        "h": 26
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i2",
+      "note": "story-card photo of a family of four by a lake, tagged Migration and Refugees, British Columbia",
+      "valid": true,
+      "kind": "image",
+      "y": 1601,
+      "box": {
+       "x": 544,
+       "y": 1601,
+       "w": 621,
+       "h": 402
       },
       "position": "lower"
      }
@@ -617,9 +638,24 @@
   "ev_activity_numbers": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b47",
+      "quote": "452",
+      "valid": true,
+      "kind": "text",
+      "y": 2830,
+      "box": {
+       "x": 783,
+       "y": 2830,
+       "w": 128,
+       "h": 103
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -627,9 +663,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "ev_outcome_numbers": {
    "coder_a": {
@@ -670,7 +704,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b110",
+      "ref": "b107",
       "quote": "Partners",
       "valid": true,
       "kind": "text",
@@ -684,16 +718,16 @@
       "position": "lower"
      },
      {
-      "ref": "i11",
-      "note": "Accord Network logo in footer partner row",
+      "ref": "b109",
+      "quote": "Go to Accord network",
       "valid": true,
-      "kind": "image",
-      "y": 5277,
+      "kind": "text",
+      "y": 5309,
       "box": {
-       "x": 170,
-       "y": 5277,
-       "w": 125,
-       "h": 35
+       "x": 154,
+       "y": 5309,
+       "w": 165,
+       "h": 24
       },
       "position": "lower"
      }
@@ -703,64 +737,19 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b110",
-      "quote": "Partners",
-      "valid": true,
-      "kind": "text",
-      "y": 5252,
-      "box": {
-       "x": 154,
-       "y": 5252,
-       "w": 188,
-       "h": 70
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i11",
-      "note": "Accord Network logo in the footer partners row",
-      "valid": true,
-      "kind": "image",
-      "y": 5277,
-      "box": {
-       "x": 170,
-       "y": 5277,
-       "w": 125,
-       "h": 35
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i14",
-      "note": "Cooperation Canada logo in the footer partners row",
-      "valid": true,
-      "kind": "image",
-      "y": 5277,
-      "box": {
-       "x": 745,
-       "y": 5277,
-       "w": 145,
-       "h": 50
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ratings_awards": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i13",
-      "note": "Better Business Bureau Accredited Charity seal in footer",
+      "ref": "i12",
+      "note": "Better Business Bureau Accredited Charity seal in the footer logo row",
       "valid": true,
       "kind": "image",
       "y": 5277,
@@ -773,16 +762,30 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "Charity Watch logo",
+      "ref": "b113",
+      "quote": "Go to Better Business Bureau",
       "valid": true,
-      "kind": "image",
-      "y": 5277,
+      "kind": "text",
+      "y": 5324,
       "box": {
-       "x": 1190,
-       "y": 5277,
-       "w": 35,
-       "h": 35
+       "x": 699,
+       "y": 5324,
+       "w": 225,
+       "h": 24
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b119",
+      "quote": "Go to Charity Watch",
+      "valid": true,
+      "kind": "text",
+      "y": 5309,
+      "box": {
+       "x": 1284,
+       "y": 5309,
+       "w": 153,
+       "h": 24
       },
       "position": "lower"
      }
@@ -794,8 +797,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i13",
-      "note": "Better Business Bureau Accredited Charity seal in footer row",
+      "ref": "i12",
+      "note": "Better Business Bureau 'Accredited Charity' seal in the footer logo strip",
       "valid": true,
       "kind": "image",
       "y": 5277,
@@ -808,8 +811,8 @@
       "position": "lower"
      },
      {
-      "ref": "i16",
-      "note": "Charity Watch logo in footer row",
+      "ref": "i15",
+      "note": "Charity Watch logo linking to MCC's rating page",
       "valid": true,
       "kind": "image",
       "y": 5277,
@@ -822,8 +825,8 @@
       "position": "lower"
      },
      {
-      "ref": "i12",
-      "note": "Charity Intelligence Canada logo in footer row",
+      "ref": "i11",
+      "note": "Charity Intelligence Canada logo",
       "valid": true,
       "kind": "image",
       "y": 5277,
@@ -882,30 +885,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l7",
-      "quote": "Give",
+      "ref": "b16",
+      "quote": "Give a gift today",
       "valid": true,
-      "kind": "link",
-      "y": 49,
+      "kind": "text",
+      "y": 407,
       "box": {
-       "x": 1134,
-       "y": 49,
-       "w": 77,
-       "h": 46
+       "x": 560,
+       "y": 407,
+       "w": 88,
+       "h": 53
       },
       "position": "first_screen"
      },
      {
-      "ref": "l13",
-      "quote": "Give a gift today",
+      "ref": "b11",
+      "quote": "Give",
       "valid": true,
-      "kind": "link",
-      "y": 410,
+      "kind": "text",
+      "y": 59,
       "box": {
-       "x": 560,
-       "y": 410,
-       "w": 96,
-       "h": 48
+       "x": 1155,
+       "y": 59,
+       "w": 35,
+       "h": 26
       },
       "position": "first_screen"
      }
@@ -945,16 +948,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b62",
-      "quote": "Give Today",
+      "ref": "b57",
+      "quote": "Give a gift where needed most",
       "valid": true,
       "kind": "text",
-      "y": 4115,
+      "y": 4059,
       "box": {
-       "x": 788,
-       "y": 4115,
-       "w": 123,
-       "h": 36
+       "x": 155,
+       "y": 4059,
+       "w": 512,
+       "h": 183
       },
       "position": "lower"
      }
@@ -1095,16 +1098,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
+      "ref": "b16",
       "quote": "Give a gift today",
       "valid": true,
-      "kind": "link",
-      "y": 410,
+      "kind": "text",
+      "y": 407,
       "box": {
        "x": 560,
-       "y": 410,
-       "w": 96,
-       "h": 48
+       "y": 407,
+       "w": 88,
+       "h": 53
       },
       "position": "first_screen"
      }
@@ -1131,7 +1134,7 @@
      },
      {
       "ref": "s0",
-      "note": "large yellow circle button 'Give a gift today' on the edge of the hero photo",
+      "note": "large yellow circle 'Give a gift today' on the photo edge, first in reading order; the 'Browse the guide' pill below goes to the same Christmas gift catalogue",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1168,6 +1171,20 @@
        "h": 85
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "Give a gift today",
+      "valid": true,
+      "kind": "text",
+      "y": 407,
+      "box": {
+       "x": 560,
+       "y": 407,
+       "w": 88,
+       "h": 53
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1176,32 +1193,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "Christmas gifts that matter",
+      "ref": "s0",
+      "note": "Christmas gift-catalogue appeal with two giving buttons, a Give menu button and a shopping cart",
       "valid": true,
-      "kind": "text",
-      "y": 283,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 20,
-       "y": 283,
-       "w": 333,
-       "h": 267
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b60",
-      "quote": "Give a gift where needed most",
-      "valid": true,
-      "kind": "text",
-      "y": 4059,
-      "box": {
-       "x": 155,
-       "y": 4059,
-       "w": 512,
-       "h": 183
-      },
-      "position": "lower"
      }
     ],
     "value": "donors"
@@ -1266,7 +1269,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Photo of a smiling boy holding a rooster fills right two-thirds of first screen",
+      "note": "photo of a smiling boy holding a rooster, right 60% of the first screen, beside a green text panel",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1286,7 +1289,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "photo of a smiling boy holding a rooster, right ~60% of the first screen beside a green text panel",
+      "note": "large photo filling the right two-thirds of the hero",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1309,16 +1312,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "A smiling kid holds a rooster",
+      "ref": "s0",
+      "note": "smiling child holding a rooster",
       "valid": true,
-      "kind": "image",
-      "y": 110,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 553,
-       "y": 110,
-       "w": 887,
-       "h": 648
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1330,7 +1333,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "boy holding a rooster, presented as a recipient of gift animals",
+      "note": "a smiling boy holding a rooster, the kind of gift the catalogue offers",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1367,8 +1370,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i3",
-      "note": "family of four",
+      "ref": "i2",
+      "note": "family of four in front of evergreens",
       "valid": true,
       "kind": "image",
       "y": 1601,
@@ -1402,8 +1405,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i20",
-      "note": "family of three with a toddler sitting in a tent",
+      "ref": "i19",
+      "note": "family with a toddler sitting in a tent",
       "valid": true,
       "kind": "image",
       "y": 903,
@@ -1412,6 +1415,20 @@
        "y": 903,
        "w": 565,
        "h": 380
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i2",
+      "note": "family of four by a lake",
+      "valid": true,
+      "kind": "image",
+      "y": 1601,
+      "box": {
+       "x": 544,
+       "y": 1601,
+       "w": 621,
+       "h": 402
       },
       "position": "lower"
      }
@@ -1429,7 +1446,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "boy holding a rooster, appears about 10",
+      "note": "smiling boy holding a rooster",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1442,16 +1459,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "i3",
-      "note": "family with a small child",
+      "ref": "i5",
+      "note": "young girl holding two buckets of water",
       "valid": true,
       "kind": "image",
-      "y": 1601,
+      "y": 2368,
       "box": {
-       "x": 544,
-       "y": 1601,
-       "w": 621,
-       "h": 402
+       "x": 155,
+       "y": 2368,
+       "w": 570,
+       "h": 424
       },
       "position": "lower"
      }
@@ -1464,7 +1481,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "boy who appears about 10-12 holding a rooster",
+      "note": "boy who appears about 10 to 12",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1477,7 +1494,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "i20",
+      "ref": "i19",
       "note": "toddler on a parent's lap in a tent",
       "valid": true,
       "kind": "image",
@@ -1491,16 +1508,16 @@
       "position": "lower"
      },
      {
-      "ref": "i3",
-      "note": "family photo with two young children",
+      "ref": "i5",
+      "note": "young girl carrying two buckets of water",
       "valid": true,
       "kind": "image",
-      "y": 1601,
+      "y": 2368,
       "box": {
-       "x": 544,
-       "y": 1601,
-       "w": 621,
-       "h": 402
+       "x": 155,
+       "y": 2368,
+       "w": 570,
+       "h": 424
       },
       "position": "lower"
      }
@@ -1517,8 +1534,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
-      "quote": "Now I feel more strong, more confident",
+      "ref": "b25",
+      "quote": "\"Now I feel more strong, more confident\"",
       "valid": true,
       "kind": "text",
       "y": 2018,
@@ -1538,7 +1555,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
+      "ref": "b25",
       "quote": "\"Now I feel more strong, more confident\"",
       "valid": true,
       "kind": "text",
@@ -1562,20 +1579,20 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a seasonal gift-catalogue promotion (Christmas gifts, a gift guide, giving form with $50/$100/$250), not the general mission.",
-   "Faith framing: tagline 'Relief, development and peace in the name of Christ' and 'sharing God's love' in the intro.",
-   "Stats strip: countries, partners, projects, workers, with no people-reached figure.",
-   "Footer 'Partners' row mixes a network, rating bodies and a BBB seal; ratings and partners are not separable.",
-   "Featured stories carousel names places in Canada and BC, so the stories are domestic as well as overseas.",
-   "Unattributed quote used as a story title (b28) coded as beneficiary_voice; 452 projects not coded as activity numbers."
+   "Seasonal gift-guide appeal (Christmas gifts that fund goods such as livestock) dominates the hero; the ask is framed as giving a gift to a loved one.",
+   "Religious framing is explicit in the tagline, the impact blurb ('in the name of Christ', 'follows Christ's example') and the 100 years sharing God's love.",
+   "Four-figure counter strip (countries, partners, projects, workers) in large type is a distinctive stats display.",
+   "Footer logo row mixes network memberships (Accord, Cooperation Canada, CCCC) with charity raters (BBB, Charity Watch, Charity Intelligence), under one 'Partners' heading.",
+   "Dual-country structure (US regional and Canadian provincial offices) is shown in the footer; featured stories are Canadian.",
+   "80 carousel text blocks omitted; only the visible story slide was coded."
   ],
   "coder_b": [
-   "Strong Christian framing throughout: 'sharing God's love', footer tagline 'in the name of Christ', a Church Resources link.",
-   "The hero is a seasonal Christmas gift catalogue with a shopping cart icon in the nav: giving presented as buying symbolic gifts (animals) for loved ones.",
-   "In-kind and material-aid channels sit beside cash giving: 'Make kits & comforters' and MCC Thrift shops.",
-   "The stats row counts projects (452) next to countries, partners and workers; no code covers a project count, so I did not count it as an activity number.",
-   "The footer lists regional offices across the US and Canadian provinces, signalling a binational, constituency-based structure; a safeguarding 'Report abuse or concerns' link is also in the footer.",
-   "Borderline calls: 'Advocacy initiatives' under Get involved coded as an action ask; the story card quote 'Now I feel more strong, more confident' coded as both a story and a beneficiary voice though no speaker is named."
+   "Giving is framed as shopping: a Christmas gift catalogue leads the page and the header carries a shopping-cart icon beside the Give button.",
+   "Faith framing runs through the page ('sharing God's love', 'in the name of Christ', Church Resources, MCC Thrift shops) alongside relief and peacebuilding.",
+   "A stats band lists 45 countries, 353 partners, 452 projects and 1,150 workers; the project count was not coded as an activity number because projects are not outputs delivered.",
+   "The footer logo strip mixes rating seals (BBB, Charity Watch, Charity Intelligence) with sector memberships (Accord Network, Cooperation Canada, CCCC) under a 'Partners' heading that is not visible on screen; it was coded as ratings only.",
+   "The footer lists US regional and Canadian provincial offices, showing a binational supporter base.",
+   "Get involved offers in-kind volunteering ('Make kits & comforters') beside volunteering and advocacy."
   ]
  },
  "models": {

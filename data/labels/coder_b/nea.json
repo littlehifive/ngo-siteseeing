@@ -1,0 +1,105 @@
+{
+  "site_id": "nea",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "UK fuel poverty charity: b22 calls it 'the national fuel poverty charity' and the page offers an energy and benefits helpline (b38) alongside a donation appeal."},
+  "codes": {
+    "headline": {"value": "Give the gift of warmth", "evidence": [{"ref": "b14", "quote": "Give the gift of warmth"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "l23", "quote": "DONATE TO HELP FAMILIES IN FUEL POVERTY"},
+      {"ref": "b51", "quote": "We directly support people in fuel poverty."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "Call us: Energy and Benefits help"},
+      {"ref": "b74", "quote": "Our package of education resources is developed and delivered by experienced teachers."},
+      {"ref": "b77", "quote": "Get help from our energy advisers by calling our Energy Advice and Support Service"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "l12", "quote": "NORTHERN IRELAND"},
+      {"ref": "l11", "quote": "CYMRU"},
+      {"ref": "b22", "quote": "We’ve worked across England, Wales, and Northern Ireland"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b14", "quote": "Give the gift of warmth"},
+      {"ref": "b15", "quote": "Will you give the gift of warmth this winter?"}
+    ]},
+    "claim_reach": {"present": true, "value": "Number of people we helped last year 31,872", "evidence": [
+      {"ref": "b31", "quote": "Number of people we helped last year 31,872"}
+    ]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "for over 40 years"},
+      {"ref": "b27", "quote": "Fighting fuel poverty for over 40 years"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b33", "quote": "How much money we’ve helped people access £8,200,000"},
+      {"ref": "l20", "quote": "OUR IMPACTS ON CLIENTS’ LIVES"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b33", "quote": "How much money we’ve helped people access £8,200,000"}
+    ]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b85", "quote": "Warm Homes, Healthy Futures wins national Collaboration Award"},
+      {"ref": "i26", "note": "footer Cyber Essentials certification badge"},
+      {"ref": "i23", "note": "footer BSI certification mark"}
+    ]},
+    "press": {"present": true, "evidence": [
+      {"ref": "l21", "quote": "AS SEEN ON BBC, ITV, CHANNEL 4, SKY AND MORE"},
+      {"ref": "b35", "quote": "Number of times we’ve been featured in the media 2,700+"}
+    ]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l5", "quote": "DONATE"},
+      {"ref": "l13", "quote": "DONATE"},
+      {"ref": "b15", "quote": "Will you give the gift of warmth this winter?"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l63", "quote": "Subscribe to our Newsletter"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
+      {"ref": "l13", "quote": "DONATE"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b13", "quote": "WINTER APPEAL 2026"},
+      {"ref": "l13", "quote": "DONATE"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [
+      {"ref": "s0", "note": "full-width hero slider with previous/next arrows and three dots at lower right"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i27", "note": "dimmed photo of a child in a blue jumper with a hand on a misted window, framed by the winter warmth appeal"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i27", "note": "hero photo of a child at a cold window"},
+      {"ref": "i4", "note": "collage including a speaker on a conference screen and staff at an advice stand"},
+      {"ref": "i9", "note": "adviser handing a support pack to a client"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i27", "note": "young child seen from behind at a window in the hero"},
+      {"ref": "i13", "note": "woman holding a toddler by a radiator"},
+      {"ref": "i16", "note": "school children watching an education expert's model"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A 'We've updated our Privacy Policy' pop-up covers the centre of the first screen on load; treated like a cookie notice and ignored, and the hero behind it was coded.",
+    "A stats band headed 'The difference we made last year' mixes people helped, money accessed for clients and media mentions (2,700+), treating press exposure as an achievement.",
+    "Direct-service access is very prominent: a header 'Get Help' button, four help channels (phone, webchat, online forms, BSL video) and a scrolling bar of emergency numbers (Gas Emergency, Power Cut, Samaritans).",
+    "The award teaser concerns a partnership programme ('Warm Homes, Healthy Futures') rather than NEA alone; coded ratings_awards true.",
+    "A banner for the organisation's own annual conference and exhibition sits just below the hero, addressing practitioners and partners alongside the donor appeal.",
+    "Nation-specific sections (Cymru, Northern Ireland) sit in the main menu, signalling devolved operations."
+  ]
+}

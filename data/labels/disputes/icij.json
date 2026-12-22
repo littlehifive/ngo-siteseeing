@@ -1,0 +1,77 @@
+{
+ "site_id": "icij",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "How Beijing’s Africa ambitions, financed by China’s mega banks, triggered a crisis in Zambia",
+      "valid": true,
+      "y": 2495,
+      "position": "lower"
+     },
+     {
+      "ref": "b69",
+      "quote": "Amazon mining boss wanted by Brazil",
+      "valid": true,
+      "y": 2495,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b131",
+      "quote": "ICIJ members and partners honored with top journalism prize",
+      "valid": true,
+      "y": 4422,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "news front page: the lead photo (about 500x280 px) and four small thumbnails together cover well under a third of the first screen; headlines and text dominate",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large photo of officials at a podium beside an 'Anti-Scam Surge' sign, left half",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

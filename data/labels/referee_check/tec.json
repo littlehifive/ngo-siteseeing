@@ -1,18 +1,14 @@
 {
- "site_id": "tec",
- "model": "Claude Sonnet",
- "decisions": {
-  "mission_statement": {
-   "choice": "A",
-   "reason": "b66 frames 'our purpose' with the explicit word and goes on to state what TEC protects."
-  },
-  "ev_activity_numbers": {
-   "choice": "A",
-   "reason": "b10 'more than 100 victorious campaigns' and i18 '47 brands from 58 locations' are counts of campaigns run and samples taken."
-  },
-  "hero_subject": {
-   "choice": "A",
-   "reason": "s0 shows a protester with a megaphone under 'taking action', which is campaigning imagery."
+  "site_id": "tec",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "A",
+      "reason": "b10 'defending parks and bushland', b29 'protecting koalas and forests' and b39 'Sydney's critical Koala populations' name a specific animal and habitat group, which counts for environmental charities."
+    },
+    "ask_action": {
+      "choice": "A",
+      "reason": "b105 'We need your voice!' and l69 'stop koala habitat clearing' ask visitors to act on an issue."
+    }
   }
- }
 }

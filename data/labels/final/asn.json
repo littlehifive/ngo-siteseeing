@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b11 says it provides information on clinics and travel and financial help for abortion access.",
-   "coder_b": "Programme-delivery charity: b11 says it gives people information and financial help to reach abortion care; it funds individuals, not organisations."
+   "coder_a": "Programme-delivery charity: b11 says it provides clinic and travel information and financial help to people who need an abortion in Europe.",
+   "coder_b": "Direct-service charity: b11 says it provides information on clinics, travel and accommodation and financial assistance to people who need an abortion."
   }
  },
  "codes": {
@@ -77,7 +77,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "our network of supporters provides financial assistance to help with costs",
+     "quote": "We provide information on clinics, travel and accommodation",
      "kind": "text",
      "box": {
       "x": 320,
@@ -243,25 +243,19 @@
    "evidence": []
   },
   "partner_logos": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "i3-i5 BPAS, MSI and NUPAS logos with descriptions are shown together as the partner clinics.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_a",
    "present": true,
    "position": "lower",
    "evidence": [
     {
      "ref": "i3",
-     "note": "BPAS, MSI Reproductive Choices and NUPAS logos with descriptions, a row of referral clinics",
-     "kind": "image",
-     "box": {
-      "x": 327,
-      "y": 1696,
-      "w": 246,
-      "h": 91
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i3",
-     "note": "BPAS logo, first of a row of three abortion-provider logos with descriptions",
+     "note": "BPAS logo",
      "kind": "image",
      "box": {
       "x": 327,
@@ -407,14 +401,14 @@
    "label": "How we can help",
    "evidence": [
     {
-     "ref": "b15",
+     "ref": "l14",
      "quote": "How we can help",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 449,
-      "y": 702,
-      "w": 130,
-      "h": 18
+      "x": 424,
+      "y": 684,
+      "w": 180,
+      "h": 55
      },
      "position": "first_screen"
     },
@@ -429,18 +423,6 @@
       "h": 55
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "two equal outlined buttons under the intro, red 'How we can help' on the left and purple 'Donate' on the right; the red one is left-placed and higher contrast",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -448,6 +430,30 @@
    "status": "agreed",
    "value": "service_users",
    "evidence": [
+    {
+     "ref": "b11",
+     "quote": "helps people who need to access a safe abortion",
+     "kind": "text",
+     "box": {
+      "x": 320,
+      "y": 308,
+      "w": 797,
+      "h": 69
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l3",
+     "quote": "Get Help",
+     "kind": "link",
+     "box": {
+      "x": 1002,
+      "y": 37,
+      "w": 118,
+      "h": 55
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "b13",
      "quote": "Get Help",
@@ -463,30 +469,6 @@
     {
      "ref": "b14",
      "quote": "Find out how ASN works and what help we may be able to offer you.",
-     "kind": "text",
-     "box": {
-      "x": 320,
-      "y": 612,
-      "w": 364,
-      "h": 44
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b13",
-     "quote": "Get Help",
-     "kind": "text",
-     "box": {
-      "x": 465,
-      "y": 552,
-      "w": 97,
-      "h": 28
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b14",
-     "quote": "what help we may be able to offer you",
      "kind": "text",
      "box": {
       "x": 320,
@@ -522,7 +504,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "white page with a bold headline and paragraph text, no image",
+     "note": "white page with large bold heading and body text, no image",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -534,7 +516,7 @@
     },
     {
      "ref": "s0",
-     "note": "headline, two paragraphs and two button panels on white; no image on the first screen",
+     "note": "centred headline and paragraphs on white with outlined buttons; no image",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -548,11 +530,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "none",
+   "value": "graphic",
    "evidence": [
     {
      "ref": "s0",
-     "note": "no dominant visual",
+     "note": "type on white background",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -564,7 +546,7 @@
     },
     {
      "ref": "s0",
-     "note": "text only, no visual",
+     "note": "type on a white field; the only images are the logo and the top edge of the strategic plan cover at the fold",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -597,25 +579,24 @@
  },
  "observations": {
   "coder_a": [
-   "Very short, text-only page with a blunt headline ('We fund abortions') and two equal-weight paths: Get Help and Support Us.",
-   "Language selector at the top; the page serves people who need to travel across borders.",
-   "Referral logos (BPAS, MSI, NUPAS) are other providers with their own descriptions, not funders; coded partner_logos as a judgement call.",
-   "Strategic plan cover shown as the main lower content; slogan 'Abortion care. Everywhere, for everyone.' appears only inside that image.",
-   "No photos of people anywhere on the page."
+   "Blunt, service-first headline ('We fund abortions') with two parallel buttons, Get Help and Donate, serving two audiences in equal weight.",
+   "Page is very short and text-only on the first screen; no photographs and no people pictured anywhere.",
+   "Lists other abortion care providers (BPAS, MSI, NUPAS) as referral options rather than as funders; a referral directory is not captured by the codebook.",
+   "Strategic plan presented with a cover image as the one organisational document on the page.",
+   "Inclusion statement ('we don't ask clients how they got pregnant') is a trust cue aimed at service users."
   ],
   "coder_b": [
-   "The first screen is split evenly between two audiences, 'Get Help' for clients and 'Support Us' for donors, each with its own button; a dual-audience layout no code captures.",
-   "The homepage points to other providers (BPAS, MSI, NUPAS) with their own taglines and URLs, effectively a referral directory; I coded them as partner_logos, but they may be service options, not credibility signals.",
-   "A non-judgment statement ('we don't ask clients how they got pregnant or why they want abortions') addresses service users' fears directly.",
-   "The main content block below the fold is the organisation's 2026-2028 Strategic Plan cover and link; strategy documents have no code.",
-   "Very short, text-only homepage with no photos, numbers or stories, perhaps for discretion given the sensitive service.",
-   "A language chooser sits beside the Donate and Get Help buttons, reflecting clients travelling from several countries."
+   "The first screen splits into two equal paths, 'Get Help' for clients and 'Support Us' for donors, so the page serves both audiences side by side.",
+   "Logos of BPAS, MSI Reproductive Choices and NUPAS appear with service descriptions and links, as signposts to abortion providers; I did not code them as partner logos.",
+   "The page has no photographs at all, a plain text-only design that may reflect discretion for clients.",
+   "The 2026-2028 Strategic Plan cover is the main mid-page item, with the slogan 'Abortion care. Everywhere, for everyone.'",
+   "A language selector and a separate shop site sit in the header; the stated reach figure (1000+ people a year) is only in the meta description, not on the page."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

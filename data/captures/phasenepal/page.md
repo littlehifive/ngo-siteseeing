@@ -5,7 +5,7 @@
 - title: Home - PHASE Nepal
 - html lang: en-US
 - page height: 4388 px (first screen is y < 900)
-- captured: 2026-12-22T00:02:51+00:00
+- captured: 2026-12-22T04:04:41+00:00
 - 4 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/phasenepal/seg/)

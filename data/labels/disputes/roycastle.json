@@ -1,23 +1,27 @@
 {
  "site_id": "roycastle",
  "disputes": {
-  "ask_action": {
-   "question": "Does the homepage ask visitors to take advocacy action?",
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
    "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
     "present": true,
     "evidence": [
      {
-      "ref": "l27",
-      "quote": "Help us spread the word →",
+      "ref": "b62",
+      "quote": "75% of those diagnosed through screening have early stage lung cancer",
+      "span": [
+       "b62",
+       "b63"
+      ],
       "valid": true,
-      "y": 2974,
+      "y": 4564,
       "position": "lower"
      }
     ]
-   },
-   "B": {
-    "present": false,
-    "evidence": []
    }
   }
  }

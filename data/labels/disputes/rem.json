@@ -1,0 +1,85 @@
+{
+ "site_id": "rem",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "RESOURCE EXTRACTION MONITORING",
+      "valid": true,
+      "y": 334,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Monitoring resources, pioneering tools to strengthen enforcement and green practices",
+      "valid": true,
+      "y": 388,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Monitoring resources, pioneering tools to strengthen enforcement and green practices",
+      "valid": true,
+      "y": 388,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b57",
+      "quote": "REM trained over 15 years the 3 organisations currently leading IFM",
+      "valid": true,
+      "y": 3770,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "objects",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "pile of cut timber logs",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "place",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "stacked cut logs, a deforestation scene with no people",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

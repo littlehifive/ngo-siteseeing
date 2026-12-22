@@ -1,8 +1,8 @@
 {
   "site_id": "amnesty",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
   "scope": {"in_scope": true, "reason": "Human rights advocacy NGO: b28 'a global movement of more than 10 million people ... who campaign to end abuses of human rights'."},
   "codes": {
     "headline": {"value": "Taliban must halt forced evictions in Kabul", "evidence": [{"ref": "b10", "quote": "Taliban must halt forced evictions in Kabul"}]},
@@ -10,7 +10,7 @@
     "says_what": {"present": true, "evidence": [{"ref": "b28", "quote": "who campaign to end abuses of human rights"}, {"ref": "b37", "quote": "Amnesty International briefing to the UN Security Council on the situation in Gaza"}]},
     "says_where": {"present": true, "evidence": [{"ref": "b10", "quote": "forced evictions in Kabul"}, {"ref": "b13", "quote": "Kabul, Afghanistan"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "problem", "evidence": [{"ref": "b10", "quote": "Taliban must halt forced evictions in Kabul"}, {"ref": "b11", "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue"}]},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b10", "quote": "Taliban must halt forced evictions in Kabul"}, {"ref": "b11", "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue alongside arbitrary arrest and detention"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": true, "value": "in over 150 countries and territories", "evidence": [{"ref": "b28", "quote": "in over 150 countries and territories"}]},
     "claim_age": {"present": true, "evidence": [{"ref": "b41", "quote": "Since 1961"}]},
@@ -27,25 +27,24 @@
     "endorsement": {"present": false, "evidence": []},
     "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "DONATE NOW"}]},
     "ask_action": {"present": true, "evidence": [{"ref": "b14", "quote": "Take action now and make a difference"}, {"ref": "l13", "quote": "ACT NOW"}]},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "b47", "quote": "Write a letter, volunteer, donate"}, {"ref": "l51", "quote": "Volunteer"}]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l51", "quote": "Volunteer"}]},
     "ask_newsletter": {"present": false, "evidence": []},
     "primary_cta": {"value": "learn", "label": "READ MORE", "evidence": [{"ref": "l10", "quote": "READ MORE"}]},
-    "primary_audience": {"value": "supporters", "evidence": [{"ref": "b14", "quote": "Take action now and make a difference"}, {"ref": "l13", "quote": "ACT NOW"}]},
+    "primary_audience": {"value": "supporters", "evidence": [{"ref": "b14", "quote": "Take action now and make a difference"}, {"ref": "s0", "note": "petition cards begin at the fold under the take-action heading; Donate Now and Get Involved in the menu"}]},
     "financials": {"present": true, "evidence": [{"ref": "l43", "quote": "Finances"}]},
     "annual_report": {"present": true, "evidence": [{"ref": "l47", "quote": "Annual report archive"}]},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i10", "note": "full-width aerial photo of a Kabul neighbourhood behind the headline"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "i10", "note": "homes and streets of Omid-e Sabz township, Kabul, with no people visible"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "portrait of Rokiatou Doumbia on a petition card"}, {"ref": "i3", "note": "portrait of Imaan Mazari-Hazir and Hadi Ali Chattha"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "s1", "note": "Gaza news tile, middle of the second news row: a woman carrying a baby and a small child walking past rubble"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i10", "note": "full-width photo of a hillside neighbourhood in Kabul behind the headline"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "i10", "note": "homes and infrastructure of Omid-e Sabz township, Kabul, no people visible"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "portrait of Rokiatou Doumbia on a petition card, top edge visible at the fold"}, {"ref": "i3", "note": "portrait of Imaan and Hadi on a petition card"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "s1", "note": "Gaza news photo, centre of the lower news row: a small child walking beside a woman carrying a baby through rubble"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Four petition cards for named individuals at risk ('Free Rokiatou Doumbia', 'Where is Humphrey Polepole?') put individual case advocacy right below the hero; a code separating case-based petitions from issue campaigns may be useful.",
-    "The hero is a news-style demand addressed to a government ('Taliban must halt...') with a Read More button; the ask to the visitor comes in the next section, not in the hero.",
-    "The hero photo has a visible photo caption and credit ('© Jawad'); visible photo credits and captions are not captured.",
-    "Scale is told through the membership movement ('more than 10 million people') rather than people helped; no beneficiary counts appear.",
-    "The latest-news grid names five countries in its headlines (Ecuador, El Salvador, Venezuela, Gaza, Saudi Arabia), showing global breadth through news rather than a list of programmes.",
-    "Volunteer only links to a careers subdomain; the 'Join' footer link points to membership, which none of the ask codes covers."
+    "The hero is a news demand addressed to a government ('Taliban must halt...'), not a message about the organisation.",
+    "Directly under the hero, Write for Rights petition cards put named individuals at risk ('Free ...', 'Where is ...?') with Act Now buttons.",
+    "The organisation frames itself as a movement of people ('more than 10 million people') rather than a service provider.",
+    "Populations are named only inside news items (Shia-Hazara residents, women searchers of missing persons), so says_who was coded false.",
+    "A 'Trending topics' row sorts content by issue (Technology, Discrimination, Death Penalty)."
   ]
 }

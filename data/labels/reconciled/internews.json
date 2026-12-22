@@ -1,0 +1,1455 @@
+{
+ "site_id": "internews",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme NGO supporting local media and information sources: b26 says it trains and mentors journalists, b20 says it supports independent newsrooms.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Media-development NGO delivering programmes: b20 'We support independent newsrooms and local media in the hardest places to get information'.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Information is Everywhere.",
+      "valid": true,
+      "kind": "text",
+      "y": 222,
+      "box": {
+       "x": 86,
+       "y": 222,
+       "w": 521,
+       "h": 181
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Trust isn’t.",
+      "valid": true,
+      "kind": "text",
+      "y": 415,
+      "box": {
+       "x": 185,
+       "y": 415,
+       "w": 380,
+       "h": 101
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Information is Everywhere. Trust isn’t.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Information is Everywhere. Trust isn’t.",
+      "span": [
+       "b8",
+       "b9"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 222,
+      "box": {
+       "x": 86,
+       "y": 222,
+       "w": 521,
+       "h": 294
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Information is Everywhere. Trust isn’t.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Information is Everywhere. Trust isn’t."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "independent newsrooms and local media",
+      "valid": true,
+      "kind": "text",
+      "y": 2282,
+      "box": {
+       "x": 778,
+       "y": 2282,
+       "w": 548,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "people and organizations making a positive impact on the news and information landscape in their communities",
+      "valid": true,
+      "kind": "text",
+      "y": 851,
+      "box": {
+       "x": 29,
+       "y": 851,
+       "w": 580,
+       "h": 77
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "independent newsrooms and local media in the hardest places to get information",
+      "valid": true,
+      "kind": "text",
+      "y": 2282,
+      "box": {
+       "x": 778,
+       "y": 2282,
+       "w": 548,
+       "h": 77
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "journalists and information providers in underserved communities",
+      "valid": true,
+      "kind": "text",
+      "y": 2847,
+      "box": {
+       "x": 778,
+       "y": 2847,
+       "w": 517,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "We train and mentor journalists and information providers in underserved communities",
+      "valid": true,
+      "kind": "text",
+      "y": 2847,
+      "box": {
+       "x": 778,
+       "y": 2847,
+       "w": 517,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "We partner with communities to identify who people actually trust, the information they want and need, and then invest in the trustworthy places and platforms they already turn to.",
+      "valid": true,
+      "kind": "text",
+      "y": 536,
+      "box": {
+       "x": 86,
+       "y": 536,
+       "w": 578,
+       "h": 130
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b26",
+      "quote": "We train and mentor journalists and information providers in underserved communities to cover the environment more effectively",
+      "valid": true,
+      "kind": "text",
+      "y": 2847,
+      "box": {
+       "x": 778,
+       "y": 2847,
+       "w": 517,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "civil war in South Sudan displaced hundreds of thousands",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "US Programs",
+      "valid": true,
+      "kind": "text",
+      "y": 2517,
+      "box": {
+       "x": 778,
+       "y": 2517,
+       "w": 457,
+       "h": 32
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b31",
+      "quote": "When civil war in South Sudan displaced hundreds of thousands into UN protection sites in 2014",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Narikoso village on Fiji's Ono Island",
+      "valid": true,
+      "kind": "text",
+      "y": 3684,
+      "box": {
+       "x": 432,
+       "y": 3684,
+       "w": 231,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Information is Everywhere.",
+      "valid": true,
+      "kind": "text",
+      "y": 222,
+      "box": {
+       "x": 86,
+       "y": 222,
+       "w": 521,
+       "h": 181
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Trust isn’t.",
+      "valid": true,
+      "kind": "text",
+      "y": 415,
+      "box": {
+       "x": 185,
+       "y": 415,
+       "w": 380,
+       "h": 101
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Information is Everywhere. Trust isn’t.",
+      "span": [
+       "b8",
+       "b9"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 222,
+      "box": {
+       "x": 86,
+       "y": 222,
+       "w": 521,
+       "h": 294
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "status": "agreed",
+   "value": "problem"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "in more than 100 countries",
+      "valid": true,
+      "kind": "text",
+      "y": 1319,
+      "box": {
+       "x": 317,
+       "y": 1319,
+       "w": 799,
+       "h": 130
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "in more than 100 countries"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "in more than 100 countries",
+      "valid": true,
+      "kind": "text",
+      "y": 1319,
+      "box": {
+       "x": 317,
+       "y": 1319,
+       "w": 799,
+       "h": 130
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "in more than 100 countries"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "in more than 100 countries"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "For 40+ years",
+      "valid": true,
+      "kind": "text",
+      "y": 1319,
+      "box": {
+       "x": 317,
+       "y": 1319,
+       "w": 799,
+       "h": 130
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "For 40+ years",
+      "valid": true,
+      "kind": "text",
+      "y": 1319,
+      "box": {
+       "x": 317,
+       "y": 1319,
+       "w": 799,
+       "h": 130
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "76% started washing their hands more often",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Within two months the Prime Minister had inaugurated the relocation site",
+      "valid": true,
+      "kind": "text",
+      "y": 3684,
+      "box": {
+       "x": 432,
+       "y": 3684,
+       "w": 231,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "Among regular listeners, 76% started washing their hands more often and 68% stopped bathing in drainage ditches.",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Within two months the Prime Minister had inaugurated the relocation site, and the first families moved to safety.",
+      "valid": true,
+      "kind": "text",
+      "y": 3684,
+      "box": {
+       "x": 432,
+       "y": 3684,
+       "w": 231,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "76% started washing their hands more often and 68% stopped bathing in drainage ditches",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "76% started washing their hands more often and 68% stopped bathing in drainage ditches",
+      "valid": true,
+      "kind": "text",
+      "y": 3373,
+      "box": {
+       "x": 1066,
+       "y": 3373,
+       "w": 292,
+       "h": 423
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b37",
+      "quote": "Internews equipment was the first that crossed the Ukrainian border and arrived in occupied Kherson.",
+      "valid": true,
+      "kind": "text",
+      "y": 4553,
+      "box": {
+       "x": 271,
+       "y": 4553,
+       "w": 723,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b37",
+      "quote": "Internews equipment was the first that crossed the Ukrainian border and arrived in occupied Kherson.",
+      "valid": true,
+      "kind": "text",
+      "y": 4553,
+      "box": {
+       "x": 271,
+       "y": 4553,
+       "w": 723,
+       "h": 44
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b38",
+      "quote": "Oksana Romaniuk, Director of the Institute of Mass Information, Ukraine",
+      "valid": true,
+      "kind": "text",
+      "y": 4612,
+      "box": {
+       "x": 271,
+       "y": 4612,
+       "w": 502,
+       "h": 18
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 70,
+      "box": {
+       "x": 1291,
+       "y": 70,
+       "w": 120,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 70,
+      "box": {
+       "x": 1291,
+       "y": 70,
+       "w": 120,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l26",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 5015,
+      "box": {
+       "x": 1190,
+       "y": 5015,
+       "w": 62,
+       "h": 27
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "Join our mailing list.",
+      "valid": true,
+      "kind": "text",
+      "y": 545,
+      "box": {
+       "x": 1116,
+       "y": 545,
+       "w": 178,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l23",
+      "quote": "NEWSLETTER SIGN UP",
+      "valid": true,
+      "kind": "link",
+      "y": 4962,
+      "box": {
+       "x": 551,
+       "y": 4962,
+       "w": 337,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "Join our mailing list.",
+      "valid": true,
+      "kind": "text",
+      "y": 545,
+      "box": {
+       "x": 1116,
+       "y": 545,
+       "w": 178,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l28",
+      "quote": "SIGN UP",
+      "valid": true,
+      "kind": "link",
+      "y": 740,
+      "box": {
+       "x": 1116,
+       "y": 740,
+       "w": 226,
+       "h": 61
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l23",
+      "quote": "NEWSLETTER SIGN UP",
+      "valid": true,
+      "kind": "link",
+      "y": 4962,
+      "box": {
+       "x": 551,
+       "y": 4962,
+       "w": 337,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 70,
+      "box": {
+       "x": 1291,
+       "y": 70,
+       "w": 120,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 70,
+      "box": {
+       "x": 1291,
+       "y": 70,
+       "w": 120,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "We partner with communities to identify who people actually trust",
+      "valid": true,
+      "kind": "text",
+      "y": 536,
+      "box": {
+       "x": 86,
+       "y": 536,
+       "w": 578,
+       "h": 130
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "We support independent newsrooms and local media",
+      "valid": true,
+      "kind": "text",
+      "y": 2282,
+      "box": {
+       "x": 778,
+       "y": 2282,
+       "w": 548,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "We partner with communities",
+      "valid": true,
+      "kind": "text",
+      "y": 536,
+      "box": {
+       "x": 86,
+       "y": 536,
+       "w": 578,
+       "h": 130
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "How Do We Know It’s Working?",
+      "valid": true,
+      "kind": "text",
+      "y": 3202,
+      "box": {
+       "x": 144,
+       "y": 3202,
+       "w": 528,
+       "h": 147
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "institutions"
+   },
+   "status": "agreed",
+   "value": "institutions"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 4989,
+      "box": {
+       "x": 1190,
+       "y": 4989,
+       "w": 87,
+       "h": 27
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 4989,
+      "box": {
+       "x": 1190,
+       "y": 4989,
+       "w": 87,
+       "h": 27
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "very large headline text on the left; a small photo strip on the right covers well under a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large headline and paragraph fill the left half; a photo strip at upper right and a partly visible photo at lower right together cover well under a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "agreed",
+   "value": "text"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "photo of a roundtable discussion in front of a UNHCR banner; a mailing-list pop-up covers its lower right corner",
+      "valid": true,
+      "kind": "image",
+      "y": 324,
+      "box": {
+       "x": 799,
+       "y": 324,
+       "w": 476,
+       "h": 317
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "photo strip at upper right: people at a radio discussion around a table under a UNHCR banner, chalkboard listing stories and reporters",
+      "valid": true,
+      "kind": "image",
+      "y": 324,
+      "box": {
+       "x": 799,
+       "y": 324,
+       "w": 476,
+       "h": 317
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "people in a discussion in front of a UNHCR banner",
+      "valid": true,
+      "kind": "image",
+      "y": 324,
+      "box": {
+       "x": 799,
+       "y": 324,
+       "w": 476,
+       "h": 317
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "people seated at a table in a radio discussion, upper right of first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 324,
+      "box": {
+       "x": 799,
+       "y": 324,
+       "w": 476,
+       "h": 317
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "women and a man with a microphone on a yellow mat, lower right of first screen",
+      "valid": true,
+      "kind": "image",
+      "y": 732,
+      "box": {
+       "x": 720,
+       "y": 732,
+       "w": 720,
+       "h": 461
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "women and children sitting on a mat during a radio interview, visible at the bottom of s0",
+      "valid": true,
+      "kind": "image",
+      "y": 732,
+      "box": {
+       "x": 720,
+       "y": 732,
+       "w": 720,
+       "h": 461
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "schoolgirls sitting against a wall",
+      "valid": true,
+      "kind": "image",
+      "y": 1711,
+      "box": {
+       "x": 950,
+       "y": 1711,
+       "w": 230,
+       "h": 178
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i5",
+      "note": "young boy in a sports jersey beside a speaker box",
+      "valid": true,
+      "kind": "image",
+      "y": 1770,
+      "box": {
+       "x": 144,
+       "y": 1770,
+       "w": 288,
+       "h": 178
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "children around a red three-wheeled vehicle in a camp",
+      "valid": true,
+      "kind": "image",
+      "y": 3372,
+      "box": {
+       "x": 778,
+       "y": 3372,
+       "w": 230,
+       "h": 435
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Homepage is organised around a 'how do we know it's working' section with three short outcome vignettes (a refugee camp, a Fijian village, flooding in Kentucky), each a community case rather than a named individual.",
+   "Includes a US-focused programme alongside international ones, so the 'where' is both global and domestic.",
+   "A mailing-list pop-up and a site-launch banner ('Welcome to our new website') sit on the first screen; the pop-up covers less than half so the page behind was coded.",
+   "Rotating quote carousel at the bottom contains a partner testimonial; a Next/Previous control is visible.",
+   "The headline is a two-part play on words with the second part highlighted in a filled box."
+  ],
+  "coder_b": [
+   "A site-wide banner announces the new website and links to an archived copy of the old one.",
+   "The homepage has a dedicated 'How Do We Know It’s Working?' section: three narrative case vignettes (South Sudan, Fiji, Kentucky) each headed by an outcome slogan, linking to a full impact framework.",
+   "A mailing-list pop-up sits on the first screen; coded behind it because it covers well under half the screen.",
+   "Strong method framing ('listen-first approach', 'We do not force a one-size-fits-all media solution') positions the approach against top-down media aid.",
+   "The single testimonial is from a Ukrainian partner institute's director; coded as endorsement, though the institute may also be a recipient of Internews support.",
+   "Programmes are presented as sub-brands with their own domains (Listening Post Collective, Earth Journalism Network)."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

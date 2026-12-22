@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Grantmaking foundation: b15 'Grants may be made for activities...' and b12 'We also fund the conservation of chapels'; its main work is funding other organisations."
+   "reason": "Grantmaking trust: b9 and b12 say it incorporates the Case Fund and funds chapel conservation, and the menu offers 'Apply for a grant'.",
+   "excluded_as": "foundation"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Grantmaking foundation: b12 'We also fund the conservation of chapels', b15 'Grants may be made for activities which enhance and sustain the liberal religious cause', and the menu leads with 'Apply for a grant'."
+   "reason": "Grantmaking trust for liberal religion: nav 'Apply for a grant' and b15 'Grants may be made for activities which enhance and sustain the liberal religious cause' make grants its main work.",
+   "excluded_as": "foundation"
   },
   "status": "agreed",
   "in_scope": false
@@ -84,7 +86,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "We also fund the conservation of chapels of historical and architectural importance",
+      "quote": "We also fund the conservation of chapels of historical and architectural importance.",
       "valid": true,
       "kind": "text",
       "y": 798,
@@ -116,20 +118,6 @@
        "h": 33
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b15",
-      "quote": "Grants may be made for activities which enhance and sustain the liberal religious cause",
-      "valid": true,
-      "kind": "text",
-      "y": 1037,
-      "box": {
-       "x": 178,
-       "y": 1037,
-       "w": 485,
-       "h": 51
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -159,9 +147,24 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Read more about our Vision & Values",
+      "valid": true,
+      "kind": "link",
+      "y": 853,
+      "box": {
+       "x": 544,
+       "y": 853,
+       "w": 352,
+       "h": 49
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -184,7 +187,9 @@
     "present": true,
     "position": "one_click"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
   },
   "lead_frame": {
    "coder_a": {
@@ -221,20 +226,6 @@
        "y": 617,
        "w": 586,
        "h": 57
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b11",
-      "quote": "We promote public interest and personal scholarship in contemporary issues in liberal religion.",
-      "valid": true,
-      "kind": "text",
-      "y": 704,
-      "box": {
-       "x": 174,
-       "y": 704,
-       "w": 1091,
-       "h": 74
       },
       "position": "first_screen"
      }
@@ -606,18 +597,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l9",
-      "quote": "Apply for a Grant",
+      "ref": "l5",
+      "quote": "Apply for a grant",
       "valid": true,
       "kind": "link",
-      "y": 1107,
+      "y": 89,
       "box": {
-       "x": 339,
-       "y": 1107,
-       "w": 184,
-       "h": 46
+       "x": 863,
+       "y": 89,
+       "w": 176,
+       "h": 60
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -640,23 +631,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "l9",
-      "quote": "Apply for a Grant",
+      "ref": "b15",
+      "quote": "Grants may be made for activities which enhance and sustain the liberal religious cause",
       "valid": true,
-      "kind": "link",
-      "y": 1107,
+      "kind": "text",
+      "y": 1037,
       "box": {
-       "x": 339,
-       "y": 1107,
-       "w": 184,
-       "h": 46
+       "x": 178,
+       "y": 1037,
+       "w": 485,
+       "h": 51
       },
       "position": "lower"
      }
     ],
-    "value": "service_users"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -715,7 +707,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "wide group photo of about twenty adults outdoors, caption bar 'Incorporating the Case Fund & the John Gregson Trust'",
+      "note": "wide outdoor group photo of about twenty people with a dog, caption strip along the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -735,7 +727,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "wide group photo of about 22 adults and a dog posing outdoors under a blue sky, filling the hero band",
+      "note": "wide group photo filling the hero band under the menu, about 1200x400",
       "valid": true,
       "kind": "image",
       "y": 149,
@@ -759,7 +751,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "group portrait, presumably trustees and staff of the Trust (unlabelled)",
+      "note": "casually dressed group posing outdoors; role not stated",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -772,29 +764,30 @@
       "position": "first_screen"
      }
     ],
-    "value": "officials"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "posed group of adults gathered outdoors; no caption says who they are",
+      "ref": "s0",
+      "note": "posed group of about twenty adults and a dog outdoors; no caption says who they are",
       "valid": true,
-      "kind": "image",
-      "y": 149,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 120,
-       "y": 149,
-       "w": 1200,
-       "h": 400
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "crowd_action"
+    "value": "people_other"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "people_other"
   },
   "people_pictured": {
    "coder_a": {
@@ -802,7 +795,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "group photo of adults in the hero",
+      "note": "group photo of about twenty adults",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -823,7 +816,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "group photo of about 22 adults posing outdoors",
+      "note": "posed group photo of about twenty adults outdoors",
       "valid": true,
       "kind": "image",
       "y": 149,
@@ -880,17 +873,16 @@
  },
  "observations": {
   "coder_a": [
-   "Funder-facing homepage: grants and projects boxes at the bottom, with an 'Apply for a Grant' button as the only action.",
-   "Liberal religion focus; the group photo is unlabelled so who they are is a guess (trustees or grantees).",
-   "'Read more about our Vision & Values' links to the About page; not coded as mission_statement because the label does not use the listed mission or vision wording alone.",
-   "Two sister trusts (Case Fund, John Gregson Trust) each with a charity number in the footer."
+   "Very short single-screen homepage: a group photo, two sentences of purpose and two cards (Grants, Projects).",
+   "Both charity registration numbers are shown in the footer; they are regulator registrations, not coded as credibility.",
+   "The group photo is presumably trustees or staff, but no caption says so."
   ],
   "coder_b": [
-   "Very short homepage (about 1,500 px): a welcome line, two purpose sentences, then two cards (Grants, Projects) and the footer.",
-   "The hero photo of a posed adult group has no caption, so it is unclear whether they are trustees, staff or event participants; hero_subject coded crowd_action as a gathering, with low confidence.",
-   "The tagline 'Incorporating the Case Fund & the John Gregson Trust' and two charity numbers in the footer show an umbrella of merged funds, a structure no code records.",
-   "Religious niche (liberal religion, chapel conservation) with a 'Funding stories' menu item: a grantmaker framing stories around its grantees.",
-   "Counted 'Read more about our Vision & Values' as a one-click mission link because the label names the vision, though the target is /about-us/."
+   "Two-track model shown as equal cards: 'Grants' for others and 'Projects' the trusts initiate themselves; I coded it a foundation because grantmaking leads the menu, but the projects strand makes it a borderline case.",
+   "The trust presents itself as an umbrella of three funds ('Incorporating the Case Fund & the John Gregson Trust'), and the footer lists two registered charity numbers side by side.",
+   "Mission-like content is reached through a hero button 'Read more about our Vision & Values' that targets /about-us/; I counted it as a one-click mission link because the label names the vision.",
+   "No donation, volunteer or newsletter ask of any kind: the page addresses grant applicants and the denomination rather than donors, consistent with an endowed trust.",
+   "The menu item 'Funding stories' presents grantee stories as the trust's evidence, but no story is shown on the homepage."
   ]
  },
  "models": {

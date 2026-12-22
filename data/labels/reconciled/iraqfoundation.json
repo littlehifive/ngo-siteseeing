@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Non-profit NGO running democracy and human rights programmes in Iraq: b9 'a non-profit, non-governmental organization established by Iraqi expatriates in 1991'."
+   "reason": "Democracy and human rights NGO: b9 says it promotes democracy and human rights and works in Iraq, with offices in Washington DC and Baghdad.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Democracy and human-rights NGO despite the 'Foundation' name (not a grantmaker): b9 'IF is a non-profit, non-governmental organization' whose mission is 'to promote democracy and human rights' in Iraq."
+   "reason": "Democracy and human rights NGO: b9 'a non-profit, non-governmental organization' whose mission is to promote democracy and human rights in Iraq, with an office in Baghdad.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -64,24 +66,9 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b22",
-      "quote": "training program focused on politically empowering young women",
-      "valid": true,
-      "kind": "text",
-      "y": 2567,
-      "box": {
-       "x": 91,
-       "y": 2567,
-       "w": 1254,
-       "h": 216
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -104,31 +91,14 @@
     "present": true,
     "position": "first_screen"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "status": "dispute"
   },
   "says_what": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b22",
-      "quote": "launched an interactive map to monitor violations against female candidates",
-      "valid": true,
-      "kind": "text",
-      "y": 2567,
-      "box": {
-       "x": 91,
-       "y": 2567,
-       "w": 1254,
-       "h": 216
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -136,7 +106,9 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "says_where": {
    "coder_a": {
@@ -164,8 +136,36 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b8",
+      "quote": "Iraq Foundation",
+      "valid": true,
+      "kind": "text",
+      "y": 160,
+      "box": {
+       "x": 320,
+       "y": 160,
+       "w": 443,
+       "h": 96
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b9",
       "quote": "facilitate the recovery of Iraq",
+      "valid": true,
+      "kind": "text",
+      "y": 519,
+      "box": {
+       "x": 320,
+       "y": 519,
+       "w": 688,
+       "h": 157
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "its office in Baghdad",
       "valid": true,
       "kind": "text",
       "y": 519,
@@ -225,7 +225,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l37",
+      "ref": "l36",
       "quote": "Mission",
       "valid": true,
       "kind": "link",
@@ -299,16 +299,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b9",
-      "quote": "IF is an independent, nonpartisan, nonsectarian, and non-ethnic organization",
+      "ref": "s0",
+      "note": "organisation name as hero title over a photo, with a 30th anniversary badge and mission paragraph",
       "valid": true,
-      "kind": "text",
-      "y": 519,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 320,
-       "y": 519,
-       "w": 688,
-       "h": 157
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -376,7 +376,7 @@
      },
      {
       "ref": "i2",
-      "note": "30th year anniversary ribbon graphic on the hero",
+      "note": "30th anniversary ribbon graphic in the hero",
       "valid": true,
       "kind": "image",
       "y": 388,
@@ -397,7 +397,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "'30th year ANNIVERSARY' ribbon badge in the hero",
+      "note": "'30th year Anniversary' ribbon badge in the hero",
       "valid": true,
       "kind": "image",
       "y": 388,
@@ -468,24 +468,9 @@
   "outcome_claim": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b22",
-      "quote": "This initiative has led to real change",
-      "valid": true,
-      "kind": "text",
-      "y": 2567,
-      "box": {
-       "x": 91,
-       "y": 2567,
-       "w": 1254,
-       "h": 216
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -493,29 +478,16 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b14",
-      "quote": "to discuss her journey in advancing women’s rights, justice, and leadership in Iraq",
-      "valid": true,
-      "kind": "text",
-      "y": 1293,
-      "box": {
-       "x": 733,
-       "y": 1293,
-       "w": 659,
-       "h": 408
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -523,7 +495,9 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -698,9 +672,24 @@
   "ask_newsletter": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b50",
+      "quote": "Subscribe",
+      "valid": true,
+      "kind": "text",
+      "y": 5471,
+      "box": {
+       "x": 947,
+       "y": 5471,
+       "w": 106,
+       "h": 36
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -708,9 +697,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "primary_cta": {
    "coder_a": {
@@ -750,20 +737,6 @@
        "h": 76
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "outlined 'GET INVOLVED' button with arrow at the lower left of the hero, the only button on the first screen; it leads to the contact page",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "join",
@@ -779,7 +752,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "The mission of the Iraq Foundation (IF) is to promote democracy and human rights",
+      "quote": "to promote democracy and human rights, and to facilitate the recovery of Iraq",
       "valid": true,
       "kind": "text",
       "y": 519,
@@ -798,32 +771,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "Latest News",
+      "ref": "s0",
+      "note": "first screen gives the name, anniversary badge and mission paragraph with a single Get Involved button; no donate or service offer",
       "valid": true,
-      "kind": "text",
-      "y": 1111,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 629,
-       "y": 1111,
-       "w": 183,
-       "h": 37
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
-     },
-     {
-      "ref": "b30",
-      "quote": "Iraq Foundation Sample Projects/Activities",
-      "valid": true,
-      "kind": "text",
-      "y": 3820,
-      "box": {
-       "x": 372,
-       "y": 3820,
-       "w": 696,
-       "h": 46
-      },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "general"
@@ -870,7 +829,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l38",
+      "ref": "l37",
       "quote": "Leadership",
       "valid": true,
       "kind": "link",
@@ -891,7 +850,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l38",
+      "ref": "l37",
       "quote": "Leadership",
       "valid": true,
       "kind": "link",
@@ -918,7 +877,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "three slide dots at lower left of the hero over a full-bleed photo",
+      "note": "full-bleed photo of a group of women with three slide dots at bottom left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -938,7 +897,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero photo slide with three slide dots at the bottom left, under a blue header",
+      "note": "photo slide filling the hero with three slide dots at bottom left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -947,20 +906,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i23",
-      "note": "current slide: photo of about fifteen women in headscarves posing in a meeting room",
-      "valid": true,
-      "kind": "image",
-      "y": 145,
-      "box": {
-       "x": 240,
-       "y": 145,
-       "w": 1200,
-       "h": 830
       },
       "position": "first_screen"
      }
@@ -976,7 +921,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "group photo of about a dozen women in headscarves posing in a training room",
+      "note": "group photo of women standing in a training room, banner with Arabic text behind them",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -995,16 +940,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i23",
-      "note": "group of Iraqi women standing together in a training or meeting room with Arabic banners behind them, presented as programme participants",
+      "ref": "s0",
+      "note": "group of Iraqi women in headscarves posing in a training room",
       "valid": true,
-      "kind": "image",
-      "y": 145,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 240,
-       "y": 145,
-       "w": 1200,
-       "h": 830
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1020,7 +965,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "group of women in the hero photo",
+      "note": "hero photo of a group of women in a room",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1031,34 +976,6 @@
        "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "poster with a portrait of Dhefaf Al-Jarah",
-      "valid": true,
-      "kind": "image",
-      "y": 1179,
-      "box": {
-       "x": 91,
-       "y": 1179,
-       "w": 617,
-       "h": 617
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "group photo of workshop participants in the projects gallery",
-      "valid": true,
-      "kind": "image",
-      "y": 3864,
-      "box": {
-       "x": -785,
-       "y": 3864,
-       "w": 1000,
-       "h": 563
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1068,16 +985,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i23",
-      "note": "hero photo of a group of women in a meeting room",
+      "ref": "s0",
+      "note": "group photo of women in a training room, hero",
       "valid": true,
-      "kind": "image",
-      "y": 145,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 240,
-       "y": 145,
-       "w": 1200,
-       "h": 830
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      },
@@ -1096,16 +1013,16 @@
       "position": "lower"
      },
      {
-      "ref": "s2",
-      "note": "'Sample Projects/Activities' gallery: large group photo of officials and women at an Iraq Foundation event, with a strip of event thumbnails below",
+      "ref": "i4",
+      "note": "large group photo of men and women at a project event",
       "valid": true,
-      "kind": "segment",
-      "y": 2700,
+      "kind": "image",
+      "y": 3895,
       "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
+       "x": -98,
+       "y": 3895,
+       "w": 1637,
+       "h": 500
       },
       "position": "lower"
      }
@@ -1126,13 +1043,26 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "s2",
+      "note": "project gallery thumbnails at the bottom of the segment; the seventh thumbnail shows a row of young children",
+      "valid": true,
+      "kind": "segment",
+      "y": 2700,
+      "box": {
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1154,19 +1084,19 @@
  },
  "observations": {
   "coder_a": [
-   "Most of the page is one long interview with the president of a different Iraqi foundation (reposted from UN Women Iraq), not the organisation's own news.",
-   "The Subscribe block in the footer shows a raw shortcode '[mailpoet_form id=1]' with no working form, so no newsletter signup is coded.",
-   "The Get Involved button leads only to the contact page; there is no donate path at all.",
-   "A '30th year anniversary' ribbon graphic sits on top of the hero photo, mixing age claim and mission text on the first screen.",
-   "Gallery of nine project photos is a carousel of sample activities with no captions."
+   "The Latest News feed is a long interview with the president of a different organisation (the Iraqi Foundation for Democracy and Human Rights Reinforcement), whose claims about trainees winning seats are not the Iraq Foundation's; not coded as outcome or story.",
+   "The newsletter block renders as raw plugin code ('[mailpoet_form id=1]'); coded as present because the heading 'Subscribe' is visible.",
+   "'Get involved' goes to the contact page, not a donation or volunteer page.",
+   "A 30th-anniversary ribbon graphic sits in the hero; the 'Sample Projects/Activities' gallery is photos with no captions.",
+   "Several menu items ('About', 'Our Work') all point to the homepage, so the nav gives little content."
   ],
   "coder_b": [
-   "The only news item is a long reposted UN Women interview with the president of a similarly named but different organisation (the Iraqi Foundation for Democracy and Human Rights Reinforcement); I did not use its activity or outcome claims for the Iraq Foundation, but a visitor could easily read them as the host's.",
-   "The hero states the organisation's independence ('independent, nonpartisan, nonsectarian, and non-ethnic') and its founders ('established by Iraqi expatriates'): diaspora origin and neutrality framing are not captured by any code.",
-   "A '30th year ANNIVERSARY' badge is drawn over the hero photo, while the footer copyright still reads 2023; anniversary branding is a recurring first-screen device.",
-   "The footer 'Subscribe' heading shows a broken shortcode '[mailpoet_form id=\"1\"]' instead of a form, so ask_newsletter is false; broken or placeholder elements are not coded anywhere.",
-   "A 'Sample Projects/Activities' photo gallery shows events with no captions; the work is shown only through uncaptioned photos, so says_what stays false despite eleven project slides.",
-   "The gallery thumbnails are too small to judge ages; one may include young people, but I could not see anyone clearly under 13."
+   "The only news item is a full UN Women interview with the president of a differently named group, the Iraqi Foundation for Democracy and Human Rights Reinforcement; its activity and outcome claims (trainees winning seats) were not credited to the Iraq Foundation.",
+   "The footer 'Subscribe' column shows a raw shortcode '[mailpoet_form id=”1″]' instead of a form, so ask_newsletter was coded false.",
+   "The nav items About and Our Work both link to the homepage itself; the real About pages are reachable only from footer Quick Links.",
+   "The self-description stresses neutrality ('independent, nonpartisan, nonsectarian, and non-ethnic') and diaspora origin ('established by Iraqi expatriates').",
+   "Signs of a dated site: a 30th-anniversary badge (founded 1991) and a 2023 copyright line.",
+   "says_who rests on 'Iraq, its people, and its civic institutions', a whole national population plus civic bodies; borderline."
   ]
  },
  "models": {

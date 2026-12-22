@@ -1,6 +1,32 @@
 {
  "site_id": "actade",
  "disputes": {
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "through generating innovative policy ideas and policy alternatives",
+      "valid": true,
+      "y": 1047,
+      "position": "lower"
+     },
+     {
+      "ref": "b34",
+      "quote": "during our national stakeholder dialogue",
+      "valid": true,
+      "y": 2242,
+      "position": "lower"
+     }
+    ]
+   }
+  },
   "primary_audience": {
    "question": "Who does the homepage mainly address?",
    "A": {
@@ -8,7 +34,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "public policy challenges",
+      "quote": "generating innovative policy ideas and policy alternatives",
       "valid": true,
       "y": 1047,
       "position": "lower"
@@ -18,6 +44,13 @@
    "B": {
     "value": "general",
     "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Who we are",
+      "valid": true,
+      "y": 984,
+      "position": "lower"
+     },
      {
       "ref": "b23",
       "quote": "News and Updates",

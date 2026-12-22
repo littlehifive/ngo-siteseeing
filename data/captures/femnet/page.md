@@ -6,7 +6,7 @@
 - meta description: The African Women's Development and Communication Network
 - html lang: en-US
 - page height: 5296 px (first screen is y < 900)
-- captured: 2026-12-21T23:56:30+00:00
+- captured: 2026-12-22T03:59:15+00:00
 
 ## Segments (screenshots in data/raw/femnet/seg/)
 

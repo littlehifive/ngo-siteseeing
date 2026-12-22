@@ -6,7 +6,7 @@
 - meta description: United Cerebral Palsy is an affiliate network dedicated to helping individuals with cerebral palsy, their families, and their communities.
 - html lang: en-US
 - page height: 4347 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:05+00:00
+- captured: 2026-12-22T04:09:45+00:00
 - 6 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/ucp/seg/)

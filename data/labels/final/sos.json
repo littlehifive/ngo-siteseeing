@@ -1,19 +1,13 @@
 {
  "site_id": "sos",
  "scope": {
+  "in_scope": false,
+  "status": "agreed",
   "reasons": {
-   "coder_a": "Faith-based non-profit that runs programmes: b105 and b106 say it offers free meditation classes and retreats through 3,500 centres.",
-   "coder_b": "Religious movement built around a guru: b114 says it 'is headed by world-renowned spiritual Master' Sant Rajinder Singh Ji Maharaj, and the page is mostly his talks and teachings on God-realisation, with meditation centres instead of social programmes."
+   "coder_a": "Spiritual organisation whose main work is spiritual teaching: b92 says it is dedicated to transforming lives through meditation, and b101 says it is headed by a spiritual master; content is talks, God and the soul.",
+   "coder_b": "Spiritual ministry whose main work is religious teaching: b92 'a spiritual organization dedicated to transforming lives through meditation', headed by a spiritual Master (b101)."
   },
-  "referees": {
-   "referee": "A",
-   "check": "B"
-  },
-  "in_scope": true,
-  "status": "uncertain",
-  "split": true,
-  "reason": "The coders disagreed, and so did the two referees.",
-  "note": "scope uncertain; counted as in scope"
+  "excluded_as": "congregation"
  },
  "codes": {
   "headline": {
@@ -22,7 +16,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "carousel slide text drawn in the image, right of the guru photo: 'Melbourne Tour / Calm Your Mind, Awaken Your Spirit'",
+     "note": "carousel slide text drawn in the hero image, upper right: 'Melbourne Tour / Calm Your Mind, Awaken Your Spirit'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -34,7 +28,7 @@
     },
     {
      "ref": "s0",
-     "note": "large white script text drawn in the hero image, centre right, under 'Melbourne Tour'",
+     "note": "script text drawn in the hero slide image, right of centre, under 'Melbourne Tour'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -58,7 +52,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b50",
+     "ref": "b37",
      "quote": "Learn simple meditation techniques you can start using today.",
      "kind": "text",
      "box": {
@@ -70,19 +64,19 @@
      "position": "lower"
     },
     {
-     "ref": "b50",
-     "quote": "Learn simple meditation techniques you can start using today.",
+     "ref": "b92",
+     "quote": "It offers programs and events, including online and in-person programs focused on meditation and spirituality.",
      "kind": "text",
      "box": {
-      "x": 294,
-      "y": 2837,
-      "w": 234,
-      "h": 101
+      "x": 144,
+      "y": 6963,
+      "w": 1081,
+      "h": 77
      },
      "position": "lower"
     },
     {
-     "ref": "b106",
+     "ref": "b93",
      "quote": "more than 3,500 meditation centers across the world where free meditation classes and meditation retreats are offered",
      "kind": "text",
      "box": {
@@ -98,46 +92,10 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "slide text 'Sofitel, Melbourne'",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b40",
-     "quote": "Kashipur, Uttarakhand (India)",
-     "kind": "text",
-     "box": {
-      "x": 164,
-      "y": 2185,
-      "w": 639,
-      "h": 96
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "s0",
-     "note": "hero image text: 'Melbourne Tour ... Monday, December 28th 2026, 5:00 PM, Sofitel, Melbourne'",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b40",
+     "ref": "b32",
      "quote": "During a spiritual program in Kashipur, Uttarakhand (India)",
      "kind": "text",
      "box": {
@@ -149,14 +107,38 @@
      "position": "lower"
     },
     {
-     "ref": "b83",
-     "quote": "Three-Day Spiritual Program in Linz, Austria",
+     "ref": "b32",
+     "quote": "During a spiritual program in Kashipur, Uttarakhand (India)",
+     "kind": "text",
+     "box": {
+      "x": 164,
+      "y": 2185,
+      "w": 639,
+      "h": 96
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b70",
+     "quote": "Concludes Three-Day Spiritual Program in Linz, Austria",
      "kind": "text",
      "box": {
       "x": 994,
       "y": 4863,
       "w": 302,
       "h": 156
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b94",
+     "quote": "Science of Spirituality International Meditation Center, located in Lisle Illinois USA",
+     "kind": "text",
+     "box": {
+      "x": 144,
+      "y": 7136,
+      "w": 1135,
+      "h": 50
      },
      "position": "lower"
     }
@@ -174,7 +156,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "slide announcing the Melbourne Tour talk on 28 December with a Register Now button",
+     "note": "carousel slide for a Melbourne tour event on 28 December 2026 with a Register Now button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -186,7 +168,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero slide advertises a dated Melbourne Tour talk ('Calm Your Mind, Awaken Your Spirit', 28 December 2026, Sofitel Melbourne) with a Register Now button",
+     "note": "hero slide announces 'Melbourne Tour', Monday December 28th 2026, 5:00 PM, Sofitel Melbourne, with Register Now",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -212,7 +194,7 @@
    "value": "more than 3,500 meditation centers across the world",
    "evidence": [
     {
-     "ref": "b106",
+     "ref": "b93",
      "quote": "more than 3,500 meditation centers across the world",
      "kind": "text",
      "box": {
@@ -224,7 +206,7 @@
      "position": "lower"
     },
     {
-     "ref": "b106",
+     "ref": "b93",
      "quote": "more than 3,500 meditation centers across the world",
      "kind": "text",
      "box": {
@@ -334,33 +316,63 @@
    "evidence": []
   },
   "primary_cta": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "get_help",
+   "label": "Register Now",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "white 'Register Now' button in the hero slide, drawn in the image",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "white 'Register Now' button drawn in the Melbourne Tour slide, right of centre",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "primary_audience": {
    "status": "agreed",
    "value": "service_users",
    "evidence": [
     {
-     "ref": "b106",
-     "quote": "free meditation classes and meditation retreats are offered",
+     "ref": "b3",
+     "quote": "Public Talks & Schedule",
      "kind": "text",
      "box": {
-      "x": 144,
-      "y": 7063,
-      "w": 1118,
-      "h": 50
+      "x": 419,
+      "y": 12,
+      "w": 160,
+      "h": 27
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "b5",
+     "quote": "Find Center",
+     "kind": "text",
+     "box": {
+      "x": 1266,
+      "y": 12,
+      "w": 81,
+      "h": 27
+     },
+     "position": "first_screen"
     },
     {
      "ref": "l5",
@@ -375,16 +387,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b50",
-     "quote": "Learn simple meditation techniques you can start using today.",
-     "kind": "text",
+     "ref": "l7",
+     "quote": "Find Events",
+     "kind": "link",
      "box": {
-      "x": 294,
-      "y": 2837,
-      "w": 234,
-      "h": 101
+      "x": 1092,
+      "y": 12,
+      "w": 80,
+      "h": 32
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -406,8 +418,20 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b114",
-     "quote": "The organization is headed by world-renowned spiritual Master and meditation teacher Sant Rajinder Singh Ji Maharaj.",
+     "ref": "b2",
+     "quote": "Sant Rajinder Singh Ji Maharaj",
+     "kind": "text",
+     "box": {
+      "x": 198,
+      "y": 12,
+      "w": 206,
+      "h": 27
+     },
+     "position": "one_click"
+    },
+    {
+     "ref": "b101",
+     "quote": "The organization is headed by world-renowned spiritual Master and meditation teacher",
      "kind": "text",
      "box": {
       "x": 144,
@@ -418,7 +442,19 @@
      "position": "lower"
     },
     {
-     "ref": "b114",
+     "ref": "b2",
+     "quote": "Sant Rajinder Singh Ji Maharaj",
+     "kind": "text",
+     "box": {
+      "x": 198,
+      "y": 12,
+      "w": 206,
+      "h": 27
+     },
+     "position": "one_click"
+    },
+    {
+     "ref": "b101",
      "quote": "The organization is headed by world-renowned spiritual Master and meditation teacher Sant Rajinder Singh Ji Maharaj.",
      "kind": "text",
      "box": {
@@ -437,7 +473,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-width hero slider with Prev and Next buttons and slide dots",
+     "note": "hero slider with Prev and Next buttons and dots below the slide",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -449,7 +485,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero slider with Prev and Next buttons at the sides and slide dots under the image",
+     "note": "hero slider with Prev and Next buttons and six dots",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -467,7 +503,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "portrait of the organisation's spiritual head against the Melbourne skyline",
+     "note": "smiling turbaned spiritual leader in front of a Melbourne skyline",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -479,7 +515,7 @@
     },
     {
      "ref": "i25",
-     "note": "the organisation's head, Sant Rajinder Singh Ji Maharaj, smiling in a white turban in front of the Melbourne skyline",
+     "note": "the organisation's head, Sant Rajinder Singh Ji Maharaj, in a white turban in front of the Melbourne skyline",
      "kind": "image",
      "box": {
       "x": 0,
@@ -498,7 +534,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "portrait of Sant Rajinder Singh Ji Maharaj in the hero slide",
+     "note": "the spiritual leader's portrait in the hero slide",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -510,7 +546,7 @@
     },
     {
      "ref": "i3",
-     "note": "audience at a talk",
+     "note": "audience at a talk with the leader standing at right",
      "kind": "image",
      "box": {
       "x": 916,
@@ -521,20 +557,20 @@
      "position": "lower"
     },
     {
-     "ref": "i25",
-     "note": "hero photo of Sant Rajinder Singh Ji Maharaj",
-     "kind": "image",
+     "ref": "s0",
+     "note": "hero slide photo of the spiritual leader in a white turban",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 105,
+      "y": 0,
       "w": 1440,
-      "h": 500
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i3",
-     "note": "photo of him speaking to a seated audience in a hall",
+     "note": "leader addressing a seated audience in a hall",
      "kind": "image",
      "box": {
       "x": 916,
@@ -561,24 +597,24 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage is built around one spiritual leader: his portrait in the hero, his quotes, talks, books, articles and videos fill most sections.",
-   "Hero slide is an event promotion (public talk with registration), not a cause message.",
-   "Content is religious teaching in long article text rather than impact claims; no donation ask anywhere.",
-   "Programme offer is free workshops, with a Register now button on each; the audience is people seeking spiritual guidance.",
-   "Scope is borderline: spiritual organisation with free classes; coded in scope as a faith-based group running programmes."
+   "The whole homepage is organised around one named spiritual leader: top-bar link, hero portrait, quote strip, talks, books and articles all carry his name.",
+   "A quote strip under the hero ('To heal the world, we must heal ourselves...') sets a values message right after the slider.",
+   "Free workshops (Learn to Meditate, Detox the Mind) with Register now buttons are the service offer, shown as three cards.",
+   "A book promo ('Timeless teachings, in your hands') and a find-a-centre link act as the product and local-access pathways; there is no donation ask.",
+   "Faith language ('God', 'soul') runs through article cards but headlines avoid it; the first screen is about calm and wellbeing."
   ],
   "coder_b": [
-   "The homepage centres on one leader: his photo fills the hero, a quote from him sits right under it, and most later sections are his talks, books and articles.",
-   "His name and quote show on the first screen, but his role as head of the organisation appears only in the About text near the bottom, so leadership was coded from there. The leadership code could say whether a first-screen quote from a person whose role is stated lower down counts.",
-   "The hero slide is a dated tour event with a Register Now button. Registering for a free programme has no clear primary_cta option; it was coded get_help, though join is also arguable.",
-   "Free services are a recurring selling point (free meditation classes, free retreats, workshops to register for), and the page has no donation ask at all.",
-   "The page is long devotional content (full talk transcripts on the four sorrows, God-realisation). This kind of teaching content is not covered by any code."
+   "The homepage centres on one person: the spiritual head's name is a top-bar menu item, his portrait fills the hero, a quote of his sits under it, and every talk, article, book and video is credited to him.",
+   "Publications are prominent: a books banner ('Timeless teachings, in your hands') and a 'Spiritual Insights' article list.",
+   "The hero call to action registers for a free public talk; coded get_help since SOS programs are described as free, though it reads like event registration.",
+   "No donation, newsletter or volunteer ask appears anywhere on the page, unusual for a large network.",
+   "says_where rests on news of the organisation's own programmes in Kashipur and Linz and its Lisle headquarters; the Melbourne tour venue alone would not count."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

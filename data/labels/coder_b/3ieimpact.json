@@ -1,0 +1,142 @@
+{
+  "site_id": "3ieimpact",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Research and evaluation body: b17 'We provide tailored evidence services and products' and the portal, registry and journal show its main work is producing and funding research, not programmes or advocacy.",
+    "excluded_as": "think_tank"
+  },
+  "codes": {
+    "headline": {
+      "value": "Evidence that improves lives",
+      "evidence": [{"ref": "b16", "quote": "Evidence that improves lives"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [{"ref": "b53", "quote": "facilitate evidence and its use by governments, development institutions and funders"}]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b17", "quote": "We provide tailored evidence services and products that inform improvements in programs and policies"},
+        {"ref": "b53", "quote": "We push development evidence beyond bare bones impact evaluations and systematic reviews"},
+        {"ref": "b90", "quote": "Grants given to researchers and institutions"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b42", "quote": "Improving access to rainfall-based agricultural insurance in Burkina Faso"},
+        {"ref": "b62", "quote": "Rural India Livelihoods Project"}
+      ]
+    },
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {
+      "value": "solution",
+      "evidence": [
+        {"ref": "b16", "quote": "Evidence that improves lives"},
+        {"ref": "b17", "quote": "We provide tailored evidence services and products"}
+      ]
+    },
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {
+      "present": true,
+      "evidence": [
+        {"ref": "s3", "note": "laurel badge in the centre of the stats row reads '17 Years of experience'"},
+        {"ref": "i24", "note": "counter badge image, file 17-Year-Experience.png"}
+      ]
+    },
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {
+      "present": true,
+      "evidence": [{"ref": "l18", "quote": "Impact"}]
+    },
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {
+      "present": true,
+      "evidence": [
+        {"ref": "b87", "quote": "590 Knowledge products, research and policy publications"},
+        {"ref": "b89", "quote": "471 Grants given to researchers and institutions"}
+      ]
+    },
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {
+      "present": true,
+      "evidence": [
+        {"ref": "b40", "quote": "Marie Gaarder honoured for advancing evidence-based policymaking"},
+        {"ref": "i9", "note": "card graphic marked 'AWARD' showing the Executive Director with a Campbell Collaboration award notice"}
+      ]
+    },
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l12", "quote": "Donate"},
+        {"ref": "l53", "quote": "Donate"}
+      ]
+    },
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "l10", "quote": "Newsletter"},
+        {"ref": "l48", "quote": "Subscribe"}
+      ]
+    },
+    "primary_cta": {
+      "value": "learn",
+      "label": "Learn more",
+      "evidence": [{"ref": "l19", "quote": "Learn more"}]
+    },
+    "primary_audience": {
+      "value": "institutions",
+      "evidence": [
+        {"ref": "b17", "quote": "We provide tailored evidence services and products that inform improvements in programs and policies"},
+        {"ref": "b24", "quote": "Apply for funding opportunities through the FCDO's commissioning centre"}
+      ]
+    },
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {
+      "present": true,
+      "evidence": [
+        {"ref": "b72", "quote": "Team"},
+        {"ref": "b74", "quote": "Marie Gaarder"},
+        {"ref": "b75", "quote": "Executive Director"}
+      ]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "s0", "note": "full-bleed photo of two women in beekeeping hats holding up a honeycomb frame behind the headline"}]
+    },
+    "hero_subject": {
+      "value": "people_served",
+      "evidence": [{"ref": "i2", "note": "two rural women beekeepers holding a honeycomb frame, presented as livelihood programme participants"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [{"ref": "i2", "note": "hero photo of two women holding a honeycomb frame"}]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [{"ref": "s2", "note": "Rural India Livelihoods Project card, bottom left: a small child seated beside women in red saris"}]
+    },
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The 'What we offer' section frames services as questions a client would ask ('Which interventions have worked to solve the problem I want to address?').",
+    "The stats row counts research outputs (publications, grants, studies in the portal, impact summaries), not people or places.",
+    "A 'Network' section describes members, partners and supporters in words but shows no logos or names.",
+    "The homepage promotes its own evidence infrastructure (portal, impact evaluation registry, journal) as products.",
+    "says_who was coded true on the client organisations it serves (governments, development institutions, funders); this sits close to the exclusion for audiences an organisation tries to influence.",
+    "The 'Evidence Hub' menu item leads to 3ie's own products, so it was not counted as external evidence of its own work."
+  ]
+}

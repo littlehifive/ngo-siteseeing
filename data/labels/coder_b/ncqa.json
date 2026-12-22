@@ -1,0 +1,98 @@
+{
+  "site_id": "ncqa",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Healthcare standards and accreditation body: first-screen links 'Health Plan Accreditation' and 'HEDIS Measures' (l13, l14) and a store selling technical specifications (b24) show its main work is setting and certifying standards.", "excluded_as": "think_tank"},
+  "codes": {
+    "headline": {"value": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare.", "evidence": [{"ref": "b11", "quote": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "Technical Specifications for Health Plans."},
+      {"ref": "b65", "quote": "enabled healthcare organizations to design processes and manage care"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "l13", "quote": "Health Plan Accreditation"},
+      {"ref": "b68", "quote": "11,000+ accredited, recognized, or certified entities."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b72", "quote": "400+ full-time, remote employees from across the US."}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "exists to improve the quality of healthcare."},
+      {"ref": "b74", "quote": "with a vision to measure quality to give patients better healthcare, better choices and better health."}
+    ]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b11", "quote": "The National Committee for Quality Assurance (NCQA) exists to improve the quality of healthcare."}
+    ]},
+    "claim_reach": {"present": true, "value": "228 Million people enrolled in health plans that report HEDIS results to NCQA.", "evidence": [
+      {"ref": "b66", "quote": "228 Million people enrolled in health plans that report HEDIS results to NCQA."}
+    ]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b65", "quote": "For more than 36 years"},
+      {"ref": "b74", "quote": "Margaret E. O’Kane founded NCQA in 1990"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [
+      {"ref": "b68", "quote": "11,000+ accredited, recognized, or certified entities."},
+      {"ref": "b72", "quote": "400+ full-time, remote employees"}
+    ]},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b65", "quote": "enabled healthcare organizations to design processes and manage care to deliver better outcomes for patients."}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b68", "quote": "11,000+ accredited, recognized, or certified entities."},
+      {"ref": "b70", "quote": "58,000+ clinicians in NCQA recognized practices."}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i9", "note": "footer badge: ISO/IEC 27001:2022 management system certification (MSECB)"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "Stay Informed"},
+      {"ref": "b27", "quote": "Get pressing updates, announcements and trending topics."}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Patient-Centered Medical Home (PCMH)", "evidence": [
+      {"ref": "l12", "quote": "Patient-Centered Medical Home (PCMH)"}
+    ]},
+    "primary_audience": {"value": "institutions", "evidence": [
+      {"ref": "s0", "note": "first screen offers accreditation programmes, HEDIS measures, a professional learning collaborative, a training course and technical specifications for health plans"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "b74", "quote": "Margaret E. O’Kane founded NCQA in 1990"},
+      {"ref": "i7", "note": "portrait photo of founder Margaret E. O'Kane beside the founding text"}
+    ]},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i10", "note": "full-width background photo behind the headline, about 40% of the first screen height"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "s0", "note": "smiling mother holding a baby facing a grey-haired doctor seen from behind, presented as patients"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i10", "note": "hero photo of a woman with a baby and a doctor"},
+      {"ref": "i6", "note": "photo of a group of people working in an office"},
+      {"ref": "i7", "note": "portrait of Margaret E. O'Kane"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i10", "note": "baby held by the woman at right of the hero photo"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "Commercial offers sit on the first screen: 'Shop Our Products', 'Register Now' for a paid course and 'Purchase Today' for HEDIS specifications.",
+    "Grants received from named foundations (John A. Hartford, Helmsley) are announced as news items, a funding signal outside partner_logos.",
+    "The 'At a Glance' panel mixes scale figures of different kinds (people enrolled in reporting plans, accredited entities, clinicians, employees) with a 'Last updated December 2026' stamp.",
+    "The hero photo shows a patient and baby although the organisation's clients are health plans and providers; the imagery addresses end beneficiaries while the text addresses professionals.",
+    "'228 Million people enrolled in health plans that report HEDIS results' was coded as claim_reach, though these people are reached only indirectly through plans that report to NCQA."
+  ]
+}

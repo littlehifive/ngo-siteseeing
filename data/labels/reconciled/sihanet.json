@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy network: b35 says it was founded by women's rights activists to address violence against women and girls in the Horn of Africa."
+   "reason": "Women's rights advocacy network: b31 says it addresses violence against women and girls in the Horn of Africa.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Women's rights advocacy and programme NGO (a network, not a professional body): b35 says it addresses violence against women and girls in the Horn of Africa, and b76 describes donor-funded community kitchens and hygiene kits in Sudan."
+   "reason": "Women's rights network whose main work is advocacy and programmes for women outside its membership: b31 'addressing women’s subordination and violence against women and girls in the Horn of Africa'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -66,8 +68,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
-      "quote": "violence against women and girls in the Horn of Africa",
+      "ref": "b31",
+      "quote": "women’s rights organizations",
       "valid": true,
       "kind": "text",
       "y": 1771,
@@ -87,7 +89,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "violence against women and girls in the Horn of Africa",
       "valid": true,
       "kind": "text",
@@ -101,7 +103,7 @@
       "position": "lower"
      },
      {
-      "ref": "b53",
+      "ref": "b49",
       "quote": "Protecting Women and Girls who are Displaced, Living in Conflict Zones, or are Migrant Workers",
       "valid": true,
       "kind": "text",
@@ -115,7 +117,7 @@
       "position": "lower"
      },
      {
-      "ref": "b74",
+      "ref": "b70",
       "quote": "Stand with Sudanese Women and Girls",
       "valid": true,
       "kind": "text",
@@ -141,22 +143,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
-      "quote": "strengthening the capacities of women’s rights organizations",
-      "valid": true,
-      "kind": "text",
-      "y": 1771,
-      "box": {
-       "x": 143,
-       "y": 1771,
-       "w": 535,
-       "h": 134
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b76",
-      "quote": "Your donation helps sustain these kitchens and provide essential menstrual hygiene kits to women and girls.",
+      "ref": "b72",
+      "quote": "Your donation helps sustain these kitchens and provide essential menstrual hygiene kits",
       "valid": true,
       "kind": "text",
       "y": 5174,
@@ -176,7 +164,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b76",
+      "ref": "b72",
       "quote": "Your donation helps sustain these kitchens and provide essential menstrual hygiene kits to women and girls.",
       "valid": true,
       "kind": "text",
@@ -202,22 +190,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
-      "quote": "GENDER ALERT—The War in Blue Nile, Sudan",
-      "valid": true,
-      "kind": "text",
-      "y": 1159,
-      "box": {
-       "x": 970,
-       "y": 1159,
-       "w": 286,
-       "h": 18
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b35",
-      "quote": "Horn of Africa",
+      "ref": "b31",
+      "quote": "in the Horn of Africa",
       "valid": true,
       "kind": "text",
       "y": 1771,
@@ -237,21 +211,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
-      "quote": "The War in Blue Nile, Sudan",
+      "ref": "b28",
+      "quote": "SAFER COMMUNITIES Enhancing SGBV Prevention and Response in Sudan",
       "valid": true,
       "kind": "text",
-      "y": 1159,
+      "y": 1392,
       "box": {
-       "x": 970,
-       "y": 1159,
-       "w": 286,
-       "h": 18
+       "x": 954,
+       "y": 1392,
+       "w": 316,
+       "h": 36
       },
       "position": "lower"
      },
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "in the Horn of Africa",
       "valid": true,
       "kind": "text",
@@ -265,8 +239,8 @@
       "position": "lower"
      },
      {
-      "ref": "b76",
-      "quote": "Across Sudan",
+      "ref": "b72",
+      "quote": "Across Sudan, women are running community kitchens",
       "valid": true,
       "kind": "text",
       "y": 5174,
@@ -289,19 +263,49 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "with the aim of strengthening the capacities of women’s rights organizations",
+      "valid": true,
+      "kind": "text",
+      "y": 1771,
+      "box": {
+       "x": 143,
+       "y": 1771,
+       "w": 535,
+       "h": 134
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "with the aim of strengthening the capacities of women’s rights organizations and addressing women’s subordination and violence against women and girls",
+      "valid": true,
+      "kind": "text",
+      "y": 1771,
+      "box": {
+       "x": 143,
+       "y": 1771,
+       "w": 535,
+       "h": 134
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "lower"
   },
   "lead_frame": {
    "coder_a": {
@@ -352,7 +356,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b39",
+      "ref": "b35",
       "quote": "Women Empowered",
       "valid": true,
       "kind": "text",
@@ -362,6 +366,20 @@
        "y": 2092,
        "w": 136,
        "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "stats card: +500k Women Empowered",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -374,30 +392,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b41",
-      "quote": "500",
+      "ref": "b35",
+      "quote": "Women Empowered + 500",
+      "span": [
+       "b35",
+       "b36",
+       "b37"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2043,
       "box": {
-       "x": 511,
-       "y": 2043,
-       "w": 69,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b39",
-      "quote": "Women Empowered",
-      "valid": true,
-      "kind": "text",
-      "y": 2092,
-      "box": {
        "x": 478,
-       "y": 2092,
+       "y": 2043,
        "w": 136,
-       "h": 19
+       "h": 68
       },
       "position": "lower"
      }
@@ -416,7 +425,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b37",
+      "ref": "b33",
       "quote": "Countries",
       "valid": true,
       "kind": "text",
@@ -426,6 +435,20 @@
        "y": 2092,
        "w": 66,
        "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "stats card: 8 Countries",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -438,30 +461,20 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b38",
-      "quote": "8",
+      "ref": "b33",
+      "quote": "Countries 8",
+      "span": [
+       "b33",
+       "b34"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2043,
       "box": {
-       "x": 282,
-       "y": 2043,
-       "w": 23,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b37",
-      "quote": "Countries",
-      "valid": true,
-      "kind": "text",
-      "y": 2092,
-      "box": {
        "x": 260,
-       "y": 2092,
+       "y": 2043,
        "w": 66,
-       "h": 19
+       "h": 68
       },
       "position": "lower"
      }
@@ -480,7 +493,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "Established in 1995",
       "valid": true,
       "kind": "text",
@@ -501,7 +514,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "Established in 1995",
       "valid": true,
       "kind": "text",
@@ -544,7 +557,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "136 member organizations",
       "valid": true,
       "kind": "text",
@@ -556,20 +569,6 @@
        "h": 134
       },
       "position": "lower"
-     },
-     {
-      "ref": "b43",
-      "quote": "Members Mobilised",
-      "valid": true,
-      "kind": "text",
-      "y": 2194,
-      "box": {
-       "x": 227,
-       "y": 2194,
-       "w": 133,
-       "h": 19
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -579,7 +578,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
+      "ref": "b31",
       "quote": "now comprised of 136 member organizations",
       "valid": true,
       "kind": "text",
@@ -589,34 +588,6 @@
        "y": 1771,
        "w": 535,
        "h": 134
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b45",
-      "quote": "200",
-      "valid": true,
-      "kind": "text",
-      "y": 2145,
-      "box": {
-       "x": 270,
-       "y": 2145,
-       "w": 69,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b43",
-      "quote": "Members Mobilised",
-      "valid": true,
-      "kind": "text",
-      "y": 2194,
-      "box": {
-       "x": 227,
-       "y": 2194,
-       "w": 133,
-       "h": 19
       },
       "position": "lower"
      }
@@ -656,22 +627,36 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b66",
+      "ref": "s0",
+      "note": "hero photo of a woman holding a placard reading 'WE DEMAND JUSTICE & ACCOUNTABILITY #Justice4Hamdi', lower left: a named individual's justice case",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l29",
       "quote": "Documentary: Where is Roqia?",
       "valid": true,
-      "kind": "text",
-      "y": 4012,
+      "kind": "link",
+      "y": 4011,
       "box": {
        "x": 859,
-       "y": 4012,
-       "w": 334,
-       "h": 22
+       "y": 4011,
+       "w": 431,
+       "h": 24
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "dispute"
   },
@@ -680,7 +665,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b46",
+      "ref": "b42",
       "quote": "Publications Produced",
       "valid": true,
       "kind": "text",
@@ -690,6 +675,20 @@
        "y": 2194,
        "w": 151,
        "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "stats card: +200 Publications Produced",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -701,30 +700,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b48",
-      "quote": "200",
+      "ref": "b42",
+      "quote": "Publications Produced + 200",
+      "span": [
+       "b42",
+       "b43",
+       "b44"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2145,
       "box": {
-       "x": 524,
-       "y": 2145,
-       "w": 69,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b46",
-      "quote": "Publications Produced",
-      "valid": true,
-      "kind": "text",
-      "y": 2194,
-      "box": {
        "x": 471,
-       "y": 2194,
+       "y": 2145,
        "w": 151,
-       "h": 19
+       "h": 68
       },
       "position": "lower"
      }
@@ -775,7 +765,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b80",
+      "ref": "b76",
       "quote": "OUR WORK IS GENEROUSLY SUPPORTED BY",
       "valid": true,
       "kind": "text",
@@ -790,7 +780,7 @@
      },
      {
       "ref": "i12",
-      "note": "funder logo strip: AWDF, Brot fur die Welt, Chanel Foundation, Embassy of Ireland, Equality Now, GIZ",
+      "note": "AWDF logo in funder row",
       "valid": true,
       "kind": "image",
       "y": 5717,
@@ -810,7 +800,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b80",
+      "ref": "b76",
       "quote": "OUR WORK IS GENEROUSLY SUPPORTED BY",
       "valid": true,
       "kind": "text",
@@ -825,7 +815,7 @@
      },
      {
       "ref": "i12",
-      "note": "African Women's Development Fund logo in a funder logo row with Brot für die Welt, Fondation Chanel, Embassy of Ireland, Equality Now and GIZ",
+      "note": "African Women's Development Fund logo in the supporters carousel",
       "valid": true,
       "kind": "image",
       "y": 5717,
@@ -834,6 +824,20 @@
        "y": 5717,
        "w": 157,
        "h": 99
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i17",
+      "note": "GIZ logo in the supporters carousel",
+      "valid": true,
+      "kind": "image",
+      "y": 5717,
+      "box": {
+       "x": 1300,
+       "y": 5717,
+       "w": 123,
+       "h": 100
       },
       "position": "lower"
      }
@@ -1024,16 +1028,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b88",
-      "quote": "Subscribe to our newsletter",
+      "ref": "l45",
+      "quote": "Subscribe",
       "valid": true,
-      "kind": "text",
-      "y": 5971,
+      "kind": "link",
+      "y": 6046,
       "box": {
-       "x": 877,
-       "y": 5971,
-       "w": 267,
-       "h": 27
+       "x": 1243,
+       "y": 6046,
+       "w": 55,
+       "h": 38
       },
       "position": "lower"
      }
@@ -1045,7 +1049,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b88",
+      "ref": "b84",
       "quote": "Subscribe to our newsletter",
       "valid": true,
       "kind": "text",
@@ -1055,6 +1059,20 @@
        "y": 5971,
        "w": 267,
        "h": 27
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l45",
+      "quote": "Subscribe",
+      "valid": true,
+      "kind": "link",
+      "y": 6046,
+      "box": {
+       "x": 1243,
+       "y": 6046,
+       "w": 55,
+       "h": 38
       },
       "position": "lower"
      }
@@ -1104,20 +1122,6 @@
        "h": 44
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "orange filled 'Support us' button centred under the hero headline",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1132,58 +1136,72 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "Latest News",
+      "ref": "l11",
+      "quote": "OUR JOURNAL",
+      "valid": true,
+      "kind": "link",
+      "y": 66,
+      "box": {
+       "x": 778,
+       "y": 66,
+       "w": 117,
+       "h": 43
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Membership",
       "valid": true,
       "kind": "text",
-      "y": 978,
+      "y": 78,
       "box": {
-       "x": 143,
-       "y": 978,
-       "w": 236,
-       "h": 55
+       "x": 660,
+       "y": 78,
+       "w": 83,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "institutions"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "Latest News",
+      "ref": "b15",
+      "quote": "Membership",
       "valid": true,
       "kind": "text",
-      "y": 978,
+      "y": 78,
       "box": {
-       "x": 143,
-       "y": 978,
-       "w": 236,
-       "h": 55
+       "x": 660,
+       "y": 78,
+       "w": 83,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b56",
-      "quote": "Latest Publications",
+      "ref": "b14",
+      "quote": "Library",
       "valid": true,
       "kind": "text",
-      "y": 3228,
+      "y": 78,
       "box": {
-       "x": 143,
-       "y": 3228,
-       "w": 366,
-       "h": 55
+       "x": 558,
+       "y": 78,
+       "w": 52,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "institutions"
    },
    "status": "agreed",
-   "value": "general"
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -1232,20 +1250,6 @@
       "box": {
        "x": 143,
        "y": 6212,
-       "w": 128,
-       "h": 22
-      },
-      "position": "one_click"
-     },
-     {
-      "ref": "l48",
-      "quote": "Board Members",
-      "valid": true,
-      "kind": "link",
-      "y": 6246,
-      "box": {
-       "x": 143,
-       "y": 6246,
        "w": 128,
        "h": 22
       },
@@ -1300,7 +1304,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed photo with previous and next arrow buttons at bottom right",
+      "note": "full-bleed photo hero with prev/next slide arrows bottom right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1320,7 +1324,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo slide with previous/next arrows at bottom right",
+      "note": "full-width photo slide with previous and next arrow buttons at bottom right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1329,6 +1333,20 @@
        "y": 0,
        "w": 1440,
        "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "current slide: woman holding a justice placard",
+      "valid": true,
+      "kind": "image",
+      "y": 143,
+      "box": {
+       "x": 0,
+       "y": 143,
+       "w": 1440,
+       "h": 771
       },
       "position": "first_screen"
      }
@@ -1344,7 +1362,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman holding a sign 'We demand justice and accountability #Justice4Hamdi' at an advocacy event",
+      "note": "woman holding a sign 'We demand justice & accountability #Justice4Hamdi'",
       "valid": true,
       "kind": "image",
       "y": 143,
@@ -1363,16 +1381,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "woman at a gathering holding a placard 'WE DEMAND JUSTICE & ACCOUNTABILITY #Justice4Hamdi'",
+      "ref": "i2",
+      "note": "a woman in a headscarf holding a placard 'WE DEMAND JUSTICE & ACCOUNTABILITY #Justice4Hamdi'",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 143,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 143,
        "w": 1440,
-       "h": 900
+       "h": 771
       },
       "position": "first_screen"
      }
@@ -1388,7 +1406,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "women at a campaign event, one holding a justice sign",
+      "note": "hero photo of a woman holding a protest sign",
       "valid": true,
       "kind": "image",
       "y": 143,
@@ -1409,7 +1427,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman holding a protest placard, another woman seated behind",
+      "note": "woman holding a protest placard",
       "valid": true,
       "kind": "image",
       "y": 143,
@@ -1423,7 +1441,7 @@
      },
      {
       "ref": "i21",
-      "note": "group of smiling women outside a building, one making a peace sign",
+      "note": "women in colourful dress smiling and making peace signs outside a building",
       "valid": true,
       "kind": "image",
       "y": 1666,
@@ -1460,16 +1478,10 @@
   "children_pictured": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
     "evidence": [
      {
       "ref": "i5",
-      "note": "report cover 'Remembering El Fasher' with a photo of a young girl in a red headscarf",
+      "note": "report cover photo of a young girl in a red headscarf (s2)",
       "valid": true,
       "kind": "image",
       "y": 3329,
@@ -1485,7 +1497,30 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "report cover 'Remembering El Fasher' showing a young girl in a red headscarf holding a container",
+      "valid": true,
+      "kind": "image",
+      "y": 3329,
+      "box": {
+       "x": 686,
+       "y": 3329,
+       "w": 245,
+       "h": 222
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1507,20 +1542,18 @@
  },
  "observations": {
   "coder_a": [
-   "The headline reads as a strategic priority (one of six listed lower), not a statement of who SIHA is; the hero is a rotating campaign slide (#Justice4Hamdi).",
-   "Content is dominated by output feeds: Latest News, Latest Publications, Latest Videos, with documentaries and Arabic-language items (bilingual).",
-   "Membership is a main offer ('Become a SIHA Network member'), a recurring element in network organisations.",
-   "A concrete crisis donation appeal (#WomenNotWeapons, $10 and $100 price points via GlobalGiving) sits near the bottom, far from the first screen.",
-   "Stats strip mixes people reached, member counts and outputs in one block.",
-   "'Support us' in the header and hero is the only first-screen ask; I assumed it leads to giving (target /support/)."
+   "Stat counters are split across blocks (number, plus sign and 'k' separate); labels sit under numbers in the image.",
+   "Hero is a carousel; the slide in s0 is a justice campaign (#Justice4Hamdi) while the headline is a strategic priority name.",
+   "Large share of the page is a feed of latest news, publications and videos (output-oriented, field-facing).",
+   "Donation appeal is lower down and tied to a single campaign (#WomenNotWeapons) with unit prices ($10, $100)."
   ],
   "coder_b": [
-   "The homepage works as a content hub: Latest News, Latest Publications and Latest Videos (documentaries), with English and Arabic items side by side, plus a nav link to an external journal ('Our journal').",
-   "A network model: '136 member organizations', and a 'Become a SIHA Network member' band addressed to organisations, not individuals.",
-   "The hero photo shows a protest placard for a named individual justice case (#Justice4Hamdi). Not coded as ev_story because no story is told; the story code rests on the documentary link 'Where is Roqia?'.",
-   "The donation appeal uses unit costs ('$10 provides ... a menstrual hygiene kit', '$100 keeps a women-led community kitchen running for three days') and a campaign hashtag (#WomenNotWeapons). 'Donate Now' sends visitors to an external GlobalGiving project page.",
-   "'+500k Women Empowered' coded as reach, by analogy with 'lives changed', not as an outcome number. The 'Support us' buttons (target /support/) are assumed to lead to giving.",
-   "lead_frame judgement: the headline names a thematic priority ('Strengthening Social Protection and Economic Justice'); coded solution rather than identity, though it names no concrete activity."
+   "The hero and appeal use hashtag campaigns (#Justice4Hamdi on a placard, #WomenNotWeapons), so activist framing is part of the visual identity.",
+   "Content is bilingual: Arabic publication and video titles sit beside English ones.",
+   "The menu links to the network's own academic journal (womeninislamjournal.com), and a 'Library' of publications is a main section; knowledge production is a large part of the offer.",
+   "The stats panel counts '+200 Publications Produced' alongside members and countries, using publications as an output measure.",
+   "The donation appeal for Sudan gives unit costs ('$10 provides a woman or girl with a menstrual hygiene kit', '$100 keeps a women-led community kitchen running for three days').",
+   "Much of the page responds to the war in Sudan (El Fasher, Blue Nile gender alert, SGBV early warning in Gedaref)."
   ]
  },
  "models": {

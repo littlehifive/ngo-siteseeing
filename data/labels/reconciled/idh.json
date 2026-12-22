@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery sustainable-trade NGO: b20 says it builds market-based solutions with businesses, governments and investors; b60 says it is donor-funded."
+   "reason": "Government-donor-funded NGO running programmes in agricultural value chains: b24 guidance for smallholders, b46 funded by Dutch and Swiss ministries; borderline because it works through businesses.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Donor-funded programme organisation that convenes businesses and governments on sustainable value chains: b20 says it aligns businesses, governments and investors, and b60 names its donors (Dutch Ministry of Foreign Affairs, SECO). It is not a government body or a grantmaker."
+   "reason": "Government-donor-funded sustainable trade NGO: b20 says it aligns businesses, governments and investors to build market-based solutions, with guidance for smallholder living income (b24) and donors named in b46.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,14 +23,19 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Working",
+      "quote": "Working together for",
+      "span": [
+       "b10",
+       "b11",
+       "b12"
+      ],
       "valid": true,
       "kind": "text",
       "y": 188,
       "box": {
        "x": 188,
        "y": 188,
-       "w": 251,
+       "w": 624,
        "h": 60
       },
       "position": "first_screen"
@@ -42,10 +49,11 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Working together",
+      "quote": "Working together for",
       "span": [
        "b10",
-       "b11"
+       "b11",
+       "b12"
       ],
       "valid": true,
       "kind": "text",
@@ -53,7 +61,7 @@
       "box": {
        "x": 188,
        "y": 188,
-       "w": 520,
+       "w": 624,
        "h": 60
       },
       "position": "first_screen"
@@ -117,41 +125,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "we build market-based solutions from local to global level",
-      "valid": true,
-      "kind": "text",
-      "y": 2964,
-      "box": {
-       "x": 728,
-       "y": 2964,
-       "w": 521,
-       "h": 155
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b20",
-      "quote": "we align businesses, governments and investors behind lasting change",
-      "valid": true,
-      "kind": "text",
-      "y": 2964,
-      "box": {
-       "x": 728,
-       "y": 2964,
-       "w": 521,
-       "h": 155
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b24",
       "quote": "Guidance on how to enable a decent standard of living for smallholders through improved procurement.",
       "valid": true,
@@ -169,6 +142,41 @@
     "present": true,
     "position": "lower"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Guidance on how to enable a decent standard of living for smallholders through improved procurement.",
+      "valid": true,
+      "kind": "text",
+      "y": 3332,
+      "box": {
+       "x": 228,
+       "y": 3332,
+       "w": 420,
+       "h": 91
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b20",
+      "quote": "we align businesses, governments and investors behind lasting change",
+      "valid": true,
+      "kind": "text",
+      "y": 2964,
+      "box": {
+       "x": 728,
+       "y": 2964,
+       "w": 521,
+       "h": 155
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
    "status": "agreed",
    "present": true,
    "position": "lower"
@@ -178,16 +186,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b36",
-      "quote": "Cameroon",
+      "ref": "l18",
+      "quote": "Africa",
+      "valid": true,
+      "kind": "link",
+      "y": 5250,
+      "box": {
+       "x": 228,
+       "y": 5250,
+       "w": 984,
+       "h": 48
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "over 23 countries",
       "valid": true,
       "kind": "text",
-      "y": 5331,
+      "y": 4154,
       "box": {
-       "x": 252,
-       "y": 5331,
-       "w": 82,
-       "h": 23
+       "x": 296,
+       "y": 4154,
+       "w": 827,
+       "h": 50
       },
       "position": "lower"
      }
@@ -213,7 +235,7 @@
       "position": "lower"
      },
      {
-      "ref": "b43",
+      "ref": "b36",
       "quote": "Asia",
       "valid": true,
       "kind": "text",
@@ -223,20 +245,6 @@
        "y": 5312,
        "w": 45,
        "h": 22
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b66",
-      "quote": "India is moving to the front of the regenerative agriculture movement",
-      "valid": true,
-      "kind": "text",
-      "y": 7935,
-      "box": {
-       "x": 120,
-       "y": 7935,
-       "w": 233,
-       "h": 162
       },
       "position": "lower"
      }
@@ -271,14 +279,19 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Working",
+      "quote": "Working together for",
+      "span": [
+       "b10",
+       "b11",
+       "b12"
+      ],
       "valid": true,
       "kind": "text",
       "y": 188,
       "box": {
        "x": 188,
        "y": 188,
-       "w": 251,
+       "w": 624,
        "h": 60
       },
       "position": "first_screen"
@@ -291,10 +304,11 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Working together",
+      "quote": "Working together for",
       "span": [
        "b10",
-       "b11"
+       "b11",
+       "b12"
       ],
       "valid": true,
       "kind": "text",
@@ -302,7 +316,7 @@
       "box": {
        "x": 188,
        "y": 188,
-       "w": 520,
+       "w": 624,
        "h": 60
       },
       "position": "first_screen"
@@ -353,7 +367,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "in over 23 countries around the world"
+    "value": "over 23 countries"
    },
    "coder_b": {
     "type": "presence",
@@ -375,20 +389,20 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "in over 23 countries around the world"
+    "value": "a network of over 400 staff in key markets and value chains in over 23 countries around the world"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "in over 23 countries around the world"
+   "value": "over 23 countries"
   },
   "claim_age": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b54",
-      "quote": "over 18 years’ experience",
+      "ref": "b40",
+      "quote": "Drawing on over 18 years’ experience",
       "valid": true,
       "kind": "text",
       "y": 5704,
@@ -408,7 +422,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b54",
+      "ref": "b40",
       "quote": "Drawing on over 18 years’ experience",
       "valid": true,
       "kind": "text",
@@ -473,7 +487,7 @@
     "evidence": [
      {
       "ref": "b33",
-      "quote": "a network of over 400 staff",
+      "quote": "we have a network of over 400 staff",
       "valid": true,
       "kind": "text",
       "y": 4154,
@@ -510,10 +524,24 @@
        "h": 38
       },
       "position": "one_click"
+     },
+     {
+      "ref": "b40",
+      "quote": "deliver better jobs, better incomes, a better environment",
+      "valid": true,
+      "kind": "text",
+      "y": 5704,
+      "box": {
+       "x": 836,
+       "y": 5704,
+       "w": 415,
+       "h": 187
+      },
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "one_click"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -538,7 +566,7 @@
    },
    "status": "agreed",
    "present": true,
-   "position": "one_click"
+   "position": "lower"
   },
   "ev_story": {
    "coder_a": {
@@ -613,8 +641,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b46",
+      "quote": "Dutch Ministry of Foreign Affairs",
+      "valid": true,
+      "kind": "text",
+      "y": 7049,
+      "box": {
+       "x": 407,
+       "y": 7049,
+       "w": 626,
+       "h": 91
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i7",
-      "note": "Dutch Ministry of Foreign Affairs logo under Donors",
+      "note": "Ministry of Foreign Affairs logo, with SECO logo",
       "valid": true,
       "kind": "image",
       "y": 7263,
@@ -622,20 +664,6 @@
        "x": 534,
        "y": 7263,
        "w": 155,
-       "h": 101
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i8",
-      "note": "SECO logo under Donors",
-      "valid": true,
-      "kind": "image",
-      "y": 7263,
-      "box": {
-       "x": 740,
-       "y": 7263,
-       "w": 176,
        "h": 101
       },
       "position": "lower"
@@ -648,7 +676,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b60",
+      "ref": "b46",
       "quote": "Our work is supported by the Dutch Ministry of Foreign Affairs and the Swiss State Secretariat for Economic Affairs",
       "valid": true,
       "kind": "text",
@@ -663,7 +691,7 @@
      },
      {
       "ref": "i7",
-      "note": "Dutch Ministry of Foreign Affairs logo tile under 'Donors making a difference'",
+      "note": "Dutch Ministry of Foreign Affairs logo beside the SECO logo under 'Donors making a difference'",
       "valid": true,
       "kind": "image",
       "y": 7263,
@@ -671,20 +699,6 @@
        "x": 534,
        "y": 7263,
        "w": 155,
-       "h": 101
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i8",
-      "note": "Swiss SECO logo tile beside it",
-      "valid": true,
-      "kind": "image",
-      "y": 7263,
-      "box": {
-       "x": 740,
-       "y": 7263,
-       "w": 176,
        "h": 101
       },
       "position": "lower"
@@ -804,7 +818,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l51",
+      "ref": "l37",
       "quote": "Subscribe to our LinkedIn newsletter",
       "valid": true,
       "kind": "link",
@@ -825,7 +839,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b77",
+      "ref": "b63",
       "quote": "Sign up for our monthly drop of new learnings",
       "valid": true,
       "kind": "text",
@@ -839,16 +853,16 @@
       "position": "lower"
      },
      {
-      "ref": "l51",
+      "ref": "b64",
       "quote": "Subscribe to our LinkedIn newsletter",
       "valid": true,
-      "kind": "link",
-      "y": 8600,
+      "kind": "text",
+      "y": 8611,
       "box": {
-       "x": 228,
-       "y": 8600,
-       "w": 333,
-       "h": 44
+       "x": 244,
+       "y": 8611,
+       "w": 273,
+       "h": 23
       },
       "position": "lower"
      }
@@ -865,22 +879,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l10",
-      "quote": "Contact",
+      "ref": "l11",
+      "quote": "click to play youtube video",
       "valid": true,
       "kind": "link",
-      "y": 51,
+      "y": 448,
       "box": {
-       "x": 1221,
-       "y": 51,
-       "w": 116,
-       "h": 38
+       "x": 0,
+       "y": 448,
+       "w": 1440,
+       "h": 621
       },
       "position": "first_screen"
      }
     ],
-    "value": "partner",
-    "label": "Contact"
+    "value": "learn",
+    "label": "click to play youtube video"
    },
    "coder_b": {
     "type": "category",
@@ -898,26 +912,14 @@
        "h": 621
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "large white play button centred on the hero image; the yellow 'Contact' button sits in the menu bar",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
-    "label": "Play video"
+    "label": "click to play youtube video"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "learn",
+   "label": "click to play youtube video"
   },
   "primary_audience": {
    "coder_a": {
@@ -936,6 +938,20 @@
        "h": 155
       },
       "position": "lower"
+     },
+     {
+      "ref": "l10",
+      "quote": "Contact Contact",
+      "valid": true,
+      "kind": "link",
+      "y": 51,
+      "box": {
+       "x": 1221,
+       "y": 51,
+       "w": 116,
+       "h": 38
+      },
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -945,7 +961,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "we align businesses, governments and investors behind lasting change",
+      "quote": "we align businesses, governments and investors",
       "valid": true,
       "kind": "text",
       "y": 2964,
@@ -958,7 +974,7 @@
       "position": "lower"
      },
      {
-      "ref": "b81",
+      "ref": "b67",
       "quote": "Project in mind?",
       "valid": true,
       "kind": "text",
@@ -999,28 +1015,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b56",
-      "quote": "IDH 2025 Annual Report",
-      "valid": true,
-      "kind": "text",
-      "y": 6351,
-      "box": {
-       "x": 706,
-       "y": 6351,
-       "w": 461,
-       "h": 40
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b56",
+      "ref": "b42",
       "quote": "IDH 2025 Annual Report",
       "valid": true,
       "kind": "text",
@@ -1034,16 +1029,51 @@
       "position": "lower"
      },
      {
-      "ref": "l38",
-      "quote": "Read the full report",
+      "ref": "l42",
+      "quote": "Annual Reports",
       "valid": true,
       "kind": "link",
-      "y": 6539,
+      "y": 9208,
+      "box": {
+       "x": 836,
+       "y": 9208,
+       "w": 136,
+       "h": 32
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "IDH 2025 Annual Report",
+      "valid": true,
+      "kind": "text",
+      "y": 6351,
       "box": {
        "x": 706,
-       "y": 6539,
-       "w": 203,
-       "h": 44
+       "y": 6351,
+       "w": 461,
+       "h": 40
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "Read the full report",
+      "valid": true,
+      "kind": "text",
+      "y": 6549,
+      "box": {
+       "x": 722,
+       "y": 6549,
+       "w": 143,
+       "h": 23
       },
       "position": "one_click"
      }
@@ -1092,7 +1122,7 @@
      },
      {
       "ref": "s0",
-      "note": "tea plantation photo with white play button, lower two-thirds of first screen",
+      "note": "tea plantation still with a central play button, lower two-thirds",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1111,16 +1141,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "full-width still of a tea plantation with a play control over it, lower half of s0",
+      "ref": "l11",
+      "quote": "click to play youtube video",
       "valid": true,
-      "kind": "image",
-      "y": 359,
+      "kind": "link",
+      "y": 448,
       "box": {
-       "x": -72,
-       "y": 359,
-       "w": 1584,
-       "h": 683
+       "x": 0,
+       "y": 448,
+       "w": 1440,
+       "h": 621
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "video still with a white play button filling the lower 60% of the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1136,7 +1180,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "tea-covered hillside; two workers carrying baskets are small in frame",
+      "note": "terraced tea hills; pickers tiny at the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1155,16 +1199,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "green tea-estate hills and trees; pickers are tiny figures and two workers with yellow baskets appear only at the bottom edge",
+      "ref": "i1",
+      "note": "terraced tea plantation landscape; pickers are small figures in the distance and at the bottom edge",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 359,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": -72,
+       "y": 359,
+       "w": 1584,
+       "h": 683
       },
       "position": "first_screen"
      }
@@ -1180,7 +1224,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "tea pickers carrying baskets on a path in the hero video still",
+      "note": "tea pickers with yellow baskets, small figures at bottom of the hero still",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1191,6 +1235,20 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "woman in red and pink in a coffee field",
+      "valid": true,
+      "kind": "image",
+      "y": 3561,
+      "box": {
+       "x": 188,
+       "y": 3561,
+       "w": 648,
+       "h": 347
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1201,7 +1259,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "tea pickers among the rows and two workers carrying yellow baskets at the bottom of the hero",
+      "note": "tea pickers carrying yellow baskets at the bottom of the hero still",
       "valid": true,
       "kind": "image",
       "y": 359,
@@ -1215,7 +1273,7 @@
      },
      {
       "ref": "i4",
-      "note": "woman in a red and pink sari working among plants, Gender Equality card",
+      "note": "woman in a pink and red sari among plants (Gender Equality card)",
       "valid": true,
       "kind": "image",
       "y": 3561,
@@ -1229,7 +1287,7 @@
      },
      {
       "ref": "i6",
-      "note": "man in green overalls carrying banana bunches beside the annual report teaser",
+      "note": "worker in a green apron holding banana bunches",
       "valid": true,
       "kind": "image",
       "y": 6164,
@@ -1286,19 +1344,19 @@
  },
  "observations": {
   "coder_a": [
-   "Headline is split across eight one-word blocks; it is an abstract value statement rather than a problem or an ask.",
-   "No donation ask: the audience is businesses, governments and investors, and the footer pitch is 'Project in mind? Create impact, together' with a Contact button.",
-   "Donors are government ministries, shown with logos as a funder credit rather than a partner wall.",
-   "The 'population is expanding exponentially' strike-through wordplay is a brand device with no data attached.",
-   "Country list is a contact directory (office pages) rather than a programme map."
+   "Hero headline is a values statement; the only action is a play button over a tea-field still, and a yellow Contact button for business partners.",
+   "Content is aimed at companies, governments and investors (value chains, procurement); no donation ask at all.",
+   "Animated section transitions (wavy colour bands, hand-drawn strikethrough 'population is' / 'possibilities are') are a distinctive visual device.",
+   "Government donors are named and shown as a 'Donors making a difference' block.",
+   "Page includes large empty regions in screenshots (animations not rendered), so some content was coded from Blocks."
   ],
   "coder_b": [
-   "All the funders shown are governments (Dutch Ministry of Foreign Affairs, Swiss SECO) under a heading 'Donors making a difference'. There is no individual giving at all. The closing ask is 'Project in mind? Create impact, together / Contact us', a partnership enquiry and not a donation.",
-   "The organisation presents itself as a convener and broker ('we align businesses, governments and investors', 'market-based solutions', 'value chains, from farm to factory'). The codebook's says_what examples are direct-service activities, and convening or brokering is a judgement call.",
-   "Work is organised into four 'Impact Agendas' (Living Income, Decent Work and Wages, Gender Equality, Climate and Nature) rather than projects or populations. Thematic framing like this may recur among market-systems organisations.",
-   "The country list under 'Where we work' sits in a collapsed accordion, so only continent names are visible without interacting. I coded says_where from the continents and an India blog teaser.",
-   "Copy uses a strikethrough rhetorical device ('The population is' crossed out and replaced by 'possibilities are expanding exponentially'), turning a problem into an opportunity. No code captures this kind of reframing.",
-   "Large parts of s1 and s2 render as empty colour fields (animated sections that did not paint), so some content between y 1200 and 2900 may be missing from the capture."
+   "Segments s1 and the top of s3 are blank teal and grey fields where large SVG graphics (i15, i16) sit; the coding relies on Blocks and Images for those stretches.",
+   "Government donors are named in text and logos ('Donors making a difference'), and the homepage has no donation ask: funding is institutional, not individual.",
+   "The work is organised as four 'Impact Agendas' (living income, decent work, gender equality, climate and nature), each offered as guidance and tools for business procurement.",
+   "A typographic device strikes through 'population is' and replaces it with 'possibilities are expanding exponentially', reframing a problem as an opportunity.",
+   "The newsletter is a LinkedIn newsletter, and the footer carries a 'Report misconduct' speak-up link, an integrity signal the codebook does not capture.",
+   "An 18-year anniversary runs through the news carousel ('What 18 years have built', 'Coming of age')."
   ]
  },
  "models": {

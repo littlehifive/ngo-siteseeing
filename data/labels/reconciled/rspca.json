@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Animal welfare charity delivering rescue and care: b53 says it rescues thousands of animals and relies on donations."
+   "reason": "Animal welfare charity: b52 says it answers calls about animals and rescues animals, funded by donations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Animal welfare charity that delivers services and campaigns: b53 'we answer more than a million calls about animals and we rescue thousands of animals... We rely on donations'."
+   "reason": "Animal-welfare charity: b52 says it answers calls about animals and rescues thousands of animals, funded by donations.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b18",
+      "ref": "b17",
       "quote": "LET'S CREATE A BETTER WORLD FOR EVERY ANIMAL",
       "valid": true,
       "kind": "text",
@@ -41,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b18",
+      "ref": "b17",
       "quote": "LET'S CREATE A BETTER WORLD FOR EVERY ANIMAL",
       "valid": true,
       "kind": "text",
@@ -66,7 +68,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b24",
+      "ref": "b23",
       "quote": "animals facing abandonment and neglect",
       "valid": true,
       "kind": "text",
@@ -87,7 +89,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b24",
+      "ref": "b23",
       "quote": "animals facing abandonment and neglect",
       "valid": true,
       "kind": "text",
@@ -113,15 +115,15 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "rescue and care for animals",
+      "ref": "b52",
+      "quote": "we answer more than a million calls about animals and we rescue thousands of animals",
       "valid": true,
       "kind": "text",
-      "y": 1297,
+      "y": 3374,
       "box": {
        "x": 116,
-       "y": 1297,
-       "w": 703,
+       "y": 3374,
+       "w": 579,
        "h": 75
       },
       "position": "lower"
@@ -134,7 +136,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
+      "ref": "b26",
       "quote": "rescue and care for animals",
       "valid": true,
       "kind": "text",
@@ -148,7 +150,7 @@
       "position": "lower"
      },
      {
-      "ref": "b53",
+      "ref": "b52",
       "quote": "we answer more than a million calls about animals and we rescue thousands of animals",
       "valid": true,
       "kind": "text",
@@ -158,20 +160,6 @@
        "y": 3374,
        "w": 579,
        "h": 75
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b67",
-      "quote": "rehabilitate and release more wildlife",
-      "valid": true,
-      "kind": "text",
-      "y": 3976,
-      "box": {
-       "x": 206,
-       "y": 3976,
-       "w": 340,
-       "h": 48
       },
       "position": "lower"
      }
@@ -188,7 +176,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b93",
+      "ref": "b92",
       "quote": "The RSPCA helps animals in England and Wales.",
       "valid": true,
       "kind": "text",
@@ -209,7 +197,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b93",
+      "ref": "b92",
       "quote": "The RSPCA helps animals in England and Wales.",
       "valid": true,
       "kind": "text",
@@ -252,27 +240,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b18",
-      "quote": "LET'S CREATE A BETTER WORLD FOR EVERY ANIMAL",
-      "valid": true,
-      "kind": "text",
-      "y": 239,
-      "box": {
-       "x": 116,
-       "y": 239,
-       "w": 429,
-       "h": 234
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "identity"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b18",
+      "ref": "b17",
       "quote": "LET'S CREATE A BETTER WORLD FOR EVERY ANIMAL",
       "valid": true,
       "kind": "text",
@@ -286,7 +254,41 @@
       "position": "first_screen"
      },
      {
-      "ref": "b19",
+      "ref": "b18",
+      "quote": "Everyone for every animal.",
+      "valid": true,
+      "kind": "text",
+      "y": 486,
+      "box": {
+       "x": 116,
+       "y": 486,
+       "w": 544,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "LET'S CREATE A BETTER WORLD FOR EVERY ANIMAL",
+      "valid": true,
+      "kind": "text",
+      "y": 239,
+      "box": {
+       "x": 116,
+       "y": 239,
+       "w": 429,
+       "h": 234
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
       "quote": "Everyone for every animal.",
       "valid": true,
       "kind": "text",
@@ -348,7 +350,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b18",
       "quote": "For two centuries",
       "valid": true,
       "kind": "text",
@@ -369,7 +371,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b18",
       "quote": "For two centuries",
       "valid": true,
       "kind": "text",
@@ -429,7 +431,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
+      "ref": "b18",
       "quote": "we’ve improved millions of animals’ lives",
       "valid": true,
       "kind": "text",
@@ -450,8 +452,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
-      "quote": "For two centuries, we’ve improved millions of animals’ lives.",
+      "ref": "b18",
+      "quote": "we’ve improved millions of animals’ lives",
       "valid": true,
       "kind": "text",
       "y": 486,
@@ -493,7 +495,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b53",
+      "ref": "b52",
       "quote": "we answer more than a million calls about animals",
       "valid": true,
       "kind": "text",
@@ -514,7 +516,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b53",
+      "ref": "b52",
       "quote": "we answer more than a million calls about animals",
       "valid": true,
       "kind": "text",
@@ -642,20 +644,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "Donate now",
-      "valid": true,
-      "kind": "text",
-      "y": 645,
-      "box": {
-       "x": 137,
-       "y": 645,
-       "w": 95,
-       "h": 21
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l10",
       "quote": "Donate",
       "valid": true,
@@ -666,6 +654,20 @@
        "y": 51,
        "w": 126,
        "h": 51
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b19",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 645,
+      "box": {
+       "x": 137,
+       "y": 645,
+       "w": 95,
+       "h": 21
       },
       "position": "first_screen"
      }
@@ -691,7 +693,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l18",
+      "ref": "l17",
       "quote": "Donate now",
       "valid": true,
       "kind": "link",
@@ -703,6 +705,20 @@
        "h": 51
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b60",
+      "quote": "Make a donation",
+      "valid": true,
+      "kind": "text",
+      "y": 3745,
+      "box": {
+       "x": 206,
+       "y": 3745,
+       "w": 280,
+       "h": 64
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -718,29 +734,15 @@
     "evidence": [
      {
       "ref": "b37",
-      "quote": "Take action",
+      "quote": "help us change laws, industries and minds",
       "valid": true,
       "kind": "text",
-      "y": 1747,
+      "y": 1790,
       "box": {
-       "x": 1113,
-       "y": 1747,
-       "w": 141,
-       "h": 32
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b50",
-      "quote": "Take action for pigs",
-      "valid": true,
-      "kind": "text",
-      "y": 2951,
-      "box": {
-       "x": 988,
-       "y": 2951,
-       "w": 241,
-       "h": 32
+       "x": 1043,
+       "y": 1790,
+       "w": 280,
+       "h": 75
       },
       "position": "lower"
      }
@@ -752,21 +754,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l24",
-      "quote": "Campaign",
-      "valid": true,
-      "kind": "link",
-      "y": 1886,
-      "box": {
-       "x": 1122,
-       "y": 1886,
-       "w": 124,
-       "h": 51
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b38",
+      "ref": "b37",
       "quote": "help us change laws, industries and minds",
       "valid": true,
       "kind": "text",
@@ -780,16 +768,16 @@
       "position": "lower"
      },
      {
-      "ref": "b51",
-      "quote": "Have your say on phasing out",
+      "ref": "l23",
+      "quote": "Campaign",
       "valid": true,
-      "kind": "text",
-      "y": 2994,
+      "kind": "link",
+      "y": 1886,
       "box": {
-       "x": 988,
-       "y": 2994,
-       "w": 298,
-       "h": 48
+       "x": 1122,
+       "y": 1886,
+       "w": 124,
+       "h": 51
       },
       "position": "lower"
      }
@@ -806,30 +794,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l22",
-      "quote": "Volunteer",
+      "ref": "b31",
+      "quote": "Volunteer from home or in your area",
       "valid": true,
-      "kind": "link",
-      "y": 1885,
+      "kind": "text",
+      "y": 1789,
       "box": {
-       "x": 505,
-       "y": 1885,
-       "w": 121,
-       "h": 51
+       "x": 427,
+       "y": 1789,
+       "w": 276,
+       "h": 75
       },
       "position": "lower"
      },
      {
-      "ref": "l21",
-      "quote": "Fundraise",
+      "ref": "b28",
+      "quote": "Enter our events, create your own challenge",
       "valid": true,
-      "kind": "link",
-      "y": 1885,
+      "kind": "text",
+      "y": 1789,
       "box": {
-       "x": 196,
-       "y": 1885,
-       "w": 122,
-       "h": 51
+       "x": 124,
+       "y": 1789,
+       "w": 265,
+       "h": 75
       },
       "position": "lower"
      }
@@ -841,21 +829,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l21",
-      "quote": "Fundraise",
+      "ref": "b31",
+      "quote": "Volunteer from home or in your area",
       "valid": true,
-      "kind": "link",
-      "y": 1885,
+      "kind": "text",
+      "y": 1789,
       "box": {
-       "x": 196,
-       "y": 1885,
-       "w": 122,
-       "h": 51
+       "x": 427,
+       "y": 1789,
+       "w": 276,
+       "h": 75
       },
       "position": "lower"
      },
      {
-      "ref": "l22",
+      "ref": "l21",
       "quote": "Volunteer",
       "valid": true,
       "kind": "link",
@@ -864,6 +852,20 @@
        "x": 505,
        "y": 1885,
        "w": 121,
+       "h": 51
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l20",
+      "quote": "Fundraise",
+      "valid": true,
+      "kind": "link",
+      "y": 1885,
+      "box": {
+       "x": 196,
+       "y": 1885,
+       "w": 122,
        "h": 51
       },
       "position": "lower"
@@ -881,7 +883,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l46",
+      "ref": "l45",
       "quote": "Newsletter",
       "valid": true,
       "kind": "link",
@@ -902,7 +904,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l46",
+      "ref": "l45",
       "quote": "Newsletter",
       "valid": true,
       "kind": "link",
@@ -928,7 +930,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b20",
+      "ref": "b19",
       "quote": "Donate now",
       "valid": true,
       "kind": "text",
@@ -949,7 +951,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l18",
+      "ref": "l17",
       "quote": "Donate now",
       "valid": true,
       "kind": "link",
@@ -975,32 +977,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b53",
-      "quote": "We rely on donations to fund our vital services.",
+      "ref": "b19",
+      "quote": "Donate now",
       "valid": true,
       "kind": "text",
-      "y": 3374,
+      "y": 645,
       "box": {
-       "x": 116,
-       "y": 3374,
-       "w": 579,
-       "h": 75
+       "x": 137,
+       "y": 645,
+       "w": 95,
+       "h": 21
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b61",
-      "quote": "Make a donation",
+      "ref": "l10",
+      "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 3745,
+      "kind": "link",
+      "y": 51,
       "box": {
-       "x": 206,
-       "y": 3745,
-       "w": 280,
-       "h": 64
+       "x": 1198,
+       "y": 51,
+       "w": 126,
+       "h": 51
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1009,7 +1011,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l18",
+      "ref": "l17",
       "quote": "Donate now",
       "valid": true,
       "kind": "link",
@@ -1023,18 +1025,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b61",
-      "quote": "Make a donation",
+      "ref": "l9",
+      "quote": "Gifts in Wills",
       "valid": true,
-      "kind": "text",
-      "y": 3745,
+      "kind": "link",
+      "y": 51,
       "box": {
-       "x": 206,
-       "y": 3745,
-       "w": 280,
-       "h": 64
+       "x": 1045,
+       "y": 51,
+       "w": 144,
+       "h": 51
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1047,7 +1049,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b52",
+      "ref": "b51",
       "quote": "Where your money goes",
       "valid": true,
       "kind": "text",
@@ -1061,7 +1063,7 @@
       "position": "lower"
      },
      {
-      "ref": "b60",
+      "ref": "b59",
       "quote": "Trustees' Annual Report and Accounts 2025",
       "valid": true,
       "kind": "text",
@@ -1082,7 +1084,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b52",
+      "ref": "b51",
       "quote": "Where your money goes",
       "valid": true,
       "kind": "text",
@@ -1096,7 +1098,7 @@
       "position": "lower"
      },
      {
-      "ref": "b55",
+      "ref": "b54",
       "quote": "80p",
       "valid": true,
       "kind": "text",
@@ -1110,7 +1112,7 @@
       "position": "lower"
      },
      {
-      "ref": "b60",
+      "ref": "b59",
       "quote": "Trustees' Annual Report and Accounts 2025",
       "valid": true,
       "kind": "text",
@@ -1136,7 +1138,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b60",
+      "ref": "b59",
       "quote": "Trustees' Annual Report and Accounts 2025",
       "valid": true,
       "kind": "text",
@@ -1157,7 +1159,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b60",
+      "ref": "b59",
       "quote": "Trustees' Annual Report and Accounts 2025",
       "valid": true,
       "kind": "text",
@@ -1200,16 +1202,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "close-up photo of a golden spaniel being stroked by a person in a blue RSPCA jacket, right half of the hero",
+      "ref": "s0",
+      "note": "right half: photo of an RSPCA staff member nose to nose with a spaniel",
       "valid": true,
-      "kind": "image",
-      "y": 171,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 720,
-       "y": 171,
-       "w": 720,
-       "h": 587
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1221,7 +1223,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo filling the right half of the hero: an RSPCA staff member in uniform nuzzling a spaniel; the left half is a blue text panel",
+      "note": "photo filling the right half of the first screen: an RSPCA staff member in a blue uniform cradling a spaniel's head",
       "valid": true,
       "kind": "image",
       "y": 171,
@@ -1245,7 +1247,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "RSPCA staff member caring for a dog (per alt text); dog fills most of the frame",
+      "note": "RSPCA staff member in uniform jacket petting a golden spaniel",
       "valid": true,
       "kind": "image",
       "y": 171,
@@ -1265,7 +1267,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "RSPCA staff member in a branded jacket holding and petting an older spaniel",
+      "note": "RSPCA staff member in branded jacket caring for a dog",
       "valid": true,
       "kind": "image",
       "y": 171,
@@ -1289,7 +1291,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "staff member in a blue jacket petting a dog",
+      "note": "RSPCA staff member with a dog",
       "valid": true,
       "kind": "image",
       "y": 171,
@@ -1324,26 +1326,12 @@
      },
      {
       "ref": "i4",
-      "note": "smiling man in an RSPCA T-shirt with a dog",
+      "note": "man in RSPCA fundraising T-shirt with a dog",
       "valid": true,
       "kind": "image",
       "y": 1429,
       "box": {
        "x": 116,
-       "y": 1429,
-       "w": 282,
-       "h": 304
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i6",
-      "note": "schoolgirl at a desk under 'Inspire young people'",
-      "valid": true,
-      "kind": "image",
-      "y": 1429,
-      "box": {
-       "x": 734,
        "y": 1429,
        "w": 282,
        "h": 304
@@ -1363,16 +1351,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i6",
-      "note": "schoolgirl in uniform at a desk in the 'Inspire young people' card",
+      "ref": "s1",
+      "note": "Inspire young people card: schoolgirl in uniform at a desk",
       "valid": true,
-      "kind": "image",
-      "y": 1429,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 734,
-       "y": 1429,
-       "w": 282,
-       "h": 304
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
       "position": "lower"
      }
@@ -1385,7 +1373,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "girl of about 8 to 10 in a school uniform at a desk",
+      "note": "young schoolgirl in a blue uniform at a desk ('Inspire young people')",
       "valid": true,
       "kind": "image",
       "y": 1429,
@@ -1399,7 +1387,7 @@
      },
      {
       "ref": "i11",
-      "note": "young girl smiling at an advent calendar under 'Kindness Advent Calendar'",
+      "note": "young girl smiling at a table (Kindness Advent Calendar card)",
       "valid": true,
       "kind": "image",
       "y": 2931,
@@ -1439,20 +1427,19 @@
  },
  "observations": {
   "coder_a": [
-   "Beneficiaries are animals, so people-focused codes (says_who, outcome_claim, claim_reach) fit awkwardly; I treated animals as the population served.",
-   "Header carries four equal-weight action buttons (Report a concern, Gifts in Wills, Donate, Log in), which mixes a service function with fundraising.",
-   "'Where your money goes' is a graphic of a pound split into 80p, 19p and 1p, the expense split shown on the homepage itself.",
-   "Seasonal commerce (Christmas clothing shop, advent calendar) and a winter appeal fill the middle of the page.",
-   "Donation form is embedded on the homepage with preset monthly amounts and a described use of the gift.",
-   "Campaign cards (take action for pigs) carry advocacy next to rescue and fundraising."
+   "A Report a concern button in the header is a service entry point for the public, alongside Find a Pet and Gifts in Wills.",
+   "A branded expense-split graphic (80p welfare, 19p fundraising, 1p governance) is the main transparency device.",
+   "Heavy seasonal content (Christmas shop, advent calendar, fireworks advice) and merchandise promotion on the homepage.",
+   "Inline donation widget with a monthly/one-off toggle and preset amounts, with the impact of each amount stated.",
+   "Site offers a colour-mode (Vivid) switch and a sibling-site bar (Shop, Next Gen, Education)."
   ],
   "coder_b": [
-   "The beneficiaries are animals. The codebook's says_who and outcome_claim definitions speak of people; I applied them to animals ('animals facing abandonment and neglect', 'improved millions of animals' lives'), and claim_reach stayed false because it counts people.",
-   "The header carries a red 'Report a concern' button and a 'Find a Pet' rehoming menu: public-facing services (cruelty reporting, adoption) that no code captures.",
-   "Commerce as fundraising: a 'Shop' tab and a full 'Shop Christmas gifts' panel selling branded clothing, plus a separate 'Gifts in Wills' header button.",
-   "A cluster of sub-brand sites (Next Gen, Education, Youth, Science, Politics, RSPCA Assured certification) is linked from the top bar and footer: a federated organisation.",
-   "The 'Where your money goes' graphic ('How we use every £1': 80p / 19p / 1p) is cited to the Trustees' Annual Report and Accounts as unlinked text, which I counted for both financials and annual_report.",
-   "A 'Colour mode: Vivid' toggle and a 'Kindness Advent Calendar' for children show accessibility and youth engagement features."
+   "A 'How we use every £1' graphic (80p animal welfare, 19p raising the next £1, 1p governance) sits mid-page, sourced to the Trustees' Annual Report and Accounts in an unlinked caption; I counted that caption for annual_report.",
+   "A 'Report a concern' button in the header offers the cruelty-reporting service before any ask, next to Gifts in Wills and Donate.",
+   "Much of the page is seasonal: a winter appeal, a Christmas clothing shop panel, pet hazards at Christmas, fireworks advice and a kindness advent calendar.",
+   "The embedded donation form defaults to £12 monthly with an outcome line ('could help us rehabilitate and release more wildlife').",
+   "The 'AI dogs' reunion teaser tells a story about a group of unnamed rescued dogs; with no named or individual animal visible, I did not count it as ev_story (Nova the puppy is named only in alt text).",
+   "Four parallel cards (Raise money, Give your time, Inspire young people, Take action) present supporter roles; education of children is framed as a supporter activity."
   ]
  },
  "models": {

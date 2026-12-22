@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO and national network member: b18 says it responds to refugees and IDPs in emergencies and b12 gives an older-people mission."
+   "reason": "Programme and advocacy NGO: b8 and b12 say it is a HelpAge network member working to reduce poverty and discrimination for older people; b18 covers humanitarian response for refugees and IDPs.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO for older people: b8 presents it as a HelpAge International network member and b18 describes its humanitarian response for refugees and IDPs in Ethiopia."
+   "reason": "Programme NGO for older people in Ethiopia: b17-b18 describe an inclusive humanitarian response for refugees and IDPs, and b12 a mission to reduce poverty in later life.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -99,20 +101,6 @@
        "h": 45
       },
       "position": "lower"
-     },
-     {
-      "ref": "b12",
-      "quote": "older women and men and reduce poverty and discrimination in later life",
-      "valid": true,
-      "kind": "text",
-      "y": 1073,
-      "box": {
-       "x": 1152,
-       "y": 1073,
-       "w": 216,
-       "h": 85
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -144,6 +132,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b6",
+      "quote": "We are HelpAge Ethiopia",
+      "valid": true,
+      "kind": "text",
+      "y": 423,
+      "box": {
+       "x": 176,
+       "y": 423,
+       "w": 701,
+       "h": 203
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b26",
       "quote": "Addis Ababa",
       "valid": true,
@@ -156,31 +158,17 @@
        "h": 19
       },
       "position": "lower"
-     },
-     {
-      "ref": "b24",
-      "quote": "We strive for significant and lasting impact in regions of Ethiopia.",
-      "valid": true,
-      "kind": "text",
-      "y": 2724,
-      "box": {
-       "x": 180,
-       "y": 2724,
-       "w": 422,
-       "h": 126
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b6",
-      "quote": "HelpAge Ethiopia",
+      "quote": "We are HelpAge Ethiopia",
       "valid": true,
       "kind": "text",
       "y": 423,
@@ -194,7 +182,7 @@
      },
      {
       "ref": "b24",
-      "quote": "lasting impact in regions of Ethiopia",
+      "quote": "We strive for significant and lasting impact in regions of Ethiopia.",
       "valid": true,
       "kind": "text",
       "y": 2724,
@@ -245,6 +233,20 @@
        "h": 85
       },
       "position": "lower"
+     },
+     {
+      "ref": "b11",
+      "quote": "Our vision is to ensure a country in which all older people can lead dignified, healthy, and secure lives",
+      "valid": true,
+      "kind": "text",
+      "y": 1076,
+      "box": {
+       "x": 792,
+       "y": 1076,
+       "w": 216,
+       "h": 70
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -255,7 +257,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "Our mission is to promote the well-being and inclusion of older women and men",
+      "quote": "Our mission is to promote the well-being and inclusion of older women and men and reduce poverty and discrimination in later life.",
       "valid": true,
       "kind": "text",
       "y": 1073,
@@ -494,7 +496,7 @@
      },
      {
       "ref": "b65",
-      "quote": "I am 76 years old refugee from South Sudan",
+      "quote": "My name is Nyandeng Mayii. I am 76 years old refugee from South Sudan.",
       "valid": true,
       "kind": "text",
       "y": 4603,
@@ -570,29 +572,29 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b42",
-      "quote": "International Partners",
+      "ref": "b41",
+      "quote": "Our Partners",
       "valid": true,
       "kind": "text",
-      "y": 3366,
+      "y": 3292,
       "box": {
-       "x": 180,
-       "y": 3366,
-       "w": 154,
+       "x": 150,
+       "y": 3292,
+       "w": 89,
        "h": 17
       },
       "position": "lower"
      },
      {
-      "ref": "b43",
-      "quote": "HelpAge International",
+      "ref": "b45",
+      "quote": "Irish Aid",
       "valid": true,
       "kind": "text",
-      "y": 3403,
+      "y": 3484,
       "box": {
        "x": 203,
-       "y": 3403,
-       "w": 176,
+       "y": 3484,
+       "w": 67,
        "h": 19
       },
       "position": "lower"
@@ -633,16 +635,16 @@
       "position": "lower"
      },
      {
-      "ref": "s2",
-      "note": "row of partner logos (International Rescue Committee, OCHA, RaDO) in a slider below the partner lists",
+      "ref": "i7",
+      "note": "partner logo carousel (International Rescue Committee, OCHA, RaDO and others)",
       "valid": true,
-      "kind": "segment",
-      "y": 2700,
+      "kind": "image",
+      "y": 3922,
       "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
+       "x": 150,
+       "y": 3922,
+       "w": 270,
+       "h": 270
       },
       "position": "lower"
      }
@@ -714,26 +716,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b74",
-      "quote": "Help us build a more age-friendly Africa. Donate, volunteer, or advocate for our cause.",
-      "valid": true,
-      "kind": "text",
-      "y": 5461,
-      "box": {
-       "x": 184,
-       "y": 5461,
-       "w": 353,
-       "h": 69
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ask_action": {
    "coder_a": {
@@ -744,26 +733,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b74",
-      "quote": "advocate for our cause",
-      "valid": true,
-      "kind": "text",
-      "y": 5461,
-      "box": {
-       "x": 184,
-       "y": 5461,
-       "w": 353,
-       "h": 69
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ask_volunteer": {
    "coder_a": {
@@ -774,33 +750,20 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b74",
-      "quote": "Donate, volunteer, or advocate",
-      "valid": true,
-      "kind": "text",
-      "y": 5461,
-      "box": {
-       "x": 184,
-       "y": 5461,
-       "w": 353,
-       "h": 69
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ask_newsletter": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
+      "ref": "b83",
       "quote": "Subscribe To Our Newsletter",
       "valid": true,
       "kind": "text",
@@ -821,7 +784,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
+      "ref": "b83",
       "quote": "Subscribe To Our Newsletter",
       "valid": true,
       "kind": "text",
@@ -831,20 +794,6 @@
        "y": 6474,
        "w": 465,
        "h": 84
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l23",
-      "quote": "Subscribe",
-      "valid": true,
-      "kind": "link",
-      "y": 6494,
-      "box": {
-       "x": 1145,
-       "y": 6494,
-       "w": 163,
-       "h": 46
       },
       "position": "lower"
      }
@@ -908,42 +857,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "enjoys excellent rapport with the National and Local Government Authorities in Ethiopia",
+      "ref": "b7",
+      "quote": "Welcome!",
       "valid": true,
       "kind": "text",
-      "y": 1623,
+      "y": 675,
       "box": {
-       "x": 150,
-       "y": 1623,
-       "w": 1140,
-       "h": 96
+       "x": 180,
+       "y": 675,
+       "w": 69,
+       "h": 17
       },
-      "position": "lower"
-     }
-    ],
-    "value": "institutions"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b16",
-      "quote": "enjoys excellent rapport with the National and Local Government Authorities in Ethiopia",
-      "valid": true,
-      "kind": "text",
-      "y": 1623,
-      "box": {
-       "x": 150,
-       "y": 1623,
-       "w": 1140,
-       "h": 96
-      },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b8",
-      "quote": "HelpAge Ethiopia is a network member of HelpAge International",
+      "quote": "a global network of organizations working towards a fairer world for older people",
       "valid": true,
       "kind": "text",
       "y": 734,
@@ -958,7 +887,42 @@
     ],
     "value": "general"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Welcome!",
+      "valid": true,
+      "kind": "text",
+      "y": 675,
+      "box": {
+       "x": 180,
+       "y": 675,
+       "w": 69,
+       "h": 17
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l5",
+      "quote": "READ ABOUT US",
+      "valid": true,
+      "kind": "link",
+      "y": 834,
+      "box": {
+       "x": 180,
+       "y": 834,
+       "w": 196,
+       "h": 42
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
   },
   "financials": {
    "coder_a": {
@@ -982,7 +946,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b97",
+      "ref": "b91",
       "quote": "Annual Report",
       "valid": true,
       "kind": "text",
@@ -1001,28 +965,11 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b97",
-      "quote": "Annual Report",
-      "valid": true,
-      "kind": "text",
-      "y": 6964,
-      "box": {
-       "x": 327,
-       "y": 6964,
-       "w": 101,
-       "h": 18
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "leadership": {
    "coder_a": {
@@ -1047,7 +994,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed close-up photo of an older woman in a dark headscarf behind the headline",
+      "note": "full-bleed darkened photo of an older woman in a black headscarf, behind the title and a pink welcome panel",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1066,8 +1013,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i15",
-      "note": "full-bleed background photo of an older woman in a dark headscarf",
+      "ref": "i13",
+      "note": "full-screen background photo of an older woman in a dark headscarf",
       "valid": true,
       "kind": "image",
       "y": 7,
@@ -1091,7 +1038,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "portrait of an older woman, the group the organisation works for",
+      "note": "close portrait of an older Ethiopian woman looking at camera",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1110,16 +1057,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "close-up of an older Ethiopian woman, centre of the hero, presented as the older people served",
+      "ref": "i13",
+      "note": "close portrait of an older woman, presented as the older people served",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 7,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 7,
        "w": 1440,
-       "h": 900
+       "h": 899
       },
       "position": "first_screen"
      }
@@ -1135,7 +1082,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "older woman portrait in the hero",
+      "note": "older woman in hero photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1146,6 +1093,20 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i11",
+      "note": "older woman in yellow headwrap, case story photo",
+      "valid": true,
+      "kind": "image",
+      "y": 4452,
+      "box": {
+       "x": 160,
+       "y": 4452,
+       "w": 535,
+       "h": 366
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1155,8 +1116,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i15",
-      "note": "hero photo of an older woman",
+      "ref": "i13",
+      "note": "hero portrait of an older woman",
       "valid": true,
       "kind": "image",
       "y": 7,
@@ -1169,16 +1130,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "i16",
-      "note": "photo of a man in a suit presenting beside a HelpAge thematic-areas banner",
+      "ref": "i11",
+      "note": "case-story photo of Nyandeng Mayii, an older woman in a yellow headwrap",
       "valid": true,
       "kind": "image",
-      "y": 906,
+      "y": 4452,
       "box": {
-       "x": 0,
-       "y": 906,
-       "w": 720,
-       "h": 450
+       "x": 160,
+       "y": 4452,
+       "w": 535,
+       "h": 366
       },
       "position": "lower"
      }
@@ -1213,7 +1174,7 @@
     "evidence": [
      {
       "ref": "b65",
-      "quote": "My name is Nyandeng Mayii. I am 76 years old refugee from South Sudan.",
+      "quote": "My name is Nyandeng Mayii. I am 76 years old refugee from South Sudan",
       "valid": true,
       "kind": "text",
       "y": 4603,
@@ -1257,18 +1218,19 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage is built around organisational structure: vision and mission panels, thematic areas graphic, a regional map and long partner lists, with little activity description.",
-   "Donate, volunteer and advocate text (b74 to b78) exists in carousel slides that are blank in the screenshot, so I did not count it as visible.",
-   "Partners are split into international funders (Irish Aid, EU Humanitarian Aid, GFFO) and local partners, shown as text lists and a logo carousel.",
-   "The organisation presents itself as a national member of the HelpAge International network and links up to the parent site."
+   "A country office of a global network: it describes itself as a network member of HelpAge International and links up to the parent site, so the homepage is largely an institutional profile.",
+   "A long, text-heavy list of international and local partners (donor governments, IRC, OCHA) with logos in a carousel is the main credibility device and takes more space than any activity description.",
+   "A map of Ethiopia with a list of regional states stands in for scale; no figures are given.",
+   "The page has no donation ask; the only action prompts are contact and newsletter.",
+   "Core thematic areas and values are drawn as image graphics and are not available as text."
   ],
   "coder_b": [
-   "The homepage gives a lot of space to institutional relationships: a paragraph on rapport with named ministries and UN agencies, then separate international and local partner lists plus a logo slider. That reads as legitimacy addressed to government and funders.",
-   "Where-we-work is shown as an Ethiopia map with pins plus a list of nine regions. No code captures a map as a device.",
-   "Values are shown as a graphic ('We strive for impact', 'We are inclusive', 'committed partners', 'passionate about learning'), and core thematic areas as icon tiles. Both are abstract, so says_what is false despite a 'What We Do' section.",
-   "I left 'older people' alone (b8, b11) out of says_who as a broad age group like 'children'. The codebook does not say whether age groups such as older people count as specific.",
-   "The donate/volunteer/advocate panel (b74) and the case-story photo do not render in the screenshot (probably scroll-triggered animation or lazy loading). I coded the asks from the captured text.",
-   "The case story card shows metadata (location, age 67 icon, date) like a database record, not a narrative teaser."
+   "The homepage presents its affiliation as identity: 'a network member of HelpAge International' appears on the first screen and again under What We Do.",
+   "A paragraph stresses 'excellent rapport' with named government ministries and agencies, presenting government relations as a credential; no code captures it.",
+   "A 'Where We Work' list of nine Ethiopian regions with a pinned map replaces any count of places.",
+   "Partners are split into 'International Partners' (bilateral donors and INGOs) and 'Local Partners' (ministries and local associations), as text lists plus a logo carousel.",
+   "No donation ask anywhere; the page closes with a contact form and a newsletter sign-up. Footer items 'Annual Report', 'Reports' and 'Publications' appear as menu text but are not links, so I did not count annual_report.",
+   "Some links look broken or placeholder: 'More Stories' goes to /jobs/, and the events card shows only the organisation's name and a date."
   ]
  },
  "models": {

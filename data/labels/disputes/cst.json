@@ -8,13 +8,13 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero headline 'Campus antisemitism in Britain 2024-2026' over torn papers with Star of David drawings",
+      "note": "hero headline 'Campus antisemitism IN BRITAIN 2024-2026' over torn paper, naming the problem the new report covers",
       "valid": true,
       "y": 0,
       "position": "first_screen"
      },
      {
-      "ref": "b47",
+      "ref": "b14",
       "quote": "View the latest figures for campus-related antisemitism in Britain",
       "valid": true,
       "y": 884,
@@ -26,7 +26,14 @@
     "value": "news",
     "evidence": [
      {
-      "ref": "b47",
+      "ref": "s0",
+      "note": "report launch: 'Campus antisemitism in Britain 2024-2026' with a link to the latest report",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
       "quote": "View the latest figures for campus-related antisemitism in Britain",
       "valid": true,
       "y": 884,
@@ -35,16 +42,30 @@
     ]
    }
   },
-  "ratings_awards": {
-   "question": "Does the homepage show a charity rating, seal or award?",
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
    "A": {
     "present": true,
     "evidence": [
      {
-      "ref": "i8",
-      "note": "JVN badge in footer: 'Endorsed for Good Practice in Volunteer Management' with a tick",
+      "ref": "b12",
+      "quote": "ReportAntisemitism",
       "valid": true,
-      "y": 3158,
+      "y": 289,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b45",
+      "quote": "Take Action",
+      "valid": true,
+      "y": 2607,
+      "position": "lower"
+     },
+     {
+      "ref": "b51",
+      "quote": "Report antisemitism, antisemitic incidents and hate crimes, or suspicious activity to CST.",
+      "valid": true,
+      "y": 2893,
       "position": "lower"
      }
     ]
@@ -52,40 +73,6 @@
    "B": {
     "present": false,
     "evidence": []
-   }
-  },
-  "primary_cta": {
-   "question": "What is the most prominent call to action on the first screen?",
-   "A": {
-    "value": "join",
-    "evidence": [
-     {
-      "ref": "l51",
-      "quote": "JOIN CST",
-      "valid": true,
-      "y": 277,
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "row of three equally sized icon links under the menu (Join CST, Report Antisemitism, Make a Donation); Join CST is first, none is larger or higher-contrast",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "learn",
-    "evidence": [
-     {
-      "ref": "l54",
-      "quote": "View the latest figures",
-      "valid": true,
-      "y": 884,
-      "position": "first_screen"
-     }
-    ]
    }
   }
  }

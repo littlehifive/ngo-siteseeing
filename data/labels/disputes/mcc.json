@@ -1,6 +1,51 @@
 {
  "site_id": "mcc",
  "disputes": {
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b47",
+      "quote": "452",
+      "valid": true,
+      "y": 2830,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "partner_logos": {
+   "question": "Are funders, partners or institutional supporters shown as a group?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b107",
+      "quote": "Partners",
+      "valid": true,
+      "y": 5252,
+      "position": "lower"
+     },
+     {
+      "ref": "b109",
+      "quote": "Go to Accord network",
+      "valid": true,
+      "y": 5309,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
   "ask_action": {
    "question": "Does the homepage ask visitors to take advocacy action?",
    "A": {

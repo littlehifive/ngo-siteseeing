@@ -1,22 +1,13 @@
 {
  "site_id": "asknepal",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Programme-delivery NGO: b23 describes organic farming training and Farmer Field Schools in rural Nepal."
+  "reason": "Community-based programme NGO in Nepal: b21 says it works in climate adaptation, sustainable agriculture, governance and community development."
  },
  "codes": {
-  "headline": {
-   "value": "Empowering rural Nepal for sustainable development",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Empowering rural Nepal for sustainable development"
-    }
-   ]
-  },
   "says_who": {
    "present": true,
    "evidence": [
@@ -31,11 +22,7 @@
    "evidence": [
     {
      "ref": "b22",
-     "quote": "We conduct climate change vulnerability assessments (CVCA)"
-    },
-    {
-     "ref": "b23",
-     "quote": "integrated pest management, varietal trials, and Farmer Field Schools (FFS)"
+     "quote": "We conduct climate change vulnerability assessments"
     }
    ]
   },
@@ -44,7 +31,7 @@
    "evidence": [
     {
      "ref": "b9",
-     "quote": "rural Nepal"
+     "quote": "Empowering rural Nepal"
     }
    ]
   },
@@ -53,20 +40,11 @@
    "evidence": [
     {
      "ref": "b16",
-     "quote": "Our Mission"
+     "quote": "Our Mission& Vision"
     },
     {
      "ref": "b17",
-     "quote": "Our goal is to improve their social, economic, and cultural standards of living"
-    }
-   ]
-  },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Empowering rural Nepal for sustainable development"
+     "quote": "Our goal is to improve"
     }
    ]
   },
@@ -87,10 +65,9 @@
    "evidence": [
     {
      "ref": "b44",
-     "quote": "We’ve raised over $7,303,914 for LOCALS"
+     "quote": "We’ve raised over $7,303,914"
     }
-   ],
-   "value": "We’ve raised over $7,303,914 for LOCALS"
+   ]
   },
   "claim_org_people": {
    "present": false,
@@ -101,13 +78,18 @@
    "evidence": [
     {
      "ref": "b70",
-     "quote": "which have increased my yields"
+     "quote": "increased my yields"
     }
    ]
   },
   "ev_story": {
-   "present": false,
-   "evidence": []
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b70",
+     "quote": "I have learned new skills for organic farming"
+    }
+   ]
   },
   "ev_activity_numbers": {
    "present": false,
@@ -168,29 +150,6 @@
    "present": false,
    "evidence": []
   },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Donate"
-    }
-   ],
-   "label": "DONATE"
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b44",
-     "quote": "We’ve raised over $7,303,914 for LOCALS"
-    },
-    {
-     "ref": "b56",
-     "quote": "Contribute to a campaign"
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -203,36 +162,23 @@
    "present": false,
    "evidence": []
   },
-  "hero_media": {
-   "value": "illustration",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "cartoon farmer carrying a box of produce, with speech-bubble cards and a round Donate button"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "graphic",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "flat vector illustration of a smiling man holding produce"
-    }
-   ]
-  },
   "people_pictured": {
    "present": true,
    "evidence": [
     {
      "ref": "i3",
-     "note": "photo of schoolgirls at computers with a teacher"
+     "note": "schoolgirls in blue uniforms at computers with a teacher"
     }
    ]
   },
   "children_pictured": {
-   "present": false,
-   "evidence": []
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i3",
+     "note": "school-age girls in uniform at computers"
+    }
+   ]
   },
   "beneficiary_voice": {
    "present": true,
@@ -242,14 +188,72 @@
      "quote": "Thanks to ASK Nepal, I have learned new skills for organic farming"
     }
    ]
+  },
+  "headline": {
+   "value": "Empowering rural Nepal for sustainable development",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "Empowering rural Nepal for sustainable development"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "Empowering rural Nepal for sustainable development"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "illustration",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "drawn man carrying a box of produce with speech bubbles and a Donate circle"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_other",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "illustrated smiling man holding a box"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "Donate"
+    },
+    {
+     "ref": "b12",
+     "quote": "Our NGO provides crucial aid"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "evidence": [
+    {
+     "ref": "l9",
+     "quote": "KNOW MORE"
+    }
+   ],
+   "label": "KNOW MORE"
   }
  },
  "observations": [
-  "Large 'raised over $7,303,914' headline attached to an SDG grid with a dollar figure per goal; a money claim framed through the SDGs.",
-  "Homepage has a big blank white gap (about y 1600-3500) in the screenshot, probably a lazy-load or broken section.",
-  "Hero floats a Donate circle inside the illustration while the labelled hero button is 'Know More'; coded Donate as the more prominent.",
-  "Schoolgirls in the s1 photo look around 12-15; not coded as children (teenage rule), flag for comparison.",
-  "News item is in Nepali only; a named-farmer testimonial is a short quote with no story, so ev_story is false.",
-  "Contact phone numbers and email repeated several times (header, band, footer)."
+  "Fundraising total is shown as a per-SDG dollar breakdown in an image (e.g. $1926162+ against Zero Hunger), tying money to the Global Goals.",
+  "Large block of blank white space in the capture between About and What We Do (likely failed animation); content coded from Blocks.",
+  "A Nepali-language news post is the only news item, so the page mixes English and Nepali.",
+  "Donor and volunteer testimonials are mixed with a farmer's testimonial in one row.",
+  "Template-like copy (Donate / Volunteer / Awareness cards, 'Contribute to a campaign') suggests a generic NGO theme."
  ]
 }

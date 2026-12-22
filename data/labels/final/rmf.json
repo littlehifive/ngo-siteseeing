@@ -4,30 +4,36 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b44 says it runs development initiatives in education, healthcare, livelihoods and governance in Lebanon.",
-   "coder_b": "Programme-delivery NGO despite the 'Foundation' name: b44 says it runs development initiatives in education, healthcare and economic growth, and b21 counts 89,409 beneficiaries; no grantmaking is described."
+   "coder_a": "Programme-delivery NGO in Lebanon: b38 says it runs development initiatives in education, healthcare, economic growth; services and villages served in b15-b18.",
+   "coder_b": "Lebanese programme-delivery NGO despite the 'Foundation' name: b38 calls it a non-governmental organization running development initiatives, and b21/b16 count beneficiaries and services provided."
   }
  },
  "codes": {
   "headline": {
-   "status": "refereed",
-   "reason": "In s0 the 36px bold 'HISTORY' heading (b10) is by far the most prominent text on the first screen; the 'Agriculture and food security' caption inside the slide image is small label text.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "value": "History",
+   "status": "agreed",
+   "value": "Founded on November 22, 1991, on the second anniversary of President René Moawad’s assassination, the René Moawad Foundation (RMF) commemorates the legacy of a leader who, elected as President of the Lebanese Republic on November 5, 1989, tragically lost his life just 17 days later.",
    "evidence": [
     {
-     "ref": "b10",
-     "quote": "History",
+     "ref": "b11",
+     "quote": "Founded on November 22, 1991, on the second anniversary of President René Moawad’s assassination",
      "kind": "text",
      "box": {
       "x": 150,
-      "y": 744,
-      "w": 156,
-      "h": 51
+      "y": 813,
+      "w": 1140,
+      "h": 80
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b11",
+     "quote": "Founded on November 22, 1991, on the second anniversary of President René Moawad's assassination, the René Moawad Foundation (RMF) commemorates the legacy of a leader who, elected as President of the Lebanese Republic on November 5, 1989, tragically lost his life just 17 days later.",
+     "kind": "text",
+     "box": {
+      "x": 150,
+      "y": 813,
+      "w": 1140,
+      "h": 80
      },
      "position": "first_screen"
     }
@@ -40,29 +46,10 @@
    "evidence": []
   },
   "says_what": {
-   "status": "refereed",
-   "reason": "b33 'RMF has scaled up its emergency response in North Lebanon' (to families displaced by war) states an operational activity the organisation carries out, not an abstract aim.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_a",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b33",
-     "quote": "RMF has scaled up its emergency response in North Lebanon",
-     "kind": "text",
-     "box": {
-      "x": 540,
-      "y": 4261,
-      "w": 347,
-      "h": 108
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "says_where": {
    "status": "agreed",
@@ -71,7 +58,7 @@
    "evidence": [
     {
      "ref": "i12",
-     "note": "map of Lebanon with project markers and town names",
+     "note": "map of Lebanon with place names and project markers",
      "kind": "image",
      "box": {
       "x": 730,
@@ -82,7 +69,7 @@
      "position": "lower"
     },
     {
-     "ref": "b44",
+     "ref": "b38",
      "quote": "improve the human condition in Lebanon and the MENA Region",
      "kind": "text",
      "box": {
@@ -95,7 +82,7 @@
     },
     {
      "ref": "i12",
-     "note": "map of Lebanon covered in project pins by sector, beside the 'RMF Projects' icons",
+     "note": "map of Lebanon covered in project pins with place names (Tripoli, Akkar, Zgharta, Beirut, Zahle, Saida)",
      "kind": "image",
      "box": {
       "x": 730,
@@ -106,8 +93,8 @@
      "position": "lower"
     },
     {
-     "ref": "b27",
-     "quote": "Livelihoods Project Across North Lebanon and Akkar",
+     "ref": "b25",
+     "quote": "RMF Wraps Up Four-Year Livelihoods Project Across North Lebanon and Akkar",
      "kind": "text",
      "box": {
       "x": 150,
@@ -118,7 +105,7 @@
      "position": "lower"
     },
     {
-     "ref": "b44",
+     "ref": "b38",
      "quote": "improve the human condition in Lebanon and the MENA Region",
      "kind": "text",
      "box": {
@@ -137,31 +124,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b44",
-     "quote": "RMF’s mission is to cultivate lasting positive change",
-     "kind": "text",
-     "box": {
-      "x": 170,
-      "y": 4672,
-      "w": 528,
-      "h": 248
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b43",
-     "quote": "Mission",
-     "kind": "text",
-     "box": {
-      "x": 170,
-      "y": 4599,
-      "w": 154,
-      "h": 51
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b44",
+     "ref": "b38",
      "quote": "with a mission to improve the human condition in Lebanon and the MENA Region",
      "kind": "text",
      "box": {
@@ -171,17 +134,35 @@
       "h": 248
      },
      "position": "lower"
+    },
+    {
+     "ref": "b38",
+     "quote": "with a mission to improve the human condition in Lebanon and the MENA Region",
+     "kind": "text",
+     "box": {
+      "x": 170,
+      "y": 4672,
+      "w": 528,
+      "h": 248
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b40",
+     "quote": "Our vision is to contribute to the establishment of a responsible civil society",
+     "kind": "text",
+     "box": {
+      "x": 740,
+      "y": 5105,
+      "w": 510,
+      "h": 108
+     },
+     "position": "lower"
     }
    ]
   },
   "lead_frame": {
-   "status": "refereed",
-   "reason": "The first-screen message is the History block (b10, b11) about the foundation's founding and the legacy of President Moawad, which frames who the organisation is; the hero photo's topic label adds no separate message.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "value": "identity",
    "evidence": [
     {
@@ -198,7 +179,19 @@
     },
     {
      "ref": "b11",
-     "quote": "Founded on November 22, 1991, on the second anniversary of President René Moawad’s assassination",
+     "quote": "Founded on November 22, 1991",
+     "kind": "text",
+     "box": {
+      "x": 150,
+      "y": 813,
+      "w": 1140,
+      "h": 80
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b11",
+     "quote": "commemorates the legacy of a leader",
      "kind": "text",
      "box": {
       "x": 150,
@@ -217,18 +210,6 @@
    "value": "89,409 Beneficiaries",
    "evidence": [
     {
-     "ref": "b20",
-     "quote": "Beneficiaries",
-     "kind": "text",
-     "box": {
-      "x": 1033,
-      "y": 1978,
-      "w": 121,
-      "h": 27
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b21",
      "quote": "89,409",
      "kind": "text",
@@ -242,13 +223,17 @@
     },
     {
      "ref": "b20",
-     "quote": "Beneficiaries",
+     "span": [
+      "b20",
+      "b21"
+     ],
+     "quote": "Beneficiaries 89,409",
      "kind": "text",
      "box": {
-      "x": 1033,
-      "y": 1978,
-      "w": 121,
-      "h": 27
+      "x": 989,
+      "y": 1896,
+      "w": 210,
+      "h": 109
      },
      "position": "lower"
     }
@@ -260,18 +245,6 @@
    "position": "lower",
    "value": "500+ villages served",
    "evidence": [
-    {
-     "ref": "b17",
-     "quote": "VILLAGES SERVED",
-     "kind": "text",
-     "box": {
-      "x": 642,
-      "y": 1978,
-      "w": 156,
-      "h": 27
-     },
-     "position": "lower"
-    },
     {
      "ref": "b18",
      "quote": "500",
@@ -286,13 +259,17 @@
     },
     {
      "ref": "b17",
-     "quote": "VILLAGES SERVED",
+     "span": [
+      "b17",
+      "b18"
+     ],
+     "quote": "VILLAGES SERVED 500",
      "kind": "text",
      "box": {
       "x": 642,
-      "y": 1978,
+      "y": 1896,
       "w": 156,
-      "h": 27
+      "h": 109
      },
      "position": "lower"
     }
@@ -326,18 +303,6 @@
       "h": 80
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b35",
-     "quote": "RMF DC Gala 30th Anniversary",
-     "kind": "text",
-     "box": {
-      "x": 930,
-      "y": 4122,
-      "w": 215,
-      "h": 62
-     },
-     "position": "lower"
     }
    ]
   },
@@ -356,7 +321,7 @@
   "outcome_claim": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "one_click",
    "evidence": [
     {
      "ref": "l7",
@@ -369,18 +334,6 @@
       "h": 29
      },
      "position": "one_click"
-    },
-    {
-     "ref": "b13",
-     "quote": "Our Impact in Numbers",
-     "kind": "text",
-     "box": {
-      "x": 170,
-      "y": 1674,
-      "w": 453,
-      "h": 51
-     },
-     "position": "lower"
     },
     {
      "ref": "l7",
@@ -408,18 +361,6 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b15",
-     "quote": "SERVICES PROVIDED",
-     "kind": "text",
-     "box": {
-      "x": 256,
-      "y": 1978,
-      "w": 182,
-      "h": 27
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b16",
      "quote": "252,442",
      "kind": "text",
@@ -433,13 +374,17 @@
     },
     {
      "ref": "b15",
-     "quote": "SERVICES PROVIDED",
+     "span": [
+      "b15",
+      "b16"
+     ],
+     "quote": "SERVICES PROVIDED 252,442",
      "kind": "text",
      "box": {
-      "x": 256,
-      "y": 1978,
-      "w": 182,
-      "h": 27
+      "x": 227,
+      "y": 1896,
+      "w": 240,
+      "h": 109
      },
      "position": "lower"
     }
@@ -463,7 +408,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b47",
+     "ref": "b41",
      "quote": "Partners & Donors",
      "kind": "text",
      "box": {
@@ -475,11 +420,11 @@
      "position": "lower"
     },
     {
-     "ref": "i20",
-     "note": "carousel of funder logos: USAID, Kingdom of the Netherlands, US DOL, AECID, OCHA",
+     "ref": "i18",
+     "note": "Kingdom of the Netherlands logo in partners row",
      "kind": "image",
      "box": {
-      "x": -156,
+      "x": 190,
       "y": 5462,
       "w": 300,
       "h": 97
@@ -487,7 +432,7 @@
      "position": "lower"
     },
     {
-     "ref": "b47",
+     "ref": "b41",
      "quote": "Partners & Donors",
      "kind": "text",
      "box": {
@@ -499,23 +444,11 @@
      "position": "lower"
     },
     {
-     "ref": "i21",
-     "note": "Kingdom of the Netherlands logo in the Partners & Donors carousel",
+     "ref": "i18",
+     "note": "Kingdom of the Netherlands logo in a partner carousel with US Department of Labor and AECID",
      "kind": "image",
      "box": {
-      "x": 224,
-      "y": 5462,
-      "w": 300,
-      "h": 97
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i23",
-     "note": "AECID (Spanish development agency) logo in the Partners & Donors carousel",
-     "kind": "image",
-     "box": {
-      "x": 984,
+      "x": 190,
       "y": 5462,
       "w": 300,
       "h": 97
@@ -566,7 +499,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b49",
+     "ref": "b43",
      "quote": "Subscribe to our newsletter",
      "kind": "text",
      "box": {
@@ -578,7 +511,7 @@
      "position": "lower"
     },
     {
-     "ref": "b49",
+     "ref": "b43",
      "quote": "Subscribe to our newsletter",
      "kind": "text",
      "box": {
@@ -590,7 +523,7 @@
      "position": "lower"
     },
     {
-     "ref": "l33",
+     "ref": "l30",
      "quote": "Subscribe",
      "kind": "link",
      "box": {
@@ -606,11 +539,11 @@
   "primary_cta": {
    "status": "agreed",
    "value": "none",
-   "label": null,
+   "label": "",
    "evidence": [
     {
      "ref": "s0",
-     "note": "no button on the first screen; hero is a photo and the first READ MORE sits just below the fold",
+     "note": "first screen has only the menu and a slider image; no button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -622,7 +555,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero photo with a small 'Agriculture and Food Security' tab and a History text section; no button on the first screen besides the menu",
+     "note": "no button on the first screen; the History 'READ MORE' button starts below the fold (y=916)",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -639,40 +572,28 @@
    "value": "general",
    "evidence": [
     {
-     "ref": "b24",
-     "quote": "News",
+     "ref": "b11",
+     "quote": "commemorates the legacy of a leader",
      "kind": "text",
      "box": {
       "x": 150,
-      "y": 3835,
-      "w": 107,
-      "h": 51
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b10",
-     "quote": "History",
-     "kind": "text",
-     "box": {
-      "x": 150,
-      "y": 744,
-      "w": 156,
-      "h": 51
+      "y": 813,
+      "w": 1140,
+      "h": 80
      },
      "position": "first_screen"
     },
     {
-     "ref": "b24",
-     "quote": "News",
-     "kind": "text",
+     "ref": "s0",
+     "note": "programme photo slide and a History section; menu of About, Projects, Impact, News, Get Involved with no single audience",
+     "kind": "segment",
      "box": {
-      "x": 150,
-      "y": 3835,
-      "w": 107,
-      "h": 51
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -699,20 +620,20 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "large photo of an older man picking a pomegranate, in a framed slider with no visible arrows or dots",
-     "kind": "image",
+     "ref": "s0",
+     "note": "rounded photo of an older man picking a pomegranate, with an 'Agriculture and food security' tag, on a green field",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 184,
+      "y": 0,
       "w": 1440,
-      "h": 514
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i2",
-     "note": "wide rounded photo of an older man picking a pomegranate, with an 'Agriculture and Food Security' tab; no slide controls visible",
+     "note": "large photo of an older man picking a pomegranate, on a green panel labelled 'Agriculture and Food Security'",
      "kind": "image",
      "box": {
       "x": 0,
@@ -729,20 +650,20 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "farmer in an orchard, labelled Agriculture and food security",
-     "kind": "segment",
+     "ref": "i2",
+     "note": "farmer picking fruit, agriculture project slide",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 184,
       "w": 1440,
-      "h": 900
+      "h": 514
      },
      "position": "first_screen"
     },
     {
      "ref": "i2",
-     "note": "older farmer harvesting a pomegranate from a tree, presented as a participant in the agriculture programme",
+     "note": "farmer harvesting a pomegranate, captioned with the Agriculture and Food Security programme",
      "kind": "image",
      "box": {
       "x": 0,
@@ -761,7 +682,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "older man picking fruit",
+     "note": "older man picking a pomegranate",
      "kind": "image",
      "box": {
       "x": 0,
@@ -797,7 +718,7 @@
     },
     {
      "ref": "i4",
-     "note": "smiling young girls behind the word HUMAN RIGHTS",
+     "note": "smiling children under the value word 'HUMAN RIGHTS'",
      "kind": "image",
      "box": {
       "x": 0,
@@ -816,7 +737,7 @@
    "evidence": [
     {
      "ref": "i4",
-     "note": "smiling girls under the Human Rights value banner",
+     "note": "smiling girls and children in the Human Rights values banner",
      "kind": "image",
      "box": {
       "x": 0,
@@ -828,25 +749,13 @@
     },
     {
      "ref": "i4",
-     "note": "several young girls, roughly 7 to 10, smiling at the camera under 'Our Values'",
+     "note": "smiling girls and a boy, apparently under 13, behind the word 'HUMAN RIGHTS'",
      "kind": "image",
      "box": {
       "x": 0,
       "y": 2149,
       "w": 1440,
       "h": 771
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i18",
-     "note": "young children stacking hands beside the Mission text",
-     "kind": "image",
-     "box": {
-      "x": 730,
-      "y": 4621,
-      "w": 550,
-      "h": 311
      },
      "position": "lower"
     }
@@ -861,26 +770,24 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage opens with a History section about the late President René Moawad and a long quote from him; the foundation is a memorial to him, which no code captures.",
-   "Programme areas shown as six icon categories on a map of Lebanon with project pins, a visual alternative to place counts.",
-   "Values (Human Rights etc.) shown as full-width photo banners with huge outline type.",
-   "No donate button anywhere; the only asks are 'Become a Partner' and a newsletter form. A separate RMF USA logo in the footer hints at a diaspora fundraising arm.",
-   "Named President Moawad is the namesake, not a current leader, so leadership is coded false.",
-   "Hero slider has no visible controls in s0, so hero_media is photo not carousel."
+   "The first screen leads with the namesake's history and assassination, not the work; the founder's portrait and quote (i3) is a large element.",
+   "Values (Human Rights etc.) are shown as huge words over full-bleed photos of children.",
+   "A project-category map of Lebanon with colour-coded icons stands in for a programme description.",
+   "Impact menu label points to '/' with a submenu; counted on the label alone."
   ],
   "coder_b": [
-   "A memorial frame dominates the top: the founding story of an assassinated president and a full-width quote card from him take the space other sites give to the mission or an ask.",
-   "There is no donation ask at all; the only asks are 'Become a Partner' (institutional) and a newsletter form. The page reads as a brochure for partners rather than for individual givers.",
-   "A map of Lebanon dotted with project pins colour-coded by sector stands in for a description of activities; the sector icons (agriculture, health, education, emergency response) never say what is delivered, so I left says_what false.",
-   "The stats block is dated ('Our Impact in Numbers 2025'), which few homepages do.",
-   "Values are shown as huge words over full-width photos ('HUMAN RIGHTS'), a values carousel with no supporting text.",
-   "An EN | AR language switch, an 'RMF USA' affiliate logo in the footer and a Washington DC gala teaser point to a diaspora fundraising arm. I took the largest first-screen type ('History') as the headline; the hero slide carries only a small 'Agriculture and Food Security' tab."
+   "The organisation's political founding legacy comes first: a History section under the hero and a full-width quote from the assassinated President René Moawad holding the Lebanese flag.",
+   "Values are shown as single giant words over a photo carousel ('HUMAN RIGHTS'), a format no code captures.",
+   "A map of Lebanon dense with colour-coded project pins by sector acts as a visual places claim; the numeric places claim is '500+ villages served'.",
+   "There is no donation button, but news of a Washington DC diaspora gala and an RMF USA logo point to diaspora fundraising.",
+   "The headline falls back to the long first sentence of the History paragraph, because the larger 'History' is a bare section label and the hero slide carries only a small programme label.",
+   "outcome_claim rests only on the 'Impact' menu label, whose target is a dropdown (/) with a collapsed submenu."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

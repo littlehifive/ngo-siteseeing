@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b25 says it works with people living with inequality and poverty; b31 microfinance, b33 schools.",
-   "coder_b": "Programme-delivery development NGO: b25 calls BRAC an international development organisation that has partnered with 145 million people living in poverty."
+   "coder_a": "Programme-delivery development NGO: b21 says it works with people living in poverty; b27 and b29 name microfinance and schools.",
+   "coder_b": "Programme-delivery development NGO: b21 'BRAC is an international development organisation founded in Bangladesh in 1972' running microfinance and schools (b27, b29)."
   }
  },
  "codes": {
@@ -14,7 +14,7 @@
    "value": "There’s always a way",
    "evidence": [
     {
-     "ref": "b21",
+     "ref": "b17",
      "quote": "There’s always a way",
      "kind": "text",
      "box": {
@@ -26,7 +26,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b21",
+     "ref": "b17",
      "quote": "There’s always a way",
      "kind": "text",
      "box": {
@@ -45,7 +45,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "people living with inequality and poverty",
      "kind": "text",
      "box": {
@@ -57,7 +57,7 @@
      "position": "lower"
     },
     {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "people living with inequality and poverty",
      "kind": "text",
      "box": {
@@ -76,7 +76,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b31",
+     "ref": "b27",
      "quote": "people accessed microfinance services through BRAC",
      "kind": "text",
      "box": {
@@ -88,7 +88,7 @@
      "position": "lower"
     },
     {
-     "ref": "b31",
+     "ref": "b27",
      "quote": "people accessed microfinance services through BRAC",
      "kind": "text",
      "box": {
@@ -100,7 +100,7 @@
      "position": "lower"
     },
     {
-     "ref": "b33",
+     "ref": "b29",
      "quote": "children have graduated from BRAC's schools and learning centres",
      "kind": "text",
      "box": {
@@ -116,35 +116,11 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
      "ref": "b25",
-     "quote": "founded in Bangladesh",
-     "kind": "text",
-     "box": {
-      "x": 202,
-      "y": 1700,
-      "w": 1036,
-      "h": 128
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b35",
-     "quote": "working through Africa and Asia",
-     "kind": "text",
-     "box": {
-      "x": 90,
-      "y": 3066,
-      "w": 588,
-      "h": 28
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b29",
-     "quote": "out of extreme poverty in Bangladesh",
+     "quote": "extreme poverty in Bangladesh",
      "kind": "text",
      "box": {
       "x": 140,
@@ -155,7 +131,31 @@
      "position": "lower"
     },
     {
-     "ref": "b35",
+     "ref": "l5",
+     "quote": "BRAC Bangladesh",
+     "kind": "link",
+     "box": {
+      "x": 1011,
+      "y": 30,
+      "w": 187,
+      "h": 60
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b25",
+     "quote": "extreme poverty in Bangladesh",
+     "kind": "text",
+     "box": {
+      "x": 140,
+      "y": 2630,
+      "w": 297,
+      "h": 84
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b31",
      "quote": "working through Africa and Asia",
      "kind": "text",
      "box": {
@@ -179,7 +179,7 @@
    "value": "identity",
    "evidence": [
     {
-     "ref": "b21",
+     "ref": "b17",
      "quote": "There’s always a way",
      "kind": "text",
      "box": {
@@ -191,7 +191,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b22",
+     "ref": "b18",
      "quote": "when we move beyond aid, and focus on potential.",
      "kind": "text",
      "box": {
@@ -203,7 +203,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b21",
+     "ref": "b17",
      "quote": "There’s always a way",
      "kind": "text",
      "box": {
@@ -215,7 +215,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b22",
+     "ref": "b18",
      "quote": "when we move beyond aid, and focus on potential.",
      "kind": "text",
      "box": {
@@ -232,11 +232,11 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "partnered with over 145 million people",
+   "value": "over 145 million people",
    "evidence": [
     {
-     "ref": "b25",
-     "quote": "partnered with over 145 million people",
+     "ref": "b21",
+     "quote": "over 145 million people",
      "kind": "text",
      "box": {
       "x": 202,
@@ -247,19 +247,7 @@
      "position": "lower"
     },
     {
-     "ref": "b31",
-     "quote": "people accessed microfinance services through BRAC",
-     "kind": "text",
-     "box": {
-      "x": 567,
-      "y": 2630,
-      "w": 221,
-      "h": 84
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "partnered with over 145 million people living with inequality and poverty",
      "kind": "text",
      "box": {
@@ -271,12 +259,12 @@
      "position": "lower"
     },
     {
-     "ref": "b30",
+     "ref": "b26",
      "span": [
-      "b30",
-      "b31"
+      "b26",
+      "b27"
      ],
-     "quote": "16M+ people accessed microfinance services",
+     "quote": "16M+ people accessed microfinance services through BRAC",
      "kind": "text",
      "box": {
       "x": 567,
@@ -287,14 +275,18 @@
      "position": "lower"
     },
     {
-     "ref": "b38",
-     "quote": "145 million+",
+     "ref": "b28",
+     "span": [
+      "b28",
+      "b29"
+     ],
+     "quote": "15M+ children have graduated from BRAC's schools",
      "kind": "text",
      "box": {
-      "x": 974,
-      "y": 3535,
-      "w": 222,
-      "h": 48
+      "x": 993,
+      "y": 2549,
+      "w": 302,
+      "h": 165
      },
      "position": "lower"
     }
@@ -313,7 +305,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "founded in Bangladesh in 1972",
      "kind": "text",
      "box": {
@@ -325,7 +317,7 @@
      "position": "lower"
     },
     {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "founded in Bangladesh in 1972",
      "kind": "text",
      "box": {
@@ -356,7 +348,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b29",
+     "ref": "b25",
      "quote": "households lifted themselves out of extreme poverty in Bangladesh",
      "kind": "text",
      "box": {
@@ -368,14 +360,18 @@
      "position": "lower"
     },
     {
-     "ref": "b29",
-     "quote": "households lifted themselves out of extreme poverty in Bangladesh",
+     "ref": "b24",
+     "span": [
+      "b24",
+      "b25"
+     ],
+     "quote": "2.3M+ households lifted themselves out of extreme poverty in Bangladesh",
      "kind": "text",
      "box": {
       "x": 140,
-      "y": 2630,
+      "y": 2549,
       "w": 297,
-      "h": 84
+      "h": 165
      },
      "position": "lower"
     }
@@ -399,7 +395,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b28",
+     "ref": "b24",
      "quote": "2.3M+",
      "kind": "text",
      "box": {
@@ -411,22 +407,10 @@
      "position": "lower"
     },
     {
-     "ref": "b29",
-     "quote": "households lifted themselves out of extreme poverty in Bangladesh",
-     "kind": "text",
-     "box": {
-      "x": 140,
-      "y": 2630,
-      "w": 297,
-      "h": 84
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b28",
+     "ref": "b24",
      "span": [
-      "b28",
-      "b29"
+      "b24",
+      "b25"
      ],
      "quote": "2.3M+ households lifted themselves out of extreme poverty",
      "kind": "text",
@@ -476,7 +460,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l11",
+     "ref": "l7",
      "quote": "Donate",
      "kind": "link",
      "box": {
@@ -488,7 +472,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l11",
+     "ref": "l7",
      "quote": "Donate",
      "kind": "link",
      "box": {
@@ -519,7 +503,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b52",
+     "ref": "b48",
      "quote": "Let's keep in touch!",
      "kind": "text",
      "box": {
@@ -531,7 +515,7 @@
      "position": "lower"
     },
     {
-     "ref": "l38",
+     "ref": "l34",
      "quote": "Subscribe",
      "kind": "link",
      "box": {
@@ -543,7 +527,19 @@
      "position": "lower"
     },
     {
-     "ref": "b53",
+     "ref": "b48",
+     "quote": "Let's keep in touch!",
+     "kind": "text",
+     "box": {
+      "x": 90,
+      "y": 4944,
+      "w": 271,
+      "h": 38
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b49",
      "quote": "Sign up to receive updates that matter to you.",
      "kind": "text",
      "box": {
@@ -551,18 +547,6 @@
       "y": 5038,
       "w": 297,
       "h": 17
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l38",
-     "quote": "Subscribe",
-     "kind": "link",
-     "box": {
-      "x": 123,
-      "y": 5608,
-      "w": 532,
-      "h": 45
      },
      "position": "lower"
     }
@@ -574,7 +558,7 @@
    "label": "Donate",
    "evidence": [
     {
-     "ref": "l11",
+     "ref": "l7",
      "quote": "Donate",
      "kind": "link",
      "box": {
@@ -586,7 +570,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l11",
+     "ref": "l7",
      "quote": "Donate",
      "kind": "link",
      "box": {
@@ -599,7 +583,7 @@
     },
     {
      "ref": "s0",
-     "note": "filled magenta Donate button top right of the header; the hero carousel has no button of its own",
+     "note": "filled magenta 'Donate' button top right; the hero carousel has no button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -616,19 +600,19 @@
    "value": "general",
    "evidence": [
     {
-     "ref": "b25",
-     "quote": "BRAC is an international development organisation",
+     "ref": "b17",
+     "quote": "There’s always a way",
      "kind": "text",
      "box": {
-      "x": 202,
-      "y": 1700,
-      "w": 1036,
-      "h": 128
+      "x": 90,
+      "y": 454,
+      "w": 444,
+      "h": 104
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b24",
+     "ref": "b20",
      "quote": "Who we are",
      "kind": "text",
      "box": {
@@ -640,7 +624,7 @@
      "position": "lower"
     },
     {
-     "ref": "b42",
+     "ref": "b38",
      "quote": "Updates",
      "kind": "text",
      "box": {
@@ -677,7 +661,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed photo with previous/next/pause slide controls bottom right",
+     "note": "full-bleed photo with pause, previous and next slide controls bottom right",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -689,25 +673,13 @@
     },
     {
      "ref": "s0",
-     "note": "full-width photo slide with pause, previous and next controls bottom right",
+     "note": "full-bleed photo slide with pause, previous and next controls bottom right",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l26",
-     "quote": "Next image",
-     "kind": "link",
-     "box": {
-      "x": 1293,
-      "y": 771,
-      "w": 57,
-      "h": 57
      },
      "position": "first_screen"
     }
@@ -718,20 +690,20 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "women and children laughing outdoors in a field",
-     "kind": "segment",
+     "ref": "i1",
+     "note": "women and children smiling outdoors in a field",
+     "kind": "image",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 900
+      "h": 898
      },
      "position": "first_screen"
     },
     {
      "ref": "i1",
-     "note": "smiling young woman carrying a girl on her back in a dry field, children around them",
+     "note": "smiling young woman carrying another on her back, with children in a dry field",
      "kind": "image",
      "box": {
       "x": 0,
@@ -750,7 +722,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "hero photo of women and children",
+     "note": "women and children in the hero photo",
      "kind": "image",
      "box": {
       "x": 0,
@@ -762,7 +734,7 @@
     },
     {
      "ref": "i1",
-     "note": "women and children in a field",
+     "note": "hero photo of women and children in a field",
      "kind": "image",
      "box": {
       "x": 0,
@@ -771,18 +743,6 @@
       "h": 898
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i2",
-     "note": "women seated in a group meeting, one speaking",
-     "kind": "image",
-     "box": {
-      "x": 300,
-      "y": 946,
-      "w": 840,
-      "h": 559
-     },
-     "position": "lower"
     }
    ]
   },
@@ -793,7 +753,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "children in the hero photo",
+     "note": "several young children in the hero photo",
      "kind": "image",
      "box": {
       "x": 0,
@@ -805,7 +765,7 @@
     },
     {
      "ref": "i1",
-     "note": "several young children, including a small girl in the bottom right foreground",
+     "note": "several young children, including a small girl lying in the grass bottom right",
      "kind": "image",
      "box": {
       "x": 0,
@@ -814,18 +774,6 @@
       "h": 898
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i5",
-     "note": "young girl writing on a chalkboard",
-     "kind": "image",
-     "box": {
-      "x": 943,
-      "y": 2290,
-      "w": 407,
-      "h": 340
-     },
-     "position": "lower"
     }
    ]
   },
@@ -838,23 +786,22 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a pause-able slideshow; the headline is a slogan with a pink Donate button only in the header.",
-   "Headline stats are framed as people 'lifting themselves' out of poverty (agency language, not 'we helped').",
-   "Decorative dotted pink line and illustrated skyline tie the whole page together.",
-   "Interactive world map with dots for countries but no country count."
+   "Hero is a rotating photo carousel with a pause control; the headline is a slogan that rejects 'aid' framing.",
+   "Four large stat cards and a world map with country dots carry scale, but the map shows no count of countries.",
+   "Updates row is entirely press releases about research and events, with no beneficiary stories.",
+   "Footer newsletter form asks the visitor to choose interest topics, including careers and humanitarian updates."
   ],
   "coder_b": [
-   "A header site chooser lists sister entities (BRAC Bangladesh, BRAC International, BRAC Europe, BRAC USA): the homepage is one node of a federated brand.",
-   "The hero slogan positions the organisation against conventional aid ('move beyond aid'), a contrast frame the codebook has no code for.",
-   "An interactive world map marks country dots without stating a count, so the geographic spread is shown but never counted.",
-   "The Updates row is all press releases, including the founder's death anniversary; the founder appears only in a news teaser with no role stated, so leadership was coded absent.",
-   "The newsletter form asks visitors to choose interests, including career opportunities and 'Youth engagement (Volunteering/Training/Scholarship)'; I did not count that option as a volunteer ask.",
-   "The 'Our impact' button next to the map links back to the homepage itself ('/')."
+   "The brand line 'move beyond aid, and focus on potential' and the 'Unlocking potential' section frame people as agents ('households lifted themselves out of extreme poverty').",
+   "Three large stat cards (households, microfinance users, school graduates) carry the evidence; scale is the main credibility signal, with no partner logos or seals.",
+   "A Global Impact map marks programme countries with dots and the line 'Born in the global south', emphasising southern origin.",
+   "All four update cards are labelled 'Press Release', including research by BRAC's own institute (BIGD); I did not count it as external evidence.",
+   "A 'BRAC Bangladesh' site selector in the header points to a family of country sites."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
  "referee_model": null,
  "referee_check_model": null

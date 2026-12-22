@@ -1,0 +1,56 @@
+{
+ "site_id": "tcv",
+ "disputes": {
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "and transformed 1,400 green spaces",
+      "span": [
+       "b26",
+       "b27",
+       "b28"
+      ],
+      "valid": true,
+      "y": 970,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "photo of conservation volunteers with tools and bags of cuttings on the right half, beside a purple text panel",
+      "valid": true,
+      "y": 235,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero split into a purple text panel and a photo of equal size; the photo (i3, 720x462) fills about a quarter of the first screen, under a third",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -6,7 +6,7 @@
 - meta description: GiveDirectly allows donors to send money directly to people in poverty with no strings attached. Our approach is guided by rigorous evidence of impact and our values of efficiency, transparency, and respect.
 - html lang: en-US
 - page height: 7062 px (first screen is y < 900)
-- captured: 2026-12-22T00:13:50+00:00
+- captured: 2026-12-22T04:14:38+00:00
 - 21 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/givedirectly/seg/)
@@ -32,10 +32,10 @@ b8 | y=26 | 16px header ->l3 | Donate
 b9 | y=137 | 40px h1 main | 1.5x your gift to reach more families like Sabine’s.
 b10 | y=264 | 16px main | Help unlock nearly $2 million for our highest-impact cash programs next year. Learn more →
 b11 | y=345 | 16px main | 1.5x match on all donations
-b12 | y=396 | 24px main | $545,489 raised of $2M goal
+b12 | y=396 | 24px main | $548,174 raised of $2M goal
 b13 | y=455 | 16px main | 14 days left
 b14 | y=455 | 16px main | •
-b15 | y=455 | 16px main | 568 donations
+b15 | y=455 | 16px main | 581 donations
 b16 | y=519 | 16px main ->l5 | $100
 b17 | y=519 | 16px main ->l6 | $500
 b18 | y=519 | 16px main ->l7 | $1,000

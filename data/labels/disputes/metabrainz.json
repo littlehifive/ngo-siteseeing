@@ -1,0 +1,36 @@
+{
+ "site_id": "metabrainz",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Open-data software non-profit whose main purpose is not social: b11 says it was set up to build community maintained (music) databases and release them openly.",
+    "excluded_as": "other"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Non-profit open-data foundation: b11 says it builds community-maintained databases released in the public domain; borderline because the purpose is not a social cause."
+   }
+  },
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "We encourage all data users to contribute to the data gathering process",
+      "valid": true,
+      "y": 220,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

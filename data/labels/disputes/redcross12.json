@@ -1,57 +1,38 @@
 {
  "site_id": "redcross12",
  "disputes": {
-  "hero_media": {
-   "question": "What is the dominant visual on the first screen?",
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
    "A": {
-    "value": "carousel",
+    "value": "ask",
     "evidence": [
      {
-      "ref": "l13",
-      "quote": "Go to slide 1",
+      "ref": "b11",
+      "quote": "Every Event is an Opportunity to Create Change",
       "valid": true,
-      "y": 964,
-      "position": "lower"
+      "y": 382,
+      "position": "first_screen"
      },
      {
-      "ref": "s1",
-      "note": "slide dots at the bottom edge of the hero, just below the first screen",
+      "ref": "b12",
+      "quote": "Join thousands of volunteers, partners, and supporters at Kenya Red Cross events",
       "valid": true,
-      "y": 900,
-      "position": "lower"
-     }
-    ]
-   },
-   "B": {
-    "value": "photo",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "full-bleed photo of two women carrying yellow water jerrycans across arid land, text over the left",
-      "valid": true,
-      "y": 0,
+      "y": 640,
       "position": "first_screen"
      }
     ]
-   }
-  },
-  "children_pictured": {
-   "question": "Do images on the homepage show people who appear to be children?",
-   "A": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "i6",
-      "note": "health worker measuring the arm of a toddler held by its mother",
-      "valid": true,
-      "y": 4062,
-      "position": "lower"
-     }
-    ]
    },
    "B": {
-    "present": false,
-    "evidence": []
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Every Event is an Opportunity to Create Change",
+      "valid": true,
+      "y": 382,
+      "position": "first_screen"
+     }
+    ]
    }
   }
  }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership association: b24 says 'an association of safety and survival training organizations' and the page offers member login, registration and a members list."
+   "reason": "Membership body: b24 'an association of safety and survival training organizations' that exchanges information among its members.",
+   "excluded_as": "membership"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Membership association of training organisations: b24 'an association of safety and survival training organizations', with b32-b33 '117 Active Members' and a membership sign-up."
+   "reason": "Sector association serving its members: b24 'an association of safety and survival training organizations', with member login, member map and membership sign-up.",
+   "excluded_as": "membership"
   },
   "status": "agreed",
   "in_scope": false
@@ -18,16 +20,48 @@
   "headline": {
    "coder_a": {
     "type": "text",
-    "evidence": [],
-    "value": null
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "First Announcement: IASST Conference 2027 | St. John's, Newfoundland, Canada",
+      "valid": true,
+      "kind": "text",
+      "y": 724,
+      "box": {
+       "x": 223,
+       "y": 724,
+       "w": 256,
+       "h": 84
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "First Announcement: IASST Conference 2027 | St. John's, Newfoundland, Canada",
+    "value_supported": true
    },
    "coder_b": {
     "type": "text",
-    "evidence": [],
-    "value": null
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "First Announcement: IASST Conference 2027 | St. John's, Newfoundland, Canada",
+      "valid": true,
+      "kind": "text",
+      "y": 724,
+      "box": {
+       "x": 223,
+       "y": 724,
+       "w": 256,
+       "h": 84
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "First Announcement: IASST Conference 2027 | St. John's, Newfoundland, Canada",
+    "value_supported": true
    },
    "status": "agreed",
-   "value": null
+   "value": "First Announcement: IASST Conference 2027 | St. John's, Newfoundland, Canada"
   },
   "says_who": {
    "coder_a": {
@@ -35,7 +69,7 @@
     "evidence": [
      {
       "ref": "b24",
-      "quote": "association of safety and survival training organizations",
+      "quote": "an association of safety and survival training organizations",
       "valid": true,
       "kind": "text",
       "y": 1049,
@@ -85,87 +119,30 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b24",
-      "quote": "To facilitate the exchange of information on matters relating to safety in the maritime environment",
-      "valid": true,
-      "kind": "text",
-      "y": 1049,
-      "box": {
-       "x": 156,
-       "y": 1049,
-       "w": 447,
-       "h": 123
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "says_where": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "St. John's, Newfoundland, Canada",
-      "valid": true,
-      "kind": "text",
-      "y": 724,
-      "box": {
-       "x": 223,
-       "y": 724,
-       "w": 256,
-       "h": 84
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "IASST Conference 2027 | St. John's, Newfoundland, Canada",
-      "valid": true,
-      "kind": "text",
-      "y": 724,
-      "box": {
-       "x": 223,
-       "y": 724,
-       "w": 256,
-       "h": 84
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b14",
-      "quote": "IASST Norway Meeting Postponed",
-      "valid": true,
-      "kind": "text",
-      "y": 724,
-      "box": {
-       "x": 603,
-       "y": 724,
-       "w": 204,
-       "h": 54
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "mission_statement": {
    "coder_a": {
@@ -194,7 +171,7 @@
     "evidence": [
      {
       "ref": "b24",
-      "quote": "whose mission is: To facilitate the exchange of information",
+      "quote": "whose mission is: To facilitate the exchange of information on matters relating to safety in the maritime environment",
       "valid": true,
       "kind": "text",
       "y": 1049,
@@ -254,7 +231,7 @@
      },
      {
       "ref": "s0",
-      "note": "hero photo has no text; the only first-screen messages are three news cards along the bottom",
+      "note": "hero photo carries no text; the first message is the row of news cards overlapping its bottom edge",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -333,42 +310,37 @@
     "evidence": [
      {
       "ref": "b35",
-      "quote": "42",
+      "quote": "42 Nations all over the World",
+      "span": [
+       "b35",
+       "b36",
+       "b37"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1351,
       "box": {
        "x": 584,
        "y": 1351,
-       "w": 72,
+       "w": 176,
        "h": 107
       },
       "position": "lower"
      },
      {
-      "ref": "b36",
-      "quote": "Nations",
-      "valid": true,
-      "kind": "text",
-      "y": 1394,
-      "box": {
-       "x": 666,
-       "y": 1394,
-       "w": 94,
-       "h": 53
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b38",
-      "quote": "5",
+      "quote": "5 Continents",
+      "span": [
+       "b38",
+       "b39"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1351,
       "box": {
        "x": 974,
        "y": 1351,
-       "w": 36,
+       "w": 182,
        "h": 107
       },
       "position": "lower"
@@ -458,29 +430,19 @@
     "evidence": [
      {
       "ref": "b32",
-      "quote": "117",
+      "quote": "117 Active Members",
+      "span": [
+       "b32",
+       "b33"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1351,
       "box": {
        "x": 194,
        "y": 1351,
-       "w": 84,
-       "h": 107
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b33",
-      "quote": "Active Members",
-      "valid": true,
-      "kind": "text",
-      "y": 1394,
-      "box": {
-       "x": 288,
-       "y": 1394,
-       "w": 120,
-       "h": 89
+       "w": 214,
+       "h": 132
       },
       "position": "lower"
      }
@@ -590,21 +552,21 @@
       "box": {
        "x": 189,
        "y": 2250,
-       "w": 207,
+       "w": 208,
        "h": 53
       },
       "position": "lower"
      },
      {
-      "ref": "i26",
-      "note": "row of member organisation logos (TalTech, Harvard Marine, Blue Water, Red Ensign, CESAME, Megamas, Meriturva)",
+      "ref": "i25",
+      "note": "row of seven member organisation logos (HHSL, IMHA, Flying Fish, Blue Water, Omega, NAMFI)",
       "valid": true,
       "kind": "image",
       "y": 2337,
       "box": {
        "x": 174,
        "y": 2337,
-       "w": 115,
+       "w": 65,
        "h": 65
       },
       "position": "lower"
@@ -615,56 +577,11 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b46",
-      "quote": "Our members",
-      "valid": true,
-      "kind": "text",
-      "y": 2250,
-      "box": {
-       "x": 189,
-       "y": 2250,
-       "w": 207,
-       "h": 53
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i26",
-      "note": "logo of the Estonian Maritime Academy in a row of seven member logos",
-      "valid": true,
-      "kind": "image",
-      "y": 2337,
-      "box": {
-       "x": 174,
-       "y": 2337,
-       "w": 115,
-       "h": 65
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i32",
-      "note": "Meriturva logo at the end of the member logo row",
-      "valid": true,
-      "kind": "image",
-      "y": 2337,
-      "box": {
-       "x": 1066,
-       "y": 2337,
-       "w": 170,
-       "h": 42
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ratings_awards": {
    "coder_a": {
@@ -806,20 +723,6 @@
        "h": 53
       },
       "position": "lower"
-     },
-     {
-      "ref": "l32",
-      "quote": "Sign up »",
-      "valid": true,
-      "kind": "link",
-      "y": 2463,
-      "box": {
-       "x": 1002,
-       "y": 2463,
-       "w": 88,
-       "h": 46
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -834,16 +737,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l7",
+      "ref": "b7",
       "quote": "Register",
       "valid": true,
-      "kind": "link",
-      "y": 10,
+      "kind": "text",
+      "y": 20,
       "box": {
-       "x": 1233,
-       "y": 10,
-       "w": 72,
-       "h": 46
+       "x": 1243,
+       "y": 20,
+       "w": 52,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "orange Register button in the header next to Member login",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -870,7 +787,7 @@
      },
      {
       "ref": "s0",
-      "note": "orange 'Member login' and 'Register' buttons at top right; the hero carousel has no button",
+      "note": "filled orange 'Register' button top right of the menu bar; the hero itself has no button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -915,6 +832,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b6",
+      "quote": "Member login",
+      "valid": true,
+      "kind": "text",
+      "y": 21,
+      "box": {
+       "x": 1109,
+       "y": 21,
+       "w": 84,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b44",
       "quote": "Become our Member!",
       "valid": true,
@@ -927,25 +858,12 @@
        "h": 53
       },
       "position": "lower"
-     },
-     {
-      "ref": "b6",
-      "quote": "Member login",
-      "valid": true,
-      "kind": "text",
-      "y": 21,
-      "box": {
-       "x": 1108,
-       "y": 21,
-       "w": 84,
-       "h": 24
-      },
-      "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -1004,7 +922,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo of a firefighter in breathing gear on an oil platform walkway with five slide dots below it",
+      "note": "full-width photo with five slide dots below the figure",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1024,7 +942,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo slide with five slide dots near the bottom centre",
+      "note": "full-width photo slider with five slide dots at y about 420",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1033,20 +951,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l8",
-      "quote": "1",
-      "valid": true,
-      "kind": "link",
-      "y": 498,
-      "box": {
-       "x": 587,
-       "y": 498,
-       "w": 10,
-       "h": 10
       },
       "position": "first_screen"
      }
@@ -1062,7 +966,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "responder in helmet and air tank seen from behind, flames on both sides",
+      "note": "firefighter in breathing apparatus seen from behind on an offshore platform with flames",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1081,16 +985,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "firefighter in breathing apparatus, seen from behind, on a yellow offshore-platform walkway with fireballs on both sides",
+      "ref": "s0",
+      "note": "firefighter in helmet and breathing apparatus seen from behind on a yellow offshore-platform walkway with fires on both sides",
       "valid": true,
-      "kind": "image",
-      "y": 66,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 66,
-       "w": 1600,
-       "h": 550
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1106,7 +1010,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "firefighter in hero photo",
+      "note": "firefighter seen from behind in hero photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1140,18 +1044,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "i35",
-      "note": "black-and-white photo of a firefighter behind the 'who we are' panel",
+      "ref": "s1",
+      "note": "greyscale photo of a man in a hard hat behind the 'Who we are?' panel, top left",
       "valid": true,
-      "kind": "image",
-      "y": 857,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 96,
-       "y": 857,
-       "w": 624,
-       "h": 472
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1198,18 +1102,18 @@
  },
  "observations": {
   "coder_a": [
-   "This is a trade association of maritime safety training providers; the page is member-facing (login, register, member map and logos).",
-   "The first screen has no headline text, only three news tiles under a hero photo, so headline is null.",
-   "Two 'what we do' and 'why we do' panels contain placeholder lorem-style text ('It is a long established fact...') and the meta description is also a placeholder; the site looks unfinished.",
-   "A Google world map shows member locations as a scale visual; there is no donation or fundraising anywhere."
+   "'what we do' and 'why we do' panels contain placeholder lorem-ipsum text and the meta description is a template.",
+   "Member logos are presented as a logo wall; they are members rather than funders or partners (coded as partner_logos under the logo-wall rule).",
+   "Page includes a Google map of member locations.",
+   "Copyright 2019 in footer."
   ],
   "coder_b": [
-   "Out of scope (an association of maritime safety training organisations). The site is a member-services portal with login and register buttons in the header.",
-   "The 'what we do' and 'why we do' panels contain template placeholder text ('It is a long established fact that a reader will be distracted...'). No code records unfinished or placeholder content.",
-   "Scale is shown as members, nations and continents, plus an interactive world map with member pins. A map of locations is a device no code captures.",
-   "I coded the 'Our members' logo row as partner_logos because member organisations stand in for institutional supporters; the codebook does not say whether member logos count.",
-   "There is no headline at all: the hero is a photo carousel with no text, and the first-screen text is three news cards (a conference announcement, a postponement, a seminar).",
-   "The footer links 'Minutes of Members’ Meetings', a governance document; there is no code for governance transparency beyond leadership and financials."
+   "Placeholder copy is live: the 'What we do' and 'Why we do' panels read 'It is a long established fact that a reader will be distracted by the readable content of a page', and the meta description is 'meta description goes here'.",
+   "The page is built for existing members: member login, member registration, minutes of members' meetings, a Google map pinning member locations and a members logo row.",
+   "Stats tiles count members, nations and continents rather than any training delivered or outcomes.",
+   "The first screen carries no hero text at all; the news cards with dates are the only message.",
+   "primary_cta coded join from the filled 'Register' menu button; 'Member login' is equally styled but is account access, which no option covers.",
+   "Footer copyright still reads 2019 while the news items are dated 2026."
   ]
  },
  "models": {

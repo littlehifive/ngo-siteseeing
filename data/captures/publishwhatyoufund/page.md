@@ -6,9 +6,10 @@
 - meta description: Publish What You Fund is the global campaign for aid and development transparency. We work to ensure that all aid and development data is transparent and available, usable and used. We believe that this kind of data has the potential to be transformative and contribute to better development outcomes and the Sustainable Development Goals.
 - html lang: en-GB
 - page height: 2051 px (first screen is y < 900)
-- captured: 2026-12-22T00:03:30+00:00
+- captured: 2026-12-22T04:05:07+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 19 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/publishwhatyoufund/seg/)
 
@@ -77,34 +78,26 @@ b52 | y=1095 | 13px main ->l43 | Publish What You Fund
 b53 | y=1111 | 13px main | 5 days ago
 b54 | y=1154 | 13px main ->l45 | 9
 b55 | y=1154 | 13px main ->l47 | Share
-b56 | y=838 | 14px main | 2026 was the year aid cuts hit hard. Donors turned to multilateral banks, private capital, philanthropy and new providers to fill the gaps. But how much do we really know about where that money goes, and what it achieves?That question has driven our work all year. We're a team of fewer than 10, and we've been busy:🔍 Launching the 2026 Aid Transparency Index, which assessed 33 organisations 🌍 Releasing Making Impact Visible, a new series on UN agencies, providers beyond the DAC and philanthropy 🏦 Working with CABEI, CAF and others to strengthen transparency at development finance institutions and public development banks 🌱 Tracking multilateral development bank climate finance 💡 Delivering fr [...]
-b57 | y=891 | 14px main | 2026 was the year aid cuts hit hard. Donors turned to multilateral banks, private capital, philanthropy and new…
-b58 | y=892 | 14px main ->l53 | Read more
-b59 | y=1030 | 13px main ->l54 | 2026 year in review
-b60 | y=1050 | 13px main ->l54 | www.publishwhatyoufund.org
-b61 | y=1095 | 13px main ->l56 | Publish What You Fund
-b62 | y=1111 | 13px main | 6 days ago
-b63 | y=1154 | 13px main ->l57 | 3
-b64 | y=1445 | 30px h3 main | Sign up for our newsletter
-b65 | y=1493 | 16px main | Get the latest news, insights and event updates
-b66 | y=1534 | 16px main | First Name
-b67 | y=1588 | 16px main | Last Name
-b68 | y=1642 | 16px main | Email address (Required)
-b69 | y=1446 | 16px h5 main | 2026 Aid Transparency Index Launch
-b70 | y=1472 | 30px h3 main | Do trust and transparency still matter?
-b71 | y=1557 | 16px main | Wednesday 4 November 2026
-b72 | y=1598 | 16px main | Join Publish What You Fund and the Center for Global Development to hear the headline findings and themes from the 2026 Aid Transparency Index, the leading global assessment of the transparency of major aid and development organisations, and take part in a timely discussion about the future of trust, transparency and evidence in development decision-making.
-b73 | y=1796 | 16px main ->l64 | Book now
-b74 | y=1916 | 14px footer ->l65 | Contact Us
-b75 | y=1916 | 14px footer ->l66 | Copyright
-b76 | y=1916 | 14px footer ->l67 | Privacy Policy
-b77 | y=1915 | 16px footer ->l68 | RSS
-b78 | y=1933 | 16px footer ->l69 | Youtube
-b79 | y=1915 | 16px footer ->l70 | LinkedIn
-b80 | y=1915 | 16px footer ->l71 | Facebook
-b81 | y=1915 | 16px footer ->l72 | Instagram
-b82 | y=1916 | 16px footer ->l73 | Bluesky
-b83 | y=1974 | 11px footer | Publish What You Fund. China Works, 100 Black Prince Road, London, SE1 7SJUK Company Registration Number 07676886 (England and Wales); Registered Charity Number 1158362 (England and Wales)
+b56 | y=1445 | 30px h3 main | Sign up for our newsletter
+b57 | y=1493 | 16px main | Get the latest news, insights and event updates
+b58 | y=1534 | 16px main | First Name
+b59 | y=1588 | 16px main | Last Name
+b60 | y=1642 | 16px main | Email address (Required)
+b61 | y=1446 | 16px h5 main | 2026 Aid Transparency Index Launch
+b62 | y=1472 | 30px h3 main | Do trust and transparency still matter?
+b63 | y=1557 | 16px main | Wednesday 4 November 2026
+b64 | y=1598 | 16px main | Join Publish What You Fund and the Center for Global Development to hear the headline findings and themes from the 2026 Aid Transparency Index, the leading global assessment of the transparency of major aid and development organisations, and take part in a timely discussion about the future of trust, transparency and evidence in development decision-making.
+b65 | y=1796 | 16px main ->l53 | Book now
+b66 | y=1916 | 14px footer ->l54 | Contact Us
+b67 | y=1916 | 14px footer ->l55 | Copyright
+b68 | y=1916 | 14px footer ->l56 | Privacy Policy
+b69 | y=1915 | 16px footer ->l57 | RSS
+b70 | y=1933 | 16px footer ->l58 | Youtube
+b71 | y=1915 | 16px footer ->l59 | LinkedIn
+b72 | y=1915 | 16px footer ->l60 | Facebook
+b73 | y=1915 | 16px footer ->l61 | Instagram
+b74 | y=1916 | 16px footer ->l62 | Bluesky
+b75 | y=1974 | 11px footer | Publish What You Fund. China Works, 100 Black Prince Road, London, SE1 7SJUK Company Registration Number 07676886 (England and Wales); Registered Charity Number 1158362 (England and Wales)
 
 ## Links and buttons
 
@@ -165,35 +158,24 @@ l44 | y=1099 | link | Posted on LinkedIn -> linkedin.com/posts/publish-what-you-
 l45 | y=1152 | link | 9 -> linkedin.com/posts/publish-what-you-fund_our-regular-roundup-of-news-on-aid-and-
 l46 | y=1152 | link | 0 Comment -> linkedin.com/posts/publish-what-you-fund_our-regular-roundup-of-news-on-aid-and-
 l47 | y=1152 | button | Share
-l48 | y=822 | button | Open post
-l49 | y=1432 | link | https://lnkd.in/dZzyJ2pN -> lnkd.in/dZzyJ2pN
-l50 | y=1468 | link | #AidTransparency -> linkedin.com/feed/hashtag/aidtransparency/
-l51 | y=1486 | link | #DevelopmentFinance -> linkedin.com/feed/hashtag/developmentfinance/
-l52 | y=1486 | link | #OpenData -> linkedin.com/feed/hashtag/opendata/
-l53 | y=892 | button | Read more
-l54 | y=922 | link | 2026 year in review www.publishwhatyoufund.org -> /2026/12/2026-year-in-review/
-l55 | y=1095 | link | Visit Publish What You Fund's profile on LinkedIn -> linkedin.com/company/publish-what-you-fund
-l56 | y=1095 | link | Publish What You Fund -> linkedin.com/company/publish-what-you-fund
-l57 | y=1152 | link | 3 -> linkedin.com/posts/publish-what-you-fund_2026-year-in-review-activity-7538571564
-l58 | y=1152 | link | 0 Comment -> linkedin.com/posts/publish-what-you-fund_2026-year-in-review-activity-7538571564
-l59 | y=990 | button | Next
-l60 | y=1201 | button | Slide 1
-l61 | y=1202 | button | Slide 2
-l62 | y=1203 | button | Slide 3
-l63 | y=1694 | button | Sign up
-l64 | y=1796 | link | Book now -> cgdev.org/event/do-trust-and-transparency-still-matter-launch-2026-aid-transpare
+l48 | y=990 | button | Next
+l49 | y=1201 | button | Slide 1
+l50 | y=1202 | button | Slide 2
+l51 | y=1203 | button | Slide 3
+l52 | y=1694 | button | Sign up
+l53 | y=1796 | link | Book now -> cgdev.org/event/do-trust-and-transparency-still-matter-launch-2026-aid-transpare
 
 ### footer
 
-l65 | y=1907 | link | CONTACT US -> /contact-us/
-l66 | y=1907 | link | COPYRIGHT -> /copyright/
-l67 | y=1907 | link | PRIVACY POLICY -> /privacy-policy/
-l68 | y=1907 | link | RSS -> /feed/
-l69 | y=1907 | link | Youtube -> youtube.com/channel/UC2QRxRq4WU_PMAhmJsPQw9g
-l70 | y=1907 | link | LinkedIn -> linkedin.com/in/publish-what-you-fund-331b524b/
-l71 | y=1907 | link | Facebook -> facebook.com/publishwhatyoufund1/
-l72 | y=1907 | link | Instagram -> instagram.com/aidtransparency/
-l73 | y=1908 | link | Bluesky -> bsky.app/profile/publishwhatyoufund.bsky.social
+l54 | y=1907 | link | CONTACT US -> /contact-us/
+l55 | y=1907 | link | COPYRIGHT -> /copyright/
+l56 | y=1907 | link | PRIVACY POLICY -> /privacy-policy/
+l57 | y=1907 | link | RSS -> /feed/
+l58 | y=1907 | link | Youtube -> youtube.com/channel/UC2QRxRq4WU_PMAhmJsPQw9g
+l59 | y=1907 | link | LinkedIn -> linkedin.com/in/publish-what-you-fund-331b524b/
+l60 | y=1907 | link | Facebook -> facebook.com/publishwhatyoufund1/
+l61 | y=1907 | link | Instagram -> instagram.com/aidtransparency/
+l62 | y=1908 | link | Bluesky -> bsky.app/profile/publishwhatyoufund.bsky.social
 
 ## Images
 
@@ -209,7 +191,5 @@ i7 | y=1010 | 85x85 | main img ->l34 | 2026 year in review | icon-blog.jpg
 i8 | y=1129 | 85x85 | main img ->l36 | Leading foundations show the way on transparency, opening a major opportunity for philanthropy | icon-news.jpg
 i9 | y=922 | 276x92 | main img ->l41 | Philanthropic transparency, partnership promises vs. data, & new training dates | phosphor.utils.elfsightcdn.com
 i10 | y=1095 | 32x32 | main img ->l42 | (no alt) | phosphor.utils.elfsightcdn.com
-i11 | y=922 | 276x92 | main img ->l54 | 2026 year in review | phosphor.utils.elfsightcdn.com
-i12 | y=1095 | 32x32 | main img ->l55 | (no alt) | phosphor.utils.elfsightcdn.com
-i13 | y=282 | 538x399 | main background | (no alt) | ati2026-bg.png
-i14 | y=282 | 538x399 | main background | (no alt) | dfi-2025-widget-bg.png
+i11 | y=282 | 538x399 | main background | (no alt) | ati2026-bg.png
+i12 | y=282 | 538x399 | main background | (no alt) | dfi-2025-widget-bg.png

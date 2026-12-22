@@ -6,7 +6,7 @@
 - meta description: mothers2mothers (m2m) provides healthcare to families who need it most, delivered by women who know them best. We’re building a healthy, thriving Africa.
 - html lang: en-GB
 - page height: 5905 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:27+00:00
+- captured: 2026-12-22T04:02:43+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/m2m/seg/)
@@ -155,24 +155,21 @@ i7 | y=1872 | 73x55 | main img | (no alt) | Kid.svg
 i8 | y=2096 | 73x66 | main img | (no alt) | Adolescents-Icon.png
 i9 | y=2943 | 341x700 | main img | (no alt) | latest_news_mum_baby_cutout.png
 i10 | y=4053 | 465x547 | main img | (no alt) | Asset-1-1.png
-i11 | y=4842 | 100x33 | main img | (no alt) | Mulago-Logo-1.png
-i12 | y=4847 | 100x25 | main img | (no alt) | jnj_foundation_logo_RGB_Red-1536x383.png
-i13 | y=4839 | 100x38 | main img | (no alt) | Cartier-Philanthropy-1536x581.png
-i14 | y=4842 | 100x32 | main img | (no alt) | 5339_Jasmine_Logo_RGB_standard-2-1536x495.png
-i15 | y=4813 | 100x91 | main img | (no alt) | viiv_logo_RGB_20709.png
-i16 | y=4840 | 100x37 | main img | (no alt) | GSK_Brandmark_Full_Colour_RGB_29859.png
-i17 | y=4849 | 100x22 | main img | (no alt) | CF-Logo.svg
-i18 | y=5167 | 150x149 | footer img | M2M-Footer-Logo | M2M-Footer-Logo-150x149.png
-i19 | y=5533 | 89x120 | footer img | (no alt) | logo-v2-150x150.png
-i20 | y=5533 | 89x120 | footer img | (no alt) | 2-img-1-150x150.png
-i21 | y=0 | 1440x620 | main background | (no alt) | MicrosoftTeams-image-56.png
-i22 | y=-158 | 1440x930 | main background | (no alt) | MicrosoftTeams-image-56.png
-i23 | y=620 | 1440x575 | main background | (no alt) | Our-Impact-Background.jpg
-i24 | y=123 | 1440x1150 | main background | (no alt) | Our-Impact-Background.jpg
-i25 | y=1195 | 1440x1158 | main background | (no alt) | New-Approach-Background.jpg
-i26 | y=2353 | 720x600 | main background | (no alt) | S013_1904_m2m-MalawiDay1-2889.jpg
-i27 | y=2943 | 1440x700 | main background | (no alt) | Textured-Background.png
-i28 | y=3856 | 1440x744 | main background | (no alt) | Story-Background.png
-i29 | y=4600 | 1440x173 | main background | (no alt) | Partners-Background.jpg
-i30 | y=4943 | 1440x164 | main background | (no alt) | Partners-Background-2.jpg
-i31 | y=5047 | 1440x858 | footer background | (no alt) | footer.svg
+i11 | y=4847 | 100x25 | main img | (no alt) | jnj_foundation_logo_RGB_Red-1536x383.png
+i12 | y=4839 | 100x38 | main img | (no alt) | Cartier-Philanthropy-1536x581.png
+i13 | y=4842 | 100x32 | main img | (no alt) | 5339_Jasmine_Logo_RGB_standard-2-1536x495.png
+i14 | y=4813 | 100x91 | main img | (no alt) | viiv_logo_RGB_20709.png
+i15 | y=5167 | 150x149 | footer img | M2M-Footer-Logo | M2M-Footer-Logo-150x149.png
+i16 | y=5533 | 89x120 | footer img | (no alt) | logo-v2-150x150.png
+i17 | y=5533 | 89x120 | footer img | (no alt) | 2-img-1-150x150.png
+i18 | y=0 | 1440x620 | main background | (no alt) | MicrosoftTeams-image-56.png
+i19 | y=-158 | 1440x930 | main background | (no alt) | MicrosoftTeams-image-56.png
+i20 | y=620 | 1440x575 | main background | (no alt) | Our-Impact-Background.jpg
+i21 | y=123 | 1440x1150 | main background | (no alt) | Our-Impact-Background.jpg
+i22 | y=1195 | 1440x1158 | main background | (no alt) | New-Approach-Background.jpg
+i23 | y=2353 | 720x600 | main background | (no alt) | S013_1904_m2m-MalawiDay1-2889.jpg
+i24 | y=2943 | 1440x700 | main background | (no alt) | Textured-Background.png
+i25 | y=3856 | 1440x744 | main background | (no alt) | Story-Background.png
+i26 | y=4600 | 1440x173 | main background | (no alt) | Partners-Background.jpg
+i27 | y=4943 | 1440x164 | main background | (no alt) | Partners-Background-2.jpg
+i28 | y=5047 | 1440x858 | footer background | (no alt) | footer.svg

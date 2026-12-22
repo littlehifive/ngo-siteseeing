@@ -21,6 +21,7 @@ def main() -> None:
     dr.add_argument("--seed", type=int, default=2026)
     dr.add_argument("--frame", type=Path, default=SOURCES / "frame.csv")
     dr.add_argument("--out", type=Path, default=SOURCES / "pilot.csv")
+    dr.add_argument("--exclude", type=Path, nargs="*", default=[], help="source CSVs whose ids are not drawn again")
 
     c = sub.add_parser("capture", help="capture homepages listed in a source CSV")
     c.add_argument("--source", type=Path, default=SOURCES / "anchors.csv")
@@ -41,6 +42,9 @@ def main() -> None:
     sub.add_parser("finalize", help="merge agreed and refereed labels; write the scorecard")
     sub.add_parser("export", help="write site data and compressed screenshots")
     sub.add_parser("status", help="show progress per site")
+    sub.add_parser("redact", help="remove credentials from the committed data files in place")
+    sc = sub.add_parser("scan", help="fail if committed or staged files contain credentials")
+    sc.add_argument("--staged", action="store_true", help="only files staged for commit")
 
     args = ap.parse_args()
     if args.cmd == "frame":
@@ -50,7 +54,7 @@ def main() -> None:
     elif args.cmd == "draw":
         from .sources import draw
 
-        draw(args.n, args.seed, args.frame, args.out)
+        draw(args.n, args.seed, args.frame, args.out, args.exclude)
     elif args.cmd == "capture":
         from .capture import run
 
@@ -84,3 +88,15 @@ def main() -> None:
         from .status import run
 
         run()
+    elif args.cmd == "redact":
+        from .redact_data import run
+
+        run()
+    elif args.cmd == "scan":
+        import os
+
+        from .paths import ROOT
+        from .redact import main as scan_main
+
+        os.chdir(ROOT)
+        raise SystemExit(scan_main(["scan", "--staged"] if args.staged else ["scan"]))

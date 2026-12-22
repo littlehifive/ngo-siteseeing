@@ -1,0 +1,58 @@
+{
+  "site_id": "ipas",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Reproductive health NGO delivering programmes with partners: b10 'We work with partners across Africa, Asia and the Americas to ensure that reproductive health care ... are available'."},
+  "codes": {
+    "headline": {"value": "Partners for Reproductive Justice", "evidence": [{"ref": "s0", "note": "large orange tagline drawn as an image (i4) on the navy panel at upper right of the first screen"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "We work with partners across Africa, Asia and the Americas to ensure that reproductive health care, including legal abortion and contraception, are available and accessible to all."},
+      {"ref": "b11", "quote": "We strengthen and coordinate with existing public health systems and community organizations so that safe abortion and contraception become integrated, sustainable parts of health care."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "across Africa, Asia and the Americas"},
+      {"ref": "b23", "quote": "Ipas Bolivia’s all-in approach to ending gender-based violence"},
+      {"ref": "b28", "quote": "Ipas Nepal"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "l27", "quote": "Our vision, mission and strategy"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "s0", "note": "tagline 'Partners for Reproductive Justice' drawn large on the navy panel"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b9", "quote": "For over 50 years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b18", "quote": "The reproductive health services Ipas supported in 2026 helped people stay in control of their own bodies and health."}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "i9", "note": "Charity Navigator four-star badge in the footer"}, {"ref": "i10", "note": "Candid Platinum Transparency 2026 seal in the footer"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "DONATE NOW"}, {"ref": "l23", "quote": "DONATE NOW"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "l24", "quote": "SIGN UP FOR UPDATES"}]},
+    "primary_cta": {"value": "donate", "label": "DONATE NOW", "evidence": [{"ref": "l3", "quote": "DONATE NOW"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "l3", "quote": "DONATE NOW"}, {"ref": "b15", "quote": "With significant new support from donors to The Audacious Project"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l26", "quote": "Our Leadership"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i3", "note": "photo filling the left 60% of the first screen: women gathered around a woman in an Ipas cap"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i3", "note": "community women in headscarves, one holding a baby, gathered around a smiling woman in an Ipas cap showing a phone"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "women and an Ipas worker, first screen"}, {"ref": "i6", "note": "the CEO speaking in front of an Ipas banner"}, {"ref": "i8", "note": "women sitting in a circle outdoors in Nepal"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "baby held by a woman at the bottom centre of the hero photo"}, {"ref": "i14", "note": "small girl walking down a street in Bolivia"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The 'Our impact in 2026' section renders blank in s1 and s2: only the heading, a summary line and a footnote saying the figures are modeled estimates (Impact 2, MSI) are visible, so no impact numbers could be coded.",
+    "A leadership-transition announcement (CEO stepping down, named by the board chair) holds a large card high on the page; coded leadership from the footer link because the names appear in a news teaser.",
+    "A major-funder milestone (The Audacious Project) gets its own 'Our audacious vision' section.",
+    "A values section stresses how the organisation works ('locally led, globally connected network', 'equity, power and accountability', 'shared leadership').",
+    "The footer sells merchandise ('Wear your support for abortion access!') and lists procurement opportunities alongside jobs.",
+    "The hero photo shows an Ipas worker among community women; coded people_served, though it could be read as workers."
+  ]
+}

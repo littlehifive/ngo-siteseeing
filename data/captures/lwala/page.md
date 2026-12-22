@@ -5,7 +5,7 @@
 - title: Home - LWALA
 - html lang: en-US
 - page height: 3735 px (first screen is y < 900)
-- captured: 2026-12-22T00:16:00+00:00
+- captured: 2026-12-22T04:16:19+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/lwala/seg/)
@@ -25,46 +25,42 @@ b4 | y=14 | 21px nav ->l5 | Blog
 b5 | y=14 | 21px nav ->l6 | Donate
 b6 | y=377 | 95px h1 main | When communities lead, change is lasting
 b7 | y=679 | 16px main ->l7 | Read our 2025 annual report
-b8 | y=805 | 72px main | 95
-b9 | y=813 | 36px main | %
-b10 | y=890 | 15px main | skilled delivery rate
-b11 | y=805 | 72px main | 11990
-b12 | y=890 | 15px main | professional community health workers supported
-b13 | y=805 | 72px main | 1030
-b14 | y=890 | 15px main | community health groups equipped to drive change
-b15 | y=805 | 72px main | 1540
-b16 | y=890 | 15px main | facilities equipped to manage obstetric hemorrhage
+b8 | y=813 | 36px main | %
+b9 | y=890 | 15px main | skilled delivery rate
+b10 | y=890 | 15px main | professional community health workers supported
+b11 | y=890 | 15px main | community health groups equipped to drive change
+b12 | y=890 | 15px main | facilities equipped to manage obstetric hemorrhage
 
 ---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
 
-b17 | y=983 | 16px main ->l8 | OUR IMPACT
-b18 | y=1070 | 16px main | Video Player
-b19 | y=1342 | 11px main | 00:00
-b20 | y=1342 | 11px main | 00:00
-b21 | y=1067 | 46px h2 main | Lwala unlocks the potential of communities to advance their own comprehensive well-being
-b22 | y=1234 | 16px main | Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve. When it comes to improving health outcomes, we believe that communities should be in the driver's seat–no one can identify challenges and solutions better than communities themselves. Our model centers communities as leaders and change-makers breaking cycles of inequity.
-b23 | y=1429 | 16px main ->l13 | OUR MODEL
-b24 | y=1514 | 46px h2 main | Community-led solutions to transform health systems
-b25 | y=1630 | 16px main | Creating significant, system-wide change requires movement building. Lwala convenes coalitions of government officials, implementing partners, and civil society to make the Kenyan health system work better for the communities it serves. Together, we test new solutions, gather community input, and change health policies.
-b26 | y=1800 | 16px main ->l14 | SYSTEMS CHANGE
-b27 | y=1927 | 46px h1 main | Youth at the center of transformation
-b28 | y=2043 | 16px main | When young people are informed, supported, and empowered, they become powerful agents of change. Lwala’s youth-led sexual and reproductive health initiatives give young people the skills and space to lead, transforming care for themselves and their peers.
-b29 | y=2187 | 16px main ->l15 | READ MORE
-b30 | y=2331 | 46px h2 main | Partnerships for growth and change
-b31 | y=2447 | 16px main | Lwala leverages the power of collaboration to drive long-lasting and innovative health solutions. Watch this video, created by our friends at Bloodwater, to learn more about our growth, impact, and the power of partnerships with Lwala.
-b32 | y=2334 | 16px main | Video Player
-b33 | y=2606 | 11px main | 00:00
-b34 | y=2606 | 11px main | 00:00
-b35 | y=2709 | 50px h2 main | Our Partners
-b36 | y=2773 | 16px main ->l20 | View all our partners
-b37 | y=3157 | 50px h4 main | When communities lead, change is lasting
-b38 | y=3273 | 16px main ->l27 | SUPPORT LWALA
-b39 | y=3369 | 19px footer ->l28 | Reports | Contact Us | Careers | Report a Concern
-b40 | y=3553 | 16px footer ->l32 | Sign-up for updates
-b41 | y=3664 | 13px footer | Copyright Lwala
-b42 | y=3664 | 13px footer | 2026
-b43 | y=3664 | 13px footer | . All rights reserved. | Made With Gradium
-b44 | y=900 | 16px main ->l34 | Manage consent
+b13 | y=983 | 16px main ->l8 | OUR IMPACT
+b14 | y=1070 | 16px main | Video Player
+b15 | y=1342 | 11px main | 00:00
+b16 | y=1342 | 11px main | 00:00
+b17 | y=1067 | 46px h2 main | Lwala unlocks the potential of communities to advance their own comprehensive well-being
+b18 | y=1234 | 16px main | Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve. When it comes to improving health outcomes, we believe that communities should be in the driver's seat–no one can identify challenges and solutions better than communities themselves. Our model centers communities as leaders and change-makers breaking cycles of inequity.
+b19 | y=1429 | 16px main ->l13 | OUR MODEL
+b20 | y=1514 | 46px h2 main | Community-led solutions to transform health systems
+b21 | y=1630 | 16px main | Creating significant, system-wide change requires movement building. Lwala convenes coalitions of government officials, implementing partners, and civil society to make the Kenyan health system work better for the communities it serves. Together, we test new solutions, gather community input, and change health policies.
+b22 | y=1800 | 16px main ->l14 | SYSTEMS CHANGE
+b23 | y=1927 | 46px h1 main | Youth at the center of transformation
+b24 | y=2043 | 16px main | When young people are informed, supported, and empowered, they become powerful agents of change. Lwala’s youth-led sexual and reproductive health initiatives give young people the skills and space to lead, transforming care for themselves and their peers.
+b25 | y=2187 | 16px main ->l15 | READ MORE
+b26 | y=2331 | 46px h2 main | Partnerships for growth and change
+b27 | y=2447 | 16px main | Lwala leverages the power of collaboration to drive long-lasting and innovative health solutions. Watch this video, created by our friends at Bloodwater, to learn more about our growth, impact, and the power of partnerships with Lwala.
+b28 | y=2334 | 16px main | Video Player
+b29 | y=2606 | 11px main | 00:00
+b30 | y=2606 | 11px main | 00:00
+b31 | y=2709 | 50px h2 main | Our Partners
+b32 | y=2773 | 16px main ->l20 | View all our partners
+b33 | y=3157 | 50px h4 main | When communities lead, change is lasting
+b34 | y=3273 | 16px main ->l27 | SUPPORT LWALA
+b35 | y=3369 | 19px footer ->l28 | Reports | Contact Us | Careers | Report a Concern
+b36 | y=3553 | 16px footer ->l32 | Sign-up for updates
+b37 | y=3664 | 13px footer | Copyright Lwala
+b38 | y=3664 | 13px footer | 2026
+b39 | y=3664 | 13px footer | . All rights reserved. | Made With Gradium
+b40 | y=900 | 16px main ->l34 | Manage consent
 
 ## Links and buttons
 
@@ -121,13 +117,13 @@ l33 | y=3664 | link | Gradium -> gradium.com
 Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=0 | 155x84 | header img ->l1 | Home Page | LWALA_Logo_simple_color-e1647391168575.png.pagespeed.ce.i-mY
-i2 | y=1517 | 530x383 | main img | (no alt) | DSCF2239-1-scaled.jpg
-i3 | y=2874 | 138x105 | main img ->l21 | (no alt) | Government_of_Kenya_Logo.png
-i4 | y=2874 | 138x105 | main img ->l22 | (no alt) | Vanderbilt_University_Medical_Center.png
-i5 | y=2912 | 138x31 | main img ->l23 | (no alt) | 1712865207718.jpeg
-i6 | y=2874 | 138x105 | main img ->l24 | (no alt) | Big_Bang_Philanthropy_Logo.png
-i7 | y=2858 | 138x138 | main img ->l25 | (no alt) | coijmpact.png
-i8 | y=2874 | 138x105 | main img ->l26 | (no alt) | CRI_Foundation_Logo.png
+i2 | y=1517 | 530x383 | main img | (no alt) | DSCF2239-1-scaled.jpg.pagespeed.ce.WhNGCY6zKg.jpg
+i3 | y=2874 | 138x105 | main img ->l21 | (no alt) | Government_of_Kenya_Logo.png.pagespeed.ce.y1bnN5c53-.png
+i4 | y=2874 | 138x105 | main img ->l22 | (no alt) | Vanderbilt_University_Medical_Center.png.pagespeed.ce.fO21uq
+i5 | y=2912 | 138x31 | main img ->l23 | (no alt) | 1712865207718.jpeg.pagespeed.ce.hPsbPO2pGu.jpg
+i6 | y=2874 | 138x105 | main img ->l24 | (no alt) | Big_Bang_Philanthropy_Logo.png.pagespeed.ce.SwwrPPrX7p.png
+i7 | y=2858 | 138x138 | main img ->l25 | (no alt) | coijmpact.png.pagespeed.ce.hFmlZhY_0B.png
+i8 | y=2874 | 138x105 | main img ->l26 | (no alt) | CRI_Foundation_Logo.png.pagespeed.ce.FHXsv_lyvj.png
 i9 | y=3146 | 176x176 | main img | (no alt) | DSCF3600-1.jpg.pagespeed.ce.-OwkEELC-x.jpg
 i10 | y=3367 | 215x119 | footer img | (no alt) | LWALA_logo_white.png.pagespeed.ce.74LNZYZlnB.png
 i11 | y=9 | 1440x810 | main video | (no alt) | 1188634724.mp4

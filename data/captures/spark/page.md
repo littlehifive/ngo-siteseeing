@@ -6,9 +6,10 @@
 - meta description: We support young people in regions affected by conflict to study, work and grow their own businesses. We create jobs for stability.
 - html lang: en-US
 - page height: 5366 px (first screen is y < 900)
-- captured: 2026-12-22T00:06:48+00:00
+- captured: 2026-12-22T04:07:59+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 49 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/spark/seg/)
 
@@ -76,31 +77,29 @@ b49 | y=3911 | 24px main ->l23 | Entrepreneurship Summer Courses
 b50 | y=3625 | 64px h3 main | Our services
 b51 | y=3738 | 24px main | We provide young people with the tools they need to succeed in regions affected by conflict, climate crisis and displacement. Together with our local partners we implement six services that empower students and entrepreneurs to study, work and grow their own businesses.
 b52 | y=3977 | 16px main ->l24 | Go to services
-b53 | y=4175 | 234px main | Creating better jobs for young people in fragile states.
-b54 | y=4175 | 234px main | Creating better jobs for young people in fragile states.
-b55 | y=4675 | 24px footer | Sign up to receive our latest updates.
-b56 | y=4759 | 16px footer ->l25 | Submit
-b57 | y=4883 | 24px footer ->l27 | News
-b58 | y=4919 | 24px footer ->l28 | About us
-b59 | y=4955 | 24px footer ->l29 | Join us
-b60 | y=4991 | 24px footer ->l30 | Stories
-b61 | y=5027 | 24px footer ->l31 | Research
-b62 | y=4882 | 16px footer ->l32 | Vacancies
-b63 | y=4914 | 16px footer ->l33 | Organisation
-b64 | y=4946 | 16px footer ->l34 | Contact & Complaints
-b65 | y=4882 | 16px footer ->l35 | Maharat for Tourism E-Learning Hub
-b66 | y=4938 | 16px footer ->l36 | IGNITE Amman
-b67 | y=4970 | 16px footer ->l37 | 2025 Annual Report
-b68 | y=5043 | 12px footer | Follow us
-b69 | y=5116 | 12px footer | Find us
-b70 | y=5111 | 16px footer ->l43 | Koepelplein 1E, 2031WL Haarlem, The Netherlands
-b71 | y=5215 | 16px footer | Phone
-b72 | y=5215 | 16px footer | :
-b73 | y=5215 | 16px footer ->l44 | +31 20 7530311
-b74 | y=5323 | 16px footer | Copyright SPARK 2026
-b75 | y=5323 | 16px footer ->l45 | Privacy Policy
-b76 | y=5323 | 16px footer ->l46 | Terms & Conditions
-b77 | y=5323 | 16px footer ->l47 | Cookies
+b53 | y=4675 | 24px footer | Sign up to receive our latest updates.
+b54 | y=4759 | 16px footer ->l25 | Submit
+b55 | y=4883 | 24px footer ->l27 | News
+b56 | y=4919 | 24px footer ->l28 | About us
+b57 | y=4955 | 24px footer ->l29 | Join us
+b58 | y=4991 | 24px footer ->l30 | Stories
+b59 | y=5027 | 24px footer ->l31 | Research
+b60 | y=4882 | 16px footer ->l32 | Vacancies
+b61 | y=4914 | 16px footer ->l33 | Organisation
+b62 | y=4946 | 16px footer ->l34 | Contact & Complaints
+b63 | y=4882 | 16px footer ->l35 | Maharat for Tourism E-Learning Hub
+b64 | y=4938 | 16px footer ->l36 | IGNITE Amman
+b65 | y=4970 | 16px footer ->l37 | 2025 Annual Report
+b66 | y=5043 | 12px footer | Follow us
+b67 | y=5116 | 12px footer | Find us
+b68 | y=5111 | 16px footer ->l43 | Koepelplein 1E, 2031WL Haarlem, The Netherlands
+b69 | y=5215 | 16px footer | Phone
+b70 | y=5215 | 16px footer | :
+b71 | y=5215 | 16px footer ->l44 | +31 20 7530311
+b72 | y=5323 | 16px footer | Copyright SPARK 2026
+b73 | y=5323 | 16px footer ->l45 | Privacy Policy
+b74 | y=5323 | 16px footer ->l46 | Terms & Conditions
+b75 | y=5323 | 16px footer ->l47 | Cookies
 
 ## Links and buttons
 
@@ -173,11 +172,10 @@ i1 | y=1230 | 610x620 | main img ->l9 | (no alt) | green-forward-tunisia-farmer-
 i2 | y=1230 | 294x294 | main img ->l10 | (no alt) | enhanced_photo.jpg
 i3 | y=1230 | 294x294 | main img ->l11 | (no alt) | Assembly-3.jpg
 i4 | y=1911 | 480x908 | main img | (no alt) | 057A5076.png
-i5 | y=1911 | 480x908 | main img | (no alt) | 057A6768-1024x683.jpg
-i6 | y=2938 | 1440x576 | main img | (no alt) | W99A3558.png
-i7 | y=35 | 90x30 | header svg ->l1 | (no alt) | 
-i8 | y=627 | 170x170 | main svg | impact-numbers | 
-i9 | y=4295 | 60x60 | main svg | (no alt) | 
-i10 | y=4881 | 128x42 | footer svg ->l26 | (no alt) | 
-i11 | y=90 | 710x488 | main video | (no alt) | e3444af6-29b8-4819-8a0c-5a5f6ed56aa4
-i12 | y=90 | 710x488 | main video | (no alt) | Spark-kort-mix-2.mp4
+i5 | y=2938 | 1440x576 | main img | (no alt) | W99A3558.png
+i6 | y=35 | 90x30 | header svg ->l1 | (no alt) | 
+i7 | y=608 | 207x207 | main svg | impact-numbers | 
+i8 | y=4295 | 60x60 | main svg | (no alt) | 
+i9 | y=4881 | 128x42 | footer svg ->l26 | (no alt) | 
+i10 | y=90 | 710x488 | main video | (no alt) | e236a6c0-6b21-4082-a47b-5daa158b759a
+i11 | y=90 | 710x488 | main video | (no alt) | Spark-kort-mix-2.mp4

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b51 says it runs six services (coaching, scholarships, internships) for young people in conflict-affected regions."
+   "reason": "Programme-delivery NGO: b8 and b51 describe jobs, scholarships and coaching for young people in fragile states.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b51 says it implements six services with local partners so young people in conflict-affected regions can study, work and grow businesses."
+   "reason": "Programme-delivery NGO: b51 says it provides scholarships, coaching and business support to young people in conflict-affected regions.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -148,22 +150,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b23",
-      "quote": "SPARK equips 60 business support organisations to help small businesses go green in MENA",
+      "ref": "b8",
+      "quote": "Creating better jobs for young people",
       "valid": true,
       "kind": "text",
-      "y": 1731,
+      "y": 181,
       "box": {
-       "x": 140,
-       "y": 1731,
-       "w": 391,
-       "h": 81
+       "x": 100,
+       "y": 181,
+       "w": 438,
+       "h": 274
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b51",
-      "quote": "Together with our local partners we implement six services that empower students and entrepreneurs to study, work and grow their own businesses.",
+      "quote": "we implement six services that empower students and entrepreneurs to study, work and grow their own businesses",
       "valid": true,
       "kind": "text",
       "y": 3738,
@@ -176,14 +178,14 @@
       "position": "lower"
      },
      {
-      "ref": "l18",
-      "quote": "SME Coaching",
+      "ref": "l19",
+      "quote": "Scholarships",
       "valid": true,
       "kind": "link",
-      "y": 3534,
+      "y": 3606,
       "box": {
        "x": 980,
-       "y": 3534,
+       "y": 3606,
        "w": 360,
        "h": 71
       },
@@ -191,30 +193,16 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "says_where": {
    "coder_a": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b25",
-      "quote": "Amman",
-      "valid": true,
-      "kind": "text",
-      "y": 1544,
-      "box": {
-       "x": 751,
-       "y": 1544,
-       "w": 270,
-       "h": 155
-      },
-      "position": "lower"
-     },
      {
       "ref": "b36",
       "quote": "Palestinian Territories",
@@ -238,7 +226,7 @@
     "evidence": [
      {
       "ref": "b28",
-      "quote": "Building the foundations for Morocco’s green business transition",
+      "quote": "Green Forward: Building the foundations for Morocco’s green business transition",
       "valid": true,
       "kind": "text",
       "y": 1544,
@@ -251,16 +239,16 @@
       "position": "lower"
      },
      {
-      "ref": "b25",
-      "quote": "Regional Steering Committee meeting in Amman",
+      "ref": "b23",
+      "quote": "help small businesses go green in MENA",
       "valid": true,
       "kind": "text",
-      "y": 1544,
+      "y": 1731,
       "box": {
-       "x": 751,
-       "y": 1544,
-       "w": 270,
-       "h": 155
+       "x": 140,
+       "y": 1731,
+       "w": 391,
+       "h": 81
       },
       "position": "lower"
      },
@@ -350,21 +338,56 @@
   "claim_reach": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent",
-    "value": null
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "85,410",
+      "valid": true,
+      "kind": "text",
+      "y": 843,
+      "box": {
+       "x": 183,
+       "y": 843,
+       "w": 139,
+       "h": 61
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "85,410 Business Skills Training"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent",
-    "value": null
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "85,410 Business Skills Training",
+      "span": [
+       "b10",
+       "b11"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 843,
+      "box": {
+       "x": 183,
+       "y": 843,
+       "w": 139,
+       "h": 100
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "85,410 Business Skills Training"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "first_screen",
+   "value": "85,410 Business Skills Training"
   },
   "claim_places": {
    "coder_a": {
@@ -436,20 +459,6 @@
        "h": 61
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b19",
-      "quote": "Local Partners Supported",
-      "valid": true,
-      "kind": "text",
-      "y": 914,
-      "box": {
-       "x": 1136,
-       "y": 914,
-       "w": 103,
-       "h": 29
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -489,58 +498,26 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "Jobs Created",
-      "valid": true,
-      "kind": "text",
-      "y": 914,
-      "box": {
-       "x": 677,
-       "y": 914,
-       "w": 87,
-       "h": 14
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b13",
-      "quote": "Businesses Created & Grown",
-      "valid": true,
-      "kind": "text",
-      "y": 914,
-      "box": {
-       "x": 422,
-       "y": 914,
-       "w": 129,
-       "h": 29
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b12",
-      "quote": "14,845 Businesses Created & Grown",
-      "span": [
-       "b12",
-       "b13"
-      ],
+      "ref": "b14",
+      "quote": "34,289",
       "valid": true,
       "kind": "text",
       "y": 843,
       "box": {
-       "x": 416,
+       "x": 648,
        "y": 843,
-       "w": 141,
-       "h": 100
+       "w": 145,
+       "h": 61
       },
       "position": "first_screen"
-     },
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
       "ref": "b14",
       "quote": "34,289 Jobs Created",
@@ -556,6 +533,24 @@
        "y": 843,
        "w": 145,
        "h": 85
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "14,845 Businesses Created & Grown",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 843,
+      "box": {
+       "x": 416,
+       "y": 843,
+       "w": 141,
+       "h": 100
       },
       "position": "first_screen"
      }
@@ -647,34 +642,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "85,410",
-      "valid": true,
-      "kind": "text",
-      "y": 843,
-      "box": {
-       "x": 183,
-       "y": 843,
-       "w": 139,
-       "h": 61
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b11",
-      "quote": "Business Skills Training",
-      "valid": true,
-      "kind": "text",
-      "y": 914,
-      "box": {
-       "x": 202,
-       "y": 914,
-       "w": 102,
-       "h": 29
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b16",
       "quote": "14,523",
       "valid": true,
@@ -696,24 +663,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "85,410 Business Skills Training",
-      "span": [
-       "b10",
-       "b11"
-      ],
-      "valid": true,
-      "kind": "text",
-      "y": 843,
-      "box": {
-       "x": 183,
-       "y": 843,
-       "w": 139,
-       "h": 100
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b16",
       "quote": "14,523 Scholarships Awarded",
       "span": [
@@ -730,20 +679,6 @@
        "h": 100
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b23",
-      "quote": "SPARK equips 60 business support organisations",
-      "valid": true,
-      "kind": "text",
-      "y": 1731,
-      "box": {
-       "x": 140,
-       "y": 1731,
-       "w": 391,
-       "h": 81
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -772,18 +707,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b15",
-      "quote": "Jobs Created",
+      "ref": "b12",
+      "quote": "14,845",
       "valid": true,
       "kind": "text",
-      "y": 914,
+      "y": 843,
       "box": {
-       "x": 677,
-       "y": 914,
-       "w": 87,
-       "h": 14
+       "x": 416,
+       "y": 843,
+       "w": 141,
+       "h": 61
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -977,7 +912,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b55",
+      "ref": "b53",
       "quote": "Sign up to receive our latest updates.",
       "valid": true,
       "kind": "text",
@@ -998,7 +933,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b55",
+      "ref": "b53",
       "quote": "Sign up to receive our latest updates.",
       "valid": true,
       "kind": "text",
@@ -1008,20 +943,6 @@
        "y": 4675,
        "w": 337,
        "h": 31
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l25",
-      "quote": "Submit",
-      "valid": true,
-      "kind": "link",
-      "y": 4731,
-      "box": {
-       "x": 917,
-       "y": 4731,
-       "w": 138,
-       "h": 74
       },
       "position": "lower"
      }
@@ -1038,29 +959,29 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero has only a video play button; no call-to-action button besides menu items",
+      "ref": "i11",
+      "note": "video with a white play button, bottom left of the hero image",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 90,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 730,
+       "y": 90,
+       "w": 710,
+       "h": 488
       },
       "position": "first_screen"
      }
     ],
-    "value": "none",
-    "label": ""
+    "value": "learn",
+    "label": "Play"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "white circular play button on the hero video still, lower left of the right half; the hero has no text button",
+      "note": "white round play button on the hero video, lower left of the right-hand video panel; the hero has no other button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1074,67 +995,72 @@
      }
     ],
     "value": "learn",
-    "label": "(play icon, no text)"
+    "label": "(play icon)"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "learn",
+   "label": "Play"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "European Commission’s DG MENA and SPARK hosted the second Regional Steering Committee meeting",
+      "ref": "b9",
+      "quote": "Opening pathways to employment",
       "valid": true,
       "kind": "text",
-      "y": 1716,
+      "y": 703,
       "box": {
-       "x": 751,
-       "y": 1716,
-       "w": 270,
-       "h": 93
+       "x": 170,
+       "y": 703,
+       "w": 925,
+       "h": 82
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "institutions"
+    "value": "general"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "European Commission’s DG MENA and SPARK hosted the second Regional Steering Committee meeting of the European Union-funded Green Forward programme",
+      "ref": "b18",
+      "quote": "990 Local Partners Supported",
+      "span": [
+       "b18",
+       "b19"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1716,
+      "y": 843,
       "box": {
-       "x": 751,
-       "y": 1716,
-       "w": 270,
-       "h": 93
+       "x": 1136,
+       "y": 843,
+       "w": 103,
+       "h": 100
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b51",
-      "quote": "Together with our local partners we implement six services",
+      "ref": "b25",
+      "quote": "DG MENA and SPARK host Green Forward Regional Steering Committee meeting",
       "valid": true,
       "kind": "text",
-      "y": 3738,
+      "y": 1544,
       "box": {
-       "x": 130,
-       "y": 3738,
-       "w": 618,
-       "h": 159
+       "x": 751,
+       "y": 1544,
+       "w": 270,
+       "h": 155
       },
       "position": "lower"
      }
     ],
     "value": "institutions"
    },
-   "status": "agreed",
-   "value": "institutions"
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -1203,9 +1129,24 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l33",
+      "quote": "Organisation",
+      "valid": true,
+      "kind": "link",
+      "y": 4914,
+      "box": {
+       "x": 890,
+       "y": 4914,
+       "w": 81,
+       "h": 21
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -1213,9 +1154,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "hero_media": {
    "coder_a": {
@@ -1223,7 +1162,7 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "hero video player with play button, right half of first screen",
+      "note": "video of a man in a suit with a play control, right half of first screen",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -1242,8 +1181,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i12",
-      "note": "hero video (Spark-kort-mix-2.mp4) filling the right half, shown as a still with a play button",
+      "ref": "i11",
+      "note": "hero video with a play control filling the right half of s0 beside the headline panel",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -1266,16 +1205,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "portrait of a young man in a blue suit and sunglasses outdoors",
+      "ref": "i11",
+      "note": "young entrepreneur in a suit",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 90,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 730,
+       "y": 90,
+       "w": 710,
+       "h": 488
       },
       "position": "first_screen"
      }
@@ -1286,40 +1225,39 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "right half: young man in a suit and sunglasses outdoors, presented as a programme participant in the promo video",
+      "ref": "i11",
+      "note": "bearded man in a suit and sunglasses standing outdoors; his role is not stated",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 90,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 730,
+       "y": 90,
+       "w": 710,
+       "h": 488
       },
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
-   "status": "agreed",
-   "value": "people_served"
+   "status": "dispute"
   },
   "people_pictured": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero video still of a man in a suit",
+      "ref": "i11",
+      "note": "man in a blue suit in a video still",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 90,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 730,
+       "y": 90,
+       "w": 710,
+       "h": 488
       },
       "position": "first_screen"
      }
@@ -1331,22 +1269,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero video still of a young man in a blue suit, right half",
+      "ref": "i11",
+      "note": "man in a suit in the hero video still",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 90,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 730,
+       "y": 90,
+       "w": 710,
+       "h": 488
       },
       "position": "first_screen"
      },
      {
       "ref": "i1",
-      "note": "woman in a red headscarf picking crops in a field",
+      "note": "woman in a red headscarf harvesting in a field, news card",
       "valid": true,
       "kind": "image",
       "y": 1230,
@@ -1359,16 +1297,16 @@
       "position": "lower"
      },
      {
-      "ref": "i6",
-      "note": "two young people in aprons holding grain in cupped hands",
+      "ref": "i4",
+      "note": "Shahd Al Sharif handling bags of substrate, featured story photo",
       "valid": true,
       "kind": "image",
-      "y": 2938,
+      "y": 1911,
       "box": {
-       "x": 0,
-       "y": 2938,
-       "w": 1440,
-       "h": 576
+       "x": 800,
+       "y": 1911,
+       "w": 480,
+       "h": 908
       },
       "position": "lower"
      }
@@ -1400,9 +1338,24 @@
   "beneficiary_voice": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "Reimagining the olive tree through the art of bonsai",
+      "valid": true,
+      "kind": "text",
+      "y": 2096,
+      "box": {
+       "x": 160,
+       "y": 2096,
+       "w": 540,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -1420,42 +1373,30 @@
        "h": 109
       },
       "position": "lower"
-     },
-     {
-      "ref": "b31",
-      "quote": "Shahd Al Sharif (25)",
-      "valid": true,
-      "kind": "text",
-      "y": 2745,
-      "box": {
-       "x": 850,
-       "y": 2745,
-       "w": 132,
-       "h": 21
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   }
  },
  "observations": {
   "coder_a": [
-   "A row of five large impact counters (training, businesses, jobs, scholarships, partners) sits directly under the hero, mixing activity and outcome figures.",
-   "News section is dominated by EU-funded programme and steering committee items, which reads as aimed at institutional partners.",
-   "A very large scrolling slogan repeats the headline near the footer.",
-   "Featured story presents one named young entrepreneur with location, service and programme tags."
+   "A five-figure impact counter strip opens the page directly under the hero; numbers are animated and show 85410 without a comma on screen.",
+   "The beneficiary story is shown as a featured card with location, services and programme tags.",
+   "No donate ask; 'Join us' leads to jobs and partnership pages.",
+   "Funder identity (EU) appears only in news text, not as a logo wall."
   ],
   "coder_b": [
-   "The first screen splits almost evenly between a blue text panel and a video (about 51/49). The video was coded as the dominant visual because it is the only image; the text-beside-photo rule would tip this to text.",
-   "A row of five big impact counters (training, businesses, jobs, scholarships, partners) sits on the fold under 'Opening pathways to employment'. The numbers are visible on the first screen, but their labels fall just below it.",
-   "Institutional funders shape the news: EU-funded Green Forward, DG MENA steering committee meetings, an implementing partner. There is no donation ask anywhere, and 'Join us' leads to vacancies.",
-   "Services are listed as a menu of six named interventions (SME coaching, scholarships, internships, business support centres, cooperative support, summer courses), which reads as a catalogue for partners.",
-   "The featured story has a quoted title in quotation marks next to the participant's name and age. It was coded as beneficiary_voice, though it could be an editorial headline set in quote marks.",
-   "The tagline repeats as a giant scrolling marquee near the bottom, and the page links to an Arabic version in the header."
+   "A five-figure impact counter ('Opening pathways to employment') sits directly under the hero, mixing people trained, businesses, jobs, scholarships and partners in one strip.",
+   "The featured story card is tagged with structured metadata (Location, Services, Programmes), tying an individual story to a country page and named services.",
+   "An Arabic language switch sits in the header, matching the MENA region the news and story cover.",
+   "There is no donation ask; news is about EU-funded programmes and steering-committee meetings, signalling institutional funders.",
+   "The footer link 'Organisation' points to /management/; not counted as leadership because the label is not a listed variant.",
+   "The '85,410 Business Skills Training' figure has no stated unit; coded as people trained, so claim_reach rests on that reading."
   ]
  },
  "models": {

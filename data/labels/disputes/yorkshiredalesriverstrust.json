@@ -1,0 +1,85 @@
+{
+ "site_id": "yorkshiredalesriverstrust",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "the advice van lifers actually need",
+      "valid": true,
+      "y": 377,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Detailed stopover reviews, parking strategies, and the advice van lifers actually need.",
+      "valid": true,
+      "y": 377,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Van Life in the UK — The Honest Version",
+      "valid": true,
+      "y": 263,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no hero button; only small category filter pills (All Posts, Stopovers...) below the hero",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "All Posts",
+      "valid": true,
+      "y": 724,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled red 'All Posts' pill, first of a row of category filter buttons below the hero",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

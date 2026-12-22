@@ -1,0 +1,96 @@
+{
+  "site_id": "yorkshireairambulance",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded emergency-service charity, not a hospital or clinic: b48 says it receives no government or NHS funding and donations pay for every helicopter mission."},
+  "codes": {
+    "headline": {"value": "Emergencies strike unexpectedly.", "evidence": [{"ref": "b15", "quote": "Emergencies strike unexpectedly."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "every patient we transport"},
+      {"ref": "b50", "quote": "we aim to be with patients as quickly as conditions allow"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "every patient we transport, and every emergency we respond to"},
+      {"ref": "b50", "quote": "our aircraft can reach 90% of Yorkshire in just 20 minutes—bringing emergency medical care"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo reads 'Yorkshire Air Ambulance'"},
+      {"ref": "b49", "quote": "The Nostell Priory Estate near Wakefield and RAF Topcliffe near Thirsk"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [
+      {"ref": "b15", "quote": "Emergencies strike unexpectedly."},
+      {"ref": "b16", "quote": "Your support today ensures our swift response always."}
+    ]},
+    "claim_reach": {"present": true, "value": "1312 patients treated Apr 2025 to Mar 2026", "evidence": [{"ref": "b20", "quote": "1312 patients treated Apr 2025 to Mar 2026"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "Every life we save"},
+      {"ref": "l5", "quote": "Our Impact"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b94", "quote": "Bob Younger"},
+      {"ref": "l52", "quote": "Jules Collett"}
+    ]},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "70 units of blood administered Apr 2025 to Mar 2026"},
+      {"ref": "b92", "quote": "an average of five incidents attended every day"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "l12", "quote": "DONATE NOW"},
+      {"ref": "b113", "quote": "Donate Now"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b57", "quote": "From adrenaline-pumping challenges to heartwarming community gatherings"},
+      {"ref": "l57", "quote": "DONATE YOUR TIME"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b89", "quote": "Subscribe today to receive our monthly Airborne newsletter"},
+      {"ref": "l48", "quote": "SIGN UP NOW"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "s0", "note": "white pill DONATE button with yellow chevrons in the red menu bar; the hero has no readable button (a red button is cut off at the fold with no label in Blocks)"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b16", "quote": "Your support today ensures our swift response always."},
+      {"ref": "b17", "quote": "made possible by the incredible support of people like you"}
+    ]},
+    "financials": {"present": true, "evidence": [{"ref": "b18", "quote": "81p for every pound donated goes to saving lives"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l69", "quote": "Annual Reports"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i55", "note": "full-width muted background video (1440x720) behind the headline, still shows the helicopter on its pad"}
+    ]},
+    "hero_subject": {"value": "workers", "evidence": [
+      {"ref": "s0", "note": "aircrew in orange and dark flight suits and helmets walking towards the yellow helicopter on the helipad"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "s0", "note": "aircrew in flight suits and helmets on either side of the helicopter in the hero"},
+      {"ref": "i62", "note": "paramedics seated inside the helicopter cabin, About Us section"},
+      {"ref": "i45", "note": "three crew members in orange suits in front of the helicopter"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A live operational widget ('STATUS: At Base' in the header, a 'Current Missions' panel per aircraft and a mission log link) presents the service as running in real time; no code captures it.",
+    "A 'Supporter Spotlight' lists recent named donors with amounts and times ('Richard, 5 Hours ago, £50'), a social-proof device aimed at donors.",
+    "Revenue products sit beside the donate ask: a weekly lottery with a £25,000 jackpot appears in the header and a full section, and a Shop button is in the menu.",
+    "Statutory-funding independence is stressed twice ('receives no statutory funding', 'no government or NHS funding') to justify the ask.",
+    "I treated it as in scope: an emergency medical service that is wholly donor funded is not a hospital or clinic, though it is a health provider; the codebook does not mention air ambulances.",
+    "'Serving nearly 5 million people' (b48) is the catchment population, so I coded claim_reach from the 1,312 patients treated instead; news of a '£9 million airbase' appeal hitting target appears only in a news teaser and was not counted as claim_money."
+  ]
+}

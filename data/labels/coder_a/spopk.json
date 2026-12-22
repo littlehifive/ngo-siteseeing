@@ -1,50 +1,280 @@
 {
-  "site_id": "spopk",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Pakistani NGO: b13 says it is a not-for-profit rights-based organisation that supports disadvantaged communities, and b16 lists 449 implemented projects."},
-  "codes": {
-    "headline": {"value": "KP-HCIP Phase II Signed", "evidence": [{"ref": "b10", "quote": "KP-HCIP Phase II Signed"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b13", "quote": "disadvantaged communities and public interest institutions"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b13", "quote": "creating their awareness of the basic rights and ensuring their access to those rights"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b13", "quote": "communities and citizens of Pakistan"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b19", "quote": "OUR MISSION"}, {"ref": "b20", "quote": "To support and strengthen disadvantaged communities and public interest institutions for sustainable development."}]},
-    "lead_frame": {"value": "news", "evidence": [{"ref": "b11", "quote": "SPO signed Phase II of the World Bank-funded KP-HCIP"}]},
-    "claim_reach": {"present": true, "value": "almost 35 million people", "evidence": [{"ref": "b16", "quote": "SPO has served almost 35 million people"}]},
-    "claim_places": {"present": true, "value": "footprints in 124 of Pakistan's 166 districts, presence in 75 districts", "evidence": [{"ref": "b38", "quote": "footprints in 124 of Pakistan’s 166 districts"}]},
-    "claim_age": {"present": true, "value": "30 plus years since 1994", "evidence": [{"ref": "b15", "quote": "over the past 30 plus years since 1994"}]},
-    "claim_money": {"present": true, "value": "total budget of PKR 16 billion / USD 57.65 million", "evidence": [{"ref": "b16", "quote": "a total budget of PKR 16 billion / USD 57.65 million"}]},
-    "claim_org_people": {"present": true, "value": "106 financial partners, 276 partner organizations", "evidence": [{"ref": "b16", "quote": "106 financial partners"}, {"ref": "b73", "quote": "Partner Organizations Nationwide"}]},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b16", "quote": "implemented 449 projects"}]},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l8", "quote": "Donate Now"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b103", "quote": "Subscribe"}]},
-    "primary_cta": {"value": "learn", "label": "EXPLORE MORE!", "evidence": [{"ref": "l9", "quote": "EXPLORE MORE!"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b13", "quote": "Serving to improve the well-being of communities and citizens of Pakistan"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "b15", "quote": "The founding members include Senator (r) Javed Jabbar"}]},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "photo slide with previous and next arrows at left and right edges"}]},
-    "hero_subject": {"value": "officials", "evidence": [{"ref": "s0", "note": "four men and women in an office signing a document, a contract-signing ceremony"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "hero photo of people signing an agreement"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "s1", "note": "thematic area card photo of a circle of children seen from above, middle of the segment"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "spopk",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Programme NGO in Pakistan: b13 says it works to improve communities' awareness of and access to basic rights; also acts as intermediary for CSOs."
+ },
+ "codes": {
+  "headline": {
+   "value": "KP-HCIP Phase II Signed",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "KP-HCIP Phase II Signed"
+    }
+   ]
   },
-  "observations": [
-    "Large block of operating-style statistics (4,000 CBOs, 6,000 women groups, 10 protection networks, 500 resource persons) that mix partners, structures and groups; hard to place in the scale codes.",
-    "Geographic presence is shown as a district count per province in coloured tiles, with a presence map link.",
-    "Positions itself as an intermediary between funders and civil society organisations, with tender notices in the menu, so part of the audience is institutions.",
-    "Logo carries '30 years and counting' in the image; the age claim is repeated in a headline about working with citizens for 30 years.",
-    "Footer is a stack of legal certificates (registration, tax number, zakat exemption, auditors) rather than financial reports."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b20",
+     "quote": "disadvantaged communities and public interest institutions"
+    }
+   ]
+  },
+  "says_what": {
+   "present": false,
+   "evidence": []
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b13",
+     "quote": "communities and citizens of Pakistan"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b19",
+     "quote": "OUR MISSION"
+    },
+    {
+     "ref": "b20",
+     "quote": "To support and strengthen disadvantaged communities"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": true,
+   "value": "almost 35 million people",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "SPO has served almost 35 million people"
+    }
+   ]
+  },
+  "claim_places": {
+   "present": true,
+   "value": "124 of Pakistan’s 166 districts",
+   "evidence": [
+    {
+     "ref": "b38",
+     "quote": "footprints in 124 of Pakistan’s 166 districts"
+    }
+   ]
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "logo reads '30 years and counting...' under the SPO mark, top left"
+    },
+    {
+     "ref": "b15",
+     "quote": "SPO has evolved over the past 30 plus years since 1994"
+    }
+   ]
+  },
+  "claim_money": {
+   "present": true,
+   "value": "PKR 16 billion / USD 57.65 million total budget",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "total budget of PKR 16 billion / USD 57.65 million"
+    }
+   ]
+  },
+  "claim_org_people": {
+   "present": true,
+   "value": "106 financial partners",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "with the support of 106 financial partners"
+    },
+    {
+     "ref": "b73",
+     "quote": "Partner Organizations Nationwide"
+    }
+   ]
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "It has implemented 449 projects"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l8",
+     "quote": "Donate Now"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b103",
+     "quote": "Subscribe"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b15",
+     "quote": "The founding members include Senator (r) Javed Jabbar"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i8",
+     "note": "hero slide photo of four officials signing documents"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s1",
+     "note": "thematic-area card photo (Climate Change Adaptation) shows many children seated in a circle"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "news",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "KP-HCIP Phase II Signed"
+    },
+    {
+     "ref": "b11",
+     "quote": "SPO signed Phase II of the World Bank-funded KP-HCIP"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "EXPLORE MORE!"
+    },
+    {
+     "ref": "l9",
+     "quote": "EXPLORE MORE!"
+    }
+   ],
+   "label": "EXPLORE MORE!"
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "World Bank-funded KP-HCIP with KP’s Elementary & Secondary Education Department"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "carousel",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "slide photo with previous/next arrows at the left and right edges"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "officials",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "photo of officials signing a contract, two men standing behind a woman and a man at a desk"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "Lead slide is an institutional contract signing with the World Bank; first screen speaks to institutional partners more than to individual donors.",
+  "Large stats panel (districts by province, 35M served, 4,000 CBOs, 6,000 women groups) is the main scale evidence.",
+  "Describes itself as moving from implementer to intermediary between funders and civil society organisations.",
+  "Pakistan registration certificates, tax number and zakat exemption sit in the footer as credibility documents; an explicit Complaint button is shown.",
+  "says_what coded false: aims are rights awareness and strengthening institutions, with no named intervention; borderline."
+ ]
 }

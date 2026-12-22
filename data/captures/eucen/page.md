@@ -6,8 +6,9 @@
 - meta description: Europe's largest University Lifelong Learning association since 1991. We represent members across Europe through research, advocacy and activities.
 - html lang: en-GB
 - page height: 7398 px (first screen is y < 900)
-- captured: 2026-12-21T23:56:18+00:00
+- captured: 2026-12-22T03:59:03+00:00
 - 56 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 14 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/eucen/seg/)
 
@@ -124,35 +125,27 @@ b97 | y=6440 | 19px main ->l44 | Making LLL more inclusive: two complementary pe
 b98 | y=6526 | 12px main | 09/12/2026
 b99 | y=6553 | 14px main | EUCEN and ESU explored inclusive higher education during European LLL Week 2026, highlighting complementary...
 b100 | y=6669 | 16px main ->l45 | Read More
-b101 | y=6440 | 19px main ->l47 | Celebrating the institutions that have shaped our network
-b102 | y=6505 | 12px main | 02/12/2026
-b103 | y=6532 | 14px main | During the eucen Autumn Seminar 2026 in Barcelona, a second presentation of the eucen ULLL Excellence...
-b104 | y=6669 | 16px main ->l48 | Read More
-b105 | y=6440 | 19px main ->l50 | BELONG@HEI: Building a Stronger Sense of Belonging in HE
-b106 | y=6505 | 12px main | 01/12/2026
-b107 | y=6532 | 14px main | How can higher education institutions foster belonging? BELONG@HEI has completed its participatory research,...
-b108 | y=6669 | 16px main ->l51 | Read More
-b109 | y=6784 | 15px main ->l64 | Click here to see more news
-b110 | y=6944 | 24px h4 footer | Contact us
-b111 | y=7000 | 16px footer | NEW ADDRESS: Girona 34i 08010 Barcelona (ES) +34 930 450 906
-b112 | y=7103 | 16px footer ->l65 | info@eucen.eu
-b113 | y=6944 | 24px h4 footer | Follow us
-b114 | y=-243007 | 25px footer ->l66 | Facebook
-b115 | y=-243007 | 25px footer ->l67 | Youtube
-b116 | y=-243007 | 25px footer ->l68 | Instagram
-b117 | y=-243007 | 25px footer ->l69 | Linkedin
-b118 | y=-243007 | 25px footer ->l70 | Spotify
-b119 | y=-243007 | 25px footer ->l71 | Bluesky Logo White
-b120 | y=7069 | 16px footer | #WeAreEUCEN
-b121 | y=6938 | 24px h4 footer | Join our newsletters
-b122 | y=-153020 | 16px footer | Email
-b123 | y=-152963 | 16px footer | Your full name
-b124 | y=-152906 | 16px footer | Your institution
-b125 | y=7167 | 16px footer ->l72 | Sign up
-b126 | y=7226 | 16px h6 footer | By requesting to join our newsletters you automatically agree to receive periodical notifications from eucen. You can unsubscribe from these publications when you wish.
-b127 | y=7345 | 14px footer | © 2026 eucen
-b128 | y=7355 | 14px footer | Accessibility
-b129 | y=7355 | 14px footer | Privacy Statement
+b101 | y=6784 | 15px main ->l58 | Click here to see more news
+b102 | y=6938 | 24px h4 footer | Contact us
+b103 | y=6988 | 16px footer | NEW ADDRESS: Girona 34i 08010 Barcelona (ES) +34 930 450 906
+b104 | y=7091 | 16px footer ->l59 | info@eucen.eu
+b105 | y=6938 | 24px h4 footer | Follow us
+b106 | y=-243019 | 25px footer ->l60 | Facebook
+b107 | y=-243019 | 25px footer ->l61 | Youtube
+b108 | y=-243019 | 25px footer ->l62 | Instagram
+b109 | y=-243019 | 25px footer ->l63 | Linkedin
+b110 | y=-243019 | 25px footer ->l64 | Spotify
+b111 | y=-243019 | 25px footer ->l65 | Bluesky Logo White
+b112 | y=7057 | 16px footer | #WeAreEUCEN
+b113 | y=6938 | 24px h4 footer | Join our newsletters
+b114 | y=-153020 | 16px footer | Email
+b115 | y=-152963 | 16px footer | Your full name
+b116 | y=-152906 | 16px footer | Your institution
+b117 | y=7167 | 16px footer ->l66 | Sign up
+b118 | y=7226 | 16px h6 footer | By requesting to join our newsletters you automatically agree to receive periodical notifications from eucen. You can unsubscribe from these publications when you wish.
+b119 | y=7345 | 14px footer | © 2026 eucen
+b120 | y=7355 | 14px footer | Accessibility
+b121 | y=7355 | 14px footer | Privacy Statement
 
 ## Links and buttons
 
@@ -211,36 +204,30 @@ l42 | y=6656 | link | Read More -> /eucen-ulll-excellence-awards-protocol26-publ
 l43 | y=6221 | link | IMG 0606 -> /lllweek2026-workshop/
 l44 | y=6441 | link | Making LLL more inclusive: two complementary perspectives -> /lllweek2026-workshop/
 l45 | y=6656 | link | Read More -> /lllweek2026-workshop/
-l46 | y=6221 | link | 1 -> /celebrating-the-institutions-that-have-shaped-our-network/
-l47 | y=6441 | link | Celebrating the institutions that have shaped our network -> /celebrating-the-institutions-that-have-shaped-our-network/
-l48 | y=6656 | link | Read More -> /celebrating-the-institutions-that-have-shaped-our-network/
-l49 | y=6221 | link | Poster -> /belonghei-sense-belonging-he/
-l50 | y=6441 | link | BELONG@HEI: Building a Stronger Sense of Belonging in HE -> /belonghei-sense-belonging-he/
-l51 | y=6656 | link | Read More -> /belonghei-sense-belonging-he/
-l52 | y=6381 | button | Previous slide
-l53 | y=6381 | button | Next slide
+l46 | y=6381 | button | Previous slide
+l47 | y=6381 | button | Next slide
+l48 | y=6740 | button | Go to slide
+l49 | y=6740 | button | Go to slide
+l50 | y=6740 | button | Go to slide
+l51 | y=6740 | button | Go to slide
+l52 | y=6740 | button | Go to slide
+l53 | y=6740 | button | Go to slide
 l54 | y=6740 | button | Go to slide
 l55 | y=6740 | button | Go to slide
 l56 | y=6740 | button | Go to slide
 l57 | y=6740 | button | Go to slide
-l58 | y=6740 | button | Go to slide
-l59 | y=6740 | button | Go to slide
-l60 | y=6740 | button | Go to slide
-l61 | y=6740 | button | Go to slide
-l62 | y=6740 | button | Go to slide
-l63 | y=6740 | button | Go to slide
-l64 | y=6768 | link | CLICK HERE TO SEE MORE NEWS -> /news/
+l58 | y=6768 | link | CLICK HERE TO SEE MORE NEWS -> /news/
 
 ### footer
 
-l65 | y=7103 | link | info@eucen.eu -> mailto:
-l66 | y=6996 | link | Facebook -> facebook.com/EUCENnetwork
-l67 | y=6996 | link | Youtube -> youtube.com/user/EUCENnetwork
-l68 | y=6996 | link | Instagram -> instagram.com/eucen_lifelonglearning/
-l69 | y=6996 | link | Linkedin -> linkedin.com/company/649137/
-l70 | y=6996 | link | Spotify -> open.spotify.com/show/2RGdfsGbeZyrv7EuVePhfh
-l71 | y=6996 | link | Bluesky Logo White -> eucen-eu.bsky.social
-l72 | y=7151 | button | Sign Up
+l59 | y=7091 | link | info@eucen.eu -> mailto:
+l60 | y=6984 | link | Facebook -> facebook.com/EUCENnetwork
+l61 | y=6984 | link | Youtube -> youtube.com/user/EUCENnetwork
+l62 | y=6984 | link | Instagram -> instagram.com/eucen_lifelonglearning/
+l63 | y=6984 | link | Linkedin -> linkedin.com/company/649137/
+l64 | y=6984 | link | Spotify -> open.spotify.com/show/2RGdfsGbeZyrv7EuVePhfh
+l65 | y=6984 | link | Bluesky Logo White -> eucen-eu.bsky.social
+l66 | y=7151 | button | Sign Up
 
 ## Images
 
@@ -260,7 +247,5 @@ i11 | y=6221 | 270x200 | main img ->l34 | Canva download 2 | Canva-download-2-76
 i12 | y=6221 | 270x200 | main img ->l37 | IMG 1750 | IMG_1750-768x576.jpg
 i13 | y=6221 | 270x200 | main img ->l40 | Diseño sin título (2) | Diseno-sin-titulo-2-768x960.png
 i14 | y=6221 | 270x200 | main img ->l43 | IMG 0606 | IMG_0606-768x645.jpeg
-i15 | y=6221 | 270x200 | main img ->l46 | 1 | 1-768x960.png
-i16 | y=6221 | 270x200 | main img ->l49 | Poster | BELONG-768x1086.png
-i17 | y=1794 | 570x321 | main video | (no alt) | Video_eucen_PP_Sv.mov
-i18 | y=138 | 1440x806 | main background | (no alt) | University-Lifelong-Learning-1.webp
+i15 | y=1794 | 570x321 | main video | (no alt) | Video_eucen_PP_Sv.mov
+i16 | y=138 | 1440x806 | main background | (no alt) | University-Lifelong-Learning-1.webp

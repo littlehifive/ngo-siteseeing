@@ -4,9 +4,10 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Membership association of scientists: b11 says it promotes research within scientific and engineering communities, and the page has a Membership section (b34, b37).",
-   "coder_b": "Scientific membership association: b11 'promotes research in permafrost ... within the global scientific and engineering communities', with a Members menu and b35 urging scientists to 'become individual members of the IPA'."
-  }
+   "coder_a": "Scientific association: b11 says it promotes research within the scientific and engineering communities, and the page offers individual membership and member services.",
+   "coder_b": "Scientific membership association: b11 says it 'promotes research in permafrost ... within the global scientific and engineering communities' and b30 urges scientists to become individual members."
+  },
+  "excluded_as": "membership"
  },
  "codes": {
   "headline": {
@@ -46,7 +47,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "global scientific and engineering communities",
+     "quote": "within the global scientific and engineering communities",
      "kind": "text",
      "box": {
       "x": 514,
@@ -69,7 +70,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b35",
+     "ref": "b30",
      "quote": "all those associated with permafrost science and engineering",
      "kind": "text",
      "box": {
@@ -83,24 +84,30 @@
    ]
   },
   "says_what": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b19-b21 and the b41 link show it runs a funding call for international Action Groups, a concrete activity.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b11",
-     "quote": "promotes research in permafrost and permafrost-related fields",
+     "ref": "b41",
+     "quote": "Action group funding",
      "kind": "text",
      "box": {
-      "x": 514,
-      "y": 449,
-      "w": 692,
-      "h": 51
+      "x": 47,
+      "y": 791,
+      "w": 170,
+      "h": 23
      },
      "position": "first_screen"
     },
     {
-     "ref": "b26",
+     "ref": "b21",
      "quote": "IPA Action Groups support targeted, time-limited international collaborations",
      "kind": "text",
      "box": {
@@ -114,29 +121,10 @@
    ]
   },
   "says_where": {
-   "status": "refereed",
-   "reason": "b14 'Welcome to ICOP 2028 - Florence, Italy!' is a news item about the association's own conference that names a city and country, which the include rule for news items counts.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b14",
-     "quote": "Welcome to ICOP 2028 – Florence, Italy!",
-     "kind": "text",
-     "box": {
-      "x": 42,
-      "y": 1009,
-      "w": 204,
-      "h": 51
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "mission_statement": {
    "status": "agreed",
@@ -280,46 +268,9 @@
   },
   "endorsement": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b35",
-     "quote": "I encourage all those associated with permafrost science and engineering to become individual members of the IPA.",
-     "kind": "text",
-     "box": {
-      "x": 539,
-      "y": 1546,
-      "w": 654,
-      "h": 47
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b35",
-     "quote": "I encourage all those associated with permafrost science and engineering to become individual members of the IPA.",
-     "kind": "text",
-     "box": {
-      "x": 539,
-      "y": 1546,
-      "w": 654,
-      "h": 47
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b36",
-     "quote": "A.G. Lewkowicz (IPA President, 2012-2016)",
-     "kind": "text",
-     "box": {
-      "x": 539,
-      "y": 1595,
-      "w": 353,
-      "h": 27
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "donate_ask": {
    "status": "agreed",
@@ -345,7 +296,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l48",
+     "ref": "l42",
      "quote": "Mailing List",
      "kind": "link",
      "box": {
@@ -357,7 +308,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l48",
+     "ref": "l42",
      "quote": "Mailing List",
      "kind": "link",
      "box": {
@@ -376,26 +327,26 @@
    "label": "Find out more",
    "evidence": [
     {
-     "ref": "b12",
+     "ref": "l10",
      "quote": "Find out more",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 536,
-      "y": 546,
-      "w": 106,
-      "h": 22
+      "x": 514,
+      "y": 533,
+      "w": 150,
+      "h": 50
      },
      "position": "first_screen"
     },
     {
-     "ref": "b12",
+     "ref": "l10",
      "quote": "Find out more",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 536,
-      "y": 546,
-      "w": 106,
-      "h": 22
+      "x": 514,
+      "y": 533,
+      "w": 150,
+      "h": 50
      },
      "position": "first_screen"
     }
@@ -407,7 +358,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "global scientific and engineering communities",
+     "quote": "within the global scientific and engineering communities",
      "kind": "text",
      "box": {
       "x": 514,
@@ -430,13 +381,13 @@
      "position": "first_screen"
     },
     {
-     "ref": "b46",
-     "quote": "Action group funding",
+     "ref": "b39",
+     "quote": "For members",
      "kind": "text",
      "box": {
-      "x": 47,
-      "y": 791,
-      "w": 170,
+      "x": 30,
+      "y": 719,
+      "w": 107,
       "h": 23
      },
      "position": "first_screen"
@@ -461,7 +412,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b36",
+     "ref": "b31",
      "quote": "A.G. Lewkowicz (IPA President, 2012-2016)",
      "kind": "text",
      "box": {
@@ -473,7 +424,7 @@
      "position": "lower"
     },
     {
-     "ref": "b36",
+     "ref": "b31",
      "quote": "A.G. Lewkowicz (IPA President, 2012-2016)",
      "kind": "text",
      "box": {
@@ -492,7 +443,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-width aerial photo of grey-brown arctic tundra behind the IPA logo and title",
+     "note": "full-width aerial photo of tundra behind the title, with the IPA logo at left",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -503,8 +454,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i7",
-     "note": "muted aerial photo of snowy tundra filling the hero behind the IPA logo and title",
+     "ref": "i6",
+     "note": "full-width background photo of snowy tundra behind the name, top 400px of the screen",
      "kind": "image",
      "box": {
       "x": 0,
@@ -521,8 +472,8 @@
    "value": "place",
    "evidence": [
     {
-     "ref": "i7",
-     "note": "aerial view of tundra terrain and thaw lakes, no people",
+     "ref": "i6",
+     "note": "aerial photo of permafrost tundra landscape, no people",
      "kind": "image",
      "box": {
       "x": 0,
@@ -533,7 +484,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "i7",
+     "ref": "i6",
      "note": "aerial view of snow-covered tundra, no people",
      "kind": "image",
      "box": {
@@ -567,24 +518,23 @@
  },
  "observations": {
   "coder_a": [
-   "Page is written for scientists: news items are conference announcements, action-group calls and a logo change; there is no donor or public audience.",
-   "Sidebar of resources is split by audience (students, non-scientists, members), a pattern for professional associations.",
-   "The leadership quote appears as a membership recruitment endorsement by a past president, so leadership and endorsement overlap.",
-   "ICOP 2028 conference in Florence is named in news; I did not count it as a place the organisation works."
+   "Scientific society: sidebar groups resources 'For students', 'For non-scientists' and 'For members'; the audience is researchers.",
+   "News carousel of action-group calls and updates (funding for research collaborations) is the main content.",
+   "Membership section quotes a former president urging scientists to join; coded as leadership, not endorsement.",
+   "Contact address is a Chinese research institute (secretariat host), with a photo credit link for background imagery."
   ],
   "coder_b": [
-   "Out of scope as a scientific membership body; the homepage is organised around audiences (students, non-scientists, members) in a persistent Resources sidebar.",
-   "The only quote is a past president's call to join, counted for both endorsement and leadership; as a permafrost scientist he is also one of the people the association serves.",
-   "News carousel items are internal (new logo, conference welcome, call for Action Group proposals), and the only place named is a conference venue (Florence).",
-   "The 'Become a member' button targets the mailing-list page, so membership and newsletter sign-up are merged.",
-   "Every image is a landscape or logo: aerial tundra and permafrost patterns run through each section background, and no people appear.",
-   "Primary audience coded institutions because the page addresses researchers; the codebook has no option for a professional or member community."
+   "A left sidebar on the first screen sorts resources by audience ('For students', 'For non-scientists', 'For members'), so the page addresses several audiences explicitly rather than one.",
+   "Every image is landscape (tundra, permafrost polygons) or a logo; the page shows no people at all.",
+   "The only named person is a past president (2012-2016) quoted urging membership; leadership coded true on that, though no current leader is named.",
+   "The 'Become a member' button goes to /mailing-list/, so membership and the mailing list share one sign-up.",
+   "The news carousel leads with a post about the association's own new logo; the contact address is c/o a Chinese Academy of Sciences institute, showing a host-institution model."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

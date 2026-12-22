@@ -1,0 +1,100 @@
+{
+  "site_id": "exeterethiopialink",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "UK voluntary development charity running education projects in Ethiopia: b26 says it funds and trains librarians and buys books for its libraries, and b36 says it supports development projects in Ethiopia."},
+  "codes": {
+    "headline": {"value": "Catch up with the latest report on our Projects in Ethiopia", "evidence": [
+      {"ref": "b11", "quote": "Catch up with the latest report on our Projects in Ethiopia"}
+    ]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "38 librarians will be fully funded and also trained, headteachers will be trained in best practice for their libraries"},
+      {"ref": "b30", "quote": "We lend out 3000 books every month."},
+      {"ref": "b32", "quote": "This will provide tutorials for 3 children to achieve literacy every year."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "our Projects in Ethiopia"},
+      {"ref": "b16", "quote": "enhance education in Nekemte, Ethiopia"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "our mission to enhance education in Nekemte, Ethiopia"},
+      {"ref": "b36", "quote": "Our aim is to encourage and support small but sustainable development projects in Ethiopia."}
+    ]},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "b11", "quote": "Catch up with the latest report on our Projects in Ethiopia"}
+    ]},
+    "claim_reach": {"present": true, "value": "Over 150 girls have attended tutorials", "evidence": [
+      {"ref": "b32", "quote": "Over 150 girls have attended tutorials"}
+    ]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [
+      {"ref": "b23", "quote": "We received 39 donations amounting to £4,494."},
+      {"ref": "b24", "quote": "With matched funding and Gift Aid that amounts to a total of £9,837."}
+    ]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "38 librarians will be fully funded and also trained"},
+      {"ref": "b30", "quote": "We lend out 3000 books every month."}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "having achieved an A+ rating from UKAid for past projects"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "b28", "quote": "we are asking if you could sign up to a monthly donation"},
+      {"ref": "l17", "quote": "Make a one-off donation"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "Join our Charity as a Trustee!"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l9", "quote": "Sign up for our Newsletter"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Current projects report", "evidence": [
+      {"ref": "l10", "quote": "Current projects report"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "b28", "quote": "we are asking if you could sign up to a monthly donation"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "l11", "quote": "Click here to read the 2024 Annual Report"}
+    ]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [
+      {"ref": "s0", "note": "cream colour field with the NEWS-LINK title, a decorative band, the headline and one button; only the top of a small AGM graphic shows at the bottom"}
+    ]},
+    "hero_subject": {"value": "graphic", "evidence": [
+      {"ref": "i1", "note": "the only image on the first screen is an 'AGM Annual General Meeting' text graphic, mostly below the fold"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "photo collage of students reading in school libraries and librarians beside bookshelves"},
+      {"ref": "i7", "note": "children looking through a window opening"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "school library collage with pupils at tables, some of primary-school age"},
+      {"ref": "i7", "note": "three young children looking through a window opening"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage reads as a members' newsletter ('NEWS-LINK'): the AGM date, trustee recruitment and a thank-you for a Big Give appeal sit above any description of the work.",
+    "Fundraising mechanisms take most of the page: easyfundraising online shopping, a Big Give Christmas Challenge, Gift Aid and a 'Monthly Magic' monthly-giving pitch.",
+    "Donation handles turn gifts into outputs ('£3 per month ... will buy 12 books', '£5 per month ... tutorials for 3 children to achieve literacy'); not coded as outcomes because they describe what a gift buys.",
+    "The UKAid 'A+ rating for past projects' is a funder's project score, coded as ratings_awards rather than ev_external; it appears only inside a trustee-recruitment paragraph.",
+    "Trustee recruitment is coded as a volunteer ask; the page treats governance roles as a way to get involved, with role-description PDFs.",
+    "The population served (girls in tutorials, schools in Nekemte) is never named with a qualifier in one phrase, so says_who is false although the projects are specific."
+  ]
+}

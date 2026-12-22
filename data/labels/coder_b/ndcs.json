@@ -1,0 +1,88 @@
+{
+  "site_id": "ndcs",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "UK charity for deaf children: b14-b15 say it supports deaf children and families and campaigns for their support, with a helpline and local groups (l20, l21)."},
+  "codes": {
+    "headline": {"value": "Watch Ralph’s story", "evidence": [{"ref": "b11", "quote": "Watch Ralph’s story"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "moments that matter for deaf children"},
+      {"ref": "b14", "quote": "We’re here for deaf children and everyone who cares about them."}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "we campaign to make sure deaf children get the support they need"},
+      {"ref": "l20", "quote": "Helpline"},
+      {"ref": "l21", "quote": "Local support groups"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "sharing insight and knowledge in the UK and internationally"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b12", "quote": "Your gift this Christmas will help create moments that matter for deaf children."}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "Watch Ralph’s story"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l6", "quote": "Donate"},
+      {"ref": "l13", "quote": "Give today"},
+      {"ref": "l28", "quote": "Donate"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "b38", "quote": "Find out how you can get involved – from improving services in your local area to supporting national campaigns."}
+    ]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Fundraising and giving"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l7", "quote": "Stay connected"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Give today", "evidence": [
+      {"ref": "l13", "quote": "Give today"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b12", "quote": "Your gift this Christmas will help create moments that matter for deaf children."},
+      {"ref": "l13", "quote": "Give today"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i3", "note": "photo of a family baking gingerbread, right half of the hero"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i3", "note": "Ralph, a young boy with a hearing aid, with his parents at the kitchen table: the family of a deaf child the charity supports"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "family of three baking at a kitchen table"},
+      {"ref": "i4", "note": "smiling baby sitting between cushions"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "boy of about five holding a gingerbread figure"},
+      {"ref": "i4", "note": "baby"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A seasonal Christmas appeal takes over the hero, while the next band carries the standing identity text ('We're here for deaf children and everyone who cares about them').",
+    "Below the fold the page is a service directory (popular topics, helpline, local groups, 'I am worried about a deaf child'), addressed to parents and professionals rather than donors.",
+    "A partnership with the Peppa Pig team (George Pig given a hearing loss storyline) is featured as a full band with licensed cartoon art; a celebrity-brand tie-in that no code captures. Not coded as partner_logos because it is a single feature, not a supporters display.",
+    "Friendly drawn characters (a waving orange blob and heart) and soft rounded shapes give a child-friendly visual identity.",
+    "'Fundraising and giving' is a top-menu section and was coded as an invitation to fundraise (ask_volunteer); its submenu was not visible."
+  ]
+}

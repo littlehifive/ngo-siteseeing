@@ -1,0 +1,1123 @@
+{
+ "site_id": "iranhr",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Human rights advocacy NGO: the page is a news feed documenting executions and prisoner rights in Iran, with a Donate button.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Human rights advocacy NGO: the page documents executions and prisoners in Iran (b18 'Hamidreza Ranjbar Hanged...', b49 report 'Crisis of Children’s Right to Life in Iran') and asks for donations.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 120,
+       "y": 586,
+       "w": 330,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 120,
+       "y": 586,
+       "w": 330,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DEATH ROW",
+      "valid": true,
+      "kind": "link",
+      "y": 119,
+      "box": {
+       "x": 455,
+       "y": 119,
+       "w": 97,
+       "h": 60
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l7",
+      "quote": "HUMAN RIGHTS DEFENDERS",
+      "valid": true,
+      "kind": "link",
+      "y": 119,
+      "box": {
+       "x": 551,
+       "y": 119,
+       "w": 187,
+       "h": 60
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "Death Row",
+      "valid": true,
+      "kind": "text",
+      "y": 141,
+      "box": {
+       "x": 470,
+       "y": 141,
+       "w": 67,
+       "h": 14
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b6",
+      "quote": "Human Rights Defenders",
+      "valid": true,
+      "kind": "text",
+      "y": 141,
+      "box": {
+       "x": 566,
+       "y": 141,
+       "w": 157,
+       "h": 14
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "logo 'IRAN HUMAN RIGHTS' at top left of the nav bar names the country",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b49",
+      "quote": "Crisis of Children’s Right to Life in Iran",
+      "valid": true,
+      "kind": "text",
+      "y": 1656,
+      "box": {
+       "x": 759,
+       "y": 1656,
+       "w": 222,
+       "h": 15
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "logo 'IRAN HUMAN RIGHTS' at the left of the nav bar",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Women Held in Tehran’s Evin Prison",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 120,
+       "y": 586,
+       "w": 330,
+       "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b49",
+      "quote": "Crisis of Children’s Right to Life in Iran",
+      "valid": true,
+      "kind": "text",
+      "y": 1656,
+      "box": {
+       "x": 759,
+       "y": 1656,
+       "w": 222,
+       "h": 15
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Women Held in Tehran’s Evin Prison Stage Sit-In to Protest Denial of Basic Rights",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 120,
+       "y": 586,
+       "w": 330,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Stage Sit-In to Protest Denial of Basic Rights",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 120,
+       "y": 586,
+       "w": 330,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "status": "agreed",
+   "value": "problem"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Hamidreza Ranjbar Hanged Due to Inability to Pay Blood Money",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 973,
+       "y": 586,
+       "w": 338,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Hamidreza Ranjbar Hanged Due to Inability to Pay Blood Money",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 973,
+       "y": 586,
+       "w": 338,
+       "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "portrait of Hamidreza Ranjbar with a black mourning ribbon, on his case card",
+      "valid": true,
+      "kind": "image",
+      "y": 338,
+      "box": {
+       "x": 974,
+       "y": 338,
+       "w": 345,
+       "h": 203
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 20,
+      "box": {
+       "x": 1244,
+       "y": 20,
+       "w": 76,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l31",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 2357,
+      "box": {
+       "x": 120,
+       "y": 2357,
+       "w": 76,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 20,
+      "box": {
+       "x": 1244,
+       "y": 20,
+       "w": 76,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l31",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 2357,
+      "box": {
+       "x": 120,
+       "y": 2357,
+       "w": 76,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "boxed prompt 'Get the latest in your inbox!' with an envelope icon, right column under the nav",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "boxed sign-up field 'Get the latest in your inbox!' with an envelope icon, top right above the Featured cards",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 20,
+      "box": {
+       "x": 1244,
+       "y": 20,
+       "w": 76,
+       "h": 30
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 20,
+      "box": {
+       "x": 1244,
+       "y": 20,
+       "w": 76,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "only filled button on the first screen, teal 'DONATE' at top right; the hero is a grid of news cards with no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Featured",
+      "valid": true,
+      "kind": "text",
+      "y": 293,
+      "box": {
+       "x": 120,
+       "y": 293,
+       "w": 58,
+       "h": 14
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is a 'Featured' grid of three news articles and an article filter bar",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three Featured cards with photos and a logo across the width, from y=280 to 450",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three equal news thumbnails (about 345x203 each) on white; no image fills a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "photo of the Evin prison gate with a guard, first card",
+      "valid": true,
+      "kind": "image",
+      "y": 338,
+      "box": {
+       "x": 121,
+       "y": 338,
+       "w": 345,
+       "h": 203
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "gate of Evin House of Detention with a lone guard, first of three equal thumbnails",
+      "valid": true,
+      "kind": "image",
+      "y": 338,
+      "box": {
+       "x": 121,
+       "y": 338,
+       "w": 345,
+       "h": 203
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "portrait photo of a young man (Hamidreza Ranjbar) with black mourning ribbon",
+      "valid": true,
+      "kind": "image",
+      "y": 338,
+      "box": {
+       "x": 974,
+       "y": 338,
+       "w": 345,
+       "h": 203
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "portrait of a young man, Hamidreza Ranjbar",
+      "valid": true,
+      "kind": "image",
+      "y": 338,
+      "box": {
+       "x": 974,
+       "y": 338,
+       "w": 345,
+       "h": 203
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "portraits of a man and a woman executed in Isfahan",
+      "valid": true,
+      "kind": "image",
+      "y": 904,
+      "box": {
+       "x": 434,
+       "y": 904,
+       "w": 252,
+       "h": 148
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "report cover 'Crisis of Children's Right to Life' with a grid of portraits, including a young girl at top left",
+      "valid": true,
+      "kind": "image",
+      "y": 1629,
+      "box": {
+       "x": 1175,
+       "y": 1629,
+       "w": 145,
+       "h": 208
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Homepage is a pure news and reporting feed: no hero message, mission, programme description or impact numbers.",
+   "Execution coverage is presented as named-individual news items with portraits, a documentation-as-witness style that code ev_story only partly fits.",
+   "A Persian-language tweet from the director sits above the header, and the site is bilingual (Farsi link in the nav and in a side box).",
+   "Cartoons, a TV channel and a 'Transition' section on future political change are content types the codebook does not capture.",
+   "The Donate button sits above the nav in a top strip rather than in the hero."
+  ],
+  "coder_b": [
+   "An embedded Farsi tweet from the organisation's account sits above the logo; it names the director in his role, but only in a social post, so leadership was coded false.",
+   "Almost every teaser names one person who has been hanged, with a portrait, some marked with a black mourning ribbon; the homepage works as a running record of executions.",
+   "There is no self-description, mission or 'what we do' text on the homepage; About Us appears only in the footer.",
+   "says_who rests only on the nav sections 'Death Row' and 'Human Rights Defenders', which name whom the organisation speaks for.",
+   "Unusual elements: a carousel of political cartoons and a 'Transition' section about the Oslo Principles follow-up group on Iran's political future.",
+   "The page is bilingual in practice: a Farsi menu link, a Farsi journal tile and the Farsi tweet."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

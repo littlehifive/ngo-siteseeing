@@ -1,51 +1,276 @@
 {
-  "site_id": "wrap",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Environmental NGO (registered UK charity, b82) working with governments and businesses on food, packaging and textiles waste (b43)."},
-  "codes": {
-    "headline": {"value": "Transforming the world’s broken systems", "evidence": [{"ref": "b20", "quote": "Transforming the world’s broken systems"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b32", "quote": "WRAP and local partners helped households build that habit with practical tools for tracking food at home"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b32", "quote": "In Hamilton County, Ohio"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b54", "quote": "We believe in the power of working together to create long lasting change."}]},
-    "lead_frame": {"value": "solution", "evidence": [{"ref": "b20", "quote": "Transforming the world’s broken systems"}, {"ref": "b21", "quote": "WRAP is working to transform those systems"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": true, "value": "live projects in over 30 countries", "evidence": [{"ref": "b43", "quote": "live projects in over 30 countries"}]},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": true, "evidence": [{"ref": "b51", "quote": "600+"}, {"ref": "b52", "quote": "organisations united"}]},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b48", "quote": "GHG emissions saved globally"}, {"ref": "b50", "quote": "Helping Wales become 2nd best in the world at recycling"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b47", "quote": "56 Mt"}, {"ref": "b48", "quote": "GHG emissions saved globally"}]},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i7", "note": "Ellen MacArthur Foundation logo in a row of five funder or partner logos under Our impact"}, {"ref": "i11", "note": "Primark logo in the same row"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": false, "evidence": []},
-    "ask_action": {"present": true, "evidence": [{"ref": "l9", "quote": "Take action"}]},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "l53", "quote": "Sign Up"}]},
-    "primary_cta": {"value": "learn", "label": "Find out more", "evidence": [{"ref": "b22", "quote": "Find out more"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b43", "quote": "WRAP works with governments, businesses, NGOs and academia all over the world."}, {"ref": "b54", "quote": "Work with us as we lead the way"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-bleed aerial photo of terraced green fields and trees, centred headline over it"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "aerial view of farmland and forest, no people"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "s1", "note": "Latest teaser images at the bottom: a panel of speakers on a stage and two women hauling waste"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "wrap",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Environmental charity: b21 and b82 say WRAP is a registered UK charity working to transform food, packaging and textile systems for climate and nature."
+ },
+ "codes": {
+  "headline": {
+   "value": "Transforming the world’s broken systems",
+   "evidence": [
+    {
+     "ref": "b20",
+     "quote": "Transforming the world"
+    }
+   ]
   },
-  "observations": [
-    "Audience is businesses, governments and partners, not individual donors: there is no donate button, the closing CTA is 'Get in touch', and the nav has 'Login / Signup' and 'Tenders'.",
-    "Top strip promotes paid sector conferences (Sustainable Apparel and Textiles Conferences in Amsterdam and New York), an event promotion that no code captures.",
-    "A country/region chooser bar sits above the nav on the first screen, so the site is localised by market.",
-    "Impact stats use huge type (56 Mt GHG saved, 2nd best at recycling, 600+ organisations) and are environmental rather than human outcomes.",
-    "The footer has an 'ISO9001:2015 certification' link, a quality-management certification rather than a charity rating; coded as not ratings_awards.",
-    "WRAP presents itself as an 'Environmental Action NGO' in the page title and describes beneficiaries as 'climate, nature and people', with no named group served."
-  ]
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b32",
+     "quote": "WRAP and local partners helped households build that habit with practical tools for tracking food at home"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b32",
+     "quote": "Hamilton County, Ohio"
+    },
+    {
+     "ref": "b36",
+     "quote": "Mexico's Pacto por la Comida"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b54",
+     "quote": "We believe in the power of working together to create long lasting change"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "solution",
+   "evidence": [
+    {
+     "ref": "b20",
+     "quote": "Transforming the world"
+    },
+    {
+     "ref": "b21",
+     "quote": "WRAP is working to transform those systems"
+    }
+   ]
+  },
+  "claim_places": {
+   "present": true,
+   "value": "live projects in over 30 countries",
+   "evidence": [
+    {
+     "ref": "b43",
+     "quote": "live projects in over 30 countries"
+    }
+   ]
+  },
+  "claim_org_people": {
+   "present": true,
+   "value": "600+ organisations united",
+   "evidence": [
+    {
+     "ref": "b52",
+     "quote": "organisations united"
+    }
+   ]
+  },
+  "outcome_claim": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b48",
+     "quote": "GHG emissions saved globally"
+    },
+    {
+     "ref": "b50",
+     "quote": "Helping Wales become 2nd best in the world at recycling"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b47",
+     "quote": "56 Mt"
+    },
+    {
+     "ref": "b48",
+     "quote": "GHG emissions saved globally"
+    }
+   ]
+  },
+  "partner_logos": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i7",
+     "note": "Ellen MacArthur Foundation logo in a logo row under Our impact"
+    },
+    {
+     "ref": "i8",
+     "note": "WWF logo"
+    },
+    {
+     "ref": "i11",
+     "note": "Primark logo"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l46",
+     "quote": "ISO9001:2015 certification"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l9",
+     "quote": "Take action"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b80",
+     "quote": "Sign Up"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "label": "Find out more",
+   "evidence": [
+    {
+     "ref": "l15",
+     "quote": "Find out more"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b43",
+     "quote": "WRAP works with governments, businesses, NGOs and academia"
+    },
+    {
+     "ref": "b55",
+     "quote": "Get in touch"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "i13",
+     "note": "full-bleed aerial photo of terraced fields and forest behind the headline"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i13",
+     "note": "aerial landscape of terraced tea or crop fields and trees, no people"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s1",
+     "note": "Latest cards: a man speaking on stage at the Pacto event and two women collecting waste"
+    }
+   ]
+  },
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "Top bar promotes paid sustainable apparel and textiles conferences (Amsterdam, New York) and a region chooser sits above the header: commercial events and localisation pushed ahead of the hero.",
+  "No donation ask anywhere; calls to action are Get in touch, Work with us and Login/Signup, so the audience is organisations, not donors.",
+  "Self-description as the Global Environmental Action NGO and 'Circular Living'; coined terms (Pacto, Circular Living) recur.",
+  "Where we work map separates offices from live projects and partnerships, with a Europe zoom inset.",
+  "Corporate sponsors (Primark, Ballmer, DAERA) sit in the impact row; no people served are quoted or pictured as beneficiaries."
+ ]
 }

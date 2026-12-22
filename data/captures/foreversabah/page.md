@@ -6,8 +6,9 @@
 - meta description: Forever Sabah, a civil society entity, serves as a collaborative social movement rather than a bureaucracy or NGO. We are an initiative rooted in local aspirations, built by an enthusiastic team who believe we can make our state better by utilizing Sabahan knowledge and experience and working with others and across sectors.
 - html lang: None
 - page height: 7180 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:18+00:00
+- captured: 2026-12-22T03:59:55+00:00
 - 10 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 3 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/foreversabah/seg/)
 
@@ -42,45 +43,43 @@ b15 | y=2262 | 15px main ->l10 | Methane Project
 b16 | y=2316 | 28px main ->l10 | Methane and Climate Awareness and Reduction Initiative in Sabah
 b17 | y=2178 | 15px main ->l11 | Forever Segama
 b18 | y=2232 | 28px main ->l11 | Multi-stakeholder collaboration for restoring biodiversity connectivity in a premier Sabah watershed
-b19 | y=2304 | 15px main ->l12 | Projek Padi
-b20 | y=2358 | 28px main ->l12 | Rice revitalisation partnerships in Tenghilan
-b21 | y=2754 | 48px h1 main | Our focal areas
-b22 | y=2849 | 16px main | Guided by the principles of equity, integrity, inclusiveness, custodianship and shared responsibility, Forever Sabah will be delivered through a ground-up, project-based approach organised around five focal areas:
-b23 | y=3082 | 15px h1 main | Food, Agriculture & Fisheries
-b24 | y=3082 | 15px h1 main | Energy, Infrastructure & Waste
-b25 | y=3082 | 15px h1 main | Livelihood, Tourism & Enterprise
-b26 | y=3082 | 15px h1 main | Forest, Water & Soil
-b27 | y=3082 | 15px h1 main | Culture & Arts
-b28 | y=2849 | 16px main | Recognising the need to address the pressing issues of:
-b29 | y=2895 | 16px main | Habitat protection and restoration
-b30 | y=2931 | 16px main | The development of local communities
-b31 | y=2966 | 16px main | Critical knowledge and skills
-b32 | y=3012 | 16px main | Forever Sabah will maintain an over-arching focus on rainforests and marine & coastal habitats.
-b33 | y=3467 | 48px h1 main | The founding question
-b34 | y=3572 | 16px main | It began with a question: Where will Sabah be in 50 years if it continues down its current development trajectory?
-b35 | y=3640 | 16px main | To explore this, indigenous community groups, heads and officers of key government organisations, business and industry players, researchers and civil society from across Sabah came together in 2011 to discuss the topics of community involvement, natural resource management, green economy, land rights and synergy, amongst others.The conversations, rooted in local aspirations, birthed the concept of a “Forever Sabah.” The founding question remains as a guiding principle in our work.
-b36 | y=3935 | 13px main ->l13 | discover more
-b37 | y=4434 | 48px h1 main | Explore our resources
-b38 | y=4539 | 16px main | Stay up to date with our reports and resources that you can find by clicking the link below. Read up on our various field reports across all our projects below.
-b39 | y=4659 | 13px main ->l14 | read here
-b40 | y=5195 | 16px h3 main | featured video
-b41 | y=5237 | 48px h1 main | Nik Nazmi's 'Saving the Planet' book launch
-b42 | y=5403 | 16px main | Climate change refers to long-term shifts in temperatures and weather patterns. Human activities have been the main driver of climate change, primarily due to the burning of fossil fuels like coal, oil and gas.
-b43 | y=6157 | 16px main | Mr & Mrs. Kai Lin representing Inspira receiving the 2023 R&D 100 Awardin San Diego
-b44 | y=5733 | 48px h1 main | Partnering for Sustainable Business Innovation
-b45 | y=6008 | 16px main | Inspira Innovative, winner of R&D 100 Awards, 2023
-b46 | y=6052 | 16px main | Forever Sabah celebrates Inspira's innovative and rigorous exploration in Sabah (and globally) of transforming wood waste into a suite of biochemical products to replace fossil fuels and as material for making biodegradable plastics. We see this as an exemplary application of the principle of "circular economy" central to our mission. Noting that one of their other partnerships won an R&D 100 Award in 2023, Forever Sabah is therefore honoured to continue to explore potential collaborations with Inspira towards this kind of new bio-economy, tackling the crises of energy and plastic pollution, while using plantation timber waste rather than logging more tropical forests.Inspira combines sustai [...]
-b47 | y=6855 | 24px h3 main | Contact Us
-b48 | y=6911 | 13px main | Metro Town, Unit L-1-7,Block L, First Floor, Lot 7,Jalan Lintas, 88300 Kota Kinabalu, Sabah.
-b49 | y=6998 | 13px main ->l15 | Telephone/Fax: 088- 381381
-b50 | y=7027 | 13px main ->l16 | info@foreversabah.org
-b51 | y=6855 | 24px h3 main | Follow Us
-b52 | y=6909 | 24px main ->l17 | 
-b53 | y=6909 | 24px main ->l18 | 
-b54 | y=6909 | 24px main ->l19 | 
-b55 | y=6909 | 24px main ->l20 | 
-b56 | y=7100 | 13px main ->l21 | Privacy, Policy & Guidelines
-b57 | y=7100 | 13px main | © Forever Sabah 2022 - (Co. No. 201601001385) 1172311-D All Rights Reserved
+b19 | y=2754 | 48px h1 main | Our focal areas
+b20 | y=2849 | 16px main | Guided by the principles of equity, integrity, inclusiveness, custodianship and shared responsibility, Forever Sabah will be delivered through a ground-up, project-based approach organised around five focal areas:
+b21 | y=3082 | 15px h1 main | Food, Agriculture & Fisheries
+b22 | y=3082 | 15px h1 main | Energy, Infrastructure & Waste
+b23 | y=3082 | 15px h1 main | Livelihood, Tourism & Enterprise
+b24 | y=3082 | 15px h1 main | Forest, Water & Soil
+b25 | y=3082 | 15px h1 main | Culture & Arts
+b26 | y=2849 | 16px main | Recognising the need to address the pressing issues of:
+b27 | y=2895 | 16px main | Habitat protection and restoration
+b28 | y=2931 | 16px main | The development of local communities
+b29 | y=2966 | 16px main | Critical knowledge and skills
+b30 | y=3012 | 16px main | Forever Sabah will maintain an over-arching focus on rainforests and marine & coastal habitats.
+b31 | y=3467 | 48px h1 main | The founding question
+b32 | y=3572 | 16px main | It began with a question: Where will Sabah be in 50 years if it continues down its current development trajectory?
+b33 | y=3640 | 16px main | To explore this, indigenous community groups, heads and officers of key government organisations, business and industry players, researchers and civil society from across Sabah came together in 2011 to discuss the topics of community involvement, natural resource management, green economy, land rights and synergy, amongst others.The conversations, rooted in local aspirations, birthed the concept of a “Forever Sabah.” The founding question remains as a guiding principle in our work.
+b34 | y=3935 | 13px main ->l12 | discover more
+b35 | y=4434 | 48px h1 main | Explore our resources
+b36 | y=4539 | 16px main | Stay up to date with our reports and resources that you can find by clicking the link below. Read up on our various field reports across all our projects below.
+b37 | y=4659 | 13px main ->l13 | read here
+b38 | y=5195 | 16px h3 main | featured video
+b39 | y=5237 | 48px h1 main | Nik Nazmi's 'Saving the Planet' book launch
+b40 | y=5403 | 16px main | Climate change refers to long-term shifts in temperatures and weather patterns. Human activities have been the main driver of climate change, primarily due to the burning of fossil fuels like coal, oil and gas.
+b41 | y=6157 | 16px main | Mr & Mrs. Kai Lin representing Inspira receiving the 2023 R&D 100 Awardin San Diego
+b42 | y=5733 | 48px h1 main | Partnering for Sustainable Business Innovation
+b43 | y=6008 | 16px main | Inspira Innovative, winner of R&D 100 Awards, 2023
+b44 | y=6052 | 16px main | Forever Sabah celebrates Inspira's innovative and rigorous exploration in Sabah (and globally) of transforming wood waste into a suite of biochemical products to replace fossil fuels and as material for making biodegradable plastics. We see this as an exemplary application of the principle of "circular economy" central to our mission. Noting that one of their other partnerships won an R&D 100 Award in 2023, Forever Sabah is therefore honoured to continue to explore potential collaborations with Inspira towards this kind of new bio-economy, tackling the crises of energy and plastic pollution, while using plantation timber waste rather than logging more tropical forests.Inspira combines sustai [...]
+b45 | y=6855 | 24px h3 main | Contact Us
+b46 | y=6911 | 13px main | Metro Town, Unit L-1-7,Block L, First Floor, Lot 7,Jalan Lintas, 88300 Kota Kinabalu, Sabah.
+b47 | y=6998 | 13px main ->l14 | Telephone/Fax: 088- 381381
+b48 | y=7027 | 13px main ->l15 | info@foreversabah.org
+b49 | y=6855 | 24px h3 main | Follow Us
+b50 | y=6909 | 24px main ->l16 | 
+b51 | y=6909 | 24px main ->l17 | 
+b52 | y=6909 | 24px main ->l18 | 
+b53 | y=6909 | 24px main ->l19 | 
+b54 | y=7100 | 13px main ->l20 | Privacy, Policy & Guidelines
+b55 | y=7100 | 13px main | © Forever Sabah 2022 - (Co. No. 201601001385) 1172311-D All Rights Reserved
 
 ## Links and buttons
 
@@ -99,16 +98,15 @@ l8 | y=1361 | link | EXPLORE -> /ecology-spline
 l9 | y=2333 | link | MMTW Mirani Momogompi Tadon Waig -> /programs-projects-partnerships/mirani-momogompi-tadon-waig
 l10 | y=2249 | link | Methane Project Methane and Climate Awareness and Reduction Initiative in Sabah -> /programs-projects-partnerships/methane-project
 l11 | y=2165 | link | Forever Segama Multi-stakeholder collaboration for restoring biodiversity connectivity in a premier  -> /programs-projects-partnerships/segama
-l12 | y=2291 | link | Projek Padi Rice revitalisation partnerships in Tenghilan -> /programs-projects-partnerships/pp
-l13 | y=3918 | link | DISCOVER MORE -> /about
-l14 | y=4642 | link | READ HERE -> /resources
-l15 | y=6996 | link | Telephone/Fax: 088- 381381 -> tel:
-l16 | y=7025 | link | info@foreversabah.org -> mailto:
-l17 | y=6909 | link |  -> instagram.com/foreversabah/
-l18 | y=6909 | link |  -> facebook.com/foreversabahborneo
-l19 | y=6909 | link |  -> twitter.com/foreversabah
-l20 | y=6909 | link |  -> youtube.com/channel/UCaI5U6V6S6Y93v-zXy27wWA
-l21 | y=7096 | link | Privacy, Policy & Guidelines -> /privacy-policies-guidelines
+l12 | y=3918 | link | DISCOVER MORE -> /about
+l13 | y=4642 | link | READ HERE -> /resources
+l14 | y=6996 | link | Telephone/Fax: 088- 381381 -> tel:
+l15 | y=7025 | link | info@foreversabah.org -> mailto:
+l16 | y=6909 | link |  -> instagram.com/foreversabah/
+l17 | y=6909 | link |  -> facebook.com/foreversabahborneo
+l18 | y=6909 | link |  -> twitter.com/foreversabah
+l19 | y=6909 | link |  -> youtube.com/channel/UCaI5U6V6S6Y93v-zXy27wWA
+l20 | y=7096 | link | Privacy, Policy & Guidelines -> /privacy-policies-guidelines
 
 ## Images
 

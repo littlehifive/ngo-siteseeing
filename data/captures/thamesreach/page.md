@@ -6,7 +6,7 @@
 - meta description: Thames Reach: Thames Reach is a London homeless charity
 - html lang: en-GB
 - page height: 5058 px (first screen is y < 900)
-- captured: 2026-12-22T00:08:06+00:00
+- captured: 2026-12-22T04:09:04+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/thamesreach/seg/)

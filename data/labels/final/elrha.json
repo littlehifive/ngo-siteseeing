@@ -4,9 +4,10 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Grantmaking funder: b11 says 'We fund pioneering solutions and robust research' and b70 invites organisations to apply for funding, so its main work is funding others (borderline: it also produces resources and partners on research).",
-   "coder_b": "Grantmaking organisation: b11 'We fund pioneering solutions and robust research', b18 '350+ Research studies and innovation projects funded' and b70 on support for 'our grantees'."
-  }
+   "coder_a": "Grantmaking intermediary: b11 'We fund pioneering solutions and robust research' and 'Grant funding' menu; borderline since it also supports research and innovation.",
+   "coder_b": "Grantmaking intermediary for humanitarian research: b11 'We fund pioneering solutions and robust research', b18 '350+ Research studies and innovation projects funded', with 'Grant funding' in the menu and a funding-process section for grantees."
+  },
+  "excluded_as": "foundation"
  },
  "codes": {
   "headline": {
@@ -46,7 +47,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "people affected by crises",
+     "quote": "humanitarian actors, researchers, and innovators",
      "kind": "text",
      "box": {
       "x": 80,
@@ -69,14 +70,14 @@
      "position": "lower"
     },
     {
-     "ref": "b29",
-     "quote": "Inclusion of people with disabilities and older people",
+     "ref": "b44",
+     "quote": "conflict-affected populations in eastern Myanmar",
      "kind": "text",
      "box": {
-      "x": 432,
-      "y": 2384,
-      "w": 217,
-      "h": 82
+      "x": 911,
+      "y": 3432,
+      "w": 302,
+      "h": 138
      },
      "position": "lower"
     }
@@ -110,18 +111,6 @@
       "h": 181
      },
      "position": "lower"
-    },
-    {
-     "ref": "b26",
-     "quote": "providing funding and support for the generation and uptake of new evidence",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 2048,
-      "w": 746,
-      "h": 77
-     },
-     "position": "lower"
     }
    ]
   },
@@ -132,7 +121,7 @@
    "evidence": [
     {
      "ref": "b40",
-     "quote": "Kinshasa’s poorest neighbourhood",
+     "quote": "mpox patient experiences in Kinshasa’s poorest neighbourhood",
      "kind": "text",
      "box": {
       "x": 104,
@@ -144,7 +133,7 @@
     },
     {
      "ref": "b44",
-     "quote": "eastern Myanmar",
+     "quote": "conflict-affected populations in eastern Myanmar",
      "kind": "text",
      "box": {
       "x": 911,
@@ -187,33 +176,15 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b7 'We are Elrha' with b8 a bare identity line, no concrete activity named.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
    "value": "identity",
    "evidence": [
-    {
-     "ref": "b7",
-     "quote": "We are Elrha",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 490,
-      "w": 275,
-      "h": 60
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b8",
-     "quote": "A global organisation that finds solutions to complex humanitarian problems through research and innovation.",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 573,
-      "w": 782,
-      "h": 146
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b7",
      "quote": "We are Elrha",
@@ -331,11 +302,11 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b13",
-     "quote": "750+",
+     "ref": "b17",
+     "quote": "350+",
      "kind": "text",
      "box": {
-      "x": 192,
+      "x": 629,
       "y": 1467,
       "w": 134,
       "h": 71
@@ -343,11 +314,11 @@
      "position": "lower"
     },
     {
-     "ref": "b17",
-     "quote": "350+",
+     "ref": "b13",
+     "quote": "750+",
      "kind": "text",
      "box": {
-      "x": 629,
+      "x": 192,
       "y": 1467,
       "w": 134,
       "h": 71
@@ -383,22 +354,6 @@
       "y": 1467,
       "w": 289,
       "h": 150
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b21",
-     "span": [
-      "b21",
-      "b22"
-     ],
-     "quote": "200 Partnerships supported",
-     "kind": "text",
-     "box": {
-      "x": 987,
-      "y": 1467,
-      "w": 250,
-      "h": 116
      },
      "position": "lower"
     }
@@ -464,7 +419,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b81",
+     "ref": "b76",
      "quote": "Newsletter",
      "kind": "text",
      "box": {
@@ -476,7 +431,7 @@
      "position": "lower"
     },
     {
-     "ref": "l74",
+     "ref": "l68",
      "quote": "Subscribe",
      "kind": "link",
      "box": {
@@ -488,8 +443,8 @@
      "position": "lower"
     },
     {
-     "ref": "b82",
-     "quote": "Get the latest Elrha news and updates",
+     "ref": "b77",
+     "quote": "Get the latest Elrha news and updates about our humanitarian research and innovation work",
      "kind": "text",
      "box": {
       "x": 112,
@@ -500,7 +455,7 @@
      "position": "lower"
     },
     {
-     "ref": "l74",
+     "ref": "l68",
      "quote": "Subscribe",
      "kind": "link",
      "box": {
@@ -519,14 +474,14 @@
    "label": "Find out more",
    "evidence": [
     {
-     "ref": "b9",
+     "ref": "l10",
      "quote": "Find out more",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 104,
-      "y": 752,
-      "w": 126,
-      "h": 26
+      "x": 80,
+      "y": 742,
+      "w": 208,
+      "h": 46
      },
      "position": "first_screen"
     },
@@ -549,19 +504,31 @@
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b70",
-     "quote": "Interested in how our funding can support your work?",
+     "ref": "b11",
+     "quote": "humanitarian actors, researchers, and innovators",
      "kind": "text",
      "box": {
-      "x": 144,
-      "y": 5453,
-      "w": 770,
-      "h": 50
+      "x": 80,
+      "y": 1084,
+      "w": 765,
+      "h": 181
      },
      "position": "lower"
     },
     {
-     "ref": "b70",
+     "ref": "l5",
+     "quote": "Grant funding",
+     "kind": "link",
+     "box": {
+      "x": 918,
+      "y": 0,
+      "w": 129,
+      "h": 88
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b65",
      "quote": "Interested in how our funding can support your work?",
      "kind": "text",
      "box": {
@@ -598,7 +565,7 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l76",
+     "ref": "l70",
      "quote": "Our annual reviews",
      "kind": "link",
      "box": {
@@ -610,7 +577,7 @@
      "position": "one_click"
     },
     {
-     "ref": "l76",
+     "ref": "l70",
      "quote": "Our annual reviews",
      "kind": "link",
      "box": {
@@ -635,7 +602,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "photo of a health worker in a mask writing at a desk, upper right, cut by blue geometric shapes; headline on a pale blue field at lower left",
+     "note": "photo of a health worker in a mask, right half of the hero, set in a curved cut-out",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -647,7 +614,7 @@
     },
     {
      "ref": "s0",
-     "note": "photo of a masked health worker at a desk fills the upper right, cut diagonally by light-blue graphic shapes holding the text on the left",
+     "note": "photo of a masked health worker at a table fills the upper right of s0 behind a diagonal colour panel, about a third of the screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -665,7 +632,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "health worker in a headscarf and face mask at a clinic desk",
+     "note": "health worker in white coat and mask examining something",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -677,7 +644,7 @@
     },
     {
      "ref": "s0",
-     "note": "health worker in a headscarf, face mask and stethoscope working at a desk; b72 footnote describes a community health worker in Myanmar",
+     "note": "woman in a headscarf, white coat, face mask and stethoscope working at a table",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -696,7 +663,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "photo of a health worker at a clinic desk",
+     "note": "health worker in hero",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -708,7 +675,7 @@
     },
     {
      "ref": "s0",
-     "note": "hero photo of a health worker in a mask and headscarf, upper right",
+     "note": "masked health worker in the hero photo, upper right",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -717,6 +684,30 @@
       "h": 900
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "i13",
+     "note": "crowd of people seated at a community gathering (mpox project card)",
+     "kind": "image",
+     "box": {
+      "x": 80,
+      "y": 3213,
+      "w": 372,
+      "h": 160
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i15",
+     "note": "men seated at a table outdoors (Myanmar project card)",
+     "kind": "image",
+     "box": {
+      "x": 887,
+      "y": 3213,
+      "w": 372,
+      "h": 160
+     },
+     "position": "lower"
     }
    ]
   },
@@ -735,25 +726,23 @@
  },
  "observations": {
   "coder_a": [
-   "Elrha is a funder and research-brokering body: the page speaks to grant applicants ('Grant funding' menu, 'Our funding process', 'What we fund', 'Who we fund'). There is no donor ask. Scope is borderline, since it also generates its own resources and evidence.",
-   "Eight 'Focus areas' (GBV, MHPSS, WASH, NCDs and others) form a thematic grid that is the main navigation of its work. The codebook has no code for thematic or sector lists.",
-   "The stats are output counts of resources, funded projects and partnerships, with no people-reached figure. The 'What we fund' carousel lists named grantee projects.",
-   "Three carousels (projects, news, events) fill most of the page, and many slides are off-screen so the block list omits 30 of them.",
-   "An 'Our annual reviews' footer link is the only transparency item. No finance, team or leadership link appears on the homepage."
+   "Elrha is a research and innovation funder; its menu is organised around Grant funding, focus areas and what it funds.",
+   "Three stat cards (750+ resources, 350+ projects, 200 partnerships) each link to a page; all are output counts, none an outcome.",
+   "Cards for projects, news and events are carousels with dots and arrows below the fold.",
+   "Hero photo is not in the image list; coded from s0."
   ],
   "coder_b": [
-   "The homepage is built for grant applicants and the humanitarian sector: focus areas, 'What we fund' and 'Our funding process' sections, with no donation ask.",
-   "Headline counters count knowledge products and grants (750+ resources, 350+ projects funded, 200 partnerships) rather than people reached.",
-   "The hero photo's caption and credit appear as a numbered footnote far down the page ('1. A community health worker provides care...').",
-   "Footer links include 'Incident reporting' (safeguarding and fraud reporting for grantees) and a 'Global prioritisation exercise' on research agendas; neither fits a code.",
-   "Scope is borderline: Elrha is a registered charity acting as an intermediary research funder (R2HC, HIF), not an endowed foundation, but its main work on the page is funding others.",
-   "'200 Partnerships supported' is coded both as claim_org_people (partners) and as ev_activity_numbers (grants made); the codebook does not say which a count of funded partnerships belongs to."
+   "The homepage is written for grant applicants, researchers and practitioners: a funding-process section, funding guidance and an 'Incident reporting' footer link for grantees, with no ask to the public.",
+   "Projects, news and events each sit in their own carousel with arrows and dots, so most content below the fold rotates.",
+   "The hero photo is credited only by a numbered footnote far down the page ('1. A community health worker provides care to an elderly person in southeastern Myanmar'), a captioning practice no code captures.",
+   "Focus areas (GBV, disability inclusion, MHPSS, WASH, NCDs) are shown as an icon grid, naming populations and sectors without saying where the work happens.",
+   "Scale claims are counts of outputs the organisation funds or produces (resources, studies, partnerships), not people reached."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }
