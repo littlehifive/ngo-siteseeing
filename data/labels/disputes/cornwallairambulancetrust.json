@@ -1,24 +1,55 @@
 {
  "site_id": "cornwallairambulancetrust",
  "disputes": {
-  "endorsement": {
-   "question": "Does the homepage quote a notable person, partner or expert endorsing the organisation?",
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
    "A": {
     "present": true,
     "evidence": [
      {
-      "ref": "b34",
-      "quote": "We’ll be working hard this Christmas to help keep families, like yours, together. Your donation will keep your helicopter flying.",
+      "ref": "b23",
+      "quote": "people a day on average receiving roadside critical care",
       "valid": true,
-      "y": 1419,
+      "y": 1084,
       "position": "lower"
-     },
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
      {
-      "ref": "b35",
-      "quote": "Critical Care Paramedic Martin",
+      "ref": "l7",
+      "quote": "Mission",
       "valid": true,
-      "y": 1613,
-      "position": "lower"
+      "y": 118,
+      "position": "one_click"
+     }
+    ]
+   }
+  },
+  "leadership": {
+   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l44",
+      "quote": "Meet your crew",
+      "valid": true,
+      "y": 6627,
+      "position": "one_click"
      }
     ]
    },

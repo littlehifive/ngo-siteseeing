@@ -1,0 +1,1128 @@
+{
+ "site_id": "ncpc",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Crime-prevention education nonprofit: b16 and b22 describe public education campaigns and community work, and it takes donations.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded crime-prevention charity: b16 says it keeps Americans safe through public education campaigns and community work, with a Donate button (l1).",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "National Crime Prevention Council",
+      "valid": true,
+      "kind": "text",
+      "y": 444,
+      "box": {
+       "x": 120,
+       "y": 444,
+       "w": 490,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "National Crime Prevention Council",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "National Crime Prevention Council",
+      "valid": true,
+      "kind": "text",
+      "y": 444,
+      "box": {
+       "x": 120,
+       "y": 444,
+       "w": 490,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "National Crime Prevention Council",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "National Crime Prevention Council"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "award-winning public education campaigns, and community level work",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "PSAs, a YouTube series, games, educational material",
+      "valid": true,
+      "kind": "text",
+      "y": 1832,
+      "box": {
+       "x": 748,
+       "y": 1832,
+       "w": 672,
+       "h": 162
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "through resources, award-winning public education campaigns, and community level work",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "educates and empowers the next generation of consumers to make informed purchasing choices through PSAs, a YouTube series, games, educational material",
+      "valid": true,
+      "kind": "text",
+      "y": 1832,
+      "box": {
+       "x": 748,
+       "y": 1832,
+       "w": 672,
+       "h": 162
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "has kept American’s safe",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b25",
+      "quote": "killing Americans at an unprecedented rate",
+      "valid": true,
+      "kind": "text",
+      "y": 2223,
+      "box": {
+       "x": 20,
+       "y": 2223,
+       "w": 648,
+       "h": 162
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "National Crime Prevention Council",
+      "valid": true,
+      "kind": "text",
+      "y": 444,
+      "box": {
+       "x": 120,
+       "y": 444,
+       "w": 490,
+       "h": 178
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "Take A Bite Out Of Crime",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "National Crime Prevention Council",
+      "valid": true,
+      "kind": "text",
+      "y": 444,
+      "box": {
+       "x": 120,
+       "y": 444,
+       "w": 490,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "For three generations",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "For three generations, McGruff the Crime Dog® has kept American’s safe",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "has kept American’s safe through resources",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "McGruff the Crime Dog® has kept American’s safe through resources, award-winning public education campaigns, and community level work",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "award-winning public education campaigns",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "award-winning public education campaigns",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "The award-winning Go For Real™ campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 1832,
+      "box": {
+       "x": 748,
+       "y": 1832,
+       "w": 672,
+       "h": 162
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1020,
+       "y": 0,
+       "w": 99,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l1",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1020,
+       "y": 0,
+       "w": 99,
+       "h": 44
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "WATCH VIDEO",
+      "valid": true,
+      "kind": "link",
+      "y": 863,
+      "box": {
+       "x": 120,
+       "y": 863,
+       "w": 177,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "WATCH VIDEO"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "WATCH VIDEO",
+      "valid": true,
+      "kind": "link",
+      "y": 863,
+      "box": {
+       "x": 120,
+       "y": 863,
+       "w": 177,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Watch Video"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "WATCH VIDEO"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Now anyone can join him to Take A Bite Out Of Crime",
+      "valid": true,
+      "kind": "text",
+      "y": 639,
+      "box": {
+       "x": 120,
+       "y": 639,
+       "w": 517,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name headline, McGruff mascot and a Watch Video button; menu offers programs, newsroom, shop and podcast to the public",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l35",
+      "quote": "Leadership",
+      "valid": true,
+      "kind": "link",
+      "y": 3759,
+      "box": {
+       "x": 222,
+       "y": 3759,
+       "w": 72,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l35",
+      "quote": "Leadership",
+      "valid": true,
+      "kind": "link",
+      "y": 3759,
+      "box": {
+       "x": 222,
+       "y": 3759,
+       "w": 72,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "3D-rendered cartoon of McGruff the Crime Dog in a trench coat giving a thumbs up, right half of the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 375,
+      "box": {
+       "x": 720,
+       "y": 375,
+       "w": 600,
+       "h": 600
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "illustration"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "3D-rendered McGruff the Crime Dog giving a thumbs up on a graphic circle background, right half of the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 375,
+      "box": {
+       "x": 720,
+       "y": 375,
+       "w": 600,
+       "h": 600
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "illustration"
+   },
+   "status": "agreed",
+   "value": "illustration"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "cartoon dog mascot, no people",
+      "valid": true,
+      "kind": "image",
+      "y": 375,
+      "box": {
+       "x": 720,
+       "y": 375,
+       "w": 600,
+       "h": 600
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "animated dog mascot in a trench coat; depicts an animal character, no people",
+      "valid": true,
+      "kind": "image",
+      "y": 375,
+      "box": {
+       "x": 720,
+       "y": 375,
+       "w": 600,
+       "h": 600
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "photo of police officers sitting on brick steps with a group of children",
+      "valid": true,
+      "kind": "image",
+      "y": 1327,
+      "box": {
+       "x": 720,
+       "y": 1327,
+       "w": 728,
+       "h": 391
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "photo of police officers sitting on steps with children and teenagers",
+      "valid": true,
+      "kind": "image",
+      "y": 1327,
+      "box": {
+       "x": 720,
+       "y": 1327,
+       "w": 728,
+       "h": 391
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i17",
+      "note": "Lives Project graphic with portrait photos of young men",
+      "valid": true,
+      "kind": "image",
+      "y": 2109,
+      "box": {
+       "x": 720,
+       "y": 2109,
+       "w": 728,
+       "h": 391
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "photo shows several young children with two police officers",
+      "valid": true,
+      "kind": "image",
+      "y": 1327,
+      "box": {
+       "x": 720,
+       "y": 1327,
+       "w": 728,
+       "h": 391
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "a young girl on an officer's back and a boy of about ten among the group",
+      "valid": true,
+      "kind": "image",
+      "y": 1327,
+      "box": {
+       "x": 720,
+       "y": 1327,
+       "w": 728,
+       "h": 391
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Brand is carried by a mascot (McGruff the Crime Dog) rather than by people served: hero, social feed and shop all use him.",
+   "A merchandise shop (McGruff tee and hat) with Shop Now buttons occupies a full section and a nav item.",
+   "Three issue campaigns (Prevent Violent Crime, Go For Real, Fighting Fentanyl) are presented as alternating image and text bands.",
+   "Separate Corporate Sponsors button sits beside Donate in the top bar, so institutional and individual giving are both offered on the first screen.",
+   "'Award-winning' is claimed twice with no named award; coded as ratings_awards."
+  ],
+  "coder_b": [
+   "The brand mascot (McGruff the Crime Dog) carries the hero, the headline paragraph and the shop; the organisation speaks through a character rather than people it serves.",
+   "A merchandise shop section (youth tee, dad hat, 'Shop Now') takes a full band of the homepage, and 'McGruff Shop' sits in the main menu.",
+   "'Corporate Sponsors' is a top-bar button beside Donate, an explicit sponsor-recruitment ask that no code captures.",
+   "'award-winning' is claimed twice with no award named; coded ratings_awards true on the literal definition, but it is a self-description, not a displayed award.",
+   "The Fighting Fentanyl block links off-site to a partner memorial project (a digital remembrance quilt of victims' photos).",
+   "Registered-mark symbols (®, ™) on slogans and campaign names recur across the page, a trademark-conscious brand voice."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

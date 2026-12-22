@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b14 and b19 describe supporting deaf and hard of hearing children and their families, funded by donations (l15).",
-   "coder_b": "Programme-delivery charity: b13 'Supporting deaf and hard of hearing children all around Australia' and b39 says gifts connect families with guides and resources."
+   "coder_a": "Programme-delivery NGO: b14 and b39 say it supports deaf and hard of hearing children and their families with services, and asks for donations.",
+   "coder_b": "Programme-delivery charity: b13 'Supporting deaf and hard of hearing children all around Australia' with family, youth and school services and a donation appeal."
   }
  },
  "codes": {
@@ -88,14 +88,26 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b19",
-     "quote": "Just diagnosed, finding services, learning Auslan together",
+     "ref": "b22",
+     "quote": "Youth Hub, grants, work experience and your future",
      "kind": "text",
      "box": {
       "x": 716,
-      "y": 1016,
-      "w": 263,
+      "y": 1145,
+      "w": 289,
       "h": 43
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b39",
+     "quote": "connects families of newly diagnosed deaf and hard of hearing children with the guides, resources and people they need",
+     "kind": "text",
+     "box": {
+      "x": 807,
+      "y": 3289,
+      "w": 503,
+      "h": 80
      },
      "position": "lower"
     },
@@ -107,18 +119,6 @@
       "x": 716,
       "y": 1305,
       "w": 297,
-      "h": 43
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b19",
-     "quote": "Just diagnosed, finding services, learning Auslan together",
-     "kind": "text",
-     "box": {
-      "x": 716,
-      "y": 1016,
-      "w": 263,
       "h": 43
      },
      "position": "lower"
@@ -213,18 +213,6 @@
       "h": 341
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b14",
-     "quote": "we have stood beside deaf and hard of hearing children, young people and the families who love them",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 537,
-      "w": 555,
-      "h": 86
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -232,11 +220,11 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "1,500+ families",
+   "value": "supported 1,500+ families",
    "evidence": [
     {
      "ref": "b30",
-     "quote": "supported 1,500+ families",
+     "quote": "This year we supported 1,500+ families",
      "kind": "text",
      "box": {
       "x": 120,
@@ -274,7 +262,7 @@
    "evidence": [
     {
      "ref": "b14",
-     "quote": "For more than 160 years",
+     "quote": "For more than 160 years we have stood beside deaf and hard of hearing children",
      "kind": "text",
      "box": {
       "x": 120,
@@ -298,7 +286,7 @@
     },
     {
      "ref": "b30",
-     "quote": "160+ years of service",
+     "quote": "marked 160+ years of service",
      "kind": "text",
      "box": {
       "x": 120,
@@ -341,6 +329,18 @@
       "x": 662,
       "y": 1877,
       "w": 433,
+      "h": 19
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l19",
+     "quote": "Read more family stories",
+     "kind": "link",
+     "box": {
+      "x": 662,
+      "y": 1933,
+      "w": 195,
       "h": 19
      },
      "position": "lower"
@@ -444,14 +444,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b12",
+     "ref": "l13",
      "quote": "Donate",
-     "kind": "text",
+     "kind": "link",
      "box": {
-      "x": 1266,
-      "y": 69,
-      "w": 56,
-      "h": 18
+      "x": 1240,
+      "y": 56,
+      "w": 108,
+      "h": 44
      },
      "position": "first_screen"
     },
@@ -517,14 +517,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b63",
+     "ref": "l48",
      "quote": "Fundraise For Us",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 1093,
-      "y": 3705,
-      "w": 133,
-      "h": 19
+      "y": 3702,
+      "w": 255,
+      "h": 25
      },
      "position": "lower"
     },
@@ -576,18 +576,6 @@
       "h": 55
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "filled crimson button under the hero text; 'Make a donation' beside it is a plain underlined link",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -596,16 +584,16 @@
    "value": "service_users",
    "evidence": [
     {
-     "ref": "b17",
-     "quote": "Where would you like to start?",
+     "ref": "b15",
+     "quote": "Get support for your family",
      "kind": "text",
      "box": {
-      "x": 120,
-      "y": 928,
-      "w": 307,
-      "h": 16
+      "x": 150,
+      "y": 685,
+      "w": 213,
+      "h": 19
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b17",
@@ -620,14 +608,26 @@
      "position": "lower"
     },
     {
-     "ref": "b19",
-     "quote": "Just diagnosed, finding services, learning Auslan together",
+     "ref": "l14",
+     "quote": "Get support for your family",
+     "kind": "link",
+     "box": {
+      "x": 120,
+      "y": 667,
+      "w": 273,
+      "h": 55
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b17",
+     "quote": "Where would you like to start?",
      "kind": "text",
      "box": {
-      "x": 716,
-      "y": 1016,
-      "w": 263,
-      "h": 43
+      "x": 120,
+      "y": 928,
+      "w": 307,
+      "h": 16
      },
      "position": "lower"
     }
@@ -651,26 +651,26 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "b45",
+     "ref": "l32",
      "quote": "Board Members",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 511,
-      "y": 3667,
-      "w": 128,
-      "h": 19
+      "y": 3664,
+      "w": 255,
+      "h": 25
      },
      "position": "one_click"
     },
     {
-     "ref": "b46",
+     "ref": "l33",
      "quote": "Senior Management",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 511,
-      "y": 3705,
-      "w": 163,
-      "h": 19
+      "y": 3702,
+      "w": 255,
+      "h": 25
      },
      "position": "one_click"
     },
@@ -701,30 +701,24 @@
    ]
   },
   "hero_media": {
-   "status": "agreed",
-   "value": "video",
+   "status": "refereed",
+   "reason": "s0 shows the video at roughly 15% of the first screen beside a dominant headline, under the one-third threshold, so text.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
+   "value": "text",
    "evidence": [
     {
-     "ref": "i7",
-     "note": "embedded video of a presenter signing in Auslan on a pink panel, right half",
-     "kind": "image",
+     "ref": "s0",
+     "note": "large headline fills the left half; the Auslan welcome video on a pink panel at right covers well under a third of the screen",
+     "kind": "segment",
      "box": {
-      "x": 748,
-      "y": 312,
-      "w": 572,
-      "h": 322
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i7",
-     "note": "embedded video 'Welcome to Deaf Children Australia, in Auslan' on a pink block, right half, with an Unmute button",
-     "kind": "image",
-     "box": {
-      "x": 748,
-      "y": 312,
-      "w": 572,
-      "h": 322
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -736,7 +730,7 @@
    "evidence": [
     {
      "ref": "i7",
-     "note": "woman in a Deaf Children Australia branded shirt signing",
+     "note": "woman in a Deaf Children Australia shirt signing a welcome in Auslan on a pink panel",
      "kind": "image",
      "box": {
       "x": 748,
@@ -748,7 +742,7 @@
     },
     {
      "ref": "i7",
-     "note": "woman in a DCA-branded shirt signing a welcome in Auslan",
+     "note": "video of a woman in a DCA-branded shirt signing a welcome in Auslan, captioned 'Hello and welcome to the Deaf Children Australia website.'",
      "kind": "image",
      "box": {
       "x": 748,
@@ -767,19 +761,7 @@
    "evidence": [
     {
      "ref": "i7",
-     "note": "signer in the hero video",
-     "kind": "image",
-     "box": {
-      "x": 748,
-      "y": 312,
-      "w": 572,
-      "h": 322
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i7",
-     "note": "woman in DCA shirt signing in the hero video",
+     "note": "woman signing in Auslan in the hero video",
      "kind": "image",
      "box": {
       "x": 748,
@@ -791,7 +773,31 @@
     },
     {
      "ref": "i2",
-     "note": "children and parents gathered at a DCA family event",
+     "note": "children and adults sitting together at a DCA family event",
+     "kind": "image",
+     "box": {
+      "x": 120,
+      "y": 1553,
+      "w": 470,
+      "h": 470
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i7",
+     "note": "video of a woman signing in Auslan, first screen right",
+     "kind": "image",
+     "box": {
+      "x": 748,
+      "y": 312,
+      "w": 572,
+      "h": 322
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i2",
+     "note": "photo of children and adults at a DCA family event",
      "kind": "image",
      "box": {
       "x": 120,
@@ -803,7 +809,7 @@
     },
     {
      "ref": "i3",
-     "note": "young people playing a board game on a sofa",
+     "note": "photo of young people playing a board game on a sofa",
      "kind": "image",
      "box": {
       "x": 120,
@@ -822,7 +828,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "children and adults at a DCA family event",
+     "note": "young boys at the DCA Family event",
      "kind": "image",
      "box": {
       "x": 120,
@@ -834,7 +840,7 @@
     },
     {
      "ref": "i2",
-     "note": "several primary-school-age boys at a DCA family event",
+     "note": "photo of young boys, one in a blue puffer jacket, at a DCA family event",
      "kind": "image",
      "box": {
       "x": 120,
@@ -846,7 +852,7 @@
     },
     {
      "ref": "i5",
-     "note": "young boy in a cap at a camp (Step up news card)",
+     "note": "photo of a young boy in a cap at a camp",
      "kind": "image",
      "box": {
       "x": 988,
@@ -892,24 +898,25 @@
  },
  "observations": {
   "coder_a": [
-   "The hero video is a presenter signing a welcome in Auslan, with an Unmute button; accessibility for the served group is part of the design.",
-   "A three-way entry list ('Where would you like to start?': Families, Young people, Schools and communities) segments visitors by who they are.",
-   "The donation ask is a specific appeal, 'Help a family on the day they hear the news', tied to a Christmas appeal in the header link.",
-   "A large stat sentence (1,500+ families, 50+ events, 160+ years) mixes reach, activity and age in one line.",
-   "Footer carries a Traditional Owners acknowledgement and a tribute to a Deaf founder-educator, which is an identity and history signal."
+   "The hero video is a signed welcome with captions and an Unmute button: the page presents itself in Auslan first, which fits the audience.",
+   "A 'Where would you like to start?' triage by audience (families, young people, schools and communities) replaces a standard programme list.",
+   "A single big-type sentence gives the year's stats (1,500+ families, 50+ events, 160+ years) with the numbers set in bold colour.",
+   "The footer includes a Traditional Owners acknowledgement and a tribute to a Deaf educator (F.J. Rose); no code captures these acknowledgements.",
+   "The closing donation block is framed around a specific moment (families on the day they hear the news)."
   ],
   "coder_b": [
-   "The hero video is a welcome in Auslan, giving the homepage a sign-language-first greeting; accessibility in the language of the people served is not captured by any code.",
-   "A 'Where would you like to start?' audience router (Families, Young people, Schools and communities) directly under the hero segments visitors by who they are, a pattern I expect on other service charities.",
-   "The beneficiary quote is from a parent about her son winning an art competition; I counted the parent as served because the page names families as served, but the codebook does not say whether family members of the served count.",
-   "The footer carries an Acknowledgement of Country and a tribute to a historical Deaf educator, signalling heritage and place-based values that no code records.",
-   "Footer has a dense policy list (Child Safe, Quality Management, Complaints) that reads as governance transparency but is not financial or leadership information."
+   "The first-screen video is a welcome in Auslan with burned-in captions, an accessibility gesture matched to the population served that no code captures.",
+   "An audience selector ('Where would you like to start?') routes visitors into Families, Young people, and Schools and communities, mirroring the main menu.",
+   "The footer carries an Acknowledgement of Country and a tribute to a 19th-century Deaf educator, F.J Rose, framing the organisation's heritage.",
+   "The footer lists safeguarding and quality documents (Child Safe policy, Quality Management Policy, complaints procedure) as PDFs, a transparency signal outside the financials and annual report codes.",
+   "The only quote comes from a parent, not a deaf child; I counted the parent as a person served because the page names families as served (b14).",
+   "The header Donate button goes to a seasonal Christmas appeal on a third-party fundraising site, while in-page donate links go to the site's own /donate page."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

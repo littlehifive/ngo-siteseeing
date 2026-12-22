@@ -5,7 +5,7 @@
 - title: GoodWeave
 - html lang: en
 - page height: 4105 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:50+00:00
+- captured: 2026-12-22T04:00:30+00:00
 - 4 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/goodweave/seg/)

@@ -1,6 +1,25 @@
 {
  "site_id": "rnid",
  "disputes": {
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i23",
+      "note": "Cyber Essentials Certified Plus badge in footer",
+      "valid": true,
+      "y": 5934,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
   "beneficiary_voice": {
    "question": "Is a person served by the organisation quoted in their own words?",
    "A": {
@@ -12,7 +31,7 @@
     "evidence": [
      {
       "ref": "b45",
-      "quote": "I was a deaf kid who was very deaf unaware: Jack’s story",
+      "quote": "I was a deaf kid who was very deaf unaware: Jack's story",
       "valid": true,
       "y": 3477,
       "position": "lower"

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery and certification NGO: b31 says it works to stop child labor in global supply chains; accepts donations."
+   "reason": "Anti-child-labour NGO and certifier: b31 says it works to stop child labor in global supply chains, and stories describe vocational training for adolescents.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery and certification NGO: b31 'GoodWeave works to stop child labor in global supply chains', with training programmes described in its stories."
+   "reason": "NGO working against child labour: b31 'GoodWeave works to stop child labor in global supply chains', and the page reports its own vocational training and education programmes in Bangladesh, India and Nepal.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "text drawn in the hero carousel banner image, left over a blue arc, above 'Make a gift today >>'",
+      "note": "white text drawn in the hero carousel slide image, over a blue arc at lower left; not in Blocks",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "white text drawn in the carousel banner image, left side over a blue arc: 'Together, we can scale freedom'",
+      "note": "white headline drawn in the hero banner image over a blue arc, left of centre, above 'Make a gift today >>'; no block holds it",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b31",
-      "quote": "stop child labor in global supply chains",
+      "quote": "GoodWeave works to stop child labor in global supply chains.",
       "valid": true,
       "kind": "text",
       "y": 3405,
@@ -113,16 +115,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "free vocational skills training program for adolescents",
+      "ref": "b31",
+      "quote": "GoodWeave works to stop child labor in global supply chains.",
       "valid": true,
       "kind": "text",
-      "y": 1381,
+      "y": 3405,
       "box": {
-       "x": 752,
-       "y": 1381,
-       "w": 487,
-       "h": 103
+       "x": 202,
+       "y": 3405,
+       "w": 1036,
+       "h": 39
       },
       "position": "lower"
      }
@@ -175,7 +177,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "in Bangladesh",
+      "quote": "Bangladesh",
       "valid": true,
       "kind": "text",
       "y": 1264,
@@ -235,10 +237,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l21",
+      "ref": "b34",
       "quote": "Mission",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 3604,
       "box": {
        "x": 165,
@@ -283,7 +285,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "'Make a gift today >>' under the slogan in the hero banner",
+      "note": "hero slide text 'Make a gift today >>' under 'Together, we can scale freedom'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -303,7 +305,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero banner text 'Together, we can scale freedom' with 'Make a gift today >>' directly beneath",
+      "note": "year-end campaign banner: 'Together, we can scale freedom' with 'Make a gift today >>' beneath it",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -427,6 +429,20 @@
        "h": 63
       },
       "position": "lower"
+     },
+     {
+      "ref": "b54",
+      "quote": "Our Impact",
+      "valid": true,
+      "kind": "text",
+      "y": 3703,
+      "box": {
+       "x": 531,
+       "y": 3703,
+       "w": 90,
+       "h": 22
+      },
+      "position": "one_click"
      }
     ],
     "present": true,
@@ -437,7 +453,7 @@
     "evidence": [
      {
       "ref": "b29",
-      "quote": "a Technical Vocational Training (TVT) program is helping turn adolescent school dropouts into skilled earners",
+      "quote": "helping turn adolescent school dropouts into skilled earners",
       "valid": true,
       "kind": "text",
       "y": 3117,
@@ -498,7 +514,7 @@
     "evidence": [
      {
       "ref": "b15",
-      "quote": "Riya first learned about a free vocational skills training program",
+      "quote": "Riya first learned about a free vocational skills training program for adolescents from garment worker families",
       "valid": true,
       "kind": "text",
       "y": 1381,
@@ -625,22 +641,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "GoodWeave is a great selling feature",
-      "valid": true,
-      "kind": "text",
-      "y": 1037,
-      "box": {
-       "x": 180,
-       "y": 1037,
-       "w": 296,
-       "h": 72
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b13",
-      "quote": "I invest in GoodWeave because they understand",
+      "quote": "I invest in GoodWeave because they understand and address the systems that lead to exploitation.",
       "valid": true,
       "kind": "text",
       "y": 1037,
@@ -712,6 +714,20 @@
        "h": 44
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "'Make a gift today >>' in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -736,7 +752,7 @@
      },
      {
       "ref": "s0",
-      "note": "'Make a gift today >>' link drawn in the hero banner under the headline",
+      "note": "'Make a gift today >>' in the hero banner",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -857,7 +873,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "'Make a gift today >>' text link in hero banner",
+      "note": "bold 'Make a gift today >>' link in the hero slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -878,7 +894,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "bold white 'Make a gift today >>' under the hero headline, the only action in the hero",
+      "note": "bold white 'Make a gift today >>' under the hero headline, the only call to action in the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -904,27 +920,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero asks for a gift",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "donors"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "year-end hero banner asking 'Make a gift today'",
+      "note": "hero slide 'Make a gift today >>'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -937,18 +933,52 @@
       "position": "first_screen"
      },
      {
-      "ref": "b13",
-      "quote": "I invest in GoodWeave because they understand and address the systems that lead to exploitation.",
+      "ref": "l3",
+      "quote": "DONATE",
       "valid": true,
-      "kind": "text",
-      "y": 1037,
+      "kind": "link",
+      "y": 53,
       "box": {
-       "x": 960,
-       "y": 1037,
-       "w": 285,
-       "h": 72
+       "x": 766,
+       "y": 53,
+       "w": 98,
+       "h": 44
       },
-      "position": "lower"
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "the hero banner is a year-end gift appeal",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l3",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 53,
+      "box": {
+       "x": 766,
+       "y": 53,
+       "w": 98,
+       "h": 44
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -961,10 +991,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l26",
+      "ref": "b39",
       "quote": "Reports & Financials",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 3769,
       "box": {
        "x": 165,
@@ -1006,26 +1036,71 @@
   "annual_report": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "Reports & Financials",
+      "valid": true,
+      "kind": "text",
+      "y": 3769,
+      "box": {
+       "x": 165,
+       "y": 3769,
+       "w": 161,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l26",
+      "quote": "Reports & Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 3769,
+      "box": {
+       "x": 165,
+       "y": 3769,
+       "w": 161,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "one_click"
   },
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "Who We Are",
+      "valid": true,
+      "kind": "text",
+      "y": 3637,
+      "box": {
+       "x": 165,
+       "y": 3637,
+       "w": 102,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -1033,9 +1108,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "hero_media": {
    "coder_a": {
@@ -1043,7 +1116,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "slide dots and previous/next arrows over a photo banner",
+      "note": "rotating hero slide with previous/next arrows at both edges and three dots at bottom centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1063,7 +1136,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width hero slide with previous/next arrows at both sides and three slide dots",
+      "note": "full-width hero slide with previous/next arrows at the sides and three slide dots at the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1087,7 +1160,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "portrait of a schoolgirl with a braid, other students blurred behind",
+      "note": "close-up photo of a schoolgirl in a plaid uniform with classmates blurred behind",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1107,7 +1180,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "teenage schoolgirl in a checked uniform in a school corridor, other students behind her",
+      "note": "teenage girl in a school uniform in a school corridor, with schoolgirls behind her",
       "valid": true,
       "kind": "image",
       "y": 108,
@@ -1130,16 +1203,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "schoolgirl in hero; woman and girl in cards below",
+      "ref": "i2",
+      "note": "schoolgirl in hero slide; weaver and smiling child in the three tiles below",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 108,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 108,
        "w": 1440,
-       "h": 900
+       "h": 502
       },
       "position": "first_screen"
      }
@@ -1152,7 +1225,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a schoolgirl in uniform with students behind",
+      "note": "girl in school uniform in a corridor",
       "valid": true,
       "kind": "image",
       "y": 108,
@@ -1166,7 +1239,7 @@
      },
      {
       "ref": "i3",
-      "note": "woman with an ID badge in a rug warehouse",
+      "note": "woman worker in a sari standing in a factory",
       "valid": true,
       "kind": "image",
       "y": 640,
@@ -1180,7 +1253,7 @@
      },
      {
       "ref": "i6",
-      "note": "young woman smiling at a sewing machine",
+      "note": "Riya smiling at a sewing machine",
       "valid": true,
       "kind": "image",
       "y": 1226,
@@ -1205,16 +1278,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "smiling young girl in the third card at the bottom of the first screen",
+      "ref": "i5",
+      "note": "smiling young girl in the 'For Supporters' tile, partly on the first screen",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 640,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 930,
+       "y": 640,
+       "w": 360,
+       "h": 515
       },
       "position": "first_screen"
      }
@@ -1227,7 +1300,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "smiling young girl, about 6, in front of children's drawings (For Supporters card)",
+      "note": "a smiling young girl, about seven, in front of children's drawings",
       "valid": true,
       "kind": "image",
       "y": 640,
@@ -1241,7 +1314,7 @@
      },
      {
       "ref": "i9",
-      "note": "young children walking in a line past a school building",
+      "note": "young children walking past a school building",
       "valid": true,
       "kind": "image",
       "y": 2282,
@@ -1281,19 +1354,18 @@
  },
  "observations": {
   "coder_a": [
-   "Three audience cards (For Businesses, For Consumers, For Supporters) with short testimonial-style lines from each audience; the homepage is split across buyers, retailers and donors.",
-   "Certification label for products (Find Certified Products) is a core offer that the codebook has no code for.",
-   "Page is a long list of blog-style stories with photos, mostly Bangladesh and South Asia; few numbers anywhere.",
-   "'Reports & Financials' link goes to an annual-reports page; coded as financials only because the label includes 'Financials'.",
-   "Hero slogan and gift ask are baked into the banner image, so none of the first-screen message is in page text."
+   "Three audience tiles (For Businesses, For Consumers, For Supporters) sit directly under the hero, each with a first-person line from a different audience; the product is a label on rugs, so consumers and traders are as much an audience as donors.",
+   "The body of the page is a stack of six blog-style programme stories (Bangladesh vocational training, wage disputes, harassment, education in India and Nepal) rather than a statement of results.",
+   "Hero text is baked into slide images, so the headline and donate ask were coded from the screenshot.",
+   "The newsletter form has an anti-bot question ('Which is bigger, 2 or 8?')."
   ],
   "coder_b": [
-   "Three cards split the page by audience (For Businesses, For Consumers, For Supporters), each with an unnamed first-person testimonial; endorsement was coded, but anonymous testimonials are not distinguished from named ones.",
-   "A market route runs alongside donations: a certification label and 'Find Certified Products' sit in the top menu, aimed at shoppers and importers.",
-   "The footer sitemap exposes Theory of Change, a Strategic Plan PDF, Monitoring & Evaluation, and Policies & Procedures. 'Monitoring & Evaluation' is not a listed ev_external label, and 'Reports & Financials' points at /about/annual-reports/ but its label is not a listed annual_report label, so both were coded false.",
-   "Most of the page body is a feed of six issue stories (trade unions, sexual harassment, climate costs in Nepal) that go beyond child labour.",
-   "The hero girl looks about 15 (a teenager); the younger child appears in the For Supporters card.",
-   "The year-end campaign headline and CTA are drawn inside the banner image, not set as page text."
+   "The cards below the hero segment the audience explicitly (For Businesses, For Consumers, For Supporters), each with an unnamed testimonial, which presents the organisation as a market label as well as a charity.",
+   "'Find Certified Products' is a top-level menu item: the homepage steers shoppers to certified rugs, so consumer purchasing is an action route no code captures.",
+   "Most of the page is a feed of programme stories (vocational training, trade unions, sexual harassment, climate in Nepal) beyond the core child-labour mission.",
+   "The footer lists a 'Theory of Change', a 'Strategic Plan' PDF and 'Monitoring & Evaluation'; M&E was not counted as external evidence because the label names the organisation's own monitoring.",
+   "The hero girl looks about 15, a teenager rather than a child; children_pictured rests on other images.",
+   "The headline and 'Make a gift today' exist only inside the banner image, and no link was captured for the banner."
   ]
  },
  "models": {

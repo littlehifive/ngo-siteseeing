@@ -6,9 +6,10 @@
 - meta description: Midlands air ambulance charity operates across six counties: Gloucestershire, Herefordshire, Shropshire, Staffordshire, Worcestershire and the West Midlands.
 - html lang: en-GB
 - page height: 7876 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:52+00:00
+- captured: 2026-12-22T04:03:09+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 23 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 1 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/midlandsairambulance/seg/)
 
@@ -132,65 +133,64 @@ b104 | y=6546 | 16px main ->l72 | Donate now
 b105 | y=6546 | 16px main ->l73 | Get Involved
 b106 | y=6911 | 24px footer | Stay connected to the mission
 b107 | y=6963 | 16px footer | Get mission updates from the frontline.
-b108 | y=7008 | 16px footer | Email * Email
-b109 | y=7007 | 16px footer | Email *
-b110 | y=7023 | 17px footer ->l80 | Subscribe
-b111 | y=7164 | 14px footer | By subscribing you agree to with our privacy policy and provide consent to receive updates from our company.
-b112 | y=7286 | 24px footer | Contact Us
-b113 | y=7346 | 14px footer | info@midlandsairambulance.com
-b114 | y=7375 | 14px footer | 0800 840 20 40
-b115 | y=7404 | 14px footer | Midlands Air Ambulance Charity, Airbase Avenue, Neachley, Shifnal, Shropshire, TF11 8UR
-b116 | y=7454 | 14px footer | Get directions
-b117 | y=6712 | 24px footer | What we do
-b118 | y=6764 | 16px footer | Missions
-b119 | y=6796 | 16px footer | Online store
-b120 | y=6828 | 16px footer | Charity shops
-b121 | y=6860 | 16px footer | Education & Training
-b122 | y=6712 | 24px footer | Ways to give
-b123 | y=6764 | 16px footer | Make a donation
-b124 | y=6796 | 16px footer | Lifesaving lottery
-b125 | y=6828 | 16px footer | Gifts in wills
-b126 | y=6860 | 16px footer | Grants & Trusts
-b127 | y=6892 | 16px footer | Cash4Coins
-b128 | y=6924 | 16px footer | Donate in memory
-b129 | y=6956 | 16px footer | Donate and Recycle
-b130 | y=6988 | 16px footer | Payroll giving
-b131 | y=6712 | 24px footer | Get involved
-b132 | y=6764 | 16px footer | Volunteering
-b133 | y=6796 | 16px footer | Fundraising
-b134 | y=6828 | 16px footer | Events
-b135 | y=6860 | 16px footer | Corporate partnerships
-b136 | y=6892 | 16px footer | Request a collection tin
-b137 | y=7060 | 24px footer | Your area
-b138 | y=7112 | 16px footer | Gloucestershire
-b139 | y=7144 | 16px footer | Herefordshire
-b140 | y=7176 | 16px footer | Shropshire
-b141 | y=7208 | 16px footer | Staffordshire
-b142 | y=7240 | 16px footer | West Midlands
-b143 | y=7272 | 16px footer | Worcestershire
-b144 | y=7060 | 24px footer | About us
-b145 | y=7112 | 16px footer | Our team
-b146 | y=7144 | 16px footer | Our service
-b147 | y=7176 | 16px footer | Clinical operations
-b148 | y=7208 | 16px footer | Ambassadors & Patrons
-b149 | y=7240 | 16px footer | History
-b150 | y=7272 | 16px footer | Take Off Magazine
-b151 | y=7304 | 16px footer | FAQs
-b152 | y=7336 | 16px footer | Vacancies
-b153 | y=7060 | 24px footer | Find out more
-b154 | y=7112 | 16px footer | Contact us
-b155 | y=7144 | 16px footer | News
-b156 | y=7176 | 16px footer | Events
-b157 | y=7208 | 16px footer | Site search
-b158 | y=7705 | 16px footer | Powered by Green Hosting
-b159 | y=7741 | 16px footer | © 2026 Midlands Air Ambulance Charity
-b160 | y=7721 | 16px footer | About Website
-b161 | y=7721 | 16px footer | Annual Reports
-b162 | y=7721 | 16px footer | Give feedback
-b163 | y=7721 | 16px footer | Grants & Trusts
-b164 | y=7721 | 16px footer | Company policies
-b165 | y=7721 | 16px footer | Sitemap
-b166 | y=7781 | 16px footer | Midlands Air Ambulance Charity is a charity registered in England and Wales (1143118) and a Company limited by guarantee registered in England and Wales (07683841). Registered office: Midlands Air Ambulance Charity, Airbase Avenue, Neachley, Shifnal, TF11 8UR
+b108 | y=7007 | 16px footer | Email *
+b109 | y=7023 | 17px footer ->l80 | Subscribe
+b110 | y=7164 | 14px footer | By subscribing you agree to with our privacy policy and provide consent to receive updates from our company.
+b111 | y=7286 | 24px footer | Contact Us
+b112 | y=7346 | 14px footer ->l82 | info@midlandsairambulance.com
+b113 | y=7375 | 14px footer ->l83 | 0800 840 20 40
+b114 | y=7404 | 14px footer | Midlands Air Ambulance Charity, Airbase Avenue, Neachley, Shifnal, Shropshire, TF11 8UR
+b115 | y=7454 | 14px footer ->l84 | Get directions
+b116 | y=6712 | 24px footer | What we do
+b117 | y=6764 | 16px footer ->l85 | Missions
+b118 | y=6796 | 16px footer ->l86 | Online store
+b119 | y=6828 | 16px footer ->l87 | Charity shops
+b120 | y=6860 | 16px footer ->l88 | Education & Training
+b121 | y=6712 | 24px footer | Ways to give
+b122 | y=6764 | 16px footer ->l89 | Make a donation
+b123 | y=6796 | 16px footer ->l90 | Lifesaving lottery
+b124 | y=6828 | 16px footer ->l91 | Gifts in wills
+b125 | y=6860 | 16px footer ->l92 | Grants & Trusts
+b126 | y=6892 | 16px footer ->l93 | Cash4Coins
+b127 | y=6924 | 16px footer ->l94 | Donate in memory
+b128 | y=6956 | 16px footer ->l95 | Donate and Recycle
+b129 | y=6988 | 16px footer ->l96 | Payroll giving
+b130 | y=6712 | 24px footer | Get involved
+b131 | y=6764 | 16px footer ->l97 | Volunteering
+b132 | y=6796 | 16px footer ->l98 | Fundraising
+b133 | y=6828 | 16px footer ->l99 | Events
+b134 | y=6860 | 16px footer ->l100 | Corporate partnerships
+b135 | y=6892 | 16px footer ->l101 | Request a collection tin
+b136 | y=7060 | 24px footer | Your area
+b137 | y=7112 | 16px footer ->l102 | Gloucestershire
+b138 | y=7144 | 16px footer ->l103 | Herefordshire
+b139 | y=7176 | 16px footer ->l104 | Shropshire
+b140 | y=7208 | 16px footer ->l105 | Staffordshire
+b141 | y=7240 | 16px footer ->l106 | West Midlands
+b142 | y=7272 | 16px footer ->l107 | Worcestershire
+b143 | y=7060 | 24px footer | About us
+b144 | y=7112 | 16px footer ->l108 | Our team
+b145 | y=7144 | 16px footer ->l109 | Our service
+b146 | y=7176 | 16px footer ->l110 | Clinical operations
+b147 | y=7208 | 16px footer ->l111 | Ambassadors & Patrons
+b148 | y=7240 | 16px footer ->l112 | History
+b149 | y=7272 | 16px footer ->l113 | Take Off Magazine
+b150 | y=7304 | 16px footer ->l114 | FAQs
+b151 | y=7336 | 16px footer ->l115 | Vacancies
+b152 | y=7060 | 24px footer | Find out more
+b153 | y=7112 | 16px footer ->l116 | Contact us
+b154 | y=7144 | 16px footer ->l117 | News
+b155 | y=7176 | 16px footer ->l118 | Events
+b156 | y=7208 | 16px footer ->l119 | Site search
+b157 | y=7705 | 16px footer ->l120 | Powered by Green Hosting
+b158 | y=7741 | 16px footer | © 2026 Midlands Air Ambulance Charity
+b159 | y=7721 | 16px footer ->l121 | About Website
+b160 | y=7721 | 16px footer ->l122 | Annual Reports
+b161 | y=7721 | 16px footer ->l123 | Give feedback
+b162 | y=7721 | 16px footer ->l124 | Grants & Trusts
+b163 | y=7721 | 16px footer ->l125 | Company policies
+b164 | y=7721 | 16px footer ->l126 | Sitemap
+b165 | y=7781 | 16px footer | Midlands Air Ambulance Charity is a charity registered in England and Wales (1143118) and a Company limited by guarantee registered in England and Wales (07683841). Registered office: Midlands Air Ambulance Charity, Airbase Avenue, Neachley, Shifnal, TF11 8UR
 
 ## Links and buttons
 
@@ -280,13 +280,59 @@ l73 | y=6531 | link | GET INVOLVED -> /get-involved/
 
 ### footer
 
-l74 | y=6810 | link | Find us on Facebook -> facebook.com/MidlandsAirAmbulance
-l75 | y=6810 | link | Find us on Instagram -> instagram.com/maa_charity/
-l76 | y=6810 | link | Find us on Tiktok -> tiktok.com/@midlandsairambulance
-l77 | y=6810 | link | Find us on X (Twitter) -> x.com/MAA_Charity
-l78 | y=6810 | link | Find us on Linkedin -> linkedin.com/company/midlands-air-ambulance/
-l79 | y=6810 | link | Find us on YouTube -> youtube.com/user/MidlandsAirAmbulance
-l80 | y=7010 | button | wpforms-submit
+l74 | y=6810 | link | Facebook -> facebook.com/MidlandsAirAmbulance
+l75 | y=6810 | link | Instagram -> instagram.com/maa_charity/
+l76 | y=6810 | link | Tiktok -> tiktok.com/@midlandsairambulance
+l77 | y=6810 | link | X -> x.com/MAA_Charity
+l78 | y=6810 | link | Linkedin -> linkedin.com/company/midlands-air-ambulance/
+l79 | y=6810 | link | YouTube -> youtube.com/user/MidlandsAirAmbulance
+l80 | y=7010 | button | SUBSCRIBE
+l81 | y=7164 | link | privacy policy -> /legal/privacy-policy/
+l82 | y=7345 | link | info@midlandsairambulance.com -> mailto:
+l83 | y=7374 | link | 0800 840 20 40 -> tel:
+l84 | y=7454 | link | Get directions -> maps.app.goo.gl/p5aY6q79vFvTmmUPA
+l85 | y=6764 | link | Missions -> /missions/
+l86 | y=6796 | link | Online store -> shop.midlandsairambulance.com
+l87 | y=6828 | link | Charity shops -> /charity-shops/
+l88 | y=6860 | link | Education & Training -> /education/
+l89 | y=6764 | link | Make a donation -> /ways-to-give/make-a-donation/
+l90 | y=6796 | link | Lifesaving lottery -> /ways-to-give/air-ambulance-lottery/
+l91 | y=6828 | link | Gifts in wills -> /gifts-in-wills/
+l92 | y=6860 | link | Grants & Trusts -> /grants-and-trusts/
+l93 | y=6892 | link | Cash4Coins -> /ways-to-give/cash4coins/
+l94 | y=6924 | link | Donate in memory -> /ways-to-give/donate-in-memory/
+l95 | y=6956 | link | Donate and Recycle -> /ways-to-give/donate-and-recycle/
+l96 | y=6988 | link | Payroll giving -> /ways-to-give/payroll-giving/
+l97 | y=6764 | link | Volunteering -> /get-involved/volunteering/
+l98 | y=6796 | link | Fundraising -> /get-involved/fundraising/
+l99 | y=6828 | link | Events -> /events/
+l100 | y=6860 | link | Corporate partnerships -> /get-involved/corporate/
+l101 | y=6892 | link | Request a collection tin -> /get-involved/collection-tins/
+l102 | y=7112 | link | Gloucestershire -> /gloucestershire-air-ambulance/
+l103 | y=7144 | link | Herefordshire -> /herefordshire-air-ambulance/
+l104 | y=7176 | link | Shropshire -> /shropshire-air-ambulance/
+l105 | y=7208 | link | Staffordshire -> /staffordshire-air-ambulance/
+l106 | y=7240 | link | West Midlands -> /west-midlands-air-ambulance/
+l107 | y=7272 | link | Worcestershire -> /worcestershire-air-ambulance/
+l108 | y=7112 | link | Our team -> /our-team/
+l109 | y=7144 | link | Our service -> /about-us/our-service/
+l110 | y=7176 | link | Clinical operations -> /about-us/clinical-operations/
+l111 | y=7208 | link | Ambassadors & Patrons -> /about-us/ambassadors-patrons/
+l112 | y=7240 | link | History -> /about-us/history/
+l113 | y=7272 | link | Take Off Magazine -> /take-off-magazine/
+l114 | y=7304 | link | FAQs -> /faqs/
+l115 | y=7336 | link | Vacancies -> /vacancies/
+l116 | y=7112 | link | Contact us -> /contact-us/
+l117 | y=7144 | link | News -> /news/
+l118 | y=7176 | link | Events -> /events/
+l119 | y=7208 | link | Site search -> /site-search/
+l120 | y=7700 | link | Powered by Green Hosting -> /green-hosting/
+l121 | y=7721 | link | About Website -> /about-this-website/
+l122 | y=7721 | link | Annual Reports -> /annual-reports/
+l123 | y=7721 | link | Give feedback -> /feedback/
+l124 | y=7721 | link | Grants & Trusts -> /grants-and-trusts/
+l125 | y=7721 | link | Company policies -> /legal/
+l126 | y=7721 | link | Sitemap -> /sitemap/
 
 ## Images
 
@@ -294,9 +340,9 @@ Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=0 | 1440x810 | main img | critical care team walking towards midlands air ambulance charity helicopter | Untitled-design-20-compressed-1536x1024.jpg
 i2 | y=874 | 712x490 | main img | The Midlands Air Ambulance Charity helicopter landing in a field with a critical care paramedic walking towards the helicopter with a packed, green medical bag. | midlands-air-ambulance-helicopter-in-field-768x512.jpg
-i3 | y=1779 | 277x277 | main img ->l20 | Abhq Staged Incident 168 | ABHQ-Staged-Incident-168-300x200.jpg
-i4 | y=1779 | 277x277 | main img ->l21 | Tatenhill | Untitled-design-3-300x200.jpg
-i5 | y=1779 | 277x277 | main img ->l22 | Untitled Design (5) | Untitled-design-5-300x200.jpg
+i3 | y=1779 | 277x277 | main img ->l20 | Abhq Staged Incident 168 | ABHQ-Staged-Incident-168-768x512.jpg
+i4 | y=1779 | 277x277 | main img ->l21 | Tatenhill | Untitled-design-3-768x512.jpg
+i5 | y=1779 | 277x277 | main img ->l22 | Untitled Design (5) | Untitled-design-5-768x512.jpg
 i6 | y=1779 | 277x277 | main img ->l23 | Maac They Are Standing Under A Tent With A Table Full Of Books | maac-they-are-standing-under-a-tent-with-a-table-full-of-boo
 i7 | y=1779 | 277x277 | main img ->l24 | Maac Ross On Wye There Are Many Clothes On Racks In A Store With A Woman Looking At Them | maac-ross-on-wye-there-are-many-clothes-on-racks-in-a-store-
 i8 | y=2284 | 388x517 | main img ->l32 | Untitled Design (12) | Untitled-design-12-768x512.jpg

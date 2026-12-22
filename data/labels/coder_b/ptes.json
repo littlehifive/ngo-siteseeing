@@ -2,15 +2,15 @@
   "site_id": "ptes",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Not an organisation's homepage: the domain now serves a personal gardening blog (b6 'my personal notebook about growing herbs and vegetables in pots') with casino spam links (b26), not the People's Trust for Endangered Species."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Lapsed domain now serving a personal pot-gardening blog with casino spam links (b6 'my personal notebook about growing herbs', b25 'Recommended Websites' listing non-Gamstop casinos), not the endangered-species charity.", "excluded_as": "not_org_site"},
   "codes": {
     "headline": {"value": "Notes from my pot garden", "evidence": [{"ref": "b5", "quote": "Notes from my pot garden"}]},
     "says_who": {"present": false, "evidence": []},
     "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": true, "evidence": [{"ref": "b6", "quote": "around a small UK home"}]},
+    "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b5", "quote": "Notes from my pot garden"}, {"ref": "b6", "quote": "Welcome to Ptes, my personal notebook"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b5", "quote": "Notes from my pot garden"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -29,21 +29,21 @@
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "no buttons: a blog post list, a 'Recommended Websites' list of casino links and sidebar boxes"}]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "no button on the first screen; only post title links, casino links and the three-item menu"}]},
     "primary_audience": {"value": "general", "evidence": [{"ref": "b6", "quote": "my personal notebook about growing herbs and vegetables in pots"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "three text columns on a beige background; no images anywhere on the page"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "type only: blog title, post list and link lists"}]},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "plain blog layout: heading, intro paragraph and post list on a cream background, no images"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "type on cream and dark-green colour fields only; no photo or illustration"}]},
     "people_pictured": {"present": false, "evidence": []},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The domain appears to have lapsed and been taken over: the page title 'Ptes — Notes from a Small Pot Garden' replaces the charity, and a 'Recommended Websites' box on the first screen links to non-Gamstop casino sites, a typical SEO link farm.",
-    "The capture should be checked against the charity's current domain; the sample list may hold a stale URL for People's Trust for Endangered Species.",
-    "says_where coded true only because the blog names 'a small UK home'; the code is not meaningful for an out-of-scope page.",
-    "The page has no images at all, so every visual and people code is absent."
+    "The domain of the People's Trust for Endangered Species now hosts a generic gardening blog; the brand name survives only as the blog title 'Ptes'.",
+    "A 'Recommended Websites' sidebar of five casino links (non-Gamstop casinos) on the first screen suggests the page exists to sell backlinks.",
+    "Two casino links point to domains that look like other lapsed charity or school sites (msntc.org.uk, priorychildrensservices.co.uk), a pattern worth checking across the sample.",
+    "The page has no images at all and no organisational content, so every signal code is absent."
   ]
 }

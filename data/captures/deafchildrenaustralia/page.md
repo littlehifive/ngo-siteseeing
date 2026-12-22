@@ -6,7 +6,7 @@
 - meta description: Deaf Children Australia supports deaf and hard of hearing children, young people and their families across Australia with programs, resources, events and community.
 - html lang: None
 - page height: 4340 px (first screen is y < 900)
-- captured: 2026-12-21T23:55:26+00:00
+- captured: 2026-12-22T03:58:16+00:00
 
 ## Segments (screenshots in data/raw/deafchildrenaustralia/seg/)
 

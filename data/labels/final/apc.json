@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy network NGO: nav and posts show digital-rights and feminist-internet work, with sub-granting to members (b67); it could also be read as a membership network.",
-   "coder_b": "Advocacy network NGO on digital rights: b25 'APC statement at the first informal consultation for the 2027 Global Dialogue on AI Governance' and b67 sub-granting to member organisations; a network of civil-society groups, not a professional body."
+   "coder_a": "Advocacy network on digital rights: meta description and b67 describe movement-building for social, gender and environmental justice with sub-granting to members.",
+   "coder_b": "Digital rights advocacy network working for people beyond its members: b25 'APC statement at the first informal consultation for the 2027 Global Dialogue on AI Governance' and b67 sub-granting for community impact."
   }
  },
  "codes": {
@@ -15,22 +15,34 @@
    "evidence": []
   },
   "says_who": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b68 describes interviewees of an NGI0 series, not a population APC serves.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_a",
    "present": false,
    "position": "absent",
    "evidence": []
   },
   "says_what": {
-   "status": "refereed",
-   "reason": "b67 'supported by APC sub-granting' states a concrete activity APC carries out (making sub-grants to its members), not just an abstract aim.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
+    {
+     "ref": "b67",
+     "quote": "supported by APC sub-granting",
+     "kind": "text",
+     "box": {
+      "x": 74,
+      "y": 3323,
+      "w": 577,
+      "h": 68
+     },
+     "position": "lower"
+    },
     {
      "ref": "b67",
      "quote": "stories of impact and change by our members, supported by APC sub-granting",
@@ -64,7 +76,7 @@
     },
     {
      "ref": "b34",
-     "quote": "rewriting roles in Indonesia's community networks",
+     "quote": "how women and men are rewriting roles in Indonesia's community networks",
      "kind": "text",
      "box": {
       "x": 410,
@@ -75,14 +87,14 @@
      "position": "lower"
     },
     {
-     "ref": "b47",
-     "quote": "Internet Governance Forum in Kenya",
-     "kind": "text",
+     "ref": "l64",
+     "quote": "African School on Internet Governance",
+     "kind": "link",
      "box": {
-      "x": 732,
-      "y": 1755,
-      "w": 278,
-      "h": 72
+      "x": 446,
+      "y": 3714,
+      "w": 307,
+      "h": 26
      },
      "position": "lower"
     }
@@ -95,34 +107,17 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "agreed",
-   "value": "other",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "colourful illustrated banner with no text, then five topic buttons",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "first screen is a text-free illustrated banner, a row of five theme buttons and the tops of four news cards; no headline or message",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "claim_reach": {
    "status": "agreed",
@@ -157,13 +152,7 @@
    "evidence": []
   },
   "outcome_claim": {
-   "status": "refereed",
-   "reason": "b67 'How are APC members improving their communities' lives?' is a rhetorical section intro that names no specific change and credits members rather than APC, so it is not an outcome claim.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_a",
+   "status": "agreed",
    "present": false,
    "position": "absent",
    "evidence": []
@@ -266,69 +255,45 @@
    ]
   },
   "primary_cta": {
-   "status": "agreed",
-   "value": "none",
-   "label": null,
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "no button on the first screen apart from the menu and five topic filter pills",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "only outlined theme buttons (Human rights, Internet governance, Feminist internet, Digital inclusion, Environmental justice) under the banner, acting as a topic menu; no action button",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "primary_audience": {
-   "status": "refereed",
-   "reason": "The page is made of policy statements (b25), policy publications (b39), governance forums and events for the digital-rights field, with no donor asks, so it addresses partners, policymakers and researchers more than the general public.",
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "A",
+    "referee": "B",
     "check": "A"
    },
-   "winner": "coder_b",
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
+  },
+  "primary_audience": {
+   "status": "agreed",
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b25",
-     "quote": "APC statement at the first informal consultation for the 2027 Global Dialogue on AI Governance",
-     "kind": "text",
+     "ref": "s0",
+     "note": "news, publications and events for digital-rights practitioners",
+     "kind": "segment",
      "box": {
-      "x": 732,
-      "y": 903,
-      "w": 259,
-      "h": 72
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b39",
-     "quote": "Incorporating a gender approach into cybersecurity policy",
-     "kind": "text",
+     "ref": "s0",
+     "note": "theme buttons on internet governance and digital rights, then publications, policy statements and events for the field; no donor or volunteer asks",
+     "kind": "segment",
      "box": {
-      "x": 1054,
-      "y": 1289,
-      "w": 282,
-      "h": 47
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -339,41 +304,10 @@
    "evidence": []
   },
   "annual_report": {
-   "status": "refereed",
-   "reason": "The first-screen card i3 reads 'SEEDING CHANGE 2026 YEAR IN REVIEW' (b19), a yearly review of APC's sub-granting work, which fits 'yearly review'.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "first-screen news card image reading 'SEEDING CHANGE 2026 YEAR IN REVIEW'",
-     "kind": "image",
-     "box": {
-      "x": 88,
-      "y": 679,
-      "w": 298,
-      "h": 168
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b19",
-     "quote": "Seeding change in 2026: Growing tangible resilience and collective power from digital rights movements across countries",
-     "kind": "text",
-     "box": {
-      "x": 88,
-      "y": 903,
-      "w": 278,
-      "h": 98
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "leadership": {
    "status": "agreed",
@@ -387,7 +321,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "wide illustrated banner of colourful hills, plants and small figures",
+     "note": "full-width illustrated banner of hills and small drawn people",
      "kind": "image",
      "box": {
       "x": 0,
@@ -399,7 +333,7 @@
     },
     {
      "ref": "i2",
-     "note": "full-width drawn banner of coloured hills, plants and small dancing figures",
+     "note": "full-width drawn banner of colourful hills and plants with small figures",
      "kind": "image",
      "box": {
       "x": 0,
@@ -412,24 +346,30 @@
    ]
   },
   "hero_subject": {
-   "status": "refereed",
-   "reason": "s0 hero is a figurative illustration of hills and plants with small incidental figures, so it shows a landscape (place), not abstract graphics.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "value": "place",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "illustrated landscape of hills and large leaves; the small figures are incidental",
-     "kind": "segment",
+     "ref": "i2",
+     "note": "drawn landscape of hills and plants, tiny figures incidental",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": -39,
       "w": 1440,
-      "h": 900
+      "h": 488
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i2",
+     "note": "drawn landscape of hills and foliage; the small dancing and walking figures are incidental",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": -39,
+      "w": 1440,
+      "h": 488
      },
      "position": "first_screen"
     }
@@ -442,7 +382,7 @@
    "evidence": [
     {
      "ref": "i4",
-     "note": "photo of people working on equipment outdoors",
+     "note": "photo of two people working on equipment outdoors",
      "kind": "image",
      "box": {
       "x": 410,
@@ -454,7 +394,7 @@
     },
     {
      "ref": "i4",
-     "note": "photo of two people working on equipment at a wooden pole outdoors",
+     "note": "photo of two people working on outdoor equipment",
      "kind": "image",
      "box": {
       "x": 410,
@@ -466,7 +406,7 @@
     },
     {
      "ref": "i9",
-     "note": "woman in a pink jacket presenting at a lectern",
+     "note": "woman speaking at a lectern",
      "kind": "image",
      "box": {
       "x": 732,
@@ -475,10 +415,29 @@
       "h": 199
      },
      "position": "lower"
+    }
+   ]
+  },
+  "children_pictured": {
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "i13",
+     "note": "photo of a girl and younger children at a table with a camera",
+     "kind": "image",
+     "box": {
+      "x": 732,
+      "y": 1499,
+      "w": 298,
+      "h": 199
+     },
+     "position": "lower"
     },
     {
      "ref": "i13",
-     "note": "young women examining fibre equipment at a table",
+     "note": "Kenya fibre training photo: a young girl, who looks under 13, watches beside adults at a table",
      "kind": "image",
      "box": {
       "x": 732,
@@ -490,19 +449,6 @@
     }
    ]
   },
-  "children_pictured": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
-  },
   "beneficiary_voice": {
    "status": "agreed",
    "present": false,
@@ -512,25 +458,24 @@
  },
  "observations": {
   "coder_a": [
-   "The homepage is a news and publication feed with no hero message, no donation ask and no impact numbers; the topic pills (Human rights, Feminist internet) stand in for a message.",
-   "Hero banner has no text at all, so headline is null.",
-   "Footer lists related programmes (GenderIT.org, Take Back the Tech) as sister projects.",
-   "'Seeding change: 2026 year in review' is a blog post that looks like a report cover; I did not count it as annual_report.",
-   "Children_pictured is uncertain: the Kenya training photo shows a girl who may be a young teenager."
+   "First screen has no headline text: an illustrated banner and five theme chips (Human rights, Internet governance...) lead straight into a news grid.",
+   "Homepage is a feed of dated news, publications and blog posts with authors; no donation or impact framing.",
+   "Illustrated, colourful brand identity with wavy section dividers; 'In Solidarity' band carries member statements (SFLC.in).",
+   "Events listing with dates, format (Hybrid/Onsite) and organiser is a recurring element."
   ],
   "coder_b": [
-   "The first screen has no headline or message at all: a text-free illustration, a row of theme buttons and a news grid. The homepage works as a publication feed.",
-   "Content is labelled by type (News, APC Talk, Publication) with named authors on every card; authorship and the blog/publication distinction get a lot of space.",
-   "An 'In Solidarity' block reposts statements by partner organisations (SFLC.in); amplifying allies' statements is a pattern the codebook has no code for.",
-   "The footer lists the network's own projects and spin-off sites (GenderIT.org, Global Information Society Watch, Take Back the Tech!); a family of sub-brands is shown but not captured.",
-   "No donation ask anywhere; the network is funded through grants and membership, and the only ask is a newsletter box.",
-   "annual_report coded true on a 'Seeding change 2026 year in review' blog card that reviews a year of member stories; it is a yearly review but not an organisational annual report, a borderline case."
+   "No ask apart from a newsletter: the homepage works as a publishing hub of news, talks, publications and policy statements.",
+   "An 'In Solidarity' section republishes statements by other organisations (SFLC.in), amplifying partners rather than the organisation itself.",
+   "The events list features events organised by other bodies, which fits its role as a network.",
+   "The footer lists sister projects (GenderIT.org, Global Information Society Watch, Take Back the Tech!) and a CC BY licence for all content.",
+   "children_pictured rests on one small thumbnail (i13) where a girl appears to be a child; the age judgement is uncertain at this resolution.",
+   "says_who rests on the NGI0 grant series description (open-source and open-standards projects); no population of people is named outside news teasers."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,244 +1,49 @@
 {
- "site_id": "mountbatten",
- "coder": "coder_a",
- "model": "Claude Sonnet",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Independent hospice charity (not an NHS hospital): b26 and b28 describe end-of-life care delivered at home and on an inpatient unit, funded by donations."
- },
- "codes": {
-  "headline": {
-   "value": "2026's Christmas Lights in aid of Mountbatten Isle of Wight",
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "2026's Christmas Lights in aid of Mountbatten Isle of Wight"
-    }
-   ]
+  "site_id": "mountbatten",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Hospice charity delivering care mostly in homes (b22) and funded by donations (b2, b36); borderline with a health provider."},
+  "codes": {
+    "headline": {"value": "2026's Christmas Lights in aid of Mountbatten Isle of Wight", "evidence": [{"ref": "b11", "quote": "2026's Christmas Lights in aid of Mountbatten Isle of Wight"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [{"ref": "b22", "quote": "of our care delivered in homes across the Isle of Wight"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b11", "quote": "Mountbatten Isle of Wight"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b12", "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight this Christmas 2026."}]},
+    "claim_reach": {"present": true, "value": "2,500 people cared for in any one day", "evidence": [{"ref": "b25", "quote": "2,500 people cared for in any one day"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "b43", "quote": "Outstanding"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "Donate"}, {"ref": "b36", "quote": "Make a donation"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l21", "quote": "Where to volunteer"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "l34", "quote": "Subscribe to the Mountbatten Isle of Wight mailing list"}]},
+    "primary_cta": {"value": "get_help", "label": "Refer", "evidence": [{"ref": "l2", "quote": "Refer"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b12", "quote": "in aid of Mountbatten Isle of Wight"}, {"ref": "l3", "quote": "Donate"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "Christmas lights photo with text panel and four slide dots at bottom left"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "house and garden Christmas light displays at night, no people"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photos of a woman knitting and an older man, High Sheriff campaign card, edge visible at bottom of s0"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": false,
-   "evidence": []
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "of our care delivered in homes across the Isle of Wight"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "Isle of Wight"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "news",
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "2026's Christmas Lights in aid of Mountbatten Isle of Wight"
-    },
-    {
-     "ref": "b12",
-     "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight this Christmas 2026."
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b29",
-     "quote": "2,500"
-    }
-   ],
-   "value": "2,500 people cared for in any one day"
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b46",
-     "quote": "CQC overall rating"
-    },
-    {
-     "ref": "b47",
-     "quote": "Outstanding"
-    }
-   ]
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l3",
-     "quote": "Donate"
-    },
-    {
-     "ref": "b40",
-     "quote": "Make a donation"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b22",
-     "quote": "Where to volunteer with Mountbatten Isle of Wight and how to apply"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l34",
-     "quote": "Subscribe to the Mountbatten Isle of Wight mailing list"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "l3",
-     "quote": "Donate"
-    }
-   ],
-   "label": "Donate"
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Visit the lights displays in aid of Mountbatten Isle of Wight"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "Four-dot carousel of a lit-up house at night with a grey text panel at left"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "i1",
-     "note": "Christmas lights displays on houses and gardens at night"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i2",
-     "note": "Two people in the High Sheriff campaign banner"
-    },
-    {
-     "ref": "i3",
-     "note": "crowd holding candles at Light up a Life"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": false,
-   "evidence": []
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Hospice charity; the page mixes referral for patients (Refer button), fundraising and remembrance, so the audience is split between service users, donors and the bereaved.",
-  "Tagline 'Living, dying, remembering' and Light up a Life memorial appeal frame the work around death and remembrance rather than a problem or a number.",
-  "Regulator badges (CQC 'Outstanding' rating from 2017, Fundraising Regulator) are the only credibility marks; CQC coded as a rating.",
-  "Hero carousel promotes a fundraising event (Christmas lights displays) with no button on the slide.",
-  "Stats panel gives care split (85% at home, 15% inpatient) as shares rather than counts; fundraising news items list money raised by supporters (about 2,000 pounds) not coded as claim_money.",
-  "Local, place-bound identity: name and county-level community events (High Sheriff, jazz weekend) dominate."
- ]
+  "observations": [
+    "First screen is led by a seasonal fundraising event (Christmas lights) rather than care services; the care message appears only lower down.",
+    "Memorial fundraising (Light up a Life, dedicate a light to a loved one) is a recurring appeal type specific to hospices.",
+    "CQC rating widget is dated 2017, shown in the footer as a credential.",
+    "Tagline 'Living, dying, remembering' is the only identity statement."
+  ]
 }

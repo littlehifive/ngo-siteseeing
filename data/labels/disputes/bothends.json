@@ -20,88 +20,29 @@
     ]
    }
   },
-  "says_what": {
-   "question": "Does the homepage say concretely what the organisation does?",
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
    "A": {
-    "present": true,
+    "value": "photo",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "We strengthen and connect civil society actors globally",
+      "ref": "i4",
+      "note": "wide photo strip of people meeting under a tree by a river",
       "valid": true,
-      "y": 400,
+      "y": 90,
       "position": "first_screen"
      }
     ]
    },
    "B": {
-    "present": false,
-    "evidence": []
-   }
-  },
-  "ratings_awards": {
-   "question": "Does the homepage show a charity rating, seal or award?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "text",
     "evidence": [
      {
-      "ref": "i24",
-      "note": "Partos 9001 quality certification logo in the footer",
+      "ref": "s0",
+      "note": "photo banner fills only about a quarter of the first screen (y 90 to 340); the rest is the mission paragraph and a section heading on white",
       "valid": true,
-      "y": 3504,
-      "position": "lower"
-     },
-     {
-      "ref": "i23",
-      "note": "ISO 9001 certification logo in the footer",
-      "valid": true,
-      "y": 3504,
-      "position": "lower"
-     }
-    ]
-   }
-  },
-  "primary_audience": {
-   "question": "Who does the homepage mainly address?",
-   "A": {
-    "value": "institutions",
-    "evidence": [
-     {
-      "ref": "b22",
-      "quote": "What's new at Both ENDS?",
-      "valid": true,
-      "y": 1758,
-      "position": "lower"
-     },
-     {
-      "ref": "b13",
-      "quote": "Dossiers in the spotlight",
-      "valid": true,
-      "y": 674,
+      "y": 0,
       "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "general",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "Dossiers in the spotlight",
-      "valid": true,
-      "y": 674,
-      "position": "first_screen"
-     },
-     {
-      "ref": "b22",
-      "quote": "Below you will find the latest news, updates, blogs from our staff, the most recent publications and upcoming events.",
-      "valid": true,
-      "y": 1758,
-      "position": "lower"
      }
     ]
    }
@@ -109,13 +50,13 @@
   "hero_subject": {
    "question": "What does the dominant first-screen visual show?",
    "A": {
-    "value": "people_served",
+    "value": "people_other",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "community group gathered outdoors by a river",
+      "ref": "i4",
+      "note": "group gathered in an outdoor meeting, roles unclear",
       "valid": true,
-      "y": 0,
+      "y": 90,
       "position": "first_screen"
      }
     ]
@@ -125,9 +66,28 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "a gathering of some thirty adults meeting outdoors under a tree",
+      "note": "banner photo of a group of people gathered at benches under a large tree by a river, a community meeting",
       "valid": true,
       "y": 90,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i7",
+      "note": "two young boys standing beside a solar panel, dossier thumbnail at the bottom of the first screen",
+      "valid": true,
+      "y": 814,
       "position": "first_screen"
      }
     ]

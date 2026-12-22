@@ -1,0 +1,135 @@
+{
+ "site_id": "wimbiz",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Women's leadership advocacy NGO whose programmes reach beyond its members: b19 says it advocates for gender parity and b23 says it has impacted over 367,798 women against an associate pool of 3,757."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Professional women's network: b21 and b23 show its work is networking, mentoring and events for an associate pool and life members of women in management and business.",
+    "excluded_as": "membership"
+   }
+  },
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "25th Annual Conference Registration",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "25th Annual Conference Registration",
+      "valid": true,
+      "y": 806,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": null,
+    "evidence": []
+   }
+  },
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b54",
+      "quote": "2026 May Abuja Roundtable",
+      "valid": true,
+      "y": 4189,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "25th Annual Conference Registration",
+      "valid": true,
+      "y": 806,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is a photo slide with no headline text; only a closed conference registration widget",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "NGOsource Equivalency Determination on File badge in footer",
+      "valid": true,
+      "y": 6518,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "buy",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Click to Register",
+      "valid": true,
+      "y": 837,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "conference registration box overlaid at bottom left of the hero, link greyed out with a 'Closed!' tag; the yellow JOIN WIMBIZ menu block is a menu button",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN WIMBIZ",
+      "valid": true,
+      "y": 45,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

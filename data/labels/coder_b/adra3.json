@@ -1,0 +1,63 @@
+{
+  "site_id": "adra3",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Faith-based humanitarian and development NGO (ADRA's UK office): b12 says it runs programmes in health, education, livelihoods and emergency, and the page carries relief appeals."},
+  "codes": {
+    "headline": {"value": "Be the reason help arrives", "evidence": [{"ref": "b8", "quote": "Be the reason help arrives"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b20", "quote": "A gift to the women of Somalia"},
+      {"ref": "b32", "quote": "ADRA Timor-Leste project sites in Viqueque Municipality"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b8", "quote": "Be the reason help arrives"},
+      {"ref": "s0", "note": "Advent appeal banner with the tag 'Christmas isn't the same for everyone.' drawn at lower right"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "i5", "note": "ADRA anniversary logo with a large '40' and the words '40 years of justice, compassion, love', bottom of the page"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "l1", "quote": "IMPACT"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l6", "quote": "GIVE"},
+      {"ref": "l9", "quote": "Click to Donate"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l29", "quote": "Fundraise"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "Be the reason help arrives", "evidence": [{"ref": "l8", "quote": "Be the reason help arrives"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "s0", "note": "Advent giving appeal fills the first screen; the menu ends in a filled green GIVE button"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width appeal banner: a red 'Advent with ADRA' header strip above a collage of photographs that fills the rest of the screen"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i14", "note": "collage mostly of families at festive dinner tables, with children in a refugee camp in narrower panels at right"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i14", "note": "hero collage of families at Christmas dinners and children beside tents"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i14", "note": "young girls standing by tents at right of the hero collage, and children at the dinner tables"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The hero is a seasonal Advent appeal built on contrast: festive Western dinner tables set against children in a refugee camp, tagged 'Christmas isn't the same for everyone.'",
+    "Donation links leave the site for CAF Donate (cafdonate.cafonline.org), and 'Shop' sits in the main menu.",
+    "Credibility comes from an official visit: a news card reports the UK Ambassador visiting ADRA Timor-Leste project sites 'supported by FCDO'. No code captures an official endorsement without a quote.",
+    "The only quote on the page belongs to an ADRA communications officer describing the context in Somalia; no person served speaks.",
+    "Shukri and Sagal are named in the Somalia appeal card only as examples ('Like Shukri and Sagal, women in Somalia are resilient'), so ev_story was coded false. The hero has no button, only a headline that links to the Advent appeal page; that link was coded as the hero call to action (donate), not the filled GIVE menu button."
+  ]
+}

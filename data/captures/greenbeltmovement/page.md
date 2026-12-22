@@ -5,8 +5,9 @@
 - title: Home - Green Belt Movement
 - html lang: en-US
 - page height: 5458 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:54+00:00
+- captured: 2026-12-22T04:00:30+00:00
 - 11 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 5 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/greenbeltmovement/seg/)
 
@@ -96,23 +97,18 @@ b71 | y=5079 | 16px footer | Adams Arcade, Kilimani Road off Elgeyo Marakwet Rd
 b72 | y=5121 | 16px footer | P.O. Box 67545-00200 Nairobi, Kenya
 b73 | y=5163 | 16px footer | gbm@greenbeltmovement.org
 b74 | y=5205 | 16px footer | +254721342696
-b75 | y=-124740 | 13px footer ->l22 | X-twitter
-b76 | y=-124740 | 13px footer ->l23 | Facebook-f
-b77 | y=-124740 | 13px footer ->l24 | Instagram
-b78 | y=-124740 | 13px footer ->l25 | Linkedin
-b79 | y=-124740 | 13px footer ->l26 | Youtube
-b80 | y=5011 | 18px h2 footer | Quick links
-b81 | y=5084 | 16px footer ->l27 | Our History
-b82 | y=5114 | 16px footer ->l28 | Advocacy and Policy Influence
-b83 | y=5144 | 16px footer ->l29 | Our Programs
-b84 | y=5174 | 16px footer ->l30 | Knowledge, Products and Learning
-b85 | y=5204 | 16px footer ->l31 | Wangari Maathai
-b86 | y=5234 | 16px footer ->l32 | Support the Green Belt Movement
-b87 | y=5011 | 18px h2 footer | Resources
-b88 | y=5084 | 16px footer ->l33 | TendersCareersNewslettersMultimediaBlogs
-b89 | y=5411 | 16px footer | © 2025. Green Belt Movement. Powered by DevOps Web Designers
-b90 | y=5411 | 16px footer ->l39 | Contact Us
-b91 | y=5411 | 16px footer ->l40 | Our Programs
+b75 | y=5011 | 18px h2 footer | Quick links
+b76 | y=5084 | 16px footer ->l27 | Our History
+b77 | y=5114 | 16px footer ->l28 | Advocacy and Policy Influence
+b78 | y=5144 | 16px footer ->l29 | Our Programs
+b79 | y=5174 | 16px footer ->l30 | Knowledge, Products and Learning
+b80 | y=5204 | 16px footer ->l31 | Wangari Maathai
+b81 | y=5234 | 16px footer ->l32 | Support the Green Belt Movement
+b82 | y=5011 | 18px h2 footer | Resources
+b83 | y=5084 | 16px footer ->l33 | TendersCareersNewslettersMultimediaBlogs
+b84 | y=5411 | 16px footer | © 2025. Green Belt Movement. Powered by DevOps Web Designers
+b85 | y=5411 | 16px footer ->l39 | Contact Us
+b86 | y=5411 | 16px footer ->l40 | Our Programs
 
 ## Links and buttons
 

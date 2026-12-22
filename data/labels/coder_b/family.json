@@ -1,0 +1,58 @@
+{
+  "site_id": "family",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Not the homepage: family.org.sg redirected to a 2022 parenting article (b7 'How to Avoid Sibling Rivalry', b9 'Published on 13 December, 2022'), so no homepage was captured for this Singapore family-services charity.",
+    "excluded_as": "not_org_site"
+  },
+  "codes": {
+    "headline": {"value": "How to Avoid Sibling Rivalry", "evidence": [{"ref": "b7", "quote": "How to Avoid Sibling Rivalry"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "s0", "note": "logo top-left reads 'Focus on the Family Singapore'"},
+      {"ref": "b24", "quote": "Speaking to Focus on the Family Singapore"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b7", "quote": "How to Avoid Sibling Rivalry"}, {"ref": "b9", "quote": "Published on 13 December, 2022"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "s0", "note": "filled dark-blue 'DONATE' button in the header, top right"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l30", "quote": "Volunteer"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "s0", "note": "filled 'DONATE' header button is the only styled button; the article card below has only tag pills and bookmark/share icons"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b29", "quote": "But how can everyday parents avoid sibling rivalry?"}, {"ref": "s0", "note": "header menu offers Resources, Programmes and Counselling"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l25", "quote": "Our People"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of two children eating ice pops fills the top half of the first screen"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "s0", "note": "stock photo (Shutterstock credit, b1) of two children illustrating siblings, no programme role"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "hero photo of a young boy and girl eating ice pops"}, {"ref": "i4", "note": "portrait of the author Mark Lim"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "two young children, both clearly under 13"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The root domain redirected to a 2022 parenting article, so the capture shows an article template rather than a homepage; codes describe that article page.",
+    "The header (logo, Resources, Programmes, Counselling, Donate) is visible in s0 but absent from Blocks and Links; donate_ask and primary_cta were coded from s0.",
+    "The footer links a 'Stewardship Report', a Singapore charity term for a combined annual and financial report; it is not a listed label, so annual_report and financials were coded false.",
+    "The article tells the stories of 'Alex', a counselling client of the guest author's own agency, and Amanda, a caregiver interviewed by the organisation; neither is shown as served by the organisation, so ev_story and beneficiary_voice were coded false.",
+    "The page works as a content hub: topic tags, an author bio card and a 'Personalise your experience' topic picker invite visitors to tailor article recommendations.",
+    "Footer 'Join the Family' leads to /careers/, a recruitment link worded like a supporter invitation."
+  ]
+}

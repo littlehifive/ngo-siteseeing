@@ -1,18 +1,14 @@
 {
- "site_id": "itpcglobal",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_where": {
-   "choice": "B",
-   "reason": "b16 'HIV treatment and care in Malawi' names a place in a story item about the work."
-  },
-  "primary_audience": {
-   "choice": "A",
-   "reason": "b23 'JOIN THE FIGHT!' and the 'activists' newsletter line frame an advocacy coalition addressing supporters, while b11/b14 are just report teasers."
-  },
-  "people_pictured": {
-   "choice": "B",
-   "reason": "i5 shows a person walking a village path and i6 is a report cover collage of people."
+  "site_id": "itpcglobal",
+  "model": "Claude Haiku",
+  "decisions": {
+    "primary_audience": {
+      "choice": "A",
+      "reason": "b24 'Join us in the movement', b27 'join over 4,500 activists' and the Join the Fight menu address activists (supporters)."
+    },
+    "people_pictured": {
+      "choice": "B",
+      "reason": "i5 is a photo of a person walking between houses and i6 is a report cover with photos of adults."
+    }
   }
- }
 }

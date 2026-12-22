@@ -1,0 +1,53 @@
+{
+ "site_id": "asetonline",
+ "disputes": {
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
+   "A": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "value": "a comprehensive range of services for its members – nearly 2000academic and placement professionals at over 100 HEPs",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "services for its members – nearly 2000academic and placement professionals",
+      "valid": true,
+      "y": 1430,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "delegates at a conference session, no served-population role",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rows of professional delegates seated at a conference, the members the association serves",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

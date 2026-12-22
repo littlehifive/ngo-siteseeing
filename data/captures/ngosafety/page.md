@@ -6,7 +6,7 @@
 - meta description: An international NGO dedicated to humanitarian safety. Founded on humanitarian principles, our mission is simple: to save lives.
 - html lang: en-US
 - page height: 5804 px (first screen is y < 900)
-- captured: 2026-12-22T00:01:43+00:00
+- captured: 2026-12-22T04:03:43+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/ngosafety/seg/)
@@ -186,10 +186,10 @@ l48 | y=5565 | link | Download mobile app -> app.ngosafety.org
 Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=24 | 144x78 | main img ->l1 | International NGO Safety Organisation | logo-partial-v2.svg
-i2 | y=1559 | 674x505 | main img | INSO's NGO data dashboard | inso-home-ngo-dashboard.jpg
-i3 | y=2039 | 675x506 | main img | CREDIT ICRC: Mogadishu, Hodan district. Civilians prepare to carry dead bodies of unidentified persons after an explosion. | Conflict-dashboard-image_2.jpg
-i4 | y=3334 | 644x419 | main img ->l14 | Strengthening Women’s Voices in Humanitarian Security | SYR_Training_20253-1024x683.jpg
-i5 | y=3334 | 644x419 | main img ->l15 | Aid Under Arrest | INSO-53-1024x683.jpg
-i6 | y=4444 | 678x566 | main img | An INSO staff member uses a walkie talkie in Bangui, CAR. Credit: C. Di Roma/INSO | 211022_CAR_CDiRoma-100-1.jpg
+i2 | y=1562 | 666x499 | main img | INSO's NGO data dashboard | inso-home-ngo-dashboard.jpg
+i3 | y=2041 | 667x500 | main img | CREDIT ICRC: Mogadishu, Hodan district. Civilians prepare to carry dead bodies of unidentified persons after an explosion. | Conflict-dashboard-image_2.jpg
+i4 | y=3336 | 638x415 | main img ->l14 | Strengthening Women’s Voices in Humanitarian Security | SYR_Training_20253-1024x683.jpg
+i5 | y=3336 | 638x415 | main img ->l15 | Aid Under Arrest | INSO-53-1024x683.jpg
+i6 | y=4446 | 674x563 | main img | An INSO staff member uses a walkie talkie in Bangui, CAR. Credit: C. Di Roma/INSO | 211022_CAR_CDiRoma-100-1.jpg
 i7 | y=5173 | 175x95 | footer img | (no alt) | logo-partial-v2.svg
-i8 | y=-43 | 1583x940 | main background | (no alt) | inso-home-cover_2023_3.jpg
+i8 | y=-36 | 1561x927 | main background | (no alt) | inso-home-cover_2023_3.jpg

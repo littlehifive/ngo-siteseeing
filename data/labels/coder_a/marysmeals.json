@@ -1,51 +1,280 @@
 {
-  "site_id": "marysmeals",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b17 says it provides school meals to children in the world's poorest communities."},
-  "codes": {
-    "headline": {"value": "Feed a child this Christmas", "evidence": [{"ref": "s0", "note": "large white text drawn in the hero banner image, left side; image alt reads 'Feed A Child this Christmas Header'"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b17", "quote": "children living in some of the world’s poorest communities"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b14", "quote": "providing 25 million life-changing school meals to children who need them most"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b56", "quote": "Africa, Asia, Latin America, the Caribbean and the Middle East"}, {"ref": "b28", "quote": "a school in Zambia"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "ask", "evidence": [{"ref": "s0", "note": "'Feed a child this Christmas' with orange 'Get Involved' button beneath"}, {"ref": "l12", "quote": "GET INVOLVED"}]},
-    "claim_reach": {"present": true, "value": "more than 3 million children every school day", "evidence": [{"ref": "b18", "quote": "more than 3 million children every school day"}]},
-    "claim_places": {"present": true, "value": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East", "evidence": [{"ref": "b56", "quote": "works in 16 countries"}]},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b17", "quote": "Our meals make it possible for hungry children to come to school"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b27", "quote": "A decade of service - Fatness' story"}, {"ref": "b32", "quote": "Bright’s hope – to learn without hunger"}]},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l10", "quote": "DONATE"}, {"ref": "b78", "quote": "DONATE NOW"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l11", "quote": "FUNDRAISE"}, {"ref": "b64", "quote": "Volunteer"}]},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "donate", "label": "Get Involved", "evidence": [{"ref": "l12", "quote": "GET INVOLVED"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b77", "quote": "Please give what you can today."}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "wide banner with a starry blue background and a photo of a smiling girl eating from a plate on the right"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "smiling young girl eating a meal with a spoon"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "photo of a smiling girl eating a school meal"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "young girl eating a meal"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "marysmeals",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Programme-delivery NGO: b17 says it provides school meals to children in the poorest communities."
+ },
+ "codes": {
+  "headline": {
+   "value": "Feed a child this Christmas",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "white text on the hero banner, upper left; drawn in the hero image and not in Blocks"
+    }
+   ]
   },
-  "observations": [
-    "First screen is a seasonal appeal (Christmas); the permanent description of the charity starts only below the fold under 'What we do'.",
-    "Headline is drawn inside the banner image, so it is not in the text blocks.",
-    "Single unit cost (GBP 19.15 per child per school year) is repeated twice and anchors the donation ask.",
-    "Story teasers show named individuals (a volunteer cook, a pupil, a teacher) with portrait photos.",
-    "Hero 'Get Involved' button points to a Christmas giving campaign; coded as donate because of the target, although the label is generic.",
-    "Footer 'Our People' link target not clearly leadership; not counted. Tagline 'a simple solution to world hunger' in the logo lockup."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b17",
+     "quote": "children living in some of the world’s poorest communities"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "providing 25 million life-changing school meals to children"
+    },
+    {
+     "ref": "b17",
+     "quote": "Mary’s Meals provides life-changing school meals"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b56",
+     "quote": "16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "ask",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "hero headline 'Feed a child this Christmas' is an appeal to give"
+    },
+    {
+     "ref": "b14",
+     "quote": "join supporters around the world"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b18",
+     "quote": "more than 3 million children every school day"
+    }
+   ],
+   "value": "We are already serving more than 3 million children every school day"
+  },
+  "claim_places": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b56",
+     "quote": "16 countries"
+    }
+   ],
+   "value": "Mary's Meals works in 16 countries across Africa, Asia, Latin America, the Caribbean and the Middle East"
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b33",
+     "quote": "When there’s no food at home, hunger makes it difficult for Bright to concentrate at school."
+    },
+    {
+     "ref": "l16",
+     "quote": "READ MORE ABOUT BRIGHT’S HOPE"
+    }
+   ]
+  },
+  "ev_activity_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "25 million life-changing school meals"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l10",
+     "quote": "DONATE"
+    },
+    {
+     "ref": "b78",
+     "quote": "DONATE NOW"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "FUNDRAISE"
+    },
+    {
+     "ref": "b65",
+     "quote": "Become a Mary’s Meals volunteer"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "primary_cta": {
+   "value": "donate",
+   "evidence": [
+    {
+     "ref": "l12",
+     "quote": "GET INVOLVED"
+    }
+   ],
+   "label": "GET INVOLVED"
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "join supporters around the world"
+    },
+    {
+     "ref": "l10",
+     "quote": "DONATE"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l33",
+     "quote": "Our People"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "wide banner: smiling child eating from a plate, right third, over a starry blue background with the headline"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "smiling child eating a meal"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "smiling child eating a school meal in the hero banner"
+    },
+    {
+     "ref": "i2",
+     "note": "group of children looking out of a window"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "child eating a meal in the hero banner"
+    },
+    {
+     "ref": "i2",
+     "note": "group of children at a school building"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "Hero is a seasonal Christmas banner with the headline drawn into the image; the logo carries the tagline 'a simple solution to world hunger'.",
+  "A unit-cost appeal (GBP 19.15 feeds a child for a school year) appears twice, once in the intro and again in a closing donate panel.",
+  "News cards act as stories: profiles of a pupil, a volunteer cook and a teacher, each with a portrait.",
+  "Country selector sends the Donate button to a country chooser, an international-organisation feature.",
+  "Whistleblowing, safeguarding and fraud-awareness links in the footer are a transparency cluster the codebook does not capture."
+ ]
 }

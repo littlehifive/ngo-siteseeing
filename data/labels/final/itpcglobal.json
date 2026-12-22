@@ -4,23 +4,47 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy coalition: b19 says ITPC is an issue-based coalition advocating for universal treatment access.",
-   "coder_b": "Advocacy coalition: b19 'ITPC is an issue-based coalition. We actively advocate for universal treatment access'."
+   "coder_a": "Advocacy coalition: b19 'We actively advocate for universal treatment access'.",
+   "coder_b": "Advocacy coalition for treatment access: b19 'We actively advocate for universal treatment access'."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "CREATING LASTING SOLUTIONS THROUGH ROBUST COMMUNITY ENGAGEMENT",
+   "value": "CREATINGLASTING SOLUTIONS THROUGH ROBUST COMMUNITY ENGAGEMENT",
    "evidence": [
     {
      "ref": "b8",
-     "quote": "LASTING SOLUTIONS",
+     "quote": "CREATINGLASTING SOLUTIONS",
      "kind": "text",
      "box": {
       "x": 240,
       "y": 327,
       "w": 418,
+      "h": 104
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b9",
+     "quote": "THROUGH ROBUST",
+     "kind": "text",
+     "box": {
+      "x": 240,
+      "y": 445,
+      "w": 376,
+      "h": 45
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b10",
+     "quote": "COMMUNITY ENGAGEMENT",
+     "kind": "text",
+     "box": {
+      "x": 240,
+      "y": 503,
+      "w": 297,
       "h": 104
      },
      "position": "first_screen"
@@ -77,16 +101,22 @@
    ]
   },
   "says_where": {
-   "status": "refereed",
-   "reason": "b16 is a teaser for ITPC's own study of access to HIV treatment and care in Malawi, a story about the organisation's work that names a country.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
+    {
+     "ref": "b16",
+     "quote": "exploring the lived experience of COVID-19 on access to HIV treatment and care in Malawi",
+     "kind": "text",
+     "box": {
+      "x": 538,
+      "y": 1731,
+      "w": 356,
+      "h": 75
+     },
+     "position": "lower"
+    },
     {
      "ref": "b16",
      "quote": "access to HIV treatment and care in Malawi",
@@ -113,18 +143,6 @@
    "evidence": [
     {
      "ref": "b8",
-     "quote": "LASTING SOLUTIONS",
-     "kind": "text",
-     "box": {
-      "x": 240,
-      "y": 327,
-      "w": 418,
-      "h": 104
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b8",
      "quote": "CREATINGLASTING SOLUTIONS",
      "kind": "text",
      "box": {
@@ -143,6 +161,18 @@
       "x": 240,
       "y": 503,
       "w": 297,
+      "h": 104
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b8",
+     "quote": "CREATINGLASTING SOLUTIONS",
+     "kind": "text",
+     "box": {
+      "x": 240,
+      "y": 327,
+      "w": 418,
       "h": 104
      },
      "position": "first_screen"
@@ -278,14 +308,26 @@
      "position": "first_screen"
     },
     {
-     "ref": "b22",
-     "quote": "Donate here!",
+     "ref": "b21",
+     "quote": "every dollar counts",
      "kind": "text",
      "box": {
-      "x": 149,
-      "y": 2730,
-      "w": 114,
-      "h": 20
+      "x": 120,
+      "y": 2605,
+      "w": 1175,
+      "h": 80
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l19",
+     "quote": "Donate here!",
+     "kind": "link",
+     "box": {
+      "x": 120,
+      "y": 2714,
+      "w": 171,
+      "h": 51
      },
      "position": "lower"
     },
@@ -300,18 +342,6 @@
       "h": 51
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b21",
-     "quote": "every dollar counts!",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 2605,
-      "w": 1175,
-      "h": 80
-     },
-     "position": "lower"
     },
     {
      "ref": "l19",
@@ -398,33 +428,44 @@
       "h": 51
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "hero has no button; the only filled button on the first screen is the red 'Donate' pill at the right end of the menu",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "b24 'Join us in the movement' and b27 'join over 4,500 activists' address activists; the toolkits are two small teasers.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "value": "supporters",
+   "evidence": [
+    {
+     "ref": "b27",
+     "quote": "join over 4,500 activists",
+     "kind": "text",
+     "box": {
+      "x": 528,
+      "y": 2911,
+      "w": 348,
+      "h": 80
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b24",
+     "quote": "Join us in the movement",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 2911,
+      "w": 367,
+      "h": 50
+     },
+     "position": "lower"
+    }
+   ]
   },
   "financials": {
    "status": "agreed",
@@ -450,7 +491,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "white line drawing of a person with megaphone and raised fist on black, right half",
+     "note": "black field with white line drawing of a person with a megaphone and raised fist, right half",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -462,7 +503,7 @@
     },
     {
      "ref": "i2",
-     "note": "white single-line drawing on black of a person shouting into a megaphone with a raised fist, right half of the hero",
+     "note": "white line drawing on black of an activist with raised fist shouting into a megaphone, right half of the first screen",
      "kind": "image",
      "box": {
       "x": 220,
@@ -480,7 +521,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "line-art activist shouting into a megaphone, fist raised",
+     "note": "line-art figure with megaphone and raised fist, a campaigning pose",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -492,7 +533,7 @@
     },
     {
      "ref": "s0",
-     "note": "line drawing of a protester with megaphone and raised fist beside the headline",
+     "note": "line drawing of a protester with raised fist and megaphone, right of the headline",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -506,7 +547,7 @@
   },
   "people_pictured": {
    "status": "refereed",
-   "reason": "In s1, i5 shows a person walking along a village path and the i6 report cover is a collage of photos of people.",
+   "reason": "i5 is a photograph with a person walking between houses and i6 a cover with photos of adults.",
    "referees": {
     "referee": "B",
     "check": "B"
@@ -517,7 +558,7 @@
    "evidence": [
     {
      "ref": "i5",
-     "note": "greyscale photo of a person walking along a village path, behind the report title",
+     "note": "photo of a person walking between houses on a dirt path, behind a paper title",
      "kind": "image",
      "box": {
       "x": 538,
@@ -529,7 +570,7 @@
     },
     {
      "ref": "i6",
-     "note": "report cover with a collage of photos of people",
+     "note": "report cover with photos of several adults",
      "kind": "image",
      "box": {
       "x": 956,
@@ -556,24 +597,24 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a line illustration of an activist with megaphone; no photos of people anywhere above the COVID toolkit thumbnails.",
-   "Four named programme sub-brand logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, Innovation Lab) under Our Work stand in for a description of activities.",
-   "Strategic plan slider below the hero is the only news-like promotion; COVID-19 resources block is a topical content strip.",
-   "Colour-coded headline words (red on 'community engagement') emphasise method rather than who or where."
+   "First screen is a bold black, red and white slogan with line-art illustration and no hero photo; the whole site avoids photographs of people.",
+   "'Our Work' is presented as four branded campaign logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, ITPC Innovation Lab) rather than described activities.",
+   "Resource and toolkit teasers under a COVID-19 heading take the place of news or impact content.",
+   "The donation appeal is aimed at philanthropists and institutional donors ('every dollar counts') and is tied to funding the strategic plan.",
+   "The homepage carries a carousel promoting the 2024-2026 strategic plan."
   ],
   "coder_b": [
-   "The hero and the 'Our Work' section use the same single-line drawing style (protester with megaphone, crowd with placards); the visual identity is activist line art, not photography.",
-   "The top content item below the hero is a carousel slide promoting the 2024-2026 strategic plan; no code captures strategy-document promotion.",
-   "Areas of work are shown only as branded programme logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, ITPC innovation LAB) with no description of each.",
-   "A topical 'COVID-19' block of toolkits and research reports makes the page work partly as a resource library for practitioners.",
-   "The donation paragraph addresses both one-off philanthropists and institutional donors and ties giving to delivering the strategic plan.",
-   "Militant vocabulary throughout ('Join the Fight', raised fists); 'Join the Fight' was treated as a generic label, and 'Work With Us' as jobs, not volunteering."
+   "Line-art illustration carries the whole visual identity (hero activist, the 'Our Work' drawing of protesters and a magnifying glass); photographs appear only inside resource thumbnails.",
+   "The homepage never names HIV in its own copy; the disease focus shows only through the red-ribbon logo and one resource title.",
+   "Areas of work are presented as four sub-brand logos (Build Resilient Communities, Watch What Matters, Make Medicines Affordable, ITPC Innovation Lab) rather than described in text.",
+   "A strategic plan is promoted as the first content item below the hero, in a carousel; the second section is a COVID-19 resource shelf, which suggests the page is not recently refreshed.",
+   "The footer donation appeal addresses philanthropists and institutional donors by name in one sentence, and the newsletter is framed as joining 4,500 activists."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

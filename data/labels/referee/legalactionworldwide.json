@@ -1,7 +1,14 @@
 {
-  "site_id": "legalactionworldwide",
-  "model": "Claude Opus",
-  "decisions": {
-    "ev_story": {"choice": "B", "reason": "The b38 card names one person's case ('Saadia Mosbah, still detained, must be released immediately') and shows her portrait i4, so a named individual's case is shown and linked."}
+ "site_id": "legalactionworldwide",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "primary_audience": {
+   "choice": "A",
+   "reason": "The page is a legal-accountability news feed for aid workers with a Cases Map and Publications menu and b105 partnership enquiries, so it addresses practitioners and institutions."
+  },
+  "hero_subject": {
+   "choice": "A",
+   "reason": "s0 shows a cowering detainee beside the headline about detained aid workers, who are the people the organisation acts for."
   }
+ }
 }

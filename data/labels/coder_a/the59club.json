@@ -2,15 +2,15 @@
   "site_id": "the59club",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Membership association: b17 and b20 describe a motorcycle club with members and memberships, plus a sticker shop (it also lists a charity number in b42)."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Motorcycle club serving its own members: b12 'A motorcycle Club' and b20 membership, shop and memorabilia; no beneficiary programmes shown.", "excluded_as": "membership"},
   "codes": {
-    "headline": {"value": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom.", "evidence": [{"ref": "b12", "quote": "A motorcycle Club also known as"}]},
+    "headline": {"value": "The Fifty Nine Club", "evidence": [{"ref": "b13", "quote": "The Fifty Nine Club"}]},
     "says_who": {"present": false, "evidence": []},
     "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": true, "evidence": [{"ref": "b14", "quote": "with its roots in the United Kingdom"}]},
+    "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b12", "quote": "A motorcycle Club also known as"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "The Fifty Nine Club"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -30,20 +30,19 @@
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
     "primary_cta": {"value": "join", "label": "JOIN TODAY", "evidence": [{"ref": "l11", "quote": "JOIN TODAY"}]},
-    "primary_audience": {"value": "supporters", "evidence": [{"ref": "l11", "quote": "JOIN TODAY"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "l11", "quote": "JOIN TODAY"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of riders in studded leather jackets (left) blended with a black and white photo of a crowd around a racing bike (right)"}]},
-    "hero_subject": {"value": "crowd_action", "evidence": [{"ref": "s0", "note": "groups of riders gathering, text overlaid in centre"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i11", "note": "hero background photo of riders and a crowd"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of riders in studded leather jackets (left) and black-and-white 1960s crowd with racing bike (right)"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "s0", "note": "club members in leather jackets and archive crowd photo"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "riders and crowd photos in hero"}]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Motorcycle club (rock and roll, ton-ups, cafe racers) with a charity number in the footer; the homepage is about membership and heritage, not a social cause.",
-    "A shop of stickers with prices takes a large part of the page; no donation ask anywhere.",
-    "Heritage is shown through archival black and white photos and a gallery by decade (1959-1969 to 2023-present), but no founding year is stated in text.",
-    "Authenticity policing: b18 warns that only members with a registered number are real members."
+    "Page is a hobby club: membership, sticker shop and a photo gallery by decade (1959-1969 to present); registered charity number only appears in the footer.",
+    "Heritage and nostalgia (rock and roll, rockers, cafe racers) carry the identity instead of any social purpose.",
+    "Embedded video near the footer shows a blank player in the screenshot."
   ]
 }

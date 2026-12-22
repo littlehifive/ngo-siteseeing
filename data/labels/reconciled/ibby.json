@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy network: b10 says it is a non-profit international network bringing books and children together (runs awards and a children-in-crisis fund)."
+   "reason": "Non-profit network promoting children's reading: b10 says it brings books and children together; runs awards and a Children in Crisis Fund.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Non-profit advocacy network for children's reading: b10 says it is a non-profit committed to bringing books and children together, and s0 shows its Children in Crisis Fund; not a professional or trade body."
+   "reason": "Non-profit network promoting children's access to books: b10 'committed to bringing books and children together', with a Children in Crisis Fund tile and a donate link; its awards serve that social purpose.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -72,16 +74,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "carousel tile in s0 headed 'IBBY Children in Crisis Fund', naming children in crisis as the group the fund serves",
+      "ref": "s0",
+      "note": "first carousel tile, bottom left, reads 'IBBY CHILDREN IN CRISIS FUND' over a photo of children",
       "valid": true,
-      "kind": "image",
-      "y": 613,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 182,
-       "y": 613,
-       "w": 266,
-       "h": 177
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -177,6 +179,20 @@
        "y": 341,
        "w": 308,
        "h": 68
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "is a non-profit organization which represents an international network of people",
+      "valid": true,
+      "kind": "text",
+      "y": 427,
+      "box": {
+       "x": 465,
+       "y": 427,
+       "w": 472,
+       "h": 85
       },
       "position": "first_screen"
      }
@@ -379,7 +395,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "i3",
+      "ref": "i2",
       "note": "Asahi Shimbun logo shown as a reading promotion partner",
       "valid": true,
       "kind": "image",
@@ -400,6 +416,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i2",
+      "note": "The Asahi Shimbun logo on the right of the hero, presented as a sponsor",
+      "valid": true,
+      "kind": "image",
+      "y": 375,
+      "box": {
+       "x": 992,
+       "y": 375,
+       "w": 226,
+       "h": 28
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b11",
       "quote": "IBBY would like to thank all our reading promotion partners.",
       "valid": true,
@@ -410,20 +440,6 @@
        "y": 518,
        "w": 209,
        "h": 40
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "The Asahi Shimbun logo shown above the partner thank-you line, right of the hero",
-      "valid": true,
-      "kind": "image",
-      "y": 375,
-      "box": {
-       "x": 992,
-       "y": 375,
-       "w": 226,
-       "h": 28
       },
       "position": "first_screen"
      }
@@ -491,7 +507,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l21",
+      "ref": "l20",
       "quote": "DONATE NOW",
       "valid": true,
       "kind": "link",
@@ -512,16 +528,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "Donate now",
+      "ref": "l20",
+      "quote": "DONATE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 933,
+      "kind": "link",
+      "y": 927,
       "box": {
-       "x": 1061,
-       "y": 933,
-       "w": 82,
-       "h": 15
+       "x": 1013,
+       "y": 927,
+       "w": 180,
+       "h": 28
       },
       "position": "lower"
      }
@@ -553,24 +569,9 @@
   "ask_volunteer": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l11",
-      "quote": "Scarves for IBBY",
-      "valid": true,
-      "kind": "link",
-      "y": 613,
-      "box": {
-       "x": -88,
-       "y": 613,
-       "w": 266,
-       "h": 177
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -578,14 +579,16 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ask_newsletter": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "l14",
+      "ref": "l13",
       "quote": "NEWSLETTER",
       "valid": true,
       "kind": "link",
@@ -606,7 +609,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l14",
+      "ref": "l13",
       "quote": "NEWSLETTER",
       "valid": true,
       "kind": "link",
@@ -642,6 +645,20 @@
        "y": 495,
        "w": 47,
        "h": 17
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "red text link '> more' inside the hero paragraph",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -680,7 +697,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "international network of people from all over the world",
+      "quote": "an international network of people from all over the world who are committed to bringing books and children together",
       "valid": true,
       "kind": "text",
       "y": 427,
@@ -699,24 +716,37 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "represents an international network of people from all over the world",
+      "ref": "s0",
+      "note": "carousel of awards IBBY confers on authors, illustrators and reading promoters (Hans Christian Andersen Award, IBBY-Asahi, iRead) under a menu of awards, national sections, media releases and the Bookbird journal",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b1",
+      "quote": "Login",
       "valid": true,
       "kind": "text",
-      "y": 427,
+      "y": 95,
       "box": {
-       "x": 465,
-       "y": 427,
-       "w": 472,
-       "h": 85
+       "x": 1203,
+       "y": 95,
+       "w": 37,
+       "h": 17
       },
       "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "institutions"
    },
-   "status": "agreed",
-   "value": "general"
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -774,16 +804,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "large drawn patchwork cat illustration on the left of the hero",
+      "ref": "s0",
+      "note": "large drawn patchwork cat illustration beside the headline; award carousel strip below",
       "valid": true,
-      "kind": "image",
-      "y": 220,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 155,
-       "y": 220,
-       "w": 257,
-       "h": 300
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -794,16 +824,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "drawn patchwork cat illustration on the left of the hero, beside the headline",
+      "ref": "s0",
+      "note": "drawn red patchwork cat at the left of the hero beside the headline; the award-tile carousel below is a secondary row",
       "valid": true,
-      "kind": "image",
-      "y": 220,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 155,
-       "y": 220,
-       "w": 257,
-       "h": 300
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -819,7 +849,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "cat illustration, no people",
+      "note": "illustrated cat in a patchwork coat",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -832,37 +862,38 @@
       "position": "first_screen"
      }
     ],
-    "value": "graphic"
+    "value": "place"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "children's-book style drawing of a cat playing a flute; no people",
+      "ref": "s0",
+      "note": "illustration of a whimsical patchwork cat, left of the headline",
       "valid": true,
-      "kind": "image",
-      "y": 220,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 155,
-       "y": 220,
-       "w": 257,
-       "h": 300
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
     "value": "place"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "place"
   },
   "people_pictured": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "carousel thumbnail: photo of a group of children, IBBY Children in Crisis Fund",
+      "ref": "i3",
+      "note": "IBBY Children in Crisis Fund card showing a group of children in the award carousel",
       "valid": true,
       "kind": "image",
       "y": 613,
@@ -882,8 +913,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "Children in Crisis Fund tile: photo of a group of children holding paper cut-outs",
+      "ref": "i3",
+      "note": "Children in Crisis Fund tile with a photo of a group of children holding paper cut-outs",
       "valid": true,
       "kind": "image",
       "y": 613,
@@ -908,8 +939,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "carousel thumbnail photo of a group of smiling children",
+      "ref": "i3",
+      "note": "photo of a group of smiling children on the Children in Crisis Fund slide",
       "valid": true,
       "kind": "image",
       "y": 613,
@@ -929,7 +960,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
+      "ref": "i3",
       "note": "group of children, several clearly under 13, in the Children in Crisis Fund tile",
       "valid": true,
       "kind": "image",
@@ -970,18 +1001,18 @@
  },
  "observations": {
   "coder_a": [
-   "Scarves for IBBY is a fundraising campaign tile (links to fundraising.ibby.org); coded as fundraise invitation.",
-   "Homepage is a plain, dated layout; a carousel of programme and award thumbnails (Children in Crisis Fund, Hans Christian Andersen Award) is the only content below the intro.",
-   "Single partner logo (Asahi Shimbun) thanked in text; counted as partner_logos though it is one logo, borderline.",
-   "Almost no impact or scale claims; the page is mostly navigation to awards and programmes."
+   "Homepage is very short: a mission-style paragraph, a partner thanks, and a carousel of programme and award cards (Children in Crisis Fund, Hans Christian Andersen Award, IBBY-Asahi, iRead).",
+   "Awards that IBBY gives out are promoted as its main activities; they are not credibility awards won by IBBY.",
+   "Nav has colour-coded tabs with submenus not visible on the page, so most content is behind menus.",
+   "Donate button sits in the footer, low on the page."
   ],
   "coder_b": [
-   "The carousel below the hero is mostly awards the organisation gives (Hans Christian Andersen Award, IBBY-Asahi Reading Promotion Award, iRead Outstanding Reading Promoter Award, Honour List). No code captures prizes or awards an NGO confers on others; ratings_awards only covers awards it wins.",
-   "The partner area shows a single sponsor logo at a time (The Asahi Shimbun) under a thank-you line. The sponsor is a newspaper but is presented as a partner, not as coverage, so I coded partner_logos and not press.",
-   "The organisation is a network of national sections with a member login in the header. Scope is borderline: I treated it as an advocacy network, not a professional or trade body, but the codebook has no rule for federations of national members.",
-   "Very sparse homepage (1140 px): one slogan, one identity paragraph, a tile slider and a footer. Every nav item is a dropdown pointing to '/', so no submenu labels are visible to code.",
-   "Merchandise fundraising ('Scarves for IBBY' to fundraising.ibby.org) is a slider tile that is not visible in s0, so I did not code it. Selling goods to fundraise has no code of its own.",
-   "says_who rests only on the fund name 'Children in Crisis' drawn in a tile. Whether a programme name can carry a population is not settled by the codebook."
+   "The homepage is extremely sparse: a slogan, one identity paragraph, a sponsor thank-you and a carousel of tiles, with no news, stats or stories on the page itself.",
+   "The carousel promotes awards IBBY confers (Hans Christian Andersen Award, IBBY-Asahi Reading Promotion Award, iRead Outstanding Reading Promoter Award); the codebook has no code for prizes an organisation gives rather than wins.",
+   "A media company, The Asahi Shimbun, is thanked on the first screen as a reading promotion partner, so the only credibility signal is a corporate sponsor.",
+   "Member login and an 'IBBY Worldwide' menu point to a federation of national sections; scope is borderline between a membership body or literary-prize body and a children's reading NGO.",
+   "says_who rests on the tile text 'Children in Crisis Fund', a fund name rather than a sentence about who IBBY serves.",
+   "The donate button sits only in the footer, below the first screen."
   ]
  },
  "models": {

@@ -1,10 +1,14 @@
 {
  "site_id": "redcross33",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
   "says_who": {
-   "choice": "B",
-   "reason": "i3 visibly reads 'OUR MISSION: To save and improve the lives of vulnerable communities in Zambia', a group with situation and place qualifiers named as those the society serves."
+   "choice": "A",
+   "reason": "s1 'vulnerable communities in Zambia' is too generic to count as a specific population."
+  },
+  "primary_audience": {
+   "choice": "A",
+   "reason": "b10 first-aid training offers to individuals, who are service users."
   }
  }
 }

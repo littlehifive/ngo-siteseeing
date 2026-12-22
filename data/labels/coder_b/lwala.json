@@ -2,82 +2,57 @@
   "site_id": "lwala",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b22 calls it a Kenyan-led organisation and b12/b16 count health workers it supports and facilities it equips."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery health NGO: b18 calls it a Kenyan-founded, Kenyan-led organisation improving health outcomes with communities, and b24 describes its youth sexual and reproductive health initiatives."},
   "codes": {
     "headline": {"value": "When communities lead, change is lasting", "evidence": [{"ref": "b6", "quote": "When communities lead, change is lasting"}]},
     "says_who": {"present": false, "evidence": []},
     "says_what": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "facilities equipped to manage obstetric hemorrhage"},
-      {"ref": "b25", "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society to make the Kenyan health system work better"},
-      {"ref": "b28", "quote": "Lwala’s youth-led sexual and reproductive health initiatives give young people the skills and space to lead"}
+      {"ref": "b10", "quote": "professional community health workers supported"},
+      {"ref": "b12", "quote": "facilities equipped to manage obstetric hemorrhage"},
+      {"ref": "b21", "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society"}
     ]},
     "says_where": {"present": true, "evidence": [
-      {"ref": "b22", "quote": "Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve"},
-      {"ref": "b25", "quote": "make the Kenyan health system work better for the communities it serves"}
+      {"ref": "b18", "quote": "Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve."},
+      {"ref": "b21", "quote": "make the Kenyan health system work better for the communities it serves"}
     ]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b22", "quote": "we believe that communities should be in the driver's seat"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b18", "quote": "we believe that communities should be in the driver's seat"}]},
     "lead_frame": {"value": "identity", "evidence": [{"ref": "b6", "quote": "When communities lead, change is lasting"}]},
-    "claim_reach": {"present": false, "value": null, "evidence": []},
-    "claim_places": {"present": true, "value": "1540 facilities equipped to manage obstetric hemorrhage", "evidence": [
-      {"ref": "b15", "quote": "1540"},
-      {"ref": "b16", "quote": "facilities equipped to manage obstetric hemorrhage"}
-    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b10", "quote": "skilled delivery rate"},
-      {"ref": "l3", "quote": "OUR IMPACT"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "l3", "quote": "OUR IMPACT"}]},
     "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": true, "evidence": [
-      {"ref": "b12", "quote": "professional community health workers supported"},
-      {"ref": "b14", "quote": "community health groups equipped to drive change"},
-      {"ref": "b16", "quote": "facilities equipped to manage obstetric hemorrhage"}
-    ]},
-    "ev_outcome_numbers": {"present": true, "evidence": [
-      {"ref": "b8", "quote": "95"},
-      {"ref": "b10", "quote": "skilled delivery rate"}
-    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [
-      {"ref": "i3", "note": "Government of Kenya coat of arms, first of six partner logos under 'Our Partners'"},
-      {"ref": "s2", "note": "'Our Partners' logo row at the top: Kenya government, Vanderbilt University Medical Center, The Patchwork Collective, Big Bang Philanthropy, Co-Impact, CRI Foundation"}
-    ]},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b31", "quote": "Our Partners"}, {"ref": "i3", "note": "Government of Kenya coat of arms in a logo row with Vanderbilt University Medical Center, The Patchwork Collective, Big Bang Philanthropy, Co-Impact and CRI Foundation"}]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l6", "quote": "DONATE"},
-      {"ref": "l27", "quote": "SUPPORT LWALA"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l6", "quote": "DONATE"}, {"ref": "l27", "quote": "SUPPORT LWALA"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": true, "evidence": [{"ref": "l32", "quote": "SIGN-UP FOR UPDATES"}]},
-    "primary_cta": {"value": "learn", "label": "READ OUR 2025 ANNUAL REPORT", "evidence": [{"ref": "l7", "quote": "READ OUR 2025 ANNUAL REPORT"}]},
-    "primary_audience": {"value": "institutions", "evidence": [
-      {"ref": "b25", "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society"},
-      {"ref": "b30", "quote": "Partnerships for growth and change"}
-    ]},
+    "primary_cta": {"value": "learn", "label": "READ OUR 2025 ANNUAL REPORT", "evidence": [{"ref": "l7", "quote": "READ OUR 2025 ANNUAL REPORT"}, {"ref": "s0", "note": "filled green pill button under the headline, the only hero button"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "l7", "quote": "READ OUR 2025 ANNUAL REPORT"}, {"ref": "b21", "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society"}]},
     "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "b7", "quote": "Read our 2025 annual report"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l7", "quote": "READ OUR 2025 ANNUAL REPORT"}]},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "video", "evidence": [{"ref": "i11", "note": "full-width autoplaying background video (kind video) behind the headline"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "close-up of a woman in a light green headwrap looking at a tablet held by someone off-frame left, filling the hero"}]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i11", "note": "hero video frame: close-up of a woman in a headwrap"},
-      {"ref": "i2", "note": "photo of six people, mostly women in navy shirts, standing in a line outdoors"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i9", "note": "circular photo of a smiling woman holding a baby, others behind her"}]},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i11", "note": "full-width background video filling the hero"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "close-up of a woman in a mint headscarf looking at a device held out by another person's hand in a clinic room, a baby blurred at left"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i11", "note": "hero video of a woman in a clinic"}, {"ref": "i2", "note": "five community health workers in uniform standing in a field"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i9", "note": "circular photo of a smiling woman holding a baby"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Local ownership is a core claim ('Kenyan-founded, Kenyan-led organization'). Localisation or who leads the organisation is not captured by any code.",
-    "Systems-change framing: the organisation presents itself as convening government and partners and changing health policy, with the Kenyan Ministry of Health first in the partner row. Government partnership is not separated from funder logos.",
-    "The impact stats row sits right at the fold with no date, baseline or source, and the '95% skilled delivery rate' is not explicitly attributed. I counted it as an outcome number and outcome claim.",
-    "Footer 'Report a Concern' links to an external whistleblowing hotline. A safeguarding or complaints channel is a transparency signal the codebook lacks.",
-    "says_who coded false: only 'communities' and 'young people' appear. 'Kenyan' qualifies the health system, not the population served.",
-    "Video is the main storytelling format (three embedded players, one made by a partner organisation), and the headline is repeated as a closing banner above the footer."
+    "The four stat cards on the first screen were captured without their numbers (only '%' and labels such as 'skilled delivery rate'), probably because the counters animate on scroll; no number codes were coded from them.",
+    "Local leadership is the central claim: 'Kenyan-founded, Kenyan-led' and the slogan 'When communities lead, change is lasting' appears twice.",
+    "The page pitches systems change (coalitions with government, changing health policies) more than direct service delivery.",
+    "Video is used heavily: a hero video plus three embedded players, one made by a partner organisation (Bloodwater).",
+    "The footer links a third-party 'Report a Concern' hotline, a visible safeguarding mechanism.",
+    "outcome_claim rests only on the 'Our impact' menu link; the page text states aims and activities but no attributed outcome."
   ]
 }

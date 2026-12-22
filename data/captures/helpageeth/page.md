@@ -5,8 +5,9 @@
 - title: Home - HelpAge Ethiopia
 - html lang: en-US
 - page height: 7217 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:11+00:00
+- captured: 2026-12-22T04:00:48+00:00
 - 13 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 8 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/helpageeth/seg/)
 
@@ -96,48 +97,42 @@ b70 | y=5156 | 14px h6 main | Events and Announcements
 b71 | y=5142 | 25px h4 main | January 19, 2025
 b72 | y=4998 | 14px h6 main | Events
 b73 | y=5057 | 20px h5 main ->l18 | HelpAge Ethiopia
-b74 | y=5461 | 17px main | Help us build a more age-friendly Africa. Donate, volunteer, or advocate for our cause.
-b75 | y=5578 | 12px main ->l19 | Work With Us
-b76 | y=5461 | 17px main | Let's make ageism a thing of the past. Together, we can create a better future for our elders.
-b77 | y=5578 | 12px main ->l20 | Join Us
-b78 | y=5461 | 17px main | Join us in the fight against ageism. Share our message, like our posts, and be the change.
-b79 | y=5895 | 14px h6 main | Contact Us
-b80 | y=5956 | 40px h2 main | Get in Touch
-b81 | y=6049 | 12px main ->l21 | Contact Us
-b82 | y=5915 | 16px main | Name *
-b83 | y=5993 | 14px main | First
-b84 | y=5993 | 14px main | Last
-b85 | y=6028 | 16px main | Email * Name
-b86 | y=6038 | 16px main | Email *
-b87 | y=6135 | 16px main | Message *
-b88 | y=6311 | 12px main ->l22 | Submit
-b89 | y=6474 | 30px h3 main | Get Updates And Stay Connected Subscribe To Our Newsletter
-b90 | y=6507 | 16px main ->l23 | Subscribe
-b91 | y=6887 | 14px main | We work to ensure a country where all older people can lead dignified, healthy, and secure lives.
-b92 | y=6779 | 16px h4 main | Menu
-b93 | y=6821 | 14px main ->l24 | About HelpAge
-b94 | y=6857 | 14px main ->l25 | What We Do
-b95 | y=6892 | 14px main | Where We Work
-b96 | y=6928 | 14px main | Our Global Network
-b97 | y=6964 | 14px main | Annual Report
-b98 | y=6779 | 16px h4 main | Resources
-b99 | y=6821 | 14px main | Publications
-b100 | y=6857 | 14px main | Practical Guidelines
-b101 | y=6892 | 14px main | Reports
-b102 | y=6928 | 14px main | Plans
-b103 | y=6779 | 16px h4 main | Quick Links
-b104 | y=6821 | 14px main ->l26 | HelpAge International
-b105 | y=6867 | 14px main ->l27 | Visit Us in Global Network
-b106 | y=6912 | 14px main ->l28 | Age International
-b107 | y=6958 | 14px main ->l29 | Older Not Over campaign
-b108 | y=6779 | 16px h4 main | Contact Information
-b109 | y=6821 | 14px main | +251(0)11 126 1535
-b110 | y=6867 | 14px main | info@helpageeth.org
-b111 | y=6912 | 14px main | Axum Building 4th Floor, AA, ETH
-b112 | y=7166 | 14px h6 main ->l30 | Copyright © 2025 All Rights Reserved | HelpAge Ethiopia
-b113 | y=7152 | 20px main ->l31 | Facebook
-b114 | y=7152 | 20px main ->l32 | X-twitter
-b115 | y=7152 | 20px main ->l33 | Linkedin
+b74 | y=5895 | 14px h6 main | Contact Us
+b75 | y=5956 | 40px h2 main | Get in Touch
+b76 | y=6049 | 12px main ->l19 | Contact Us
+b77 | y=5915 | 16px main | Name *
+b78 | y=5993 | 14px main | First
+b79 | y=5993 | 14px main | Last
+b80 | y=6038 | 16px main | Email *
+b81 | y=6135 | 16px main | Message *
+b82 | y=6311 | 12px main ->l20 | Submit
+b83 | y=6474 | 30px h3 main | Get Updates And Stay Connected Subscribe To Our Newsletter
+b84 | y=6507 | 16px main ->l21 | Subscribe
+b85 | y=6887 | 14px main | We work to ensure a country where all older people can lead dignified, healthy, and secure lives.
+b86 | y=6779 | 16px h4 main | Menu
+b87 | y=6821 | 14px main ->l22 | About HelpAge
+b88 | y=6857 | 14px main ->l23 | What We Do
+b89 | y=6892 | 14px main | Where We Work
+b90 | y=6928 | 14px main | Our Global Network
+b91 | y=6964 | 14px main | Annual Report
+b92 | y=6779 | 16px h4 main | Resources
+b93 | y=6821 | 14px main | Publications
+b94 | y=6857 | 14px main | Practical Guidelines
+b95 | y=6892 | 14px main | Reports
+b96 | y=6928 | 14px main | Plans
+b97 | y=6779 | 16px h4 main | Quick Links
+b98 | y=6821 | 14px main ->l24 | HelpAge International
+b99 | y=6867 | 14px main ->l25 | Visit Us in Global Network
+b100 | y=6912 | 14px main ->l26 | Age International
+b101 | y=6958 | 14px main ->l27 | Older Not Over campaign
+b102 | y=6779 | 16px h4 main | Contact Information
+b103 | y=6821 | 14px main | +251(0)11 126 1535
+b104 | y=6867 | 14px main | info@helpageeth.org
+b105 | y=6912 | 14px main | Axum Building 4th Floor, AA, ETH
+b106 | y=7166 | 14px h6 main ->l28 | Copyright © 2025 All Rights Reserved | HelpAge Ethiopia
+b107 | y=7152 | 20px main ->l29 | Facebook
+b108 | y=7152 | 20px main ->l30 | X-twitter
+b109 | y=7152 | 20px main ->l31 | Linkedin
 
 ## Links and buttons
 
@@ -166,21 +161,19 @@ l15 | y=4580 | link | 67 -> /
 l16 | y=4616 | link | 02/02/2023 -> /
 l17 | y=4734 | link | READ MORE -> /nyandeng-mayii/
 l18 | y=5057 | link | HelpAge Ethiopia -> /helpage-ethiopia/
-l19 | y=5563 | link | Work With Us -> /contact-us/
-l20 | y=5563 | link | Join Us -> /contact-us/
-l21 | y=6036 | link | CONTACT US -> /contact-us/
-l22 | y=6298 | button | SUBMIT
-l23 | y=6494 | button | Subscribe
-l24 | y=6818 | link | About HelpAge -> /who-we-are/
-l25 | y=6854 | link | What We Do -> /what-we-do/
-l26 | y=6818 | link | HelpAge International -> helpage.org
-l27 | y=6864 | link | Visit Us in Global Network -> helpage.org/global-network/africa/east-africa/ethiopia/
-l28 | y=6909 | link | Age International -> ageinternational.org.uk
-l29 | y=6955 | link | Older Not Over campaign -> helpage.org/oldernotover/
-l30 | y=7166 | link | Copyright © 2025 All Rights Reserved | HelpAge Ethiopia -> /
-l31 | y=7155 | link | Facebook -> web.facebook.com/profile.php
-l32 | y=7155 | link | X-twitter -> x.com/HelpAgeEthiopia
-l33 | y=7155 | link | Linkedin -> linkedin.com/company/helpage-ethiopia/
+l19 | y=6036 | link | CONTACT US -> /contact-us/
+l20 | y=6298 | button | SUBMIT
+l21 | y=6494 | button | Subscribe
+l22 | y=6818 | link | About HelpAge -> /who-we-are/
+l23 | y=6854 | link | What We Do -> /what-we-do/
+l24 | y=6818 | link | HelpAge International -> helpage.org
+l25 | y=6864 | link | Visit Us in Global Network -> helpage.org/global-network/africa/east-africa/ethiopia/
+l26 | y=6909 | link | Age International -> ageinternational.org.uk
+l27 | y=6955 | link | Older Not Over campaign -> helpage.org/oldernotover/
+l28 | y=7166 | link | Copyright © 2025 All Rights Reserved | HelpAge Ethiopia -> /
+l29 | y=7155 | link | Facebook -> web.facebook.com/profile.php
+l30 | y=7155 | link | X-twitter -> x.com/HelpAgeEthiopia
+l31 | y=7155 | link | Linkedin -> linkedin.com/company/helpage-ethiopia/
 
 ## Images
 
@@ -192,15 +185,13 @@ i3 | y=1812 | 469x291 | main img | (no alt) | Picture3-1536x954.png
 i4 | y=2223 | 78x78 | main img | (no alt) | development-Programs.png
 i5 | y=2223 | 78x86 | main img | (no alt) | Inclusive-humaniterian-Responce-1868x2048.png
 i6 | y=2885 | 510x377 | main img | (no alt) | Screenshot-from-2024-11-21-21-18-00-1024x756.png
-i7 | y=3922 | 270x270 | main img | 8 | 8-300x300.png
-i8 | y=3922 | 270x270 | main img | 9 | 9-300x300.png
-i9 | y=3922 | 270x270 | main img | 5 | 5-300x300.png
-i10 | y=3922 | 270x270 | main img | 6 | 6-300x300.png
-i11 | y=3922 | 270x270 | main img | 3 | 3-300x300.png
-i12 | y=3922 | 270x270 | main img | 2 | 2-300x300.png
-i13 | y=4452 | 535x366 | main img | (no alt) | case-story-picture-1536x1051.jpg
-i14 | y=6779 | 153x85 | main img | (no alt) | HelpAge-Ethiopia-transparent-Logo.png
-i15 | y=7 | 1440x899 | main background | (no alt) | IMG_5673-scaled.jpg
-i16 | y=906 | 720x450 | main background | (no alt) | IMG_5205-scaled.jpg
-i17 | y=2646 | 570x646 | main background | (no alt) | IMG_6232-scaled.jpeg
-i18 | y=5302 | 720x483 | main background | (no alt) | IMG_5205-scaled.jpg
+i7 | y=3922 | 270x270 | main img | 9 | 9-300x300.png
+i8 | y=3922 | 270x270 | main img | 5 | 5-300x300.png
+i9 | y=3922 | 270x270 | main img | 6 | 6-300x300.png
+i10 | y=3922 | 270x270 | main img | 3 | 3-300x300.png
+i11 | y=4452 | 535x366 | main img | (no alt) | case-story-picture-1536x1051.jpg
+i12 | y=6779 | 153x85 | main img | (no alt) | HelpAge-Ethiopia-transparent-Logo.png
+i13 | y=7 | 1440x899 | main background | (no alt) | IMG_5673-scaled.jpg
+i14 | y=906 | 720x450 | main background | (no alt) | IMG_5205-scaled.jpg
+i15 | y=2646 | 570x646 | main background | (no alt) | IMG_6232-scaled.jpeg
+i16 | y=5302 | 720x483 | main background | (no alt) | IMG_5205-scaled.jpg

@@ -1,0 +1,17 @@
+{
+ "site_id": "olami",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Faith-based network running programmes (mentorship, career, trips, campus antisemitism work) for young Jews: b18 and b26; borderline against the religious-outreach exclusion because b29 and b21 also carry Jewish learning."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Jewish outreach network whose main work is religious engagement of young Jews: b2 'We're a modern Jewish tribe!', b15 'grow spiritually every day', b21 'classic Jewish text study'.",
+    "excluded_as": "congregation"
+   }
+  }
+ }
+}

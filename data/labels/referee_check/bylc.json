@@ -1,18 +1,14 @@
 {
- "site_id": "bylc",
- "model": "Claude Sonnet",
- "decisions": {
-  "lead_frame": {
-   "choice": "B",
-   "reason": "s0 shows programme name 'OPD' and a slogan 'Let's connect, learn and grow as' with no concrete activity or problem."
-  },
-  "claim_reach": {
-   "choice": "A",
-   "reason": "b20 '72,329 Youth trained' counts people trained, which the codebook assigns to ev_activity_numbers, not claim_reach."
-  },
-  "primary_cta": {
-   "choice": "A",
-   "reason": "s0 hero has no button and the outlined 'BYLCx' (l7) is a sub-brand link in the header, not a main action."
+  "site_id": "bylc",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_org_people": {
+      "choice": "A",
+      "reason": "b23 '37' with s1 'Youth-led ventures funded and mentored' counts organisations the organisation supports, which the definition includes."
+    },
+    "children_pictured": {
+      "choice": "A",
+      "reason": "s1, 'Developing Changemakers' collage, top-left tile shows young children seated on the floor with volunteers."
+    }
   }
- }
 }

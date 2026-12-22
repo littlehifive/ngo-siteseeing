@@ -1,0 +1,78 @@
+{
+ "site_id": "oysc",
+ "disputes": {
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "or simply sharing the cause",
+      "valid": true,
+      "y": 719,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Donate ♥",
+      "valid": true,
+      "y": 128,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Join Us",
+      "valid": true,
+      "y": 875,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "crowd of volunteers in OYSC shirts and men in uniform gathered around a table",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "volunteers in 'VOLUNTEER' T-shirts handing out supplies from boxes to a crowd including uniformed men",
+      "valid": true,
+      "y": 20,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

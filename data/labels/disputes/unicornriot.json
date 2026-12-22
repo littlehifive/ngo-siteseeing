@@ -1,0 +1,32 @@
+{
+ "site_id": "unicornriot",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three large featured-story photos across the middle of the screen, below a thin media-gallery slider strip with arrows",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "strip of five video thumbnails with previous/next arrows above three large story photos",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

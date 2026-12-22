@@ -1,0 +1,1415 @@
+{
+ "site_id": "aakss",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery charity: b82 describes helicopters and crews that bring the hospital to the scene, funded by donations (b24).",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded service-delivery charity: b15 'We’re your local air ambulance charity' and b24 shows 90% of income from donations and fundraising.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Help Fuel EveryMission this Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 243,
+      "box": {
+       "x": 110,
+       "y": 243,
+       "w": 725,
+       "h": 269
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Help Fuel EveryMission this Christmas.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Help Fuel EveryMission this Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 243,
+      "box": {
+       "x": 110,
+       "y": 243,
+       "w": 725,
+       "h": 269
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "headline reads 'Help Fuel Every Lifesaving Mission this Christmas.' across three lines at left; 'Lifesaving' is a separate element (b13) set inside b12",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Help Fuel Every Lifesaving Mission this Christmas.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Help Fuel EveryMission this Christmas."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "We’re here for millions across Kent, Surrey and Sussex.",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b80",
+      "quote": "stories from our patients and their families",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 537,
+       "y": 3865,
+       "w": 354,
+       "h": 79
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b82",
+      "quote": "the helicopters and crews that bring the hospital to the scene and save lives every day",
+      "valid": true,
+      "kind": "text",
+      "y": 3864,
+      "box": {
+       "x": 943,
+       "y": 3864,
+       "w": 357,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "We’re your local air ambulance charity.",
+      "valid": true,
+      "kind": "text",
+      "y": 590,
+      "box": {
+       "x": 110,
+       "y": 590,
+       "w": 719,
+       "h": 75
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b78",
+      "quote": "Every day we respond to 8 emergency calls on average",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b82",
+      "quote": "the helicopters and crews that bring the hospital to the scene",
+      "valid": true,
+      "kind": "text",
+      "y": 3864,
+      "box": {
+       "x": 943,
+       "y": 3864,
+       "w": 357,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo reads Air Ambulance Charity Kent Surrey Sussex",
+      "valid": true,
+      "kind": "image",
+      "y": 66,
+      "box": {
+       "x": 95,
+       "y": 66,
+       "w": 195,
+       "h": 92
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b78",
+      "quote": "across Kent, Surrey and Sussex",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo in the header reads 'Air Ambulance Charity Kent Surrey Sussex'",
+      "valid": true,
+      "kind": "image",
+      "y": 66,
+      "box": {
+       "x": 95,
+       "y": 66,
+       "w": 195,
+       "h": 92
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b78",
+      "quote": "across Kent, Surrey and Sussex",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b75",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 3415,
+      "box": {
+       "x": 644,
+       "y": 3415,
+       "w": 152,
+       "h": 37
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b76",
+      "quote": "An end to preventable loss of life from medical emergency",
+      "valid": true,
+      "kind": "text",
+      "y": 3467,
+      "box": {
+       "x": 506,
+       "y": 3467,
+       "w": 427,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b75",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 3415,
+      "box": {
+       "x": 644,
+       "y": 3415,
+       "w": 152,
+       "h": 37
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b76",
+      "quote": "An end to preventable loss of life from medical emergency",
+      "valid": true,
+      "kind": "text",
+      "y": 3467,
+      "box": {
+       "x": 506,
+       "y": 3467,
+       "w": 427,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Help Fuel Every",
+      "valid": true,
+      "kind": "text",
+      "y": 243,
+      "box": {
+       "x": 110,
+       "y": 243,
+       "w": 725,
+       "h": 269
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Helicopter fuel costs have doubled since last Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 545,
+      "box": {
+       "x": 110,
+       "y": 545,
+       "w": 539,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Help Fuel EveryMission this Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 243,
+      "box": {
+       "x": 110,
+       "y": 243,
+       "w": 725,
+       "h": 269
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Helicopter fuel costs have doubled since last Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 545,
+      "box": {
+       "x": 110,
+       "y": 545,
+       "w": 539,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "annual running cost",
+      "valid": true,
+      "kind": "text",
+      "y": 960,
+      "box": {
+       "x": 232,
+       "y": 960,
+       "w": 173,
+       "h": 24
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "£21.1M",
+      "span": [
+       "b18",
+       "b19",
+       "b20"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 872,
+      "box": {
+       "x": 186,
+       "y": 872,
+       "w": 265,
+       "h": 84
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "annual running cost",
+      "valid": true,
+      "kind": "text",
+      "y": 960,
+      "box": {
+       "x": 232,
+       "y": 960,
+       "w": 173,
+       "h": 24
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "Discover how your local air ambulance saves lives",
+      "valid": true,
+      "kind": "text",
+      "y": 1322,
+      "box": {
+       "x": 357,
+       "y": 1322,
+       "w": 726,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b31",
+      "quote": "Saving Lives when Every Second Counts",
+      "valid": true,
+      "kind": "text",
+      "y": 1761,
+      "box": {
+       "x": 207,
+       "y": 1761,
+       "w": 405,
+       "h": 86
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b82",
+      "quote": "bring the hospital to the scene and save lives every day",
+      "valid": true,
+      "kind": "text",
+      "y": 3864,
+      "box": {
+       "x": 943,
+       "y": 3864,
+       "w": 357,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "Every day we respond to 8 emergency calls on average",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "Every day we respond to 8 emergency calls on average",
+      "valid": true,
+      "kind": "text",
+      "y": 3865,
+      "box": {
+       "x": 130,
+       "y": 3865,
+       "w": 362,
+       "h": 139
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l2",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": -2,
+      "box": {
+       "x": 1070,
+       "y": -2,
+       "w": 133,
+       "h": 54
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "text",
+      "y": 692,
+      "box": {
+       "x": 406,
+       "y": 692,
+       "w": 147,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l2",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": -2,
+      "box": {
+       "x": 1070,
+       "y": -2,
+       "w": 133,
+       "h": 54
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l18",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 684,
+      "box": {
+       "x": 385,
+       "y": 684,
+       "w": 189,
+       "h": 41
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b94",
+      "quote": "Choose an amount to give",
+      "valid": true,
+      "kind": "text",
+      "y": 4842,
+      "box": {
+       "x": 565,
+       "y": 4842,
+       "w": 217,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "Help save lives at an event.",
+      "valid": true,
+      "kind": "text",
+      "y": 1599,
+      "box": {
+       "x": 730,
+       "y": 1599,
+       "w": 368,
+       "h": 34
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b87",
+      "quote": "Volunteer for us",
+      "valid": true,
+      "kind": "text",
+      "y": 4470,
+      "box": {
+       "x": 537,
+       "y": 4470,
+       "w": 232,
+       "h": 37
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "Help save lives at an event.",
+      "valid": true,
+      "kind": "text",
+      "y": 1599,
+      "box": {
+       "x": 730,
+       "y": 1599,
+       "w": 368,
+       "h": 34
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b85",
+      "quote": "Fundraise for us",
+      "valid": true,
+      "kind": "text",
+      "y": 4471,
+      "box": {
+       "x": 130,
+       "y": 4471,
+       "w": 231,
+       "h": 37
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b87",
+      "quote": "Volunteer for us",
+      "valid": true,
+      "kind": "text",
+      "y": 4470,
+      "box": {
+       "x": 537,
+       "y": 4470,
+       "w": 232,
+       "h": 37
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l70",
+      "quote": "Join E-newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 5293,
+      "box": {
+       "x": 387,
+       "y": 5293,
+       "w": 141,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l70",
+      "quote": "Join E-newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 5293,
+      "box": {
+       "x": 387,
+       "y": 5293,
+       "w": 141,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "text",
+      "y": 692,
+      "box": {
+       "x": 406,
+       "y": 692,
+       "w": 147,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l18",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 684,
+      "box": {
+       "x": 385,
+       "y": 684,
+       "w": 189,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE NOW"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "text",
+      "y": 692,
+      "box": {
+       "x": 406,
+       "y": 692,
+       "w": 147,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Help Fuel EveryMission this Christmas.",
+      "valid": true,
+      "kind": "text",
+      "y": 243,
+      "box": {
+       "x": 110,
+       "y": 243,
+       "w": 725,
+       "h": 269
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l18",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 684,
+      "box": {
+       "x": 385,
+       "y": 684,
+       "w": 189,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-bleed darkened photo of two aircrew in flight suits walking toward a helicopter, snow overlay",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "full-width black-and-white photo of two crew members walking towards a helicopter, with falling snowflakes overlaid",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "aircrew in flight suits beside the KSS helicopter",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "air ambulance crew in flight suits carrying kit to a KSS helicopter",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "two aircrew walking toward a helicopter",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "hero photo of two crew members walking to a helicopter",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "Book a talk slide: a speaker in a red KSS shirt addressing an audience",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s2",
+      "note": "a young boy modelling the Kids Graffiti Heli T-shirt in the shop carousel",
+      "valid": true,
+      "kind": "segment",
+      "y": 2700,
+      "box": {
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "shop product photo of a young boy modelling the kids' helicopter T-shirt",
+      "valid": true,
+      "kind": "image",
+      "y": 2561,
+      "box": {
+       "x": 940,
+       "y": 2561,
+       "w": 380,
+       "h": 380
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Seasonal appeal tied to a cost pressure (fuel costs doubled), with falling-snow animation over the hero.",
+   "Shop with add-to-cart forms and prices is embedded in the homepage, an unusual amount of retail for a charity.",
+   "An embedded give-once or give-monthly form with preset amounts and a stated use for £47 sits at the bottom.",
+   "Stats bar leads with running cost and income share (90% from donations), framing the need for public giving."
+  ],
+  "coder_b": [
+   "A stats band directly under the hero gives the annual running cost, the area covered (7,390 km²) and the share of income from donations; area in km² has no code.",
+   "The '90% income from donations and fundraising' figure is an income split, not an expense split, so it was not coded as financials.",
+   "A working shop carousel with prices, size pickers and Add to Cart buttons sits in the middle of the homepage.",
+   "The homepage ends with an embedded donation widget (give once or monthly, preset amounts, '£47 could help to fuel one of our AW169 helicopters').",
+   "Patient stories are promised in link text ('hear powerful patient stories') but no individual patient is shown or quoted on the page.",
+   "The hero is a seasonal appeal tied to a cost increase ('Helicopter fuel costs have doubled since last Christmas')."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

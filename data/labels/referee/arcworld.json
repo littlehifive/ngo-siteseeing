@@ -1,11 +1,26 @@
 {
-  "site_id": "arcworld",
-  "model": "Claude Opus",
-  "decisions": {
-    "headline": {"choice": "A", "reason": "In s0 the largest text is 'ARC Alliance of Religions and Conservation', drawn on the hero banner image i1 (not a nav logo); 'What is ARC?' (b8) is a small 16px sidebar heading."},
-    "lead_frame": {"choice": "A", "reason": "The hero is the organisation's name over a mountain photo, and the 'What is ARC?' box beside it introduces who ARC is, so the first screen leads with identity."},
-    "outcome_claim": {"choice": "B", "reason": "b24 credits the Cambodian government with creating the sanctuary, and ARC only 'supported' the community forest, so no change in people's lives is attributed to ARC's work."},
-    "endorsement": {"choice": "B", "reason": "b33-b34 feature a quote from UN Secretary-General Ban Ki-moon, given at ARC's Windsor Celebration, praising the faith communities' role that ARC promotes; it is a notable person's endorsement."},
-    "children_pictured": {"choice": "B", "reason": "i21 ('The younger generation') clearly shows young schoolchildren in red uniforms reading."}
+ "site_id": "arcworld",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "ev_story": {
+   "choice": "A",
+   "reason": "b20 is a news teaser about a conservationist, not a person ARC serves."
+  },
+  "ev_outcome_numbers": {
+   "choice": "B",
+   "reason": "b24 30,000 ha is a government-created sanctuary, not an outcome attributed to ARC."
+  },
+  "endorsement": {
+   "choice": "A",
+   "reason": "b33/b34 UN quote praises faith communities, not ARC."
+  },
+  "hero_media": {
+   "choice": "B",
+   "reason": "s0: banner covers well under a third of the first screen; the rest is text."
+  },
+  "children_pictured": {
+   "choice": "B",
+   "reason": "i21 thumbnail shows schoolgirls in red uniforms (s1 enlarged)."
   }
+ }
 }

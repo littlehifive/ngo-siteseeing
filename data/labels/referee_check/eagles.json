@@ -1,0 +1,30 @@
+{
+  "site_id": "eagles",
+  "model": "Claude Haiku",
+  "decisions": {
+    "headline": {
+      "choice": "uncertain",
+      "reason": "'Donate!' (b8) is a header button and 'Click here for the latest news and updates' (b9) is a bare link label, so the codebook may give null, and neither answer is clearly the headline."
+    },
+    "lead_frame": {
+      "choice": "A",
+      "reason": "The holiday notice is never the lead, so the first message after it is the news link (b9), which is news; the header Donate! button does not decide the lead."
+    },
+    "ev_story": {
+      "choice": "B",
+      "reason": "b11 'Learn more about Lincoln and our mission...' names an individual animal, which the codebook counts as a story for an animal charity."
+    },
+    "primary_cta": {
+      "choice": "B",
+      "reason": "The 'Donate!' image button (b8, s0) is the most prominent button on the first screen and the hero has no button, so donate is the dominant call to action."
+    },
+    "hero_media": {
+      "choice": "B",
+      "reason": "s0 shows the eagle photo running from about y 485 to the fold, roughly a third of the first screen, so the photo dominates; A's quarter estimate is too low."
+    },
+    "people_pictured": {
+      "choice": "A",
+      "reason": "i3, the Dollywood banner (y 2435), is a photograph showing people riding a roller coaster."
+    }
+  }
+}

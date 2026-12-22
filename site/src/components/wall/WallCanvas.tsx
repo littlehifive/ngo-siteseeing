@@ -9,11 +9,13 @@ import type { Application, Container, Graphics } from "pixi.js";
 import gsap from "gsap";
 import { asset } from "@/lib/asset";
 import { POSITION_SHORT } from "@/lib/format";
-import type { Tile, WallMode } from "@/lib/types";
+import type { Atlas, Tile, WallMode } from "@/lib/types";
 import { computeLayout, TILE_H, TILE_W, type CodeInfo, type GroupLabel, type Slot } from "./layout";
 
 interface Props {
   tiles: Tile[];
+  /** one image holding every thumbnail; without it each thumbnail loads on its own */
+  atlas?: Atlas | null;
   mode: WallMode;
   info: Record<string, CodeInfo>;
   highlight?: { code: string; values: string[] } | null;
@@ -26,7 +28,7 @@ interface TileObj {
   ph: Graphics;
 }
 
-export default function WallCanvas({ tiles, mode, info, highlight, focusCode }: Props) {
+export default function WallCanvas({ tiles, atlas, mode, info, highlight, focusCode }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   const appRef = useRef<Application | null>(null);
   const objsRef = useRef<Map<string, TileObj>>(new Map());
@@ -90,6 +92,34 @@ export default function WallCanvas({ tiles, mode, info, highlight, focusCode }: 
       }
       setReady(true);
 
+      const addSprite = (id: string, tex: import("pixi.js").Texture) => {
+        const o = objsRef.current.get(id);
+        if (!o) return;
+        const s = new PIXI.Sprite(tex);
+        s.width = TILE_W;
+        s.height = TILE_H;
+        s.alpha = 0;
+        o.c.addChild(s);
+        gsap.to(s, { alpha: 1, duration: reduce.current ? 0 : 0.5, delay: reduce.current ? 0 : Math.random() * 0.6 });
+      };
+
+      // One atlas texture for every tile when the export wrote one.
+      if (atlas) {
+        try {
+          const sheet = await PIXI.Assets.load(asset(atlas.src));
+          if (cancelled) return;
+          for (const t of tiles) {
+            const i = atlas.index[t.id];
+            if (i === undefined) continue;
+            const frame = new PIXI.Rectangle((i % atlas.cols) * atlas.w, Math.floor(i / atlas.cols) * atlas.h, atlas.w, atlas.h);
+            addSprite(t.id, new PIXI.Texture({ source: sheet.source, frame }));
+          }
+          return;
+        } catch {
+          /* fall back to single thumbnails */
+        }
+      }
+
       // Load thumbnails progressively; tiles show their dominant colour until then.
       const queue = [...tiles];
       const worker = async () => {
@@ -98,14 +128,7 @@ export default function WallCanvas({ tiles, mode, info, highlight, focusCode }: 
           try {
             const tex = await PIXI.Assets.load(asset(t.thumb));
             if (cancelled) return;
-            const o = objsRef.current.get(t.id);
-            if (!o) continue;
-            const s = new PIXI.Sprite(tex);
-            s.width = TILE_W;
-            s.height = TILE_H;
-            s.alpha = 0;
-            o.c.addChild(s);
-            gsap.to(s, { alpha: 1, duration: reduce.current ? 0 : 0.5 });
+            addSprite(t.id, tex);
           } catch {
             /* keep the colour placeholder */
           }
@@ -197,9 +220,15 @@ export default function WallCanvas({ tiles, mode, info, highlight, focusCode }: 
     return `${ci?.label ?? focusCode}: ${opt?.label ?? v}`;
   })();
 
+  const labelTotal = labels.reduce((t, l) => t + l.count, 0);
+  const share = (n: number) => {
+    const v = (100 * n) / Math.max(1, labelTotal);
+    return n > 0 && v < 1 ? "<1%" : `${Math.round(v)}%`;
+  };
+
   return (
     <div ref={hostRef} className="absolute inset-0 overflow-hidden" aria-hidden="false">
-      {/* Group labels, positioned in canvas space */}
+      {/* Group labels, positioned in canvas space: share of the wall */}
       {labels.map((l) => (
         <div
           key={`${l.key}-${l.orient}`}
@@ -208,12 +237,16 @@ export default function WallCanvas({ tiles, mode, info, highlight, focusCode }: 
         >
           {l.orient === "below" ? (
             <div className="border-t border-line pt-2">
-              <div className={`font-mono text-2xl leading-none tnum ${l.accent ? "text-accent" : "text-ink"}`}>{l.count}</div>
+              <div className={`font-mono text-2xl leading-none tnum ${l.accent ? "text-accent" : "text-ink"}`}>
+                {share(l.count)}
+              </div>
               <div className="mt-1 text-[13px] leading-snug text-muted">{l.text}</div>
             </div>
           ) : (
             <div>
-              <div className={`font-mono text-lg leading-none tnum ${l.accent ? "text-accent" : "text-ink"}`}>{l.count}</div>
+              <div className={`font-mono text-lg leading-none tnum ${l.accent ? "text-accent" : "text-ink"}`}>
+                {share(l.count)}
+              </div>
               <div className="mt-1 text-[11px] leading-tight text-muted">{l.text}</div>
             </div>
           )}

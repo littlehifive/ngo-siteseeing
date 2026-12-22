@@ -6,9 +6,10 @@
 - meta description: It’s not just about mobilising finance for nature – it’s about aligning global finance with nature positive and equitable outcomes.
 - html lang: en-US
 - page height: 7086 px (first screen is y < 900)
-- captured: 2026-12-22T00:01:18+00:00
+- captured: 2026-12-22T04:03:17+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 19 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/naturefinance/seg/)
 
@@ -66,23 +67,21 @@ b38 | y=5322 | 13px h6 main ->l25 | Opinion
 b39 | y=5346 | 24px h4 main ->l25 | The bioeconomy currently has a seat at the wrong table
 b40 | y=5523 | 20px main ->l25 | Read more
 b41 | y=6188 | 70px h6 footer | Stay up to date
-b42 | y=6329 | 16px footer | Email address*
-b43 | y=6436 | 15px footer | Email Address
-b44 | y=6453 | 16px footer | Name*
-b45 | y=6552 | 15px footer | First Name
-b46 | y=6552 | 15px footer | Last Name
-b47 | y=6585 | 54px footer ->l26 | Go
-b48 | y=6813 | 20px footer | Our use of Fibonacci sequence imagery is inspired by the association of this unique ratio with the maintenance of balance, and its appearance everywhere in nature- from the arrangement of leaves on a stem to atoms, uncurling ferns, hurricanes and celestial bodies.
-b49 | y=6800 | 20px footer ->l27 | About us
-b50 | y=6840 | 20px footer ->l28 | Our work
-b51 | y=6880 | 20px footer ->l29 | Resources
-b52 | y=6920 | 20px footer ->l30 | News and events
-b53 | y=6800 | 20px footer ->l31 | Contact
-b54 | y=6840 | 20px footer ->l32 | Careers
-b55 | y=6880 | 20px footer ->l33 | LinkedIn
-b56 | y=6920 | 20px footer ->l34 | Privacy policy
-b57 | y=7013 | 20px footer | © NatureFinance 2026
-b58 | y=7013 | 20px footer | Site by Jory & Co
+b42 | y=6436 | 15px footer | Email Address
+b43 | y=6552 | 15px footer | First Name
+b44 | y=6552 | 15px footer | Last Name
+b45 | y=6585 | 54px footer ->l26 | Go
+b46 | y=6813 | 20px footer | Our use of Fibonacci sequence imagery is inspired by the association of this unique ratio with the maintenance of balance, and its appearance everywhere in nature- from the arrangement of leaves on a stem to atoms, uncurling ferns, hurricanes and celestial bodies.
+b47 | y=6800 | 20px footer ->l27 | About us
+b48 | y=6840 | 20px footer ->l28 | Our work
+b49 | y=6880 | 20px footer ->l29 | Resources
+b50 | y=6920 | 20px footer ->l30 | News and events
+b51 | y=6800 | 20px footer ->l31 | Contact
+b52 | y=6840 | 20px footer ->l32 | Careers
+b53 | y=6880 | 20px footer ->l33 | LinkedIn
+b54 | y=6920 | 20px footer ->l34 | Privacy policy
+b55 | y=7013 | 20px footer | © NatureFinance 2026
+b56 | y=7013 | 20px footer | Site by Jory & Co
 
 ## Links and buttons
 

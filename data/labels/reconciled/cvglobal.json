@@ -4,14 +4,17 @@
  "b_is": "coder_a",
  "scope": {
   "coder_a": {
-   "in_scope": true,
-   "reason": "Faith-based nonprofit ministry: title 'A nonprofit international Christian ministry', b30 free evangelism resources for churches; borderline because it produces resources rather than delivering aid."
+   "in_scope": false,
+   "reason": "Evangelism ministry: b7 and b10 say its work is equipping churches to share Jesus, and the title calls it a Christian ministry.",
+   "excluded_as": "congregation"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Religious evangelism ministry rather than a social-impact NGO: b26 'Equipping the church to share Jesus with everyone' and b30 describe free evangelism resources for churches, and the page has no donation ask."
+   "reason": "Ministry whose main work is evangelism: b7 'Equipping the church to share Jesus with everyone' and b10 'introducing people to Jesus'.",
+   "excluded_as": "congregation"
   },
-  "status": "dispute"
+  "status": "agreed",
+  "in_scope": false
  },
  "codes": {
   "headline": {
@@ -19,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b7",
       "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
@@ -40,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b7",
       "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
@@ -65,8 +68,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
-      "quote": "Equipping the church",
+      "ref": "b7",
+      "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
       "y": 182,
@@ -77,20 +80,6 @@
        "h": 268
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b46",
-      "quote": "How to share the gospel with Hindus",
-      "valid": true,
-      "kind": "text",
-      "y": 2760,
-      "box": {
-       "x": 966,
-       "y": 2760,
-       "w": 402,
-       "h": 29
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -100,7 +89,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
+      "ref": "b6",
       "quote": "Free evangelism resources for the global church",
       "valid": true,
       "kind": "text",
@@ -114,7 +103,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
+      "ref": "b11",
       "quote": "for churches and individuals worldwide",
       "valid": true,
       "kind": "text",
@@ -140,7 +129,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
+      "ref": "b8",
       "quote": "Videos, courses, articles, and tools. All free.",
       "valid": true,
       "kind": "text",
@@ -161,21 +150,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Free evangelism resources for the global church",
-      "valid": true,
-      "kind": "text",
-      "y": 155,
-      "box": {
-       "x": 54,
-       "y": 155,
-       "w": 342,
-       "h": 19
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b27",
+      "ref": "b8",
       "quote": "Videos, courses, articles, and tools. All free.",
       "valid": true,
       "kind": "text",
@@ -189,7 +164,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
+      "ref": "b11",
       "quote": "CV provides free evangelism resources, including videos, training courses, articles, and digital tools",
       "valid": true,
       "kind": "text",
@@ -215,56 +190,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l9",
-      "quote": "Uzbekistan",
-      "valid": true,
-      "kind": "link",
-      "y": 84,
-      "box": {
-       "x": 268,
-       "y": 84,
-       "w": 79,
-       "h": 30
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b85",
-      "quote": "Ayaan | Somalia",
-      "valid": true,
-      "kind": "text",
-      "y": 8529,
-      "box": {
-       "x": 54,
-       "y": 8529,
-       "w": 114,
-       "h": 19
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b8",
-      "quote": "Uzbekistan",
-      "valid": true,
-      "kind": "text",
-      "y": 90,
-      "box": {
-       "x": 268,
-       "y": 90,
-       "w": 79,
-       "h": 19
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b49",
+      "ref": "b30",
       "quote": "How to share the gospel in Uzbekistan",
       "valid": true,
       "kind": "text",
@@ -278,7 +204,7 @@
       "position": "lower"
      },
      {
-      "ref": "b85",
+      "ref": "b66",
       "quote": "Ayaan | Somalia",
       "valid": true,
       "kind": "text",
@@ -293,11 +219,60 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "How to share the gospel in Uzbekistan",
+      "valid": true,
+      "kind": "text",
+      "y": 3172,
+      "box": {
+       "x": 54,
+       "y": 3172,
+       "w": 417,
+       "h": 29
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b66",
+      "quote": "Ayaan | Somalia",
+      "valid": true,
+      "kind": "text",
+      "y": 8529,
+      "box": {
+       "x": 54,
+       "y": 8529,
+       "w": 114,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b74",
+      "quote": "Musa | Nigeria",
+      "valid": true,
+      "kind": "text",
+      "y": 8620,
+      "box": {
+       "x": 1134,
+       "y": 8620,
+       "w": 155,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "mission_statement": {
    "coder_a": {
@@ -321,7 +296,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b7",
       "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
@@ -341,7 +316,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b7",
       "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
@@ -355,7 +330,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b27",
+      "ref": "b8",
       "quote": "Videos, courses, articles, and tools. All free.",
       "valid": true,
       "kind": "text",
@@ -466,70 +441,26 @@
   "outcome_claim": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b83",
-      "quote": "Real stories. Real lives. Real transformation.",
-      "valid": true,
-      "kind": "text",
-      "y": 7450,
-      "box": {
-       "x": 484,
-       "y": 7450,
-       "w": 471,
-       "h": 29
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b29",
-      "quote": "We create impact by introducing people to Jesus",
-      "valid": true,
-      "kind": "text",
-      "y": 819,
-      "box": {
-       "x": 54,
-       "y": 819,
-       "w": 967,
-       "h": 213
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b83",
-      "quote": "Real stories. Real lives. Real transformation.",
-      "valid": true,
-      "kind": "text",
-      "y": 7450,
-      "box": {
-       "x": 484,
-       "y": 7450,
-       "w": 471,
-       "h": 29
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "ev_story": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b85",
+      "ref": "b66",
       "quote": "Ayaan | Somalia",
       "valid": true,
       "kind": "text",
@@ -543,16 +474,16 @@
       "position": "lower"
      },
      {
-      "ref": "l54",
+      "ref": "b70",
       "quote": "Hadi | Indonesia",
       "valid": true,
-      "kind": "link",
-      "y": 8591,
+      "kind": "text",
+      "y": 8620,
       "box": {
-       "x": 54,
-       "y": 8591,
-       "w": 432,
-       "h": 108
+       "x": 234,
+       "y": 8620,
+       "w": 173,
+       "h": 29
       },
       "position": "lower"
      }
@@ -564,21 +495,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b67",
-      "quote": "Learn how one gamer found Christ in a video game",
-      "valid": true,
-      "kind": "text",
-      "y": 5678,
-      "box": {
-       "x": 608,
-       "y": 5678,
-       "w": 756,
-       "h": 49
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b85",
+      "ref": "b66",
       "quote": "Ayaan | Somalia",
       "valid": true,
       "kind": "text",
@@ -592,7 +509,21 @@
       "position": "lower"
      },
      {
-      "ref": "l54",
+      "ref": "i14",
+      "note": "large video still of a young woman in a hijab holding a Quran, play button, captioned 'Ayaan | Somalia' under 'Real stories. Real lives.'",
+      "valid": true,
+      "kind": "image",
+      "y": 7623,
+      "box": {
+       "x": 54,
+       "y": 7623,
+       "w": 1332,
+       "h": 888
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l28",
       "quote": "Hadi | Indonesia",
       "valid": true,
       "kind": "link",
@@ -788,7 +719,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l80",
+      "ref": "l54",
       "quote": "Newsletter",
       "valid": true,
       "kind": "link",
@@ -809,7 +740,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l80",
+      "ref": "l54",
       "quote": "Newsletter",
       "valid": true,
       "kind": "link",
@@ -835,7 +766,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l27",
+      "ref": "l8",
       "quote": "Get started",
       "valid": true,
       "kind": "link",
@@ -856,7 +787,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l27",
+      "ref": "l8",
       "quote": "Get started",
       "valid": true,
       "kind": "link",
@@ -866,20 +797,6 @@
        "y": 520,
        "w": 149,
        "h": 46
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b27",
-      "quote": "Start exploring today.",
-      "valid": true,
-      "kind": "text",
-      "y": 459,
-      "box": {
-       "x": 54,
-       "y": 459,
-       "w": 523,
-       "h": 22
       },
       "position": "first_screen"
      }
@@ -896,41 +813,55 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "equipping the church to do the same",
+      "ref": "b7",
+      "quote": "Equipping the church to share Jesus with everyone",
       "valid": true,
       "kind": "text",
-      "y": 819,
+      "y": 182,
       "box": {
        "x": 54,
-       "y": 819,
-       "w": 967,
-       "h": 213
+       "y": 182,
+       "w": 992,
+       "h": 268
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "Videos, courses, articles, and tools. All free.",
+      "valid": true,
+      "kind": "text",
+      "y": 459,
+      "box": {
+       "x": 54,
+       "y": 459,
+       "w": 523,
+       "h": 22
       },
       "position": "first_screen"
      }
     ],
-    "value": "supporters"
+    "value": "institutions"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b30",
-      "quote": "CV provides free evangelism resources, including videos, training courses, articles, and digital tools, for churches and individuals worldwide.",
+      "ref": "b8",
+      "quote": "Videos, courses, articles, and tools. All free. Start exploring today.",
       "valid": true,
       "kind": "text",
-      "y": 1048,
+      "y": 459,
       "box": {
        "x": 54,
-       "y": 1048,
-       "w": 1118,
+       "y": 459,
+       "w": 523,
        "h": 22
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b96",
+      "ref": "b77",
       "quote": "Create an account and get access to our extensive library of free downloadable content.",
       "valid": true,
       "kind": "text",
@@ -1005,7 +936,7 @@
     "evidence": [
      {
       "ref": "i21",
-      "note": "autoplaying background video of glowing particles",
+      "note": "full-bleed autoplaying background video of glowing particle city; s0 shows it behind the headline",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1025,7 +956,7 @@
     "evidence": [
      {
       "ref": "i21",
-      "note": "full-width autoplaying background video behind the headline",
+      "note": "full-width autoplaying background video behind the headline, top two-thirds of s0",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1049,7 +980,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "abstract glowing dots and light streaks on black, no people",
+      "note": "abstract dark particle and light-streak animation behind white headline",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1069,7 +1000,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "abstract glowing particle render of city blocks on black, filling the hero",
+      "note": "abstract point-cloud rendering of light particles in dark space behind the headline, no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1093,7 +1024,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "person walking against a purple wall",
+      "note": "person walking against a purple wall (Gen Z hub card)",
       "valid": true,
       "kind": "image",
       "y": 2476,
@@ -1107,7 +1038,7 @@
      },
      {
       "ref": "i14",
-      "note": "woman in hijab, video still",
+      "note": "young woman in hijab holding a book, story video",
       "valid": true,
       "kind": "image",
       "y": 7623,
@@ -1128,7 +1059,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "person walking past a purple wall (Gen Z activation hub card)",
+      "note": "photo of a person walking against a purple wall (Gen Z activation hub card)",
       "valid": true,
       "kind": "image",
       "y": 2476,
@@ -1142,7 +1073,7 @@
      },
      {
       "ref": "i5",
-      "note": "woman in an orange saree sitting in a corridor",
+      "note": "photo of a woman in an orange saree sitting in a corridor",
       "valid": true,
       "kind": "image",
       "y": 2476,
@@ -1156,7 +1087,7 @@
      },
      {
       "ref": "i14",
-      "note": "large video still of a young woman in a pink hijab holding a Quran (Ayaan, Somalia)",
+      "note": "video still of a young woman in a hijab holding a Quran",
       "valid": true,
       "kind": "image",
       "y": 7623,
@@ -1213,18 +1144,18 @@
  },
  "observations": {
   "coder_a": [
-   "No donation ask anywhere; the main conversion is a free account sign-up and library access.",
-   "The audience is the church and individual Christians who evangelise; the people reached (Hindus, Buddhists, Gen Z) are named as targets of evangelism rather than as beneficiaries.",
-   "Impact is stated only as 'Real transformation' with unnamed-outcome video testimonies (Ayaan, Hadi, Uma, Musa), no numbers.",
-   "A country-search map invites visitors to look up 'evangelistic opportunities' by country.",
-   "Hero is an abstract autoplaying video with a gradient statement block below it; there are no stats, ratings or funders."
+   "The organisation is a ministry that gives evangelism resources to churches; every call to action is to learn, browse or sign in, with no donation ask anywhere on the page.",
+   "Content is organised as 'Activation Hubs' by target religious or demographic group (Hindus, Buddhists, Gen Z, Uzbekistan), which names who is to be evangelised rather than who is served.",
+   "Full-screen black theme with a neon gradient impact statement; story video 'Every. Single. One.' features converts by first name and country.",
+   "A country search map invites visitors to find 'evangelistic opportunities' by country."
   ],
   "coder_b": [
-   "Scope call: a registered charity, but its work is evangelism resources for churches, not social-impact programmes, and it has no donate button. Coded out of scope; the codebook's religious exclusion names only congregations, so evangelism ministries need an explicit rule.",
-   "The audience is practitioners (churches, Christians who evangelise): the page is a free content library with account sign-up, closer to a publisher or platform than to a charity appeal.",
-   "Target groups appear as evangelism audiences ('How to share the gospel with Hindus', 'with Buddhists', 'with Gen Z'), which are not the people served; I coded says_who from 'the global church' instead.",
-   "A country search tool ('Search for a country to find information on evangelistic opportunities') and a monthly prayer network are recurring engagement features no code covers.",
-   "Named video testimonies (Ayaan, Hadi, Uma, Musa) carry only name and country, no visible quote, so beneficiary_voice is false; Uma looks teenage or older."
+   "The homepage is a resource library for Christians rather than an appeal: content types (videos, courses, articles, tools) and a sign-in/account gate dominate, with no donation ask anywhere.",
+   "Audience segmentation is by evangelism target group: 'Activation Hubs' for sharing the gospel with Hindus, Buddhists, Gen Z and in Uzbekistan; target faiths and countries are framed as mission fields, not places served.",
+   "An interactive world-map search invites visitors to look up any country for 'evangelistic opportunities', a data product no code captures.",
+   "Named video stories (Ayaan | Somalia, Hadi, Uma, Musa) sit under 'Real stories. Real lives. Real transformation.', implying conversion outcomes without stating them; I did not count this slogan as an outcome claim.",
+   "A prayer app and monthly prayer network are offered as the main engagement besides content; I did not treat 'Join our prayer network' as volunteering or advocacy.",
+   "primary_audience was a close call between service_users (individual Christians using free resources) and institutions (churches); I chose service_users because the copy addresses individual users ('Start exploring today', 'Create an account')."
   ]
  },
  "models": {

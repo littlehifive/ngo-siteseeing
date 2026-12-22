@@ -6,7 +6,7 @@
 - meta description: Projet Jeune Leader works to ensure that every adolescent in Madagascar has essential knowledge, skills, and support through comprehensive sexuality education.
 - html lang: en
 - page height: 4358 px (first screen is y < 900)
-- captured: 2026-12-22T00:03:13+00:00
+- captured: 2026-12-22T04:04:58+00:00
 
 ## Segments (screenshots in data/raw/projetjeuneleader/seg/)
 
@@ -148,17 +148,15 @@ i6 | y=2774 | 153x115 | main img | (no alt) | dffd34_1c058c591824424aba34616fc30
 i7 | y=2774 | 153x115 | main img | (no alt) | 1da303_979992bef1044d958ffb6ade6008b9ed~mv2.png
 i8 | y=2774 | 153x115 | main img | (no alt) | dffd34_bd03efdf99074734a9c330ff86b59906~mv2.png
 i9 | y=2774 | 153x115 | main img | (no alt) | dffd34_9df4fdfebbcc476da448002441202005~mv2.jpg
-i10 | y=2774 | 153x115 | main img | (no alt) | dffd34_1b471385ec1f4d29842c805849c01d71~mv2.png
-i11 | y=2774 | 153x115 | main img | (no alt) | dffd34_91a1513b48304ffb97ec59f96f8d537d~mv2.jpg
-i12 | y=3138 | 296x222 | main img | Reflecting on our cRCT: How measuring our program’s impact made it even stronger | 1da303_830c69e399ef4eeb9356a015a2edb31b~mv2.jpeg
-i13 | y=3388 | 32x32 | main img | Writer: Axelle Bel | 1da303_eb47e199e7d040fabaf496cba08dc9ec~mv2.png
-i14 | y=3138 | 297x222 | main img | Comprehensive Sexuality Education in Private Schools: The Expansion Continues | dffd34_a2468228e33145d19e53342f343e2473~mv2.png
+i10 | y=3138 | 296x222 | main img | Reflecting on our cRCT: How measuring our program’s impact made it even stronger | 1da303_830c69e399ef4eeb9356a015a2edb31b~mv2.jpeg
+i11 | y=3388 | 32x32 | main img | Writer: Axelle Bel | 1da303_eb47e199e7d040fabaf496cba08dc9ec~mv2.png
+i12 | y=3138 | 297x222 | main img | Comprehensive Sexuality Education in Private Schools: The Expansion Continues | dffd34_a2468228e33145d19e53342f343e2473~mv2.png
+i13 | y=3388 | 32x32 | main img | Writer: Tahina Ramarolahy | 1da303_035e21f992c24e799a8c5bc1014c7bfa~mv2.png
+i14 | y=3138 | 296x222 | main img | Our CSE Program… at Home? What a New, Inclusive Model Could Look Like | dffd34_efa617f1f50d4be89f33ef028fbbcc12~mv2.png
 i15 | y=3388 | 32x32 | main img | Writer: Tahina Ramarolahy | 1da303_035e21f992c24e799a8c5bc1014c7bfa~mv2.png
-i16 | y=3138 | 296x222 | main img | Our CSE Program… at Home? What a New, Inclusive Model Could Look Like | dffd34_efa617f1f50d4be89f33ef028fbbcc12~mv2.png
-i17 | y=3388 | 32x32 | main img | Writer: Tahina Ramarolahy | 1da303_035e21f992c24e799a8c5bc1014c7bfa~mv2.png
-i18 | y=4133 | 108x40 | footer img ->l28 | Girls not Brides logo in monochrome white | Girls%20not%20Brides%20Logo%20-%20White.png
-i19 | y=4139 | 119x28 | footer img ->l29 | UNGEI logo logo in monochrome white | dffd34_199832a067994e24995ac85031a5f31b~mv2.png
-i20 | y=4109 | 67x71 | footer img ->l30 | PMNCH logo | PMNCH%20logo.png
-i21 | y=4214 | 76x77 | footer img ->l32 | Réseau SDSR logo in monochrome white | 74e502c5-7bd6-4d95-b4e9-0bf7ff3bac47_edi.png
-i22 | y=4220 | 87x71 | footer img ->l33 | Website Donor and Partner Logos (2).png | Website%20Donor%20and%20Partner%20Logos%20(2).png
-i23 | y=4192 | 149x121 | footer img ->l35 | Logo CHSAlliance membre en blanc.png | Logo%20CHSAlliance%20membre%20en%20blanc.png
+i16 | y=4133 | 108x40 | footer img ->l28 | Girls not Brides logo in monochrome white | Girls%20not%20Brides%20Logo%20-%20White.png
+i17 | y=4139 | 119x28 | footer img ->l29 | UNGEI logo logo in monochrome white | dffd34_199832a067994e24995ac85031a5f31b~mv2.png
+i18 | y=4109 | 67x71 | footer img ->l30 | PMNCH logo | PMNCH%20logo.png
+i19 | y=4214 | 76x77 | footer img ->l32 | Réseau SDSR logo in monochrome white | 74e502c5-7bd6-4d95-b4e9-0bf7ff3bac47_edi.png
+i20 | y=4220 | 87x71 | footer img ->l33 | Website Donor and Partner Logos (2).png | Website%20Donor%20and%20Partner%20Logos%20(2).png
+i21 | y=4192 | 149x121 | footer img ->l35 | Logo CHSAlliance membre en blanc.png | Logo%20CHSAlliance%20membre%20en%20blanc.png

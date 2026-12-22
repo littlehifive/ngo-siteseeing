@@ -1,0 +1,78 @@
+{
+ "site_id": "sierraleoneredcross",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "to serve the people of Sierra Leone",
+      "valid": true,
+      "y": 1419,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero photo failed to load (its alt text shows in the top-left corner); first screen is a dark blue gradient with white headline, two buttons and three stats",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "1440x700 hero image 'Red Cross volunteers providing humanitarian aid'; in s0 it did not render (broken-image alt text at top left over a blue-grey gradient), so coded from Images",
+      "valid": true,
+      "y": 80,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "graphic",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "blue-to-grey gradient field with type only; the intended photo is missing",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "alt text 'Red Cross volunteers providing humanitarian aid'",
+      "valid": true,
+      "y": 80,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

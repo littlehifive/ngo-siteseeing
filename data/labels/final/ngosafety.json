@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Humanitarian-support NGO: b6-b9 'An international NGO dedicated to humanitarian safety. We provide support to NGOs operating in insecure and conflict affected countries.'",
-   "coder_b": "Humanitarian service-delivery NGO: b9 'We provide support to NGOs operating in insecure and conflict affected countries' with field staff, incident data and analysis, registered as a non-profit foundation (b57)."
+   "coder_a": "Donor-funded international NGO providing safety data, analysis and training to other NGOs: b9 'We provide support to NGOs operating in insecure and conflict affected countries.'",
+   "coder_b": "Humanitarian service NGO that serves other organisations: b9 'We provide support to NGOs operating in insecure and conflict affected countries' through security data, analysis and field staff; not a membership body."
   }
  },
  "codes": {
@@ -15,25 +15,35 @@
    "evidence": [
     {
      "ref": "b6",
-     "quote": "An international",
+     "span": [
+      "b6",
+      "b7",
+      "b8"
+     ],
+     "quote": "An international NGO dedicated to humanitarian safety.",
      "kind": "text",
      "box": {
       "x": 80,
       "y": 330,
-      "w": 409,
-      "h": 64
+      "w": 518,
+      "h": 195
      },
      "position": "first_screen"
     },
     {
      "ref": "b6",
-     "quote": "An international",
+     "span": [
+      "b6",
+      "b7",
+      "b8"
+     ],
+     "quote": "An international NGO dedicated to humanitarian safety.",
      "kind": "text",
      "box": {
       "x": 80,
       "y": 330,
-      "w": 409,
-      "h": 64
+      "w": 518,
+      "h": 195
      },
      "position": "first_screen"
     }
@@ -131,20 +141,20 @@
      "position": "lower"
     },
     {
-     "ref": "i2",
-     "note": "dashboard screenshot showing 'Total security incidents affecting NGOs' with 'Afghanistan' selected and a map of Afghanistan",
-     "kind": "image",
+     "ref": "s1",
+     "note": "dashboard screenshot at top left of s1 shows INSO incident data titled 'By month in Afghanistan' and 'Incident density in Afghanistan'",
+     "kind": "segment",
      "box": {
-      "x": 63,
-      "y": 1559,
-      "w": 674,
-      "h": 505
+      "x": 0,
+      "y": 900,
+      "w": 1440,
+      "h": 1800
      },
      "position": "lower"
     },
     {
      "ref": "b46",
-     "quote": "How NGOs in Dadaab continue reaching refugee communities as funding falls",
+     "quote": "How NGOs in Dadaab continue reaching refugee communities",
      "kind": "text",
      "box": {
       "x": 522,
@@ -163,7 +173,7 @@
    "evidence": [
     {
      "ref": "b11",
-     "quote": "our mission is simple: to save lives.",
+     "quote": "Founded on humanitarian principles, our mission is simple: to save lives.",
      "kind": "text",
      "box": {
       "x": 80,
@@ -175,7 +185,7 @@
     },
     {
      "ref": "b11",
-     "quote": "our mission is simple: to save lives.",
+     "quote": "Founded on humanitarian principles, our mission is simple: to save lives.",
      "kind": "text",
      "box": {
       "x": 80,
@@ -193,25 +203,18 @@
    "evidence": [
     {
      "ref": "b6",
-     "quote": "An international",
+     "span": [
+      "b6",
+      "b7",
+      "b8"
+     ],
+     "quote": "An international NGO dedicated to humanitarian safety.",
      "kind": "text",
      "box": {
       "x": 80,
       "y": 330,
-      "w": 409,
-      "h": 64
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b9",
-     "quote": "We provide support to NGOs operating in insecure and conflict affected countries.",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 553,
-      "w": 458,
-      "h": 47
+      "w": 518,
+      "h": 195
      },
      "position": "first_screen"
     },
@@ -219,15 +222,16 @@
      "ref": "b6",
      "span": [
       "b6",
-      "b7"
+      "b7",
+      "b8"
      ],
-     "quote": "An international NGO dedicated to",
+     "quote": "An international NGO dedicated to humanitarian safety.",
      "kind": "text",
      "box": {
       "x": 80,
       "y": 330,
-      "w": 449,
-      "h": 128
+      "w": 518,
+      "h": 195
      },
      "position": "first_screen"
     }
@@ -272,17 +276,25 @@
     },
     {
      "ref": "b14",
-     "span": [
-      "b14",
-      "b15"
-     ],
-     "quote": "29 Countries we work in",
+     "quote": "29",
+     "kind": "text",
+     "box": {
+      "x": 368,
+      "y": 1259,
+      "w": 85,
+      "h": 84
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b15",
+     "quote": "Countries we work in",
      "kind": "text",
      "box": {
       "x": 207,
-      "y": 1259,
+      "y": 1347,
       "w": 246,
-      "h": 116
+      "h": 28
      },
      "position": "lower"
     }
@@ -331,6 +343,18 @@
    "position": "lower",
    "evidence": [
     {
+     "ref": "b16",
+     "quote": "1,548",
+     "kind": "text",
+     "box": {
+      "x": 687,
+      "y": 1259,
+      "w": 193,
+      "h": 84
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b18",
      "quote": "1,307",
      "kind": "text",
@@ -343,14 +367,18 @@
      "position": "lower"
     },
     {
-     "ref": "b19",
-     "quote": "INSO staff in the field",
+     "ref": "b16",
+     "span": [
+      "b16",
+      "b17"
+     ],
+     "quote": "1,548 NGOs we serve",
      "kind": "text",
      "box": {
-      "x": 1114,
-      "y": 1347,
-      "w": 246,
-      "h": 28
+      "x": 687,
+      "y": 1259,
+      "w": 193,
+      "h": 116
      },
      "position": "lower"
     },
@@ -378,20 +406,20 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l9",
+     "ref": "b13",
      "quote": "Our impact",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 75,
-      "y": 1170,
-      "w": 130,
-      "h": 31
+      "x": 80,
+      "y": 1175,
+      "w": 96,
+      "h": 20
      },
      "position": "one_click"
     },
     {
      "ref": "b43",
-     "quote": "How INSO Training Helped Recover Seized Medicines",
+     "quote": "When Negotiation Reopens Access: How INSO Training Helped Recover Seized Medicines",
      "kind": "text",
      "box": {
       "x": 85,
@@ -505,18 +533,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "text link with arrow under the hero paragraph, bottom left",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "l8",
      "quote": "Discover who we are",
      "kind": "link",
@@ -536,19 +552,31 @@
    "evidence": [
     {
      "ref": "b9",
-     "quote": "We provide support to NGOs operating in insecure and conflict affected countries.",
+     "quote": "We provide support to NGOs",
      "kind": "text",
      "box": {
       "x": 80,
       "y": 553,
       "w": 458,
       "h": 47
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b3",
+     "quote": "Partner support",
+     "kind": "text",
+     "box": {
+      "x": 888,
+      "y": 49,
+      "w": 136,
+      "h": 20
      },
      "position": "first_screen"
     },
     {
      "ref": "b9",
-     "quote": "We provide support to NGOs operating in insecure and conflict affected countries.",
+     "quote": "We provide support to NGOs",
      "kind": "text",
      "box": {
       "x": 80,
@@ -559,16 +587,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "l32",
-     "quote": "Apply for registration",
+     "ref": "l4",
+     "quote": "Partner support",
      "kind": "link",
      "box": {
-      "x": 1076,
-      "y": 5219,
-      "w": 177,
-      "h": 20
+      "x": 888,
+      "y": 41,
+      "w": 136,
+      "h": 37
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -596,7 +624,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "darkened black-and-white photo of a dirt road with a white 4x4 vehicle and passers-by",
+     "note": "full-bleed darkened photo of a village road with a white UN-style 4x4 and bystanders",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -608,13 +636,13 @@
     },
     {
      "ref": "i8",
-     "note": "full-screen blue-tinted photo of a village street with a white 4x4 vehicle and a woman walking",
+     "note": "full-bleed darkened black-and-white photo behind the headline",
      "kind": "image",
      "box": {
-      "x": -72,
-      "y": -43,
-      "w": 1583,
-      "h": 940
+      "x": -61,
+      "y": -36,
+      "w": 1561,
+      "h": 927
      },
      "position": "first_screen"
     }
@@ -625,20 +653,20 @@
    "value": "place",
    "evidence": [
     {
-     "ref": "i8",
-     "note": "road scene in a village with a vehicle, people small and incidental",
-     "kind": "image",
+     "ref": "s0",
+     "note": "dirt road, trees and a vehicle; people small and incidental",
+     "kind": "segment",
      "box": {
-      "x": -72,
-      "y": -43,
-      "w": 1583,
-      "h": 940
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "s0",
-     "note": "dirt road through a settlement with market stalls and trees; an aid vehicle and a few passers-by, people incidental",
+     "note": "village street with roadside stalls, a white NGO vehicle at centre right, and a few passers-by incidental",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -656,32 +684,8 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i8",
-     "note": "hero photo of villagers and a vehicle in the background",
-     "kind": "image",
-     "box": {
-      "x": -72,
-      "y": -43,
-      "w": 1583,
-      "h": 940
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i4",
-     "note": "women smiling at a training session",
-     "kind": "image",
-     "box": {
-      "x": 63,
-      "y": 3334,
-      "w": 644,
-      "h": 419
-     },
-     "position": "lower"
-    },
-    {
      "ref": "s0",
-     "note": "hero photo: woman walking beside a road, other passers-by in the background",
+     "note": "a standing woman and bystanders in the hero photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -692,26 +696,38 @@
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "civilians walking through rubble and smoke after an explosion in Mogadishu",
+     "ref": "i8",
+     "note": "hero background shows a woman with a bag and other passers-by on a village street",
      "kind": "image",
      "box": {
-      "x": 703,
-      "y": 2039,
-      "w": 675,
-      "h": 506
+      "x": -61,
+      "y": -36,
+      "w": 1561,
+      "h": 927
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i3",
+     "note": "civilians walking through rubble after an explosion in Mogadishu",
+     "kind": "image",
+     "box": {
+      "x": 706,
+      "y": 2041,
+      "w": 667,
+      "h": 500
      },
      "position": "lower"
     },
     {
-     "ref": "i6",
-     "note": "INSO staff member using a walkie-talkie beside a vehicle",
+     "ref": "i4",
+     "note": "women in headscarves at a training session",
      "kind": "image",
      "box": {
-      "x": 61,
-      "y": 4444,
-      "w": 678,
-      "h": 566
+      "x": 65,
+      "y": 3336,
+      "w": 638,
+      "h": 415
      },
      "position": "lower"
     }
@@ -732,18 +748,17 @@
  },
  "observations": {
   "coder_a": [
-   "'1,548 NGOs we serve' is a headline scale number, but the codebook counts only people for claim_reach; here the clients are organisations.",
-   "Two data dashboards (humanitarian incidents and conflict trends) are promoted as products with screenshots; the offer is data and analysis for other NGOs.",
-   "No donation ask anywhere; the audience is NGOs and funders, with careers promoted instead.",
-   "Registration is stated as the Dutch ANBI non-profit foundation, with a link to an ANBI page and a separate 'Our funding' link."
+   "Service organisation whose clients are other NGOs: stats count 'NGOs we serve' and staff, not people reached.",
+   "Two product-like data dashboards (humanitarian, conflict) are promoted as full-width sections with screenshots, a pattern more typical of research or data bodies.",
+   "Footer has portal sign-in buttons for members (CHDC, partner portal) and a mobile app download.",
+   "No donation ask at all; careers is framed as 'more than a job, it's a mission'."
   ],
   "coder_b": [
-   "The organisation serves other NGOs, not individuals. The headline figure '1,548 NGOs we serve' is its main reach number, but claim_reach counts only people or households, so no code captures organisations served.",
-   "Two interactive data products (a humanitarian incident dashboard and a conflict dashboard) take a third of the page, offered as public tools. No code records data or tools offered to visitors.",
-   "The page offers service-user functions for partner NGOs: 'Apply for registration', 'Sign in to Portal', 'Sign in to CHDC', 'Download mobile app'. I chose institutions over service_users for primary_audience because the users are organisations, which the codebook does not settle.",
-   "A full careers section ('It’s more than a job, it’s a mission') and an 'Open Tenders' link replace any donation, volunteer or newsletter ask. There is no individual-giving channel at all.",
-   "claim_age rests on the footer's legal registration date of the Dutch foundation ('registered 17 January 2019'), not a stated founding year. The codebook excludes only copyright years, so I coded it present.",
-   "A conflict-aftermath photo (Mogadishu explosion, credited to ICRC) illustrates the conflict dashboard. Crisis imagery used as context for data rather than as an appeal."
+   "The homepage leads with data products (humanitarian and conflict dashboards, quarterly country analysis) as the organisation's main output; the codebook has no code for data or tools offered to the field.",
+   "Careers get a full section ('It's more than a job, it's a mission'), and the footer adds tenders, a partner portal and a mobile app: the page addresses NGO staff and job seekers more than donors.",
+   "There is no ask of any kind (no donate, newsletter or volunteer), consistent with an institutionally funded service organisation; 'Our funding' sits in the footer under Commitments.",
+   "claim_age rests on the footer's legal line 'registered 17 January 2019', the date the Dutch foundation was registered; it is not a copyright year, but it may understate the organisation's age.",
+   "The hero photo has a few tiny roadside figures, one possibly a child, too small and dark to count as children pictured."
   ]
  },
  "models": {

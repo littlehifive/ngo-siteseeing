@@ -1,0 +1,1220 @@
+{
+ "site_id": "actforamerica",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Grassroots advocacy organisation (501c3): campaigns direct visitors to contact Congress and state legislators.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "US political advocacy group: the page is built around 'ACT NOW' legislative campaigns and counts of 'Contacts to Congress' and 'Activists' (b10-b13), and b52 names a registered 501(c)(3).",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "title text in the large banner image across the top, with 'A must see documentary'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The Silent Conquest While America Sleeps",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "largest text, drawn inside the hero banner image at top centre: 'THE SILENT CONQUEST', with 'While America Sleeps' and 'A must see documentary' below",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The Silent Conquest",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "The Silent Conquest While America Sleeps"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo reads ACT for America; country in the organisation's name",
+      "valid": true,
+      "kind": "image",
+      "y": 38,
+      "box": {
+       "x": 136,
+       "y": 38,
+       "w": 100,
+       "h": 100
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "round logo top left reading 'ACT for America'",
+      "valid": true,
+      "kind": "image",
+      "y": 38,
+      "box": {
+       "x": 136,
+       "y": 38,
+       "w": 100,
+       "h": 100
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b52",
+      "quote": "ACT for America Education, Inc.",
+      "valid": true,
+      "kind": "text",
+      "y": 2634,
+      "box": {
+       "x": 294,
+       "y": 2634,
+       "w": 798,
+       "h": 73
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "banner promoting a documentary with a View Trailer button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "The Silent Conquest – While America Sleeps – Watch the trailer",
+      "valid": true,
+      "kind": "link",
+      "y": 106,
+      "box": {
+       "x": 0,
+       "y": 106,
+       "w": 1440,
+       "h": 432
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero banner promotes a documentary, 'The Silent Conquest – A must see documentary', with a 'View Trailer' button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "The Silent Conquest – While America Sleeps – Watch the trailer",
+      "valid": true,
+      "kind": "link",
+      "y": 106,
+      "box": {
+       "x": 0,
+       "y": 106,
+       "w": 1440,
+       "h": 432
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "agreed",
+   "value": "news"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "755,261",
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 990,
+       "y": 588,
+       "w": 260,
+       "h": 83
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "755,261 Activists",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 990,
+       "y": 588,
+       "w": 260,
+       "h": 119
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Bills Passed",
+      "valid": true,
+      "kind": "text",
+      "y": 679,
+      "box": {
+       "x": 242,
+       "y": 679,
+       "w": 156,
+       "h": 28
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "300 Bills Passed",
+      "span": [
+       "b8",
+       "b9"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 242,
+       "y": 588,
+       "w": 156,
+       "h": 119
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "81,718,476",
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 540,
+       "y": 588,
+       "w": 360,
+       "h": 83
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "81,718,476 CONTACTS TO CONGRESS",
+      "span": [
+       "b10",
+       "b11"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 540,
+       "y": 588,
+       "w": 360,
+       "h": 119
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "457,027 Actions Taken",
+      "valid": true,
+      "kind": "text",
+      "y": 1053,
+      "box": {
+       "x": 272,
+       "y": 1053,
+       "w": 192,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "300",
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 260,
+       "y": 588,
+       "w": 120,
+       "h": 83
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "300 Bills Passed",
+      "span": [
+       "b8",
+       "b9"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 242,
+       "y": 588,
+       "w": 156,
+       "h": 119
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 37,
+      "box": {
+       "x": 916,
+       "y": 37,
+       "w": 96,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 37,
+      "box": {
+       "x": 916,
+       "y": 37,
+       "w": 96,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "ACTNOW",
+      "valid": true,
+      "kind": "link",
+      "y": 33,
+      "box": {
+       "x": 749,
+       "y": 33,
+       "w": 92,
+       "h": 43
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "ACTNOW",
+      "valid": true,
+      "kind": "link",
+      "y": 33,
+      "box": {
+       "x": 749,
+       "y": 33,
+       "w": 92,
+       "h": 43
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l11",
+      "quote": "End Birthright Citizenship for Illegal Aliens & Birth Tourists",
+      "valid": true,
+      "kind": "link",
+      "y": 873,
+      "box": {
+       "x": 205,
+       "y": 873,
+       "w": 325,
+       "h": 171
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "Stop Sharia Courts in America",
+      "valid": true,
+      "kind": "link",
+      "y": 873,
+      "box": {
+       "x": 549,
+       "y": 873,
+       "w": 325,
+       "h": 171
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "red 'View Trailer' button centred in the banner",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "View Trailer"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "Watch the trailer",
+      "valid": true,
+      "kind": "link",
+      "y": 106,
+      "box": {
+       "x": 0,
+       "y": 106,
+       "w": 1440,
+       "h": 432
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "large red 'VIEW TRAILER' button drawn in the centre of the hero banner, linking to /documentary",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "View Trailer"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "View Trailer"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "ACTNOW",
+      "valid": true,
+      "kind": "link",
+      "y": 33,
+      "box": {
+       "x": 749,
+       "y": 33,
+       "w": 92,
+       "h": 43
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "755,261 Activists",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 588,
+      "box": {
+       "x": 990,
+       "y": 588,
+       "w": 260,
+       "h": 119
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l5",
+      "quote": "ACTNOW",
+      "valid": true,
+      "kind": "link",
+      "y": 33,
+      "box": {
+       "x": 749,
+       "y": 33,
+       "w": 92,
+       "h": 43
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "status": "agreed",
+   "value": "supporters"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "banner of a US flag and the Capitol dome under a night sky, with title text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "full-width 1440x432 banner: photographic US flag at left and the Capitol dome under a stormy sky at right, with the documentary title over it",
+      "valid": true,
+      "kind": "image",
+      "y": 106,
+      "box": {
+       "x": 0,
+       "y": 106,
+       "w": 1440,
+       "h": 432
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "US flag and Capitol building",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "US flag and the Capitol building under dark clouds; no people",
+      "valid": true,
+      "kind": "image",
+      "y": 106,
+      "box": {
+       "x": 0,
+       "y": 106,
+       "w": 1440,
+       "h": 432
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i8",
+      "note": "photo of a teacher and children in a classroom, Texas campaign card",
+      "valid": true,
+      "kind": "image",
+      "y": 1423,
+      "box": {
+       "x": 205,
+       "y": 1423,
+       "w": 325,
+       "h": 171
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "campaign card photo of a robed cleric speaking before a crowd",
+      "valid": true,
+      "kind": "image",
+      "y": 873,
+      "box": {
+       "x": 892,
+       "y": 873,
+       "w": 325,
+       "h": 171
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i8",
+      "note": "children at a classroom table with a US flag and a teacher",
+      "valid": true,
+      "kind": "image",
+      "y": 1423,
+      "box": {
+       "x": 205,
+       "y": 1423,
+       "w": 325,
+       "h": 171
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i13",
+      "note": "image of members of Congress standing with raised hands in a chamber",
+      "valid": true,
+      "kind": "image",
+      "y": 1974,
+      "box": {
+       "x": 549,
+       "y": 1974,
+       "w": 325,
+       "h": 171
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i8",
+      "note": "children in a classroom",
+      "valid": true,
+      "kind": "image",
+      "y": 1423,
+      "box": {
+       "x": 205,
+       "y": 1423,
+       "w": 325,
+       "h": 171
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i8",
+      "note": "young children, apparently primary-school age, at a classroom table with a US flag",
+      "valid": true,
+      "kind": "image",
+      "y": 1423,
+      "box": {
+       "x": 205,
+       "y": 1423,
+       "w": 325,
+       "h": 171
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Dashboard-style numbers (bills passed, contacts to Congress, activists) replace an about statement; no sentence says what the organisation is.",
+   "Campaign cards show a live 'Actions Taken' counter for each national, state and highlighted campaign.",
+   "Several campaign card images appear AI-generated (filenames say ChatGPT/Gemini).",
+   "Page is organised entirely around legislative campaigns; no mission, leadership or financial links on the homepage."
+  ],
+  "coder_b": [
+   "Every campaign card carries a live 'Actions Taken' counter (3,798 to 468,017), making participation counts the main form of evidence on the page.",
+   "Campaigns are split into National, State (tagged TX, CA, GA) and Highlighted rows; most target immigration and Islam, with titles such as 'Stop Sharia Courts in America'.",
+   "Several campaign images are AI-generated, per their file names ('ChatGPT Image...', 'Gemini_Generated_Image...').",
+   "The page never states what the organisation does or whom it serves in a sentence; the stats band ('Bills Passed', 'Contacts to Congress', 'Activists') carries that message, so says_what was left false.",
+   "A member 'Login' and 'Shop' in the main menu point to a membership and merchandise model beside donations.",
+   "Hero promotes the organisation's own documentary rather than a programme or appeal."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

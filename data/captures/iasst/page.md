@@ -6,7 +6,7 @@
 - meta description: meta description goes here
 - html lang: None
 - page height: 2795 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:32+00:00
+- captured: 2026-12-22T04:00:59+00:00
 - 5 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/iasst/seg/)
@@ -115,13 +115,13 @@ l22 | y=2067 | link | Terms -> google.com/intl/en-US_US/help/terms_maps.html
 
 l23 | y=2128 | link | Membership Sign-up » -> /contacts
 l24 | y=2250 | link | View more members » -> /members
-l25 | y=2360 | link | Estonian Maritime Academy of Tallinn University of Technology -> /www.taltech.ee/mereakadeemia
-l26 | y=2360 | link | HARVARD MARINE PETROLEUM TRAINING INSTITUTION -> harvardmarineusa.org
-l27 | y=2356 | link | Blue Water Training -> /www.bluewateryachting.com
-l28 | y=2360 | link | Red Ensign Ltd -> /www.redensigntraining.com
-l29 | y=2360 | link | CESAME -> /www.supmaritime.fr
-l30 | y=2360 | link | Megamas Training Company Sdn Bhd -> /www.megamas.com
-l31 | y=2349 | link | Meriturva -> /www.meriturva.fi
+l25 | y=2360 | link | HHSL Safety Systems Limited & the Hummingbird Group -> /www.thehummingbirdgroup.net
+l26 | y=2360 | link | Maritime Safety and Survival Training Centre -> landsbjorg.is/slysavarnaskoli-sjom
+l27 | y=2358 | link | International Maritime Health Association (IMAH) -> imha.net
+l28 | y=2360 | link | Flying Fish UK Ltd -> /www.flyingfishonline.com
+l29 | y=2356 | link | Blue Water Training -> /www.bluewateryachting.com
+l30 | y=2360 | link | PT. OMEGA TRAININDO MANDIRI -> /WWW.OMEGATRAININDO.COM
+l31 | y=2353 | link | Namibian Maritime & Fishing Institute -> /www.namfi.net
 l32 | y=2463 | button | Sign up »
 l33 | y=2637 | link | Minutes of Members’ Meetings -> /delegates-partners-agenda
 l34 | y=2637 | link | Legal Address and Payment Options -> /legal-address-and-payment-options
@@ -141,30 +141,29 @@ i5 | y=554 | 350x144 | main img ->l15 | (no alt) | bf_w350_h144_v1_PALMA-CONFERE
 i6 | y=1354 | 196x230 | main img | Active Members | ic_about_members_4.svg
 i7 | y=1354 | 209x230 | main img | Nations | ic_about_nations.svg
 i8 | y=1354 | 230x230 | main img | Continents | ic_about_continents.svg
-i9 | y=1618 | 256x256 | main img | (no alt) | vt
-i10 | y=1874 | 256x256 | main img | (no alt) | vt
-i11 | y=1362 | 256x256 | main img | (no alt) | vt
+i9 | y=1362 | 256x256 | main img | (no alt) | vt
+i10 | y=1618 | 256x256 | main img | (no alt) | vt
+i11 | y=1874 | 256x256 | main img | (no alt) | vt
 i12 | y=1874 | 256x256 | main img | (no alt) | vt
-i13 | y=1618 | 256x256 | main img | (no alt) | vt
-i14 | y=1618 | 256x256 | main img | (no alt) | vt
-i15 | y=1618 | 256x256 | main img | (no alt) | vt
-i16 | y=1362 | 256x256 | main img | (no alt) | vt
+i13 | y=1874 | 256x256 | main img | (no alt) | vt
+i14 | y=1362 | 256x256 | main img | (no alt) | vt
+i15 | y=1874 | 256x256 | main img | (no alt) | vt
+i16 | y=1618 | 256x256 | main img | (no alt) | vt
 i17 | y=1362 | 256x256 | main img | (no alt) | vt
-i18 | y=1362 | 256x256 | main img | (no alt) | vt
-i19 | y=1874 | 256x256 | main img | (no alt) | vt
-i20 | y=1874 | 256x256 | main img | (no alt) | vt
-i21 | y=1362 | 256x256 | main img | (no alt) | vt
+i18 | y=1874 | 256x256 | main img | (no alt) | vt
+i19 | y=1362 | 256x256 | main img | (no alt) | vt
+i20 | y=1618 | 256x256 | main img | (no alt) | vt
+i21 | y=1618 | 256x256 | main img | (no alt) | vt
 i22 | y=1618 | 256x256 | main img | (no alt) | vt
-i23 | y=1874 | 256x256 | main img | (no alt) | vt
-i24 | y=2052 | 28x28 | main img | (no alt) | svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22
-i25 | y=2054 | 66x26 | main img ->l20 | Google | svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2069%2029%22
-i26 | y=2337 | 115x65 | footer img ->l25 | Estonian Maritime Academy of Tallinn University of Technology | h_h65_v1_Estonian-Maritime-Academy-of-Tallinn-University.png
-i27 | y=2337 | 81x65 | footer img ->l26 | HARVARD MARINE PETROLEUM TRAINING INSTITUTION | h_h65_v1_HARVARD-MARINE-PETROLEUM-TRAINING-INSTITUTION.png
-i28 | y=2337 | 170x56 | footer img ->l27 | Blue Water Training | h_h65_v1_Blue-Water-Training.jpg
-i29 | y=2337 | 65x65 | footer img ->l28 | Red Ensign Ltd | h_h65_v1_Red-Ensign-Ltd.png
-i30 | y=2337 | 130x65 | footer img ->l29 | CESAME | h_h65_v1_cesame.png
-i31 | y=2337 | 52x65 | footer img ->l30 | Megamas Training Company Sdn Bhd | h_h65_v1_Megamas-Training-Company.png
-i32 | y=2337 | 170x42 | footer img ->l31 | Meriturva | h_h65_v1_Meriturva.png
-i33 | y=2642 | 69x53 | footer img | header logo | footer_logo.png
-i34 | y=2712 | 59x18 | footer img ->l37 | Datateks logo | developedby_Datateks.svg
-i35 | y=857 | 624x472 | main background | (no alt) | fire2.jpg
+i23 | y=2052 | 28x28 | main img | (no alt) | svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22
+i24 | y=2054 | 66x26 | main img ->l20 | Google | svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2069%2029%22
+i25 | y=2337 | 65x65 | footer img ->l25 | HHSL Safety Systems Limited & the Hummingbird Group | h_h65_v1_HHSL-Safety-Systems-Limited-the-Hummingbird-Group.p
+i26 | y=2337 | 62x65 | footer img ->l26 | Maritime Safety and Survival Training Centre | h_h65_v1_maritimeSafetyandSurvivalTraining.png
+i27 | y=2337 | 170x60 | footer img ->l27 | International Maritime Health Association (IMAH) | h_h65_v1_International-Maritime-Health-Association-IMAH.jpg
+i28 | y=2337 | 154x65 | footer img ->l28 | Flying Fish UK Ltd | h_h65_v1_flying-fish-uk_1.png
+i29 | y=2337 | 170x56 | footer img ->l29 | Blue Water Training | h_h65_v1_Blue-Water-Training.jpg
+i30 | y=2337 | 134x65 | footer img ->l30 | PT. OMEGA TRAININDO MANDIRI | h_h65_v1_PT-OMEGA-TRAININDO-MANDIRI.jpg
+i31 | y=2337 | 170x50 | footer img ->l31 | Namibian Maritime & Fishing Institute | h_h65_v1_Namibian-Maritime-Fishing-Institute.jpg
+i32 | y=2642 | 69x53 | footer img | header logo | footer_logo.png
+i33 | y=2712 | 59x18 | footer img ->l37 | Datateks logo | developedby_Datateks.svg
+i34 | y=857 | 624x472 | main background | (no alt) | fire2.jpg

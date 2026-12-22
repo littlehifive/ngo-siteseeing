@@ -6,9 +6,10 @@
 - meta description: Greenpeace exists because this fragile earth deserves a voice. It needs solutions. It needs change. It needs action.
 - html lang: en
 - page height: 4678 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:03+00:00
+- captured: 2026-12-22T04:15:34+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 1 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/greenpeace/seg/)
 
@@ -91,33 +92,32 @@ b64 | y=3867 | 16px main | Last name(Required)
 b65 | y=3950 | 15px main | lastname
 b66 | y=3963 | 16px main | Email(Required)
 b67 | y=3963 | 16px main | Country/Region(Required)
-b68 | y=4058 | 16px main | Email opt-in(Required)
-b69 | y=4056 | 16px main | I am happy to receive email updates from Greenpeace International about important campaigns.(Required)
-b70 | y=4112 | 16px main ->l51 | Subscribe
-b71 | y=4288 | 17px footer ->l52 | Greenpeace International
-b72 | y=4360 | 17px footer | About us
-b73 | y=4408 | 17px footer | Contact us
-b74 | y=4456 | 17px footer | Work with us
-b75 | y=4504 | 17px footer | Press centre
-b76 | y=4552 | 17px footer | Subscribe for updates
-b77 | y=4360 | 17px footer | Community Policy
-b78 | y=4408 | 17px footer | Copyright
-b79 | y=4456 | 17px footer | Privacy and cookies
-b80 | y=4504 | 17px footer ->l53 | Search the archive
-b81 | y=4552 | 17px footer | Terms
-b82 | y=4357 | 16px footer | Follow us
-b83 | y=4434 | 20px footer ->l54 | Greenpeace International Instagram
-b84 | y=4434 | 20px footer ->l55 | Greenpeace International Threads
-b85 | y=4434 | 20px footer ->l56 | Greenpeace International Facebook
-b86 | y=4434 | 20px footer ->l57 | Greenpeace International TikTok
-b87 | y=4434 | 20px footer ->l58 | Greenpeace International Bluesky
-b88 | y=4434 | 20px footer ->l59 | Greenpeace International Mastodon
-b89 | y=4434 | 20px footer ->l60 | Greenpeace International Linkedin
-b90 | y=4434 | 20px footer ->l61 | Greenpeace International Youtube
-b91 | y=4434 | 20px footer | Greenpeace International RSS
-b92 | y=4434 | 20px footer ->l62 | Greenpeace International Github
-b93 | y=4644 | 14px footer | Greenpeace International 2026
-b94 | y=4642 | 14px footer | Unless otherwise stated, the copy of the website is licensed under a CC-BY International License
+b68 | y=4056 | 16px main | I am happy to receive email updates from Greenpeace International about important campaigns.(Required)
+b69 | y=4112 | 16px main ->l51 | Subscribe
+b70 | y=4288 | 17px footer ->l52 | Greenpeace International
+b71 | y=4360 | 17px footer ->l53 | About us
+b72 | y=4408 | 17px footer ->l54 | Contact us
+b73 | y=4456 | 17px footer ->l55 | Work with us
+b74 | y=4504 | 17px footer ->l56 | Press centre
+b75 | y=4552 | 17px footer ->l57 | Subscribe for updates
+b76 | y=4360 | 17px footer ->l58 | Community Policy
+b77 | y=4408 | 17px footer ->l59 | Copyright
+b78 | y=4456 | 17px footer ->l60 | Privacy and cookies
+b79 | y=4504 | 17px footer ->l61 | Search the archive
+b80 | y=4552 | 17px footer ->l62 | Terms
+b81 | y=4357 | 16px footer | Follow us
+b82 | y=4434 | 20px footer ->l63 | Greenpeace International Instagram
+b83 | y=4434 | 20px footer ->l64 | Greenpeace International Threads
+b84 | y=4434 | 20px footer ->l65 | Greenpeace International Facebook
+b85 | y=4434 | 20px footer ->l66 | Greenpeace International TikTok
+b86 | y=4434 | 20px footer ->l67 | Greenpeace International Bluesky
+b87 | y=4434 | 20px footer ->l68 | Greenpeace International Mastodon
+b88 | y=4434 | 20px footer ->l69 | Greenpeace International Linkedin
+b89 | y=4434 | 20px footer ->l70 | Greenpeace International Youtube
+b90 | y=4434 | 20px footer ->l71 | Greenpeace International RSS
+b91 | y=4434 | 20px footer ->l72 | Greenpeace International Github
+b92 | y=4644 | 14px footer | Greenpeace International 2026
+b93 | y=4642 | 14px footer | Unless otherwise stated, the copy of the website is licensed under a CC-BY International License
 
 ## Links and buttons
 
@@ -185,18 +185,29 @@ l51 | y=4099 | button | Subscribe
 
 ### footer
 
-l52 | y=4289 | button | Toggle worldwide site selection menu Greenpeace International
-l53 | y=4504 | link | This link will lead you to archive-it.org -> archive-it.org/organizations/1342
-l54 | y=4404 | link | This link will lead you to instagram.com -> instagram.com/greenpeace/
-l55 | y=4404 | link | This link will lead you to threads.net -> threads.net/@greenpeace
-l56 | y=4404 | link | This link will lead you to facebook.com -> facebook.com/greenpeace.international
-l57 | y=4404 | link | This link will lead you to tiktok.com -> tiktok.com/@greenpeace_international
-l58 | y=4404 | link | This link will lead you to bsky.app -> bsky.app/profile/greenpeace.org
-l59 | y=4404 | link | This link will lead you to mastodon.social -> mastodon.social/@greenpeace
-l60 | y=4404 | link | This link will lead you to linkedin.com -> linkedin.com/company/greenpeace-international/
-l61 | y=4404 | link | This link will lead you to youtube.com -> youtube.com/greenpeace
-l62 | y=4404 | link | This link will lead you to github.com -> github.com/greenpeace/planet4
-l63 | y=4642 | link | This link will lead you to creativecommons.org -> creativecommons.org/licenses/by/2.0/
+l52 | y=4289 | button | Greenpeace International
+l53 | y=4360 | link | About us -> /international/about/
+l54 | y=4408 | link | Contact us -> /international/about/worldwide/
+l55 | y=4456 | link | Work with us -> /international/about/work-with-us/
+l56 | y=4504 | link | Press centre -> /international/press-centre/
+l57 | y=4552 | link | Subscribe for updates -> /international/get-involved/
+l58 | y=4360 | link | Community Policy -> /international/community-policy/
+l59 | y=4408 | link | Copyright -> /international/copyright/
+l60 | y=4456 | link | Privacy and cookies -> /international/privacy/
+l61 | y=4504 | link | Search the archive -> archive-it.org/organizations/1342
+l62 | y=4552 | link | Terms -> /international/terms/
+l63 | y=4404 | link | Greenpeace International Instagram -> instagram.com/greenpeace/
+l64 | y=4404 | link | Greenpeace International Threads -> threads.net/@greenpeace
+l65 | y=4404 | link | Greenpeace International Facebook -> facebook.com/greenpeace.international
+l66 | y=4404 | link | Greenpeace International TikTok -> tiktok.com/@greenpeace_international
+l67 | y=4404 | link | Greenpeace International Bluesky -> bsky.app/profile/greenpeace.org
+l68 | y=4404 | link | Greenpeace International Mastodon -> mastodon.social/@greenpeace
+l69 | y=4404 | link | Greenpeace International Linkedin -> linkedin.com/company/greenpeace-international/
+l70 | y=4404 | link | Greenpeace International Youtube -> youtube.com/greenpeace
+l71 | y=4404 | link | Greenpeace International RSS -> /international/feed/
+l72 | y=4404 | link | Greenpeace International Github -> github.com/greenpeace/planet4
+l73 | y=4642 | link | otherwise stated -> /international/copyright/
+l74 | y=4642 | link | CC-BY International License -> creativecommons.org/licenses/by/2.0/
 
 ## Images
 

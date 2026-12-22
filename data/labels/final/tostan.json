@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b11 'We implement an education program that enables communities to lead lasting change'.",
-   "coder_b": "Programme-delivery NGO: b11 'We implement an education program that enables communities to lead lasting change', with a Donate tab and US 501(c)(3) status (b80)."
+   "coder_a": "Programme-delivery NGO: b11 says it implements an education program that enables communities to lead change.",
+   "coder_b": "Programme-delivery NGO: b11 says it implements a community education programme, with stories from its work in Senegal (b59)."
   }
  },
  "codes": {
@@ -75,14 +75,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b47",
-     "quote": "Tostan’s training program is designed for participatory sharing and mutual learning.",
+     "ref": "b45",
+     "quote": "Tostan’s Community Development Grants",
      "kind": "text",
      "box": {
-      "x": 121,
-      "y": 2686,
-      "w": 488,
-      "h": 143
+      "x": 1060,
+      "y": 2265,
+      "w": 257,
+      "h": 40
      },
      "position": "lower"
     }
@@ -95,7 +95,7 @@
    "evidence": [
     {
      "ref": "b59",
-     "quote": "she is back in class in northern Senegal",
+     "quote": "At 30, she is back in class in northern Senegal",
      "kind": "text",
      "box": {
       "x": 125,
@@ -128,18 +128,6 @@
       "h": 109
      },
      "position": "lower"
-    },
-    {
-     "ref": "b78",
-     "quote": "Governor of the Central River Region in The Gambia",
-     "kind": "text",
-     "box": {
-      "x": 410,
-      "y": 5310,
-      "w": 621,
-      "h": 30
-     },
-     "position": "lower"
     }
    ]
   },
@@ -150,33 +138,15 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b10-b11 headline plus 'We implement an education program that enables communities to lead lasting change' describe what it does.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
    "value": "solution",
    "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Empowering Communities to lead their own development",
-     "kind": "text",
-     "box": {
-      "x": 100,
-      "y": 406,
-      "w": 995,
-      "h": 168
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b11",
-     "quote": "We implement an education program",
-     "kind": "text",
-     "box": {
-      "x": 100,
-      "y": 581,
-      "w": 867,
-      "h": 56
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b10",
      "quote": "Empowering Communities to lead their own development",
@@ -210,26 +180,19 @@
    "value": "1.8 million people engaged in Tostan’s education program",
    "evidence": [
     {
-     "ref": "b14",
-     "quote": "people engaged in Tostan’s education program",
+     "ref": "b12",
+     "span": [
+      "b12",
+      "b13",
+      "b14"
+     ],
+     "quote": "1.8 million people engaged in Tostan’s education program",
      "kind": "text",
      "box": {
-      "x": 111,
-      "y": 755,
-      "w": 190,
-      "h": 40
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b17",
-     "quote": "people reached through awareness raising activities led by communities",
-     "kind": "text",
-     "box": {
-      "x": 430,
-      "y": 755,
-      "w": 252,
-      "h": 40
+      "x": 108,
+      "y": 695,
+      "w": 193,
+      "h": 100
      },
      "position": "first_screen"
     },
@@ -237,39 +200,50 @@
      "ref": "b12",
      "span": [
       "b12",
-      "b13"
+      "b13",
+      "b14"
      ],
-     "quote": "1.8 million",
+     "quote": "1.8 million people engaged in Tostan’s education program",
      "kind": "text",
      "box": {
       "x": 108,
       "y": 695,
-      "w": 157,
-      "h": 44
+      "w": 193,
+      "h": 100
      },
      "position": "first_screen"
     },
     {
-     "ref": "b14",
-     "quote": "people engaged in Tostan’s education program",
+     "ref": "b15",
+     "span": [
+      "b15",
+      "b16",
+      "b17"
+     ],
+     "quote": "5.5 million people reached through awareness raising activities led by communities",
      "kind": "text",
      "box": {
-      "x": 111,
-      "y": 755,
-      "w": 190,
-      "h": 40
+      "x": 427,
+      "y": 695,
+      "w": 255,
+      "h": 100
      },
      "position": "first_screen"
     },
     {
-     "ref": "b17",
-     "quote": "people reached through awareness raising activities led by communities",
+     "ref": "b18",
+     "span": [
+      "b18",
+      "b19",
+      "b20"
+     ],
+     "quote": "7.3 million lives impacted",
      "kind": "text",
      "box": {
-      "x": 430,
-      "y": 755,
-      "w": 252,
-      "h": 40
+      "x": 748,
+      "y": 695,
+      "w": 256,
+      "h": 120
      },
      "position": "first_screen"
     }
@@ -330,18 +304,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "b45",
-     "quote": "New livelihoods created through Tostan’s Community Development Grants",
-     "kind": "text",
-     "box": {
-      "x": 1060,
-      "y": 2265,
-      "w": 257,
-      "h": 40
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b39",
      "quote": "Women have been selected for leadership positions in their communities",
      "kind": "text",
@@ -361,26 +323,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b59",
-     "quote": "Ramata Diallo was 16 when she had to leave school",
+     "ref": "b55",
+     "quote": "Tostan CEP, The Classroom That Brought Me Back to Life",
      "kind": "text",
      "box": {
-      "x": 125,
-      "y": 4034,
-      "w": 296,
-      "h": 86
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b62",
-     "quote": "Mariétou Baldé once helped women give birth",
-     "kind": "text",
-     "box": {
-      "x": 1049,
-      "y": 4034,
-      "w": 289,
-      "h": 109
+      "x": 970,
+      "y": 3496,
+      "w": 339,
+      "h": 47
      },
      "position": "lower"
     },
@@ -397,14 +347,38 @@
      "position": "lower"
     },
     {
-     "ref": "b62",
-     "quote": "Mariétou Baldé once helped women give birth in Senegal’s Kolda region.",
+     "ref": "b58",
+     "quote": "Back in Class at 30, Alongside Her Husband",
+     "kind": "text",
+     "box": {
+      "x": 125,
+      "y": 3953,
+      "w": 297,
+      "h": 63
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b59",
+     "quote": "Ramata Diallo was 16 when she had to leave school.",
+     "kind": "text",
+     "box": {
+      "x": 125,
+      "y": 4034,
+      "w": 296,
+      "h": 86
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b61",
+     "quote": "the Senegalese birth attendant speaking for 55 villages",
      "kind": "text",
      "box": {
       "x": 1049,
-      "y": 4034,
-      "w": 289,
-      "h": 109
+      "y": 3953,
+      "w": 294,
+      "h": 147
      },
      "position": "lower"
     }
@@ -422,42 +396,26 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b39",
-     "quote": "Women have been selected for leadership positions in their communities",
+     "ref": "b38",
+     "quote": "30K+",
      "kind": "text",
      "box": {
       "x": 100,
-      "y": 2254,
-      "w": 261,
-      "h": 63
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b45",
-     "quote": "New livelihoods created through Tostan’s Community Development Grants",
-     "kind": "text",
-     "box": {
-      "x": 1060,
-      "y": 2265,
-      "w": 257,
-      "h": 40
+      "y": 2164,
+      "w": 150,
+      "h": 76
      },
      "position": "lower"
     },
     {
      "ref": "b44",
-     "span": [
-      "b44",
-      "b45"
-     ],
-     "quote": "81,326 New livelihoods created",
+     "quote": "81,326",
      "kind": "text",
      "box": {
       "x": 1060,
       "y": 2175,
-      "w": 257,
-      "h": 130
+      "w": 174,
+      "h": 76
      },
      "position": "lower"
     },
@@ -476,6 +434,22 @@
       "h": 153
      },
      "position": "lower"
+    },
+    {
+     "ref": "b44",
+     "span": [
+      "b44",
+      "b45"
+     ],
+     "quote": "81,326 New livelihoods created through Tostan’s Community Development Grants",
+     "kind": "text",
+     "box": {
+      "x": 1060,
+      "y": 2175,
+      "w": 257,
+      "h": 130
+     },
+     "position": "lower"
     }
    ]
   },
@@ -491,7 +465,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b76",
+     "ref": "b74",
      "quote": "our Supporters",
      "kind": "text",
      "box": {
@@ -503,8 +477,8 @@
      "position": "lower"
     },
     {
-     "ref": "i10",
-     "note": "row of funder and partner logos including Canada, Grand Challenges Canada, Laiterie du Berger",
+     "ref": "i8",
+     "note": "Canada wordmark in supporters row",
      "kind": "image",
      "box": {
       "x": 321,
@@ -515,7 +489,7 @@
      "position": "lower"
     },
     {
-     "ref": "b76",
+     "ref": "b74",
      "quote": "our Supporters",
      "kind": "text",
      "box": {
@@ -527,8 +501,8 @@
      "position": "lower"
     },
     {
-     "ref": "i10",
-     "note": "Government of Canada wordmark in the supporters logo row",
+     "ref": "i8",
+     "note": "Government of Canada wordmark in the supporters row",
      "kind": "image",
      "box": {
       "x": 321,
@@ -539,8 +513,8 @@
      "position": "lower"
     },
     {
-     "ref": "i11",
-     "note": "Grand Challenges Canada logo in the supporters logo row",
+     "ref": "i9",
+     "note": "Grand Challenges Canada logo in the supporters row",
      "kind": "image",
      "box": {
       "x": 546,
@@ -558,8 +532,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "i18",
-     "note": "Charity Navigator four-star rating badge in the footer",
+     "ref": "i15",
+     "note": "Charity Navigator four-star rating badge in footer",
      "kind": "image",
      "box": {
       "x": 87,
@@ -570,8 +544,8 @@
      "position": "lower"
     },
     {
-     "ref": "i18",
-     "note": "Charity Navigator Four-Star Rating badge 2026 in the footer",
+     "ref": "i15",
+     "note": "Charity Navigator four-star rating badge 2026 in the footer",
      "kind": "image",
      "box": {
       "x": 87,
@@ -601,8 +575,8 @@
      "position": "lower"
     },
     {
-     "ref": "i4",
-     "note": "PBS News, NPR, Le Monde and RFI logos with article links",
+     "ref": "i3",
+     "note": "PBS News logo in media row",
      "kind": "image",
      "box": {
       "x": 189,
@@ -625,8 +599,8 @@
      "position": "lower"
     },
     {
-     "ref": "i4",
-     "note": "PBS News logo in the In the Media carousel",
+     "ref": "i3",
+     "note": "PBS News logo above a coverage headline",
      "kind": "image",
      "box": {
       "x": 189,
@@ -637,14 +611,14 @@
      "position": "lower"
     },
     {
-     "ref": "b67",
-     "quote": "Senegal group finds some success in stopping genital mutilation in African communities",
-     "kind": "text",
+     "ref": "i4",
+     "note": "NPR logo above a coverage headline",
+     "kind": "image",
      "box": {
-      "x": 149,
-      "y": 4661,
-      "w": 190,
-      "h": 121
+      "x": 507,
+      "y": 4654,
+      "w": 109,
+      "h": 36
      },
      "position": "lower"
     }
@@ -656,19 +630,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b79",
-     "quote": "I have never seen such an impactful program intervention",
-     "kind": "text",
-     "box": {
-      "x": 273,
-      "y": 5382,
-      "w": 893,
-      "h": 66
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b79",
+     "ref": "b77",
      "quote": "I have never seen such an impactful program intervention.",
      "kind": "text",
      "box": {
@@ -681,13 +643,25 @@
     },
     {
      "ref": "b77",
-     "quote": "Sheriff Abba Sanyang",
+     "quote": "I have never seen such an impactful program intervention.",
      "kind": "text",
      "box": {
-      "x": 562,
-      "y": 5249,
-      "w": 316,
-      "h": 40
+      "x": 273,
+      "y": 5382,
+      "w": 893,
+      "h": 66
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b76",
+     "quote": "Governor of the Central River Region in The Gambia",
+     "kind": "text",
+     "box": {
+      "x": 410,
+      "y": 5310,
+      "w": 621,
+      "h": 30
      },
      "position": "lower"
     }
@@ -700,7 +674,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "red vertical 'Donate' tab on the right edge of the first screen",
+     "note": "red vertical Donate tab at right edge of first screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -724,13 +698,25 @@
     },
     {
      "ref": "s0",
-     "note": "red vertical 'Donate' tab with a heart, fixed on the right edge of the first screen",
+     "note": "red vertical 'Donate' tab fixed to the right edge of the first screen",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l5",
+     "quote": "How to support",
+     "kind": "link",
+     "box": {
+      "x": 1179,
+      "y": 37,
+      "w": 186,
+      "h": 42
      },
      "position": "first_screen"
     }
@@ -754,7 +740,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b100",
+     "ref": "b98",
      "quote": "Join Our Newsletter",
      "kind": "text",
      "box": {
@@ -766,19 +752,7 @@
      "position": "lower"
     },
     {
-     "ref": "l52",
-     "quote": "Subscribe",
-     "kind": "link",
-     "box": {
-      "x": 952,
-      "y": 5995,
-      "w": 144,
-      "h": 46
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b100",
+     "ref": "b98",
      "quote": "Join Our Newsletter",
      "kind": "text",
      "box": {
@@ -809,9 +783,9 @@
    "label": "Read Our Impact Stories",
    "evidence": [
     {
-     "ref": "l7",
+     "ref": "b21",
      "quote": "Read Our Impact Stories",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 1071,
       "y": 728,
@@ -831,28 +805,52 @@
       "h": 55
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "dark green panel 'Read Our Impact Stories' with an arrow at the end of the stats row in the hero",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
    "status": "refereed",
-   "reason": "The page mixes impact stats, a press release, news, stories, media coverage and a supporters row, with only one section (b47 training programme) aimed at institutions, so no single audience dominates.",
+   "reason": "s0 first screen has the green 'How to support' button, a Donate tab and impact figures; the donor button decides.",
    "referees": {
-    "referee": "A",
-    "check": "A"
+    "referee": "B",
+    "check": "B"
    },
-   "winner": "coder_a",
-   "value": "general",
+   "winner": "coder_b",
+   "value": "donors",
    "evidence": [
     {
-     "ref": "b11",
-     "quote": "We implement an education program",
-     "kind": "text",
+     "ref": "s0",
+     "note": "impact figures and stories link in the hero, a green 'How to support' button and a Donate tab",
+     "kind": "segment",
      "box": {
-      "x": 100,
-      "y": 581,
-      "w": 867,
-      "h": 56
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l5",
+     "quote": "How to support",
+     "kind": "link",
+     "box": {
+      "x": 1179,
+      "y": 37,
+      "w": 186,
+      "h": 42
      },
      "position": "first_screen"
     }
@@ -881,8 +879,8 @@
    "value": "video",
    "evidence": [
     {
-     "ref": "i19",
-     "note": "full-width background video of a women's class session",
+     "ref": "i16",
+     "note": "background video of women in a circle, fills first screen",
      "kind": "image",
      "box": {
       "x": 0,
@@ -893,8 +891,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i19",
-     "note": "full-width background video 'How Change Happens in Tostan's partner Communities' behind the headline",
+     "ref": "i16",
+     "note": "full-width background video 'How Change Happens in Tostan's partner Communities'",
      "kind": "image",
      "box": {
       "x": 0,
@@ -912,7 +910,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "women gathered in a community session, one pointing with a pen",
+     "note": "women of a community gathered in a class, full-bleed",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -923,14 +921,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "i19",
-     "note": "video frame of West African women seated in a community class session, a facilitator's hand pointing with a pen",
-     "kind": "image",
+     "ref": "s0",
+     "note": "women in head wraps seated in a community session",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 25,
+      "y": 0,
       "w": 1440,
-      "h": 810
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -942,19 +940,19 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i19",
-     "note": "hero video of women in a community session",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-bleed video still of several women",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 25,
+      "y": 0,
       "w": 1440,
-      "h": 810
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i19",
+     "ref": "i16",
      "note": "hero video showing women in a community session",
      "kind": "image",
      "box": {
@@ -967,25 +965,13 @@
     },
     {
      "ref": "s1",
-     "note": "Areas of Impact photos: a community meeting under a tree, two smiling women, a man sorting a harvest",
+     "note": "Areas of Impact photos: a village meeting, two women embracing, a man drying crops",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 900,
       "w": 1440,
       "h": 1800
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i2",
-     "note": "woman seen from behind holding prison bars, press release image",
-     "kind": "image",
-     "box": {
-      "x": 111,
-      "y": 947,
-      "w": 549,
-      "h": 400
      },
      "position": "lower"
     }
@@ -997,12 +983,12 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "s2",
-     "note": "news card photo of a woman in a yellow headwrap with a small child on her back",
+     "ref": "s1",
+     "note": "News card photo: woman with a small child on her back",
      "kind": "segment",
      "box": {
       "x": 0,
-      "y": 2700,
+      "y": 900,
       "w": 1440,
       "h": 1800
      },
@@ -1010,7 +996,7 @@
     },
     {
      "ref": "s2",
-     "note": "first News & Blog card: a small girl with braids seated beside a woman in a yellow headscarf; second card shows an adult hand over a child's hand",
+     "note": "first News & Blog card: a young child seen from behind beside a woman in a yellow head wrap",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1031,25 +1017,24 @@
  },
  "observations": {
   "coder_a": [
-   "Large stat strip in the hero with three tiers (engaged, reached, 'lives impacted'), the last a broad outcome claim.",
-   "Heavy emphasis on topics around female genital cutting in news and stories, but the hero says nothing about it.",
-   "Press carousel and quote carousel from a government official (Governor in The Gambia) make credibility a big part of the page.",
-   "Donate appears only as a floating side tab and a 'How to support' header button, not as a hero call to action.",
-   "Several carousels hide slides (79 blocks off-screen), so the coded content is the visible slide."
+   "Hero is a stats card of three reach figures (1.8M, 5.5M, 7.3M) set under the headline.",
+   "Impact is organised as three areas of impact, each with a coloured stat tile.",
+   "Many stories and press items concern female genital cutting and women's prisons; the headline does not name these.",
+   "French-language news items appear alongside English ones; a floating Donate tab sits at the page edge rather than in the menu."
   ],
   "coder_b": [
-   "The first screen pairs the headline with a three-figure stat bar (1.8M engaged, 5.5M reached, 7.3M lives impacted): scale numbers placed inside the hero rather than lower down.",
-   "A 'Training Program' section sells the Tostan model to other organisations, governments, religious leaders and philanthropists: knowledge transfer as a product, which no code captures.",
-   "Story and news titles carry first-person framings ('The Classroom That Brought Me Back to Life', 'What cutting does to our children') with no quotation marks or attribution, so I did not count them as beneficiary_voice.",
-   "Content is multilingual (French news headlines, a German press headline, EN language switcher), and country affiliate logos (Tostan Canada, Tostan Deutschland) sit in the supporters row next to real funders.",
-   "Endorsement comes from a government official (a regional governor in The Gambia) with a national flag graphic: a state endorsement rather than a celebrity or donor.",
-   "Footer links to a 'PEAS/Fraud Report' (protection from sexual exploitation and abuse) page: a safeguarding signal no code covers."
+   "Three reach figures sit in a stats bar over the first screen (people engaged, people reached through community awareness raising, lives impacted), so scale is claimed before any appeal.",
+   "The headline uses community-led language ('lead their own development'), and every impact card makes communities the subject ('Communities practice...', 'Communities reshape...').",
+   "A training programme for organisations, government and religious leaders and philanthropists presents the method itself as something others can adopt.",
+   "International press coverage (PBS, NPR, Le Monde, RFI) and a regional governor's quote are used for credibility, along with national affiliate logos (Tostan Canada, Tostan Deutschland) in the supporters row.",
+   "Content mixes English and French (blog and media headlines), for a francophone West African audience as well as donors.",
+   "A blog card titled 'The Classroom That Brought Me Back to Life' is in the first person but has no name on the homepage, so it was not coded as beneficiary_voice."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

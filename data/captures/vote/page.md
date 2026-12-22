@@ -6,7 +6,7 @@
 - meta description: Register to vote. Check your registration status. Get your absentee ballot. Fast, free, easy, secure, nonpartisan.
 - html lang: en-US
 - page height: 6386 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:49+00:00
+- captured: 2026-12-22T04:10:17+00:00
 
 ## Segments (screenshots in data/raw/vote/seg/)
 

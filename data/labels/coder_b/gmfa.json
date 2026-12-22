@@ -2,41 +2,26 @@
   "site_id": "gmfa",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Not an active organisation's homepage: a legacy archive of the former charity GMFA run by LGBT HERO (s0 banner 'An archive celebrating the legacy of Gay Men Fighting AIDS since 1992', b15 'Who were GMFA?')."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Archive of a closed organisation: s0 tagline 'An archive celebrating the legacy of Gay Men Fighting AIDS since 1992' and b15 'Who were GMFA?', run by the successor charity LGBT HERO.", "excluded_as": "inactive"},
   "codes": {
     "headline": {"value": "Join us in celebrating over 30 years of activism, sex and evolution.", "evidence": [{"ref": "b13", "quote": "Join us in celebrating over 30 years of activism, sex and evolution."}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b14", "quote": "the people and communities that HIV and AIDS were directly impacting"},
-      {"ref": "b21", "quote": "the national health and wellbeing charity for LGBTQ+ people"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b18", "quote": "our archive, documentary or podcast series"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b14", "quote": "the people and communities that HIV and AIDS were directly impacting"}]},
+    "says_what": {"present": false, "evidence": []},
     "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b13", "quote": "Join us in celebrating over 30 years of activism, sex and evolution."}
-    ]},
-    "claim_reach": {"present": true, "value": "supporting over 100,000 people a month", "evidence": [
-      {"ref": "b21", "quote": "supporting over 100,000 people a month"}
-    ]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "Join us in celebrating over 30 years of activism, sex and evolution."}]},
+    "claim_reach": {"present": true, "value": "supporting over 100,000 people a month", "evidence": [{"ref": "b21", "quote": "supporting over 100,000 people a month"}]},
     "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [
-      {"ref": "s0", "note": "banner image text under the GMFA logo reads 'An archive celebrating the legacy of Gay Men Fighting AIDS since 1992'"},
-      {"ref": "b14", "quote": "a group of gay men in 1992"},
-      {"ref": "b13", "quote": "over 30 years of activism"}
-    ]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b13", "quote": "over 30 years of activism"}, {"ref": "b14", "quote": "a group of gay men in 1992"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b14", "quote": "put the autonomy and control back into the hands of the people and communities that HIV and AIDS were directly impacting"}
-    ]},
+    "outcome_claim": {"present": false, "evidence": []},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [{"ref": "i11", "note": "National Lottery Heritage Fund logo under 'Made possible with' in the footer"}]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
@@ -44,32 +29,22 @@
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": null, "evidence": [
-      {"ref": "s0", "note": "first screen shows the logo banner, two archive flyers and an intro text; no button besides the menu"}
-    ]},
-    "primary_audience": {"value": "general", "evidence": [
-      {"ref": "b13", "quote": "Join us in celebrating over 30 years of activism, sex and evolution."},
-      {"ref": "b18", "quote": "We want to make sure that GMFA's legacy includes as much of our history as possible"}
-    ]},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "first screen shows the logo banner, two flyer graphics and text; no button or call-to-action link apart from the menu"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b13", "quote": "Join us in celebrating over 30 years of activism, sex and evolution."}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [
-      {"ref": "i2", "note": "graphic of two purple archive flyers reading 'THIS IS TO AROUSE YOU' and 'THIS IS TO ENRAGE YOU'"},
-      {"ref": "i1", "note": "purple GMFA logo banner across the top"}
-    ]},
-    "hero_subject": {"value": "graphic", "evidence": [
-      {"ref": "i2", "note": "type-only campaign flyers and the GMFA logo, no people"}
-    ]},
+    "hero_media": {"value": "illustration", "evidence": [{"ref": "i1", "note": "full-width purple banner graphic with the GMFA logo and 'Gay Men Fighting AIDS'"}, {"ref": "i2", "note": "scanned flyers reading 'This is to arouse you' and 'This is to enrage you'"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "i2", "note": "two purple typographic flyers, no photo or depicted scene"}]},
     "people_pictured": {"present": false, "evidence": []},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The site is a heritage archive of a charity that no longer operates under this name; it speaks in the past tense ('Who were GMFA?') and is hosted by its successor LGBT HERO, whose reach figure appears only in the footer.",
-    "The menu lists archive topics (Activism, Fashion, Sex, Press, FS, Volunteers). 'Volunteers' looks like a history section, not an invitation, so ask_volunteer was coded false.",
-    "A single funder credit ('Made possible with Heritage Fund', National Lottery logo) sits in the footer; partner_logos needs a set, so one funder acknowledgement goes unrecorded.",
-    "It asks visitors to contribute history ('If you think that there is something we're missing... contact us'): a crowdsourcing ask that no ask code covers.",
-    "Provocative historical campaign material ('THIS IS TO AROUSE YOU / ENRAGE YOU') is the hero visual; content is released under a CC BY 4.0 licence and there is a merch shop link."
+    "The site is a heritage archive run by the successor charity LGBT HERO and funded by the Heritage Fund; the original organisation is spoken of in the past tense ('Who were GMFA?').",
+    "The first screen reuses the organisation's original campaign graphics ('This is to arouse you / enrage you'); frank sexual-health framing carries into the menu ('Sex', 'Fashion').",
+    "The page asks visitors to contribute memories ('Is there something we're missing?'), crowdsourcing an oral history; it also mentions a documentary and podcast series.",
+    "The main content sits in three collapsed accordions (Who were GMFA? Why now? Who is it for?), so most text is not visible without clicking.",
+    "The reach figure in the footer belongs to the successor charity LGBT HERO, not to GMFA itself; the 'Volunteers' menu item appears to be an archive section and was not coded as an ask."
   ]
 }

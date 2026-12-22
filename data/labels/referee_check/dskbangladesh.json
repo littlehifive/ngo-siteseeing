@@ -1,14 +1,18 @@
 {
- "site_id": "dskbangladesh",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "B",
-   "reason": "b19 h1 is not visible in s0 as large type, so the hero slide b17 'Health Care Program' is the most prominent text."
-  },
-  "lead_frame": {
-   "choice": "B",
-   "reason": "The visible hero slide b17/b16 lists health care programmes, which describes what it does."
+  "site_id": "dskbangladesh",
+  "model": "Claude Haiku",
+  "decisions": {
+    "outcome_claim": {
+      "choice": "B",
+      "reason": "l37 'DSK'S ACHIEVEMENTS' links to /dsk-achievements/, a close variant of 'Our achievements' whose target confirms the topic (one click away)."
+    },
+    "ask_newsletter": {
+      "choice": "B",
+      "reason": "l13 'NEWSLETTER' in the header links to /newsletter/, a subscription link."
+    },
+    "leadership": {
+      "choice": "B",
+      "reason": "b48 names the DSK president, but only inside a news and events congratulations post, and leaders named only in news teasers are excluded."
+    }
   }
- }
 }

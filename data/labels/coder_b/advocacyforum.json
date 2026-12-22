@@ -1,23 +1,69 @@
 {
   "site_id": "advocacyforum",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Human rights NGO in Nepal that delivers services and advocates: b26 'We provide free legal aid and counseling to detainees and victims of human rights violations'; asks for donations."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Human rights NGO in Nepal: b26 says it provides free legal aid and counseling to detainees and victims of human rights violations, alongside advocacy and case work."
+  },
   "codes": {
-    "headline": {"value": "Transitional Justice Timeline 2006-2026", "evidence": [{"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b26", "quote": "detainees and victims of human rights violations"}, {"ref": "b96", "quote": "victims of human rights violations in 20 districts of Nepal"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b26", "quote": "We provide free legal aid and counseling to detainees and victims of human rights violations."}, {"ref": "b67", "quote": "Advocacy Forum reports urgent cases of human rights violations to UN-OHCHR"}, {"ref": "b96", "quote": "We offer legal, psychosocial and medical support to victims of human rights violations"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b10", "quote": "Tracing Nepal's Journey Towards Truth, Justice and Accountability"}, {"ref": "b24", "quote": "uphold international human rights standards in Nepal"}]},
+    "headline": {
+      "value": "Transitional Justice Timeline 2006-2026",
+      "evidence": [{"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {"ref": "b26", "quote": "detainees and victims of human rights violations"},
+        {"ref": "b94", "quote": "victims of human rights violations in 20 districts of Nepal"}
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b26", "quote": "We provide free legal aid and counseling to detainees and victims of human rights violations."},
+        {"ref": "b94", "quote": "We offer legal, psychosocial and medical support to victims of human rights violations"},
+        {"ref": "b67", "quote": "Advocacy Forum reports urgent cases of human rights violations to UN-OHCHR"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b24", "quote": "uphold international human rights standards in Nepal"},
+        {"ref": "b94", "quote": "in 20 districts of Nepal"},
+        {"ref": "b43", "quote": "Three-Month English Training Launched for Juveniles in Banke CRH"}
+      ]
+    },
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "news", "evidence": [{"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"}, {"ref": "b10", "quote": "Tracing Nepal's Journey Towards Truth, Justice and Accountability"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": true, "value": "in 20 districts of Nepal", "evidence": [{"ref": "b96", "quote": "in 20 districts of Nepal"}]},
-    "claim_age": {"present": true, "evidence": [{"ref": "b24", "quote": "Since its establishment in 2001"}]},
+    "lead_frame": {
+      "value": "news",
+      "evidence": [
+        {"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"},
+        {"ref": "b10", "quote": "Tracing Nepal's Journey Towards Truth, Justice and Accountability"}
+      ]
+    },
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {
+      "present": true,
+      "value": "We offer legal, psychosocial and medical support to victims of human rights violations in 20 districts of Nepal.",
+      "evidence": [{"ref": "b94", "quote": "We offer legal, psychosocial and medical support to victims of human rights violations in 20 districts of Nepal."}]
+    },
+    "claim_age": {
+      "present": true,
+      "evidence": [{"ref": "b24", "quote": "Since its establishment in 2001"}]
+    },
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": true, "evidence": [{"ref": "b75", "quote": "Nijamiddin Sekh"}, {"ref": "b74", "quote": "On 6 June 2004, Krishna Prasad Adhikari, a resident of Fujel village of Gorkha District, was murdered in Chitwan District"}]},
+    "ev_story": {
+      "present": true,
+      "evidence": [
+        {"ref": "b72", "quote": "Krishna Adhikari"},
+        {"ref": "b73", "quote": "On 6 June 2004, Krishna Prasad Adhikari, a resident of Fujel village of Gorkha District, was murdered in Chitwan District"},
+        {"ref": "b75", "quote": "Mr. Nijamiddin Sekh alias Bablu, 21, a permanent resident of Nepalgunj Municipality-16, Bilaspur, Banke district was arrested by police"}
+      ]
+    },
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
@@ -25,26 +71,59 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate"}, {"ref": "b32", "quote": "Please make a donation to help us defend human rights."}, {"ref": "l58", "quote": "Donate Now"}]},
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {"ref": "l9", "quote": "Donate"},
+        {"ref": "b32", "quote": "Please make a donation to help us defend human rights."},
+        {"ref": "l56", "quote": "Donate Now"}
+      ]
+    },
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "learn", "label": "Read More", "evidence": [{"ref": "l13", "quote": "Read More"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b34", "quote": "Advocacy Forum Latest News"}, {"ref": "b46", "quote": "Statements"}]},
+    "primary_cta": {
+      "value": "learn",
+      "label": "Read More",
+      "evidence": [{"ref": "l13", "quote": "Read More"}]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [
+        {"ref": "b23", "quote": "Who are We?"},
+        {"ref": "b34", "quote": "Advocacy Forum Latest News"}
+      ]
+    },
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "full-width slider with left and right arrows and seven dots, showing an illustrated slide"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "watercolour-style illustration: a woman lighting candles at a grave in the left foreground, families walking a winding path towards scales of justice and a memorial, a man planting a sapling; conflict victims and their families"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "photo of a group of adults holding a banner, news card"}, {"ref": "i7", "note": "portrait photo of Krishna Adhikari, case card"}]},
+    "hero_media": {
+      "value": "carousel",
+      "evidence": [
+        {"ref": "s0", "note": "full-width illustrated slide with left/right arrow buttons and seven slide dots under 'Read More'"},
+        {"ref": "i2", "note": "Transitional Justice Timeline cover illustration"}
+      ]
+    },
+    "hero_subject": {
+      "value": "people_served",
+      "evidence": [{"ref": "i2", "note": "watercolour of a conflict-affected landscape: a woman lighting candles at a grave, families walking a winding path, a man planting a sapling near a scales-of-justice memorial; victims' families on the road to justice"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i3", "note": "group of men holding a banner at an orientation event"},
+        {"ref": "i4", "note": "officials lighting a lamp at a national workshop"},
+        {"ref": "i7", "note": "portrait photo of Krishna Adhikari on a case card"}
+      ]
+    },
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "A 'Case Updates' carousel shows named victims (Krishna Adhikari, Sunil Rajbanshi, Nijamiddin Sekh) with dates and details of killings or arrests: documented legal cases rather than beneficiary success stories. Coded ev_story, but case files are a different genre the codebook does not separate.",
-    "A long 'Statements' list of press statements, many with English and Nepali versions as PDFs, presents public statements as a core output; no code captures bilingual content or position statements.",
-    "The 'Initiatives' tab names international human rights bodies it reports cases to (UN-OHCHR, Amnesty International, Human Rights Watch). These are advocacy channels, not partners or endorsements.",
-    "Headline choice: the hero slide 'Transitional Justice Timeline 2006-2026' (36px) versus the 58px section heading 'Who are We?' just below the hero. I took the hero text, since 'Who are We?' is a generic section label.",
-    "The hero is a watercolour illustration inside a photo-style slider. The juveniles in the Banke child reform home news photo (i5) look like teenagers, so children_pictured is false."
+    "The hero carousel uses a watercolour illustration (graves, candles, a scales-of-justice memorial) to promote a 2006-2026 transitional justice timeline marking twenty years since the peace agreement.",
+    "A 'Case Updates' carousel presents named victims of killings and arrests, with portraits or a grey placeholder silhouette: legal case files as homepage content.",
+    "Press statements get their own section, many in parallel English and Nepali versions, signalling a dual domestic and international audience.",
+    "The page names a long list of UN and international bodies it refers cases to, presenting international referral as a core tactic.",
+    "News photos of 'juveniles' in a Child Reform Home appear to show teenagers rather than young children."
   ]
 }

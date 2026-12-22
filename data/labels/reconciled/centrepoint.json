@@ -1,0 +1,1292 @@
+{
+ "site_id": "centrepoint",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery charity: b14 says it is the UK's leading youth homelessness charity supporting over 15,000 young people a year, with housing and advice (b20).",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery charity: b14 calls Centrepoint 'the UK's leading youth homelessness charity' that supports young people and campaigns to end youth homelessness, and b20 says it provides support and secure housing.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Together",
+      "valid": true,
+      "kind": "text",
+      "y": 357,
+      "box": {
+       "x": 112,
+       "y": 357,
+       "w": 317,
+       "h": 97
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "we can end youth homelessness",
+      "valid": true,
+      "kind": "text",
+      "y": 437,
+      "box": {
+       "x": 112,
+       "y": 437,
+       "w": 587,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Together we can end youth homelessness",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Together we can end youth homelessness",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 357,
+      "box": {
+       "x": 112,
+       "y": 357,
+       "w": 587,
+       "h": 257
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Together we can end youth homelessness",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Together we can end youth homelessness"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "youth homelessness charity",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "Centrepoint is the UK's leading youth homelessness charity",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b65",
+      "quote": "homeless young people",
+      "valid": true,
+      "kind": "text",
+      "y": 4740,
+      "box": {
+       "x": 112,
+       "y": 4740,
+       "w": 561,
+       "h": 125
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "We provide the expert support and secure housing that young people need",
+      "valid": true,
+      "kind": "text",
+      "y": 1141,
+      "box": {
+       "x": 112,
+       "y": 1141,
+       "w": 592,
+       "h": 105
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "we support over 15,000 young people every year and campaign to end youth homelessness by 2037",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "We provide the expert support and secure housing that young people need",
+      "valid": true,
+      "kind": "text",
+      "y": 1141,
+      "box": {
+       "x": 112,
+       "y": 1141,
+       "w": 592,
+       "h": 105
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b59",
+      "quote": "High quality, affordable housing for 18-24 years old",
+      "valid": true,
+      "kind": "text",
+      "y": 3775,
+      "box": {
+       "x": 768,
+       "y": 3775,
+       "w": 300,
+       "h": 68
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "the UK's leading youth homelessness charity",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "Centrepoint is the UK's leading youth homelessness charity",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Together",
+      "valid": true,
+      "kind": "text",
+      "y": 357,
+      "box": {
+       "x": 112,
+       "y": 357,
+       "w": 317,
+       "h": 97
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "we can end youth homelessness",
+      "valid": true,
+      "kind": "text",
+      "y": 437,
+      "box": {
+       "x": 112,
+       "y": 437,
+       "w": 587,
+       "h": 177
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Together we can end youth homelessness",
+      "span": [
+       "b12",
+       "b13"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 357,
+      "box": {
+       "x": 112,
+       "y": 357,
+       "w": 587,
+       "h": 257
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "we support over 15,000 young people every year",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "we support over 15,000 young people every year"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "we support over 15,000 young people every year",
+      "valid": true,
+      "kind": "text",
+      "y": 622,
+      "box": {
+       "x": 112,
+       "y": 622,
+       "w": 528,
+       "h": 79
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "we support over 15,000 young people every year"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "value": "we support over 15,000 young people every year"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 128,
+      "box": {
+       "x": 836,
+       "y": 128,
+       "w": 134,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l15",
+      "quote": "DONATE TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 448,
+       "y": 741,
+       "w": 187,
+       "h": 30
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 128,
+      "box": {
+       "x": 836,
+       "y": 128,
+       "w": 134,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l15",
+      "quote": "DONATE TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 448,
+       "y": 741,
+       "w": 187,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b64",
+      "quote": "Make a donation today and help us end youth homelessness",
+      "valid": true,
+      "kind": "text",
+      "y": 4448,
+      "box": {
+       "x": 112,
+       "y": 4448,
+       "w": 453,
+       "h": 137
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l47",
+      "quote": "CAMPAIGN WITH US TO END YOUTH HOMELESSNESS",
+      "valid": true,
+      "kind": "link",
+      "y": 5405,
+      "box": {
+       "x": 688,
+       "y": 5405,
+       "w": 455,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l47",
+      "quote": "CAMPAIGN WITH US TO END YOUTH HOMELESSNESS",
+      "valid": true,
+      "kind": "link",
+      "y": 5405,
+      "box": {
+       "x": 688,
+       "y": 5405,
+       "w": 455,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b70",
+      "quote": "Sign up to hear from us",
+      "valid": true,
+      "kind": "text",
+      "y": 5688,
+      "box": {
+       "x": 112,
+       "y": 5688,
+       "w": 317,
+       "h": 39
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l48",
+      "quote": "SIGN UP",
+      "valid": true,
+      "kind": "link",
+      "y": 5719,
+      "box": {
+       "x": 1169,
+       "y": 5719,
+       "w": 159,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b70",
+      "quote": "Sign up to hear from us",
+      "valid": true,
+      "kind": "text",
+      "y": 5688,
+      "box": {
+       "x": 112,
+       "y": 5688,
+       "w": 317,
+       "h": 39
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l48",
+      "quote": "SIGN UP",
+      "valid": true,
+      "kind": "link",
+      "y": 5719,
+      "box": {
+       "x": 1169,
+       "y": 5719,
+       "w": 159,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "GET HELP",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 112,
+       "y": 741,
+       "w": 146,
+       "h": 30
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Get help"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "GET HELP",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 112,
+       "y": 741,
+       "w": 146,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "two equally styled hero buttons under the headline, 'Get help' first at left and 'Donate today' second",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Get help"
+   },
+   "status": "agreed",
+   "value": "get_help",
+   "label": "Get help"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "GET HELP",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 112,
+       "y": 741,
+       "w": 146,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b5",
+      "quote": "Do you need help?",
+      "valid": true,
+      "kind": "text",
+      "y": 251,
+      "box": {
+       "x": 112,
+       "y": 251,
+       "w": 154,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b5",
+      "quote": "Do you need help?",
+      "valid": true,
+      "kind": "text",
+      "y": 251,
+      "box": {
+       "x": 112,
+       "y": 251,
+       "w": 154,
+       "h": 26
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "GET HELP",
+      "valid": true,
+      "kind": "link",
+      "y": 741,
+      "box": {
+       "x": 112,
+       "y": 741,
+       "w": 146,
+       "h": 30
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l66",
+      "quote": "Finances, reports and policies",
+      "valid": true,
+      "kind": "link",
+      "y": 6466,
+      "box": {
+       "x": 507,
+       "y": 6466,
+       "w": 243,
+       "h": 35
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l66",
+      "quote": "Finances, reports and policies",
+      "valid": true,
+      "kind": "link",
+      "y": 6466,
+      "box": {
+       "x": 507,
+       "y": 6466,
+       "w": 243,
+       "h": 35
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Seyi Obakin OBE, Chief Executive",
+      "valid": true,
+      "kind": "text",
+      "y": 2546,
+      "box": {
+       "x": 176,
+       "y": 2546,
+       "w": 476,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "circular-cropped portrait of a young woman in a hijab before a graffiti wall, right of the orange text panel",
+      "valid": true,
+      "kind": "image",
+      "y": 302,
+      "box": {
+       "x": 720,
+       "y": 302,
+       "w": 720,
+       "h": 533
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "orange text panel with the large headline fills most of the hero; a circular-cropped photo at the right edge covers well under a third of the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young person standing in front of a graffiti wall",
+      "valid": true,
+      "kind": "image",
+      "y": 302,
+      "box": {
+       "x": 720,
+       "y": 302,
+       "w": 720,
+       "h": 533
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "portrait of a young woman in a hijab in front of a graffiti wall, presented as a young person the charity serves",
+      "valid": true,
+      "kind": "image",
+      "y": 302,
+      "box": {
+       "x": 720,
+       "y": 302,
+       "w": 720,
+       "h": 533
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young woman in a hijab in front of a graffiti wall",
+      "valid": true,
+      "kind": "image",
+      "y": 302,
+      "box": {
+       "x": 720,
+       "y": 302,
+       "w": 720,
+       "h": 533
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young woman in a hijab in front of a graffiti wall",
+      "valid": true,
+      "kind": "image",
+      "y": 302,
+      "box": {
+       "x": 720,
+       "y": 302,
+       "w": 720,
+       "h": 533
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i6",
+      "note": "teenage boy sitting on steps by a graffiti wall",
+      "valid": true,
+      "kind": "image",
+      "y": 1279,
+      "box": {
+       "x": 112,
+       "y": 1279,
+       "w": 1216,
+       "h": 688
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "portrait of the chief executive Seyi Obakin",
+      "valid": true,
+      "kind": "image",
+      "y": 2063,
+      "box": {
+       "x": 176,
+       "y": 2063,
+       "w": 480,
+       "h": 360
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The homepage has two parallel doors, 'I need help...' and 'I want to support...', plus Get help and Donate side by side in the hero and a header Helpline and Exit page button: it serves service users and donors at once.",
+   "An 'Information hub' section gives practical rights and housing advice (homeless application, council help, benefits) directly on the homepage.",
+   "A header 'Exit page' safety button and an on-page chatbot are safeguarding and service features that no code captures.",
+   "A single statistic card ('1 young person faces homelessness every 4 minutes') and a news card about the CEO's response to the Milburn report are the only numbers and leadership signals; the CEO has an OBE, which I did not code as an award.",
+   "All pictured young people look 16 and older, so children_pictured is false; the 'Young girl with crossed arms' (i15) appears to be a teenager."
+  ],
+  "coder_b": [
+   "The page splits its visitors from the first scroll: 'I need help...' and 'I want to support...' tiles, repeated in the footer as 'I need help for myself', 'I know a young person who needs help' and 'I want to help Centrepoint'.",
+   "Safety features sit on the first screen: an 'Exit page' quick-escape button, a chatbot, the helpline number in the header and an alert bar on helpline closure days.",
+   "A large information hub offers self-help advice tagged by situation (asylum seeking, care system, LGBTQ+, rough sleeping, sofa surfing). The homepage works as a service portal as much as a fundraising page.",
+   "The goal is time-bound ('end youth homelessness by 2037') and paired with problem statistics ('1 young person faces homelessness every 4 minutes', 124,000 young people in 2024-25).",
+   "All photos are posed portraits of teenagers and young adults in urban settings, none apparently under 13, so children_pictured is false. The chief executive is named with his OBE only in a news card, so leadership is false.",
+   "hero_media is coded text because the circular photo covers under a third of the first screen, though it is the only image in the hero."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

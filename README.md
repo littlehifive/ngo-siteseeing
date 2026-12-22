@@ -47,7 +47,7 @@ sources -> capture -> compute -> code (two blind AI coders) -> check evidence ->
 3. **Compute**: countable measures, no model involved.
 4. **Code**: two different Claude models, run as Claude Code subagents, code each site without seeing each other's answers. Every label must cite evidence: a quoted text block, an image, a link, or a screenshot region.
 5. **Check**: code confirms each quote appears verbatim on the page and computes position from where the evidence sits. A label without valid evidence is discarded.
-6. **Referee**: two referees, one of each coder model, decide each disagreement by testing both sides' evidence against the codebook definition, without knowing which coder gave which answer. A dispute is settled only when both referees choose the same answer; the rest are stored as "uncertain". (Two referees because, in the first slice, the Opus referee sided with the Opus coder much more often than the Sonnet referee did.)
+6. **Referee**: two referees, Claude Sonnet and Claude Haiku, decide each disagreement by testing both sides' evidence against the codebook definition, without knowing which coder gave which answer. A dispute is settled only when both referees choose the same answer. The rest are stored as "uncertain". Opus does not referee: in the first slice, an Opus referee sided with the Opus coder much more often than the Sonnet referee did.
 7. **Scorecard**: agreement and share uncertain for every code. A weak code is reworded once, then dropped.
 8. **Export**: compressed screenshots and JSON for the site.
 
@@ -58,7 +58,9 @@ sources -> capture -> compute -> code (two blind AI coders) -> check evidence ->
 A static Next.js site on GitHub Pages:
 
 - **The wall**: every homepage as a tile on one WebGL canvas, rearranging into groups and charts by signal.
-- **Detail pages**: one per organisation, showing where on the homepage each signal was found.
+- **Catalog**: every homepage, searchable and filterable by label and by design.
+- **Detail pages**: one per organisation, showing where on the homepage each signal was found, plus a measured design profile and a prompt for the companion skill.
+- **Skill**: a Claude skill ([`skill/ngo-homepage-design/`](skill/ngo-homepage-design/)) that builds a starting homepage for your own organisation in the style of a catalogued one, without copying its name, logo, photos or text.
 - **Findings**: patterns across the sample, each linked to the homepages behind it.
 - **Method**: how the data was made, the scorecard, and the limits.
 
@@ -66,6 +68,7 @@ A static Next.js site on GitHub Pages:
 
 - robots.txt is respected. Each homepage is loaded once per viewport. Refusals are skipped and counted.
 - Wording is descriptive and dated ("no financial information found on the homepage, captured 21 Dec 2026"). There are no scores or rankings.
+- Credentials that a homepage carries in its own markup (map keys, signed image or video links, tokens, meeting passcodes) are replaced with `REDACTED` before capture data is written. `uv run siteseeing scan` checks the repository; the pre-commit hook (`git config core.hooksPath .githooks`) and the deploy workflow refuse files that still contain one.
 - Corrections and removal requests: [open an issue](https://github.com/littlehifive/ngo-siteseeing/issues).
 
 ## Repo layout
@@ -79,6 +82,7 @@ data/
 pipeline/         Python: capture, compute, check, reconcile, export
   codebook/       codebook and agent instructions
 site/             Next.js front end
+skill/            the companion Claude skill
 ```
 
 ## Running
@@ -91,10 +95,10 @@ uv run siteseeing compute
 uv run siteseeing prepare          # coder packets: positioned text + screenshot segments
 # coding is run from Claude Code with subagents (see pipeline/codebook/coder_instructions.md)
 uv run siteseeing reconcile        # evidence check + agreement + disputes for the referees
-# refereeing is run from Claude Code too: one Opus and one Sonnet subagent per batch, writing
+# refereeing is run from Claude Code too: one Sonnet and one Haiku subagent per batch, writing
 # data/labels/referee/ and data/labels/referee_check/ (see pipeline/codebook/referee_instructions.md)
 uv run siteseeing finalize         # final labels + scorecard
-uv run siteseeing export           # site/public/data and site/public/shots
+uv run siteseeing export           # site/public/data, site/public/shots and the skill zip
 
 cd ../site
 pnpm install

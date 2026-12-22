@@ -1,0 +1,69 @@
+{
+ "site_id": "ilovefreegle",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Kennington OX14",
+      "valid": true,
+      "y": 1342,
+      "position": "lower"
+     },
+     {
+      "ref": "b23",
+      "quote": "Leighton Buzzard LU7",
+      "valid": true,
+      "y": 1342,
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Coldean BN1",
+      "valid": true,
+      "y": 1466,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "Give and get stuff locally for free.",
+      "valid": true,
+      "y": 630,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Share the love. Love the share.",
+      "span": [
+       "b2",
+       "b3"
+      ],
+      "valid": true,
+      "y": 512,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

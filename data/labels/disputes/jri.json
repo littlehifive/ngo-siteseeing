@@ -1,64 +1,42 @@
 {
  "site_id": "jri",
  "disputes": {
-  "lead_frame": {
-   "question": "What does the first screen lead with?",
-   "A": {
-    "value": "solution",
-    "evidence": [
-     {
-      "ref": "b15",
-      "quote": "Social Justice",
-      "valid": true,
-      "y": 229,
-      "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "Discover paths to healing, learning & empowerment",
-      "valid": true,
-      "y": 471,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "identity",
-    "evidence": [
-     {
-      "ref": "b15",
-      "quote": "Social JusticeResources forEvery Journey",
-      "valid": true,
-      "y": 229,
-      "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "supportive resources for all communities",
-      "valid": true,
-      "y": 471,
-      "position": "first_screen"
-     }
-    ]
-   }
-  },
-  "ratings_awards": {
-   "question": "Does the homepage show a charity rating, seal or award?",
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
    "A": {
     "present": true,
     "evidence": [
      {
-      "ref": "i27",
-      "note": "Joint Commission gold seal in footer",
+      "ref": "b24",
+      "quote": "Bristol County Sheriff’s Office K-9 Unit donates gifts to JRI Foster Care Kids",
       "valid": true,
-      "y": 7957,
+      "y": 1477,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "100+",
+      "valid": true,
+      "y": 3102,
       "position": "lower"
      },
      {
-      "ref": "i26",
-      "note": "CARF accreditation badge in footer",
+      "ref": "b41",
+      "quote": "programs that serve",
       "valid": true,
-      "y": 7957,
+      "y": 3175,
       "position": "lower"
      }
     ]

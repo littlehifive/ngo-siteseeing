@@ -2,94 +2,50 @@
   "site_id": "directrelief",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Humanitarian programme-delivery NGO: b12 'Humanitarian medical aid in all 50 U.S. states and 90+ countries' and b58 says it equips health professionals."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Humanitarian programme-delivery NGO: b12 'Humanitarian medical aid in all 50 U.S. states and 90+ countries' with a donation form and aid tracker."},
   "codes": {
-    "headline": {"value": "Anytime. Anywhere.Anyone in Need.", "evidence": [{"ref": "b11", "quote": "Anytime. Anywhere.Anyone in Need."}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b58", "quote": "health professionals in resource-poor communities"},
-      {"ref": "b63", "quote": "people affected by poverty, disaster, and conflict"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b12", "quote": "Humanitarian medical aid in all 50 U.S. states"},
-      {"ref": "b58", "quote": "Direct Relief equips health professionals in resource-poor communities to meet the challenges of diagnosing, treating and caring for people in need."}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b12", "quote": "all 50 U.S. states"},
-      {"ref": "b29", "quote": "supported by Direct Relief in Nepal"}
-    ]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "l72", "quote": "Mission"}]},
-    "lead_frame": {"value": "solution", "evidence": [
-      {"ref": "b11", "quote": "Anytime. Anywhere.Anyone in Need."},
-      {"ref": "b12", "quote": "Humanitarian medical aid in all 50 U.S. states and 90+ countries."}
-    ]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": true, "value": "Humanitarian medical aid in all 50 U.S. states and 90+ countries.", "evidence": [{"ref": "b12", "quote": "all 50 U.S. states and 90+ countries"}]},
+    "headline": {"value": "Anytime. Anywhere. Anyone in Need.", "evidence": [{"ref": "b11", "quote": "Anytime. Anywhere.Anyone in Need."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b58", "quote": "Direct Relief equips health professionals in resource-poor communities"}, {"ref": "b63", "quote": "people affected by poverty, disaster, and conflict"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b12", "quote": "Humanitarian medical aid in all 50 U.S. states and 90+ countries."}, {"ref": "b58", "quote": "Direct Relief equips health professionals in resource-poor communities to meet the challenges of diagnosing, treating and caring for people in need."}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b12", "quote": "in all 50 U.S. states"}, {"ref": "b29", "quote": "a health facility supported by Direct Relief in Nepal"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "l74", "quote": "Mission"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b11", "quote": "Anytime. Anywhere.Anyone in Need."}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": true, "value": "all 50 U.S. states and 90+ countries", "evidence": [{"ref": "b12", "quote": "in all 50 U.S. states and 90+ countries"}]},
     "claim_age": {"present": true, "evidence": [{"ref": "b52", "quote": "in its 78-year history"}]},
-    "claim_money": {"present": true, "evidence": [
-      {"ref": "b19", "quote": "$1,827,566,357"},
-      {"ref": "b17", "quote": "Humanitarian aid delivered globally since Jan 1, 2026."}
-    ]},
+    "claim_money": {"present": true, "evidence": [{"ref": "b19", "quote": "$1,827,566,357"}, {"ref": "b17", "quote": "Humanitarian aid delivered globally since Jan 1, 2026."}]},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b32", "quote": "every person whose life is improved or saved"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b76", "quote": "That’s the response Serkaddis Alemu gives when asked why she and so many others spend so many late nights working"}]},
-    "ev_activity_numbers": {"present": true, "evidence": [
-      {"ref": "b21", "quote": "404,277,171"},
-      {"ref": "b25", "quote": "24,255"},
-      {"ref": "b27", "quote": "2,751"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b32", "quote": "Everything Direct Relief does, every person whose life is improved or saved"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b21", "quote": "404,277,171"}, {"ref": "b25", "quote": "24,255"}, {"ref": "b80", "quote": "Direct Relief sent 535 shipments of requested medical aid"}]},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [
-      {"ref": "i2", "note": "accolades strip in the hero: 'A+' CharityWatch Top-Rated seal, 'PERFECT' Charity Navigator, '100% efficient' Forbes"},
-      {"ref": "b38", "quote": "PERFECT Rating"},
-      {"ref": "b48", "quote": "Seoul Peace Prize"}
-    ]},
-    "press": {"present": true, "evidence": [
-      {"ref": "i2", "note": "Forbes masthead with '100% efficient' in the hero accolades strip"},
-      {"ref": "i5", "note": "Forbes masthead under '100% Efficiency Rating, Top 10 U.S. Charities'"},
-      {"ref": "i6", "note": "Fast Company masthead under 'Top 10 Most Innovative Non-Profits'"}
-    ]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "i2", "note": "accolades strip under the donate form: 'A+' CharityWatch top-rated, 'PERFECT' Charity Navigator, '100%' efficient Forbes"}, {"ref": "b38", "quote": "PERFECT Rating"}, {"ref": "b48", "quote": "Seoul Peace Prize"}]},
+    "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l6", "quote": "DONATE"},
-      {"ref": "l9", "quote": "DONATE"},
-      {"ref": "l42", "quote": "DONATE MONTHLY"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l6", "quote": "DONATE"}, {"ref": "l8", "quote": "You don't have to donate. That's why it's so extraordinary if you do."}, {"ref": "l9", "quote": "DONATE"}]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [
-      {"ref": "b67", "quote": "Start a Fundraiser"},
-      {"ref": "l43", "quote": "FUNDRAISE"}
-    ]},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b90", "quote": "Get stories, emergency updates, and humanitarian impact delivered to your inbox."}]},
-    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "l9", "quote": "DONATE"}]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b10", "quote": "You don't have to donate. That's why it's so extraordinary if you do."},
-      {"ref": "b62", "quote": "Three Ways to Support Direct Relief’s Work."}
-    ]},
-    "financials": {"present": true, "evidence": [
-      {"ref": "b103", "quote": "Financials"},
-      {"ref": "l77", "quote": "Financial Policies"}
-    ]},
-    "annual_report": {"present": true, "evidence": [{"ref": "l74", "quote": "Annual Reports"}]},
-    "leadership": {"present": true, "evidence": [{"ref": "l83", "quote": "Leadership"}]},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-width photo of an aid worker with an Emergency Medical Response backpack walking toward a van, text panel overlaid on the right"}]},
-    "hero_subject": {"value": "workers", "evidence": [{"ref": "s0", "note": "aid worker seen from behind wearing a Direct Relief 'Emergency Medical Response' backpack, another worker by a van"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "hero photo of an aid worker with a backpack and a woman by a van"}]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i3", "note": "young girl playing with a scarf outside a health facility in Nepal"},
-      {"ref": "i12", "note": "toddlers with a doctor at a community health center"},
-      {"ref": "i19", "note": "young boy standing between tents at a camp"}
-    ]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "b67", "quote": "Start a Fundraiser"}, {"ref": "l43", "quote": "FUNDRAISE"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b92", "quote": "Get stories, emergency updates, and humanitarian impact delivered to your inbox."}]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l9", "quote": "DONATE"}, {"ref": "s0", "note": "dollar amount field and DONATE button under the hero headline, right half"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b10", "quote": "You don't have to donate. That's why it's so extraordinary if you do."}, {"ref": "s0", "note": "hero donation form with charity-rating badges beneath it"}]},
+    "financials": {"present": true, "evidence": [{"ref": "b105", "quote": "Financials"}, {"ref": "l79", "quote": "Financial Policies"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l76", "quote": "Annual Reports"}]},
+    "leadership": {"present": true, "evidence": [{"ref": "l85", "quote": "Leadership"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-width photo of an aid worker with a Direct Relief 'Emergency Medical Response' backpack walking toward a van, fills most of s0 below the banner"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i1", "note": "aid worker seen from behind carrying an emergency medical response backpack, a woman at a clinic van ahead"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "aid worker with backpack and a woman by a van"}, {"ref": "i3", "note": "young girl playing with a scarf outside a health facility in Nepal"}, {"ref": "i10", "note": "doctor treating a young patient"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "young girl of about five playing outside a health facility in Nepal"}, {"ref": "i12", "note": "toddler patient at a community health center with a doctor"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "A live 'Aid Tracker' shows running year-to-date totals with an update timestamp and the caveat 'Totals are unaudited'.",
-    "The page frames giving as voluntary and extraordinary ('You don't have to donate...'), repeated in a top banner and a mid-page donate band.",
-    "Neutrality claims ('Nongovernmental. Nonsectarian. Apolitical.') sit beside an efficiency slogan ('Efficient. Effective. Transparent.'); no code captures political or religious neutrality claims.",
-    "A 'Become a Partner' card asks companies for products, logistics or services (in-kind corporate giving), an ask type the codebook has no code for.",
-    "Financials coded from the footer column heading 'Financials' (its links: Annual Reports, Donation Policies, In-Kind Valuation, Financial Policies); none of the link labels is on the financials list. '2,751 healthcare providers supported' coded as activity numbers, not claim_org_people.",
-    "The newsletter block ('Hear From Direct Relief') shows text but the form area rendered empty; coded present from the text."
+    "A live 'Aid Tracker' counter (dollars of aid, doses, pounds, deliveries, providers) is timestamped to the minute and flagged 'Totals are unaudited', a real-time scale display no code captures as such.",
+    "Donation copy is framed around voluntariness ('You don't have to donate. That's why it's so extraordinary if you do.'), repeated in the top banner and the mid-page donate band.",
+    "Ratings and rankings appear three times (first-screen badge strip, a four-column accolades band, and two 'In Focus' news cards), making credibility the most repeated theme after the donate ask.",
+    "The footer is organised into Financials, Accreditation and Governance columns, including an 'In-Kind Valuation' link explaining how donated goods are valued, which matters because most aid totals are in-kind.",
+    "'2,751 healthcare providers supported' could be organisations served (claim_org_people) or health workers supported (ev_activity_numbers only); I coded it under ev_activity_numbers only, following the health-worker exclusion.",
+    "The 'Hear From Direct Relief' newsletter band renders as an empty black area in s4; I coded the sign-up from its text (b92)."
   ]
 }

@@ -1,0 +1,43 @@
+{
+ "site_id": "guildofstgeorge",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Heritage, arts and land charity: b36 says it holds Ruskin Land and the Ruskin collection in trust for public benefit; borderline with arts/membership bodies but it runs public-facing projects."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Arts and crafts educational society whose main stated purpose is not social: b35 'an educational charity devoted to the practice and promotion of the arts, crafts, design and the rural economy', organised around its Companions (members).",
+    "excluded_as": "other"
+   }
+  },
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "The Guild is deeply connected to the city of Sheffield and its people",
+      "valid": true,
+      "y": 1159,
+      "position": "lower"
+     },
+     {
+      "ref": "b29",
+      "quote": "Ruskin Land is an area of woodland, meadows and orchard in the Wyre Forest near Bewdley in Worcestershire, owned and cared for by the Guild of St George.",
+      "valid": true,
+      "y": 1194,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

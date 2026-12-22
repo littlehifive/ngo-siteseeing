@@ -5,7 +5,7 @@
 - title: Total Environment Centre
 - html lang: en
 - page height: 9169 px (first screen is y < 900)
-- captured: 2026-12-22T00:07:59+00:00
+- captured: 2026-12-22T04:08:49+00:00
 
 ## Segments (screenshots in data/raw/tec/seg/)
 

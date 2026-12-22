@@ -2,15 +2,15 @@
   "site_id": "socialwatchbenin",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Not an NGO homepage: a WordPress blog about CS2 game boosting and Faceit accounts (b12 'Tip to get the authentic boost service'), with no social-impact content."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Lapsed domain: the page is a WordPress blog of CS2 game-boosting and faceit-account posts (b12 'Tip to get the authentic boost service') with no NGO content.", "excluded_as": "not_org_site"},
   "codes": {
-    "headline": {"value": "Easy to obtain faceit accounts", "evidence": [{"ref": "b20", "quote": "Easy to obtain faceit accounts"}]},
+    "headline": {"value": "Easy to obtain faceit accounts", "evidence": [{"ref": "b18", "quote": "Easy to obtain faceit accounts"}]},
     "says_who": {"present": false, "evidence": []},
     "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [{"ref": "b2", "quote": "socialwatch-benin"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "other", "evidence": [{"ref": "b20", "quote": "Easy to obtain faceit accounts"}]},
+    "lead_frame": {"value": "other", "evidence": [{"ref": "b18", "quote": "Easy to obtain faceit accounts"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
@@ -29,19 +29,20 @@
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "no call-to-action button on first screen, only article cards"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b11", "quote": "Breaking News"}]},
+    "primary_cta": {"value": "none", "evidence": [{"ref": "s0", "note": "no button on the first screen apart from the menu and search"}], "label": ""},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b18", "quote": "Easy to obtain faceit accounts"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [{"ref": "s0", "note": "three side-by-side video-game artwork tiles with soldiers and a map scene"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "game artwork of armed characters, not real people"}]},
+    "hero_media": {"value": "illustration", "evidence": [{"ref": "s0", "note": "three tiles of video-game artwork (armed police figures and a street map) under the menu"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "s0", "note": "game-art figures of armed police in two of the three tiles"}]},
     "people_pictured": {"present": false, "evidence": []},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Site id suggests Social Watch Benin but the page is a hijacked or repurposed domain serving game-boosting spam with outbound commercial links (l105, l106).",
-    "Layout is a stock WordPress news theme (TrustNews) with ticker, category boxes and archives from May 2021."
+    "The domain no longer serves the NGO; it is a gaming blog (CS2 boosting, faceit accounts) with outbound links to boosting shops, which looks like SEO spam.",
+    "The brand name and logo remain, so a name-only reading would mislead; says_where is coded from the name 'Benin' only.",
+    "Expect other lapsed domains to show the old name over unrelated blog templates."
   ]
 }

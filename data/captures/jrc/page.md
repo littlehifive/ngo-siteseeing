@@ -1,0 +1,506 @@
+# Japanese Red Cross Society
+
+- id: `jrc`
+- url: https://www.jrc.or.jp/
+- title: 日本赤十字社
+- meta description: 日本赤十字社は、紛争・災害・病気などで苦しむ人を救うためあらゆる支援をしています。皆様の寄付・献血・ボランティアをお待ちしております。
+- html lang: ja
+- page height: 10606 px (first screen is y < 900)
+- captured: 2026-12-22T04:01:58+00:00
+- 23 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 9 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
+
+## Segments (screenshots in data/raw/jrc/seg/)
+
+- `s0` y 0 to 900 (first screen, before scrolling)
+- `s1` y 900 to 2700
+- `s2` y 2700 to 4500
+- `s3` y 4500 to 6300
+- `s4` y 6300 to 8100
+- `s5` y 8100 to 9900
+- `s6` y 9900 to 10606
+
+## Blocks
+
+Format: id | y | font px, heading, region | text. `->lN` marks text that is a link label.
+
+b1 | y=224 | 16px nav ->l2 | 赤十字について
+b2 | y=268 | 16px nav ->l3 | 寄付する
+b3 | y=312 | 16px nav ->l4 | 国内災害救護について
+b4 | y=356 | 16px nav ->l5 | 国際活動について
+b5 | y=400 | 16px nav ->l6 | 献血について
+b6 | y=444 | 16px nav ->l7 | 赤十字ボランティア・青少年赤十字について
+b7 | y=511 | 16px nav ->l8 | 講習について
+b8 | y=555 | 16px nav ->l9 | 赤十字病院／看護師等の教育／社会福祉について
+b9 | y=621 | 16px nav ->l10 | お知らせ・最新情報
+b10 | y=665 | 16px nav ->l11 | お問い合わせ・ご質問
+b11 | y=723 | 16px header ->l12 | 寄付申し込み
+b12 | y=827 | 18px header ->l13 | JP
+b13 | y=827 | 18px header ->l14 | EN
+
+---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
+
+b14 | y=981 | 16px main | 重要なお知らせ
+b15 | y=983 | 16px main | 2026年12月9日
+b16 | y=983 | 16px h2 main | システム障害による献血受付の一時停止及び復旧について
+b17 | y=981 | 16px main ->l20 | 詳しく見る
+b18 | y=1092 | 16px main | 重要なお知らせ
+b19 | y=1078 | 16px main | 2026年10月19日
+b20 | y=1078 | 16px h2 main | 各界の有識者の方々から日本赤十字社の将来構想に対するご提言をいただきました
+b21 | y=1092 | 16px main ->l21 | 詳しく見る
+b22 | y=1285 | 38px h2 main | 最新TOPICS
+b23 | y=1601 | 16px main ->l22 | 2026年12月18日
+b24 | y=1641 | 16px h3 main ->l22 | コーヒー片手に世界とつながる～献血ルームから広がる開発協力の輪～
+b25 | y=1601 | 16px main ->l23 | 2026年12月16日
+b26 | y=1641 | 16px h3 main ->l23 | 令和8年度 赤十字看護管理者研修Ⅱ「看護管理実践計画発表会」を開催しました！
+b27 | y=1601 | 16px main ->l24 | 2026年12月16日
+b28 | y=1641 | 16px h3 main ->l24 | 【NHK海外たすけあい】災害現場での医療支援に備えて 令和８年度 保健医療ERU研修を実施
+b29 | y=1837 | 16px main ->l25 | トピックス一覧
+b30 | y=1982 | 38px h2 main | 地域TOPICS
+b31 | y=2096 | 20px main | 福岡県支部
+b32 | y=2363 | 16px main ->l26 | 2026年11月24日
+b33 | y=2403 | 16px h3 main ->l26 | 福岡県支部「令和８年度赤十字ボランティア基礎研修会を開催しました！」
+b34 | y=2096 | 20px main | 三重県支部
+b35 | y=2363 | 16px main ->l27 | 2026年11月24日
+b36 | y=2403 | 16px h3 main ->l27 | 三重県支部「令和８年度 日本赤十字社第３ブロック支部合同災害救護訓練を実施しました」
+b37 | y=2096 | 20px main | 島根県支部
+b38 | y=2363 | 16px main ->l28 | 2026年11月2日
+b39 | y=2403 | 16px h3 main ->l28 | 島根県支部「飯南高校で健康生活支援講習を実施しました」
+b40 | y=2599 | 16px main ->l29 | 地域トピックス一覧
+b41 | y=2872 | 38px h2 main | 寄付する
+b42 | y=2955 | 20px main ->l30 | ご寄付でできること
+b43 | y=2995 | 20px main ->l31 | 主なご寄付方法
+b44 | y=3035 | 20px main ->l32 | 国内災害義援金・海外救援金へのご寄付
+b45 | y=3088 | 16px main ->l33 | 詳しく見る
+b46 | y=3386 | 38px h2 main | 国内災害救護について
+b47 | y=3469 | 20px main ->l34 | 国内災害救護とは
+b48 | y=3509 | 20px main ->l35 | 活動実績
+b49 | y=3549 | 20px main ->l36 | 赤十字防災セミナー
+b50 | y=3542 | 16px main ->l37 | 詳しく見る
+b51 | y=3840 | 38px h2 main | 国際活動について
+b52 | y=3924 | 20px main ->l38 | 国際活動とは
+b53 | y=3964 | 20px main ->l39 | 国際活動に寄付したい
+b54 | y=4004 | 20px main ->l40 | 国際活動に参加したい
+b55 | y=4044 | 20px main ->l41 | 活動実績
+b56 | y=4097 | 16px main ->l42 | 詳しく見る
+b57 | y=4395 | 38px h2 main | 献血について
+b58 | y=4478 | 20px main ->l43 | 初めて献血される方へ
+b59 | y=4518 | 20px main ->l44 | 献血の流れ
+b60 | y=4558 | 20px main ->l45 | 献血Web会員サービス「ラブラッド」
+b61 | y=4628 | 20px main ->l46 | 血液事業全般について
+b62 | y=4681 | 16px main ->l47 | 詳しく見る
+b63 | y=4979 | 38px h2 main | 赤十字ボランティア・青少年赤十字について
+b64 | y=5111 | 20px main ->l48 | 赤十字ボランティアとは
+b65 | y=5151 | 20px main ->l49 | 赤十字ボランティアに参加する
+b66 | y=5191 | 20px main ->l50 | 青少年赤十字とは
+b67 | y=5214 | 16px main ->l51 | 詳しく見る
+b68 | y=5512 | 38px h2 main | 講習について
+b69 | y=5595 | 20px main ->l52 | 講習とは
+b70 | y=5635 | 20px main ->l53 | 講習の種類
+b71 | y=5675 | 20px main ->l54 | 講習に参加する
+b72 | y=5668 | 16px main ->l55 | 詳しく見る
+b73 | y=5966 | 38px h2 main | 赤十字病院／看護師等の教育／社会福祉について
+b74 | y=6146 | 20px main ->l56 | 赤十字病院
+b75 | y=6186 | 20px main ->l57 | 看護師等の教育
+b76 | y=6226 | 20px main ->l58 | 社会福祉
+b77 | y=6219 | 16px main ->l59 | 詳しく見る
+b78 | y=6611 | 20px main ->l60 | 赤十字について
+b79 | y=6611 | 20px main ->l61 | 歴史・沿革
+b80 | y=6611 | 20px main ->l62 | 施設案内
+b81 | y=6834 | 38px h2 main | NEWS
+b82 | y=6936 | 16px main ->l63 | 日本赤十字社
+b83 | y=6936 | 16px main ->l63 | からのお知らせ
+b84 | y=6936 | 16px main ->l64 | プレス
+b85 | y=6936 | 16px main ->l64 | リリース
+b86 | y=6936 | 16px main ->l65 | 義援金・
+b87 | y=6936 | 16px main ->l65 | 救援金募集
+b88 | y=7016 | 16px main | 2026年12月09日
+b89 | y=7016 | 16px h3 main ->l66 | システム障害による献血受付の一時停止及び復旧について
+b90 | y=7088 | 16px main | 2026年10月26日
+b91 | y=7088 | 16px h3 main ->l67 | 【お知らせ】Web決済によるご寄付の再開について
+b92 | y=7160 | 16px main | 2026年10月19日
+b93 | y=7160 | 16px h3 main ->l68 | 各界の有識者の方々から日本赤十字社の将来構想に対するご提言をいただきました
+b94 | y=7261 | 16px main ->l69 | 詳しく見る
+b95 | y=7636 | 20px main ->l70 | 日本赤十字社デジタルアーカイブズ
+b96 | y=7725 | 15px main ->l70 | 創立150周年に向けて、赤十字情報プラザの所蔵資料を整理し、順次公開しています。
+b97 | y=7636 | 20px main ->l71 | 大阪・関西万博 国際赤十字・赤新月運動館（赤十字パビリオン）
+b98 | y=7753 | 15px main ->l71 | 184日間にわたり開催された大阪・関西万博の「国際赤十字・赤新月運動館」には、31万人を超える方々にお越しいただきました。
+b99 | y=7636 | 20px main ->l72 | 機関紙「赤十字NEWS」
+b100 | y=7697 | 15px main ->l72 | 社旨普及と解説、赤十字活動の周知を目的に、毎月発行している日本赤十字社の機関紙です。
+b101 | y=8074 | 28px h2 main | 日赤グループ関連情報サイト
+b102 | y=8395 | 28px h2 main | 協力企業・団体
+b103 | y=8675 | 38px h2 footer | 日本赤十字社公式SNS
+b104 | y=8790 | 24px h3 footer | 日本赤十字社
+b105 | y=8936 | 16px footer ->l84 | 日本赤十字社公式X（旧Twitter）をフォローする
+b106 | y=8924 | 16px footer ->l85 | 日本赤十字社公式Facebookページをフォローする
+b107 | y=8936 | 16px footer ->l86 | 日本赤十字社公式Instagramをフォローする
+b108 | y=8936 | 16px footer ->l87 | 日本赤十字社公式YouTubeをフォローする
+b109 | y=9242 | 18px h2 footer ->l89 | 赤十字について
+b110 | y=9292 | 14px h3 footer | 国際赤十字について
+b111 | y=9330 | 14px footer ->l90 | 赤十字の7原則
+b112 | y=9358 | 14px footer ->l91 | 赤十字マークの意味と約束事
+b113 | y=9386 | 14px footer ->l92 | 国際赤十字の成り立ち
+b114 | y=9415 | 14px footer ->l93 | 国際赤十字を支える機関
+b115 | y=9443 | 14px footer ->l94 | 赤十字と国際人道法
+b116 | y=9489 | 14px h3 footer | 日本赤十字社について
+b117 | y=9527 | 14px footer ->l95 | 使命
+b118 | y=9555 | 14px footer ->l96 | 歴史・沿革
+b119 | y=9584 | 14px footer ->l97 | 社長メッセージ
+b120 | y=9612 | 14px footer ->l98 | 役員一覧
+b121 | y=9640 | 14px footer ->l99 | 組織図
+b122 | y=9668 | 14px footer ->l100 | 組織概要
+b123 | y=9696 | 14px footer ->l101 | 将来構想
+b124 | y=9725 | 14px footer ->l102 | 事業計画・予算
+b125 | y=9753 | 14px footer ->l103 | 業務報告・決算
+b126 | y=9781 | 14px footer ->l104 | 日本赤十字社法・定款
+b127 | y=9809 | 14px footer ->l105 | 会員について
+b128 | y=9837 | 14px footer ->l106 | 監査報告
+b129 | y=9866 | 14px footer ->l107 | コンプライアンス行動規範
+b130 | y=9894 | 14px footer ->l108 | カスタマーハラスメント基本方針
+b131 | y=9922 | 14px footer ->l109 | 気候変動への対応
+b132 | y=9950 | 14px footer ->l110 | 公式キャラクター
+b133 | y=9996 | 14px footer ->l111 | 施設案内
+b134 | y=10025 | 14px footer ->l112 | 広報ツール・出版物
+b135 | y=10053 | 14px footer ->l113 | 赤十字情報プラザ
+b136 | y=10081 | 14px footer ->l114 | 写真ギャラリー
+b137 | y=10109 | 14px footer ->l115 | CM・動画ギャラリー
+b138 | y=9242 | 18px h2 footer ->l116 | 寄付する
+b139 | y=9292 | 14px footer ->l117 | ご寄付でできること
+b140 | y=9338 | 14px h3 footer | 主なご寄付方法
+b141 | y=9376 | 14px footer ->l118 | クレジットカードでご寄付
+b142 | y=9404 | 14px footer ->l119 | 金融機関の口座振替でご寄付
+b143 | y=9433 | 14px footer ->l120 | 郵便局・銀行の窓口でご寄付
+b144 | y=9461 | 14px footer ->l121 | お近くの日本赤十字社窓口でご寄付
+b145 | y=9489 | 14px footer ->l122 | PayPayでご寄付
+b146 | y=9535 | 14px h3 footer | 簡単なご寄付方法
+b147 | y=9573 | 14px footer ->l123 | コンビニでご寄付
+b148 | y=9602 | 14px footer ->l124 | カードのポイントでご寄付
+b149 | y=9630 | 14px footer ->l125 | 提携クレジットカードのお買い物でご寄付
+b150 | y=9682 | 14px footer ->l126 | Amazon、Yahoo!などインターネットでご寄付
+b151 | y=9735 | 14px footer ->l127 | スマホアプリでご寄付
+b152 | y=9763 | 14px footer ->l128 | 匿名でご寄付
+b153 | y=9809 | 14px footer ->l129 | 国内災害義援金・海外救援金へのご寄付
+b154 | y=9861 | 14px footer ->l130 | 遺贈、相続財産等のご寄付
+b155 | y=9890 | 14px footer ->l131 | 企業・団体のリソースによる社会貢献
+b156 | y=9918 | 14px footer ->l132 | 会員制度
+b157 | y=9946 | 14px footer ->l133 | 受領証
+b158 | y=9974 | 14px footer ->l134 | 税制上の優遇措置
+b159 | y=10002 | 14px footer ->l135 | 表彰制度
+b160 | y=10031 | 14px footer ->l136 | 個人情報の取り扱いについて
+b161 | y=10059 | 14px footer ->l137 | よくあるご質問
+b162 | y=9242 | 18px h2 footer ->l138 | 国内災害救護について
+b163 | y=9292 | 14px footer ->l139 | 国内災害救護とは
+b164 | y=9320 | 14px footer ->l140 | 国内災害救護に協力したい
+b165 | y=9348 | 14px footer ->l141 | 慰労給付金支給事業
+b166 | y=9376 | 14px footer ->l142 | 資料でみる国内災害救護
+b167 | y=9405 | 14px footer ->l143 | よくあるご質問
+b168 | y=9433 | 14px footer ->l144 | 活動実績
+b169 | y=9504 | 18px h2 footer ->l145 | 国際活動について
+b170 | y=9554 | 14px footer ->l146 | 国際活動とは
+b171 | y=9582 | 14px footer ->l147 | 国際活動に寄付したい
+b172 | y=9611 | 14px footer ->l148 | 国際活動に参加したい
+b173 | y=9639 | 14px footer ->l149 | 資料で見る国際活動
+b174 | y=9667 | 14px footer ->l150 | よくあるご質問
+b175 | y=9738 | 18px h2 footer ->l151 | 献血について
+b176 | y=9788 | 14px footer ->l152 | 初めて献血される方へ
+b177 | y=9817 | 14px footer ->l153 | 献血の流れ
+b178 | y=9845 | 14px footer ->l154 | 献血Web会員サービス「ラブラッド」
+b179 | y=9873 | 14px footer ->l155 | 献血ルームを探す
+b180 | y=9901 | 14px footer ->l156 | 献血バスを探す
+b181 | y=9929 | 14px footer ->l157 | 血漿成分献血について
+b182 | y=9958 | 14px footer ->l158 | 団体献血について
+b183 | y=9986 | 14px footer ->l159 | 補助犬の受入れ
+b184 | y=10014 | 14px footer ->l160 | 献血のボランティアに参加したい
+b185 | y=10042 | 14px footer ->l161 | よくあるご質問
+b186 | y=10070 | 14px footer ->l162 | 血液事業全般について
+b187 | y=10099 | 14px footer ->l163 | 血液事業の重要なお知らせ
+b188 | y=9242 | 18px h2 footer ->l164 | 赤十字ボランティア・青少年赤十字について
+b189 | y=9320 | 14px footer ->l165 | 赤十字ボランティア
+b190 | y=9348 | 14px footer ->l166 | 青少年赤十字
+b191 | y=9419 | 18px h2 footer ->l167 | 講習について
+b192 | y=9470 | 14px footer ->l168 | 講習とは
+b193 | y=9498 | 14px footer ->l169 | 講習の種類
+b194 | y=9526 | 14px footer ->l170 | 講習の内容について
+b195 | y=9554 | 14px footer ->l171 | 講習に参加する
+b196 | y=9582 | 14px footer ->l172 | 救急法等の資格の継続について
+b197 | y=9611 | 14px footer ->l173 | 指導員になるには
+b198 | y=9639 | 14px footer ->l174 | よくあるご質問
+b199 | y=9710 | 18px h2 footer ->l175 | 赤十字病院／看護師等の教育／社会福祉について
+b200 | y=9788 | 14px footer ->l176 | 赤十字病院
+b201 | y=9817 | 14px footer ->l177 | 看護師等の教育
+b202 | y=9845 | 14px footer ->l178 | 社会福祉
+b203 | y=9916 | 18px h2 footer ->l179 | お知らせ・最新情報
+b204 | y=9966 | 14px footer ->l180 | プレスリリース
+b205 | y=9994 | 14px footer ->l181 | トピックス
+b206 | y=10023 | 14px footer ->l182 | 日本赤十字社からのお知らせ
+b207 | y=10051 | 14px footer ->l183 | 義援金・救援金募集
+b208 | y=10079 | 14px footer ->l184 | 災害救護速報（国内）
+b209 | y=10107 | 14px footer ->l185 | 災害救護速報（国際）
+b210 | y=10356 | 14px footer ->l186 | お問い合わせ・よくあるご質問
+b211 | y=10356 | 14px footer ->l187 | 採用情報
+b212 | y=10356 | 14px footer ->l188 | メディアの方へ
+b213 | y=10356 | 14px footer ->l189 | 入札・契約情報
+b214 | y=10356 | 14px footer ->l190 | リンク集
+b215 | y=10356 | 14px footer ->l191 | リンク・著作権について
+b216 | y=10385 | 14px footer ->l192 | プライバシーポリシー
+b217 | y=10385 | 14px footer ->l193 | 情報公開案内
+b218 | y=10385 | 14px footer ->l194 | ソーシャルメディア・ガイドライン
+b219 | y=10385 | 14px footer ->l195 | サイトマップ
+b220 | y=10525 | 12px footer | Copyright © 2021 Japanese Red Cross Society All rights reserved.
+
+## Links and buttons
+
+Format: id | y | region, kind | label -> target
+
+### header
+
+l1 | y=0 | link | 日本赤十字社 -> /
+l12 | y=709 | link | 寄付申し込み -> donate.jrc.or.jp/lp/
+l13 | y=824 | link | JP -> /
+l14 | y=824 | link | EN -> /english/
+l15 | y=863 | link | x -> twitter.com/JRCS_PR
+l16 | y=863 | link | facebook -> facebook.com/japaneseredcross/
+l17 | y=863 | link | instagram -> instagram.com/japaneseredcross_official/
+l18 | y=863 | link | youtube -> youtube.com/user/JapaneseRedCrossPR
+
+### nav
+
+l2 | y=208 | link | 赤十字について -> /about/
+l3 | y=252 | link | 寄付する -> /contribute/
+l4 | y=296 | link | 国内災害救護について -> /saigai/
+l5 | y=340 | link | 国際活動について -> /international/
+l6 | y=384 | link | 献血について -> /donation/
+l7 | y=428 | link | 赤十字ボランティア・ 青少年赤十字について -> /volunteer-and-youth/
+l8 | y=495 | link | 講習について -> /study/
+l9 | y=539 | link | 赤十字病院／看護師等の教育／社会福祉について -> /medical-and-welfare/
+l10 | y=605 | link | お知らせ・最新情報 -> /updates/
+l11 | y=649 | link | お問い合わせ・ご質問 -> /qa/
+
+### main
+
+l19 | y=0 | link | 大阪関西万博映像 -> /appeal/2026/0401_027172.html
+l20 | y=963 | link | 詳しく見る -> /information/2026/1209_057439.html
+l21 | y=1074 | link | 詳しく見る -> /about/vision/
+l22 | y=1377 | link | 2026年12月18日 コーヒー片手に世界とつながる～献血ルームから広がる開発協力の輪～ -> /international/news/2026/1218_kaihatsukenketsu.html
+l23 | y=1377 | link | 2026年12月16日 令和8年度 赤十字看護管理者研修Ⅱ「看護管理実践計画発表会」を開催しました！ -> /medical-and-welfare/nurse/news/2026/1216_057555.html
+l24 | y=1377 | link | 2026年12月16日 【NHK海外たすけあい】災害現場での医療支援に備えて 令和８年度 保健医療ERU研修を実施 -> /international/news/2026/1216_057492.html
+l25 | y=1819 | link | トピックス一覧 -> /news/
+l26 | y=2138 | link | 2026年11月24日 福岡県支部「令和８年度赤十字ボランティア基礎研修会を開催しました！」 -> /chapter/fukuoka/about/topics/2026/1124_057060.html
+l27 | y=2138 | link | 2026年11月24日 三重県支部「令和８年度 日本赤十字社第３ブロック支部合同災害救護訓練を実施しました」 -> /chapter/mie/about/topics/2026/1124_057119.html
+l28 | y=2138 | link | 2026年11月2日 島根県支部「飯南高校で健康生活支援講習を実施しました」 -> /chapter/shimane/about/topics/2026/1102_056759.html
+l29 | y=2581 | link | 地域トピックス一覧 -> /areapickup/
+l30 | y=2955 | link | ご寄付でできること -> donate.jrc.or.jp/lp/
+l31 | y=2995 | link | 主なご寄付方法 -> /contribute/
+l32 | y=3035 | link | 国内災害義援金・海外救援金 へのご寄付 -> /contribute/help/
+l33 | y=3070 | link | 詳しく見る -> /contribute/
+l34 | y=3469 | link | 国内災害救護とは -> /saigai/about/
+l35 | y=3509 | link | 活動実績 -> /saigai/results/
+l36 | y=3549 | link | 赤十字防災セミナー -> /saigai/about/seminar/
+l37 | y=3524 | link | 詳しく見る -> /saigai/
+l38 | y=3924 | link | 国際活動とは -> /international/about/
+l39 | y=3964 | link | 国際活動に寄付したい -> /international/contribute/
+l40 | y=4004 | link | 国際活動に参加したい -> /international/join/
+l41 | y=4044 | link | 活動実績 -> /international/results/
+l42 | y=4079 | link | 詳しく見る -> /international/
+l43 | y=4478 | link | 初めて献血される方へ -> /donation/first/
+l44 | y=4518 | link | 献血の流れ -> /donation/about/
+l45 | y=4558 | link | 献血Web会員サービス 「ラブラッド」 -> /donation/club/
+l46 | y=4628 | link | 血液事業全般について -> /donation/blood/
+l47 | y=4663 | link | 詳しく見る -> /donation/
+l48 | y=5111 | link | 赤十字ボランティアとは -> /volunteer-and-youth/volunteer/about/
+l49 | y=5151 | link | 赤十字ボランティアに参加する -> /volunteer-and-youth/
+l50 | y=5191 | link | 青少年赤十字とは -> /volunteer-and-youth/youth/about/
+l51 | y=5196 | link | 詳しく見る -> /volunteer-and-youth/
+l52 | y=5595 | link | 講習とは -> /study/about/
+l53 | y=5635 | link | 講習の種類 -> /study/kind/
+l54 | y=5675 | link | 講習に参加する -> /study/join/
+l55 | y=5650 | link | 詳しく見る -> /study/
+l56 | y=6146 | link | 赤十字病院 -> /medical-and-welfare/medical/
+l57 | y=6186 | link | 看護師等の教育 -> /medical-and-welfare/nurse/
+l58 | y=6226 | link | 社会福祉 -> /medical-and-welfare/welfare/
+l59 | y=6201 | link | 詳しく見る -> /medical-and-welfare/
+l60 | y=6446 | link | 赤十字について -> /about/
+l61 | y=6446 | link | 歴史・沿革 -> /about/history/
+l62 | y=6446 | link | 施設案内 -> /about/search/
+l63 | y=6925 | button | 日本赤十字社 からのお知らせ
+l64 | y=6925 | button | プレス リリース
+l65 | y=6925 | button | 義援金・ 救援金募集
+l66 | y=7016 | link | システム障害による献血受付の一時停止及び復旧について -> /information/2026/1209_057439.html
+l67 | y=7088 | link | 【お知らせ】Web決済によるご寄付の再開について -> /information/2026/1026_056623.html
+l68 | y=7160 | link | 各界の有識者の方々から日本赤十字社の将来構想に対するご提言をいただきました -> /about/vision/
+l69 | y=7243 | link | 詳しく見る -> /information/
+l70 | y=7456 | link | 日本赤十字社デジタルアーカイブズ 創立150周年に向けて、赤十字情報プラザの所蔵資料を整理し、順次公開しています。 -> adeac.jp/jrcsarchives/top/
+l71 | y=7456 | link | 大阪・関西万博 国際赤十字・赤新月運動館（赤十字パビリオン） 184日間にわたり開催された大阪・関西万博の「国際赤十字・赤新月運動館」には、31万人を超える方々にお越しいただきました。 -> /appeal/2026/0401_027172.html
+l72 | y=7456 | link | 機関紙「赤十字NEWS」 社旨普及と解説、赤十字活動の周知を目的に、毎月発行している日本赤十字社の機関紙です。 -> /about/publication/news/
+l73 | y=7655 | button | ‹
+l74 | y=7655 | button | ›
+l75 | y=8135 | link | 日本赤十字社創立150周年特設サイト -> /lp/150th_anniversary/
+l76 | y=8135 | link | 国際要員ウェブサイト -> /international-delegates/
+l77 | y=8135 | link | 赤十字の看護大学 日本赤十字学園 -> jrc.ac.jp
+l78 | y=8135 | link | 赤十字グッズ＆ブックス＆貸会議室 日赤サービス -> jrcsc.co.jp
+l79 | y=8151 | button | ‹
+l80 | y=8151 | button | ›
+l81 | y=8456 | link | OKI Open up your dreams -> oki.com/jp/
+l82 | y=8456 | link | JKA Social Action 競輪とオートレースの補助事業 -> /jka/
+l83 | y=8456 | link | 11月5日は津波防災の日 津波防災特設サイト -> tsunamibousai.jp
+
+### footer
+
+l84 | y=8846 | link | 日本赤十字社公式X（旧Twitter）をフォローする -> twitter.com/JRCS_PR
+l85 | y=8846 | link | 日本赤十字社公式Facebookページをフォローする -> facebook.com/japaneseredcross/
+l86 | y=8846 | link | 日本赤十字社公式Instagramをフォローする -> instagram.com/japaneseredcross_official/
+l87 | y=8846 | link | 日本赤十字社公式YouTubeをフォローする -> youtube.com/user/JapaneseRedCrossPR
+l88 | y=10456 | link | PAGE TOP -> /
+l89 | y=9242 | link | 赤十字について -> /about/
+l90 | y=9330 | link | 赤十字の7原則 -> /about/principle/
+l91 | y=9358 | link | 赤十字マークの意味と約束事 -> /about/mark/
+l92 | y=9386 | link | 国際赤十字の成り立ち -> /about/naritachi/
+l93 | y=9415 | link | 国際赤十字を支える機関 -> /about/organization/
+l94 | y=9443 | link | 赤十字と国際人道法 -> /about/humanity/
+l95 | y=9527 | link | 使命 -> /about/jrc/
+l96 | y=9555 | link | 歴史・沿革 -> /about/history/
+l97 | y=9584 | link | 社長メッセージ -> /about/message/
+l98 | y=9612 | link | 役員一覧 -> /about/officer/
+l99 | y=9640 | link | 組織図 -> /about/organization_chart/
+l100 | y=9668 | link | 組織概要 -> /about/organization_summary/
+l101 | y=9696 | link | 将来構想 -> /about/vision/
+l102 | y=9725 | link | 事業計画・予算 -> /about/plan/
+l103 | y=9753 | link | 業務報告・決算 -> /about/financialresult/
+l104 | y=9781 | link | 日本赤十字社法・定款 -> /about/teikan/
+l105 | y=9809 | link | 会員について -> /about/staff/
+l106 | y=9837 | link | 監査報告 -> /about/kansa/
+l107 | y=9866 | link | コンプライアンス行動規範 -> /about/kodo/
+l108 | y=9894 | link | カスタマーハラスメント基本方針 -> /about/customer_harassment/
+l109 | y=9922 | link | 気候変動への対応 -> /about/climate/
+l110 | y=9950 | link | 公式キャラクター -> /about/character/
+l111 | y=9996 | link | 施設案内 -> /about/search/
+l112 | y=10025 | link | 広報ツール・出版物 -> /about/publication/
+l113 | y=10053 | link | 赤十字情報プラザ -> /about/plaza/
+l114 | y=10081 | link | 写真ギャラリー -> /about/photo/
+l115 | y=10109 | link | CM・動画ギャラリー -> /about/gallery/
+l116 | y=9242 | link | 寄付する -> /contribute/
+l117 | y=9292 | link | ご寄付でできること -> donate.jrc.or.jp/lp/
+l118 | y=9376 | link | クレジットカードでご寄付 -> donate.jrc.or.jp
+l119 | y=9404 | link | 金融機関の口座振替でご寄付 -> /contribute/transfer/
+l120 | y=9433 | link | 郵便局・銀行の窓口でご寄付 -> /contribute/support/
+l121 | y=9461 | link | お近くの日本赤十字社窓口でご寄付 -> /contribute/search/
+l122 | y=9489 | link | PayPayでご寄付 -> donate.jrc.or.jp
+l123 | y=9573 | link | コンビニでご寄付 -> /contribute/fami/
+l124 | y=9602 | link | カードのポイントでご寄付 -> /contribute/point/
+l125 | y=9630 | link | 提携クレジットカードのお買い物でご寄付 -> /contribute/point/
+l126 | y=9682 | link | Amazon、Yahoo!などインターネットでご寄付 -> /contribute/internet/
+l127 | y=9735 | link | スマホアプリでご寄付 -> j-coin.jp/donation/
+l128 | y=9763 | link | 匿名でご寄付 -> donate.jrc.or.jp/ppanon
+l129 | y=9809 | link | 国内災害義援金・海外救援金 へのご寄付 -> /contribute/help/
+l130 | y=9861 | link | 遺贈、相続財産等のご寄付 -> /contribute/isan/
+l131 | y=9890 | link | 企業・団体のリソースによる社会貢献 -> /contribute/enterprise/
+l132 | y=9918 | link | 会員制度 -> /about/staff/
+l133 | y=9946 | link | 受領証 -> /contribute/receipt/
+l134 | y=9974 | link | 税制上の優遇措置 -> /contribute/preferential/
+l135 | y=10002 | link | 表彰制度 -> /contribute/commendation/
+l136 | y=10031 | link | 個人情報の取り扱いについて -> /contribute/privacy/
+l137 | y=10059 | link | よくあるご質問 -> /contribute/qa/
+l138 | y=9242 | link | 国内災害救護について -> /saigai/
+l139 | y=9292 | link | 国内災害救護とは -> /saigai/about/
+l140 | y=9320 | link | 国内災害救護に協力したい -> /saigai/join/
+l141 | y=9348 | link | 慰労給付金支給事業 -> /saigai/kyufukin/
+l142 | y=9376 | link | 資料でみる国内災害救護 -> /saigai/document/
+l143 | y=9405 | link | よくあるご質問 -> /saigai/qa/
+l144 | y=9433 | link | 活動実績 -> /saigai/results/
+l145 | y=9504 | link | 国際活動について -> /international/
+l146 | y=9554 | link | 国際活動とは -> /international/about/
+l147 | y=9582 | link | 国際活動に寄付したい -> /international/contribute/
+l148 | y=9611 | link | 国際活動に参加したい -> /international/join/
+l149 | y=9639 | link | 資料で見る国際活動 -> /international/document/
+l150 | y=9667 | link | よくあるご質問 -> /international/qa/
+l151 | y=9738 | link | 献血について -> /donation/
+l152 | y=9788 | link | 初めて献血される方へ -> /donation/first/
+l153 | y=9817 | link | 献血の流れ -> /donation/about/
+l154 | y=9845 | link | 献血Web会員サービス「ラブラッド」 -> /donation/club/
+l155 | y=9873 | link | 献血ルームを探す -> /about/search/bloodroom/
+l156 | y=9901 | link | 献血バスを探す -> /donation/bus/
+l157 | y=9929 | link | 血漿成分献血について -> /donation/kessho/
+l158 | y=9958 | link | 団体献血について -> /donation/group/
+l159 | y=9986 | link | 補助犬の受入れ -> /donation/dog/
+l160 | y=10014 | link | 献血のボランティアに参加したい -> /donation/join/
+l161 | y=10042 | link | よくあるご質問 -> /donation/qa/
+l162 | y=10070 | link | 血液事業全般について -> /donation/blood/
+l163 | y=10099 | link | 血液事業の重要なお知らせ -> /donation/information/
+l164 | y=9242 | link | 赤十字ボランティア・ 青少年赤十字について -> /volunteer-and-youth/
+l165 | y=9320 | link | 赤十字ボランティア -> /volunteer-and-youth/volunteer/
+l166 | y=9348 | link | 青少年赤十字 -> /volunteer-and-youth/youth/
+l167 | y=9419 | link | 講習について -> /study/
+l168 | y=9470 | link | 講習とは -> /study/about/
+l169 | y=9498 | link | 講習の種類 -> /study/kind/
+l170 | y=9526 | link | 講習の内容について -> /study/safety/
+l171 | y=9554 | link | 講習に参加する -> /study/join/
+l172 | y=9582 | link | 救急法等の資格の継続について -> /study/license/
+l173 | y=9611 | link | 指導員になるには -> /study/guide/
+l174 | y=9639 | link | よくあるご質問 -> /study/qa/
+l175 | y=9710 | link | 赤十字病院／看護師等の教育／社会福祉について -> /medical-and-welfare/
+l176 | y=9788 | link | 赤十字病院 -> /medical-and-welfare/medical/
+l177 | y=9817 | link | 看護師等の教育 -> /medical-and-welfare/nurse/
+l178 | y=9845 | link | 社会福祉 -> /medical-and-welfare/welfare/
+l179 | y=9916 | link | お知らせ・最新情報 -> /updates/
+l180 | y=9966 | link | プレスリリース -> /press/
+l181 | y=9994 | link | トピックス -> /news/
+l182 | y=10023 | link | 日本赤十字社からのお知らせ -> /information/
+l183 | y=10051 | link | 義援金・救援金募集 -> /contribution/
+l184 | y=10079 | link | 災害救護速報（国内） -> /domestic_rescue/
+l185 | y=10107 | link | 災害救護速報（国際） -> /foreign_rescue/
+l186 | y=10349 | link | お問い合わせ・よくあるご質問 -> /qa/
+l187 | y=10349 | link | 採用情報 -> /saiyo/
+l188 | y=10349 | link | メディアの方へ -> user.pr-automation.jp/jrc
+l189 | y=10349 | link | 入札・契約情報 -> /advertise/
+l190 | y=10349 | link | リンク集 -> /link/
+l191 | y=10349 | link | リンク・著作権について -> /rule/
+l192 | y=10378 | link | プライバシーポリシー -> /privacy/
+l193 | y=10378 | link | 情報公開案内 -> /disclosure/
+l194 | y=10378 | link | ソーシャルメディア・ガイドライン -> /sns_guide/
+l195 | y=10378 | link | サイトマップ -> /sitemap/
+l196 | y=10428 | link | 日本赤十字社 -> /
+
+## Images
+
+Format: id | y | size | region, kind | alt text | file name
+
+i1 | y=0 | 240x207 | header img ->l1 | 日本赤十字社 | logo_pc.png
+i2 | y=863 | 32x32 | header img ->l15 | x | icon_x_black.png
+i3 | y=863 | 32x32 | header img ->l16 | facebook | icon_facebook_black.png
+i4 | y=863 | 32x32 | header img ->l17 | instagram | icon_instagram_black.png
+i5 | y=863 | 32x32 | header img ->l18 | youtube | icon_youtube_black.png
+i6 | y=0 | 1199x899 | main img ->l19 | 大阪関西万博映像 | expoTOPrevised_PC.png
+i7 | y=1378 | 334x188 | main img ->l22 | (no alt) | kokusaikaihatsu_kenketsu.png
+i8 | y=1378 | 334x188 | main img ->l23 | (no alt) | 20261217-bae0477f62b7dd338cb64055c578ef7d82c36a11.jpeg
+i9 | y=1378 | 334x188 | main img ->l24 | (no alt) | 36315cb31eb705431ec5cc5c5ec8915e4263e92d.png
+i10 | y=2074 | 54x64 | main img | (no alt) | chara_fukuoka@2x.png
+i11 | y=2139 | 334x188 | main img ->l26 | (no alt) | 1d720df4b0eb4f279de217b9fd953cba51946acd.jpg
+i12 | y=2074 | 73x64 | main img | (no alt) | chara_mie@2x.png
+i13 | y=2139 | 334x188 | main img ->l27 | (no alt) | IMG_0008%20%281%29.jpeg
+i14 | y=2074 | 75x64 | main img | (no alt) | chara_shimane@2x.png
+i15 | y=2139 | 334x188 | main img ->l28 | (no alt) | 20261102-685b2aa276341ca89db673975dc19b27d329713f.jpg
+i16 | y=2771 | 600x454 | main img | (no alt) | categories01.jpg
+i17 | y=3285 | 600x394 | main img | (no alt) | categories02.jpg
+i18 | y=3739 | 600x494 | main img | (no alt) | categories03.jpg
+i19 | y=4294 | 600x524 | main img | (no alt) | categories04.jpg
+i20 | y=4878 | 600x473 | main img | (no alt) | categories05.jpg
+i21 | y=5411 | 600x394 | main img | (no alt) | categories06.jpg
+i22 | y=5865 | 600x491 | main img | (no alt) | categories07.jpg
+i23 | y=6446 | 326x142 | main img ->l60 | (no alt) | categoryBanner01.jpg
+i24 | y=6446 | 326x142 | main img ->l61 | (no alt) | categoryBanner02.jpg
+i25 | y=6446 | 326x142 | main img ->l62 | (no alt) | categoryBanner03.jpg
+i26 | y=7456 | 300x160 | main img ->l70 | 創立150周年に向けて、赤十字情報プラザの所蔵資料を整理し、順次公開しています。 | digitalarchives_thumb.jpg
+i27 | y=7456 | 300x160 | main img ->l71 | 184日間にわたり開催された大阪・関西万博の「国際赤十字・赤新月運動館」には、31万人を超える方々にお越しいただきました。 | 20251112-199b528a05e72b730392c1435e38944df78bb33d.png
+i28 | y=7456 | 300x160 | main img ->l72 | 社旨普及と解説、赤十字活動の周知を目的に、毎月発行している日本赤十字社の機関紙です。 | news.JPG
+i29 | y=8135 | 224x60 | main img ->l75 | 日本赤十字社創立150周年特設サイト | 150thbanner_s.jpg
+i30 | y=8135 | 224x60 | main img ->l76 | 国際要員ウェブサイト | banner.png
+i31 | y=8135 | 224x60 | main img ->l77 | 赤十字の看護大学 日本赤十字学園 | banner2.png
+i32 | y=8135 | 224x61 | main img ->l78 | 赤十字グッズ＆ブックス＆貸会議室 日赤サービス | ecb8e46f481c9d788b58ff760602b67f36de73f6.jpg
+i33 | y=8456 | 224x60 | main img ->l81 | OKI Open up your dreams | banner10.png
+i34 | y=8456 | 224x60 | main img ->l82 | JKA Social Action 競輪とオートレースの補助事業 | banner12.png
+i35 | y=8456 | 224x60 | main img ->l83 | 11月5日は津波防災の日 津波防災特設サイト | banner13.png
+i36 | y=8850 | 55x55 | footer img ->l84 | (no alt) | icon_x.png
+i37 | y=8850 | 55x55 | footer img ->l85 | (no alt) | icon_facebook.png
+i38 | y=8850 | 55x55 | footer img ->l86 | (no alt) | icon_instagram.png
+i39 | y=8850 | 55x55 | footer img ->l87 | (no alt) | icon_youtube.png
+i40 | y=10428 | 229x86 | footer img ->l196 | 日本赤十字社 | logo_footer.png

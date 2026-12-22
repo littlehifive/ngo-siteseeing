@@ -1,0 +1,83 @@
+{
+  "site_id": "cooperationireland",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Peace-building NGO running youth, community and leadership programmes: b13 says it works to promote interaction and collaboration between the peoples of Northern Ireland and the Republic of Ireland, and b35 reports results for programme participants."},
+  "codes": {
+    "headline": {"value": "19-year-old Ronan Jennings is from Derry. Here he talks about taking part in our Voice Matters democracy programme.", "evidence": [{"ref": "b10", "quote": "19-year-old Ronan Jennings is from Derry. Here he talks about taking part in our Voice Matters democracy programme."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "between the peoples of Northern Ireland and between Northern Ireland and the Republic of Ireland"}
+    ]},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Ronan Jennings is from Derry. Here he talks about taking part in our Voice Matters democracy programme"},
+      {"ref": "b13", "quote": "the peoples of Northern Ireland and between Northern Ireland and the Republic of Ireland"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b10", "quote": "Here he talks about taking part in our Voice Matters democracy programme."}, {"ref": "b9", "quote": "Your Stories"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b26", "quote": "Co-operation Ireland plays a significant role in fostering peace and reconciliation on the island of Ireland"},
+      {"ref": "b27", "quote": "83.6%*"},
+      {"ref": "b28", "quote": "made new links and friendships with people from backgrounds different to their own"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "19-year-old Ronan Jennings is from Derry. Here he talks about taking part in our Voice Matters democracy programme."},
+      {"ref": "l7", "quote": "read story"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "83.6%*"},
+      {"ref": "b29", "quote": "69%*"},
+      {"ref": "b31", "quote": "79.9%*"}
+    ]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l6", "quote": "donate"},
+      {"ref": "b36", "quote": "Use your spare changeto be a change maker"},
+      {"ref": "s2", "note": "donation form with one-time/monthly toggle, preset amounts and a 'Donate and Support' button, upper left of segment"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "read story", "evidence": [
+      {"ref": "l7", "quote": "read story"},
+      {"ref": "s0", "note": "yellow 'read story' button under the hero text, left side"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b20", "quote": "Your support is enabling local communities to build relationships"},
+      {"ref": "b37", "quote": "Support our bridge building and help make a difference"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "l16", "quote": "Finances"}
+    ]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of a young man sitting on the Derry city walls, behind the story text"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "Ronan, a programme participant, smiling on a wall with a church behind him"}, {"ref": "i2", "note": "hero photo, alt 'ronan'"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "hero photo of Ronan, a young man sitting on a stone wall"},
+      {"ref": "i7", "note": "group of five adults on the Community programme card"},
+      {"ref": "i12", "note": "teenage girls in school uniform beside the 83.6% statistic"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The hero is a participant story teaser ('Your Stories') in place of a slogan; the slogan 'Bringing people together so peace can prosper' sits just above the fold in smaller type.",
+    "Impact percentages are survey results from programme participants, flagged with asterisks and a footnote ('*participants on programmes'), a self-reported outcome format.",
+    "says_what was coded false: the page describes aims ('promote and encourage interaction, dialogue, and practical collaboration', 'developing civic leadership') and programme names, but never states a concrete activity; the meta description's 'cross-community contact' is not visible.",
+    "The footer link 'Finances' points to /about-us/annual-reports; it was coded for financials only, since the label does not name an annual report.",
+    "Photos in the impact block show teenagers in school uniform and at group activities; none clearly appear under 13.",
+    "36 blocks sat in collapsed menus (programmes, get involved, about us) and are not visible, so submenu labels could not be used."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "site_id": "londonsairambulance",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded service charity, not a hospital or clinic: b18 says it delivers an advanced trauma team to critically injured patients by helicopter and rapid response car, and b59 says it depends on community donations."},
+  "codes": {
+    "headline": {"value": "BRINGING HOPE TO EVERY EMERGENCY", "evidence": [{"ref": "b8", "quote": "BRINGING HOPE TO EVERY EMERGENCY"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "Seriously injured patients per day"},
+      {"ref": "b18", "quote": "London’s most critically injured patients"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Total patients treated"},
+      {"ref": "b18", "quote": "We are a charity that delivers an advanced trauma team to London’s most critically injured patients."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "logo top left reads 'London's Air Ambulance Charity', a city in the organisation's own name"},
+      {"ref": "b18", "quote": "London’s most critically injured patients"},
+      {"ref": "b20", "quote": "We bring life-saving care to the streets of London."}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b8", "quote": "BRINGING HOPE TO EVERY EMERGENCY"}, {"ref": "b9", "quote": "52,000"}]},
+    "claim_reach": {"present": true, "value": "52,000 Total patients treated; 2,031 Patients treated last year", "evidence": [
+      {"ref": "b9", "quote": "52,000 Total patients treated"},
+      {"ref": "b13", "quote": "2,031 Patients treated last year"}
+    ]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [{"ref": "b47", "quote": "Our 2026 Black and White Gala raises an outstanding £1.5 million"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b57", "quote": "My son wouldn’t be alive today if it wasn’t for this life-saving charity"}]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Simon Wilson's story"},
+      {"ref": "b37", "quote": "In September 2022, Simon was crushed underneath a 25-tonne lorry while cycling to work."}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l7", "quote": "DONATE TODAY"}, {"ref": "b58", "quote": "Donate today"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "holding a fundraising event in your local community"},
+      {"ref": "l10", "quote": "FUNDRAISE YOUR WAY"},
+      {"ref": "l12", "quote": "BECOME A VOLUNTEER"}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "DONATE TODAY", "evidence": [{"ref": "l7", "quote": "DONATE TODAY"}, {"ref": "s0", "note": "filled yellow DONATE TODAY button at the right of the menu; the hero has no button"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "l7", "quote": "DONATE TODAY"}, {"ref": "b59", "quote": "Your donation today could save the life of a loved one tomorrow."}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [{"ref": "b53", "quote": "The annual mission report: 2025"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i16", "note": "full-screen background video of the red air ambulance helicopter flying over the Thames"}]},
+    "hero_subject": {"value": "objects", "evidence": [{"ref": "s0", "note": "the red-and-yellow helicopter fills the centre of the hero against a blurred aerial view of London; no people visible"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i18", "note": "crew in orange flight suits running to the helicopter on a helipad"},
+      {"ref": "s2", "note": "three patient-story photos of named former patients, upper middle"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b57", "quote": "To us, the team at London’s Air Ambulance are absolute heroes. My son wouldn’t be alive today if it wasn’t for this life-saving charity"}]}
+  },
+  "observations": [
+    "The hero has a strip of four operational stats (patients treated, 7.5-minute average flight time, patients per day), with speed of response as its own metric.",
+    "Fundraising products sit side by side: a weekly lottery, giving in memory, community fundraising, a black-tie gala, and an on-page donation widget with preset £5/£10/£20 amounts and a monthly/one-off toggle.",
+    "Patient stories open with dramatic incident details (crushed under a lorry, exact times) and are the main way the page shows outcomes.",
+    "The footer shows Fundraising Regulator, Chartered Institute of Fundraising and Air Ambulances UK badges; under the codebook these are registration or membership, not ratings.",
+    "The large pull quote is from an unnamed patient's parent; it was coded beneficiary_voice on the view that patients' families are among those served, but the codebook does not say whether relatives count.",
+    "Scope was a close call: an emergency medical service run as a charity is not a hospital or clinic under the codebook's wording, so it was kept in scope."
+  ]
+}

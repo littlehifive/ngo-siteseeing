@@ -1,0 +1,44 @@
+{
+ "site_id": "rainfoundation",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Not-for-profit programme organisation (AidEnvironment, which absorbed RAIN): b25 says it develops and implements water security and WASH solutions; the page is its water-management theme page, funded by IKEA Foundation and GIZ."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Former organisation now only an archive section of its successor: the capture is AidEnvironment's Water Management page, and b23 says 'In 2014, RAIN transformed into a brand of AidEnvironment'.",
+    "excluded_as": "inactive"
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Water Management",
+      "valid": true,
+      "y": 334,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Water Management",
+      "valid": true,
+      "y": 334,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

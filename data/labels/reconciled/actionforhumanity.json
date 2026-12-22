@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery humanitarian NGO: b30 says it provides humanitarian aid to over 32 million people; food, water and shelter projects."
+   "reason": "Programme-delivery humanitarian NGO: b50 says it provides relief in emergencies, b53 supplies food and water, b87 runs hospitals and clinics.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery humanitarian NGO: b30 'We have provided humanitarian aid to over 32 million people', funded by individual donations (b113 UK charity registration)."
+   "reason": "Humanitarian relief charity: b9 says it has stood alongside communities affected by conflict, disaster and displacement for 15 years, and b30 claims aid to over 32 million people.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -70,12 +72,12 @@
       "quote": "communities affected by conflict, disaster and displacement",
       "valid": true,
       "kind": "text",
-      "y": 430,
+      "y": 431,
       "box": {
        "x": 130,
-       "y": 430,
+       "y": 431,
        "w": 361,
-       "h": 71
+       "h": 70
       },
       "position": "first_screen"
      }
@@ -91,26 +93,40 @@
       "quote": "communities affected by conflict, disaster and displacement",
       "valid": true,
       "kind": "text",
-      "y": 430,
+      "y": 431,
       "box": {
        "x": 130,
-       "y": 430,
+       "y": 431,
        "w": 361,
-       "h": 71
+       "h": 70
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b21",
+      "quote": "HELP INJURED AND WOUNDED PALESTINIANS",
+      "valid": true,
+      "kind": "text",
+      "y": 1044,
+      "box": {
+       "x": 954,
+       "y": 1044,
+       "w": 315,
+       "h": 67
+      },
+      "position": "lower"
      },
      {
       "ref": "b61",
       "quote": "displaced families, refugees, and vulnerable people",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 191,
-       "y": 4847,
+       "y": 4848,
        "w": 311,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      }
@@ -127,16 +143,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
-      "quote": "Help families access urgent food, shelter and medical care",
+      "ref": "b53",
+      "quote": "bread factories, agricultural development, desalination, pumps, and wells",
       "valid": true,
       "kind": "text",
-      "y": 1128,
+      "y": 4309,
       "box": {
-       "x": 555,
-       "y": 1128,
-       "w": 327,
-       "h": 71
+       "x": 750,
+       "y": 4309,
+       "w": 252,
+       "h": 214
       },
       "position": "lower"
      }
@@ -152,40 +168,40 @@
       "quote": "Help families access urgent food, shelter and medical care.",
       "valid": true,
       "kind": "text",
-      "y": 1128,
+      "y": 1129,
       "box": {
        "x": 555,
-       "y": 1128,
+       "y": 1129,
        "w": 327,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      },
      {
       "ref": "b53",
-      "quote": "Supplying food and water to over a dozen countries around the globe",
+      "quote": "This includes bread factories, agricultural development, desalination, pumps, and wells.",
       "valid": true,
       "kind": "text",
-      "y": 4308,
+      "y": 4309,
       "box": {
        "x": 750,
-       "y": 4308,
+       "y": 4309,
        "w": 252,
-       "h": 215
+       "h": 214
       },
       "position": "lower"
      },
      {
-      "ref": "b56",
-      "quote": "the continued construction and development of housing, shelters, and dozens of camps",
+      "ref": "b87",
+      "quote": "directly managing hospitals, vaccinations, mobile clinics, and maternity wards",
       "valid": true,
       "kind": "text",
-      "y": 4308,
+      "y": 6196,
       "box": {
-       "x": 1110,
-       "y": 4308,
-       "w": 258,
-       "h": 167
+       "x": 750,
+       "y": 6196,
+       "w": 248,
+       "h": 166
       },
       "position": "lower"
      }
@@ -214,6 +230,20 @@
        "h": 30
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b19",
+      "quote": "Renewed fighting in Yemen has displaced over 347,000 people since August",
+      "valid": true,
+      "kind": "text",
+      "y": 1129,
+      "box": {
+       "x": 555,
+       "y": 1129,
+       "w": 327,
+       "h": 70
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -237,16 +267,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b19",
-      "quote": "Renewed fighting in Yemen",
+      "ref": "b18",
+      "quote": "YEMEN EMERGENCY APPEAL",
       "valid": true,
       "kind": "text",
-      "y": 1128,
+      "y": 1044,
       "box": {
        "x": 555,
-       "y": 1128,
-       "w": 327,
-       "h": 71
+       "y": 1044,
+       "w": 248,
+       "h": 67
       },
       "position": "lower"
      },
@@ -255,12 +285,12 @@
       "quote": "across Syria, Gaza, Lebanon, and Pakistan",
       "valid": true,
       "kind": "text",
-      "y": 4308,
+      "y": 4309,
       "box": {
        "x": 1110,
-       "y": 4308,
+       "y": 4309,
        "w": 258,
-       "h": 167
+       "h": 166
       },
       "position": "lower"
      }
@@ -306,6 +336,20 @@
        "h": 209
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "This is our story.",
+      "valid": true,
+      "kind": "text",
+      "y": 431,
+      "box": {
+       "x": 130,
+       "y": 431,
+       "w": 361,
+       "h": 70
+      },
+      "position": "first_screen"
      }
     ],
     "value": "identity"
@@ -329,15 +373,15 @@
      },
      {
       "ref": "b9",
-      "quote": "For 15 years, Action For Humanity has stood alongside communities affected by conflict, disaster and displacement. This is our story.",
+      "quote": "This is our story.",
       "valid": true,
       "kind": "text",
-      "y": 430,
+      "y": 431,
       "box": {
        "x": 130,
-       "y": 430,
+       "y": 431,
        "w": 361,
-       "h": 71
+       "h": 70
       },
       "position": "first_screen"
      }
@@ -353,22 +397,36 @@
     "evidence": [
      {
       "ref": "b30",
-      "quote": "over 32 million people since 2011",
+      "quote": "We have provided humanitarian aid to over 32 million people since 2011.",
       "valid": true,
       "kind": "text",
-      "y": 1606,
+      "y": 1607,
       "box": {
        "x": 570,
-       "y": 1606,
+       "y": 1607,
        "w": 301,
-       "h": 47
+       "h": 46
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b64",
+      "quote": "We reached 423,727 people in eight countries this Ramadan",
+      "valid": true,
+      "kind": "text",
+      "y": 4848,
+      "box": {
+       "x": 572,
+       "y": 4848,
+       "w": 297,
+       "h": 70
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "over 32 million people since 2011"
+    "value": "We have provided humanitarian aid to over 32 million people since 2011."
    },
    "coder_b": {
     "type": "presence",
@@ -392,12 +450,12 @@
       "quote": "We have provided humanitarian aid to over 32 million people since 2011.",
       "valid": true,
       "kind": "text",
-      "y": 1606,
+      "y": 1607,
       "box": {
        "x": 570,
-       "y": 1606,
+       "y": 1607,
        "w": 301,
-       "h": 47
+       "h": 46
       },
       "position": "lower"
      },
@@ -406,24 +464,24 @@
       "quote": "We reached 423,727 people in eight countries this Ramadan",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 572,
-       "y": 4847,
+       "y": 4848,
        "w": 297,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "32M+ beneficiaries; humanitarian aid to over 32 million people since 2011"
+    "value": "We have provided humanitarian aid to over 32 million people since 2011."
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "over 32 million people since 2011"
+   "value": "We have provided humanitarian aid to over 32 million people since 2011."
   },
   "claim_places": {
    "coder_a": {
@@ -434,12 +492,12 @@
       "quote": "Working in over 14 countries",
       "valid": true,
       "kind": "text",
-      "y": 1606,
+      "y": 1607,
       "box": {
        "x": 214,
-       "y": 1606,
+       "y": 1607,
        "w": 264,
-       "h": 47
+       "h": 46
       },
       "position": "lower"
      }
@@ -456,12 +514,12 @@
       "quote": "Working in over 14 countries",
       "valid": true,
       "kind": "text",
-      "y": 1606,
+      "y": 1607,
       "box": {
        "x": 214,
-       "y": 1606,
+       "y": 1607,
        "w": 264,
-       "h": 47
+       "h": 46
       },
       "position": "lower"
      },
@@ -470,12 +528,12 @@
       "quote": "in eight countries this Ramadan",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 572,
-       "y": 4847,
+       "y": 4848,
        "w": 297,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      }
@@ -495,7 +553,7 @@
     "evidence": [
      {
       "ref": "b8",
-      "quote": "15 YEARS",
+      "quote": "15 YEARS OF HUMANITY IN ACTION",
       "valid": true,
       "kind": "text",
       "y": 215,
@@ -508,18 +566,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b32",
-      "quote": "YEARS",
+      "ref": "b9",
+      "quote": "For 15 years, Action For Humanity has stood alongside",
       "valid": true,
       "kind": "text",
-      "y": 1562,
+      "y": 431,
       "box": {
-       "x": 1053,
-       "y": 1562,
-       "w": 82,
-       "h": 37
+       "x": 130,
+       "y": 431,
+       "w": 361,
+       "h": 70
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -543,18 +601,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
-      "quote": "since 2011",
+      "ref": "b9",
+      "quote": "For 15 years, Action For Humanity has stood alongside communities",
       "valid": true,
       "kind": "text",
-      "y": 1606,
+      "y": 431,
       "box": {
-       "x": 570,
-       "y": 1606,
-       "w": 301,
-       "h": 47
+       "x": 130,
+       "y": 431,
+       "w": 361,
+       "h": 70
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -613,26 +671,26 @@
       "quote": "We respond immediately to ensure the most vulnerable are protected, their basic needs are met, and lives are saved.",
       "valid": true,
       "kind": "text",
-      "y": 4308,
+      "y": 4309,
       "box": {
        "x": 30,
-       "y": 4308,
+       "y": 4309,
        "w": 545,
-       "h": 119
+       "h": 118
       },
       "position": "lower"
      },
      {
       "ref": "b72",
-      "quote": "SMART Housing is helping families affected by flooding in Pakistan rebuild safer, stronger and more sustainable communities",
+      "quote": "is helping families affected by flooding in Pakistan rebuild safer, stronger and more sustainable communities",
       "valid": true,
       "kind": "text",
-      "y": 5621,
+      "y": 5622,
       "box": {
        "x": 155,
-       "y": 5621,
+       "y": 5622,
        "w": 328,
-       "h": 95
+       "h": 94
       },
       "position": "lower"
      }
@@ -645,63 +703,19 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b78",
-      "quote": "Thirteen years after traversing Aleppo",
-      "valid": true,
-      "kind": "text",
-      "y": 5464,
-      "box": {
-       "x": 954,
-       "y": 5464,
-       "w": 312,
-       "h": 126
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b78",
-      "quote": "Thirteen years after traversing Aleppo’s ‘road of death’, I returned to Syria’s hospitals",
-      "valid": true,
-      "kind": "text",
-      "y": 5464,
-      "box": {
-       "x": 954,
-       "y": 5464,
-       "w": 312,
-       "h": 126
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b80",
-      "quote": "A British doctor returns to Aleppo, Syria 13 years after delivering aid during the war",
-      "valid": true,
-      "kind": "text",
-      "y": 5621,
-      "box": {
-       "x": 954,
-       "y": 5621,
-       "w": 314,
-       "h": 95
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -723,15 +737,29 @@
      },
      {
       "ref": "b61",
-      "quote": "106,491 hot meals",
+      "quote": "We delivered 106,491 hot meals",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 191,
-       "y": 4847,
+       "y": 4848,
        "w": 311,
-       "h": 71
+       "h": 70
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b67",
+      "quote": "delivered 1.9 million litres of clean water",
+      "valid": true,
+      "kind": "text",
+      "y": 4848,
+      "box": {
+       "x": 935,
+       "y": 4848,
+       "w": 319,
+       "h": 70
       },
       "position": "lower"
      }
@@ -761,26 +789,26 @@
       "quote": "We delivered 106,491 hot meals",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 191,
-       "y": 4847,
+       "y": 4848,
        "w": 311,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      },
      {
       "ref": "b67",
-      "quote": "delivered 1.9 million litres of clean water",
+      "quote": "Hundreds of water trucks delivered 1.9 million litres of clean water",
       "valid": true,
       "kind": "text",
-      "y": 4847,
+      "y": 4848,
       "box": {
        "x": 935,
-       "y": 4847,
+       "y": 4848,
        "w": 319,
-       "h": 71
+       "h": 70
       },
       "position": "lower"
      }
@@ -831,42 +859,42 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b110",
+      "quote": "PARTNERSHIPS & CONSORTIUMS",
+      "valid": true,
+      "kind": "text",
+      "y": 7074,
+      "box": {
+       "x": 944,
+       "y": 7074,
+       "w": 312,
+       "h": 29
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i22",
       "note": "CHS Alliance member logo in footer partnerships block",
       "valid": true,
       "kind": "image",
-      "y": 7123,
+      "y": 7121,
       "box": {
        "x": 944,
-       "y": 7123,
+       "y": 7121,
        "w": 155,
        "h": 44
       },
       "position": "lower"
      },
      {
-      "ref": "i24",
-      "note": "Bond logo",
-      "valid": true,
-      "kind": "image",
-      "y": 7187,
-      "box": {
-       "x": 944,
-       "y": 7187,
-       "w": 114,
-       "h": 44
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i25",
-      "note": "ICRC logo",
+      "note": "ICRC logo in footer partnerships block",
       "valid": true,
       "kind": "image",
-      "y": 7187,
+      "y": 7185,
       "box": {
        "x": 1137,
-       "y": 7187,
+       "y": 7185,
        "w": 113,
        "h": 44
       },
@@ -884,10 +912,10 @@
       "quote": "PARTNERSHIPS & CONSORTIUMS",
       "valid": true,
       "kind": "text",
-      "y": 7076,
+      "y": 7074,
       "box": {
        "x": 944,
-       "y": 7076,
+       "y": 7074,
        "w": 312,
        "h": 29
       },
@@ -895,14 +923,28 @@
      },
      {
       "ref": "i25",
-      "note": "ICRC logo in the footer partnerships group, with Bond and CHS Alliance",
+      "note": "ICRC logo in the partnerships row",
       "valid": true,
       "kind": "image",
-      "y": 7187,
+      "y": 7185,
       "box": {
        "x": 1137,
-       "y": 7187,
+       "y": 7185,
        "w": 113,
+       "h": 44
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i24",
+      "note": "Bond logo in the partnerships row",
+      "valid": true,
+      "kind": "image",
+      "y": 7185,
+      "box": {
+       "x": 944,
+       "y": 7185,
+       "w": 114,
        "h": 44
       },
       "position": "lower"
@@ -921,13 +963,13 @@
     "evidence": [
      {
       "ref": "i23",
-      "note": "HQAI certification mark for the Core Humanitarian Standard in the footer",
+      "note": "HQAI Core Humanitarian Standard certification mark in footer",
       "valid": true,
       "kind": "image",
-      "y": 7123,
+      "y": 7121,
       "box": {
        "x": 1137,
-       "y": 7123,
+       "y": 7121,
        "w": 45,
        "h": 44
       },
@@ -942,13 +984,13 @@
     "evidence": [
      {
       "ref": "i23",
-      "note": "HQAI certification mark for the Core Humanitarian Standard, footer",
+      "note": "HQAI Core Humanitarian Standard certification mark in the footer",
       "valid": true,
       "kind": "image",
-      "y": 7123,
+      "y": 7121,
       "box": {
        "x": 1137,
-       "y": 7123,
+       "y": 7121,
        "w": 45,
        "h": 44
       },
@@ -1013,6 +1055,20 @@
        "h": 42
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "donation widget with amount buttons on right of hero and Quick Donate bar along bottom",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -1036,8 +1092,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "b95",
+      "quote": "Quick Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 854,
+      "box": {
+       "x": 161,
+       "y": 854,
+       "w": 147,
+       "h": 29
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "s0",
-      "note": "donation form in the hero, right side: single or monthly, £100 / £500 / £600, ADD TO BASKET; plus a fixed Quick Donate bar along the bottom",
+      "note": "single/monthly donation form with amount buttons and 'Add to basket' at right of the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1096,14 +1166,28 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b92",
+      "quote": "GET UPDATES STRAIGHT TO YOUR INBOX",
+      "valid": true,
+      "kind": "text",
+      "y": 6611,
+      "box": {
+       "x": 180,
+       "y": 6611,
+       "w": 299,
+       "h": 67
+      },
+      "position": "lower"
+     },
+     {
       "ref": "l27",
       "quote": "Sign Up Now",
       "valid": true,
       "kind": "link",
-      "y": 6871,
+      "y": 6869,
       "box": {
        "x": 150,
-       "y": 6871,
+       "y": 6869,
        "w": 360,
        "h": 42
       },
@@ -1135,10 +1219,10 @@
       "quote": "Sign Up Now",
       "valid": true,
       "kind": "link",
-      "y": 6871,
+      "y": 6869,
       "box": {
        "x": 150,
-       "y": 6871,
+       "y": 6869,
        "w": 360,
        "h": 42
       },
@@ -1158,7 +1242,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large white donation box with amounts and blue ADD TO BASKET button right of headline; hero LEARN MORE is a small text link",
+      "note": "large blue ADD TO BASKET button in the donation widget at right of the hero; red DONATE in the menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1179,7 +1263,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large filled blue ADD TO BASKET button at the bottom of the hero donation form, right side; the only other hero link is a small text LEARN MORE",
+      "note": "large blue 'Add to basket' button at the foot of the donation form, right of the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1204,6 +1288,26 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "s0",
+      "note": "donation widget, Quick Donate bar, DONATE and ZAKAT menu buttons",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
       "ref": "b95",
       "quote": "Quick Donate",
       "valid": true,
@@ -1216,40 +1320,20 @@
        "h": 29
       },
       "position": "first_screen"
-     }
-    ],
-    "value": "donors"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b15",
-      "quote": "START DONATING FROM AS LITTLE AS £1",
-      "valid": true,
-      "kind": "text",
-      "y": 1044,
-      "box": {
-       "x": 155,
-       "y": 1044,
-       "w": 296,
-       "h": 67
-      },
-      "position": "lower"
      },
      {
-      "ref": "b36",
-      "quote": "Your donation today is essential",
+      "ref": "l3",
+      "quote": "ZAKAT",
       "valid": true,
-      "kind": "text",
-      "y": 3389,
+      "kind": "link",
+      "y": 9,
       "box": {
-       "x": 329,
-       "y": 3389,
-       "w": 782,
-       "h": 71
+       "x": 987,
+       "y": 9,
+       "w": 100,
+       "h": 42
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1279,6 +1363,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "l11",
+      "quote": "15 Years Of Humanity In Action",
+      "valid": true,
+      "kind": "link",
+      "y": 1694,
+      "box": {
+       "x": 598,
+       "y": 1694,
+       "w": 244,
+       "h": 42
+      },
+      "position": "one_click"
+     },
+     {
       "ref": "l19",
       "quote": "Ramadan Feedback Report",
       "valid": true,
@@ -1299,6 +1397,20 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
+     {
+      "ref": "l11",
+      "quote": "15 Years Of Humanity In Action",
+      "valid": true,
+      "kind": "link",
+      "y": 1694,
+      "box": {
+       "x": 598,
+       "y": 1694,
+       "w": 244,
+       "h": 42
+      },
+      "position": "one_click"
+     },
      {
       "ref": "l19",
       "quote": "Ramadan Feedback Report",
@@ -1344,7 +1456,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero photo with four slide tabs at the bottom (Gaza Floods, Winter Appeal, Jummah Giving, 15 Year Anniversary)",
+      "note": "full-bleed photo of two smiling women, left text, donation widget on right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1357,14 +1469,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "carousel"
+    "value": "photo"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo hero with a tab bar of slide controls along its bottom (GAZA FLOODS, WINTER APPEAL, JUMMAH GIVING, 15 YEAR ANNIVERSARY), the last one active",
+      "note": "full-width photo slide with a tab bar of four slides (Gaza Floods, Winter Appeal, Jummah Giving, 15 Year Anniversary) across the bottom of the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1375,12 +1487,25 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "15 YEAR ANNIVERSARY",
+      "valid": true,
+      "kind": "text",
+      "y": 626,
+      "box": {
+       "x": 1049,
+       "y": 626,
+       "w": 228,
+       "h": 30
+      },
+      "position": "first_screen"
      }
     ],
     "value": "carousel"
    },
-   "status": "agreed",
-   "value": "carousel"
+   "status": "dispute"
   },
   "hero_subject": {
    "coder_a": {
@@ -1388,7 +1513,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two women laughing together, one elderly, one younger wearing an Action For Humanity top",
+      "note": "an older woman and a younger woman in an Action For Humanity shirt, mid-conversation",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1408,7 +1533,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "a young woman wearing an Action For Humanity-branded scarf, centre-right and in focus, laughing with an elderly woman on the left; an aid worker with a recipient",
+      "note": "young woman wearing an Action For Humanity branded scarf smiling with an elderly woman in a black headscarf; the aid worker is the larger figure",
       "valid": true,
       "kind": "image",
       "y": 60,
@@ -1430,16 +1555,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "two women in the hero photo",
+      "ref": "i3",
+      "note": "hero photo of two women smiling",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 60,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 60,
        "w": 1440,
-       "h": 900
+       "h": 667
       },
       "position": "first_screen"
      }
@@ -1452,7 +1577,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "hero photo of an aid worker and an elderly woman",
+      "note": "aid worker and elderly woman in the hero",
       "valid": true,
       "kind": "image",
       "y": 60,
@@ -1465,8 +1590,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "i4",
+      "note": "small child in a dress at a water point",
+      "valid": true,
+      "kind": "image",
+      "y": 817,
+      "box": {
+       "x": 130,
+       "y": 817,
+       "w": 380,
+       "h": 201
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "i7",
-      "note": "boys in rubble with a food parcel",
+      "note": "children sitting in rubble with a food parcel",
       "valid": true,
       "kind": "image",
       "y": 3501,
@@ -1492,7 +1631,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "photo of a smiling child on the Jummah giving card",
+      "note": "card photo with a young girl in a crowd, bottom of the first screen",
       "valid": true,
       "kind": "image",
       "y": 817,
@@ -1503,6 +1642,20 @@
        "h": 201
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s4",
+      "note": "girl in hijab in newsletter banner",
+      "valid": true,
+      "kind": "segment",
+      "y": 6300,
+      "box": {
+       "x": 0,
+       "y": 6300,
+       "w": 1440,
+       "h": 1212
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1513,7 +1666,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "small girl of about 4 standing in a crowd, Jummah giving card",
+      "note": "small child in a dress in the Jummah giving card",
       "valid": true,
       "kind": "image",
       "y": 817,
@@ -1527,7 +1680,7 @@
      },
      {
       "ref": "i7",
-      "note": "young boys sitting in rubble beside a food parcel",
+      "note": "young children in rubble with a food parcel",
       "valid": true,
       "kind": "image",
       "y": 3501,
@@ -1541,7 +1694,7 @@
      },
      {
       "ref": "i16",
-      "note": "primary-school-age girls at a desk, Education panel",
+      "note": "young girls at a classroom table, Education panel",
       "valid": true,
       "kind": "image",
       "y": 5888,
@@ -1581,24 +1734,23 @@
  },
  "observations": {
   "coder_a": [
-   "Persistent donation machinery: hero widget with single/monthly toggle, sticky Quick Donate bar, and basket buttons with gift sizes (GBP 100 for a food parcel).",
-   "Gift-to-item ladder: each amount is tied to a concrete item (food parcel, clean water, shelter).",
-   "Second stat block is time-bound ('Your impact in Ramadan 2026'), with year-on-year comparison.",
-   "Zakat has its own header button (religious giving mode).",
-   "Hero uses a four-tab appeal switcher rather than arrows or dots; coded as carousel.",
-   "Hero subject is mixed: staff member (branded shirt) with an elderly woman recipient."
+   "Anniversary framing: the whole first screen is the 15-year milestone, with a long report PDF and a video of the story below.",
+   "Donation tooling is built into the hero: an embedded donation widget, a sticky Quick Donate bar and a basket icon, plus a separate ZAKAT button for Islamic giving.",
+   "Giving is organised around priced items (food parcel 100 GBP, clean water 250 GBP, shelter 2,700 GBP) and rotating appeal tabs (Gaza, Winter, Jummah).",
+   "A seasonal results block (Ramadan 2026) gives separate figures from the cumulative ones.",
+   "The footer carries humanitarian-sector accreditation and membership logos (CHS Alliance, HQAI, Bond, ICRC)."
   ],
   "coder_b": [
-   "Islamic giving routes sit next to the donate button: a ZAKAT button in the menu and weekly automated 'Jummah Sadaqah' from £1. No code captures faith-based or religious giving framing.",
-   "Giving works like a shop: priced gift items (£100 food parcel, £2,700 shelter) with 'ADD TO BASKET', a basket icon in the header, and a Quick Donate bar fixed to the bottom of the screen.",
-   "Anniversary branding runs through the page: the logo reads '15 years on', the headline and a 15-year report PDF. Coded lead_frame identity, though it is also a time-bound campaign (news).",
-   "Results are given for one season ('Your impact in Ramadan 2026', with a Ramadan Feedback Report), separate from lifetime totals. annual_report was coded on this campaign report; the 15-year anniversary report link was not counted because it is not yearly.",
-   "The footer 'Partnerships & Consortiums' group mixes a network (Bond), a partner (ICRC), a certification (HQAI/CHS) and a regulator badge (Fundraising Regulator), which spans partner_logos and ratings_awards.",
-   "An embedded video (i28) and a long stretch below the stats render as blank white space in the screenshots."
+   "Giving is framed as e-commerce: 'Add to basket' buttons, priced aid items (£100 food parcel, £2,700 shelter), a basket icon in the header and a sticky Quick Donate bar.",
+   "Islamic giving vocabulary is built into the navigation and asks: a Zakat button beside Donate, automated Jummah Sadaqah, Ramadan impact figures.",
+   "Anniversary branding runs through the page: the logo reads '15 years on', the headline and an anniversary report PDF.",
+   "Two stat bands with giant red numerals, one lifetime and one for the Ramadan 2026 campaign, carry most of the scale and output claims.",
+   "s1-s2 show a large blank band (about y 2300-3200) where the 15-year video (i28) should render; coded from Images.",
+   "The newsletter panel background shows a teenage girl in a headscarf before a chalkboard (appears about 13 or older)."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

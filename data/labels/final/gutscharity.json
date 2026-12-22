@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Patient charity: b13 and b48 say it is the national charity for the digestive system, running patient information and funding research.",
-   "coder_b": "Donor-funded health charity: b13 calls it the national charity for the digestive system, and it runs a patient helpline (b27-b28) and patient information (b16) as well as funding research (b18)."
+   "coder_a": "Health charity: b48 says it funds medical research into the digestive system, and the page offers patient information and a helpline.",
+   "coder_b": "UK health charity that funds research and runs patient information and a helpline: b16 'Expert information for patients', b28 'Helpline'."
   }
  },
  "codes": {
@@ -44,7 +44,7 @@
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
     "referee": "B",
-    "check": "A"
+    "check": "uncertain"
    },
    "present": null,
    "position": null,
@@ -58,6 +58,42 @@
    "position": "lower",
    "evidence": [
     {
+     "ref": "b18",
+     "quote": "The research we fund to fight digestive conditions",
+     "kind": "text",
+     "box": {
+      "x": 565,
+      "y": 1136,
+      "w": 310,
+      "h": 63
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b48",
+     "quote": "Guts UK funds life-changing medical research into the whole digestive system",
+     "kind": "text",
+     "box": {
+      "x": 135,
+      "y": 2994,
+      "w": 520,
+      "h": 109
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b18",
+     "quote": "The research we fund to fight digestive conditions",
+     "kind": "text",
+     "box": {
+      "x": 565,
+      "y": 1136,
+      "w": 310,
+      "h": 63
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b16",
      "quote": "Expert information for patients",
      "kind": "text",
@@ -65,30 +101,6 @@
       "x": 185,
       "y": 1136,
       "w": 271,
-      "h": 63
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b18",
-     "quote": "The research we fund to fight digestive conditions",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 1136,
-      "w": 310,
-      "h": 63
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b18",
-     "quote": "The research we fund to fight digestive conditions",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 1136,
-      "w": 310,
       "h": 63
      },
      "position": "lower"
@@ -104,37 +116,37 @@
       "h": 64
      },
      "position": "lower"
-    },
-    {
-     "ref": "b48",
-     "quote": "Guts UK funds life-changing medical research into the whole digestive system.",
-     "kind": "text",
-     "box": {
-      "x": 135,
-      "y": 2994,
-      "w": 520,
-      "h": 109
-     },
-     "position": "lower"
     }
    ]
   },
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b23",
-     "quote": "help the UK get to grips with guts",
+     "ref": "b13",
+     "quote": "Guts UK is the national charity for the digestive system",
      "kind": "text",
      "box": {
-      "x": 150,
-      "y": 1373,
-      "w": 473,
-      "h": 19
+      "x": 865,
+      "y": 441,
+      "w": 495,
+      "h": 178
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "b13",
+     "quote": "Guts UK is the national charity for the digestive system",
+     "kind": "text",
+     "box": {
+      "x": 865,
+      "y": 441,
+      "w": 495,
+      "h": 178
+     },
+     "position": "first_screen"
     },
     {
      "ref": "b23",
@@ -145,18 +157,6 @@
       "y": 1373,
       "w": 473,
       "h": 19
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b48",
-     "quote": "1 in 8 deaths in the UK",
-     "kind": "text",
-     "box": {
-      "x": 135,
-      "y": 2994,
-      "w": 520,
-      "h": 109
      },
      "position": "lower"
     }
@@ -181,7 +181,7 @@
     },
     {
      "ref": "b13",
-     "quote": "Our guts have been misunderstood, undervalued and underfunded for too long. We exist to change that.",
+     "quote": "We exist to change that.",
      "kind": "text",
      "box": {
       "x": 865,
@@ -211,7 +211,7 @@
     },
     {
      "ref": "b13",
-     "quote": "Guts UK is the national charity for the digestive system.",
+     "quote": "Guts UK is the national charity for the digestive system",
      "kind": "text",
      "box": {
       "x": 865,
@@ -235,7 +235,7 @@
     },
     {
      "ref": "b13",
-     "quote": "Guts UK is the national charity for the digestive system.",
+     "quote": "Guts UK is the national charity for the digestive system",
      "kind": "text",
      "box": {
       "x": 865,
@@ -268,13 +268,7 @@
    "evidence": []
   },
   "claim_money": {
-   "status": "refereed",
-   "reason": "b36 'New £250,000 funding builds on Guts UK supported pancreatitis research' is a single grant in a news teaser and does not say Guts UK raised or granted the £250,000; it builds on research Guts UK funded earlier, so it is not a figure for the organisation's scale.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": false,
    "position": "absent",
    "evidence": []
@@ -328,7 +322,7 @@
    "evidence": [
     {
      "ref": "i23",
-     "note": "PIF TICK Trusted Information Creator seal in footer",
+     "note": "PIF TICK Trusted Information Creator certification logo in footer",
      "kind": "image",
      "box": {
       "x": 1035,
@@ -340,13 +334,25 @@
     },
     {
      "ref": "i23",
-     "note": "PIF TICK 'Trusted Information Creator' seal from the Patient Information Forum, footer",
+     "note": "PIF TICK Trusted Information Creator certification mark in the footer",
      "kind": "image",
      "box": {
       "x": 1035,
       "y": 3424,
       "w": 270,
       "h": 167
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l47",
+     "quote": "PIF TICK Trusted Information Creator logo",
+     "kind": "link",
+     "box": {
+      "x": 1035,
+      "y": 3498,
+      "w": 270,
+      "h": 18
      },
      "position": "lower"
     }
@@ -370,30 +376,6 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b4",
-     "quote": "Donate",
-     "kind": "text",
-     "box": {
-      "x": 1186,
-      "y": 33,
-      "w": 96,
-      "h": 30
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b24",
-     "quote": "Give a regular donation",
-     "kind": "text",
-     "box": {
-      "x": 183,
-      "y": 1425,
-      "w": 196,
-      "h": 19
-     },
-     "position": "lower"
-    },
-    {
      "ref": "l5",
      "quote": "Donate",
      "kind": "link",
@@ -414,6 +396,30 @@
       "y": 1373,
       "w": 473,
       "h": 19
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l5",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 1144,
+      "y": 15,
+      "w": 161,
+      "h": 66
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l17",
+     "quote": "Give a regular donation",
+     "kind": "link",
+     "box": {
+      "x": 150,
+      "y": 1410,
+      "w": 263,
+      "h": 50
      },
      "position": "lower"
     },
@@ -499,7 +505,7 @@
     },
     {
      "ref": "b66",
-     "quote": "SIGN UP FOR MORE FASCINATING FACTS, THE LATEST RESEARCH DEVELOPMENTS",
+     "quote": "SIGN UP FOR MORE FASCINATING FACTS",
      "kind": "text",
      "box": {
       "x": 340,
@@ -567,58 +573,17 @@
    ]
   },
   "primary_audience": {
-   "status": "agreed",
-   "value": "service_users",
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "Expert information for patients",
-     "kind": "text",
-     "box": {
-      "x": 185,
-      "y": 1136,
-      "w": 271,
-      "h": 63
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b28",
-     "quote": "Information, support and guidance when you need it most.",
-     "kind": "text",
-     "box": {
-      "x": 156,
-      "y": 1694,
-      "w": 222,
-      "h": 64
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b16",
-     "quote": "Expert information for patients",
-     "kind": "text",
-     "box": {
-      "x": 185,
-      "y": 1136,
-      "w": 271,
-      "h": 63
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b28",
-     "quote": "Information, support and guidance when you need it most.",
-     "kind": "text",
-     "box": {
-      "x": 156,
-      "y": 1694,
-      "w": 222,
-      "h": 64
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "financials": {
    "status": "agreed",
@@ -644,7 +609,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "large photo of two women in branded t-shirts handing out leaflets in front of an inflatable colon, left 60% of hero",
+     "note": "large photo left two-thirds: two staff in Guts UK t-shirts holding leaflets in front of an inflatable colon",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -656,7 +621,7 @@
     },
     {
      "ref": "i2",
-     "note": "photo in the left 60% of the hero: two women in Guts UK t-shirts holding leaflets in front of an inflatable colon, a man in the foreground",
+     "note": "photo filling the left 60% of the hero: two staff in branded t-shirts inside an inflatable colon",
      "kind": "image",
      "box": {
       "x": 0,
@@ -674,7 +639,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "two Guts UK team members with patient leaflets",
+     "note": "two Guts UK team members handing out patient leaflets at an event",
      "kind": "image",
      "box": {
       "x": 0,
@@ -686,7 +651,7 @@
     },
     {
      "ref": "i2",
-     "note": "two Guts UK team members in branded t-shirts handing out patient information leaflets",
+     "note": "two Guts UK team members in branded t-shirts hand out patient leaflets to a man in front of an inflatable colon",
      "kind": "image",
      "box": {
       "x": 0,
@@ -705,7 +670,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "two team members and a visitor in front of an inflatable colon",
+     "note": "two team members and a visitor at an awareness stand",
      "kind": "image",
      "box": {
       "x": 0,
@@ -717,7 +682,7 @@
     },
     {
      "ref": "i2",
-     "note": "two women in Guts UK t-shirts and a man, in front of an inflatable colon",
+     "note": "photo of two staff members and a man at an awareness stand",
      "kind": "image",
      "box": {
       "x": 0,
@@ -729,22 +694,10 @@
     },
     {
      "ref": "i4",
-     "note": "female scientist in a lab coat handling samples",
+     "note": "photo of a woman working in a lab",
      "kind": "image",
      "box": {
       "x": 535,
-      "y": 896,
-      "w": 370,
-      "h": 218
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i5",
-     "note": "runner with arms raised in a crowd of runners",
-     "kind": "image",
-     "box": {
-      "x": 935,
       "y": 896,
       "w": 370,
       "h": 218
@@ -768,25 +721,25 @@
  },
  "observations": {
   "coder_a": [
-   "Playful, humorous tone and branding (inflatable colon, 'Poo-Torial' tool, 'get to grips with guts'); a footer card repeats the Poo-Torial.",
-   "Self-service health tools and a helpline are promoted as products on the homepage: a patient-service charity, with a weekly lottery as a fundraising product.",
-   "A newsletter pop-up appears (b66) and the s0 view is dimmed behind it.",
-   "Footer carries a Fundraising Regulator badge and a PIF Tick seal; I counted only the PIF Tick as a seal.",
-   "The 'national charity' claim stands in for a place; no country count or reach number is given."
+   "Playful, humorous tone (Poo-Torial, inflatable colon, 'get to grips with guts') used to destigmatise a taboo topic; a recurring pattern for health-awareness charities.",
+   "Weekly lottery with a prize of up to 25,000 pounds is promoted as a fundraising product.",
+   "News feed is mostly patient health information articles, so the homepage works as a health information service as much as a charity pitch.",
+   "A sign-up module overlay dimmed the first screen; its form text was coded as the newsletter ask.",
+   "Says_who is false because 'patients' carries no qualifier on the page; the condition group is implied by the charity's name only."
   ],
   "coder_b": [
-   "A newsletter sign-up pop-up (b65-b75) is in the page text on the first screen; the screenshot shows only the dimmed page behind it, so I coded the category codes from the page behind and counted the pop-up only for ask_newsletter.",
-   "Scope borderline: much of its work is funding medical research (a grantmaking element), but it also runs a helpline and patient information, so I kept it in scope.",
-   "Self-help tools for service users sit on the homepage (the 'Poo-Torial' stool checker, a helpline, symptom guides): the page doubles as a patient information portal.",
-   "A weekly lottery ('Win up to £25,000 every Friday') is promoted as a fundraising product alongside donations; no code captures lotteries or raffles.",
-   "Footer shows a Fundraising Regulator registration badge (not counted) and a PIF TICK health-information quality seal, which I counted as a rating seal; the codebook does not say whether information-quality marks count.",
-   "News item 'New £250,000 funding builds on Guts UK supported pancreatitis research' reads as funding from elsewhere, so I did not count it as claim_money."
+   "s0 is dimmed by a modal overlay, but the newsletter pop-up listed in Blocks (b65 to b75) is not drawn in the screenshot; ask_newsletter cites the pop-up from Blocks.",
+   "The tone is playful and destigmatising: an inflatable colon, a 'Poo-Torial' self-check tool repeated in the footer, and 'did you know your guts are 25ft long?!'.",
+   "A weekly lottery ('Win up to £25,000 every Friday') is promoted as a fundraising product alongside donations.",
+   "The problem is stated as neglect of the field ('misunderstood, undervalued and underfunded') rather than as a need of people served.",
+   "says_who rests on 'patients' alone in context of a digestive-system charity; no line names people with digestive conditions directly.",
+   "The only scale figure is a 'New £250,000 funding' news teaser, excluded from claim_money as a single grant in news."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

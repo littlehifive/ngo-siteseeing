@@ -1,0 +1,122 @@
+{
+  "site_id": "4children",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Lapsed domain: the page reproduces the closed charity's 2016 site (b50 '© 4Children 2016') but now carries payday-loan advertising (b30 'WageDayAdvance offers lending solutions for customers with a bad credit history').",
+    "excluded_as": "not_org_site"
+  },
+  "codes": {
+    "headline": {
+      "value": "Britain’s Families: thriving or surviving",
+      "evidence": [{"ref": "b15", "quote": "Britain’s Families: thriving or surviving"}]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [{"ref": "b31", "quote": "young people living on RAF bases all over the country"}]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b22", "quote": "4Children runs services, including nurseries, children's centres, and youth projects"},
+        {"ref": "b28", "quote": "We deliver childcare, youth activities and family support services"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b15", "quote": "Britain’s Families: thriving or surviving"},
+        {"ref": "b31", "quote": "Knowsley Young People’s Commission"}
+      ]
+    },
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {
+      "value": "news",
+      "evidence": [
+        {"ref": "b15", "quote": "Britain’s Families: thriving or surviving"},
+        {"ref": "b16", "quote": "Our latest inquiry digs into the hopes, fears and aspirations of our country’s families"}
+      ]
+    },
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {
+      "present": true,
+      "value": "in over 170 areas of the country",
+      "evidence": [
+        {"ref": "b22", "quote": "in over 170 areas of the country"},
+        {"ref": "b28", "quote": "across more than 100 settings around the country"}
+      ]
+    },
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {
+      "present": true,
+      "evidence": [{"ref": "b28", "quote": "We work closely with financial institutions such as Barclays and Omacl Loans"}]
+    },
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "b37", "quote": "Sign up!"},
+        {"ref": "b38", "quote": "Receive regular updates straight to your inbox"}
+      ]
+    },
+    "primary_cta": {
+      "value": "learn",
+      "label": "Find out more",
+      "evidence": [{"ref": "l14", "quote": "Find out more"}]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [{"ref": "b16", "quote": "This report outlines what they told us."}]
+    },
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {
+      "value": "carousel",
+      "evidence": [
+        {"ref": "s0", "note": "full-width slide with left and right arrow buttons at bottom centre"},
+        {"ref": "b13", "quote": "←"}
+      ]
+    },
+    "hero_subject": {
+      "value": "people_other",
+      "evidence": [{"ref": "s0", "note": "framed family photographs on a windowsill: a mother in a graduation cap with two children, a schoolboy portrait, baby photos"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i8", "note": "hero background: framed photos of a mother, children and babies"},
+        {"ref": "i2", "note": "adult and children on bikes outside a block of flats"}
+      ]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i8", "note": "hero framed photos show a young girl, a baby and a schoolboy"},
+        {"ref": "i2", "note": "young children riding bikes outside flats"}
+      ]
+    },
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The body copy mixes the old charity text with injected payday-loan sentences and outbound links (Barclays, Omacl Loans, WageDayAdvance); partner_logos was coded on that text as shown.",
+    "Blocks b21 and b22 ('Services in your area', '170 areas') do not appear in s1 at their y position; they were coded from Blocks.",
+    "The hero promotes an inquiry report built on conversations with parents, carers and children rather than a programme or an appeal.",
+    "The site has no donate link; the footer copyright stops at 2016, the year 4Children closed.",
+    "Section tiles use stock-style still-life photos (a trainer, a microscope, framed photos) instead of people the charity served."
+  ]
+}

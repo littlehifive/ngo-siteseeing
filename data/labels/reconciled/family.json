@@ -1,0 +1,1026 @@
+{
+ "site_id": "family",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Family-support charity: b56 and the footer show parenting resources, counselling and volunteer pages for Focus on the Family Singapore.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Not the homepage: family.org.sg redirected to a 2022 parenting article (b7 'How to Avoid Sibling Rivalry', b9 'Published on 13 December, 2022'), so no homepage was captured for this Singapore family-services charity.",
+   "excluded_as": "not_org_site"
+  },
+  "status": "dispute"
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "How to Avoid Sibling Rivalry",
+      "valid": true,
+      "kind": "text",
+      "y": 587,
+      "box": {
+       "x": 515,
+       "y": 587,
+       "w": 418,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "How to Avoid Sibling Rivalry",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "How to Avoid Sibling Rivalry",
+      "valid": true,
+      "kind": "text",
+      "y": 587,
+      "box": {
+       "x": 515,
+       "y": 587,
+       "w": 418,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "How to Avoid Sibling Rivalry",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "How to Avoid Sibling Rivalry"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b56",
+      "quote": "Focus on the Family Singapore",
+      "valid": true,
+      "kind": "text",
+      "y": 4526,
+      "box": {
+       "x": 117,
+       "y": 4526,
+       "w": 1199,
+       "h": 49
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "logo top-left reads 'Focus on the Family Singapore'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b24",
+      "quote": "Speaking to Focus on the Family Singapore",
+      "valid": true,
+      "kind": "text",
+      "y": 1411,
+      "box": {
+       "x": 515,
+       "y": 1411,
+       "w": 807,
+       "h": 99
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "How to Avoid Sibling Rivalry",
+      "valid": true,
+      "kind": "text",
+      "y": 587,
+      "box": {
+       "x": 515,
+       "y": 587,
+       "w": 418,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "How to Avoid Sibling Rivalry",
+      "valid": true,
+      "kind": "text",
+      "y": 587,
+      "box": {
+       "x": 515,
+       "y": 587,
+       "w": 418,
+       "h": 41
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Published on 13 December, 2022",
+      "valid": true,
+      "kind": "text",
+      "y": 682,
+      "box": {
+       "x": 540,
+       "y": 682,
+       "w": 246,
+       "h": 22
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "filled DONATE button in the top menu on the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "filled dark-blue 'DONATE' button in the header, top right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l30",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 5448,
+      "box": {
+       "x": 1142,
+       "y": 5448,
+       "w": 82,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l30",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 5448,
+      "box": {
+       "x": 1142,
+       "y": 5448,
+       "w": 82,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "filled blue DONATE button in the top menu; the hero has no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "filled 'DONATE' header button is the only styled button; the article card below has only tag pills and bookmark/share icons",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Parenting principles to encourage sibling love",
+      "reanchored_from": "b8",
+      "valid": true,
+      "kind": "text",
+      "y": 934,
+      "box": {
+       "x": 145,
+       "y": 934,
+       "w": 182,
+       "h": 41
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "But how can everyday parents avoid sibling rivalry?",
+      "valid": true,
+      "kind": "text",
+      "y": 1844,
+      "box": {
+       "x": 515,
+       "y": 1844,
+       "w": 782,
+       "h": 48
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s0",
+      "note": "header menu offers Resources, Programmes and Counselling",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 5477,
+      "box": {
+       "x": 800,
+       "y": 5477,
+       "w": 95,
+       "h": 29
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 5477,
+      "box": {
+       "x": 800,
+       "y": 5477,
+       "w": 95,
+       "h": 29
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "full-width photo of two smiling children eating ice lollies",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of two children eating ice pops fills the top half of the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "two children outdoors with lollies, no clear role",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "stock photo (Shutterstock credit, b1) of two children illustrating siblings, no programme role",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "photo of two children eating ice lollies",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "hero photo of a young boy and girl eating ice pops",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "portrait of the author Mark Lim",
+      "valid": true,
+      "kind": "image",
+      "y": 1080,
+      "box": {
+       "x": 205,
+       "y": 1080,
+       "w": 120,
+       "h": 120
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "two young children, about 6 to 9",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "two young children, both clearly under 13",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 440
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The capture is a single article page, not a homepage; the first screen is an article hero with tags, title and date.",
+   "Article is a first-person parenting column with named case studies (Alex, Amanda); coded ev_story and beneficiary_voice false because the people are not clearly served by the organisation.",
+   "Footer 'Stewardship Report' (/stewardship-report/) looks like an annual accountability report but is not a listed label, so annual_report is false.",
+   "Personalisation block ('Personalise your experience', topic chips) asks visitors to pick interests for recommendations; no code captures it.",
+   "Footer promotes an event ('Partnership Dinner 2026') and a 'Champions for Family' programme."
+  ],
+  "coder_b": [
+   "The root domain redirected to a 2022 parenting article, so the capture shows an article template rather than a homepage; codes describe that article page.",
+   "The header (logo, Resources, Programmes, Counselling, Donate) is visible in s0 but absent from Blocks and Links; donate_ask and primary_cta were coded from s0.",
+   "The footer links a 'Stewardship Report', a Singapore charity term for a combined annual and financial report; it is not a listed label, so annual_report and financials were coded false.",
+   "The article tells the stories of 'Alex', a counselling client of the guest author's own agency, and Amanda, a caregiver interviewed by the organisation; neither is shown as served by the organisation, so ev_story and beneficiary_voice were coded false.",
+   "The page works as a content hub: topic tags, an author bio card and a 'Personalise your experience' topic picker invite visitors to tailor article recommendations.",
+   "Footer 'Join the Family' leads to /careers/, a recruitment link worded like a supporter invitation."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

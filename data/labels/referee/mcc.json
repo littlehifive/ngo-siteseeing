@@ -1,7 +1,18 @@
 {
-  "site_id": "mcc",
-  "model": "Claude Opus",
-  "decisions": {
-    "ask_action": {"choice": "B", "reason": "l30 'Advocacy initiatives' (-> /get-involved/advocacy) is listed under 'Get involved' as one of the ways visitors can take part; it is the item that names the topic under a generic heading, so it is an invitation to advocacy action."}
+ "site_id": "mcc",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "ev_activity_numbers": {
+   "choice": "A",
+   "reason": "b47 '452 Projects' is a count of programme outputs."
+  },
+  "partner_logos": {
+   "choice": "A",
+   "reason": "b107 'Partners' heading over logos (Accord network, Charity Intelligence Canada, Cooperation Canada) in the footer is a partner logo row."
+  },
+  "ask_action": {
+   "choice": "B",
+   "reason": "l30 'Advocacy initiatives' sits in the list of ways to take part and invites advocacy action."
   }
+ }
 }

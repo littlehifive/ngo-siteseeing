@@ -3,7 +3,7 @@
  "name": "Nidan",
  "source_url": "http://nidan.in/",
  "source": "pilot",
- "captured_at": "2026-12-22T00:01:46+00:00",
+ "captured_at": "2026-12-22T04:03:49+00:00",
  "robots": {
   "allowed": true,
   "note": "robots.txt returned 404"
@@ -22,6 +22,29 @@
   },
   "doc_height": 900,
   "hidden_offscreen_blocks": 0,
+  "hidden_clipped": 0,
+  "design": {
+   "page_bg": "rgb(243, 243, 243)",
+   "body_font": "Verdana",
+   "header": null,
+   "sections": [
+    {
+     "y0": 0,
+     "y1": 120,
+     "fill": "rgb(243, 243, 243)"
+    },
+    {
+     "y0": 120,
+     "y1": 760,
+     "fill": "image"
+    },
+    {
+     "y0": 760,
+     "y1": 920,
+     "fill": "rgb(243, 243, 243)"
+    }
+   ]
+  },
   "blocks": [
    {
     "text": "Domain Disk Limit Exceeded",
@@ -29,6 +52,10 @@
     "heading": "h1",
     "font_px": 28,
     "font_weight": 700,
+    "font_family": "Geneva",
+    "color": "rgb(51, 51, 102)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -45,6 +72,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 700,
+    "font_family": "Verdana",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -61,6 +92,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Verdana",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -77,6 +112,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Verdana",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -93,6 +132,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 700,
+    "font_family": "Verdana",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -109,6 +152,10 @@
     "heading": null,
     "font_px": 12,
     "font_weight": 400,
+    "font_family": "Verdana",
+    "color": "rgb(51, 51, 51)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -127,6 +174,7 @@
     "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU4AAABlCAYAAAFVSDq+AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUC",
     "region": "main",
     "link": 0,
+    "radius": "0px",
     "box": {
      "x": 10,
      "y": 10,
@@ -140,6 +188,7 @@
     "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABcCAYAAACYyxCUAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAC1nSURBVHja7H0JnF5lfe5z9vPt33wzk9myZ0JISEIgLEUiUKRQm2ovLtcWq9Wq1LZWbnNvbxfu9V69/NRLry2aSrVYNywibiiIoAIia1hDNkgmyUwms3/z7d93vrOf+7xnIIpKxjrGgubk9/7OZL7lnPM+7///PM",
     "region": "main",
     "link": null,
+    "radius": "10px",
     "box": {
      "x": 31,
      "y": 111,
@@ -173,6 +222,16 @@
      "y": 10,
      "w": 263,
      "h": 70
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 102)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Verdana",
+     "size": 12
     }
    },
    {
@@ -186,6 +245,16 @@
      "y": 274,
      "w": 28,
      "h": 15
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 102)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Verdana",
+     "size": 12
     }
    }
   ],
@@ -194,7 +263,7 @@
    "apis": [],
    "timers": 1
   },
-  "load_seconds": 1.19,
+  "load_seconds": 1.2,
   "cookie_banner": {
    "clicked": [],
    "hidden_fixed": 0

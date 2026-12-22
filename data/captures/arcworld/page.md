@@ -6,7 +6,7 @@
 - meta description: ARC is a secular body that helps the world's major faiths develop their own environmental programmes based on their core teachings, beliefs and practices
 - html lang: None
 - page height: 1812 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:22+00:00
+- captured: 2026-12-22T03:55:07+00:00
 
 ## Segments (screenshots in data/raw/arcworld/seg/)
 

@@ -1,0 +1,51 @@
+{
+ "site_id": "eyp",
+ "disputes": {
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "Find out how to get involved with your national organisation here!",
+      "valid": true,
+      "y": 1800,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "graphic",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "stylised geometric map of Europe, abstract artwork with no people",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "place",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "drawn low-poly map of Europe on the right half of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -2,49 +2,265 @@
   "site_id": "hrw",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy organisation: b44 says 'We investigate human rights abuses globally' and the page asks for donations."},
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "International human rights advocacy organisation: b44-b46 say it investigates and exposes abuses and presses governments to change policy."
+  },
   "codes": {
-    "headline": {"value": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains", "evidence": [{"ref": "b26", "quote": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b124", "quote": "Protected children laboring in tobacco fields"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b44", "quote": "We investigate human rights abuses globally."}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b26", "quote": "Nuba Mountains"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "problem", "evidence": [{"ref": "b26", "quote": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains"}, {"ref": "b27", "quote": "have arbitrarily detained numerous Otoro civilians"}]},
-    "claim_reach": {"present": true, "value": "14+ million global audience members", "evidence": [{"ref": "b52", "quote": "14+ million"}, {"ref": "b53", "quote": "global audience members"}]},
-    "claim_places": {"present": true, "value": "100+ countries worked on", "evidence": [{"ref": "b50", "quote": "100+"}, {"ref": "b51", "quote": "countries worked on"}]},
-    "claim_age": {"present": true, "evidence": [{"ref": "b121", "quote": "Nearly 5 Decades of Impact"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b123", "quote": "Helped put powerful war criminals behind bars"}, {"ref": "l17", "quote": "Impact"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "b125", "quote": "Won a Nobel Peace Prize for our work banning landmines"}]},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l12", "quote": "DONATE NOW"}, {"ref": "b209", "quote": "Defend Rights. Secure Justice."}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b105", "quote": "Stay informed"}, {"ref": "b109", "quote": "Subscribe"}]},
-    "primary_cta": {"value": "donate", "label": "DONATE NOW", "evidence": [{"ref": "l12", "quote": "DONATE NOW"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b28", "quote": "Latest News"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "large news photo of Sudanese leaders in suits walking in a crowd, right two-thirds, with a white text card on the left"}]},
-    "hero_subject": {"value": "officials", "evidence": [{"ref": "i1", "note": "Abdul Rahim Dagalo and Abdelaziz Al-Hilu arriving at a meeting in Nairobi"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "group of men in suits at a meeting"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i7", "note": "boy facing a destroyed building in Gaza"}, {"ref": "i9", "note": "12-year-old girl Shahd drawing"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+    "headline": {
+      "value": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+      "evidence": [
+        {
+          "ref": "b26",
+          "quote": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains"
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b124",
+          "quote": "Protected children laboring in tobacco fields"
+        }
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b44",
+          "quote": "We investigate human rights abuses globally."
+        },
+        {
+          "ref": "b45",
+          "quote": "We publish our findings"
+        }
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b26",
+          "quote": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains"
+        }
+      ]
+    },
+    "mission_statement": {
+      "present": false,
+      "evidence": []
+    },
+    "lead_frame": {
+      "value": "problem",
+      "evidence": [
+        {
+          "ref": "b26",
+          "quote": "Arbitrary Detentions of Civilians in Nuba Mountains"
+        }
+      ]
+    },
+    "claim_reach": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_places": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b50",
+          "quote": "100+"
+        },
+        {
+          "ref": "b51",
+          "quote": "countries worked on"
+        }
+      ],
+      "value": "100+ countries worked on"
+    },
+    "claim_age": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b121",
+          "quote": "Nearly 5 Decades of Impact"
+        }
+      ]
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l17",
+          "quote": "Impact"
+        },
+        {
+          "ref": "b123",
+          "quote": "Helped put powerful war criminals behind bars"
+        }
+      ]
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b125",
+          "quote": "Won a Nobel Peace Prize for our work banning landmines"
+        }
+      ]
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l12",
+          "quote": "DONATE NOW"
+        },
+        {
+          "ref": "b24",
+          "quote": "Give Now"
+        }
+      ]
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b105",
+          "quote": "Stay informed"
+        },
+        {
+          "ref": "b109",
+          "quote": "Subscribe"
+        }
+      ]
+    },
+    "primary_cta": {
+      "value": "donate",
+      "label": "Donate Now",
+      "evidence": [
+        {
+          "ref": "l12",
+          "quote": "DONATE NOW"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [
+        {
+          "ref": "b25",
+          "quote": "News Release"
+        },
+        {
+          "ref": "b28",
+          "quote": "Latest News"
+        }
+      ]
+    },
+    "financials": {
+      "present": false,
+      "evidence": []
+    },
+    "annual_report": {
+      "present": false,
+      "evidence": []
+    },
+    "leadership": {
+      "present": false,
+      "evidence": []
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "large news photo of men in suits at a meeting, filling the right two-thirds of the first screen"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "officials",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "leaders of two Sudanese armed groups arriving at a meeting in Nairobi, per alt text"
+        }
+      ]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "i1",
+          "note": "men in suits at a political meeting"
+        }
+      ]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "i7",
+          "note": "a boy facing a destroyed building in Gaza City, Spotlight story"
+        }
+      ]
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    }
   },
   "observations": [
-    "The page is a newsroom: the lead is a news release photographed with the perpetrators, followed by news, spotlight, reports, videos and region and topic carousels.",
-    "'Zero government funding' is shown as a headline stat beside the scale numbers; it is an independence claim that no code captures.",
-    "The donate ask is a header button plus a single full-width banner near the bottom; the main body is almost all content, not appeals.",
-    "'80 nationalities represented' is presented as a scale stat about staff diversity, not a count of people.",
-    "I counted '14+ million global audience members' as claim_reach; it measures readers and viewers, not people served, so it is borderline."
+    "Homepage is organised as a newsroom (latest news, spotlight, reports, videos, quick takes, regions, topics); the first screen leads with a news-release story rather than the organisation's identity.",
+    "'Zero government funding' is a trust claim given as a headline statistic beside audience and nationality counts; no code captures independence of funding.",
+    "Header offers eleven-plus language versions, a feature of global reach not coded.",
+    "Photo captions name individual victims (a 12-year-old girl with a hearing disability) only in alt text, so no individual story is coded.",
+    "Large 'Defend Rights. Secure Justice.' donation panel closes the page; there is also a dedicated Impact menu item and a 'Nearly 5 Decades of Impact' module."
   ]
 }

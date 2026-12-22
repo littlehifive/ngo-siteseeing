@@ -1,9 +1,9 @@
 {
   "site_id": "asn",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b11 says it gives people information and financial help to reach abortion care; it funds individuals, not organisations."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Direct-service charity: b11 says it provides information on clinics, travel and accommodation and financial assistance to people who need an abortion."},
   "codes": {
     "headline": {"value": "We fund abortions", "evidence": [{"ref": "b10", "quote": "We fund abortions"}]},
     "says_who": {"present": true, "evidence": [{"ref": "b11", "quote": "helps people who need to access a safe abortion in Europe"}]},
@@ -21,7 +21,7 @@
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i3", "note": "BPAS logo, first of a row of three abortion-provider logos with descriptions"}, {"ref": "i4", "note": "MSI Reproductive Choices logo"}, {"ref": "i5", "note": "NUPAS logo"}]},
+    "partner_logos": {"present": false, "evidence": []},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
@@ -29,23 +29,22 @@
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": true, "evidence": [{"ref": "l20", "quote": "Join our newsletter"}]},
-    "primary_cta": {"value": "get_help", "label": "How we can help", "evidence": [{"ref": "l14", "quote": "How we can help"}, {"ref": "s0", "note": "two equal outlined buttons under the intro, red 'How we can help' on the left and purple 'Donate' on the right; the red one is left-placed and higher contrast"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b13", "quote": "Get Help"}, {"ref": "b14", "quote": "what help we may be able to offer you"}]},
+    "primary_cta": {"value": "get_help", "label": "How we can help", "evidence": [{"ref": "l14", "quote": "How we can help"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b13", "quote": "Get Help"}, {"ref": "b14", "quote": "Find out how ASN works and what help we may be able to offer you."}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "headline, two paragraphs and two button panels on white; no image on the first screen"}]},
-    "hero_subject": {"value": "none", "evidence": [{"ref": "s0", "note": "text only, no visual"}]},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "centred headline and paragraphs on white with outlined buttons; no image"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "type on a white field; the only images are the logo and the top edge of the strategic plan cover at the fold"}]},
     "people_pictured": {"present": false, "evidence": []},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen is split evenly between two audiences, 'Get Help' for clients and 'Support Us' for donors, each with its own button; a dual-audience layout no code captures.",
-    "The homepage points to other providers (BPAS, MSI, NUPAS) with their own taglines and URLs, effectively a referral directory; I coded them as partner_logos, but they may be service options, not credibility signals.",
-    "A non-judgment statement ('we don't ask clients how they got pregnant or why they want abortions') addresses service users' fears directly.",
-    "The main content block below the fold is the organisation's 2026-2028 Strategic Plan cover and link; strategy documents have no code.",
-    "Very short, text-only homepage with no photos, numbers or stories, perhaps for discretion given the sensitive service.",
-    "A language chooser sits beside the Donate and Get Help buttons, reflecting clients travelling from several countries."
+    "The first screen splits into two equal paths, 'Get Help' for clients and 'Support Us' for donors, so the page serves both audiences side by side.",
+    "Logos of BPAS, MSI Reproductive Choices and NUPAS appear with service descriptions and links, as signposts to abortion providers; I did not code them as partner logos.",
+    "The page has no photographs at all, a plain text-only design that may reflect discretion for clients.",
+    "The 2026-2028 Strategic Plan cover is the main mid-page item, with the slogan 'Abortion care. Everywhere, for everyone.'",
+    "A language selector and a separate shop site sit in the header; the stated reach figure (1000+ people a year) is only in the meta description, not on the page."
   ]
 }

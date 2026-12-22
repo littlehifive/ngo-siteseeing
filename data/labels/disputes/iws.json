@@ -1,0 +1,84 @@
+{
+ "site_id": "iws",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Water-safety charity delivering education, lifeguard training and drowning prevention: b16 'education programmes PAWS'."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Statutory national water-safety body attached to the Irish state: the footer carries the Government of Ireland harp as its identity mark (i18), news graphics are government co-branded, and local authorities employ its assessed lifeguards (b30).",
+    "excluded_as": "government"
+   }
+  },
+  "ask_volunteer": {
+   "question": "Does the homepage invite people to volunteer or fundraise?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "get involved with water safety in your local area",
+      "valid": true,
+      "y": 1524,
+      "position": "lower"
+     },
+     {
+      "ref": "l10",
+      "quote": "CONTACT YOUR LOCAL WATER SAFETY AREA COMMITTEE",
+      "valid": true,
+      "y": 1798,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "b44",
+      "quote": "it’s never too late to learn about water safety",
+      "valid": true,
+      "y": 4416,
+      "position": "lower"
+     },
+     {
+      "ref": "s0",
+      "note": "Winter Water Safety Swimming Tips",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "service_users",
+    "evidence": [
+     {
+      "ref": "b44",
+      "quote": "we provide courses to keep you and your loved ones safe in the water",
+      "valid": true,
+      "y": 4416,
+      "position": "lower"
+     },
+     {
+      "ref": "b73",
+      "quote": "Are you interested in becoming a lifeguard?",
+      "valid": true,
+      "y": 752,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

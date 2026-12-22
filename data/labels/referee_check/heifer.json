@@ -1,22 +1,18 @@
 {
- "site_id": "heifer",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_where": {
-   "choice": "A",
-   "reason": "Only the footer link l41 'Heifer USA' is cited; visible text names no country (Honduras appears only in alt text), and '19 countries' is claim_places."
-  },
-  "outcome_claim": {
-   "choice": "B",
-   "reason": "b16 'it helps a family build a lasting livelihood' attributes a change in a family's livelihood to the gift/work, in the first screen."
-  },
-  "annual_report": {
-   "choice": "A",
-   "reason": "b66 '2026 Annual Report Highlights' is a homepage teaser for the annual report, linking to /blog/2026-annual-report-highlights."
-  },
-  "children_pictured": {
-   "choice": "B",
-   "reason": "Zoomed s2 shows the greeting-card photo (i9) with a young child at left of the family."
+  "site_id": "heifer",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ask_action": {
+      "choice": "A",
+      "reason": "l9 'Take Action' (b9, first screen) links to /take-action, whose submenu mixes Get Involved, Give and Partner, so it is not all about giving."
+    },
+    "annual_report": {
+      "choice": "B",
+      "reason": "l26 'Read The Story' is not a listed label and points to a blog post on the 2026 annual report highlights; the label rule excludes it."
+    },
+    "children_pictured": {
+      "choice": "B",
+      "reason": "i9 (s2, card 'How to Give a Donation in Someone's Honor') and i6 (s1, Holiday Gift Guide card) show family photos with young children inside the card graphics."
+    }
   }
- }
 }

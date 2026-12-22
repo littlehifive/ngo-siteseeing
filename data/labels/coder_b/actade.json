@@ -1,19 +1,43 @@
 {
   "site_id": "actade",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme and advocacy NGO in Uganda: runs programmes (b15 participatory budgeting, b18 trade empowerment) and community dialogues alongside policy work, so not a research-only think tank."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Ugandan policy advocacy NGO with programmes (b14-b21: participatory budgeting, trade empowerment, climate action) and community dialogues, so not a research-only think tank."
+  },
   "codes": {
     "headline": {"value": null, "evidence": []},
     "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b12", "quote": "through generating innovative policy ideas and policy alternatives"}, {"ref": "b34", "quote": "during our national stakeholder dialogue"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b18", "quote": "promoting the development of domestic trade in Uganda"}, {"ref": "b28", "quote": "peer learning activity in Tororo district (Photo by ACTADE)"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b12", "quote": "It was established for the purpose of influencing and facilitating the development and promotion of trade and sustainable development"}]},
-    "lead_frame": {"value": "other", "evidence": [{"ref": "s0", "note": "first screen is only the menu and a full-width group photo; no headline or message text"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "b12", "quote": "initially established in November 2000"}]},
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b12", "quote": "through generating innovative policy ideas and policy alternatives"},
+        {"ref": "b34", "quote": "during our national stakeholder dialogue"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b18", "quote": "ACTADE focuses on promoting the development of domestic trade in Uganda."},
+        {"ref": "b28", "quote": "peer to peer learning activity in Tororo district (Photo by ACTADE)"}
+      ]
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [{"ref": "b12", "quote": "It was established for the purpose of influencing and facilitating the development and promotion of trade and sustainable development"}]
+    },
+    "lead_frame": {
+      "value": "other",
+      "evidence": [{"ref": "s0", "note": "first screen holds only the menu and a large group photo; no headline or message"}]
+    },
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {
+      "present": true,
+      "evidence": [{"ref": "b12", "quote": "was initially established in November 2000"}]
+    },
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": false, "evidence": []},
@@ -21,7 +45,14 @@
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b42", "quote": "Our Partners"}, {"ref": "s1", "note": "logo row at the bottom: IIED, Konrad Adenauer Stiftung, Democratic Governance Facility, IDRC Canada"}]},
+    "partner_logos": {
+      "present": true,
+      "evidence": [
+        {"ref": "b42", "quote": "Our Partners"},
+        {"ref": "i9", "note": "Konrad Adenauer Stiftung logo in the partners row"},
+        {"ref": "i8", "note": "IIED logo in the partners row"}
+      ]
+    },
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
@@ -29,22 +60,45 @@
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "no button or call to action on the first screen, only the menu and a phone number"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b23", "quote": "News and Updates"}]},
+    "primary_cta": {
+      "value": "none",
+      "label": null,
+      "evidence": [{"ref": "s0", "note": "no button or link on the first screen apart from the menu and phone number"}]
+    },
+    "primary_audience": {
+      "value": "general",
+      "evidence": [
+        {"ref": "b11", "quote": "Who we are"},
+        {"ref": "b23", "quote": "News and Updates"}
+      ]
+    },
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i14", "note": "full-width posed group photo of about 40 people at an event, screen behind them reading 'Understanding the Climate-Migration: Lessons from COP27'; no slide controls visible"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "group of adult participants at an ACTADE climate-migration dialogue, seated and standing in rows; participants in the organisation's work rather than a protest"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i14", "note": "group photo of event participants"}, {"ref": "i3", "note": "woman speaking into a microphone at a panel"}]},
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "i12", "note": "full-width group photo filling the first screen below the header"}]
+    },
+    "hero_subject": {
+      "value": "people_other",
+      "evidence": [{"ref": "s0", "note": "posed group of about forty adults at a climate-migration dialogue in front of a screen and ACTADE / Konrad Adenauer banners; roles not indicated"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i12", "note": "hero group photo of dialogue participants"},
+        {"ref": "i2", "note": "community meeting under a shelter, Participatory Budgeting card"},
+        {"ref": "i3", "note": "woman speaking into a microphone at a panel, Trade Empowerment card"}
+      ]
+    },
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen has no headline or text at all: a full-bleed group photo of a policy dialogue event fills it. Convening (dialogues, workshops) is presented as the organisation's identity.",
-    "The 'Our Work' section is three named programme cards with one-sentence descriptions; programme listings as a homepage element are not coded.",
-    "News teasers start with photo captions ('Photo: An elderly man from Alebtong district...') and are bylined 'admin'. The individual in the caption is not the subject of a story, so ev_story is false.",
-    "The 'Our Partners' logos are mostly funders (Konrad Adenauer Stiftung, IDRC, Democratic Governance Facility), which suggests institutional donor dependence; no individual giving route exists.",
-    "hero_subject was hard: a posed group photo of workshop participants fits neither people_served nor crowd_action well. Coded people_served."
+    "The first screen is only an event group photo (a 2022 climate-migration dialogue) with no headline and no button: the photo alone carries the message.",
+    "'Who we are' opens with founding history (a technical discussion group set up in 2000), an origin-story framing.",
+    "The page makes no ask of any kind: no donate, newsletter, volunteer or action prompt.",
+    "Partner logos (IIED, Konrad Adenauer Stiftung, DGF, IDRC) are the only credibility signal.",
+    "News thumbnails i5-i7 are listed as 'blank image', but s1 shows real photos; coded from the screenshot. Several menu items (Our Work, Publications, Media) link back to the homepage."
   ]
 }

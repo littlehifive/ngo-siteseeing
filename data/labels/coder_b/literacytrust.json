@@ -1,0 +1,58 @@
+{
+  "site_id": "literacytrust",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b54 says it runs literacy projects in prisons and b48 says it works in 20 areas of the UK with schools and communities."},
+  "codes": {
+    "headline": {"value": "National Literacy Trust", "evidence": [{"ref": "b13", "quote": "National Literacy Trust"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b24", "quote": "How do we support teachers and practitioners?"},
+      {"ref": "b54", "quote": "We run projects in prisons and Young Offender Institutions"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b25", "quote": "Discover top-quality school resources"},
+      {"ref": "b26", "quote": "Join our professional development training sessions"},
+      {"ref": "b54", "quote": "We run projects in prisons and Young Offender Institutions"}
+    ]},
+    "says_where": {"present": true, "evidence": [{"ref": "b48", "quote": "We work collaboratively in 20 areas of the UK"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b46", "quote": "We believe literacy is for everyone."}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "National Literacy Trust"}, {"ref": "b14", "quote": "We empower people with the literacy skills they need to succeed in life."}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "20 areas of the UK", "evidence": [{"ref": "b48", "quote": "20 areas of the UK"}]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b54", "quote": "help to support and improve the literacy skills of participants but also build family connections"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "b65", "quote": "Libraries for Primaries wins prestigious President's Award at 2026 Drum Awards"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l5", "quote": "Donate"}, {"ref": "l11", "quote": "Will you donate this Christmas?"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "b57", "quote": "take on our challenge events"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "l60", "quote": "Sign up to our newsletter"}]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l5", "quote": "Donate"}, {"ref": "s0", "note": "filled green Donate button top right of the header; the hero has no button"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b24", "quote": "How do we support teachers and practitioners?"}, {"ref": "l3", "quote": "Join us"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-width photo of two boys outdoors, visible over the right half of the hero beside a coral text shape"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "a young boy with an excited open-mouthed expression and another child behind him; children are the charity's beneficiaries"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "two young boys in the hero photo"}, {"ref": "i4", "note": "father kissing a baby"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "two young boys, roughly 5 to 8 years old"}, {"ref": "i5", "note": "primary school children reading on grass"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The page is split into audience sections (teachers, parents, donors, businesses), each with its own heading and button; teachers get the most space, with resources, CPD training and an account-based membership.",
+    "Christmas seasonal giving runs through the page: a 'Donate this Christmas' kicker at the fold, a Gruffalo illustration appeal, and Christmas news teasers.",
+    "Royal and celebrity association appears only in news and podcast teasers (The Queen's Christmas Present, a podcast with well-known Britons), not as endorsement quotes.",
+    "Parents are sent off-site to a separate brand (wordsforlife.org.uk) rather than served on the homepage.",
+    "Policy campaigning is described ('the rallying cry to politicians') but no advocacy action is asked of visitors.",
+    "The ratings_awards code rests on a news teaser about an award shared with a publisher (Drum Awards); the codebook does not say whether awards announced only in news teasers count."
+  ]
+}

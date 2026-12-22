@@ -1,0 +1,84 @@
+{
+ "site_id": "rcn",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Grantmaking charity: b13 and b14 say its work is providing hardship, education and research grants to nurses and organisations, funded by donations and a lottery.",
+    "excluded_as": "foundation"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Funder that also delivers its own support: b13 hardship and education grants paid direct to individual nurses with a signposting service (b26), plus a Compassionate Leadership programme in the menu."
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "Learn more about our impact here",
+      "valid": true,
+      "y": 1967,
+      "position": "lower"
+     },
+     {
+      "ref": "l12",
+      "quote": "here",
+      "valid": true,
+      "y": 1967,
+      "position": "one_click"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "donors",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Make a Donation",
+      "valid": true,
+      "y": -9,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Providing grants to nurses, midwives and healthcare support workers",
+      "valid": true,
+      "y": 762,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "you do not need to be a member of the RCN to benefit from our support",
+      "valid": true,
+      "y": 609,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b6",
+      "quote": "Grants and funding",
+      "valid": true,
+      "y": 109,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "site_id": "policenow",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "claim_reach": {
+   "choice": "B",
+   "reason": "b45 counts alumni officers trained to serve the public, which the codebook routes to ev_activity_numbers."
+  },
+  "claim_org_people": {
+   "choice": "A",
+   "reason": "b45 'network of over 3,500 Police Now alumni' counts the organisation's own people."
+  },
+  "ev_activity_numbers": {
+   "choice": "B",
+   "reason": "b45 counts officers trained to serve others, an output under the codebook's trained-to-serve rule."
+  }
+ }
+}

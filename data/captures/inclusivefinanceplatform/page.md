@@ -5,8 +5,9 @@
 - title: NpM, Platform for Inclusive Finance
 - html lang: en-US
 - page height: 5298 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:59+00:00
+- captured: 2026-12-22T04:01:28+00:00
 - 16 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/inclusivefinanceplatform/seg/)
 
@@ -144,17 +145,15 @@ i10 | y=2380 | 170x166 | main img | (no alt) | timthumb.php
 i11 | y=2659 | 170x108 | main img | (no alt) | timthumb.php
 i12 | y=2628 | 170x170 | main img | (no alt) | timthumb.php
 i13 | y=2674 | 170x79 | main img | (no alt) | timthumb.php
-i14 | y=3162 | 204x135 | main img | (no alt) | timthumb.php
-i15 | y=3162 | 204x149 | main img | (no alt) | timthumb.php
+i14 | y=3162 | 204x204 | main img | (no alt) | timthumb.php
+i15 | y=3162 | 204x135 | main img | (no alt) | timthumb.php
 i16 | y=3162 | 204x144 | main img | (no alt) | timthumb.php
-i17 | y=3162 | 204x72 | main img | (no alt) | timthumb.php
+i17 | y=3162 | 204x144 | main img | (no alt) | timthumb.php
 i18 | y=3162 | 204x144 | main img | (no alt) | timthumb.php
-i19 | y=3162 | 204x144 | main img | (no alt) | timthumb.php
-i20 | y=3162 | 204x153 | main img | (no alt) | timthumb.php
-i21 | y=3739 | 385x298 | main img | (no alt) | Capture-2.png
-i22 | y=3951 | 106x42 | main img | (no alt) | timthumb.php
-i23 | y=3895 | 95x67 | main img | (no alt) | timthumb.php
-i24 | y=4010 | 95x95 | main img | (no alt) | timthumb.php
-i25 | y=5079 | 50x50 | footer img | (no alt) | NpM-logo-mark.svg
-i26 | y=56 | 1440x900 | main background | (no alt) | NpM-inclusivefinanceplatform.jpg
-i27 | y=1639 | 1425x435 | main background | (no alt) | dotted-map.svg
+i19 | y=3739 | 385x298 | main img | (no alt) | Capture-2.png
+i20 | y=3951 | 106x42 | main img | (no alt) | timthumb.php
+i21 | y=3895 | 95x67 | main img | (no alt) | timthumb.php
+i22 | y=4010 | 95x95 | main img | (no alt) | timthumb.php
+i23 | y=5079 | 50x50 | footer img | (no alt) | NpM-logo-mark.svg
+i24 | y=56 | 1440x900 | main background | (no alt) | NpM-inclusivefinanceplatform.jpg
+i25 | y=1639 | 1425x435 | main background | (no alt) | dotted-map.svg

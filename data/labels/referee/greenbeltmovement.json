@@ -1,7 +1,18 @@
 {
-  "site_id": "greenbeltmovement",
-  "model": "Claude Opus",
-  "decisions": {
-    "press": {"choice": "A", "reason": "The Mainichi newspaper masthead (i12) appears in the 'Our Partners' logo row (s2), and the codebook counts media mastheads under any heading as press while excluding them from partner_logos."}
+ "site_id": "greenbeltmovement",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "headline": {
+   "choice": "B",
+   "reason": "b22 is a 18px programme card label and the larger text is a stats card (b8-b20) and the bare label b21 'What We Do', so no headline."
+  },
+  "says_who": {
+   "choice": "A",
+   "reason": "b22 'Restoration of Ecosystems & Forest Conservation' and b50 'restoring degraded lands' name forests and degraded land as the habitat it works on."
+  },
+  "primary_cta": {
+   "choice": "B",
+   "reason": "l8 'DONATE NOW' is the only button-style action on the first screen; the programme cards are navigation tiles."
   }
+ }
 }

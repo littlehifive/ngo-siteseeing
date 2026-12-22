@@ -4,18 +4,18 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b16 and the programme list show reading campaigns, youth and child protection work in Palestine.",
-   "coder_b": "Programme-delivery NGO in Palestine: runs reading campaigns, youth programmes and training for protection workers (b20, b23) and takes donations (l13); despite the name it is not a school or university."
+   "coder_a": "Palestinian community-education NGO: programmes such as Reading Campaigns and Safe Spaces (b20, b23) and children's books point to programme delivery.",
+   "coder_b": "Palestinian community education NGO: the Programs section lists reading campaigns, youth work and training for protection workers, and it publishes children's books."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "Tamer Institute for Community Education",
+   "value": "Tamer Institute forCommunity Education",
    "evidence": [
     {
      "ref": "b12",
-     "quote": "Tamer Institute for",
+     "quote": "Tamer Institute forCommunity Education",
      "kind": "text",
      "box": {
       "x": 445,
@@ -43,8 +43,8 @@
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "B",
-    "check": "A"
+    "referee": "A",
+    "check": "B"
    },
    "present": null,
    "position": null,
@@ -56,8 +56,8 @@
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
-    "referee": "B",
-    "check": "A"
+    "referee": "A",
+    "check": "B"
    },
    "present": null,
    "position": null,
@@ -71,31 +71,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b16",
-     "quote": "Palestinian",
-     "kind": "text",
-     "box": {
-      "x": 61,
-      "y": 1036,
-      "w": 427,
-      "h": 148
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b16",
-     "quote": "Palestinian LearningSociety",
-     "kind": "text",
-     "box": {
-      "x": 61,
-      "y": 1036,
-      "w": 427,
-      "h": 148
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
+     "ref": "b24",
      "quote": "Voices from Palestine",
      "kind": "text",
      "box": {
@@ -107,14 +83,26 @@
      "position": "lower"
     },
     {
-     "ref": "b36",
-     "quote": "Displaced Palestinian Children from Gaza",
+     "ref": "b16",
+     "quote": "Towards a Free & SafePalestinian LearningSociety",
      "kind": "text",
      "box": {
-      "x": 218,
-      "y": 3415,
-      "w": 492,
-      "h": 275
+      "x": 61,
+      "y": 1036,
+      "w": 427,
+      "h": 148
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b24",
+     "quote": "Voices from Palestine",
+     "kind": "text",
+     "box": {
+      "x": 932,
+      "y": 2049,
+      "w": 196,
+      "h": 22
      },
      "position": "lower"
     }
@@ -132,7 +120,7 @@
    "evidence": [
     {
      "ref": "b12",
-     "quote": "Tamer Institute for",
+     "quote": "Tamer Institute forCommunity Education",
      "kind": "text",
      "box": {
       "x": 445,
@@ -248,14 +236,26 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l13",
+     "ref": "b15",
      "quote": "Donate Now",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 639,
-      "y": 598,
-      "w": 162,
-      "h": 46
+      "x": 678,
+      "y": 612,
+      "w": 110,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b8",
+     "quote": "Donate",
+     "kind": "text",
+     "box": {
+      "x": 1172,
+      "y": 59,
+      "w": 50,
+      "h": 14
      },
      "position": "first_screen"
     },
@@ -284,7 +284,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l35",
+     "ref": "l34",
      "quote": "Donate Now",
      "kind": "link",
      "box": {
@@ -315,7 +315,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b47",
+     "ref": "b42",
      "quote": "Join our newsletter",
      "kind": "text",
      "box": {
@@ -327,7 +327,19 @@
      "position": "lower"
     },
     {
-     "ref": "b47",
+     "ref": "l37",
+     "quote": "Submit",
+     "kind": "link",
+     "box": {
+      "x": 1280,
+      "y": 4126,
+      "w": 88,
+      "h": 44
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b42",
      "quote": "Join our newsletter",
      "kind": "text",
      "box": {
@@ -335,30 +347,96 @@
       "y": 4080,
       "w": 143,
       "h": 20
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l37",
+     "quote": "Submit",
+     "kind": "link",
+     "box": {
+      "x": 1280,
+      "y": 4126,
+      "w": 88,
+      "h": 44
      },
      "position": "lower"
     }
    ]
   },
   "primary_cta": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "learn",
+   "label": "LEARN MORE",
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "LEARN MORE",
+     "kind": "text",
+     "box": {
+      "x": 666,
+      "y": 542,
+      "w": 108,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b15",
+     "quote": "Donate Now",
+     "kind": "text",
+     "box": {
+      "x": 678,
+      "y": 612,
+      "w": 110,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l12",
+     "quote": "LEARN MORE",
+     "kind": "link",
+     "box": {
+      "x": 653,
+      "y": 528,
+      "w": 134,
+      "h": 46
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "two equal outlined hero buttons, LEARN MORE above DONATE NOW; LEARN MORE comes first",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "primary_audience": {
    "status": "agreed",
    "value": "general",
    "evidence": [
     {
-     "ref": "b31",
+     "ref": "b12",
+     "quote": "Tamer Institute forCommunity Education",
+     "kind": "text",
+     "box": {
+      "x": 445,
+      "y": 237,
+      "w": 551,
+      "h": 132
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b30",
      "quote": "Events & Activites",
      "kind": "text",
      "box": {
@@ -370,28 +448,16 @@
      "position": "lower"
     },
     {
-     "ref": "b27",
-     "quote": "Publications",
-     "kind": "text",
+     "ref": "s0",
+     "note": "first screen shows only the organisation name with Learn more and Donate buttons; menu covers programmes, cultural production, resource centre, media and books",
+     "kind": "segment",
      "box": {
-      "x": 84,
-      "y": 2327,
-      "w": 226,
-      "h": 48
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
-    },
-    {
-     "ref": "b31",
-     "quote": "Events & Activites",
-     "kind": "text",
-     "box": {
-      "x": 72,
-      "y": 3304,
-      "w": 334,
-      "h": 48
-     },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -414,18 +480,24 @@
    "evidence": []
   },
   "hero_media": {
-   "status": "refereed",
-   "reason": "s0 shows centred type and two buttons on a cream field with abstract red petal shapes at the edges, which read as decorative colour fields, not as artwork that depicts anything.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "value": "text",
    "evidence": [
     {
      "ref": "s0",
-     "note": "organisation name, placeholder text and two outlined buttons centred on a cream background with large red leaf shapes at the edges; no photo",
+     "note": "centred name in large type with two buttons on a cream field with red petal shapes; no photo",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "centred organisation name and two buttons on a cream field with large abstract red petal shapes; no photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -443,7 +515,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "abstract red shapes and centred title text",
+     "note": "type and abstract red shapes",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -455,7 +527,7 @@
     },
     {
      "ref": "s0",
-     "note": "type and abstract red leaf shapes only",
+     "note": "type over abstract red shapes",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -474,19 +546,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "photo of a girl reading a book in front of bookshelves",
-     "kind": "image",
-     "box": {
-      "x": -12,
-      "y": 945,
-      "w": 1464,
-      "h": 644
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i2",
-     "note": "photo of a young girl reading a picture book in front of bookshelves (first carousel slide, just below the first screen)",
+     "note": "carousel slide photo of a girl reading a picture book, just below the first screen",
      "kind": "image",
      "box": {
       "x": -12,
@@ -498,10 +558,34 @@
     },
     {
      "ref": "i3",
-     "note": "photo of children sitting in a circle around a coloured parachute on sand",
+     "note": "photo of children seated in a circle on a parachute",
      "kind": "image",
      "box": {
-      "x": 68,
+      "x": 356,
+      "y": 1769,
+      "w": 263,
+      "h": 263
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i2",
+     "note": "photo of a young girl reading a picture book in front of bookshelves",
+     "kind": "image",
+     "box": {
+      "x": -12,
+      "y": 945,
+      "w": 1464,
+      "h": 644
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "photo of children sitting in a circle around a parachute play cloth",
+     "kind": "image",
+     "box": {
+      "x": 356,
       "y": 1769,
       "w": 263,
       "h": 263
@@ -517,19 +601,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "young girl reading",
-     "kind": "image",
-     "box": {
-      "x": -12,
-      "y": 945,
-      "w": 1464,
-      "h": 644
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i2",
-     "note": "a girl of about 7 reading a book",
+     "note": "girl about 8 reading",
      "kind": "image",
      "box": {
       "x": -12,
@@ -541,10 +613,34 @@
     },
     {
      "ref": "i3",
-     "note": "a group of young children seated in a circle",
+     "note": "group of children in a circle",
      "kind": "image",
      "box": {
-      "x": 68,
+      "x": 356,
+      "y": 1769,
+      "w": 263,
+      "h": 263
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i2",
+     "note": "girl of about 7 reading a book",
+     "kind": "image",
+     "box": {
+      "x": -12,
+      "y": 945,
+      "w": 1464,
+      "h": 644
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "group of young children seated in a circle",
+     "kind": "image",
+     "box": {
+      "x": 356,
       "y": 1769,
       "w": 263,
       "h": 263
@@ -562,25 +658,25 @@
  },
  "observations": {
   "coder_a": [
-   "First screen has a placeholder subtitle (the organisation name repeated three times) and no description of the work.",
-   "The photo hero with the slogan 'Towards a Free & Safe Palestinian Learning Society' sits below the first screen in a carousel.",
-   "Publications (books, audio, visual) are a major homepage section; the organisation sells its own children's books (menu Books).",
-   "Event teaser frames work around Gaza and psychological distress; the homepage is bilingual (English and Arabic).",
-   "Programme names appear as link labels without descriptions, so says_what is coded false."
+   "The hero repeats the organisation name three times: the h1 and a subtitle that reads as a placeholder ('Tamer Institute for Community Education' x3).",
+   "The first screen is pure identity with two buttons; the real message ('Towards a Free & Safe Palestinian Learning Society') is a carousel slide below the fold.",
+   "Cultural production (paper, visual and audio publications, and a book store) is a core offer shown as a row of book covers, not a service or an appeal.",
+   "The event listing is an academic-style dialogue on children's testimonies during the Gaza war; it is the only place the war is named.",
+   "Page is bilingual (ENG/AR switch) and the event poster is in Arabic."
   ],
   "coder_b": [
-   "The first screen has no message. It shows the name as the h1, then the name repeated three times as body text, which looks like leftover template filler.",
-   "Publishing is central: Paper, Visual and Audio publication sections, a strip of Arabic children's book covers, and 'Books' (a book store) in the main nav and footer. No code captures the organisation's own publications or products for sale.",
-   "The site is bilingual, with an AR/ENG toggle in the header.",
-   "The event listing names the context directly ('Displaced Palestinian Children from Gaza During the Genocide'), so the crisis framing sits inside an event title, not in a problem headline.",
-   "says_who was coded present only from the programme title 'Training and Capacity Building for Protection Workers'. Children are the evident audience (photos, book covers, the event) but are not named outside the event listing.",
-   "The event invites people to research dialogues 'discussing the outcomes of the \"Return Home\" initiative'. This was not coded as ev_external because no independent evaluator or study of the work is named in visible text."
+   "The hero subheading (b13) repeats the organisation name three times. This looks like template filler left on the live first screen.",
+   "Publishing is presented as a core output: a Books store in the menu, Paper/Visual/Audio publication tabs and a strip of Arabic children's book covers. The homepage sells the organisation's own books.",
+   "The substantive message ('Towards a Free & Safe Palestinian Learning Society', over a photo of a girl reading) sits in a carousel just below the fold, while the first screen shows only the name.",
+   "Much of the imagery is in Arabic only (event poster, programme card, book covers), and an AR/ENG toggle sits in the header.",
+   "An event listing uses the word 'Genocide' in its title and discusses outcomes of the organisation's 'Return Home' initiative with displaced children from Gaza. This is an explicit political framing inside programme content.",
+   "says_who rests only on a programme title naming protection workers as trainees. The page names no end beneficiaries outside event listings."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

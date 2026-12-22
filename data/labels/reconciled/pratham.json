@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery education NGO: b12 describes programs for early and elementary years, girls and women, and youth skilling in India."
+   "reason": "Programme-delivery NGO: b12 says it runs education programs for children, girls, women and youth across India.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO despite 'Foundation' in its name: b12 calls it 'one of the largest NGOs in India' and b13 says it works 'directly with children and youth in communities'."
+   "reason": "Programme-delivery education NGO: b12 'one of the largest NGOs in India' and b13 says it works directly with children and youth in communities.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -64,63 +66,19 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "children aged 0 to 8 years",
-      "valid": true,
-      "kind": "text",
-      "y": 340,
-      "box": {
-       "x": 153,
-       "y": 340,
-       "w": 444,
-       "h": 67
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "children aged 0 to 8 years",
-      "valid": true,
-      "kind": "text",
-      "y": 340,
-      "box": {
-       "x": 153,
-       "y": 340,
-       "w": 444,
-       "h": 67
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b33",
-      "quote": "through mothers' groups andsecond chance program",
-      "valid": true,
-      "kind": "text",
-      "y": 2961,
-      "box": {
-       "x": 777,
-       "y": 2961,
-       "w": 227,
-       "h": 45
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "says_what": {
    "coder_a": {
@@ -128,7 +86,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "programs for early and elementary years to initiatives for girls and women, and youth skilling",
+      "quote": "programs for early and elementary years",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -149,7 +107,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "programs for early and elementary years to initiatives for girls and women, and youth skilling",
+      "quote": "initiatives for girls and women, and youth skilling",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -162,16 +120,21 @@
       "position": "first_screen"
      },
      {
-      "ref": "b36",
-      "quote": "through vocational/non-vocational courses",
+      "ref": "b34",
+      "quote": "Youth reached 84 through vocational/non-vocational courses",
+      "span": [
+       "b34",
+       "b35",
+       "b36"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 2961,
+      "y": 2824,
       "box": {
        "x": 1136,
-       "y": 2961,
+       "y": 2824,
        "w": 188,
-       "h": 45
+       "h": 182
       },
       "position": "lower"
      }
@@ -189,7 +152,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "began in 1995 in Mumbai",
+      "quote": "one of the largest NGOs in India",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -210,7 +173,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "one of the largest NGOs in India",
+      "quote": "Pratham Education Foundation (Pratham) is one of the largest NGOs in India",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -236,7 +199,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "with the mission: Every Child in School and Learning Well",
+      "quote": "the mission: Every Child in School and Learning Well",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -249,16 +212,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b15",
-      "quote": "Our Vision",
+      "ref": "b16",
+      "quote": "Pratham is committed to making schools and communities future-ready",
       "valid": true,
       "kind": "text",
-      "y": 1435,
+      "y": 1505,
       "box": {
-       "x": 611,
-       "y": 1435,
-       "w": 218,
-       "h": 57
+       "x": 152,
+       "y": 1505,
+       "w": 1135,
+       "h": 125
       },
       "position": "lower"
      }
@@ -344,6 +307,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b8",
+      "quote": "Early Years",
+      "valid": true,
+      "kind": "text",
+      "y": 255,
+      "box": {
+       "x": 153,
+       "y": 255,
+       "w": 320,
+       "h": 79
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b9",
       "quote": "Focusing on the holistic development of children aged 0 to 8 years.",
       "valid": true,
@@ -405,21 +382,29 @@
      },
      {
       "ref": "b28",
-      "quote": "Children reached",
+      "quote": "Children reached 7.56",
+      "span": [
+       "b28",
+       "b29"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2824,
       "box": {
-       "x": 484,
+       "x": 468,
        "y": 2824,
-       "w": 132,
-       "h": 22
+       "w": 148,
+       "h": 140
       },
       "position": "lower"
      },
      {
       "ref": "b31",
-      "quote": "Girls and women reached",
+      "quote": "Girls and women reached 208",
+      "span": [
+       "b31",
+       "b32"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2824,
@@ -427,7 +412,7 @@
        "x": 791,
        "y": 2824,
        "w": 197,
-       "h": 22
+       "h": 140
       },
       "position": "lower"
      }
@@ -462,14 +447,14 @@
     ],
     "present": true,
     "position": "first_screen",
-    "value": "presence in more than 26 states and union territories"
+    "value": "more than 26 states and union territories"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "b12",
-      "quote": "presence in more than 26 states and union territories",
+      "quote": "today’s presence in more than 26 states and union territories",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -483,27 +468,32 @@
      },
      {
       "ref": "b25",
-      "quote": "Activities in",
+      "quote": "Activities in 24 states &union territories",
+      "span": [
+       "b25",
+       "b26",
+       "b27"
+      ],
       "valid": true,
       "kind": "text",
       "y": 2824,
       "box": {
-       "x": 166,
+       "x": 146,
        "y": 2824,
-       "w": 89,
-       "h": 22
+       "w": 127,
+       "h": 182
       },
       "position": "lower"
      }
     ],
     "present": true,
     "position": "first_screen",
-    "value": "presence in more than 26 states and union territories"
+    "value": "today’s presence in more than 26 states and union territories"
    },
    "status": "agreed",
    "present": true,
    "position": "first_screen",
-   "value": "presence in more than 26 states and union territories"
+   "value": "more than 26 states and union territories"
   },
   "claim_age": {
    "coder_a": {
@@ -511,7 +501,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "journey began in 1995 in Mumbai",
+      "quote": "Pratham’s journey began in 1995 in Mumbai",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -532,7 +522,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "journey began in 1995 in Mumbai",
+      "quote": "Pratham’s journey began in 1995 in Mumbai",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -592,7 +582,7 @@
     "evidence": [
      {
       "ref": "b41",
-      "quote": "Sanjana is now a confident learner who invites other children to join in",
+      "quote": "Sanjana is now a confident learner who invites other children to join in.",
       "valid": true,
       "kind": "text",
       "y": 3953,
@@ -613,7 +603,7 @@
     "evidence": [
      {
       "ref": "b41",
-      "quote": "Sanjana is now a confident learner who invites other children to join in",
+      "quote": "Once hesitant to read beyond letters, Sanjana is now a confident learner",
       "valid": true,
       "kind": "text",
       "y": 3953,
@@ -627,7 +617,7 @@
      },
      {
       "ref": "b44",
-      "quote": "returns to learning and is now a Bima Sakhi",
+      "quote": "a mother of two returns to learning and is now a Bima Sakhi",
       "valid": true,
       "kind": "text",
       "y": 3953,
@@ -666,16 +656,16 @@
       "position": "lower"
      },
      {
-      "ref": "b44",
-      "quote": "a mother of two returns to learning",
+      "ref": "b41",
+      "quote": "Once hesitant to read beyond letters",
       "valid": true,
       "kind": "text",
       "y": 3953,
       "box": {
-       "x": 922,
+       "x": 643,
        "y": 3953,
-       "w": 190,
-       "h": 103
+       "w": 194,
+       "h": 130
       },
       "position": "lower"
      }
@@ -702,7 +692,7 @@
      },
      {
       "ref": "b41",
-      "quote": "Once hesitant to read beyond letters, Sanjana is now a confident learner",
+      "quote": "Once hesitant to read beyond letters, Sanjana is now a confident learner who invites other children to join in.",
       "valid": true,
       "kind": "text",
       "y": 3953,
@@ -715,16 +705,16 @@
       "position": "lower"
      },
      {
-      "ref": "i8",
-      "note": "portrait of Sanjana, a girl, on her story card",
+      "ref": "b43",
+      "quote": "Lata",
       "valid": true,
-      "kind": "image",
-      "y": 3706,
+      "kind": "text",
+      "y": 3910,
       "box": {
-       "x": 618,
-       "y": 3706,
-       "w": 244,
-       "h": 183
+       "x": 922,
+       "y": 3910,
+       "w": 50,
+       "h": 33
       },
       "position": "lower"
      }
@@ -797,7 +787,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "rigorously evaluated programs",
+      "quote": "with a track record of innovative, rigorously evaluated programs",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -822,16 +812,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i11",
-      "note": "Our Partners carousel of funder and partner logos (Schmidt Futures, Sulzer, DCM Shriram, CGPL, CLP India, AIMA)",
+      "ref": "s3",
+      "note": "'Our Partners' row of logos (Schmidt Futures, Sulzer, DCM Shriram, CGPL, CLP India, AIMA) near the top of the segment",
       "valid": true,
-      "kind": "image",
-      "y": 5012,
+      "kind": "segment",
+      "y": 4500,
       "box": {
-       "x": -161,
-       "y": 5012,
-       "w": 199,
-       "h": 100
+       "x": 0,
+       "y": 4500,
+       "w": 1440,
+       "h": 1348
       },
       "position": "lower"
      }
@@ -843,7 +833,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b59",
+      "ref": "b57",
       "quote": "Our Partners",
       "valid": true,
       "kind": "text",
@@ -857,22 +847,8 @@
       "position": "lower"
      },
      {
-      "ref": "i11",
-      "note": "Sulzer logo in the partner logo row",
-      "valid": true,
-      "kind": "image",
-      "y": 5012,
-      "box": {
-       "x": -161,
-       "y": 5012,
-       "w": 199,
-       "h": 100
-      },
-      "position": "lower"
-     },
-     {
       "ref": "s3",
-      "note": "logo row under 'Our Partners': Schmidt Futures, Sulzer, DCM Shriram, CGPL, CLP India, AIMA",
+      "note": "logo strip under 'Our Partners': Schmidt Futures, Sulzer, DCM Shriram, CGPL, CLP India, AIMA",
       "valid": true,
       "kind": "segment",
       "y": 4500,
@@ -1046,16 +1022,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
+      "ref": "b10",
       "quote": "Read More",
       "valid": true,
-      "kind": "link",
-      "y": 428,
+      "kind": "text",
+      "y": 425,
       "box": {
        "x": 153,
-       "y": 428,
+       "y": 425,
        "w": 133,
-       "h": 51
+       "h": 56
       },
       "position": "first_screen"
      }
@@ -1082,7 +1058,7 @@
      },
      {
       "ref": "s0",
-      "note": "large script 'Read More' under the hero headline; the yellow DONATE is a menu button",
+      "note": "large white script 'Read More' link under the hero slide text, left side",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1108,7 +1084,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "one of the largest NGOs in India",
+      "quote": "Pratham Education Foundation (Pratham) is one of the largest NGOs in India",
       "valid": true,
       "kind": "text",
       "y": 803,
@@ -1127,32 +1103,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b11",
-      "quote": "About us",
+      "ref": "s0",
+      "note": "first screen shows a programme slide and an About Us block; no audience is addressed directly beyond a menu Donate button",
       "valid": true,
-      "kind": "text",
-      "y": 727,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 625,
-       "y": 727,
-       "w": 191,
-       "h": 57
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b49",
-      "quote": "Media & Publications",
-      "valid": true,
-      "kind": "text",
-      "y": 4253,
-      "box": {
-       "x": 499,
-       "y": 4253,
-       "w": 441,
-       "h": 57
-      },
-      "position": "lower"
      }
     ],
     "value": "general"
@@ -1295,7 +1257,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide photo with four carousel dots at the bottom centre",
+      "note": "full-width hero slider with four slide dots at the bottom centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1318,28 +1280,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "woman in sari with a young girl reading a picture book",
-      "valid": true,
-      "kind": "image",
-      "y": 70,
-      "box": {
-       "x": 0,
-       "y": 70,
-       "w": 1440,
-       "h": 600
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "people_served"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "s0",
-      "note": "a girl reading a picture book on her mother's lap, right half of the hero",
+      "note": "mother and young girl reading a picture book, right side",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1354,16 +1296,12 @@
     ],
     "value": "people_served"
    },
-   "status": "agreed",
-   "value": "people_served"
-  },
-  "people_pictured": {
-   "coder_a": {
-    "type": "presence",
+   "coder_b": {
+    "type": "category",
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman and young girl reading a book",
+      "note": "mother in a sari sitting behind a small girl who reads a picture book",
       "valid": true,
       "kind": "image",
       "y": 70,
@@ -1376,6 +1314,30 @@
       "position": "first_screen"
      }
     ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of a mother and child reading in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
     "present": true,
     "position": "first_screen"
    },
@@ -1384,7 +1346,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a mother and young daughter reading together",
+      "note": "mother and young daughter reading a book",
       "valid": true,
       "kind": "image",
       "y": 70,
@@ -1398,7 +1360,7 @@
      },
      {
       "ref": "i7",
-      "note": "large group of schoolchildren in uniform cheering",
+      "note": "large group of cheering schoolchildren in uniform",
       "valid": true,
       "kind": "image",
       "y": 3057,
@@ -1423,16 +1385,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "young girl of about 4 reading a book with her mother",
+      "ref": "s0",
+      "note": "young girl reading a book in the hero slide",
       "valid": true,
-      "kind": "image",
-      "y": 70,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 70,
+       "y": 0,
        "w": 1440,
-       "h": 600
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1445,7 +1407,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "young girl, about 5, reading in the hero photo",
+      "note": "small girl of about five reading a picture book",
       "valid": true,
       "kind": "image",
       "y": 70,
@@ -1459,7 +1421,7 @@
      },
      {
       "ref": "i7",
-      "note": "group of primary-school children in uniform",
+      "note": "group of primary-school children in blue uniforms",
       "valid": true,
       "kind": "image",
       "y": 3057,
@@ -1499,18 +1461,19 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a rotating carousel of programme areas (this slide is Early Years), not a single organisation-wide message; the headline is a programme name.",
-   "Large 'Reach 2025-26' counter band with four big figures (states, children, girls and women, youth) over a crowd photo of cheering children.",
-   "Credibility rests on evaluation language ('rigorously evaluated') and a MacArthur 100&Change finalist item in news, which codes treat as finalist (excluded) or vague.",
-   "Story cards for named beneficiaries (Sanjana, Lata, Shabana) are written in third person with no direct quotes.",
-   "Footer lists a Leadership, Board and Awards page, and sister sites (ASER, Pratham International) under 'Other Websites'."
+   "The 'Reach 2025-26' band is four large counters (states, children, girls and women, youth) sitting over a photo of cheering schoolchildren.",
+   "Hero is a rotating programme carousel (Early Years slide shown) with no donate framing; Donate appears only as a menu button.",
+   "The page lists the organisation's own sister websites (ASER, Pratham Infotech, Pratham International) under 'Other Websites'.",
+   "Story cards are first-name-only profiles with photo and a one-line before/after, styled as yellow cards.",
+   "ev_external coded true on 'rigorously evaluated programs' (b12); no study or evaluator is named. says_who coded false because groups are broad (children, girls and women, youth)."
   ],
   "coder_b": [
-   "Reach figures are dated to a programme year ('Reach 2025-26') and each figure carries the delivery channel beneath it (direct programmes and government partnerships, mothers' groups, vocational courses).",
-   "An 'Other Websites' row links sister organisations (ASER Centre, Pratham Infotech Foundation, PraDigi, Pratham International): the homepage presents a family of organisations, which no code captures.",
-   "A chat widget ('How can I help you today?') sits on the first screen.",
-   "The media row includes 'top-five finalist' of MacArthur 100&Change, excluded from ratings_awards as a finalist place; another card describes an external article without naming the outlet, so press was coded false.",
-   "ev_external rests on 'rigorously evaluated programs' with no study or evaluator named; a judgement call. says_who counts 'children aged 0 to 8 years' as an age-qualified group."
+   "Reach is broken down by programme line (children, girls and women, youth), each figure tied to its delivery channel; the K and M suffixes appear only in the screenshot (s2), not in Blocks.",
+   "Delivery through government is stressed as much as direct work ('collaborations with state and district-level governments', 'government partnerships').",
+   "An 'Other Websites' row presents a family of sister organisations (ASER, Pratham InfoTech, PraDigi, Pratham International).",
+   "Partner logos are mostly Indian corporates (CSR funders) plus Schmidt Futures; a MacArthur 100&Change finalist place appears in the news strip, not coded as an award.",
+   "says_who was not coded: the page names only age groups ('children aged 0 to 8 years', 'youth') and broad groups ('girls and women').",
+   "A chat widget ('How can I help you today?') sits on the first screen."
   ]
  },
  "models": {

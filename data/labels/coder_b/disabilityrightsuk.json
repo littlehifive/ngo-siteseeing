@@ -2,26 +2,17 @@
   "site_id": "disabilityrightsuk",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy charity (Disabled People's Organisation): b17 says it works with Government to influence change for Disabled people, and b101 gives a registered charity number."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Disabled-led advocacy charity: b17 says it works with government and others 'to influence regional and national change for better rights' for Disabled people, with a donate ask."},
   "codes": {
     "headline": {"value": "We are Disabled people leading change", "evidence": [{"ref": "b15", "quote": "We are Disabled people leading change"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "led by, run by, and working for Disabled people"}]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b17", "quote": "We work with other DPOs, public bodies, businesses and Government across the UK to influence regional and national change for better rights, accessibility, benefits"},
-      {"ref": "b21", "quote": "we are the official and only sellers of the genuine Radar Key"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "the UK’s leading Disabled People's Organisation"},
-      {"ref": "b17", "quote": "Government across the UK"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "led by, run by, and working for Disabled people"}, {"ref": "b17", "quote": "economic opportunities for Disabled people"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b21", "quote": "we are the official and only sellers of the genuine Radar Key"}, {"ref": "b40", "quote": "DR UK Writes to Government Ahead of the Railways Bill"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "Disability Rights UK is the UK's leading Disabled People's Organisation"}, {"ref": "b17", "quote": "across the UK"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b15", "quote": "We are Disabled people leading change"},
-      {"ref": "b16", "quote": "Disability Rights UK is the UK’s leading Disabled People's Organisation (DPO)"}
-    ]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b15", "quote": "We are Disabled people leading change"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
@@ -30,43 +21,31 @@
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [
-      {"ref": "b93", "quote": "We are supported by"},
-      {"ref": "s4", "note": "logo wall under 'We are supported by': Sport England, Legal Education Foundation, Department for Education, Three Guineas Trust, Arts Council England, City Bridge Foundation, Access to Justice Foundation"}
-    ]},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i32", "note": "footer seal 'Charity Governance Awards Winner 2025'"}]},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b93", "quote": "We are supported by"}, {"ref": "i24", "note": "Sport England logo, first of seven supporter logos with Legal Education Foundation, Department for Education, Three Guineas Trust, Arts Council England, City Bridge Foundation, Access to Justice"}]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "i32", "note": "footer badge: Charity Governance Awards WINNER"}, {"ref": "i33", "note": "footer badge: Advice Quality Standard certification"}]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
     "donate_ask": {"present": true, "evidence": [{"ref": "l4", "quote": "Donate"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b51", "quote": "Sign up for our newsletter"},
-      {"ref": "l34", "quote": "SUBMIT"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b51", "quote": "Sign up for our newsletter"}]},
     "primary_cta": {"value": "learn", "label": "What we're doing", "evidence": [{"ref": "l13", "quote": "What we're doing"}]},
-    "primary_audience": {"value": "service_users", "evidence": [
-      {"ref": "b21", "quote": "A Radar Key gives you access to over 9,000 accessible toilets across the UK."},
-      {"ref": "b64", "quote": "Featured resources"}
-    ]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b21", "quote": "A Radar Key gives you access to over 9,000 accessible toilets across the UK."}, {"ref": "b78", "quote": "Become a member of Disability Rights UK and make your voice heard"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [
-      {"ref": "b82", "quote": "Kamran Mallick"},
-      {"ref": "b83", "quote": "CEO"}
-    ]},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "photo of a woman speaking to two people across a table in a glass-walled office, left half of the purple hero band"}]},
-    "hero_subject": {"value": "workers", "evidence": [{"ref": "i2", "note": "woman presenting in a meeting, apparently staff at work (file named DRUK - Katrina Morris)"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "hero photo of three adults in a meeting"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "young girl in a wheelchair with a carer beside her, news teaser on childhood disability poverty"}]},
+    "leadership": {"present": true, "evidence": [{"ref": "b82", "quote": "Kamran Mallick"}, {"ref": "b83", "quote": "CEO"}, {"ref": "b81", "quote": "Our Staff"}]},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "purple hero panel with headline and two paragraphs at right; the meeting photo at left covers about a sixth of the screen"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i2", "note": "woman speaking to two people across a meeting table in a glass-walled office"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photo of a woman in a meeting with two people, first screen left"}, {"ref": "i5", "note": "young person in a wheelchair with a carer"}, {"ref": "i19", "note": "CEO Kamran Mallick smiling in a wheelchair"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "young girl in a wheelchair being kissed by an adult carer, news card on childhood disability poverty"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The homepage sells products with prices (Radar Key £5, Disability Rights Handbook £52) and frames the Radar Key as earned income for campaigning; trading income is not captured by any code.",
-    "Lived-experience framing: 'led by, run by, and working for Disabled people'; the staff section shows the CEO in a wheelchair. No code captures whether leaders share the identity of the people served.",
-    "A membership ask ('Become a member ... make your voice heard') is a separate block; ask_volunteer does not cover membership.",
-    "News teasers include a fraud warning ('Please do not give to street fundraisers collecting in DR UK name') and a 'Vote for Us!' charity poll (a nomination, so not coded as an award).",
-    "Footer badges include Advice Quality Standard, Living Wage Employer and Cyber Essentials accreditations; only the Charity Governance Awards seal fits ratings_awards.",
-    "An 'Upcoming events' heading has no content beneath it; hero_subject is a judgement call (the person in the meeting could be staff or a leader)."
+    "Earned income is prominent: a carousel slide and a shop strip sell the Radar Key (as 'the official and only sellers') and the Disability Rights Handbook with prices.",
+    "Identity framing stresses lived-experience leadership ('led by, run by, and working for Disabled people'), and staff portraits include the CEO in a wheelchair.",
+    "A news item warns 'Please do not give to street fundraisers collecting in DR UK name', a fraud notice no code captures.",
+    "The footer shows a Living Wage Employer and Cyber Essentials badges as well as governance and advice-quality badges; I counted only the award and the advice quality certification as ratings_awards.",
+    "The 'Upcoming events' section renders empty in s3, with no listings in Blocks or Images.",
+    "A hidden h1 'Home Page' (b14) is not visible in s0; I took the 46px hero line as the headline."
   ]
 }

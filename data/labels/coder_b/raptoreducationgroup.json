@@ -2,12 +2,15 @@
   "site_id": "raptoreducationgroup",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery nonprofit (wildlife rehabilitation): b7 says it is dedicated to the care and rehabilitation of sick, injured or orphaned native birds, and b23 shows it takes donations."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Wildlife rehabilitation charity: b7 'care and rehabilitation of sick, injured, or orphaned native bird species', with a clinic (b14)."},
   "codes": {
     "headline": {"value": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues.", "evidence": [{"ref": "b7", "quote": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues."}]},
     "says_who": {"present": true, "evidence": [{"ref": "b7", "quote": "sick, injured, or orphaned native bird species"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b7", "quote": "care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues"}]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b7", "quote": "care and rehabilitation of sick, injured, or orphaned native bird species"},
+      {"ref": "b9", "quote": "Please call our clinic number listed below before bringing a bird in."}
+    ]},
     "says_where": {"present": false, "evidence": []},
     "mission_statement": {"present": false, "evidence": []},
     "lead_frame": {"value": "solution", "evidence": [{"ref": "b7", "quote": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species"}]},
@@ -22,29 +25,35 @@
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i11", "note": "Candid Platinum Transparency 2026 seal in the footer"}, {"ref": "b23", "quote": "proud to receive Platinum Transparency from Candid"}]},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b23", "quote": "proud to receive Platinum Transparency from Candid!"},
+      {"ref": "i11", "note": "Candid Platinum Transparency 2026 seal in the footer"}
+    ]},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l14", "quote": "Donate"}, {"ref": "b23", "quote": "Donate with confidence"}]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l14", "quote": "Donate"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
     "ask_newsletter": {"present": false, "evidence": []},
     "primary_cta": {"value": "learn", "label": "Learn More", "evidence": [{"ref": "l10", "quote": "Learn More"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b11", "quote": "I found an injured raptor! What do I do?"}, {"ref": "b9", "quote": "Please call our clinic number listed below before bringing a bird in."}]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b7", "quote": "public education of wildlife issues"},
+      {"ref": "b11", "quote": "I found an injured raptor! What do I do?"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a bald eagle flying over a river landscape, behind the headline"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "hero photo shows a bald eagle in flight above a river and wooded shoreline; no people"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a bald eagle in flight over a river, top 60% of the first screen"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "i2", "note": "bald eagle flying over a river landscape, no people"}]},
     "people_pictured": {"present": false, "evidence": []},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The beneficiaries are birds, not people. I coded says_who true for 'sick, injured, or orphaned native bird species' because the group is narrowly qualified, but the codebook's definition only talks about people, so animal-welfare sites need a rule.",
-    "Most of the homepage body is practical help for members of the public who find an injured bird ('I found an injured raptor! What do I do?', call the clinic first, a link to Animal Help Now). The homepage works as an emergency triage page.",
-    "Very sparse page: hero, one help section, a single Donate button and a footer. There are no numbers, stories, news or partners.",
-    "The footer carries visitor logistics: opening hours, an embedded map, 'not open to the public' and Raptor Tour season. No code covers opening hours or visiting rules.",
-    "The Candid seal is paired with donation copy ('Donate with confidence'), so the transparency seal works as a reassurance for giving."
+    "The first screen gives emergency guidance to the public ('I found an injured raptor! What do I do?') and refers visitors to Animal Help Now for the nearest rehabilitator.",
+    "The footer warns that the centre is not open to the public and gives clinic hours and separate clinic and education phone numbers, so the homepage doubles as an operational notice board.",
+    "A shopping cart sits in the header, so the site also runs a shop.",
+    "The homepage is very short (under two screens) and has no numbers, stories or news; the Candid seal is framed as 'Donate with confidence'.",
+    "The owl photo (file name 'foster ghow') shows owlets with a foster adult, but nothing visible explains the fostering, so it was not coded as a story."
   ]
 }

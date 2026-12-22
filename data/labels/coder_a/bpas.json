@@ -1,0 +1,246 @@
+{
+  "site_id": "bpas",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": false,
+    "reason": "Clinic provider: b39 says it cares for over 100,000 women a year in 44 clinics and b48 that 97% of treatment is NHS-funded, so it is run as a health provider (it also campaigns).",
+    "excluded_as": "hospital"
+  },
+  "codes": {
+    "headline": {
+      "value": "If you discover that you have a pregnancy that you feel you are unable to continue with, we will be here to support you to make a decision that is right for you",
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "If you discover that you have a pregnancy that you feel you are unable to continue with"
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "a pregnancy that you feel you are unable to continue with"
+        }
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b25",
+          "quote": "Find a BPAS clinic in your area:"
+        },
+        {
+          "ref": "b28",
+          "quote": "caring for women and couples who decide to end a pregnancy"
+        }
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b21",
+          "quote": "British Pregnancy Advisory Service"
+        },
+        {
+          "ref": "b37",
+          "quote": "leading abortion care service"
+        }
+      ]
+    },
+    "mission_statement": {
+      "present": false,
+      "evidence": []
+    },
+    "lead_frame": {
+      "value": "solution",
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "we will be here to support you to make a decision that is right for you"
+        }
+      ]
+    },
+    "claim_reach": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b39",
+          "quote": "taking care of over 100,000 women each year"
+        }
+      ],
+      "value": "over 100,000 women each year in 44 reproductive healthcare clinics nationwide"
+    },
+    "claim_places": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b44",
+          "quote": "44 clinics across the UK"
+        }
+      ],
+      "value": "44 clinics across the UK"
+    },
+    "claim_age": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b28",
+          "quote": "for more than 55 years"
+        }
+      ]
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b4",
+          "quote": "Make a donation"
+        }
+      ]
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": false,
+      "evidence": []
+    },
+    "primary_cta": {
+      "value": "get_help",
+      "evidence": [
+        {
+          "ref": "l15",
+          "quote": "Considering abortion?"
+        }
+      ],
+      "label": "Considering abortion?"
+    },
+    "primary_audience": {
+      "value": "service_users",
+      "evidence": [
+        {
+          "ref": "b22",
+          "quote": "we will be here to support you"
+        }
+      ]
+    },
+    "financials": {
+      "present": false,
+      "evidence": []
+    },
+    "annual_report": {
+      "present": false,
+      "evidence": []
+    },
+    "leadership": {
+      "present": false,
+      "evidence": []
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "Full-width photo of a smiling nurse in navy scrubs in a clinic, right half; purple text panel on the left"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "workers",
+      "evidence": [
+        {
+          "ref": "i2",
+          "note": "smiling nurse in scrubs in a clinic setting"
+        }
+      ]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "i2",
+          "note": "smiling nurse in a clinic"
+        }
+      ]
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b61",
+          "quote": "I did not feel judged, I felt supported"
+        },
+        {
+          "ref": "b62",
+          "quote": "BPAS patient"
+        }
+      ]
+    }
+  },
+  "observations": [
+    "Quick Exit button (and Esc shortcut) pinned to the right edge for user safety, plus a Text Only version and language selector.",
+    "Headline choice: h1 'BPAS - British Pregnancy Advisory Service' is 28px but visually the 25px message paragraph dominates; I coded the paragraph.",
+    "Funding framing: '97%' of patients NHS-funded and price list shown; donations are only a small top-bar link.",
+    "Testimonial carousel shows anonymous 'BPAS patient' quotes; coded as beneficiary_voice, not ev_story, since no event is narrated in the captured slide text.",
+    "Scope is borderline: 'independent healthcare charity' that also campaigns, but main activity is clinic care."
+  ]
+}

@@ -5,7 +5,7 @@
 - title: Home | Shan Women's Action Network
 - html lang: en-US
 - page height: 3541 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:48+00:00
+- captured: 2026-12-22T04:06:50+00:00
 
 ## Segments (screenshots in data/raw/shanwomen/seg/)
 

@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy NGO: b10 describes more than 100 environmental campaigns and policy advocacy in Australia.",
-   "coder_b": "Environmental advocacy NGO: b10 describes 'more than 100 victorious campaigns' defending parks and advocating for better environmental policy, and it asks for donations (l8)."
+   "coder_a": "Environmental advocacy organisation: b10 says it has run more than 100 campaigns defending parks and bushland and advocating for pure air and water.",
+   "coder_b": "Environmental advocacy NGO: b10 says it has worked with Australian communities on more than 100 campaigns defending parks and bushland and advocating for pure air and water."
   }
  },
  "codes": {
@@ -40,10 +40,53 @@
    ]
   },
   "says_who": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "refereed",
+   "reason": "b39 'Sydney's critical Koala populations' and b10 'parks and bushland' name specific animals and habitat the organisation protects.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "defending parks and bushland in rural and urban areas",
+     "kind": "text",
+     "box": {
+      "x": 248,
+      "y": 1051,
+      "w": 945,
+      "h": 107
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b29",
+     "quote": "protecting koalas and forests",
+     "kind": "text",
+     "box": {
+      "x": 745,
+      "y": 2170,
+      "w": 521,
+      "h": 135
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b39",
+     "quote": "Sydney’s critical Koala populations",
+     "kind": "text",
+     "box": {
+      "x": 744,
+      "y": 2976,
+      "w": 523,
+      "h": 136
+     },
+     "position": "lower"
+    }
+   ]
   },
   "says_what": {
    "status": "agreed",
@@ -64,7 +107,7 @@
     },
     {
      "ref": "b10",
-     "quote": "defending parks and bushland in rural and urban areas, driving debate, advocating for pure air and water",
+     "quote": "worked with Australian communities on more than 100 victorious campaigns",
      "kind": "text",
      "box": {
       "x": 248,
@@ -88,7 +131,7 @@
     },
     {
      "ref": "b39",
-     "quote": "Total Environment Centre's Sydney Basin Koala Network project created maps",
+     "quote": "Sydney Basin Koala Network project created maps",
      "kind": "text",
      "box": {
       "x": 744,
@@ -103,11 +146,11 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
      "ref": "b10",
-     "quote": "Australian communities",
+     "quote": "worked with Australian communities",
      "kind": "text",
      "box": {
       "x": 248,
@@ -116,22 +159,10 @@
       "h": 107
      },
      "position": "lower"
-    },
-    {
-     "ref": "b8",
-     "quote": "Join thousands of Australians taking action to protect our environment",
-     "kind": "text",
-     "box": {
-      "x": 391,
-      "y": 326,
-      "w": 657,
-      "h": 74
-     },
-     "position": "first_screen"
     },
     {
      "ref": "b10",
-     "quote": "has worked with Australian communities",
+     "quote": "worked with Australian communities",
      "kind": "text",
      "box": {
       "x": 248,
@@ -142,31 +173,24 @@
      "position": "lower"
     },
     {
-     "ref": "b33",
-     "quote": "SYDNEY’S BLUE & GREEN SPACES",
+     "ref": "b39",
+     "quote": "Greater Sydney",
      "kind": "text",
      "box": {
-      "x": 187,
-      "y": 2911,
-      "w": 496,
-      "h": 59
+      "x": 744,
+      "y": 2976,
+      "w": 523,
+      "h": 136
      },
      "position": "lower"
     }
    ]
   },
   "mission_statement": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "lead_frame": {
    "status": "agreed",
@@ -174,7 +198,7 @@
    "evidence": [
     {
      "ref": "b8",
-     "quote": "Join thousands of Australians taking action",
+     "quote": "Join thousands of Australians taking action to protect our environment",
      "kind": "text",
      "box": {
       "x": 391,
@@ -205,18 +229,6 @@
       "y": 326,
       "w": 657,
       "h": 74
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l9",
-     "quote": "Join the community",
-     "kind": "link",
-     "box": {
-      "x": 865,
-      "y": 471,
-      "w": 230,
-      "h": 42
      },
      "position": "first_screen"
     }
@@ -243,31 +255,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "logo in the header reads 'since 1972'",
-     "kind": "image",
-     "box": {
-      "x": 139,
-      "y": 4,
-      "w": 170,
-      "h": 94
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b10",
-     "quote": "in 1972",
-     "kind": "text",
-     "box": {
-      "x": 248,
-      "y": 1051,
-      "w": 945,
-      "h": 107
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i1",
-     "note": "logo in the nav reads 'Total Environment Centre since 1972'",
+     "note": "logo in the menu bar reads 'since 1972'",
      "kind": "image",
      "box": {
       "x": 139,
@@ -290,14 +278,26 @@
      "position": "lower"
     },
     {
-     "ref": "b66",
-     "quote": "For more than 5 decades",
+     "ref": "i1",
+     "note": "header logo reads 'Total Environment Centre since 1972'",
+     "kind": "image",
+     "box": {
+      "x": 139,
+      "y": 4,
+      "w": 170,
+      "h": 94
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b10",
+     "quote": "Established by trailblazers of the Australian environment movement in 1972",
      "kind": "text",
      "box": {
-      "x": 171,
-      "y": 5819,
-      "w": 528,
-      "h": 159
+      "x": 248,
+      "y": 1051,
+      "w": 945,
+      "h": 107
      },
      "position": "lower"
     }
@@ -357,14 +357,14 @@
      "position": "lower"
     },
     {
-     "ref": "b15",
-     "quote": "of pristine forest saved from destruction",
+     "ref": "b14",
+     "quote": "10,000 km2",
      "kind": "text",
      "box": {
-      "x": 483,
-      "y": 1485,
-      "w": 212,
-      "h": 43
+      "x": 523,
+      "y": 1446,
+      "w": 132,
+      "h": 33
      },
      "position": "lower"
     },
@@ -389,41 +389,10 @@
    "evidence": []
   },
   "ev_activity_numbers": {
-   "status": "refereed",
-   "reason": "b10 'more than 100 victorious campaigns' counts campaigns the organisation ran, and the i18 image text visible in s4 counts research outputs ('sampled 47 brands of battery from 58 locations').",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "more than 100 victorious campaigns",
-     "kind": "text",
-     "box": {
-      "x": 248,
-      "y": 1051,
-      "w": 945,
-      "h": 107
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i18",
-     "note": "news image text: 'Our investigation sampled 47 brands of battery from 58 locations in NSW, WA and the ACT'",
-     "kind": "image",
-     "box": {
-      "x": 150,
-      "y": 7056,
-      "w": 570,
-      "h": 570
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_outcome_numbers": {
    "status": "agreed",
@@ -439,6 +408,18 @@
       "y": 1446,
       "w": 132,
       "h": 33
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b15",
+     "quote": "of pristine forest saved from destruction",
+     "kind": "text",
+     "box": {
+      "x": 483,
+      "y": 1485,
+      "w": 212,
+      "h": 43
      },
      "position": "lower"
     },
@@ -463,6 +444,18 @@
       "y": 1485,
       "w": 212,
       "h": 43
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b11",
+     "quote": "Our key achievements from over 100 wins include:",
+     "kind": "text",
+     "box": {
+      "x": 370,
+      "y": 1226,
+      "w": 730,
+      "h": 41
      },
      "position": "lower"
     }
@@ -492,20 +485,20 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "i9",
-     "note": "screenshot of a Yahoo News article about microplastics used as a news graphic",
-     "kind": "image",
+     "ref": "s2",
+     "note": "news card shows a Yahoo News article screenshot about microplastic pollution found by AUSMAP, right column",
+     "kind": "segment",
      "box": {
-      "x": 720,
-      "y": 3217,
-      "w": 570,
-      "h": 570
+      "x": 0,
+      "y": 2700,
+      "w": 1440,
+      "h": 1800
      },
      "position": "lower"
     },
     {
      "ref": "i9",
-     "note": "screenshot of a Yahoo News article ('Dirty secret lurking in water near popular Aussie beach') covering AUSMAP's microplastics findings, used as the image for that news item",
+     "note": "screenshot of a Yahoo News article on AUSMAP's microplastic findings, Yahoo News masthead visible, used as the card image",
      "kind": "image",
      "box": {
       "x": 720,
@@ -541,6 +534,18 @@
      "position": "first_screen"
     },
     {
+     "ref": "l12",
+     "quote": "DONATE - TOTAL ENVIRONMENT CENTRE",
+     "kind": "link",
+     "box": {
+      "x": 858,
+      "y": 1845,
+      "w": 294,
+      "h": 34
+     },
+     "position": "lower"
+    },
+    {
      "ref": "l8",
      "quote": "Donate",
      "kind": "link",
@@ -567,22 +572,16 @@
    ]
   },
   "ask_action": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "l69/b105 'stop koala habitat clearing' with 'We need your voice!' asks readers to act on an issue.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
-    {
-     "ref": "b8",
-     "quote": "taking action to protect our environment",
-     "kind": "text",
-     "box": {
-      "x": 391,
-      "y": 326,
-      "w": 657,
-      "h": 74
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "l69",
      "quote": "St Helens Park bushfire: stop koala habitat clearing in south-west Sydney",
@@ -646,7 +645,7 @@
     },
     {
      "ref": "s0",
-     "note": "email input field with an orange 'JOIN THE COMMUNITY' button in the centre of the hero",
+     "note": "email field with 'Join the community' button in the centre of the hero",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -686,18 +685,6 @@
       "h": 42
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "orange button beside an email field, centre of the hero",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -705,18 +692,6 @@
    "status": "agreed",
    "value": "supporters",
    "evidence": [
-    {
-     "ref": "b8",
-     "quote": "Join thousands of Australians taking action",
-     "kind": "text",
-     "box": {
-      "x": 391,
-      "y": 326,
-      "w": 657,
-      "h": 74
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b8",
      "quote": "Join thousands of Australians taking action to protect our environment",
@@ -730,16 +705,28 @@
      "position": "first_screen"
     },
     {
-     "ref": "b105",
-     "quote": "We need your voice!",
+     "ref": "b8",
+     "quote": "Join thousands of Australians taking action",
      "kind": "text",
      "box": {
-      "x": 465,
-      "y": 8084,
-      "w": 213,
-      "h": 64
+      "x": 391,
+      "y": 326,
+      "w": 657,
+      "h": 74
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "l9",
+     "quote": "Join the community",
+     "kind": "link",
+     "box": {
+      "x": 865,
+      "y": 471,
+      "w": 230,
+      "h": 42
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -767,14 +754,14 @@
      "position": "lower"
     },
     {
-     "ref": "i12",
-     "note": "cover of the 'Total Environment Centre Impact Report 2024-2025'",
-     "kind": "image",
+     "ref": "b75",
+     "quote": "Impact Report 1972-2024",
+     "kind": "text",
      "box": {
-      "x": 165,
-      "y": 5080,
-      "w": 540,
-      "h": 540
+      "x": 860,
+      "y": 6629,
+      "w": 289,
+      "h": 33
      },
      "position": "lower"
     },
@@ -816,7 +803,37 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed close-up photo of a woman holding a megaphone and a tree-trunk slice, with the email form on top",
+     "note": "full-width photo of a woman with a megaphone holding a tree-trunk slice, email form centred over it",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i20",
+     "note": "full-width photo of a woman shouting into a megaphone beside a raised log slice, filling the hero",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 90,
+      "w": 1440,
+      "h": 683
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "hero_subject": {
+   "status": "agreed",
+   "value": "crowd_action",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "campaigner speaking into a megaphone",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -828,7 +845,7 @@
     },
     {
      "ref": "s0",
-     "note": "full-width photo of a woman shouting through a megaphone while holding up a tree-trunk slice (background i20)",
+     "note": "a campaigner with a megaphone and a hand holding up a cross-section of a felled tree",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -840,39 +857,14 @@
     }
    ]
   },
-  "hero_subject": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
-  },
   "people_pictured": {
    "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i20",
-     "note": "hero photo of a woman with a megaphone",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 90,
-      "w": 1440,
-      "h": 683
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "s0",
-     "note": "woman with a megaphone in the hero photo",
+     "note": "woman with a megaphone",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -883,12 +875,24 @@
      "position": "first_screen"
     },
     {
-     "ref": "i9",
-     "note": "news screenshot with people on a beach near a lifeguard tower",
+     "ref": "i20",
+     "note": "woman with a megaphone in the hero photo",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 90,
+      "w": 1440,
+      "h": 683
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i19",
+     "note": "hands holding microplastic samples over a bucket",
      "kind": "image",
      "box": {
       "x": 720,
-      "y": 3217,
+      "y": 7784,
       "w": 570,
       "h": 570
      },
@@ -911,25 +915,25 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen is a join-the-community email form over a photo; the h1 mission-style text sits just below it.",
-   "Very long news-feed style page: about 15 campaign and media-release cards with Share and Tweet buttons, mostly microplastics and koalas.",
-   "Page mixes in stale or odd items (a Twitter widget about Adani coal mine, copyright 2025, 'Supporter Spotlight' naming a corporate donor).",
-   "Campaign wins are shown as an icon row (container deposit scheme, 10,000 km2 forest saved).",
-   "Its own research projects (AUSMAP, Sydney Basin Koala Network) are promoted as evidence for campaigns."
+   "The page is a long grid of campaign news cards (about 14) with share and tweet buttons, more than half the page height.",
+   "Many cards are designed social-media graphics with burned-in headlines; a stale embedded tweet (Adani, Turnbull) sits next to the 2026 news.",
+   "News cards co-brand with partners in their images (WMRR, ACOR, Sydney Basin Koala Network), which no code counts as a partner row.",
+   "A 'Gift Cards Shop' menu item sells gifts, a fundraising route none of the ask codes capture.",
+   "A land acknowledgement to traditional owners sits in the footer."
   ],
   "coder_b": [
-   "Most of the page is a wall of media-release cards (about 12), each with Share and Tweet buttons. The homepage works as a press feed, not a curated story.",
-   "The organisation runs projects under separate brands (AUSMAP, Sydney Basin Koala Network). Its research and citizen-science findings are presented as its own evidence of the problem. No code captures the organisation producing research or data as an output.",
-   "A 'Gift Cards Shop' sits in the main nav next to Donate, a merchandise-style giving channel that no code records.",
-   "The footer has an Acknowledgement of Country to Aboriginal traditional owners, a recurring Australian convention.",
-   "An embedded Twitter widget shows a years-old tweet labelled 'Posted 2 days ago', a stale social-feed element.",
-   "The hero email form uses join language ('Join thousands of Australians taking action', 'Join the community') for what is an email sign-up. It was coded subscribe and newsletter, not join or action. The 'Supporter Spotlight' teaser naming a donor was not coded as ev_story."
+   "Most of the page is a feed of about fourteen media releases and campaign posts, each with Share and Tweet buttons; the homepage functions as a press room.",
+   "An 'Our key achievements from over 100 wins' panel uses icons for won campaigns, forest area saved, new laws and safeguarded green spaces, framing impact as advocacy victories.",
+   "The organisation's own citizen-science programme (AUSMAP) and its research reports are presented as evidence for policy demands; I did not count this as external evaluation.",
+   "One card uses a screenshot of a Yahoo News article as its image; I counted it as press coverage, which is borderline.",
+   "The footer carries an Acknowledgement of Country; the nav sells gift cards; an embedded Twitter widget shows a years-old tweet labelled 'Posted 2 days ago'.",
+   "The 1972-2024 Impact Report celebrates 50-plus years; longevity is repeated in the logo, the intro and two report teasers."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -2,96 +2,50 @@
   "site_id": "goodweave",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery and certification NGO: b31 'GoodWeave works to stop child labor in global supply chains', with training programmes described in its stories."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "NGO working against child labour: b31 'GoodWeave works to stop child labor in global supply chains', and the page reports its own vocational training and education programmes in Bangladesh, India and Nepal."},
   "codes": {
-    "headline": {"value": "Together, we can scale freedom", "evidence": [
-      {"ref": "s0", "note": "white text drawn in the carousel banner image, left side over a blue arc: 'Together, we can scale freedom'"}
-    ]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b31", "quote": "stop child labor in global supply chains"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b14", "quote": "Vocational training creates new pathways for vulnerable adolescents in Bangladesh"},
-      {"ref": "b29", "quote": "a Technical Vocational Training (TVT) program is helping turn adolescent school dropouts into skilled earners"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b14", "quote": "vulnerable adolescents in Bangladesh"},
-      {"ref": "b24", "quote": "In rural carpet weaving communities in India and Nepal"}
-    ]},
-    "mission_statement": {"present": true, "evidence": [
-      {"ref": "l21", "quote": "Mission"}
-    ]},
-    "lead_frame": {"value": "ask", "evidence": [
-      {"ref": "s0", "note": "hero banner text 'Together, we can scale freedom' with 'Make a gift today >>' directly beneath"}
-    ]},
+    "headline": {"value": "Together, we can scale freedom", "evidence": [{"ref": "s0", "note": "white headline drawn in the hero banner image over a blue arc, left of centre, above 'Make a gift today >>'; no block holds it"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b31", "quote": "GoodWeave works to stop child labor in global supply chains."}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b14", "quote": "Vocational training creates new pathways for vulnerable adolescents in Bangladesh"}, {"ref": "b29", "quote": "a Technical Vocational Training (TVT) program is helping turn adolescent school dropouts into skilled earners"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b14", "quote": "vulnerable adolescents in Bangladesh"}, {"ref": "b24", "quote": "In rural carpet weaving communities in India and Nepal"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "l21", "quote": "Mission"}]},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "s0", "note": "year-end campaign banner: 'Together, we can scale freedom' with 'Make a gift today >>' beneath it"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b29", "quote": "a Technical Vocational Training (TVT) program is helping turn adolescent school dropouts into skilled earners"},
-      {"ref": "l39", "quote": "Our Impact"}
-    ]},
-    "ev_story": {"present": true, "evidence": [
-      {"ref": "b15", "quote": "Riya first learned about a free vocational skills training program"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b29", "quote": "helping turn adolescent school dropouts into skilled earners"}, {"ref": "l39", "quote": "Our Impact"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b15", "quote": "Riya first learned about a free vocational skills training program for adolescents from garment worker families"}]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
-    "endorsement": {"present": true, "evidence": [
-      {"ref": "b9", "quote": "As a younger generation comes into the rug buying world, GoodWeave is a great selling feature."},
-      {"ref": "b13", "quote": "I invest in GoodWeave because they understand and address the systems that lead to exploitation."}
-    ]},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l3", "quote": "DONATE"},
-      {"ref": "s0", "note": "'Make a gift today >>' link drawn in the hero banner under the headline"}
-    ]},
+    "endorsement": {"present": true, "evidence": [{"ref": "b9", "quote": "As a younger generation comes into the rug buying world, GoodWeave is a great selling feature."}, {"ref": "b13", "quote": "I invest in GoodWeave because they understand and address the systems that lead to exploitation."}]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "DONATE"}, {"ref": "s0", "note": "'Make a gift today >>' in the hero banner"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b68", "quote": "Get Updates"},
-      {"ref": "l53", "quote": "Sign up"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "Make a gift today >>", "evidence": [
-      {"ref": "s0", "note": "bold white 'Make a gift today >>' under the hero headline, the only action in the hero"}
-    ]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "s0", "note": "year-end hero banner asking 'Make a gift today'"},
-      {"ref": "b13", "quote": "I invest in GoodWeave because they understand and address the systems that lead to exploitation."}
-    ]},
-    "financials": {"present": true, "evidence": [
-      {"ref": "l26", "quote": "Reports & Financials"}
-    ]},
-    "annual_report": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b68", "quote": "Get Updates"}, {"ref": "l53", "quote": "Sign up"}]},
+    "primary_cta": {"value": "donate", "label": "Make a gift today >>", "evidence": [{"ref": "s0", "note": "bold white 'Make a gift today >>' under the hero headline, the only call to action in the hero"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "s0", "note": "the hero banner is a year-end gift appeal"}, {"ref": "l3", "quote": "DONATE"}]},
+    "financials": {"present": true, "evidence": [{"ref": "l26", "quote": "Reports & Financials"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l26", "quote": "Reports & Financials"}]},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [
-      {"ref": "s0", "note": "full-width hero slide with previous/next arrows at both sides and three slide dots"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i2", "note": "teenage schoolgirl in a checked uniform in a school corridor, other students behind her"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "hero photo of a schoolgirl in uniform with students behind"},
-      {"ref": "i3", "note": "woman with an ID badge in a rug warehouse"},
-      {"ref": "i6", "note": "young woman smiling at a sewing machine"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i5", "note": "smiling young girl, about 6, in front of children's drawings (For Supporters card)"},
-      {"ref": "i9", "note": "young children walking in a line past a school building"}
-    ]},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "full-width hero slide with previous/next arrows at the sides and three slide dots at the bottom"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "teenage girl in a school uniform in a school corridor, with schoolgirls behind her"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "girl in school uniform in a corridor"}, {"ref": "i3", "note": "woman worker in a sari standing in a factory"}, {"ref": "i6", "note": "Riya smiling at a sewing machine"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "a smiling young girl, about seven, in front of children's drawings"}, {"ref": "i9", "note": "young children walking past a school building"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Three cards split the page by audience (For Businesses, For Consumers, For Supporters), each with an unnamed first-person testimonial; endorsement was coded, but anonymous testimonials are not distinguished from named ones.",
-    "A market route runs alongside donations: a certification label and 'Find Certified Products' sit in the top menu, aimed at shoppers and importers.",
-    "The footer sitemap exposes Theory of Change, a Strategic Plan PDF, Monitoring & Evaluation, and Policies & Procedures. 'Monitoring & Evaluation' is not a listed ev_external label, and 'Reports & Financials' points at /about/annual-reports/ but its label is not a listed annual_report label, so both were coded false.",
-    "Most of the page body is a feed of six issue stories (trade unions, sexual harassment, climate costs in Nepal) that go beyond child labour.",
-    "The hero girl looks about 15 (a teenager); the younger child appears in the For Supporters card.",
-    "The year-end campaign headline and CTA are drawn inside the banner image, not set as page text."
+    "The cards below the hero segment the audience explicitly (For Businesses, For Consumers, For Supporters), each with an unnamed testimonial, which presents the organisation as a market label as well as a charity.",
+    "'Find Certified Products' is a top-level menu item: the homepage steers shoppers to certified rugs, so consumer purchasing is an action route no code captures.",
+    "Most of the page is a feed of programme stories (vocational training, trade unions, sexual harassment, climate in Nepal) beyond the core child-labour mission.",
+    "The footer lists a 'Theory of Change', a 'Strategic Plan' PDF and 'Monitoring & Evaluation'; M&E was not counted as external evidence because the label names the organisation's own monitoring.",
+    "The hero girl looks about 15, a teenager rather than a child; children_pictured rests on other images.",
+    "The headline and 'Make a gift today' exist only inside the banner image, and no link was captured for the banner."
   ]
 }

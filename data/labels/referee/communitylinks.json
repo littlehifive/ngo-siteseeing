@@ -1,10 +1,14 @@
 {
- "site_id": "communitylinks",
- "model": "Claude Opus",
- "decisions": {
-  "lead_frame": {
-   "choice": "B",
-   "reason": "b16 'Generating change and improving lives in East London' and b17 'support people in coming together, overcoming barriers' are abstract statements with no concrete activity, so the first screen leads with identity."
+  "site_id": "communitylinks",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "b15 'improving lives in East London' names a place-qualified population."
+    },
+    "lead_frame": {
+      "choice": "B",
+      "reason": "b15 is an abstract slogan with no named activity, so identity."
+    }
   }
- }
 }

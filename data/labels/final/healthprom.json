@@ -4,30 +4,36 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery charity: b14 and b15 say it supports vulnerable children, women and families through education, health and wellbeing support.",
-   "coder_b": "Programme-delivery charity: b14 says it is a UK-based charity supporting vulnerable children, women and families, and b15 says it works with refugee and migrant communities in London and in Afghanistan."
+   "coder_a": "Programme-delivery charity: b15 says it works with refugee and migrant communities through education, health and wellbeing support.",
+   "coder_b": "UK charity delivering programmes: b15 says it works with refugee and migrant communities in London and in Afghanistan through education, health and wellbeing support."
   }
  },
  "codes": {
   "headline": {
-   "status": "refereed",
-   "reason": "b11 'Our Mission' (48px h1) is the largest and most prominent text in the s0 hero; the mission sentence b12 below it is set at 28px.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "value": "Our Mission",
+   "status": "agreed",
+   "value": "To support vulnerable children, women and families disadvantaged by poor health, disability, social exclusion or forced displacement",
    "evidence": [
     {
-     "ref": "b11",
-     "quote": "Our Mission",
+     "ref": "b12",
+     "quote": "To support vulnerable children, women and families disadvantaged by poor health, disability, social exclusion or forced displacement",
      "kind": "text",
      "box": {
       "x": 156,
-      "y": 216,
-      "w": 257,
-      "h": 57
+      "y": 280,
+      "w": 679,
+      "h": 108
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "To support vulnerable children, women and families disadvantaged by poor health, disability, social exclusion or forced displacement",
+     "kind": "text",
+     "box": {
+      "x": 156,
+      "y": 280,
+      "w": 679,
+      "h": 108
      },
      "position": "first_screen"
     }
@@ -40,7 +46,7 @@
    "evidence": [
     {
      "ref": "b12",
-     "quote": "disadvantaged by poor health, disability, social exclusion or forced displacement",
+     "quote": "vulnerable children, women and families disadvantaged by poor health, disability, social exclusion or forced displacement",
      "kind": "text",
      "box": {
       "x": 156,
@@ -104,6 +110,18 @@
       "h": 138
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b34",
+     "quote": "Employment Programme for Ukrainian Refugees in London",
+     "kind": "text",
+     "box": {
+      "x": 156,
+      "y": 2232,
+      "w": 351,
+      "h": 79
+     },
+     "position": "lower"
     }
    ]
   },
@@ -114,7 +132,7 @@
    "evidence": [
     {
      "ref": "b15",
-     "quote": "in London and alongside vulnerable communities internationally, including in Afghanistan",
+     "quote": "refugee and migrant communities in London",
      "kind": "text",
      "box": {
       "x": 162,
@@ -135,18 +153,6 @@
       "h": 138
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b35",
-     "quote": "Khadija’s Story - Afghanistan",
-     "kind": "text",
-     "box": {
-      "x": 544,
-      "y": 2232,
-      "w": 263,
-      "h": 27
-     },
-     "position": "lower"
     }
    ]
   },
@@ -193,7 +199,7 @@
     },
     {
      "ref": "b12",
-     "quote": "To support vulnerable children, women and families disadvantaged by poor health, disability, social exclusion or forced displacement",
+     "quote": "To support vulnerable children, women and families",
      "kind": "text",
      "box": {
       "x": 156,
@@ -206,17 +212,40 @@
    ]
   },
   "lead_frame": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "b11 is a bare 'Our Mission' label and b12 states an abstract purpose, so identity.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Our Mission",
+     "kind": "text",
+     "box": {
+      "x": 156,
+      "y": 216,
+      "w": 257,
+      "h": 57
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
+     "quote": "To support vulnerable children, women and families",
+     "kind": "text",
+     "box": {
+      "x": 156,
+      "y": 280,
+      "w": 679,
+      "h": 108
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "claim_reach": {
    "status": "agreed",
@@ -361,38 +390,26 @@
      "position": "lower"
     },
     {
-     "ref": "b34",
+     "ref": "l22",
      "quote": "Inna's Story - Employment Programme for Ukrainian Refugees in London",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 156,
-      "y": 2232,
-      "w": 351,
-      "h": 79
+      "y": 1983,
+      "w": 352,
+      "h": 328
      },
      "position": "lower"
     },
     {
-     "ref": "b35",
+     "ref": "l23",
      "quote": "Khadija’s Story - Afghanistan",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 544,
-      "y": 2232,
-      "w": 263,
-      "h": 27
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b36",
-     "quote": "Mariia Halat - Ukraine",
-     "kind": "text",
-     "box": {
-      "x": 932,
-      "y": 2232,
-      "w": 203,
-      "h": 27
+      "y": 1983,
+      "w": 352,
+      "h": 276
      },
      "position": "lower"
     }
@@ -446,62 +463,62 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l12",
+     "ref": "b13",
      "quote": "Make a donation",
-     "kind": "link",
-     "box": {
-      "x": 582,
-      "y": 537,
-      "w": 275,
-      "h": 56
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l11",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1209,
-      "y": 35,
-      "w": 75,
-      "h": 32
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l11",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1209,
-      "y": 35,
-      "w": 75,
-      "h": 32
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l12",
-     "quote": "Make a donation",
-     "kind": "link",
-     "box": {
-      "x": 582,
-      "y": 537,
-      "w": 275,
-      "h": 56
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b26",
-     "quote": "Give regularly",
      "kind": "text",
      "box": {
-      "x": 243,
-      "y": 1789,
-      "w": 178,
+      "x": 602,
+      "y": 549,
+      "w": 212,
       "h": 33
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b10",
+     "quote": "Donate",
+     "kind": "text",
+     "box": {
+      "x": 1219,
+      "y": 40,
+      "w": 55,
+      "h": 22
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l11",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 1209,
+      "y": 35,
+      "w": 75,
+      "h": 32
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l12",
+     "quote": "Make a donation",
+     "kind": "link",
+     "box": {
+      "x": 582,
+      "y": 537,
+      "w": 275,
+      "h": 56
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l18",
+     "quote": "Give regularly",
+     "kind": "link",
+     "box": {
+      "x": 156,
+      "y": 1768,
+      "w": 352,
+      "h": 129
      },
      "position": "lower"
     }
@@ -525,9 +542,9 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l37",
+     "ref": "b50",
      "quote": "Newsletter",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 839,
       "y": 2811,
@@ -598,16 +615,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b26",
-     "quote": "Give regularly",
+     "ref": "b10",
+     "quote": "Donate",
      "kind": "text",
      "box": {
-      "x": 243,
-      "y": 1789,
-      "w": 178,
-      "h": 33
+      "x": 1219,
+      "y": 40,
+      "w": 55,
+      "h": 22
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "l12",
@@ -622,23 +639,23 @@
      "position": "first_screen"
     },
     {
-     "ref": "b27",
-     "quote": "Help us to change lives by becoming a regular supporter",
-     "kind": "text",
+     "ref": "s0",
+     "note": "mission statement over a photo of a baby, then a large 'Make a donation' button",
+     "kind": "segment",
      "box": {
-      "x": 191,
-      "y": 1833,
-      "w": 283,
-      "h": 44
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
   "financials": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "one_click",
    "evidence": [
     {
      "ref": "b43",
@@ -653,21 +670,9 @@
      "position": "one_click"
     },
     {
-     "ref": "i4",
-     "note": "news tile showing the annual report cover titled 'Report of the board of directors and trustees, and audited financial statements'",
-     "kind": "image",
-     "box": {
-      "x": 738,
-      "y": 929,
-      "w": 255,
-      "h": 170
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b43",
+     "ref": "l28",
      "quote": "Trustees Report and Annual Accounts 2024-2025",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 738,
       "y": 2396,
@@ -696,50 +701,26 @@
      "position": "one_click"
     },
     {
-     "ref": "b41",
-     "quote": "HealthProm's Annual Review 2025",
-     "kind": "text",
-     "box": {
-      "x": 447,
-      "y": 2396,
-      "w": 197,
-      "h": 53
-     },
-     "position": "one_click"
-    },
-    {
-     "ref": "b22",
+     "ref": "l16",
      "quote": "HealthProm Annual Report 2025-26",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 738,
-      "y": 1113,
-      "w": 251,
-      "h": 53
+      "y": 929,
+      "w": 255,
+      "h": 237
      },
      "position": "one_click"
     },
     {
-     "ref": "b41",
+     "ref": "l27",
      "quote": "HealthProm's Annual Review 2025",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 447,
       "y": 2396,
       "w": 197,
       "h": 53
-     },
-     "position": "one_click"
-    },
-    {
-     "ref": "b43",
-     "quote": "Trustees Report and Annual Accounts 2024-2025",
-     "kind": "text",
-     "box": {
-      "x": 738,
-      "y": 2396,
-      "w": 213,
-      "h": 79
      },
      "position": "one_click"
     }
@@ -757,7 +738,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "banner photo of a baby in a cot, right half, dark purple text panel on the left",
+     "note": "photo of a baby in a cot, right half, under a dark purple gradient with the mission text at left",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -769,7 +750,7 @@
     },
     {
      "ref": "i14",
-     "note": "full-width banner photo of a baby holding the rail of a cot, right side, with a dark overlay behind the mission text on the left",
+     "note": "full-width banner photo of a baby standing in a cot, right half, behind the mission text",
      "kind": "image",
      "box": {
       "x": 0,
@@ -786,20 +767,20 @@
    "value": "people_served",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "baby looking at the camera from a cot",
-     "kind": "segment",
+     "ref": "i14",
+     "note": "baby gripping the rail of a cot",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 102,
       "w": 1440,
-      "h": 900
+      "h": 400
      },
      "position": "first_screen"
     },
     {
      "ref": "i14",
-     "note": "baby looking at the camera from a cot",
+     "note": "a baby looking at the camera from a cot, presented as one of the children served",
      "kind": "image",
      "box": {
       "x": 0,
@@ -817,20 +798,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "baby in a cot in the hero banner",
-     "kind": "segment",
+     "ref": "i14",
+     "note": "baby in a cot in the banner",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 102,
       "w": 1440,
-      "h": 900
+      "h": 400
      },
      "position": "first_screen"
     },
     {
      "ref": "i14",
-     "note": "baby in a cot in the hero banner",
+     "note": "hero photo of a baby in a cot",
      "kind": "image",
      "box": {
       "x": 0,
@@ -842,7 +823,7 @@
     },
     {
      "ref": "i6",
-     "note": "portrait of a young woman (Inna)",
+     "note": "portrait of a woman (Inna) on a story card",
      "kind": "image",
      "box": {
       "x": 156,
@@ -853,11 +834,11 @@
      "position": "lower"
     },
     {
-     "ref": "i7",
-     "note": "women with blurred faces sewing at machines",
+     "ref": "i8",
+     "note": "photo of children drawing at a table",
      "kind": "image",
      "box": {
-      "x": 544,
+      "x": 932,
       "y": 1983,
       "w": 352,
       "h": 235
@@ -872,20 +853,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "baby in a cot in the hero banner",
-     "kind": "segment",
+     "ref": "i14",
+     "note": "baby in the hero banner",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 102,
       "w": 1440,
-      "h": 900
+      "h": 400
      },
      "position": "first_screen"
     },
     {
      "ref": "i14",
-     "note": "baby in a cot in the hero banner",
+     "note": "a baby in the hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -897,7 +878,7 @@
     },
     {
      "ref": "i8",
-     "note": "young children drawing at a table",
+     "note": "young children drawing at a table on a story card",
      "kind": "image",
      "box": {
       "x": 932,
@@ -918,25 +899,25 @@
  },
  "observations": {
   "coder_a": [
-   "The h1 is the label 'Our Mission'; I used the mission sentence under it as the headline because the label carries no message.",
-   "Mission is the opening move; a Make a donation button (external JustGiving campaign link) sits directly under the hero.",
-   "Report documents (annual review, trustees report and accounts, safeguarding policies) are listed as dated resources on the homepage.",
-   "Stories use first-name story titles with a country; one portrait is blurred to protect identity.",
-   "A page gap (about 500px of blank space) in the news section is probably an embedded video that did not render."
+   "The hero label is 'Our Mission' with the mission sentence as the largest message; the mission doubles as the headline, which makes lead_frame identity.",
+   "A video listed in Images (i13, y=1269) renders as a blank gap in the screenshot; coded from Blocks and Images only.",
+   "Stories are portrait tiles of named individuals (Inna, Khadija, Mariia) with faces blurred or portrait-style, a recurring pattern.",
+   "Annual report, annual accounts and the annual review are listed as separate items under News and Resources on the homepage.",
+   "A fundraising result (£13,720 raised in Big Give) appears as a news tile, which sits on the edge of the money-figure code."
   ],
   "coder_b": [
-   "The hero headline is literally 'Our Mission' (48px h1) with the mission sentence beneath; I took the h1 as the headline, though the message is in b12.",
-   "The Resources list puts governance documents on the homepage: 'Trustees Report and Annual Accounts' and a 'Key Safeguarding Policies Update'; safeguarding policies are not captured by any code.",
-   "Beneficiary privacy is visible: the Khadija (Afghanistan) story photo has blurred faces.",
-   "News tiles include a board recruitment call ('We are recruiting a new Chair of the Board') and a thank-you for a match-funding campaign result (Big Give Christmas Challenge).",
-   "Navigation splits work by geography ('United Kingdom' / 'International') rather than by theme.",
-   "An embedded video (i13) between the news and the giving tiles renders as blank space in the screenshot."
+   "The embedded video i13 (y=1269) is blank in s1, leaving a large empty area; coded from the Images list only.",
+   "The hero is the mission statement itself, under the label 'Our Mission', rather than a slogan or appeal.",
+   "Governance documents are surfaced on the homepage: trustees' report and accounts, annual review and a safeguarding policy update, plus a news item recruiting a Chair.",
+   "Thanks for a match-funding campaign ('We raised £13,720 in the Big Give Christmas Challenge') appears as news; coded as claim_money because it is money raised, not a grant.",
+   "Story cards blur the face of the Afghan participant (Khadija) while showing UK participants openly.",
+   "The menu is split by geography ('United Kingdom', 'International') rather than by theme."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,0 +1,1284 @@
+{
+ "site_id": "iavi",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Nonprofit biomedical R&D organisation: b8 says it develops vaccines and antibodies for HIV, tuberculosis and emerging diseases, funded by donors and grants.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Nonprofit product-development organisation: b8 'develops vaccines and antibodies for HIV, tuberculosis' and b29 runs its own clinical trials, so more than a research-only think tank.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Affordable, accessible vaccines & antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 261,
+      "box": {
+       "x": 136,
+       "y": 261,
+       "w": 534,
+       "h": 256
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Affordable, accessible vaccines & antibodies",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Affordable, accessible vaccines & antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 261,
+      "box": {
+       "x": 136,
+       "y": 261,
+       "w": 534,
+       "h": 256
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Affordable, accessible vaccines & antibodies",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Affordable, accessible vaccines & antibodies"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "developing HIV bnAbs to prevent HIV acquisition in infants",
+      "valid": true,
+      "kind": "text",
+      "y": 2014,
+      "box": {
+       "x": 868,
+       "y": 2014,
+       "w": 391,
+       "h": 194
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b29",
+      "quote": "support other scientific organizations to conduct their own clinical trials",
+      "valid": true,
+      "kind": "text",
+      "y": 2618,
+      "box": {
+       "x": 291,
+       "y": 2618,
+       "w": 864,
+       "h": 141
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "develops vaccines and antibodies for HIV, tuberculosis, and emerging infectious diseases",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 136,
+       "y": 555,
+       "w": 581,
+       "h": 78
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "develops vaccines and antibodies for HIV, tuberculosis, and emerging infectious diseases",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 136,
+       "y": 555,
+       "w": 581,
+       "h": 78
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s2",
+      "note": "Our locations map labelling offices in New York, London, Amsterdam, Nairobi, Cape Town, Gurugram and labs in La Jolla, Jersey City, Faridabad",
+      "valid": true,
+      "kind": "segment",
+      "y": 2700,
+      "box": {
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s2",
+      "note": "'Our locations' map labels IAVI offices in Nairobi, Cape Town and Gurugram, Haryana, labs in Faridabad and Jersey City, and clinical research partner dots across East and Southern Africa",
+      "valid": true,
+      "kind": "segment",
+      "y": 2700,
+      "box": {
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i2",
+      "note": "IAVI global presence map with offices, laboratories and clinical research center partners",
+      "valid": true,
+      "kind": "image",
+      "y": 3377,
+      "box": {
+       "x": 138,
+       "y": 3377,
+       "w": 1164,
+       "h": 585
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 1185,
+      "box": {
+       "x": 451,
+       "y": 1185,
+       "w": 64,
+       "h": 30
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b13",
+      "quote": "To translate scientific discoveries into affordable, globally accessible public health solutions.",
+      "valid": true,
+      "kind": "text",
+      "y": 1248,
+      "box": {
+       "x": 279,
+       "y": 1248,
+       "w": 408,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 1185,
+      "box": {
+       "x": 451,
+       "y": 1185,
+       "w": 64,
+       "h": 30
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b13",
+      "quote": "To translate scientific discoveries into affordable, globally accessible public health solutions.",
+      "valid": true,
+      "kind": "text",
+      "y": 1248,
+      "box": {
+       "x": 279,
+       "y": 1248,
+       "w": 408,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Affordable, accessible vaccines & antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 261,
+      "box": {
+       "x": 136,
+       "y": 261,
+       "w": 534,
+       "h": 256
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "develops vaccines and antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 136,
+       "y": 555,
+       "w": 581,
+       "h": 78
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Affordable, accessible vaccines & antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 261,
+      "box": {
+       "x": 136,
+       "y": 261,
+       "w": 534,
+       "h": 256
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "develops vaccines and antibodies",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 136,
+       "y": 555,
+       "w": 581,
+       "h": 78
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b32",
+      "quote": "70,000 volunteers enrolled in observational epidemiology studies",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 888,
+       "y": 2944,
+       "w": 263,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "70,000 volunteers enrolled in observational epidemiology studies"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b32",
+      "quote": "70,000 volunteers enrolled in observational epidemiology studies",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 888,
+       "y": 2944,
+       "w": 263,
+       "h": 44
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "70,000 volunteers enrolled in observational epidemiology studies"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "70,000 volunteers enrolled in observational epidemiology studies"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "255 partners from academic, biotech, pharma sectors, civil society, and global health initiatives",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 288,
+       "y": 2944,
+       "w": 264,
+       "h": 69
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "255 partners from academic, biotech, pharma sectors",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 288,
+       "y": 2944,
+       "w": 264,
+       "h": 69
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "53 biologics candidates supported by the IAVI Product Development Center, out of which 25 advanced to clinical trials",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 592,
+       "y": 2944,
+       "w": 256,
+       "h": 94
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "53 biologics candidates supported by the IAVI Product Development Center, out of which 25 advanced to clinical trials",
+      "valid": true,
+      "kind": "text",
+      "y": 2944,
+      "box": {
+       "x": 592,
+       "y": 2944,
+       "w": 256,
+       "h": 94
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i7",
+      "note": "Charity Navigator four-star rating badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6049,
+      "box": {
+       "x": 771,
+       "y": 6049,
+       "w": 95,
+       "h": 57
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l27",
+      "quote": "Four Star Rating Badge 1",
+      "valid": true,
+      "kind": "link",
+      "y": 6049,
+      "box": {
+       "x": 771,
+       "y": 6049,
+       "w": 95,
+       "h": 57
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b73",
+      "quote": "Subscribe",
+      "valid": true,
+      "kind": "text",
+      "y": 5706,
+      "box": {
+       "x": 972,
+       "y": 5706,
+       "w": 86,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b73",
+      "quote": "Subscribe",
+      "valid": true,
+      "kind": "text",
+      "y": 5706,
+      "box": {
+       "x": 972,
+       "y": 5706,
+       "w": 86,
+       "h": 30
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b74",
+      "quote": "Use this form to receive updates on IAVI’s work.",
+      "valid": true,
+      "kind": "text",
+      "y": 5757,
+      "box": {
+       "x": 972,
+       "y": 5757,
+       "w": 308,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "About us",
+      "valid": true,
+      "kind": "text",
+      "y": 691,
+      "box": {
+       "x": 161,
+       "y": 691,
+       "w": 75,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "orange About us button under the hero text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "About us"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "About us",
+      "valid": true,
+      "kind": "link",
+      "y": 674,
+      "box": {
+       "x": 136,
+       "y": 674,
+       "w": 149,
+       "h": 56
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "About us"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "About us"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "We also collaborate with and support other scientific organizations to conduct their own clinical trials",
+      "valid": true,
+      "kind": "text",
+      "y": 2618,
+      "box": {
+       "x": 291,
+       "y": 2618,
+       "w": 864,
+       "h": 141
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "We are a global nonprofit biomedical research organization",
+      "valid": true,
+      "kind": "text",
+      "y": 555,
+      "box": {
+       "x": 136,
+       "y": 555,
+       "w": 581,
+       "h": 78
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "first screen offers only an 'About us' button and an information menu (Our work, About, Media & resources), with no ask aimed at a particular group",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a smiling woman in a sari reaching toward the camera, with a blue overlay panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-bleed street photo behind a blue circular text panel, smiling young woman reaching toward the camera on the right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "smiling woman in a street scene in India with other women behind",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "young woman in a headscarf smiling and reaching toward the camera in a street, other women blurred behind; nothing marks her as a trial participant or vaccine recipient",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "portrait of a woman and women in saris in hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "hero photo of a smiling young woman and women in headscarves in a street",
+      "valid": true,
+      "kind": "image",
+      "y": 100,
+      "box": {
+       "x": 0,
+       "y": 100,
+       "w": 1440,
+       "h": 720
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "health worker in mask and gloves behind the 'Our health areas' panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s3",
+      "note": "woman scientist in a lab behind the quote panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 4500,
+      "box": {
+       "x": 0,
+       "y": 4500,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b57",
+      "quote": "When women are given the opportunity to lead in science",
+      "valid": true,
+      "kind": "text",
+      "y": 5251,
+      "box": {
+       "x": 440,
+       "y": 5251,
+       "w": 560,
+       "h": 195
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b58",
+      "quote": "Kawela Mumba-Mwangelwa",
+      "valid": true,
+      "kind": "text",
+      "y": 5503,
+      "box": {
+       "x": 615,
+       "y": 5503,
+       "w": 210,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b57",
+      "quote": "When women are given the opportunity to lead in science, they bring a unique perspective",
+      "valid": true,
+      "kind": "text",
+      "y": 5251,
+      "box": {
+       "x": 440,
+       "y": 5251,
+       "w": 560,
+       "h": 195
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b59",
+      "quote": "Graduate of IAVI’s Leadership Development Program",
+      "valid": true,
+      "kind": "text",
+      "y": 5527,
+      "box": {
+       "x": 474,
+       "y": 5527,
+       "w": 491,
+       "h": 38
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "No donate button anywhere: the page speaks to research partners, funders and policy audiences (press releases on CEPI and BARDA awards).",
+   "A quote from a graduate of its Leadership Development Program is the only human voice; coded as beneficiary_voice because she is a trainee of the programme.",
+   "Health-area selector (HIV, TB, Lassa, Marburg...) is an interactive panel; the HIV panel states the problem with a UNAIDS-sourced figure.",
+   "Hero photo of a woman in India is not tied to a specific programme or claim."
+  ],
+  "coder_b": [
+   "No donate link anywhere on the page; news cards are press releases announcing institutional awards (CEPI $8.6M, BARDA $10M), signalling funding from institutions rather than individuals.",
+   "The health-areas panel pairs 'The challenge' with 'Our solution' for each disease, a problem-solution structure inside tabs that no code captures.",
+   "An 'Our impact' heading sits over partner, product-candidate and study-enrolment counts rather than outcomes; outcome_claim coded false.",
+   "The Charity Navigator badge image fails to load and shows its alt text 'Four Star Rating Badge 1' as a visible link to charitynavigator.org; coded ratings_awards on that visible link.",
+   "The only quote is from a graduate of IAVI's leadership programme about women in science; coded as beneficiary_voice because she was served by that programme, though she also reads as an expert.",
+   "claim_reach coded on 70,000 study volunteers enrolled; these are research participants rather than people given a service, a borderline case."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

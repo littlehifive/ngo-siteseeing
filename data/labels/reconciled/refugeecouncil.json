@@ -1,0 +1,1088 @@
+{
+ "site_id": "refugeecouncil",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Advocacy NGO for refugees and people seeking asylum in Australia: b20 'refugee communities', policy and campaign menu, news on visa measures (b56).",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "National refugee advocacy organisation whose work is for refugees rather than its members: b26 'Changing policies and attitudes' and policy submissions such as b60 on settlement programs.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [],
+    "value": null
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Working with refugee communities and advocates",
+      "valid": true,
+      "kind": "text",
+      "y": 873,
+      "box": {
+       "x": 165,
+       "y": 873,
+       "w": 206,
+       "h": 95
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Working with refugee communities and advocates",
+    "value_supported": true
+   },
+   "status": "dispute"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "refugee communities",
+      "valid": true,
+      "kind": "text",
+      "y": 873,
+      "box": {
+       "x": 165,
+       "y": 873,
+       "w": 206,
+       "h": 95
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "refugee communities",
+      "valid": true,
+      "kind": "text",
+      "y": 873,
+      "box": {
+       "x": 165,
+       "y": 873,
+       "w": 206,
+       "h": 95
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Cutting-edge policy and research",
+      "valid": true,
+      "kind": "text",
+      "y": 873,
+      "box": {
+       "x": 765,
+       "y": 873,
+       "w": 194,
+       "h": 65
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b60",
+      "quote": "Refugee Council’s Submission on Reforming Australia’s Settlement Grants Programs",
+      "valid": true,
+      "kind": "text",
+      "y": 2004,
+      "box": {
+       "x": 765,
+       "y": 2004,
+       "w": 289,
+       "h": 95
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo reads Refugee Council of Australia, a country in the organisation's own name",
+      "valid": true,
+      "kind": "image",
+      "y": 55,
+      "box": {
+       "x": 520,
+       "y": 55,
+       "w": 400,
+       "h": 130
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "logo reading 'Refugee Council of Australia', country in the organisation's name",
+      "valid": true,
+      "kind": "image",
+      "y": 55,
+      "box": {
+       "x": 520,
+       "y": 55,
+       "w": 400,
+       "h": 130
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b60",
+      "quote": "Reforming Australia’s Settlement Grants Programs",
+      "valid": true,
+      "kind": "text",
+      "y": 2004,
+      "box": {
+       "x": 765,
+       "y": 2004,
+       "w": 289,
+       "h": 95
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is a photo of people at a communal dinner with a Donate now button and no headline text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Working with refugee communities and advocates",
+      "valid": true,
+      "kind": "text",
+      "y": 873,
+      "box": {
+       "x": 165,
+       "y": 873,
+       "w": 206,
+       "h": 95
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "hero photo carries no text; the first message is the 'What we do' card row at the fold",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 213,
+      "box": {
+       "x": 1016,
+       "y": 213,
+       "w": 51,
+       "h": 26
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 632,
+      "box": {
+       "x": 663,
+       "y": 632,
+       "w": 114,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 201,
+      "box": {
+       "x": 1001,
+       "y": 201,
+       "w": 81,
+       "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l20",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 632,
+      "box": {
+       "x": 663,
+       "y": 632,
+       "w": 114,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b82",
+      "quote": "Add impact to your inbox",
+      "valid": true,
+      "kind": "text",
+      "y": 466,
+      "box": {
+       "x": 1150,
+       "y": 466,
+       "w": 215,
+       "h": 76
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l81",
+      "quote": "SUBMIT",
+      "valid": true,
+      "kind": "link",
+      "y": 806,
+      "box": {
+       "x": 1150,
+       "y": 806,
+       "w": 105,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b82",
+      "quote": "Add impact to your inbox",
+      "valid": true,
+      "kind": "text",
+      "y": 466,
+      "box": {
+       "x": 1150,
+       "y": 466,
+       "w": 215,
+       "h": 76
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b83",
+      "quote": "Get our latest articles, submissions and updates delivered to your inbox.",
+      "valid": true,
+      "kind": "text",
+      "y": 540,
+      "box": {
+       "x": 1150,
+       "y": 540,
+       "w": 233,
+       "h": 46
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 632,
+      "box": {
+       "x": 663,
+       "y": 632,
+       "w": 114,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l20",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 632,
+      "box": {
+       "x": 663,
+       "y": 632,
+       "w": 114,
+       "h": 35
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "Donate now"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "Donate now"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "Policy",
+      "valid": true,
+      "kind": "text",
+      "y": 213,
+      "box": {
+       "x": 326,
+       "y": 213,
+       "w": 41,
+       "h": 26
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Media & publications",
+      "valid": true,
+      "kind": "text",
+      "y": 213,
+      "box": {
+       "x": 690,
+       "y": 213,
+       "w": 148,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "institutions"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "menu is Policy, Campaigns, Our community, Media & publications, Resources; page body is news, submissions and factsheets",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of people eating together at a long table, Donate now button centre",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "full-width photo of people sharing a meal at long tables",
+      "valid": true,
+      "kind": "image",
+      "y": 250,
+      "box": {
+       "x": 0,
+       "y": 250,
+       "w": 1440,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "diners at a communal table, two smiling women in the foreground, no role stated",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "smiling women and diners at a communal dinner, no caption giving their role",
+      "valid": true,
+      "kind": "image",
+      "y": 250,
+      "box": {
+       "x": 0,
+       "y": 250,
+       "w": 1440,
+       "h": 500
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "status": "agreed",
+   "value": "people_other"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of people at a communal dinner, women smiling in the foreground",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i18",
+      "note": "group of people at a park for Refugee Week",
+      "valid": true,
+      "kind": "image",
+      "y": 2332,
+      "box": {
+       "x": 935,
+       "y": 2332,
+       "w": 370,
+       "h": 300
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "diners at a communal meal",
+      "valid": true,
+      "kind": "image",
+      "y": 250,
+      "box": {
+       "x": 0,
+       "y": 250,
+       "w": 1440,
+       "h": 500
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i17",
+      "note": "girls' football team in red and black kit with a trophy",
+      "valid": true,
+      "kind": "image",
+      "y": 2332,
+      "box": {
+       "x": 535,
+       "y": 2332,
+       "w": 370,
+       "h": 300
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "a toddler standing beside an adult in a dusty street, Gaza factsheet card",
+      "valid": true,
+      "kind": "image",
+      "y": 1226,
+      "box": {
+       "x": 1035,
+       "y": 1226,
+       "w": 270,
+       "h": 300
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "First screen has no headline text: the name is in the logo and the hero is a photo with a Donate now button; I coded headline null and lead_frame other.",
+   "A newsletter pop-up covers the lower right of the first screen (less than half), so the page behind was coded.",
+   "Page is organised around four pillars (working with communities, connect, inform, advocate) shown as icon cards, then news, publications and programmes; policy submissions and letters make up most of the news.",
+   "Programmes such as Refugee Welcome Zones and Refugee Week are named with photos but no description of activities, so says_what is false.",
+   "Nav lists Members hub and Statistics in the utility bar, signalling a sector-facing resource role."
+  ],
+  "coder_b": [
+   "The hero photo carries no text at all; the first screen's only message is a 'What we do' card row cut by the fold, so the headline was taken from the first card (b20).",
+   "A newsletter pop-up ('Add impact to your inbox') sits on the right of the first screen, covering well under half of it.",
+   "The body is a publications feed: policy submissions, letters to councils, media releases and factsheets, each tagged with category pills.",
+   "A 'Members hub' link in the top bar signals a peak-body membership role alongside the advocacy work; coded in scope because the visible work is for refugees.",
+   "The footer carries an Acknowledgement of Country and an election-material authorisation line, both typical of Australian advocacy sites.",
+   "The Refugee Welcome Zones card shows a team of teenage girls who look 13 or older."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

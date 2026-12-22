@@ -1,6 +1,86 @@
 {
  "site_id": "sensescotland",
  "disputes": {
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l45",
+      "quote": "Aims & Values",
+      "valid": true,
+      "y": 4832,
+      "position": "one_click"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "We are a Scottish charity and specialised social care provider",
+      "valid": true,
+      "y": 376,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "We are a Scottish charity and specialised social care provider supporting people with complex needs",
+      "valid": true,
+      "y": 376,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "We’re here to help individuals and their families find the right service, support or information they need",
+      "valid": true,
+      "y": 570,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "round-cropped photo of a man decorating a Christmas tree, right half",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large headline on white at left; a circular cropped photo at right covers well under a third of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
   "children_pictured": {
    "question": "Do images on the homepage show people who appear to be children?",
    "A": {
@@ -12,7 +92,7 @@
     "evidence": [
      {
       "ref": "i7",
-      "note": "lottery tile: a young child sitting on a man's shoulders at an airport",
+      "note": "lottery card stock photo of a family at an airport with a young child on a man's shoulders",
       "valid": true,
       "y": 1203,
       "position": "lower"

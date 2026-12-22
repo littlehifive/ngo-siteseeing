@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Fundraising charity for sick children: b6 says it raised over $40million and funds research and equipment for hospitals; it runs events and appeals rather than only granting."
+   "reason": "Children's charity: b6 says it funds research and equipment for seriously ill children in South Australia.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Fundraising foundation whose main work is funding others: b6 says it raised money 'through funding vital research, providing equipment and resources to hospitals and care centres and supporting various projects'; no programme it runs itself is described."
+   "reason": "Fundraising foundation: b6 says it has raised over $40million that it uses for funding research and providing equipment to hospitals and care centres, and the page centres on fundraising events.",
+   "excluded_as": "foundation"
   },
   "status": "dispute"
  },
@@ -66,7 +68,7 @@
     "evidence": [
      {
       "ref": "b5",
-      "quote": "seriously ill children",
+      "quote": "seriously ill children’s mental & physical health",
       "valid": true,
       "kind": "text",
       "y": 819,
@@ -101,7 +103,7 @@
      },
      {
       "ref": "b6",
-      "quote": "seriously ill children in South Australia",
+      "quote": "to support seriously ill children in South Australia",
       "valid": true,
       "kind": "text",
       "y": 1019,
@@ -127,7 +129,7 @@
     "evidence": [
      {
       "ref": "b6",
-      "quote": "providing equipment and resources to hospitals and care centres",
+      "quote": "funding vital research, providing equipment and resources to hospitals and care centres",
       "valid": true,
       "kind": "text",
       "y": 1019,
@@ -174,7 +176,7 @@
     "evidence": [
      {
       "ref": "b6",
-      "quote": "South Australia",
+      "quote": "founded in South Australia in 1996",
       "valid": true,
       "kind": "text",
       "y": 1019,
@@ -195,7 +197,7 @@
     "evidence": [
      {
       "ref": "b6",
-      "quote": "South Australia",
+      "quote": "seriously ill children in South Australia",
       "valid": true,
       "kind": "text",
       "y": 1019,
@@ -238,7 +240,7 @@
     "evidence": [
      {
       "ref": "b5",
-      "quote": "Proudly supporting seriously ill children’s mental & physical health for 30 years.",
+      "quote": "Proudly supporting seriously ill children’s mental & physical health",
       "valid": true,
       "kind": "text",
       "y": 819,
@@ -271,9 +273,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "solution"
   },
   "claim_reach": {
    "coder_a": {
@@ -330,20 +333,6 @@
        "h": 164
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b6",
-      "quote": "founded in South Australia in 1996",
-      "valid": true,
-      "kind": "text",
-      "y": 1019,
-      "box": {
-       "x": 50,
-       "y": 1019,
-       "w": 632,
-       "h": 264
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -415,7 +404,7 @@
     "evidence": [
      {
       "ref": "b6",
-      "quote": "raised over $40million",
+      "quote": "the Foundation has raised over $40million",
       "valid": true,
       "kind": "text",
       "y": 1019,
@@ -676,7 +665,7 @@
      },
      {
       "ref": "l15",
-      "quote": "Donate",
+      "quote": "Make a donation",
       "valid": true,
       "kind": "link",
       "y": 3324,
@@ -718,57 +707,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "Volunteer",
-      "valid": true,
-      "kind": "text",
-      "y": 3339,
-      "box": {
-       "x": 687,
-       "y": 3339,
-       "w": 96,
-       "h": 26
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b32",
-      "quote": "Host a fundraiser",
-      "valid": true,
-      "kind": "text",
-      "y": 3339,
-      "box": {
-       "x": 1120,
-       "y": 3339,
-       "w": 168,
-       "h": 26
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b16",
-      "quote": "Join us for a life-changing adventure along the Kokoda Trail",
-      "valid": true,
-      "kind": "text",
-      "y": 1866,
-      "box": {
-       "x": 983,
-       "y": 1866,
-       "w": 404,
-       "h": 162
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l16",
-      "quote": "Become A Volunteer",
+      "quote": "Volunteer",
       "valid": true,
       "kind": "link",
       "y": 3324,
@@ -782,7 +722,42 @@
      },
      {
       "ref": "l17",
-      "quote": "Be A Fundraiser",
+      "quote": "Host a fundraiser",
+      "valid": true,
+      "kind": "link",
+      "y": 3324,
+      "box": {
+       "x": 1055,
+       "y": 3324,
+       "w": 263,
+       "h": 56
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 3324,
+      "box": {
+       "x": 627,
+       "y": 3324,
+       "w": 186,
+       "h": 56
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l17",
+      "quote": "Host a fundraiser",
       "valid": true,
       "kind": "link",
       "y": 3324,
@@ -808,7 +783,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "pop-up 'Join Our Mailing List' with name and email fields and a 'Sign me up' button, centre of first screen",
+      "note": "pop-up 'Join Our Mailing List' with name and email fields",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -829,7 +804,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "centred pop-up 'Join Our Mailing List for impact updates, event invites and latest news' with name and email fields",
+      "note": "centre pop-up 'Join Our Mailing List' with name and email fields and a 'Sign me up' button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -838,20 +813,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l24",
-      "quote": "Submit and go next",
-      "valid": true,
-      "kind": "link",
-      "y": 602,
-      "box": {
-       "x": 616,
-       "y": 602,
-       "w": 468,
-       "h": 89
       },
       "position": "first_screen"
      }
@@ -901,6 +862,20 @@
        "h": 56
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled navy 'Donate Now' pill top right is the only button outside the pop-up; the hero banner shows no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -915,18 +890,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Your support of any kind",
+      "ref": "l8",
+      "quote": "Donate Now",
       "valid": true,
-      "kind": "text",
-      "y": 3200,
+      "kind": "link",
+      "y": -100,
       "box": {
-       "x": 92,
-       "y": 3200,
-       "w": 322,
-       "h": 94
+       "x": 1212,
+       "y": -100,
+       "w": 178,
+       "h": 56
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -935,18 +910,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b7",
-      "quote": "UPCOMING EVENTS",
+      "ref": "l8",
+      "quote": "Donate Now",
       "valid": true,
-      "kind": "text",
-      "y": 1449,
+      "kind": "link",
+      "y": -100,
       "box": {
-       "x": 50,
-       "y": 1449,
-       "w": 381,
-       "h": 52
+       "x": 1212,
+       "y": -100,
+       "w": 178,
+       "h": 56
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b25",
@@ -1054,16 +1029,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-width photo of smiling children behind the pop-up, with the headline overlaid in the banner image",
+      "ref": "i2",
+      "note": "wide photo banner of smiling children behind the pop-up",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 120,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 120,
        "w": 1440,
-       "h": 900
+       "h": 617
       },
       "position": "first_screen"
      }
@@ -1075,7 +1050,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "full-width banner photo of smiling children with the headline drawn over it, behind a mailing-list pop-up that covers about a third of the screen",
+      "note": "full-width hero banner (1440x617) with a photo of smiling children and the headline set in it",
       "valid": true,
       "kind": "image",
       "y": 120,
@@ -1084,6 +1059,20 @@
        "y": 120,
        "w": 1440,
        "h": 617
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "hero photo of children partly covered by a mailing-list pop-up that fills about a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1099,7 +1088,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up faces of smiling children",
+      "note": "smiling children in hero banner",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1118,16 +1107,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "smiling children, presented as the children the foundation supports",
+      "ref": "s0",
+      "note": "smiling children at left and right of the banner beside 'Proudly supporting seriously ill children'",
       "valid": true,
-      "kind": "image",
-      "y": 120,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 120,
+       "y": 0,
        "w": 1440,
-       "h": 617
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1142,16 +1131,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero banner photo of smiling children",
+      "ref": "s0",
+      "note": "children in hero banner and pop-up photo",
       "valid": true,
-      "kind": "image",
-      "y": 120,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 120,
+       "y": 0,
        "w": 1440,
-       "h": 617
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1163,36 +1152,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero banner of smiling children",
+      "ref": "s0",
+      "note": "children in the hero banner; a man with three children and two greyhounds in the pop-up",
       "valid": true,
-      "kind": "image",
-      "y": 120,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 120,
+       "y": 0,
        "w": 1440,
-       "h": 617
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i12",
-      "note": "pop-up photo of a man with three children and two greyhounds",
-      "valid": true,
-      "kind": "image",
-      "y": 174,
-      "box": {
-       "x": 330,
-       "y": 174,
-       "w": 260,
-       "h": 552
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "i3",
-      "note": "photo of a woman with three children on a park bench",
+      "note": "woman with three children on a park bench",
       "valid": true,
       "kind": "image",
       "y": 817,
@@ -1217,16 +1192,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero banner photo of smiling children",
+      "ref": "s0",
+      "note": "girls and a boy in hero and pop-up",
       "valid": true,
-      "kind": "image",
-      "y": 120,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 120,
+       "y": 0,
        "w": 1440,
-       "h": 617
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1238,22 +1213,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "young girls smiling in the hero banner",
+      "ref": "s0",
+      "note": "children of about 7 to 11 in the hero banner and a small boy in the pop-up photo",
       "valid": true,
-      "kind": "image",
-      "y": 120,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 120,
+       "y": 0,
        "w": 1440,
-       "h": 617
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "i3",
-      "note": "young children sitting on a park bench",
+      "note": "young children on a park bench",
       "valid": true,
       "kind": "image",
       "y": 817,
@@ -1293,18 +1268,18 @@
  },
  "observations": {
   "coder_a": [
-   "A mailing-list pop-up opens over the first screen; it covers less than half, so the banner behind it was coded.",
-   "Most of the page is an events calendar (luncheon, charity marathons, Kokoda trek) that doubles as fundraising; 'events as the main way to give' is not captured by the ask codes.",
-   "Page makes no impact numbers or stories visible; impact is deferred to the nav link, so claims rest on one money figure and an age claim.",
-   "The headline sits inside the hero banner image, and the same text appears again as a heading below it.",
-   "s2 screenshot rendered blank, so the Get Involved cards and footer were coded from text only."
+   "Headline is also drawn into the hero banner image; b5 holds the same text below.",
+   "Upcoming events (luncheon, Kokoda trek, marathons) fill a full section and sell travel-linked fundraising.",
+   "Pop-up mailing list covers about a third of the first screen; coded page behind it.",
+   "Get Involved is split into three coloured cards: Donate, Volunteer, Fundraise.",
+   "Nav labels sit at negative y; links coded from Links list."
   ],
   "coder_b": [
-   "Fundraising events (gala luncheon, Kokoda trek, London and New York marathons) take up the middle of the page; event and challenge-travel listings are a recurring element no code captures beyond ask_volunteer.",
-   "Scope judged out: the homepage describes funding research, hospitals and projects rather than running programmes. It is donor-funded through public events, unlike an endowed grantmaker, so the exclusion is borderline for community fundraising foundations.",
-   "The bottom of the page (Get Involved cards and footer) did not render in the screenshots; coded from Blocks and Links.",
-   "A mailing-list pop-up covers about a third of the first screen and its photo features a named founder with pet greyhounds (named only in alt text), so leadership rests on b6 instead.",
-   "Footer Acknowledgement of Country (b34) is an Australian convention that may recur on Australian sites."
+   "Coded out of scope as a fundraising foundation; it may also deliver equipment directly, but the homepage presents fundraising and funding of research and hospitals.",
+   "Upcoming fundraising events take the largest share of the page: a luncheon, a car event and overseas challenge treks and marathons (Kokoda, London, New York).",
+   "A mailing-list pop-up covering about a third of the first screen hides most of the hero; the page behind was coded.",
+   "The hero banner repeats the headline as text drawn in the image, and the same sentence appears again as the first heading below it.",
+   "The pop-up photo shows a man with children and two greyhounds (alt text names Chris McDermott and 'Greyhounds as Pets'), a cross-promotion no code captures."
   ]
  },
  "models": {

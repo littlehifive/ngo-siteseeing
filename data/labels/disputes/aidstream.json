@@ -1,0 +1,70 @@
+{
+ "site_id": "aidstream",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "report and publish your aid data",
+      "valid": true,
+      "y": 195,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "partner_logos": {
+   "question": "Are funders, partners or institutional supporters shown as a group?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "row of four user-organisation logos (Restless Development, Stichting Vluchteling, BII, SEMiLLA) on first screen under 'Join 1000+ organisations'",
+      "valid": true,
+      "y": 735,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "right half: screenshot of the software dashboard inside a desktop monitor mockup",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "illustration",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "large desktop-monitor mockup showing the AidStream activity list, right half of the first screen",
+      "valid": true,
+      "y": 200,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

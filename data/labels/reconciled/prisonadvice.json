@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b9 says it supports prisoners, people with convictions and their families, and b22 describes its helpline."
+   "reason": "Programme-delivery charity: b9 says it supports prisoners, people with convictions and their families, and b27 describes its helpline.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b9 'a pioneering national charity that supports prisoners, people with convictions and their families', and it runs a helpline (b28)."
+   "reason": "Programme-delivery charity: b9 says Pact supports prisoners, people with convictions and their families, and b28 describes its Prisoners' Families Helpline.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -113,27 +115,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "calls a year answered by the Prisoners' Families Helpline",
-      "valid": true,
-      "kind": "text",
-      "y": 1807,
-      "box": {
-       "x": 752,
-       "y": 1807,
-       "w": 217,
-       "h": 42
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b19",
       "quote": "prison visits supported each year",
       "valid": true,
@@ -148,6 +129,46 @@
       "position": "lower"
      },
      {
+      "ref": "b28",
+      "quote": "The Prisoners’ Families Helpline can support you",
+      "valid": true,
+      "kind": "text",
+      "y": 2166,
+      "box": {
+       "x": 120,
+       "y": 2166,
+       "w": 550,
+       "h": 65
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "485,000 + prison visits supported each year",
+      "span": [
+       "b17",
+       "b18",
+       "b19"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1586,
+      "box": {
+       "x": 1051,
+       "y": 1586,
+       "w": 268,
+       "h": 87
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b22",
       "quote": "calls a year answered by the Prisoners' Families Helpline",
       "valid": true,
@@ -162,16 +183,16 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
-      "quote": "supports mothers in custody to maintain links with their children",
+      "ref": "b28",
+      "quote": "The Prisoners’ Families Helpline can support you if you have a family member who is in contact with the criminal justice system",
       "valid": true,
       "kind": "text",
-      "y": 5093,
+      "y": 2166,
       "box": {
-       "x": 551,
-       "y": 5093,
-       "w": 303,
-       "h": 124
+       "x": 120,
+       "y": 2166,
+       "w": 550,
+       "h": 65
       },
       "position": "lower"
      }
@@ -210,7 +231,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "across England and Wales",
+      "quote": "people across England and Wales affected by the criminal justice system",
       "valid": true,
       "kind": "text",
       "y": 1255,
@@ -219,20 +240,6 @@
        "y": 1255,
        "w": 663,
        "h": 177
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "in contact with the criminal justice system in England and Wales",
-      "valid": true,
-      "kind": "text",
-      "y": 2166,
-      "box": {
-       "x": 120,
-       "y": 2166,
-       "w": 550,
-       "h": 65
       },
       "position": "lower"
      }
@@ -280,7 +287,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
    "coder_b": {
     "type": "category",
@@ -301,7 +308,7 @@
      },
      {
       "ref": "b9",
-      "quote": "Pact is a pioneering national charity",
+      "quote": "supports prisoners, people with convictions and their families",
       "valid": true,
       "kind": "text",
       "y": 551,
@@ -314,10 +321,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
    "status": "agreed",
-   "value": "identity"
+   "value": "solution"
   },
   "claim_reach": {
    "coder_a": {
@@ -347,29 +354,20 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "2,000",
+      "quote": "2,000 + people on probation supported each year",
+      "span": [
+       "b14",
+       "b15",
+       "b16"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1586,
       "box": {
        "x": 752,
        "y": 1586,
-       "w": 152,
-       "h": 71
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b16",
-      "quote": "people on probation supported each year to make a fresh start.",
-      "valid": true,
-      "kind": "text",
-      "y": 1653,
-      "box": {
-       "x": 752,
-       "y": 1653,
        "w": 241,
-       "h": 42
+       "h": 109
       },
       "position": "lower"
      }
@@ -443,29 +441,19 @@
     "evidence": [
      {
       "ref": "b23",
-      "quote": "126",
+      "quote": "126 years",
+      "span": [
+       "b23",
+       "b24"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1739,
       "box": {
        "x": 1051,
        "y": 1739,
-       "w": 101,
+       "w": 269,
        "h": 71
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b25",
-      "quote": "supporting people in prison and their families",
-      "valid": true,
-      "kind": "text",
-      "y": 1807,
-      "box": {
-       "x": 1051,
-       "y": 1807,
-       "w": 243,
-       "h": 42
       },
       "position": "lower"
      }
@@ -534,10 +522,10 @@
       "quote": "Our work keeps families together, creates safer prisons and reduces reoffending.",
       "valid": true,
       "kind": "text",
-      "y": 3252,
+      "y": 3106,
       "box": {
        "x": 944,
-       "y": 3252,
+       "y": 3106,
        "w": 361,
        "h": 165
       },
@@ -555,10 +543,10 @@
       "quote": "Our work keeps families together, creates safer prisons and reduces reoffending.",
       "valid": true,
       "kind": "text",
-      "y": 3252,
+      "y": 3106,
       "box": {
        "x": 944,
-       "y": 3252,
+       "y": 3106,
        "w": 361,
        "h": 165
       },
@@ -595,11 +583,25 @@
       "quote": "Pact peer mentors: Colin's story",
       "valid": true,
       "kind": "text",
-      "y": 5010,
+      "y": 4864,
       "box": {
        "x": 144,
-       "y": 5010,
+       "y": 4864,
        "w": 248,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "Supporting mothers in prison: Christy's story",
+      "valid": true,
+      "kind": "text",
+      "y": 4864,
+      "box": {
+       "x": 551,
+       "y": 4864,
+       "w": 287,
        "h": 69
       },
       "position": "lower"
@@ -612,28 +614,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b47",
-      "quote": "Pact peer mentors: Colin's story",
-      "valid": true,
-      "kind": "text",
-      "y": 5010,
-      "box": {
-       "x": 144,
-       "y": 5010,
-       "w": 248,
-       "h": 69
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b49",
       "quote": "Supporting mothers in prison: Christy's story",
       "valid": true,
       "kind": "text",
-      "y": 5010,
+      "y": 4864,
       "box": {
        "x": 551,
-       "y": 5010,
+       "y": 4864,
        "w": 287,
        "h": 69
       },
@@ -644,11 +632,25 @@
       "quote": "Fae's story",
       "valid": true,
       "kind": "text",
-      "y": 5010,
+      "y": 4864,
       "box": {
        "x": 957,
-       "y": 5010,
+       "y": 4864,
        "w": 310,
+       "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b47",
+      "quote": "Pact peer mentors: Colin's story",
+      "valid": true,
+      "kind": "text",
+      "y": 4864,
+      "box": {
+       "x": 144,
+       "y": 4864,
+       "w": 248,
        "h": 69
       },
       "position": "lower"
@@ -702,43 +704,39 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "485,000",
+      "quote": "485,000 + prison visits supported each year",
+      "span": [
+       "b17",
+       "b18",
+       "b19"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1586,
       "box": {
        "x": 1051,
        "y": 1586,
-       "w": 219,
-       "h": 71
+       "w": 268,
+       "h": 87
       },
       "position": "lower"
      },
      {
-      "ref": "b19",
-      "quote": "prison visits supported each year",
+      "ref": "b20",
+      "quote": "33,000 + calls a year answered by the Prisoners' Families Helpline",
+      "span": [
+       "b20",
+       "b21",
+       "b22"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1653,
-      "box": {
-       "x": 1051,
-       "y": 1653,
-       "w": 247,
-       "h": 20
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b22",
-      "quote": "calls a year answered by the Prisoners' Families Helpline",
-      "valid": true,
-      "kind": "text",
-      "y": 1807,
+      "y": 1739,
       "box": {
        "x": 752,
-       "y": 1807,
-       "w": 217,
-       "h": 42
+       "y": 1739,
+       "w": 234,
+       "h": 110
       },
       "position": "lower"
      }
@@ -804,19 +802,63 @@
   "ratings_awards": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "ISO 27001 certification mark in the footer badge row, next to an Investing in Volunteers mark",
+      "valid": true,
+      "kind": "image",
+      "y": 6239,
+      "box": {
+       "x": 481,
+       "y": 6239,
+       "w": 70,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "ISO 27001 certification badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6239,
+      "box": {
+       "x": 481,
+       "y": 6239,
+       "w": 70,
+       "h": 70
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "Investing in Volunteers accreditation badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6239,
+      "box": {
+       "x": 567,
+       "y": 6239,
+       "w": 73,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "lower"
   },
   "press": {
    "coder_a": {
@@ -953,10 +995,10 @@
       "quote": "Volunteer",
       "valid": true,
       "kind": "link",
-      "y": 6066,
+      "y": 5920,
       "box": {
        "x": 337,
-       "y": 6066,
+       "y": 5920,
        "w": 71,
        "h": 22
       },
@@ -974,10 +1016,10 @@
       "quote": "Volunteer",
       "valid": true,
       "kind": "link",
-      "y": 6066,
+      "y": 5920,
       "box": {
        "x": 337,
-       "y": 6066,
+       "y": 5920,
        "w": 71,
        "h": 22
       },
@@ -1000,10 +1042,10 @@
       "quote": "Sign up for updates",
       "valid": true,
       "kind": "text",
-      "y": 5439,
+      "y": 5293,
       "box": {
        "x": 120,
-       "y": 5439,
+       "y": 5293,
        "w": 259,
        "h": 124
       },
@@ -1021,10 +1063,10 @@
       "quote": "Sign up for updates",
       "valid": true,
       "kind": "text",
-      "y": 5439,
+      "y": 5293,
       "box": {
        "x": 120,
-       "y": 5439,
+       "y": 5293,
        "w": 259,
        "h": 124
       },
@@ -1043,16 +1085,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l10",
+      "ref": "b10",
       "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 666,
+      "kind": "text",
+      "y": 683,
       "box": {
-       "x": 120,
-       "y": 666,
-       "w": 106,
-       "h": 54
+       "x": 144,
+       "y": 683,
+       "w": 58,
+       "h": 20
       },
       "position": "first_screen"
      }
@@ -1074,20 +1116,6 @@
        "y": 666,
        "w": 106,
        "h": 54
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "filled white 'Donate' button beside an outlined 'Who we are' button under the hero text",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1104,15 +1132,29 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l10",
+      "ref": "b10",
       "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 666,
+      "kind": "text",
+      "y": 683,
       "box": {
-       "x": 120,
-       "y": 666,
-       "w": 106,
+       "x": 144,
+       "y": 683,
+       "w": 58,
+       "h": 20
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "Donate Now",
+      "valid": true,
+      "kind": "link",
+      "y": 28,
+      "box": {
+       "x": 1174,
+       "y": 28,
+       "w": 146,
        "h": 54
       },
       "position": "first_screen"
@@ -1138,18 +1180,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "l15",
-      "quote": "Audited accounts",
+      "ref": "l9",
+      "quote": "Donate Now",
       "valid": true,
       "kind": "link",
-      "y": 3459,
+      "y": 28,
       "box": {
-       "x": 1120,
-       "y": 3459,
-       "w": 189,
+       "x": 1174,
+       "y": 28,
+       "w": 146,
        "h": 54
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1166,10 +1208,10 @@
       "quote": "Audited accounts",
       "valid": true,
       "kind": "link",
-      "y": 3459,
+      "y": 3313,
       "box": {
        "x": 1120,
-       "y": 3459,
+       "y": 3313,
        "w": 189,
        "h": 54
       },
@@ -1187,10 +1229,10 @@
       "quote": "Audited accounts",
       "valid": true,
       "kind": "link",
-      "y": 3459,
+      "y": 3313,
       "box": {
        "x": 1120,
-       "y": 3459,
+       "y": 3313,
        "w": 189,
        "h": 54
       },
@@ -1244,7 +1286,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed photo of a man kissing a baby, right half, with dark overlay on left for text",
+      "note": "full-bleed photo of a father kissing a toddler, darkened for the white headline on the left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1264,7 +1306,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "full-bleed photo of a man kissing a baby at a table, right two-thirds of the hero",
+      "note": "full-width photo behind the headline filling the first screen",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1287,16 +1329,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "father with baby daughter in a prison visits centre",
+      "ref": "s0",
+      "note": "man kissing a small child in what looks like a visits hall",
       "valid": true,
-      "kind": "image",
-      "y": 110,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 110,
+       "y": 0,
        "w": 1440,
-       "h": 1065
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1307,16 +1349,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "a father holding and kissing his baby daughter, apparently at a family visit",
+      "ref": "i3",
+      "note": "a man in an orange prison-visit bib kissing a baby on his lap in a visits hall",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 110,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 110,
        "w": 1440,
-       "h": 900
+       "h": 1065
       },
       "position": "first_screen"
      }
@@ -1332,7 +1374,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "man holding and kissing a baby",
+      "note": "hero photo of a father holding and kissing a toddler",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1353,7 +1395,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "hero photo of a father and baby",
+      "note": "father kissing a baby in a prison visits hall",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1367,13 +1409,13 @@
      },
      {
       "ref": "i5",
-      "note": "a woman and girl hugging among other visitors",
+      "note": "mother hugging a child in a crowd of visitors",
       "valid": true,
       "kind": "image",
-      "y": 2803,
+      "y": 2658,
       "box": {
        "x": 0,
-       "y": 2803,
+       "y": 2658,
        "w": 1440,
        "h": 790
       },
@@ -1393,7 +1435,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "baby on a man's lap",
+      "note": "toddler in the hero photo",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1414,7 +1456,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "baby of about one year in the hero photo",
+      "note": "a baby on her father's lap",
       "valid": true,
       "kind": "image",
       "y": 110,
@@ -1428,13 +1470,13 @@
      },
      {
       "ref": "i5",
-      "note": "a girl hugging an adult woman",
+      "note": "a young girl hugging a woman",
       "valid": true,
       "kind": "image",
-      "y": 2803,
+      "y": 2658,
       "box": {
        "x": 0,
-       "y": 2803,
+       "y": 2658,
        "w": 1440,
        "h": 790
       },
@@ -1457,10 +1499,10 @@
       "quote": "I was only 14 months old when my parents went to prison.",
       "valid": true,
       "kind": "text",
-      "y": 5093,
+      "y": 4947,
       "box": {
        "x": 957,
-       "y": 5093,
+       "y": 4947,
        "w": 336,
        "h": 149
       },
@@ -1474,28 +1516,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b51",
-      "quote": "\"I was just a child\"",
-      "valid": true,
-      "kind": "text",
-      "y": 5010,
-      "box": {
-       "x": 957,
-       "y": 5010,
-       "w": 310,
-       "h": 69
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b52",
       "quote": "I was only 14 months old when my parents went to prison.",
       "valid": true,
       "kind": "text",
-      "y": 5093,
+      "y": 4947,
       "box": {
        "x": 957,
-       "y": 5093,
+       "y": 4947,
        "w": 336,
        "h": 149
       },
@@ -1512,19 +1540,19 @@
  },
  "observations": {
   "coder_a": [
-   "Two audiences on one page: a service-user pathway (Helpline button, Get help, Prisoners' Families Helpline section) beside donor appeals. Service access sits in the top nav next to Donate.",
-   "Statistics band mixes counts of activity (visits, calls) with a long-service claim (126 years) rather than outcomes.",
-   "Footer badges (ISO 27001, Investing in Volunteers, Fundraising Regulator, Caritas network membership) are quality or regulator marks that no code captures; I did not count them as ratings or partners.",
-   "Faith-based identity (Catholic network, 'Faith in action' menu, a Catholic and Christian newsletter option) is visible but not coded.",
-   "Stories block has three missing images in the capture (blank space above the cards)."
+   "Hero pairs a values headline with a two-sentence identity line and two buttons (Donate, Who we are); help-seeking routes (Helpline, Get help) are in the menu, so the page serves both donors and families.",
+   "A 'Faith in action' top-level menu item and a Catholic and Christian newsletter option show a faith identity that the hero does not state.",
+   "The stats block frames the work as 'a fresh start' and mixes people supported, visits and calls with a 126-year age claim.",
+   "A full-width photo band carries a teal panel with an outcomes statement and links to 'The Pact Story' and 'Audited accounts'.",
+   "Story cards are labelled by first name and, for one, lead with a first-person quote."
   ],
   "coder_b": [
-   "A dedicated helpline is promoted as a second header button ('Helpline', with a phone icon) next to 'Donate Now', and gets its own homepage section addressed to families: the site serves donors and service users side by side.",
-   "The footer 'Support' menu is organised by audience (people in prison, on probation, families, children and young people, professionals), a navigation pattern no code captures.",
-   "A 'Faith in action' top-menu item and a newsletter option for 'Catholic and Christian communities' show a faith-based identity that the homepage keeps secondary.",
-   "Footer badges (ISO 27001, Investing in Volunteers, Fundraising Regulator, member of Caritas Social Action Network) are accreditations and memberships; coded as neither partner_logos nor ratings_awards.",
-   "lead_frame coded identity: the headline is an abstract aim and the subline an identity sentence, with no concrete activity; solution is a plausible alternative.",
-   "Story card photos failed to load in the capture (blank space above the three stories)."
+   "A 'Helpline' button sits in the header next to 'Donate Now', giving the service as much weight as the ask.",
+   "A 'Faith in action' menu item and a newsletter option for 'the Catholic and Christian communities' mark the charity's faith base without making it the headline.",
+   "A stats row mixes people supported, visits supported, calls answered and '126 years' in one block of equal-weight figures.",
+   "The 'Audited accounts' button points to /about/our-impact/ rather than a dedicated accounts page; coded as financials on its label.",
+   "One of the three stories is about a prisoner who became a peer mentor, presenting a person served as also a helper.",
+   "Footer carries a Fundraising Regulator badge and a Caritas Social Action Network membership badge, neither of which counts as a rating."
   ]
  },
  "models": {

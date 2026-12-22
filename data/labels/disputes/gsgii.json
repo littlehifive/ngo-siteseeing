@@ -1,0 +1,78 @@
+{
+ "site_id": "gsgii",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Impact-economy advocacy and field-building network: b15 says it establishes and strengthens National Partners, b34 says it influences policy; main work is for outside beneficiaries rather than members."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Global umbrella network for national impact-investment bodies whose main work serves its member National Partners: b15 'We establish, strengthen, and connect independent National Partners' and b29 'GSG Impact equips them with the relationships, guidance, and tools'.",
+    "excluded_as": "membership"
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Building impact economies",
+      "valid": true,
+      "y": 263,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "GSG Impact helps countries build impact economies",
+      "valid": true,
+      "y": 445,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Building impact economies",
+      "valid": true,
+      "y": 263,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "aerial photo of summit attendees mingling in a hall",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "crowd_action",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "large crowd of conference attendees gathering in a sunlit hall, seen from above",
+      "valid": true,
+      "y": -15,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

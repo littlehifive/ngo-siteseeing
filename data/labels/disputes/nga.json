@@ -1,0 +1,139 @@
+{
+ "site_id": "nga",
+ "disputes": {
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
+   "A": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "value": "90,000+ members benefit from NGA resources",
+    "evidence": [
+     {
+      "ref": "b62",
+      "quote": "90,000+",
+      "valid": true,
+      "y": 4065,
+      "position": "lower"
+     },
+     {
+      "ref": "b71",
+      "quote": "100,000+",
+      "valid": true,
+      "y": 4065,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Our key achievements and activity in 2026",
+      "valid": true,
+      "y": 1127,
+      "position": "one_click"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Become a member",
+      "valid": true,
+      "y": 20,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "logo tagline 'For Schools & Trusts' and menu of Knowledge Centre, Training & Consultancy, Events aimed at school governance practitioners",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "service_users",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Become a member",
+      "valid": true,
+      "y": 541,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b76",
+      "quote": "support you in your governing role",
+      "valid": true,
+      "y": 4589,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "annual_report": {
+   "question": "Does the homepage show or link to an annual or impact report?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Our key achievements and activity in 2026",
+      "valid": true,
+      "y": 1127,
+      "position": "one_click"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "a pupil in school uniform holding books, presented beside 'realising young people's potential'",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "schoolgirl pictured as a model, not shown receiving or delivering a service",
+      "valid": true,
+      "y": 186,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

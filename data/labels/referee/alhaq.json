@@ -1,18 +1,14 @@
 {
- "site_id": "alhaq",
- "model": "Claude Opus",
- "decisions": {
-  "says_where": {
-   "choice": "A",
-   "reason": "b9, the featured advocacy item 'A Call to Europe and the International Community', and b19 'UK Arming Israel' name places in items about the organisation's work."
-  },
-  "ev_story": {
-   "choice": "A",
-   "reason": "b24 'Shireen Abu Akleh: The Extrajudicial Killing of a Journalist' is a video link whose label names a person and her case."
-  },
-  "primary_audience": {
-   "choice": "A",
-   "reason": "The page is news, advocacy tiles and media videos (b9, b18) with no asks; 'A Call to Europe' is the title of an advocacy piece, not an address to the site's visitors, so general fits best."
+  "site_id": "alhaq",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "ev_story": {
+      "choice": "A",
+      "reason": "b24 names Shireen Abu Akleh in a case publication, a named individual's case."
+    },
+    "primary_cta": {
+      "choice": "A",
+      "reason": "l16 the hero slide caption is a text link to an article, which counts as a learn call to action."
+    }
   }
- }
 }

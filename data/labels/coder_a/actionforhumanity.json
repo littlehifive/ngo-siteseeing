@@ -1,280 +1,50 @@
 {
- "site_id": "actionforhumanity",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Programme-delivery humanitarian NGO: b30 says it provides humanitarian aid to over 32 million people; food, water and shelter projects."
- },
- "codes": {
-  "headline": {
-   "value": "15 YEARS OF HUMANITY IN ACTION",
-   "evidence": [
-    {
-     "ref": "b8",
-     "quote": "15 YEARS OF HUMANITY IN ACTION"
-    }
-   ]
+  "site_id": "actionforhumanity",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery humanitarian NGO: b50 says it provides relief in emergencies, b53 supplies food and water, b87 runs hospitals and clinics."},
+  "codes": {
+    "headline": {"value": "15 YEARS OF HUMANITY IN ACTION", "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b9", "quote": "communities affected by conflict, disaster and displacement"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b53", "quote": "bread factories, agricultural development, desalination, pumps, and wells"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b11", "quote": "GAZA FLOODS"}, {"ref": "b19", "quote": "Renewed fighting in Yemen has displaced over 347,000 people since August"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}, {"ref": "b9", "quote": "This is our story."}]},
+    "claim_reach": {"present": true, "value": "We have provided humanitarian aid to over 32 million people since 2011.", "evidence": [{"ref": "b30", "quote": "We have provided humanitarian aid to over 32 million people since 2011."}, {"ref": "b64", "quote": "We reached 423,727 people in eight countries this Ramadan"}]},
+    "claim_places": {"present": true, "value": "Working in over 14 countries", "evidence": [{"ref": "b27", "quote": "Working in over 14 countries"}]},
+    "claim_age": {"present": true, "value": "15 YEARS OF HUMANITY IN ACTION; For 15 years", "evidence": [{"ref": "b8", "quote": "15 YEARS OF HUMANITY IN ACTION"}, {"ref": "b9", "quote": "For 15 years, Action For Humanity has stood alongside"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b25", "quote": "2000+"}, {"ref": "b61", "quote": "We delivered 106,491 hot meals"}, {"ref": "b67", "quote": "delivered 1.9 million litres of clean water"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b110", "quote": "PARTNERSHIPS & CONSORTIUMS"}, {"ref": "i22", "note": "CHS Alliance member logo in footer partnerships block"}, {"ref": "i25", "note": "ICRC logo in footer partnerships block"}]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "i23", "note": "HQAI Core Humanitarian Standard certification mark in footer"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l4", "quote": "DONATE"}, {"ref": "s0", "note": "donation widget with amount buttons on right of hero and Quick Donate bar along bottom"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b92", "quote": "GET UPDATES STRAIGHT TO YOUR INBOX"}, {"ref": "l27", "quote": "Sign Up Now"}]},
+    "primary_cta": {"value": "donate", "label": "ADD TO BASKET", "evidence": [{"ref": "s0", "note": "large blue ADD TO BASKET button in the donation widget at right of the hero; red DONATE in the menu"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "s0", "note": "donation widget, Quick Donate bar, DONATE and ZAKAT menu buttons"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [{"ref": "l11", "quote": "15 Years Of Humanity In Action"}, {"ref": "l19", "quote": "Ramadan Feedback Report"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-bleed photo of two smiling women, left text, donation widget on right"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "an older woman and a younger woman in an Action For Humanity shirt, mid-conversation"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "hero photo of two women smiling"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i4", "note": "card photo with a young girl in a crowd, bottom of the first screen"}, {"ref": "s4", "note": "girl in hijab in newsletter banner"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "communities affected by conflict, disaster and displacement"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b19",
-     "quote": "Help families access urgent food, shelter and medical care"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "GAZA FLOODS"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b8",
-     "quote": "15 YEARS OF HUMANITY IN ACTION"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b30",
-     "quote": "over 32 million people since 2011"
-    }
-   ],
-   "value": "over 32 million people since 2011"
-  },
-  "claim_places": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b27",
-     "quote": "Working in over 14 countries"
-    }
-   ],
-   "value": "Working in over 14 countries"
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b8",
-     "quote": "15 YEARS"
-    },
-    {
-     "ref": "b32",
-     "quote": "YEARS"
-    }
-   ]
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b78",
-     "quote": "Thirteen years after traversing Aleppo"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b25",
-     "quote": "2000+"
-    },
-    {
-     "ref": "b61",
-     "quote": "106,491 hot meals"
-    }
-   ]
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i22",
-     "note": "CHS Alliance member logo in footer partnerships block"
-    },
-    {
-     "ref": "i24",
-     "note": "Bond logo"
-    },
-    {
-     "ref": "i25",
-     "note": "ICRC logo"
-    }
-   ]
-  },
-  "ratings_awards": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i23",
-     "note": "HQAI certification mark for the Core Humanitarian Standard in the footer"
-    }
-   ]
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l4",
-     "quote": "DONATE"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_newsletter": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l27",
-     "quote": "Sign Up Now"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "donate",
-   "label": "ADD TO BASKET",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "large white donation box with amounts and blue ADD TO BASKET button right of headline; hero LEARN MORE is a small text link"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b95",
-     "quote": "Quick Donate"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l19",
-     "quote": "Ramadan Feedback Report"
-    }
-   ]
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "hero photo with four slide tabs at the bottom (Gaza Floods, Winter Appeal, Jummah Giving, 15 Year Anniversary)"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "two women laughing together, one elderly, one younger wearing an Action For Humanity top"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "two women in the hero photo"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i4",
-     "note": "photo of a smiling child on the Jummah giving card"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Persistent donation machinery: hero widget with single/monthly toggle, sticky Quick Donate bar, and basket buttons with gift sizes (GBP 100 for a food parcel).",
-  "Gift-to-item ladder: each amount is tied to a concrete item (food parcel, clean water, shelter).",
-  "Second stat block is time-bound ('Your impact in Ramadan 2026'), with year-on-year comparison.",
-  "Zakat has its own header button (religious giving mode).",
-  "Hero uses a four-tab appeal switcher rather than arrows or dots; coded as carousel.",
-  "Hero subject is mixed: staff member (branded shirt) with an elderly woman recipient."
- ]
+  "observations": [
+    "Anniversary framing: the whole first screen is the 15-year milestone, with a long report PDF and a video of the story below.",
+    "Donation tooling is built into the hero: an embedded donation widget, a sticky Quick Donate bar and a basket icon, plus a separate ZAKAT button for Islamic giving.",
+    "Giving is organised around priced items (food parcel 100 GBP, clean water 250 GBP, shelter 2,700 GBP) and rotating appeal tabs (Gaza, Winter, Jummah).",
+    "A seasonal results block (Ramadan 2026) gives separate figures from the cumulative ones.",
+    "The footer carries humanitarian-sector accreditation and membership logos (CHS Alliance, HQAI, Bond, ICRC)."
+  ]
 }

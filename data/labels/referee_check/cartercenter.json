@@ -1,10 +1,14 @@
 {
- "site_id": "cartercenter",
- "model": "Claude Sonnet",
- "decisions": {
-  "primary_audience": {
-   "choice": "B",
-   "reason": "b2 'Make a gift by Dec. 31' and b68 'Global Impact Starts with You' put donor asks on the first screen and in a main section."
+  "site_id": "cartercenter",
+  "model": "Claude Haiku",
+  "decisions": {
+    "headline": {
+      "choice": "B",
+      "reason": "The h1 b21 sits at y=1030, below the 900px fold; s0 shows only the donation alert bar and a hero video with no text, so null."
+    },
+    "lead_frame": {
+      "choice": "B",
+      "reason": "The first screen is the hero video with no text under a donation alert bar; alert bars are never the lead, so the first message is none, other."
+    }
   }
- }
 }

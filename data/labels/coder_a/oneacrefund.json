@@ -2,267 +2,48 @@
   "site_id": "oneacrefund",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {
-    "in_scope": true,
-    "reason": "Programme-delivery NGO: b12 says it supplies farmers with farm supplies and training."
-  },
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b12 says it supplies farmers with farm supplies and training to grow more food and earn more money."},
   "codes": {
-    "headline": {
-      "value": "Farmers are the key to achieving food security and prosperity.",
-      "evidence": [
-        {
-          "ref": "b11",
-          "quote": "Farmers are the key to achieving food security and prosperity."
-        }
-      ]
-    },
-    "says_who": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "most people living on $1 a day are farmers"
-        }
-      ]
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "supplies farmers with the farm supplies and training they need to grow more food and earn more money"
-        }
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "In sub-Saharan Africa"
-        }
-      ]
-    },
-    "mission_statement": {
-      "present": false,
-      "evidence": []
-    },
-    "lead_frame": {
-      "value": "solution",
-      "evidence": [
-        {
-          "ref": "b11",
-          "quote": "Farmers are the key to achieving food security and prosperity."
-        },
-        {
-          "ref": "b12",
-          "quote": "supplies farmers with the farm supplies and training"
-        }
-      ]
-    },
-    "claim_reach": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b63",
-          "quote": "served 5.9 million farming households"
-        }
-      ],
-      "value": "One Acre Fund served 5.9 million farming households across 10 countries"
-    },
-    "claim_places": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b18",
-          "quote": "in the 9 countries in Sub-Saharan Africa"
-        }
-      ],
-      "value": "in the 9 countries in Sub-Saharan Africa"
-    },
-    "claim_age": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b67",
-          "quote": "since we began 20 years ago"
-        }
-      ]
-    },
-    "claim_money": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_org_people": {
-      "present": false,
-      "evidence": []
-    },
-    "outcome_claim": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l7",
-          "quote": "Our impact"
-        },
-        {
-          "ref": "b22",
-          "quote": "larger harvests and 45% more farm income"
-        }
-      ]
-    },
-    "ev_story": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b28",
-          "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."
-        },
-        {
-          "ref": "b38",
-          "quote": "A taxi, motorbike, cattle, and shops: How Tryson built an enterprise from the ground up"
-        }
-      ]
-    },
-    "ev_activity_numbers": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_outcome_numbers": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b22",
-          "quote": "45% more farm income"
-        }
-      ]
-    },
-    "ev_external": {
-      "present": false,
-      "evidence": []
-    },
-    "partner_logos": {
-      "present": false,
-      "evidence": []
-    },
-    "ratings_awards": {
-      "present": false,
-      "evidence": []
-    },
-    "press": {
-      "present": false,
-      "evidence": []
-    },
-    "endorsement": {
-      "present": false,
-      "evidence": []
-    },
-    "donate_ask": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l8",
-          "quote": "Donate"
-        },
-        {
-          "ref": "b27",
-          "quote": "Donate once"
-        }
-      ]
-    },
-    "ask_action": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_volunteer": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_newsletter": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b31",
-          "quote": "Subscribe to our newsletter"
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "learn",
-      "evidence": [
-        {
-          "ref": "b12",
-          "quote": "What we do"
-        }
-      ],
-      "label": "What we do"
-    },
-    "primary_audience": {
-      "value": "donors",
-      "evidence": [
-        {
-          "ref": "b24",
-          "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."
-        }
-      ]
-    },
-    "financials": {
-      "present": false,
-      "evidence": []
-    },
-    "annual_report": {
-      "present": false,
-      "evidence": []
-    },
-    "leadership": {
-      "present": false,
-      "evidence": []
-    },
-    "hero_media": {
-      "value": "photo",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "full-width photo of a smiling woman farmer in her field, text panel top left"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "people_served",
-      "evidence": [
-        {
-          "ref": "i2",
-          "note": "Female small farmer standing in her crops"
-        }
-      ]
-    },
-    "people_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "i2",
-          "note": "photo of a woman farmer in her field"
-        }
-      ]
-    },
-    "children_pictured": {
-      "present": false,
-      "evidence": []
-    },
-    "beneficiary_voice": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b28",
-          "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."
-        }
-      ]
-    }
+    "headline": {"value": "Farmers are the key to achieving food security and prosperity.", "evidence": [{"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b12", "quote": "most people living on $1 a day are farmers"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b12", "quote": "supplies farmers with the farm supplies and training they need to grow more food and earn more money"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b12", "quote": "In sub-Saharan Africa"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."}, {"ref": "b12", "quote": "supplies farmers with the farm supplies and training"}]},
+    "claim_reach": {"present": true, "value": "In 2025, One Acre Fund served 5.9 million farming households across 10 countries", "evidence": [{"ref": "b63", "quote": "One Acre Fund served 5.9 million farming households across 10 countries"}]},
+    "claim_places": {"present": true, "value": "in the 9 countries in Sub-Saharan Africa that produce 80% of the continent's food", "evidence": [{"ref": "b18", "quote": "in the 9 countries in Sub-Saharan Africa"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b67", "quote": "since we began 20 years ago"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "l7", "quote": "Our impact"}, {"ref": "b22", "quote": "larger harvests and 45% more farm income on the same plot of land"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."}, {"ref": "b42", "quote": "From The Ground Up: How Jacqueline went from growing food for subsistence to growing businesses"}]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b22", "quote": "45% more farm income on the same plot of land"}]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l8", "quote": "Donate"}, {"ref": "b24", "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b31", "quote": "Subscribe to our newsletter"}]},
+    "primary_cta": {"value": "learn", "label": "What we do", "evidence": [{"ref": "l9", "quote": "What we do"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "l8", "quote": "Donate"}, {"ref": "b23", "quote": "Invest in small-scale farms in Sub-Saharan Africa."}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width photo of a smiling woman farmer standing in her field, headline panel overlaid top left"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "female smallholder farmer with her crops"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "female smallholder farmer in her field"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."}, {"ref": "b29", "quote": "Tulalumba (Tula) Luvinga"}]}
   },
   "observations": [
-    "A donation form (amount box, currency, Donate once) is embedded mid-page, not only a button.",
-    "Four-column 'We serve / We work / We supply / We deliver' summary with illustrations states who, where, what and result in one place.",
-    "Every banner image carries a heading panel with a call to action; photos are almost all of smiling individual farmers.",
-    "'Features & stories' and 'In focus' article cards give many individual farmer stories; one background boy in the s1 field photo looks about 10-14, not counted as children pictured."
+    "Inline donation widget (amount field, currency selector, Donate once) is embedded in a mid-page panel, not just a button.",
+    "Illustrated four-part icon row (We serve / We work / We supply / We deliver) gives a compact who-where-what-result summary.",
+    "Page is built from full-width photo bands each with an overlaid text panel, and almost every photo shows a smiling farmer looking at the camera.",
+    "Article teasers carry the most specific numbers (5.9 million households, $600 million), so scale claims sit in news cards rather than a stats band."
   ]
 }

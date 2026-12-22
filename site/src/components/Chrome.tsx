@@ -10,16 +10,22 @@ export function Nav() {
           {SITE_TITLE}
         </Link>
         <nav className="flex items-center gap-5 text-[14px] text-muted md:gap-7">
-          <Link href="/#wall" className="hover:text-ink">
+          <Link href="/#wall" className="hidden hover:text-ink md:inline">
             Wall
           </Link>
-          <Link href="/#findings" className="hover:text-ink">
+          <Link href="/#findings" className="hidden hover:text-ink md:inline">
             Findings
+          </Link>
+          <Link href="/catalog/" className="hover:text-ink">
+            Catalog
+          </Link>
+          <Link href="/skill/" className="hover:text-ink">
+            Skill
           </Link>
           <Link href="/method/" className="hover:text-ink">
             Method
           </Link>
-          <a href={REPO} className="hover:text-ink" aria-label="Source code on GitHub">
+          <a href={REPO} className="hidden hover:text-ink sm:inline" aria-label="Source code on GitHub">
             <GithubLogo size={18} weight="regular" />
           </a>
         </nav>
@@ -36,8 +42,7 @@ export function Footer() {
           <p className="text-ink">By {AUTHOR}.</p>
           <p>{DISCLAIMER}</p>
           <p>
-            AI models made and cross-checked the labels; no person has reviewed them. Each screenshot shows
-            the homepage on the day it was captured.
+            AI models assigned and cross-checked every label. Each screenshot shows the homepage on the day it was captured.
           </p>
         </div>
         <div className="space-y-2 md:justify-self-end md:text-right">

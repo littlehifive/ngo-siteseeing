@@ -138,7 +138,9 @@ export function computeLayout(
   const slots: Record<string, Slot> = {};
   const labels: GroupLabel[] = [];
   const pad = W < 640 ? 14 : 28;
-  const gap = W < 640 ? 4 : 6;
+  // A fixed 6px gap would take a fifth of the width once a thousand tiles shrink to ~25px; scale it down.
+  const n = tiles.length;
+  const gap = n > 700 ? (W < 640 ? 1 : 2) : n > 300 ? (W < 640 ? 2 : 3) : W < 640 ? 4 : 6;
   const byId = new Map(tiles.map((t) => [t.id, t]));
 
   if (mode.kind === "grid") {

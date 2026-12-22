@@ -1,18 +1,10 @@
 {
- "site_id": "pstcbgd",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "A",
-   "reason": "b9 'Who we are' is 50px and the first largest text on the first screen, so a headline exists."
-  },
-  "financials": {
-   "choice": "A",
-   "reason": "l21 'Audit Reports' links to /audit-report/, which matches the audited-accounts financial information code."
-  },
-  "hero_subject": {
-   "choice": "A",
-   "reason": "s0 shows type on colour fields plus the tops of illustrated icons, which fits graphic or text."
+  "site_id": "pstcbgd",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_what": {
+      "choice": "A",
+      "reason": "b18 names services ('delivering ... quality services') and b16 'Skills Education and Training (SET)' names a concrete activity, training."
+    }
   }
- }
 }

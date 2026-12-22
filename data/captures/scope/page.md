@@ -6,7 +6,7 @@
 - meta description: We're Scope, the disability equality charity in England and Wales
 - html lang: en-gb
 - page height: 4917 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:14+00:00
+- captured: 2026-12-22T04:06:30+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/scope/seg/)

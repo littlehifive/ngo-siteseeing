@@ -1,49 +1,218 @@
 {
-  "site_id": "ibby",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy network: b10 says it is a non-profit international network bringing books and children together (runs awards and a children-in-crisis fund)."},
-  "codes": {
-    "headline": {"value": "BRINGING BOOKS AND CHILDREN TOGETHER", "evidence": [{"ref": "b9", "quote": "BRINGING BOOKS AND CHILDREN TOGETHER"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b9", "quote": "BRINGING BOOKS AND CHILDREN TOGETHER"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b11", "quote": "IBBY would like to thank all our reading promotion partners."}, {"ref": "i3", "note": "Asahi Shimbun logo shown as a reading promotion partner"}]},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l21", "quote": "DONATE NOW"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l11", "quote": "Scarves for IBBY"}]},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "l14", "quote": "NEWSLETTER"}]},
-    "primary_cta": {"value": "learn", "label": "> more", "evidence": [{"ref": "l10", "quote": "> more"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b10", "quote": "international network of people from all over the world"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [{"ref": "i2", "note": "large drawn patchwork cat illustration on the left of the hero"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "cat illustration, no people"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "carousel thumbnail: photo of a group of children, IBBY Children in Crisis Fund"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "carousel thumbnail photo of a group of smiling children"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "ibby",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Non-profit network promoting children's reading: b10 says it brings books and children together; runs awards and a Children in Crisis Fund."
+ },
+ "codes": {
+  "headline": {
+   "value": "BRINGING BOOKS AND CHILDREN TOGETHER",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "BRINGING BOOKS AND CHILDREN TOGETHER"
+    }
+   ]
   },
-  "observations": [
-    "Scarves for IBBY is a fundraising campaign tile (links to fundraising.ibby.org); coded as fundraise invitation.",
-    "Homepage is a plain, dated layout; a carousel of programme and award thumbnails (Children in Crisis Fund, Hans Christian Andersen Award) is the only content below the intro.",
-    "Single partner logo (Asahi Shimbun) thanked in text; counted as partner_logos though it is one logo, borderline.",
-    "Almost no impact or scale claims; the page is mostly navigation to awards and programmes."
-  ]
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "says_what": {
+   "present": false,
+   "evidence": []
+  },
+  "says_where": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b9",
+     "quote": "BRINGING BOOKS AND CHILDREN TOGETHER"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "IBBY would like to thank all our reading promotion partners."
+    },
+    {
+     "ref": "i2",
+     "note": "Asahi Shimbun logo shown as a reading promotion partner"
+    }
+   ]
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l20",
+     "quote": "DONATE NOW"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l13",
+     "quote": "NEWSLETTER"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "evidence": [
+    {
+     "ref": "l10",
+     "quote": "> more"
+    },
+    {
+     "ref": "s0",
+     "note": "red text link '> more' inside the hero paragraph"
+    }
+   ],
+   "label": "> more"
+  },
+  "primary_audience": {
+   "value": "general",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "an international network of people from all over the world who are committed to bringing books and children together"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "hero_media": {
+   "value": "illustration",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "large drawn patchwork cat illustration beside the headline; award carousel strip below"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "illustrated cat in a patchwork coat"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i3",
+     "note": "IBBY Children in Crisis Fund card showing a group of children in the award carousel"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i3",
+     "note": "photo of a group of smiling children on the Children in Crisis Fund slide"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "Homepage is very short: a mission-style paragraph, a partner thanks, and a carousel of programme and award cards (Children in Crisis Fund, Hans Christian Andersen Award, IBBY-Asahi, iRead).",
+  "Awards that IBBY gives out are promoted as its main activities; they are not credibility awards won by IBBY.",
+  "Nav has colour-coded tabs with submenus not visible on the page, so most content is behind menus.",
+  "Donate button sits in the footer, low on the page."
+ ]
 }

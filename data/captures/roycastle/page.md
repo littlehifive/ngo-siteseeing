@@ -6,7 +6,7 @@
 - meta description: Roy Castle Lung Cancer Foundation offers expert lung cancer information, support for patients and families, and ways to donate or get involved. Together, we bring hope and improve lives.
 - html lang: en-GB
 - page height: 6819 px (first screen is y < 900)
-- captured: 2026-12-22T00:04:42+00:00
+- captured: 2026-12-22T04:06:00+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/roycastle/seg/)

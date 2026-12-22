@@ -1,14 +1,10 @@
 {
- "site_id": "orwellfoundation",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_where": {
-   "choice": "B",
-   "reason": "b27 is a news item about the organisation's ceremony naming University College London, which the codebook says counts as a place."
-  },
-  "primary_cta": {
-   "choice": "B",
-   "reason": "s0 shows the black newsletter bar (l8) as the only call to action inside the hero; the Donate today box sits in the header band."
+  "site_id": "orwellfoundation",
+  "model": "Claude Haiku",
+  "decisions": {
+    "hero_media": {
+      "choice": "A",
+      "reason": "s0: the event photo fills the left half of the first screen beside a text panel; it is the dominant visual."
+    }
   }
- }
 }

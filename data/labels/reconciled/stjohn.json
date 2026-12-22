@@ -1,0 +1,1142 @@
+{
+ "site_id": "stjohn",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Volunteer first-aid and training charity: b12 says it provides First Aid cover and training courses in Ireland and b24 says it depends on public donations.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Volunteer first-aid charity: b12 says it has provided first aid cover and training in Ireland for over 100 years, and b24 says it relies on public donations.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large slogan drawn in the header image beside the logo, the largest type on the first screen; the h1 b11 'Welcome to St John Ambulance' is smaller",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Saving Helping Caring",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large grey and yellow slogan 'Saving Helping Caring' drawn in the header banner beside the logo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Saving Helping Caring",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Saving Helping Caring"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "We have provided First Aid cover and First Aid Training Courses in Ireland",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "We have provided First Aid cover and First Aid Training Courses in Ireland for over 100 years",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "in Ireland",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "First Aid Training Courses in Ireland",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slogan 'Saving Helping Caring' in header image",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Welcome to St John Ambulance",
+      "valid": true,
+      "kind": "text",
+      "y": 461,
+      "box": {
+       "x": 165,
+       "y": 461,
+       "w": 546,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "header slogan 'Saving Helping Caring' and h1 'Welcome to St John Ambulance'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Welcome to St John Ambulance",
+      "valid": true,
+      "kind": "text",
+      "y": 461,
+      "box": {
+       "x": 165,
+       "y": 461,
+       "w": 546,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "over 500,000 volunteers in over 20 countries",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "in over 20 countries"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "over 500,000 volunteers in over 20 countries",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "in over 20 countries"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "value": "in over 20 countries"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "for over 100 years",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "for over 100 years",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "over 500,000 volunteers",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "over 500,000 volunteers",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 1460,
+      "box": {
+       "x": 1131,
+       "y": 1460,
+       "w": 53,
+       "h": 15
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b23",
+      "quote": "Donate to us",
+      "valid": true,
+      "kind": "text",
+      "y": 1203,
+      "box": {
+       "x": 1041,
+       "y": 1203,
+       "w": 121,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Donate to us",
+      "valid": true,
+      "kind": "text",
+      "y": 1203,
+      "box": {
+       "x": 1041,
+       "y": 1203,
+       "w": 121,
+       "h": 22
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l14",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 1460,
+      "box": {
+       "x": 1131,
+       "y": 1460,
+       "w": 53,
+       "h": 15
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 330,
+       "y": 414,
+       "w": 120,
+       "h": 31
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l15",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 1831,
+      "box": {
+       "x": 1118,
+       "y": 1831,
+       "w": 79,
+       "h": 15
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 330,
+       "y": 414,
+       "w": 120,
+       "h": 31
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b27",
+      "quote": "Volunteer with us",
+      "valid": true,
+      "kind": "text",
+      "y": 1506,
+      "box": {
+       "x": 1041,
+       "y": 1506,
+       "w": 165,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no hero button on the first screen; only the yellow menu bar and image tiles",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": ""
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no button on the first screen: photo strip, menu, welcome text and image tiles only",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "agreed",
+   "value": "none",
+   "label": null
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "For further information on our organisation, please click the images below.",
+      "valid": true,
+      "kind": "text",
+      "y": 520,
+      "box": {
+       "x": 165,
+       "y": 520,
+       "w": 832,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "welcome text, HQ contacts and safeguarding notices; menu mixes volunteering, training, event cover, youth and shop",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "clickable information tile labelled 'MEET THE TEAM' with a photo of two men",
+      "valid": true,
+      "kind": "image",
+      "y": 820,
+      "box": {
+       "x": 175,
+       "y": 820,
+       "w": 227,
+       "h": 152
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "photo slider strip below the header with an orange slide dot at right",
+      "valid": true,
+      "kind": "image",
+      "y": 152,
+      "box": {
+       "x": 0,
+       "y": 152,
+       "w": 1440,
+       "h": 250
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "full-width photo slider strip below the header with an orange slide dot at the right",
+      "valid": true,
+      "kind": "image",
+      "y": 152,
+      "box": {
+       "x": 0,
+       "y": 152,
+       "w": 1440,
+       "h": 250
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slider photos of uniformed first aiders treating a patient and loading a stretcher into an ambulance",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "St John volunteers in uniform giving first aid and loading a stretcher into an ambulance",
+      "valid": true,
+      "kind": "image",
+      "y": 152,
+      "box": {
+       "x": 0,
+       "y": 152,
+       "w": 1440,
+       "h": 250
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slider photos of first aiders in uniform and event crowds",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "uniformed volunteers treating casualties at events",
+      "valid": true,
+      "kind": "image",
+      "y": 152,
+      "box": {
+       "x": 0,
+       "y": 152,
+       "w": 1440,
+       "h": 250
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "three uniformed youth cadets",
+      "valid": true,
+      "kind": "image",
+      "y": 1007,
+      "box": {
+       "x": 464,
+       "y": 1007,
+       "w": 227,
+       "h": 152
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Plain 2010s-style template: the largest text is a slogan baked into the header image, while the h1 is smaller.",
+   "Main column is image tiles for safeguarding documents (child safeguarding review, policy, statement) and a sidebar safeguarding contact block; safeguarding is prominent.",
+   "Mixes commercial offers (gift certificate, shop, training, event cover) with a donation box and a recruitment ad ('We're Hiring').",
+   "States it receives no State funding and depends on public contributions."
+  ],
+  "coder_b": [
+   "Paid services are central: the page title advertises workplace first aid, fire warden and manual handling training and event medical cover, and a gift certificate has a 'BUY NOW' button.",
+   "Safeguarding is unusually prominent on the first screen: tiles for a child safeguarding review, policy and statement, plus a safeguarding team contact.",
+   "The donation ask is framed by independence from the state ('We receive no State funding').",
+   "A recruitment ad ('We're Hiring', full-time instructor) is the largest image below the fold, and most news items are vacancy notices.",
+   "The volunteer and country figures (500,000 volunteers, over 20 countries) describe the international St John movement, not the Irish body; coded as stated.",
+   "The information tiles are not in the Links list although the page says to click them; leadership is coded from the 'MEET THE TEAM' tile label. Youth cadets shown look teenage and are not coded as children."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

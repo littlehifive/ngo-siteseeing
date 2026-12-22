@@ -5,7 +5,7 @@
 - title: Home - Franciscans International
 - html lang: en-US
 - page height: 4836 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:22+00:00
+- captured: 2026-12-22T04:00:03+00:00
 
 ## Segments (screenshots in data/raw/franciscansinternational/seg/)
 

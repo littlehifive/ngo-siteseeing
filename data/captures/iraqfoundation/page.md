@@ -5,8 +5,9 @@
 - title: Iraq Foundation – A Non-Profit Organization
 - html lang: en-US
 - page height: 5972 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:26+00:00
+- captured: 2026-12-22T04:01:48+00:00
 - 8 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/iraqfoundation/seg/)
 
@@ -53,28 +54,27 @@ b28 | y=3409 | 22px h3 main | What advice do you have for young women aspiring t
 b29 | y=3453 | 20px main | My constant advice to ambitious young women is to believe in their abilities and not be afraid of challenges. Education and continuous learning are the keys to achieve success. Additionally, benefiting from the experiences of pioneering women who have preceded them in this journey, and fostering intergenerational dialogue, are essential for building a better future. It is also important to strengthen connections, build networks, and the mutual support among women across various fields. Be a voice for change and work together to achieve justice, do not hesitate to demand your rights and create opportunities for yourselves and others. In short, be a support to one another.
 b30 | y=3820 | 34px h2 main | Iraq Foundation Sample Projects/Activities
 b31 | y=4825 | 40px h3 main | Get In Touch
-b32 | y=4934 | 18px main ->l31 | 703.775.3881
-b33 | y=5020 | 18px main ->l32 | IRAQ@IRAQFOUNDATION.ORG
+b32 | y=4934 | 18px main ->l30 | 703.775.3881
+b33 | y=5020 | 18px main ->l31 | IRAQ@IRAQFOUNDATION.ORG
 b34 | y=5087 | 18px main | 1420 N STREET NW SUITE 102 WASHINGTON, DC 20005
 b35 | y=4785 | 30px h3 main | SEND US A MESSAGE
 b36 | y=4859 | 16px main | Name *
 b37 | y=4917 | 16px main | Email *
 b38 | y=4917 | 16px main | Numbers *
-b39 | y=4908 | 16px main | or or Name
-b40 | y=4975 | 16px main | Comment or Message *
-b41 | y=5131 | 15px main ->l33 | Submit
-b42 | y=5471 | 25px h4 main | Follow Us On:
-b43 | y=5471 | 30px h4 main | Quick Links
-b44 | y=5528 | 20px main ->l34 | Home
-b45 | y=5568 | 20px main ->l35 | Overview
-b46 | y=5608 | 20px main ->l36 | Our History
-b47 | y=5648 | 20px main ->l37 | Mission
-b48 | y=5688 | 20px main ->l38 | Leadership
-b49 | y=5728 | 20px main ->l39 | Experts/Associates
-b50 | y=5768 | 20px main ->l40 | Contact
-b51 | y=5471 | 30px h4 main | Subscribe
-b52 | y=5528 | 20px main | [mailpoet_form id=”1″]
-b53 | y=5931 | 14px main | 2023 Copyright © Iraq Foundation, All Rights Reserved | Website Designed by Futuristic Web Studios
+b39 | y=4975 | 16px main | Comment or Message *
+b40 | y=5131 | 15px main ->l32 | Submit
+b41 | y=5471 | 25px h4 main | Follow Us On:
+b42 | y=5471 | 30px h4 main | Quick Links
+b43 | y=5528 | 20px main ->l33 | Home
+b44 | y=5568 | 20px main ->l34 | Overview
+b45 | y=5608 | 20px main ->l35 | Our History
+b46 | y=5648 | 20px main ->l36 | Mission
+b47 | y=5688 | 20px main ->l37 | Leadership
+b48 | y=5728 | 20px main ->l38 | Experts/Associates
+b49 | y=5768 | 20px main ->l39 | Contact
+b50 | y=5471 | 30px h4 main | Subscribe
+b51 | y=5528 | 20px main | [mailpoet_form id=”1″]
+b52 | y=5931 | 14px main | 2023 Copyright © Iraq Foundation, All Rights Reserved | Website Designed by Futuristic Web Studios
 
 ## Links and buttons
 
@@ -106,29 +106,28 @@ l15 | y=4379 | button | Thumbnail for slide 5
 l16 | y=4399 | button | Thumbnail for slide 6
 l17 | y=4399 | button | Thumbnail for slide 7
 l18 | y=4399 | button | Thumbnail for slide 8
-l19 | y=4399 | button | Thumbnail for slide 9
-l20 | y=4538 | button | Go to slide 1
-l21 | y=4538 | button | Go to slide 2
-l22 | y=4538 | button | Go to slide 3
-l23 | y=4538 | button | Go to slide 4
-l24 | y=4538 | button | Go to slide 5
-l25 | y=4538 | button | Go to slide 6
-l26 | y=4538 | button | Go to slide 7
-l27 | y=4538 | button | Go to slide 8
-l28 | y=4538 | button | Go to slide 9
-l29 | y=4538 | button | Go to slide 10
-l30 | y=4538 | button | Go to slide 11
-l31 | y=4936 | link | 703.775.3881 -> tel:
-l32 | y=5000 | link | iraq@iraqfoundation.org -> mailto:
-l33 | y=5116 | button | SUBMIT
-l34 | y=5524 | link | Home -> /
-l35 | y=5564 | link | Overview -> /overview/
-l36 | y=5604 | link | Our History -> /our-history/
-l37 | y=5644 | link | Mission -> /mission-goals/
-l38 | y=5684 | link | Leadership -> /board-members/
-l39 | y=5724 | link | Experts/Associates -> /our-experts/
-l40 | y=5764 | link | Contact -> /contact/
-l41 | y=5931 | link | Futuristic Web Studios -> futuristicwebstudios.com
+l19 | y=4538 | button | Go to slide 1
+l20 | y=4538 | button | Go to slide 2
+l21 | y=4538 | button | Go to slide 3
+l22 | y=4538 | button | Go to slide 4
+l23 | y=4538 | button | Go to slide 5
+l24 | y=4538 | button | Go to slide 6
+l25 | y=4538 | button | Go to slide 7
+l26 | y=4538 | button | Go to slide 8
+l27 | y=4538 | button | Go to slide 9
+l28 | y=4538 | button | Go to slide 10
+l29 | y=4538 | button | Go to slide 11
+l30 | y=4936 | link | 703.775.3881 -> tel:
+l31 | y=5000 | link | iraq@iraqfoundation.org -> mailto:
+l32 | y=5116 | button | SUBMIT
+l33 | y=5524 | link | Home -> /
+l34 | y=5564 | link | Overview -> /overview/
+l35 | y=5604 | link | Our History -> /our-history/
+l36 | y=5644 | link | Mission -> /mission-goals/
+l37 | y=5684 | link | Leadership -> /board-members/
+l38 | y=5724 | link | Experts/Associates -> /our-experts/
+l39 | y=5764 | link | Contact -> /contact/
+l40 | y=5931 | link | Futuristic Web Studios -> futuristicwebstudios.com
 
 ## Images
 
@@ -137,24 +136,21 @@ Format: id | y | size | region, kind | alt text | file name
 i1 | y=28 | 266x115 | header img ->l1 | Iraq Foundation | logo.png
 i2 | y=388 | 300x119 | main img | (no alt) | 30-year1.png
 i3 | y=1179 | 617x617 | main img | (no alt) | 483647988_1156299686539165_683243622226011538_n.jpg
-i4 | y=3864 | 1000x563 | main img | 5 | 5.png
-i5 | y=3895 | 1637x500 | main img | image001 | image001.png
-i6 | y=3771 | 1000x748 | main img | 4 | 4.jpeg
-i7 | y=4399 | 213x120 | main img | 5 | 5-300x169.png
-i8 | y=4403 | 365x112 | main img | image001 | image001-300x92.png
-i9 | y=4399 | 160x120 | main img | 4 | 4-300x225.jpeg
-i10 | y=4399 | 172x120 | main img | image012 | image012-300x209.png
-i11 | y=4379 | 120x160 | main img | image006 | image006-225x300.png
-i12 | y=4399 | 254x120 | main img | 6 | 6-300x142.jpeg
-i13 | y=4399 | 160x120 | main img | 8 | 8-300x225.jpeg
-i14 | y=4399 | 172x120 | main img | thumbnail_image006 | thumbnail_image006-300x209.png
-i15 | y=4399 | 213x120 | main img | Meeting with PVE leaders in Baghdad 2 | Meeting-with-PVE-leaders-in-Baghdad-2-1-300x169.png
-i16 | y=4915 | 45x45 | main img | phone | call.png
-i17 | y=5000 | 41x47 | main img ->l32 | mail | mail.png
-i18 | y=5097 | 35x46 | main img | pin | pin.png
-i19 | y=5521 | 49x52 | main img | (no alt) | facebook.png
-i20 | y=5523 | 49x52 | main img | (no alt) | twitter.png
-i21 | y=5523 | 49x52 | main img | (no alt) | linkedin.png
-i22 | y=5524 | 49x50 | main img | (no alt) | insta.png
-i23 | y=145 | 1200x830 | main background | (no alt) | banner-bloo.jpg
-i24 | y=4661 | 1440x738 | main background | (no alt) | Group-47.png
+i4 | y=3895 | 1637x500 | main img | image001 | image001.png
+i5 | y=4399 | 213x120 | main img | 5 | 5-300x169.png
+i6 | y=4403 | 365x112 | main img | image001 | image001-300x92.png
+i7 | y=4399 | 160x120 | main img | 4 | 4-300x225.jpeg
+i8 | y=4399 | 172x120 | main img | image012 | image012-300x209.png
+i9 | y=4379 | 120x160 | main img | image006 | image006-225x300.png
+i10 | y=4399 | 254x120 | main img | 6 | 6-300x142.jpeg
+i11 | y=4399 | 160x120 | main img | 8 | 8-300x225.jpeg
+i12 | y=4399 | 172x120 | main img | thumbnail_image006 | thumbnail_image006-300x209.png
+i13 | y=4915 | 45x45 | main img | phone | call.png
+i14 | y=5000 | 41x47 | main img ->l31 | mail | mail.png
+i15 | y=5097 | 35x46 | main img | pin | pin.png
+i16 | y=5521 | 49x52 | main img | (no alt) | facebook.png
+i17 | y=5523 | 49x52 | main img | (no alt) | twitter.png
+i18 | y=5523 | 49x52 | main img | (no alt) | linkedin.png
+i19 | y=5524 | 49x50 | main img | (no alt) | insta.png
+i20 | y=145 | 1200x830 | main background | (no alt) | banner-bloo.jpg
+i21 | y=4661 | 1440x738 | main background | (no alt) | Group-47.png

@@ -1,10 +1,14 @@
 {
  "site_id": "cartercenter",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
-  "primary_audience": {
+  "headline": {
    "choice": "B",
-   "reason": "The first screen is dominated by the year-end giving appeal (b2 'Make a gift by Dec. 31', 'Give Today'), there is a red nav Donate button, and impact content leads into b68 'Global Impact Starts with You' with 'Donate Now', so the page is aimed at donors."
+   "reason": "b21 sits at y=1030, below the first screen; the donation banner above the header (b1) is an alert bar and not a headline, so null."
+  },
+  "lead_frame": {
+   "choice": "B",
+   "reason": "With no headline on the first screen (b21 starts below the fold) and a banner that cannot lead, the first screen has no message, so other."
   }
  }
 }

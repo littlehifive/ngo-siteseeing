@@ -1,10 +1,14 @@
 {
- "site_id": "armenianvolunteer",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_who": {
-   "choice": "B",
-   "reason": "b16 only names the organisation type, and volunteers are supporters rather than a specific served population."
+  "site_id": "armenianvolunteer",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "uncertain",
+      "reason": "b31 names 'volunteers from 58 different countries' and b19 'over 1,600 Organizations' with no qualifier that makes a specific population; both readings are arguable."
+    },
+    "hero_subject": {
+      "choice": "A",
+      "reason": "s0 shows a volunteer working with seedlings in a greenhouse, so the person is presented as delivering the work."
+    }
   }
- }
 }

@@ -1,0 +1,76 @@
+{
+  "site_id": "carezimbabwe",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Country office of a programme-delivery NGO: b8 says CARE Zimbabwe has worked for 33 years for vulnerable people in Zimbabwe, with programme areas in food, health and humanitarian action (b12-b17)."},
+  "codes": {
+    "headline": {"value": "CARE Zimbabwe", "evidence": [{"ref": "b7", "quote": "CARE Zimbabwe"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "millions of vulnerable people around the Zimbabwe"}
+    ]},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b7", "quote": "CARE Zimbabwe"},
+      {"ref": "b8", "quote": "vulnerable people around the Zimbabwe"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b7", "quote": "CARE Zimbabwe"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "For 33 years, CARE Zimbabwe has led the way"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "has led the way to a better life for millions of vulnerable people"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [
+      {"ref": "s0", "note": "first screen shows only the menu, the name over a large photo and the start of a sentence; no button or hero link"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "name, photo and informational menu (Who we are, What we do, Reports and resources, News and stories) with no ask or service aimed at a group"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "b19", "quote": "90% of CARE USA's expenses go to program services."},
+      {"ref": "l14", "quote": "Learn more"}
+    ]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i2", "note": "large photo filling most of the first screen: a man and a woman smiling in a maize field, leaning on hoes"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i2", "note": "two smallholder farmers posing in their field, presented as programme participants"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "hero photo of a man and a woman in a maize field"},
+      {"ref": "s1", "note": "six programme cards each with a portrait of a woman, lower half of the segment"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The first screen carries only the organisation's name over a large photo of farmers; there is no button, no appeal and no Donate link anywhere on the page.",
+    "The only financial signal is borrowed from the parent: the footer says 90% of CARE USA's expenses go to programmes and links to care.org financial reports, not to the Zimbabwe office's accounts.",
+    "Six programme-area cards each pair a theme name with a smiling portrait of a woman, carrying the women-and-girls focus visually.",
+    "Signs of a little-maintained site: '© 2023' in the footer and a template placeholder meta description ('Name/Company Name We're dedicated to...').",
+    "'Led the way to a better life for millions of vulnerable people' was coded as an outcome claim in words (borderline: no figure, broad wording); 'millions' does not count as reach.",
+    "The 'Right to food, water, and nutrition' card shows a young girl or teenager watering crops whose age is unclear; not coded as a child."
+  ]
+}

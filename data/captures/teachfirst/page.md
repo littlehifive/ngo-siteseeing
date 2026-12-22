@@ -6,7 +6,7 @@
 - meta description: Teach First is a charity that develops and supports teachers and leaders who are determined to make a difference where it’s needed the most.
 - html lang: en
 - page height: 4251 px (first screen is y < 900)
-- captured: 2026-12-22T00:07:52+00:00
+- captured: 2026-12-22T04:08:47+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 12 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

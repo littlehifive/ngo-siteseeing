@@ -1,0 +1,1189 @@
+{
+ "site_id": "nwr",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Membership body: a social network of local groups whose main work serves its own members (b17 'network of local groups for women', b21 'join as an independent member').",
+   "excluded_as": "membership"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Membership social club: s0 hero reads 'National Women's Register is a social organisation for women', and b17 and b39 describe a network of local groups and benefits for its own members.",
+   "excluded_as": "membership"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "headline drawn in the hero image, white text on magenta panel, left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "National Women's Register is a social organisation for women",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white text drawn inside the hero image on the pink left panel, under the NWR logo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "National Women's Register is a social organisation for women",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "National Women's Register is a social organisation for women"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero image text: 'Making new friends as an adult can be hard. Thousands of women feel exactly the same.'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "local groups for women across Great Britain",
+      "valid": true,
+      "kind": "text",
+      "y": 1366,
+      "box": {
+       "x": 435,
+       "y": 1366,
+       "w": 569,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero image text: 'We provide welcoming local groups where women can meet, chat, and build genuine friendships.'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero image text: 'We provide welcoming local groups where women can meet, chat, and build genuine friendships.'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "NWR operates a network of local groups for women across Great Britain.",
+      "valid": true,
+      "kind": "text",
+      "y": 1366,
+      "box": {
+       "x": 435,
+       "y": 1366,
+       "w": 569,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "local groups for women across Great Britain",
+      "valid": true,
+      "kind": "text",
+      "y": 1366,
+      "box": {
+       "x": 435,
+       "y": 1366,
+       "w": 569,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "local groups for women across Great Britain",
+      "valid": true,
+      "kind": "text",
+      "y": 1366,
+      "box": {
+       "x": 435,
+       "y": 1366,
+       "w": 569,
+       "h": 23
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "CAMBRIDGE group",
+      "valid": true,
+      "kind": "text",
+      "y": 5896,
+      "box": {
+       "x": 233,
+       "y": 5896,
+       "w": 154,
+       "h": 23
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b65",
+      "quote": "SOUTHWATER group",
+      "valid": true,
+      "kind": "text",
+      "y": 5896,
+      "box": {
+       "x": 986,
+       "y": 5896,
+       "w": 168,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text 'National Women's Register is a social organisation for women' plus 'Come and join us today!'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero headline drawn in the image: 'National Women's Register is a social organisation for women'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "325 active groups",
+      "valid": true,
+      "kind": "text",
+      "y": 1652,
+      "box": {
+       "x": 265,
+       "y": 1652,
+       "w": 393,
+       "h": 61
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "325 active groups"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "dispute"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "325 active groups",
+      "valid": true,
+      "kind": "text",
+      "y": 1652,
+      "box": {
+       "x": 265,
+       "y": 1652,
+       "w": 393,
+       "h": 61
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "I was invited to a group meeting – and I was hooked – such a welcome from everyone.",
+      "valid": true,
+      "kind": "text",
+      "y": 4678,
+      "box": {
+       "x": 421,
+       "y": 4678,
+       "w": 598,
+       "h": 122
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b43",
+      "quote": "Janet Lyons",
+      "valid": true,
+      "kind": "text",
+      "y": 4898,
+      "box": {
+       "x": 690,
+       "y": 4898,
+       "w": 126,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b85",
+      "quote": "please consider raising funds for NWR while you shop",
+      "valid": true,
+      "kind": "text",
+      "y": 7348,
+      "box": {
+       "x": 170,
+       "y": 7348,
+       "w": 435,
+       "h": 47
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l42",
+      "quote": "Leave a legacy",
+      "valid": true,
+      "kind": "link",
+      "y": 7444,
+      "box": {
+       "x": 641,
+       "y": 7444,
+       "w": 177,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b85",
+      "quote": "please consider raising funds for NWR while you shop",
+      "valid": true,
+      "kind": "text",
+      "y": 7348,
+      "box": {
+       "x": 170,
+       "y": 7348,
+       "w": 435,
+       "h": 47
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l42",
+      "quote": "Leave a legacy",
+      "valid": true,
+      "kind": "link",
+      "y": 7444,
+      "box": {
+       "x": 641,
+       "y": 7444,
+       "w": 177,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Join NWR",
+      "valid": true,
+      "kind": "link",
+      "y": 72,
+      "box": {
+       "x": 1135,
+       "y": 72,
+       "w": 135,
+       "h": 42
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "Join NWR"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Join NWR",
+      "valid": true,
+      "kind": "link",
+      "y": 72,
+      "box": {
+       "x": 1135,
+       "y": 72,
+       "w": 135,
+       "h": 42
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "the hero image has no button; the dark purple filled 'Join NWR' button at top right is styled as the main action",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "Join NWR"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "Join NWR"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero addresses women who want friends: 'Come and join us today!'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Why join NWR?",
+      "valid": true,
+      "kind": "text",
+      "y": 882,
+      "box": {
+       "x": 559,
+       "y": 882,
+       "w": 321,
+       "h": 61
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text addresses women looking for friends and ends 'Come and join us today!'; header offers Log in and Join NWR",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Why join NWR?",
+      "valid": true,
+      "kind": "text",
+      "y": 882,
+      "box": {
+       "x": 559,
+       "y": 882,
+       "w": 321,
+       "h": 61
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "hero image: photo of three laughing older women with arms around each other, right half, behind a magenta text panel",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of three laughing older women fills the right half of the hero, beside a pink panel with drawn text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "1440x686 hero image combining the text panel and the photo",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "three older women, the members the group serves",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "three laughing older women with arms around each other, presented as members",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "three laughing older women in the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "hero photo of three laughing older women",
+      "valid": true,
+      "kind": "image",
+      "y": 150,
+      "box": {
+       "x": 0,
+       "y": 150,
+       "w": 1440,
+       "h": 686
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "photo of five smiling women hugging outdoors",
+      "valid": true,
+      "kind": "image",
+      "y": 2058,
+      "box": {
+       "x": 720,
+       "y": 2058,
+       "w": 570,
+       "h": 450
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i5",
+      "note": "women dancing with raised arms at an event",
+      "valid": true,
+      "kind": "image",
+      "y": 2738,
+      "box": {
+       "x": 720,
+       "y": 2738,
+       "w": 550,
+       "h": 450
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "I was invited to a group meeting",
+      "valid": true,
+      "kind": "text",
+      "y": 4678,
+      "box": {
+       "x": 421,
+       "y": 4678,
+       "w": 598,
+       "h": 122
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "I was invited to a group meeting – and I was hooked – such a welcome from everyone.",
+      "valid": true,
+      "kind": "text",
+      "y": 4678,
+      "box": {
+       "x": 421,
+       "y": 4678,
+       "w": 598,
+       "h": 122
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b43",
+      "quote": "Janet Lyons",
+      "valid": true,
+      "kind": "text",
+      "y": 4898,
+      "box": {
+       "x": 690,
+       "y": 4898,
+       "w": 126,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The hero is a single image with the headline and pitch burned into it, so the text is not in Blocks.",
+   "The pitch is loneliness among adult women ('Making new friends as an adult can be hard') rather than a social problem or injustice.",
+   "The page sells membership: the main button is Join NWR and the sections list member benefits (talks, events, bulletin).",
+   "Fundraising is low-key: only a footer shopping-donation banner and a legacy link.",
+   "Counted 325 active groups as claim_places; it is a count of local groups, a borderline fit."
+  ],
+  "coder_b": [
+   "The whole hero, including the headline and the problem-solution-ask sequence ('Making new friends as an adult can be hard... Come and join us today!'), is drawn inside one image, so none of it is in Blocks.",
+   "Scope is borderline: the hero frames loneliness among adult women as a social problem, but the page sells membership benefits (groups, talks, conferences, bulletin) to members, so it was excluded as membership.",
+   "'325 active groups' counts the organisation's own local branches; it was coded claim_org_people rather than claim_places.",
+   "Giving is pushed to the footer as passive mechanisms: shopping through an affiliate scheme ('Feel good shopping') and legacies, with no donate button.",
+   "Member-written news from named local groups (Cambridge, Leighton Buzzard 2, Southwater) sits beside national news, showing grassroots activity directly on the homepage.",
+   "Celebrity keynote speakers from past conferences are named in body text (b30) without quotes, a borrowed-credibility device no code captures."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

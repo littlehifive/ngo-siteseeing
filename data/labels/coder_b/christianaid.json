@@ -1,0 +1,93 @@
+{
+  "site_id": "christianaid",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "International development and advocacy NGO: b34 and b40 describe its partners' programmes in Zimbabwe and Guatemala, and b12 says it exists to end poverty."},
+  "codes": {
+    "headline": {"value": "Christmas Appeal", "evidence": [{"ref": "b8", "quote": "Christmas Appeal"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "share hope with people living in poverty"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "support a mother like Donnay to rebuild her farm and feed her family"},
+      {"ref": "b34", "quote": "our local partner is working with teachers and local leaders in eastern Zimbabwe to prevent girls being removed from school"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Christian Aid Ireland exists"},
+      {"ref": "b34", "quote": "in eastern Zimbabwe"},
+      {"ref": "b40", "quote": "our Irish Aid funded partner in Guatemala"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Christian Aid Ireland exists to create a world where everyone can live a full life, free from poverty."},
+      {"ref": "b13", "quote": "We Believe in Life Before Death."}
+    ]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b8", "quote": "Christmas Appeal"},
+      {"ref": "b9", "quote": "please support a mother like Donnay to rebuild her farm and feed her family"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b34", "quote": "to prevent girls being removed from school by their families to be married off; helping them continue their studies"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "please support a mother like Donnay to rebuild her farm and feed her family"},
+      {"ref": "b39", "quote": "We must protect the land so that we can have food in the future"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "i12", "note": "European Union (ECHO humanitarian aid) logo in the footer logo row"},
+      {"ref": "i13", "note": "Irish Aid logo in the footer logo row"}
+    ]},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "i11", "note": "Charities Institute Ireland logo linking to its Triple Lock transparency standard"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l9", "quote": "Donate now"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b50", "quote": "Receive updates about our work"},
+      {"ref": "l44", "quote": "Subscribe"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "Donate now", "evidence": [{"ref": "l9", "quote": "Donate now"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "b9", "quote": "please support a mother like Donnay"},
+      {"ref": "l9", "quote": "Donate now"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i14", "note": "full-width header video (1232x692) showing two women working a field, with the appeal box overlaid lower left"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i14", "note": "two women bent over planting in a farm field, presented as farmers like Donnay the appeal supports"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i14", "note": "women farming in a field in the hero video"},
+      {"ref": "i2", "note": "woman seated outside her home"},
+      {"ref": "i5", "note": "grandmother hugging several grandchildren"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "family with a baby and a young child on the Charity Gifts card"},
+      {"ref": "i5", "note": "grandmother with young grandchildren, apparently aged about 5-10"}
+    ]},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b39", "quote": "“We must protect the land so that we can have food in the future”"}
+    ]}
+  },
+  "observations": [
+    "Faith framing runs through the page: a 'Faith hub' in the main menu, a slogan 'We Believe in Life Before Death', and church-directed asks ('individually or with your church').",
+    "Several giving routes beyond one-off donation appear: seasonal appeals, Charity Gifts (gift catalogue) and a full section on gifts in wills.",
+    "The footer logo row mixes funders (EU, Irish Aid), a regulator badge, an alliance membership (ACT Alliance) and a governance standard; I counted only the funders as partners and the Triple Lock standard as a rating, which a visitor sees only as a Charities Institute Ireland logo.",
+    "I counted 'Christian Aid Ireland' for says_where because the rule includes a country in the organisation's name, although Ireland is where it is based and raises money rather than where its programmes run.",
+    "The beneficiary quote on the Guatemala story card has a photo but no name; I counted it because the card presents it as the farmer's own words."
+  ]
+}

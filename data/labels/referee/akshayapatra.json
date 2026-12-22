@@ -1,10 +1,18 @@
 {
- "site_id": "akshayapatra",
- "model": "Claude Opus",
- "decisions": {
-  "outcome_claim": {
-   "choice": "B",
-   "reason": "l11 'Impact reports' is not one of the listed labels ('Impact', 'Results', 'Our impact'), and the page shows only reach and activity counts (b35-b39) and aspirations (b29), no attributed outcome."
+  "site_id": "akshayapatra",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "lead_frame": {
+      "choice": "A",
+      "reason": "s0 'Because every mother deserves to be cared for' is a giving appeal with a Donate Now button, not a stated need or crisis."
+    },
+    "claim_age": {
+      "choice": "B",
+      "reason": "b61 '25-Year Celebration' and the 25 years in the meta description state how long it has worked."
+    },
+    "outcome_claim": {
+      "choice": "A",
+      "reason": "l11 'IMPACT REPORTS' goes to /impact-reports, a close variant of the listed Impact link labels (one click away)."
+    }
   }
- }
 }

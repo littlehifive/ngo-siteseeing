@@ -6,7 +6,7 @@
 - meta description: We promote public interest and personal scholarship in contemporary issues in liberal religion. We also fund the conservation of chapels of historical and archi
 - html lang: en-GB
 - page height: 1471 px (first screen is y < 900)
-- captured: 2026-12-22T00:08:24+00:00
+- captured: 2026-12-22T04:09:16+00:00
 
 ## Segments (screenshots in data/raw/thehibberttrust/seg/)
 

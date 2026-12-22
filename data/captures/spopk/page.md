@@ -5,8 +5,9 @@
 - title: spopk.org
 - html lang: en-US
 - page height: 7025 px (first screen is y < 900)
-- captured: 2026-12-22T00:07:06+00:00
+- captured: 2026-12-22T04:08:06+00:00
 - 32 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 4 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/spopk/seg/)
 
@@ -105,51 +106,51 @@ b79 | y=4569 | 20px main | Real-Life Inspirations
 b80 | y=4630 | 18px main ->l19 | More Success Stories
 b81 | y=4956 | 60px h2 main | UPDATES
 b82 | y=5080 | 9px main | Social & Economic Development
-b83 | y=5356 | 18px h3 main ->l34 | Ms. Arifa Mazhar and Mr. Nadir Gul Barech, CEO PPAF, signed a MoU
-b84 | y=5432 | 12px main ->l35 | Read More »
+b83 | y=5356 | 18px h3 main ->l30 | Ms. Arifa Mazhar and Mr. Nadir Gul Barech, CEO PPAF, signed a MoU
+b84 | y=5432 | 12px main ->l31 | Read More »
 b85 | y=5478 | 13px main | December 2, 2026
 b86 | y=5080 | 9px main | Social & Economic Development
-b87 | y=5356 | 18px h3 main ->l36 | Commemorating International Home-Based Workers’ Day 2026
-b88 | y=5432 | 12px main ->l37 | Read More »
+b87 | y=5356 | 18px h3 main ->l32 | Commemorating International Home-Based Workers’ Day 2026
+b88 | y=5432 | 12px main ->l33 | Read More »
 b89 | y=5478 | 13px main | November 26, 2026
 b90 | y=5080 | 9px main | Social & Economic Development
-b91 | y=5356 | 18px h3 main ->l38 | SPO Congratulates Ms. Chandni Joshi on the Launch of Her Book
-b92 | y=5432 | 12px main ->l39 | Read More »
+b91 | y=5356 | 18px h3 main ->l34 | SPO Congratulates Ms. Chandni Joshi on the Launch of Her Book
+b92 | y=5432 | 12px main ->l35 | Read More »
 b93 | y=5478 | 13px main | October 27, 2026
-b94 | y=5539 | 18px main ->l40 | Explore More
+b94 | y=5539 | 18px main ->l36 | Explore More
 b95 | y=5749 | 60px h2 main | SOCIAL FEED's
-b96 | y=5868 | 15px main ->l41 | FACEBOOK
-b97 | y=5895 | 15px main ->l42 | TWITTER
-b98 | y=5923 | 15px main ->l43 | YOUTUBE
-b99 | y=5950 | 15px main ->l44 | LINKEDIN
-b100 | y=6005 | 18px main ->l45 | Explore Our Feed
+b96 | y=5868 | 15px main ->l37 | FACEBOOK
+b97 | y=5895 | 15px main ->l38 | TWITTER
+b98 | y=5923 | 15px main ->l39 | YOUTUBE
+b99 | y=5950 | 15px main ->l40 | LINKEDIN
+b100 | y=6005 | 18px main ->l41 | Explore Our Feed
 b101 | y=6286 | 45px h2 main | OUR PUBLICATIONS
 b102 | y=-143655 | 15px main | Email
-b103 | y=6398 | 15px main ->l46 | Subscribe
+b103 | y=6398 | 15px main ->l42 | Subscribe
 b104 | y=6575 | 22px h2 footer | COMPANY PROFILE
-b105 | y=6646 | 15px footer ->l47 | Legal Status
-b106 | y=6668 | 15px footer ->l48 | Registration Certificate
-b107 | y=6691 | 15px footer ->l49 | License
-b108 | y=6713 | 15px footer ->l50 | PCP Certificate
-b109 | y=6736 | 15px footer ->l51 | Section 2(36) Certificate
-b110 | y=6758 | 15px footer ->l52 | Zakat Exemption Certificate
-b111 | y=6781 | 15px footer ->l53 | National Tax Number
-b112 | y=6803 | 15px footer ->l54 | Legal Advisers of the Company
-b113 | y=6826 | 15px footer ->l55 | Auditors of the Company
-b114 | y=6848 | 15px footer ->l56 | NDRMF Certificate
+b105 | y=6646 | 15px footer ->l43 | Legal Status
+b106 | y=6668 | 15px footer ->l44 | Registration Certificate
+b107 | y=6691 | 15px footer ->l45 | License
+b108 | y=6713 | 15px footer ->l46 | PCP Certificate
+b109 | y=6736 | 15px footer ->l47 | Section 2(36) Certificate
+b110 | y=6758 | 15px footer ->l48 | Zakat Exemption Certificate
+b111 | y=6781 | 15px footer ->l49 | National Tax Number
+b112 | y=6803 | 15px footer ->l50 | Legal Advisers of the Company
+b113 | y=6826 | 15px footer ->l51 | Auditors of the Company
+b114 | y=6848 | 15px footer ->l52 | NDRMF Certificate
 b115 | y=6575 | 22px h2 footer | WORK OPPORTUNITIES
-b116 | y=6646 | 15px footer ->l57 | Internship Opportunities
-b117 | y=6668 | 15px footer ->l58 | Consultancies
-b118 | y=6691 | 15px footer ->l59 | Full-Time Positions
+b116 | y=6646 | 15px footer ->l53 | Internship Opportunities
+b117 | y=6668 | 15px footer ->l54 | Consultancies
+b118 | y=6691 | 15px footer ->l55 | Full-Time Positions
 b119 | y=6575 | 22px h2 footer | Quick Links
-b120 | y=6646 | 15px footer ->l60 | Documentaries
-b121 | y=6668 | 15px footer ->l61 | Complaints
-b122 | y=6691 | 15px footer ->l62 | Organizational Profiles
-b123 | y=6713 | 15px footer ->l63 | Project Completion Reports
+b120 | y=6646 | 15px footer ->l56 | Documentaries
+b121 | y=6668 | 15px footer ->l57 | Complaints
+b122 | y=6691 | 15px footer ->l58 | Organizational Profiles
+b123 | y=6713 | 15px footer ->l59 | Project Completion Reports
 b124 | y=6972 | 15px footer | Copyright © 2026 SPO All Right Reserved.Website concept, design & developed by Cogilent Solutions.
-b125 | y=-163027 | 17px footer ->l64 | Facebook
-b126 | y=-163027 | 17px footer ->l65 | X-twitter
-b127 | y=-163027 | 17px footer ->l66 | Youtube
+b125 | y=-163027 | 17px footer ->l60 | Facebook
+b126 | y=-163027 | 17px footer ->l61 | X-twitter
+b127 | y=-163027 | 17px footer ->l62 | Youtube
 
 ## Links and buttons
 
@@ -179,72 +180,64 @@ l16 | y=3313 | link | Explore Pakistan Presence Map -> /pakistan-presence-map/
 l17 | y=4268 | link | Documentaries -> /documentaries-spo/
 l18 | y=4268 | link | Complaint -> /contact-us-spo/
 l19 | y=4618 | link | More Success Stories -> /spos-success-stories/
-l20 | y=4458 | link | Beyond local... -> /spos-success-stories/
-l21 | y=4458 | link | Screenshot 2026-06-15 152939 -> /spos-success-stories/
-l22 | y=4458 | link | Untitled design - 2026-06-15T153818.915 -> /spos-success-stories/
-l23 | y=4458 | link | Untitled design - 2026-06-15T153657.713 -> /spos-success-stories/
-l24 | y=4458 | link | the floods of 2022 -> /spos-success-stories/
-l25 | y=4458 | link | Beyond local... -> /spos-success-stories/
-l26 | y=4458 | link | Screenshot 2026-06-15 152939 -> /spos-success-stories/
-l27 | y=4609 | button | Previous slide
-l28 | y=4609 | button | Next slide
-l29 | y=4789 | button | Go to slide 1
-l30 | y=4789 | button | Go to slide 2
-l31 | y=4789 | button | Go to slide 3
-l32 | y=4789 | button | Go to slide 4
-l33 | y=4789 | button | Go to slide 5
-l34 | y=5356 | link | Ms. Arifa Mazhar and Mr. Nadir Gul Barech, CEO PPAF, signed a MoU -> /spo_news/ms-arifa-mazhar-and-mr-nadir-gul-barech-ceo-ppaf-signed-a-mou/
-l35 | y=5431 | link | READ MORE » -> /spo_news/ms-arifa-mazhar-and-mr-nadir-gul-barech-ceo-ppaf-signed-a-mou/
-l36 | y=5356 | link | Commemorating International Home-Based Workers’ Day 2026 -> /spo_news/commemorating-international-home-based-workers-day-2026/
-l37 | y=5431 | link | READ MORE » -> /spo_news/commemorating-international-home-based-workers-day-2026/
-l38 | y=5356 | link | SPO Congratulates Ms. Chandni Joshi on the Launch of Her Book -> /spo_news/spo-congratulates-ms-chandni-joshi-on-the-launch-of-her-book/
-l39 | y=5431 | link | READ MORE » -> /spo_news/spo-congratulates-ms-chandni-joshi-on-the-launch-of-her-book/
-l40 | y=5527 | link | Explore More -> /updates-spo/
-l41 | y=5868 | link | FACEBOOK -> facebook.com/spopk
-l42 | y=5895 | link | TWITTER -> x.com/spopkorg
-l43 | y=5923 | link | YOUTUBE -> youtube.com/@spo-pk
-l44 | y=5950 | link | LINKEDIN -> linkedin.com/company/spopk/
-l45 | y=5993 | link | Explore Our Feed -> facebook.com/spopk
-l46 | y=6389 | button | Subscribe
+l20 | y=4458 | link | Untitled design - 2026-06-15T153657.713 -> /spos-success-stories/
+l21 | y=4458 | link | the floods of 2022 -> /spos-success-stories/
+l22 | y=4458 | link | Beyond local... -> /spos-success-stories/
+l23 | y=4609 | button | Previous slide
+l24 | y=4609 | button | Next slide
+l25 | y=4789 | button | Go to slide 1
+l26 | y=4789 | button | Go to slide 2
+l27 | y=4789 | button | Go to slide 3
+l28 | y=4789 | button | Go to slide 4
+l29 | y=4789 | button | Go to slide 5
+l30 | y=5356 | link | Ms. Arifa Mazhar and Mr. Nadir Gul Barech, CEO PPAF, signed a MoU -> /spo_news/ms-arifa-mazhar-and-mr-nadir-gul-barech-ceo-ppaf-signed-a-mou/
+l31 | y=5431 | link | READ MORE » -> /spo_news/ms-arifa-mazhar-and-mr-nadir-gul-barech-ceo-ppaf-signed-a-mou/
+l32 | y=5356 | link | Commemorating International Home-Based Workers’ Day 2026 -> /spo_news/commemorating-international-home-based-workers-day-2026/
+l33 | y=5431 | link | READ MORE » -> /spo_news/commemorating-international-home-based-workers-day-2026/
+l34 | y=5356 | link | SPO Congratulates Ms. Chandni Joshi on the Launch of Her Book -> /spo_news/spo-congratulates-ms-chandni-joshi-on-the-launch-of-her-book/
+l35 | y=5431 | link | READ MORE » -> /spo_news/spo-congratulates-ms-chandni-joshi-on-the-launch-of-her-book/
+l36 | y=5527 | link | Explore More -> /updates-spo/
+l37 | y=5868 | link | FACEBOOK -> facebook.com/spopk
+l38 | y=5895 | link | TWITTER -> x.com/spopkorg
+l39 | y=5923 | link | YOUTUBE -> youtube.com/@spo-pk
+l40 | y=5950 | link | LINKEDIN -> linkedin.com/company/spopk/
+l41 | y=5993 | link | Explore Our Feed -> facebook.com/spopk
+l42 | y=6389 | button | Subscribe
 
 ### footer
 
-l47 | y=6646 | link | Legal Status -> /legal-status/
-l48 | y=6668 | link | Registration Certificate -> /registration-certificate/
-l49 | y=6691 | link | License -> /License/
-l50 | y=6713 | link | PCP Certificate -> /pcp-certificate-2/
-l51 | y=6736 | link | Section 2(36) Certificate -> /section-236-certificate-2/
-l52 | y=6758 | link | Zakat Exemption Certificate -> /zakat-exemption-certificate-2/
-l53 | y=6781 | link | National Tax Number -> /national-tax-number-2/
-l54 | y=6803 | link | Legal Advisers of the Company -> /legal-advisers/
-l55 | y=6826 | link | Auditors of the Company -> /auditors-of-the-company/
-l56 | y=6848 | link | NDRMF Certificate -> /ndrmf-certificate/
-l57 | y=6646 | link | Internship Opportunities -> /recruitment-process-new/
-l58 | y=6668 | link | Consultancies -> /recruitment-process-new/
-l59 | y=6691 | link | Full-Time Positions -> /recruitment-process-new/
-l60 | y=6646 | link | Documentaries -> /documentaries-spo/
-l61 | y=6668 | link | Complaints -> /contact-us/
-l62 | y=6691 | link | Organizational Profiles -> /organizational-profiles/
-l63 | y=6713 | link | Project Completion Reports -> /project-completion-reports/
-l64 | y=6976 | link | Facebook -> facebook.com/spopk
-l65 | y=6976 | link | X-twitter -> twitter.com/spopkorg
-l66 | y=6976 | link | Youtube -> youtube.com/channel/UCZ8r2FndWXXTiKjl_Q35xCg
+l43 | y=6646 | link | Legal Status -> /legal-status/
+l44 | y=6668 | link | Registration Certificate -> /registration-certificate/
+l45 | y=6691 | link | License -> /License/
+l46 | y=6713 | link | PCP Certificate -> /pcp-certificate-2/
+l47 | y=6736 | link | Section 2(36) Certificate -> /section-236-certificate-2/
+l48 | y=6758 | link | Zakat Exemption Certificate -> /zakat-exemption-certificate-2/
+l49 | y=6781 | link | National Tax Number -> /national-tax-number-2/
+l50 | y=6803 | link | Legal Advisers of the Company -> /legal-advisers/
+l51 | y=6826 | link | Auditors of the Company -> /auditors-of-the-company/
+l52 | y=6848 | link | NDRMF Certificate -> /ndrmf-certificate/
+l53 | y=6646 | link | Internship Opportunities -> /recruitment-process-new/
+l54 | y=6668 | link | Consultancies -> /recruitment-process-new/
+l55 | y=6691 | link | Full-Time Positions -> /recruitment-process-new/
+l56 | y=6646 | link | Documentaries -> /documentaries-spo/
+l57 | y=6668 | link | Complaints -> /contact-us/
+l58 | y=6691 | link | Organizational Profiles -> /organizational-profiles/
+l59 | y=6713 | link | Project Completion Reports -> /project-completion-reports/
+l60 | y=6976 | link | Facebook -> facebook.com/spopk
+l61 | y=6976 | link | X-twitter -> twitter.com/spopkorg
+l62 | y=6976 | link | Youtube -> youtube.com/channel/UCZ8r2FndWXXTiKjl_Q35xCg
 
 ## Images
 
 Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=17 | 179x57 | header img | (no alt) | logo-1536x491.jpg
-i2 | y=4458 | 233x318 | main img ->l20 | Beyond local... | Beyond-local-e1786103150111.png
-i3 | y=4458 | 233x314 | main img ->l21 | Screenshot 2026-06-15 152939 | Screenshot-2026-06-15-152939.png
-i4 | y=4458 | 233x314 | main img ->l22 | Untitled design - 2026-06-15T153818.915 | Untitled-design-2026-06-15T153818.915.png
-i5 | y=4458 | 233x314 | main img ->l23 | Untitled design - 2026-06-15T153657.713 | Untitled-design-2026-06-15T153657.713.png
-i6 | y=4458 | 233x314 | main img ->l24 | the floods of 2022 | the-floods-of-2022-e1786103038895.png
-i7 | y=4458 | 233x318 | main img ->l25 | Beyond local... | Beyond-local-e1786103150111.png
-i8 | y=4458 | 233x314 | main img ->l26 | Screenshot 2026-06-15 152939 | Screenshot-2026-06-15-152939.png
-i9 | y=5057 | 390x292 | main img | (no alt) | WhatsApp-Image-2026-12-01-at-11.47.12-PM-1536x1152.jpeg
-i10 | y=5073 | 390x260 | main img | (no alt) | WhatsApp-Image-2026-11-10-at-12.09.07-PM.jpeg
-i11 | y=5073 | 390x260 | main img | (no alt) | Group-Photo-Chandni-Joshi-2.jpeg
-i12 | y=92 | 1440x680 | main background | (no alt) | Untitled-design-33.png
-i13 | y=1541 | 1440x500 | main background | (no alt) | Vision-bw-1024x683-1.jpg
-i14 | y=2041 | 1440x711 | main background | (no alt) | download-7-e1781350665574.png
+i2 | y=4458 | 233x314 | main img ->l20 | Untitled design - 2026-06-15T153657.713 | Untitled-design-2026-06-15T153657.713.png
+i3 | y=4458 | 233x314 | main img ->l21 | the floods of 2022 | the-floods-of-2022-e1786103038895.png
+i4 | y=4458 | 233x318 | main img ->l22 | Beyond local... | Beyond-local-e1786103150111.png
+i5 | y=5057 | 390x292 | main img | (no alt) | WhatsApp-Image-2026-12-01-at-11.47.12-PM-1536x1152.jpeg
+i6 | y=5073 | 390x260 | main img | (no alt) | WhatsApp-Image-2026-11-10-at-12.09.07-PM.jpeg
+i7 | y=5073 | 390x260 | main img | (no alt) | Group-Photo-Chandni-Joshi-2.jpeg
+i8 | y=92 | 1440x680 | main background | (no alt) | Untitled-design-33.png
+i9 | y=1541 | 1440x500 | main background | (no alt) | Vision-bw-1024x683-1.jpg
+i10 | y=2041 | 1440x711 | main background | (no alt) | download-7-e1781350665574.png

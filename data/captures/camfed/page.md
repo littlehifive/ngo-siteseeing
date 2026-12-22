@@ -6,8 +6,9 @@
 - meta description: CAMFED is a pan-African movement supporting girls to go to school, thrive and become influential leaders and changemakers in their communities.
 - html lang: en
 - page height: 7287 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:26+00:00
+- captured: 2026-12-22T04:15:49+00:00
 - a cookie notice or site chooser was dismissed before capture
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/camfed/seg/)
 
@@ -140,11 +141,9 @@ b113 | y=6923 | 16px footer ->l59 | CAMFED International Netherlands, RSIN # 825
 b114 | y=7013 | 16px footer | Copyright © 2026 CAMFED. All Rights Reserved.
 b115 | y=7093 | 16px footer | Over 90% of every dollar CAMFED spends goes to our programs.
 b116 | y=7141 | 16px footer ->l60 | See how we do this.
-b117 | y=851 | 18px footer | Back to top
-b118 | y=445 | 18px main ->l65 | Close popup
-b119 | y=689 | 25px main | Spark Change Today
-b120 | y=736 | 16px main | Support our end-of-year appeal and help change the story for girls for generations to come.
-b121 | y=824 | 18px main ->l66 | Yes, I’ll spark change today!
+b117 | y=689 | 25px main | Spark Change Today
+b118 | y=736 | 16px main | Support our end-of-year appeal and help change the story for girls for generations to come.
+b119 | y=824 | 18px main ->l66 | Yes, I’ll spark change today!
 
 ## Links and buttons
 

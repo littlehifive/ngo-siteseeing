@@ -6,8 +6,9 @@
 - meta description: With 20 years of experience, Malaria Consortium is creating a world where equitable access to healthcare empowers people and enables communities to thrive.
 - html lang: en
 - page height: 6710 px (first screen is y < 900)
-- captured: 2026-12-22T00:13:50+00:00
+- captured: 2026-12-22T04:14:38+00:00
 - 19 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/malariaconsortium/seg/)
 
@@ -73,21 +74,21 @@ b46 | y=4953 | 18px main ->l18 | In Cambodia's remote villages, Malaria Consorti
 b47 | y=5070 | 18px main ->l18 | 12 December 2026
 b48 | y=5205 | 23px main ->l19 | Explore more of our work
 b49 | y=5443 | 40px h2 main | Where we work
-b50 | y=5763 | 18px main ->l21 | Ethiopia
-b51 | y=5763 | 18px main ->l22 | Mozambique
-b52 | y=5763 | 18px main ->l23 | Myanmar
+b50 | y=5763 | 18px main ->l20 | Ethiopia
+b51 | y=5763 | 18px main ->l21 | Mozambique
+b52 | y=5763 | 18px main ->l22 | Myanmar
 b53 | y=6025 | 27px h2 main | Get the latest updates about our work sent straight to your inbox.
 b54 | y=6061 | 27px h3 main | Sign up to our newsletter:
-b55 | y=6251 | 18px main ->l27 | Continue
+b55 | y=6251 | 18px main ->l25 | Continue
 b56 | y=6441 | 18px footer | Follow us on our social channels
-b57 | y=6505 | 18px footer ->l34 | About us
-b58 | y=6505 | 18px footer ->l35 | Support us
-b59 | y=6505 | 18px footer ->l36 | Sitemap
-b60 | y=6505 | 18px footer ->l37 | Careers
-b61 | y=6505 | 18px footer ->l38 | Contact us
-b62 | y=6505 | 18px footer ->l39 | Privacy notice
-b63 | y=6505 | 18px footer ->l40 | Policies
-b64 | y=6505 | 18px footer ->l41 | Modern Slavery Statement
+b57 | y=6505 | 18px footer ->l32 | About us
+b58 | y=6505 | 18px footer ->l33 | Support us
+b59 | y=6505 | 18px footer ->l34 | Sitemap
+b60 | y=6505 | 18px footer ->l35 | Careers
+b61 | y=6505 | 18px footer ->l36 | Contact us
+b62 | y=6505 | 18px footer ->l37 | Privacy notice
+b63 | y=6505 | 18px footer ->l38 | Policies
+b64 | y=6505 | 18px footer ->l39 | Modern Slavery Statement
 b65 | y=6568 | 18px footer | © 2026 Malaria Consortium | Charity No. 1099776 | Company No. 4785712The Green House, 244-254 Cambridge Heath Rd, London, E2 9DA
 b66 | y=6581 | 18px footer | Website by druphie
 
@@ -119,33 +120,31 @@ l16 | y=4531 | link | Reducing morbidity and mortality from severe malaria among
 l17 | y=4531 | link | The future of malaria prevention: New tools, new challenges A new review article co-authored by Mala -> /news/malaria-prevention-future
 l18 | y=4531 | link | Bringing cervical cancer care closer to rural women In Cambodia's remote villages, Malaria Consortiu -> /blog/cervical-cancer-care-rural-shercan
 l19 | y=5194 | link | Explore more of our work -> /search
-l20 | y=5639 | link | Chad -> /where-we-work/chad
-l21 | y=5509 | link | Ethiopia -> /where-we-work/ethiopia
-l22 | y=5509 | link | Mozambique -> /where-we-work/mozambique
-l23 | y=5509 | link | Myanmar -> /where-we-work/myanmar
-l24 | y=5639 | link | Nigeria -> /where-we-work/nigeria
-l25 | y=5632 | button | Previous slide
-l26 | y=5632 | button | Next slide
-l27 | y=6240 | button | Continue
+l20 | y=5509 | link | Ethiopia -> /where-we-work/ethiopia
+l21 | y=5509 | link | Mozambique -> /where-we-work/mozambique
+l22 | y=5509 | link | Myanmar -> /where-we-work/myanmar
+l23 | y=5632 | button | Previous slide
+l24 | y=5632 | button | Next slide
+l25 | y=6240 | button | Continue
 
 ### footer
 
-l28 | y=6435 | link | Newsletter -> /newsletter
-l29 | y=6435 | link | X.com -> twitter.com/intent/user
-l30 | y=6435 | link | Facebook -> facebook.com/MalariaConsortium
-l31 | y=6435 | link | LinkedIn -> linkedin.com/company/478668
-l32 | y=6435 | link | YouTube -> youtube.com/user/malariaconsortiumuk
-l33 | y=6435 | link | Instagram -> instagram.com/malaria_consortium
-l34 | y=6505 | link | About us -> /about-us/who-we-are
-l35 | y=6505 | link | Support us -> /as-an-individual-support-us
-l36 | y=6505 | link | Sitemap -> /sitemap
-l37 | y=6505 | link | Careers -> malariaconsortium.current-vacancies.com/Careers/Malaria%20Consortium%20vacancy%2
-l38 | y=6505 | link | Contact us -> /contact-us
-l39 | y=6505 | link | Privacy notice -> /about-us/privacy-notice
-l40 | y=6505 | link | Policies -> /about-us/governance/policies
-l41 | y=6505 | link | Modern Slavery Statement -> /assets/global/Policies-and-notices/Modern-Slavery-Statement-2025.pdf
-l42 | y=6468 | link | Fundraising Regulator badge with validation link -> fundraisingregulator.org.uk/validate
-l43 | y=6581 | link | druphie -> druphie.com
+l26 | y=6435 | link | Newsletter -> /newsletter
+l27 | y=6435 | link | X.com -> twitter.com/intent/user
+l28 | y=6435 | link | Facebook -> facebook.com/MalariaConsortium
+l29 | y=6435 | link | LinkedIn -> linkedin.com/company/478668
+l30 | y=6435 | link | YouTube -> youtube.com/user/malariaconsortiumuk
+l31 | y=6435 | link | Instagram -> instagram.com/malaria_consortium
+l32 | y=6505 | link | About us -> /about-us/who-we-are
+l33 | y=6505 | link | Support us -> /as-an-individual-support-us
+l34 | y=6505 | link | Sitemap -> /sitemap
+l35 | y=6505 | link | Careers -> malariaconsortium.current-vacancies.com/Careers/Malaria%20Consortium%20vacancy%2
+l36 | y=6505 | link | Contact us -> /contact-us
+l37 | y=6505 | link | Privacy notice -> /about-us/privacy-notice
+l38 | y=6505 | link | Policies -> /about-us/governance/policies
+l39 | y=6505 | link | Modern Slavery Statement -> /assets/global/Policies-and-notices/Modern-Slavery-Statement-2025.pdf
+l40 | y=6468 | link | Fundraising Regulator badge with validation link -> fundraisingregulator.org.uk/validate
+l41 | y=6581 | link | druphie -> druphie.com
 
 ## Images
 
@@ -163,9 +162,9 @@ i9 | y=1823 | 1440x405 | main img | Impact report 2026 webiste banner 4 | Impact
 i10 | y=4531 | 429x321 | main img ->l16 | CH S3 2025 320 | CH-S3-2025-320_2026-12-17-131934_rakn.webp
 i11 | y=4531 | 429x322 | main img ->l17 | A woman gives medication to a child | MZ-S3-224.webp
 i12 | y=4531 | 429x321 | main img ->l18 | A community health workers doing health outreach activities with female community members | image-750x563.webp
-i13 | y=5509 | 433x289 | main img ->l21 | Podoconiosis patients in Ethiopia receive treatment. | TH-Ethiopia-homepage-tab.webp
-i14 | y=5509 | 433x289 | main img ->l22 | A woman lifts a cup containing medication to a child's mouth. | TH-Mozambique-homepage-tab.webp
-i15 | y=5509 | 433x289 | main img ->l23 | A health worker makes notes as he sits together on the floor with a mother and child. | TH-Mynmar-homepage-tab.webp
-i16 | y=6468 | 223x65 | footer img ->l42 | Fundraising Regulator badge with validation link | colour
+i13 | y=5509 | 433x289 | main img ->l20 | Podoconiosis patients in Ethiopia receive treatment. | TH-Ethiopia-homepage-tab.webp
+i14 | y=5509 | 433x289 | main img ->l21 | A woman lifts a cup containing medication to a child's mouth. | TH-Mozambique-homepage-tab.webp
+i15 | y=5509 | 433x289 | main img ->l22 | A health worker makes notes as he sits together on the floor with a mother and child. | TH-Mynmar-homepage-tab.webp
+i16 | y=6468 | 223x65 | footer img ->l40 | Fundraising Regulator badge with validation link | colour
 i17 | y=157 | 1440x500 | main video | (no alt) | Website-banner-video_sf.mp4
 i18 | y=2506 | 1340x754 | main video | Building a world free from preventable disease: Malaria Consortium's 2025-2028 strategy | uGOr7X4S6u8

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b11 and b21 say it runs free education centres and vocational training for underprivileged children and youth (not a fee-charging school)."
+   "reason": "Programme-delivery NGO: b21 says it runs two free education centres for children from economically weaker sections in Gurugram.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery education NGO (a trust, not a single school): b21 says it runs two free education centres, plus scholarships (b24) and vocational training (b26) for underprivileged children and youth."
+   "reason": "Programme-delivery education NGO: b11 'To provide quality and free education and vocational training to underprivileged children and youth', running free centres, scholarships and vocational courses rather than operating as a school alone.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "white caption text burned into the hero video near the bottom of the first screen",
+      "note": "subtitle burned into the hero video, lower third of the screen, white text on a grey bar",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "subtitle burned into the hero video frame, white text on a grey band near the bottom centre; no text block on the first screen holds it",
+      "note": "caption burned into the hero video, bottom centre: 'Shiksha provides a free education to underprivileged children in Gurugram.'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -67,42 +69,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video caption: 'underprivileged children in Gurugram'",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b11",
-      "quote": "underprivileged children and youth",
-      "valid": true,
-      "kind": "text",
-      "y": 1211,
-      "box": {
-       "x": 154,
-       "y": 1211,
-       "w": 1132,
-       "h": 29
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "hero video subtitle 'Shiksha provides a free education to underprivileged children in Gurugram.'",
+      "note": "video subtitle: 'underprivileged children in Gurugram'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -132,6 +99,55 @@
     "present": true,
     "position": "first_screen"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero video caption names 'underprivileged children in Gurugram'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "underprivileged children and youth",
+      "valid": true,
+      "kind": "text",
+      "y": 1211,
+      "box": {
+       "x": 154,
+       "y": 1211,
+       "w": 1132,
+       "h": 29
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "children of Jharsa village and the Wazirabad village ragpickers slums of Gurugram District",
+      "valid": true,
+      "kind": "text",
+      "y": 2236,
+      "box": {
+       "x": 730,
+       "y": 2236,
+       "w": 658,
+       "h": 254
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
    "status": "agreed",
    "present": true,
    "position": "first_screen"
@@ -142,7 +158,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video caption: 'Shiksha provides a free education'",
+      "note": "video subtitle: 'Shiksha provides a free education'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -156,7 +172,7 @@
      },
      {
       "ref": "b21",
-      "quote": "We provide our students with free uniforms, books, reading material, and a nutritious mid-day meal.",
+      "quote": "Shiksha operates two completely free Educational Centers",
       "valid": true,
       "kind": "text",
       "y": 2236,
@@ -177,7 +193,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero video subtitle 'Shiksha provides a free education to underprivileged children in Gurugram.'",
+      "note": "hero video caption 'Shiksha provides a free education to underprivileged children in Gurugram.'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -191,7 +207,7 @@
      },
      {
       "ref": "b21",
-      "quote": "Shiksha operates two completely free Educational Centers in Gurugram, Haryana",
+      "quote": "We provide our students with free uniforms, books, reading material, and a nutritious mid-day meal.",
       "valid": true,
       "kind": "text",
       "y": 2236,
@@ -231,42 +247,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video caption names Gurugram",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b21",
-      "quote": "two completely free Educational Centers in Gurugram, Haryana",
-      "valid": true,
-      "kind": "text",
-      "y": 2236,
-      "box": {
-       "x": 730,
-       "y": 2236,
-       "w": 658,
-       "h": 254
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "hero video subtitle names Gurugram",
+      "note": "video subtitle names Gurugram",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -291,18 +272,39 @@
        "h": 254
       },
       "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero video caption ends 'in Gurugram.'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      },
      {
-      "ref": "b26",
-      "quote": "in Delhi – NCR",
+      "ref": "b21",
+      "quote": "Shiksha operates two completely free Educational Centers in Gurugram, Haryana",
       "valid": true,
       "kind": "text",
-      "y": 3323,
+      "y": 2236,
       "box": {
        "x": 730,
-       "y": 3323,
-       "w": 628,
-       "h": 168
+       "y": 2236,
+       "w": 658,
+       "h": 254
       },
       "position": "lower"
      }
@@ -354,30 +356,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "Our Vision",
+      "ref": "b10",
+      "quote": "Our Mission",
       "valid": true,
       "kind": "text",
-      "y": 1018,
+      "y": 1146,
       "box": {
-       "x": 631,
-       "y": 1018,
-       "w": 179,
+       "x": 620,
+       "y": 1146,
+       "w": 200,
        "h": 53
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b9",
-      "quote": "To secure Education for all by ensuring access to quality and affordable education.",
-      "valid": true,
-      "kind": "text",
-      "y": 1083,
-      "box": {
-       "x": 258,
-       "y": 1083,
-       "w": 925,
-       "h": 29
       },
       "position": "lower"
      },
@@ -409,7 +397,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "caption 'Shiksha provides a free education to underprivileged children in Gurugram.'",
+      "note": "video subtitle: 'Shiksha provides a free education to underprivileged children in Gurugram.'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -429,7 +417,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero video with subtitle 'Shiksha provides a free education to underprivileged children in Gurugram.'",
+      "note": "hero video caption 'Shiksha provides a free education to underprivileged children in Gurugram.'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -502,20 +490,6 @@
       "position": "lower"
      },
      {
-      "ref": "b17",
-      "quote": "16 Students Received Full Scholarship",
-      "valid": true,
-      "kind": "text",
-      "y": 1692,
-      "box": {
-       "x": 573,
-       "y": 1692,
-       "w": 295,
-       "h": 78
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b21",
       "quote": "educates over 1,000 students",
       "valid": true,
@@ -542,10 +516,17 @@
   "claim_places": {
    "coder_a": {
     "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
     "evidence": [
      {
       "ref": "b21",
-      "quote": "two completely free Educational Centers",
+      "quote": "Shiksha operates two completely free Educational Centers in Gurugram, Haryana",
       "valid": true,
       "kind": "text",
       "y": 2236,
@@ -562,32 +543,7 @@
     "position": "lower",
     "value": "two completely free Educational Centers in Gurugram, Haryana"
    },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b21",
-      "quote": "Shiksha operates two completely free Educational Centers in Gurugram",
-      "valid": true,
-      "kind": "text",
-      "y": 2236,
-      "box": {
-       "x": 730,
-       "y": 2236,
-       "w": 658,
-       "h": 254
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "two completely free Educational Centers in Gurugram"
-   },
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "value": "two completely free Educational Centers in Gurugram, Haryana"
+   "status": "dispute"
   },
   "claim_age": {
    "coder_a": {
@@ -659,16 +615,16 @@
       "position": "lower"
      },
      {
-      "ref": "b12",
-      "quote": "Our Impact",
+      "ref": "b21",
+      "quote": "Our students gain a sense of confidence, value, and are empowered with the tools",
       "valid": true,
       "kind": "text",
-      "y": 1273,
+      "y": 2236,
       "box": {
-       "x": 626,
-       "y": 1273,
-       "w": 189,
-       "h": 53
+       "x": 730,
+       "y": 2236,
+       "w": 658,
+       "h": 254
       },
       "position": "lower"
      }
@@ -752,7 +708,7 @@
      },
      {
       "ref": "b15",
-      "quote": "85 Tablets Distributed for Online Classes",
+      "quote": "85 Tablets Distributed",
       "valid": true,
       "kind": "text",
       "y": 1474,
@@ -761,6 +717,20 @@
        "y": 1474,
        "w": 395,
        "h": 54
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b17",
+      "quote": "16 Students Received Full Scholarship",
+      "valid": true,
+      "kind": "text",
+      "y": 1692,
+      "box": {
+       "x": 573,
+       "y": 1692,
+       "w": 295,
+       "h": 78
       },
       "position": "lower"
      }
@@ -787,7 +757,7 @@
      },
      {
       "ref": "b15",
-      "quote": "85 Tablets Distributed for Online Classes",
+      "quote": "85 Tablets Distributed for Online Classes During the COVID Pandemic",
       "valid": true,
       "kind": "text",
       "y": 1474,
@@ -795,20 +765,6 @@
        "x": 1003,
        "y": 1474,
        "w": 395,
-       "h": 54
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b18",
-      "quote": "500+ Youth Completed Vocational Training Courses",
-      "valid": true,
-      "kind": "text",
-      "y": 1692,
-      "box": {
-       "x": 935,
-       "y": 1692,
-       "w": 330,
        "h": 54
       },
       "position": "lower"
@@ -919,15 +875,15 @@
      },
      {
       "ref": "i19",
-      "note": "SBI Foundation logo in the partners carousel",
+      "note": "Museo Camera logo, first of a rotating row of partner logos",
       "valid": true,
       "kind": "image",
       "y": 9989,
       "box": {
-       "x": -177,
+       "x": 234,
        "y": 9989,
-       "w": 300,
-       "h": 95
+       "w": 225,
+       "h": 225
       },
       "position": "lower"
      }
@@ -938,20 +894,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b26",
-      "quote": "in partnership with India Habitat Centre, Habitat Learning Centre and NIIT Foundation",
-      "valid": true,
-      "kind": "text",
-      "y": 3323,
-      "box": {
-       "x": 730,
-       "y": 3323,
-       "w": 628,
-       "h": 168
-      },
-      "position": "lower"
-     },
      {
       "ref": "b57",
       "quote": "Partners and Supporters",
@@ -967,16 +909,30 @@
       "position": "lower"
      },
      {
-      "ref": "i19",
-      "note": "SBI Foundation logo in a partner logo carousel with Museo Camera, LetzDream Foundation, Andaz and others",
+      "ref": "i20",
+      "note": "LetzDream Foundation logo in the partners carousel",
       "valid": true,
       "kind": "image",
       "y": 9989,
       "box": {
-       "x": -177,
+       "x": 590,
        "y": 9989,
-       "w": 300,
-       "h": 95
+       "w": 260,
+       "h": 160
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i21",
+      "note": "Andaz Hotels & Resorts logo in the partners carousel",
+      "valid": true,
+      "kind": "image",
+      "y": 9989,
+      "box": {
+       "x": 1021,
+       "y": 9989,
+       "w": 145,
+       "h": 54
       },
       "position": "lower"
      }
@@ -1007,7 +963,7 @@
       "position": "lower"
      },
      {
-      "ref": "i24",
+      "ref": "i22",
       "note": "GuideStar India accreditation logo",
       "valid": true,
       "kind": "image",
@@ -1017,6 +973,20 @@
        "y": 10512,
        "w": 300,
        "h": 69
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i23",
+      "note": "Charities Aid Foundation India logo",
+      "valid": true,
+      "kind": "image",
+      "y": 10512,
+      "box": {
+       "x": 580,
+       "y": 10512,
+       "w": 280,
+       "h": 80
       },
       "position": "lower"
      }
@@ -1042,22 +1012,8 @@
       "position": "lower"
      },
      {
-      "ref": "b58",
-      "quote": "Accreditations for Shiksha",
-      "valid": true,
-      "kind": "text",
-      "y": 10408,
-      "box": {
-       "x": 496,
-       "y": 10408,
-       "w": 448,
-       "h": 53
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i24",
-      "note": "GuideStar India logo in the accreditations carousel",
+      "ref": "i22",
+      "note": "GuideStar India seal under 'Accreditations for Shiksha'",
       "valid": true,
       "kind": "image",
       "y": 10512,
@@ -1126,20 +1082,6 @@
        "y": 15,
        "w": 137,
        "h": 58
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l5",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "link",
-      "y": 21,
-      "box": {
-       "x": 1017,
-       "y": 21,
-       "w": 91,
-       "h": 46
       },
       "position": "first_screen"
      }
@@ -1275,20 +1217,6 @@
        "h": 58
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "hero is a video with no button; light-blue filled 'Donate' button top right of the header",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1315,6 +1243,20 @@
        "h": 58
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l4",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 21,
+      "box": {
+       "x": 889,
+       "y": 21,
+       "w": 128,
+       "h": 46
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1337,18 +1279,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b12",
-      "quote": "Our Impact",
+      "ref": "l4",
+      "quote": "Financials",
       "valid": true,
-      "kind": "text",
-      "y": 1273,
+      "kind": "link",
+      "y": 21,
       "box": {
-       "x": 626,
-       "y": 1273,
-       "w": 189,
-       "h": 53
+       "x": 889,
+       "y": 21,
+       "w": 128,
+       "h": 46
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1442,8 +1384,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "embedded video of schoolchildren in a classroom with a caption, fills the first screen",
+      "ref": "i26",
+      "note": "embedded video player filling the first screen, showing schoolchildren in a classroom with a subtitle",
       "valid": true,
       "kind": "image",
       "y": 119,
@@ -1462,8 +1404,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "near full-width embedded video 'Shiksha Trust School video' filling the first screen below the header",
+      "ref": "i26",
+      "note": "full-width video 'Shiksha Trust School video' filling the first screen below the header",
       "valid": true,
       "kind": "image",
       "y": 119,
@@ -1486,16 +1428,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "close-up of girls and boys in school uniforms sitting at desks",
+      "ref": "s0",
+      "note": "close-up of girls in school uniform looking up in a classroom",
       "valid": true,
-      "kind": "image",
-      "y": 119,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 10,
-       "y": 119,
-       "w": 1420,
-       "h": 799
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1507,7 +1449,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "video frame of schoolgirls in red uniforms seated at classroom desks, looking up",
+      "note": "schoolgirls in uniform at desks in a classroom, filling the hero video frame",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1530,29 +1472,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "video of children in a classroom",
-      "valid": true,
-      "kind": "image",
-      "y": 119,
-      "box": {
-       "x": 10,
-       "y": 119,
-       "w": 1420,
-       "h": 799
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i28",
-      "note": "hero video showing schoolchildren in a classroom",
+      "ref": "i26",
+      "note": "video of schoolchildren in class",
       "valid": true,
       "kind": "image",
       "y": 119,
@@ -1565,16 +1486,51 @@
       "position": "first_screen"
      },
      {
-      "ref": "i11",
-      "note": "group of young vocational trainees standing outdoors",
+      "ref": "i9",
+      "note": "boys running at a centre",
       "valid": true,
       "kind": "image",
-      "y": 3159,
+      "y": 2144,
       "box": {
        "x": 10,
-       "y": 3159,
+       "y": 2144,
        "w": 700,
-       "h": 525
+       "h": 467
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i26",
+      "note": "video frame of children in a classroom",
+      "valid": true,
+      "kind": "image",
+      "y": 119,
+      "box": {
+       "x": 10,
+       "y": 119,
+       "w": 1420,
+       "h": 799
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i9",
+      "note": "boys in school uniform running on a field",
+      "valid": true,
+      "kind": "image",
+      "y": 2144,
+      "box": {
+       "x": 10,
+       "y": 2144,
+       "w": 700,
+       "h": 467
       },
       "position": "lower"
      }
@@ -1591,7 +1547,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i28",
+      "ref": "i26",
       "note": "young schoolchildren in the hero video",
       "valid": true,
       "kind": "image",
@@ -1612,8 +1568,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i28",
-      "note": "girls of about eight to ten in school uniform at desks",
+      "ref": "i26",
+      "note": "young girls in school uniform at desks, appearing under 13",
       "valid": true,
       "kind": "image",
       "y": 119,
@@ -1626,16 +1582,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "i13",
-      "note": "three schoolgirls beside a science-fair model",
+      "ref": "i9",
+      "note": "young boys running at a sports event",
       "valid": true,
       "kind": "image",
-      "y": 4583,
+      "y": 2144,
       "box": {
-       "x": 179,
-       "y": 4583,
-       "w": 512,
-       "h": 482
+       "x": 10,
+       "y": 2144,
+       "w": 700,
+       "h": 467
       },
       "position": "lower"
      }
@@ -1667,20 +1623,19 @@
  },
  "observations": {
   "coder_a": [
-   "No text headline on the first screen: the message is a subtitle burned into an embedded video, so the first screen is video plus nav only.",
-   "Long scroll of event updates (science fair, sports day, Independence Day, farewell, photography workshop) shows daily school life instead of impact data.",
-   "A dedicated 'Shiksha's response to the Pandemic' section reports past crisis response with a four-part layout.",
-   "Accreditation logos (GuideStar India, CAF India, GlobalGiving) are shown in a separate carousel from partners, plus a UN Global Compact badge.",
-   "Footer note says the site is run by volunteers; copyright reads 2022 and some content is dated.",
-   "Vision and mission appear as stacked labelled statements before an icon-based impact grid."
+   "No headline text block on the first screen; the message is a subtitle burned into the hero video, and the first screen has no hero button.",
+   "Very long scrolling page that works as a running newsletter: activity updates (science fair, sports day, farewell, photography workshop) dominate.",
+   "Stats icons row ('Our Impact') mixes inputs, outputs and outcomes in one block.",
+   "Credibility is shown through accreditation logos (GuideStar India, CAF India, GlobalGiving), a CSR award and a UN Global Compact endorser badge.",
+   "Footer notes the site is 'managed and maintained by volunteers' and shows a 2022 copyright; a stray archive.org link sits in the body text."
   ],
   "coder_b": [
-   "Much of the page reads like a school event diary ('Activities update': science fair, sports day, Independence Day, class 8 farewell, photography workshop), and a pandemic-response section is still on the page years later.",
-   "Compliance and alignment signals that no code captures: a 'We support' UN Global Compact badge, an SDG #4 alignment line, and a section of accreditation logos (GuideStar India, CAF India, GlobalGiving).",
-   "A corporate CSR project (SBI Foundation) gets a block written like a CSR report, listing the indicators met and naming the funder's CEO who opened the project.",
-   "Headline judgement: the hero is a video, and the only prominent first-screen text is a subtitle burned into the frame; coded that as the headline from s0.",
-   "Scope note: the trust calls its centres 'our schools', but the homepage is the NGO's, covering scholarships and vocational training too, so coded in scope.",
-   "The footer says the site is 'managed and maintained by volunteers'; a stray comma link in the vocational-training text points to an archived 'online-casino-facts' page."
+   "Most of the long page is a dated activity log (science fair, sports day, Independence Day, class 8 farewell, photography workshop exhibition), so the homepage reads like a school newsletter.",
+   "The organisation frames its work against global frameworks: a UN SDG 4 statement (b19) and a large 'We support UN Global Compact' logo with its ten principles.",
+   "A COVID-19 pandemic response section (tablets, rations, vaccinations via a sister non-profit) is still on the homepage.",
+   "Link l9, a comma inside the vocational training paragraph, points to an archived 'online-casino-facts' page: an injected spam link.",
+   "The only first-screen text is the caption burned into the hero video, which I coded as the headline. Scope was borderline because Shiksha runs two free education centres; I counted it as an NGO because of its scholarships, vocational training and relief work.",
+   "The footer says the site is 'managed and maintained by volunteers'."
   ]
  },
  "models": {

@@ -1,7 +1,10 @@
 {
-  "site_id": "livinggoods",
-  "model": "Claude Opus",
-  "decisions": {
-    "ratings_awards": {"choice": "B", "reason": "i14 and i15 in the 'We Keep Good Company' row (b62-b63, 'partners and awards below') load as a Candid Platinum Transparency 2024 seal and a Charity Navigator Four-Star badge (checked from the image files p1/p5); the capture missed them only because they lazy-load."}
+ "site_id": "livinggoods",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "ratings_awards": {
+   "choice": "A",
+   "reason": "b63 only mentions awards and the logo row i14 is blank in s3, so no award or seal is visible; the footer link l35 leads to an awards page only."
   }
+ }
 }

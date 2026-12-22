@@ -6,7 +6,7 @@
 - meta description: Guts UK's vision is a world where digestive conditions are better understood, better treated and everyone who lives with one gets the support they need.
 - html lang: en-GB
 - page height: 3726 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:04+00:00
+- captured: 2026-12-22T04:00:31+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/gutscharity/seg/)

@@ -1,0 +1,83 @@
+{
+  "site_id": "ncpc",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded crime-prevention charity: b16 says it keeps Americans safe through public education campaigns and community work, with a Donate button (l1)."},
+  "codes": {
+    "headline": {"value": "National Crime Prevention Council", "evidence": [{"ref": "b15", "quote": "National Crime Prevention Council"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "through resources, award-winning public education campaigns, and community level work"},
+      {"ref": "b22", "quote": "educates and empowers the next generation of consumers to make informed purchasing choices through PSAs, a YouTube series, games, educational material"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "has kept American’s safe"},
+      {"ref": "b25", "quote": "killing Americans at an unprecedented rate"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b15", "quote": "National Crime Prevention Council"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "For three generations, McGruff the Crime Dog® has kept American’s safe"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "McGruff the Crime Dog® has kept American’s safe through resources, award-winning public education campaigns, and community level work"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "award-winning public education campaigns"},
+      {"ref": "b22", "quote": "The award-winning Go For Real™ campaign"}
+    ]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "DONATE"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "Watch Video", "evidence": [
+      {"ref": "l16", "quote": "WATCH VIDEO"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "name headline, McGruff mascot and a Watch Video button; menu offers programs, newsroom, shop and podcast to the public"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [
+      {"ref": "l35", "quote": "Leadership"}
+    ]},
+    "hero_media": {"value": "illustration", "evidence": [
+      {"ref": "i2", "note": "3D-rendered McGruff the Crime Dog giving a thumbs up on a graphic circle background, right half of the hero"}
+    ]},
+    "hero_subject": {"value": "place", "evidence": [
+      {"ref": "i2", "note": "animated dog mascot in a trench coat; depicts an animal character, no people"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i15", "note": "photo of police officers sitting on steps with children and teenagers"},
+      {"ref": "i17", "note": "Lives Project graphic with portrait photos of young men"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i15", "note": "a young girl on an officer's back and a boy of about ten among the group"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The brand mascot (McGruff the Crime Dog) carries the hero, the headline paragraph and the shop; the organisation speaks through a character rather than people it serves.",
+    "A merchandise shop section (youth tee, dad hat, 'Shop Now') takes a full band of the homepage, and 'McGruff Shop' sits in the main menu.",
+    "'Corporate Sponsors' is a top-bar button beside Donate, an explicit sponsor-recruitment ask that no code captures.",
+    "'award-winning' is claimed twice with no award named; coded ratings_awards true on the literal definition, but it is a self-description, not a displayed award.",
+    "The Fighting Fentanyl block links off-site to a partner memorial project (a digital remembrance quilt of victims' photos).",
+    "Registered-mark symbols (®, ™) on slogans and campaign names recur across the page, a trademark-conscious brand voice."
+  ]
+}

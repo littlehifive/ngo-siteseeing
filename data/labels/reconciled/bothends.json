@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy NGO: b11 says it strengthens and connects civil society actors and tackles systems that cause environmental injustice."
+   "reason": "Advocacy and partnership NGO: b11 says it strengthens and connects civil society actors and works with 500+ partner organisations on environmental justice; its main work is for people outside any membership.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Advocacy NGO: b11 says it strengthens and connects civil society actors and tackles the systems that cause environmental injustice; grantmaking appears only as one programme (b34), not its main work."
+   "reason": "Environmental justice advocacy NGO working with partner groups: b11 'We strengthen and connect civil society actors globally to bring about an environmentally just world'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -94,24 +96,9 @@
   "says_what": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b11",
-      "quote": "We strengthen and connect civil society actors globally",
-      "valid": true,
-      "kind": "text",
-      "y": 400,
-      "box": {
-       "x": 213,
-       "y": 400,
-       "w": 1015,
-       "h": 172
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -119,23 +106,25 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "says_where": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b24",
-      "quote": "Mother Nature Cambodia",
+      "ref": "b28",
+      "quote": "Uganda",
       "valid": true,
       "kind": "text",
-      "y": 2191,
+      "y": 2204,
       "box": {
-       "x": 100,
-       "y": 2191,
-       "w": 354,
-       "h": 98
+       "x": 960,
+       "y": 2204,
+       "w": 347,
+       "h": 162
       },
       "position": "lower"
      }
@@ -187,6 +176,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b11",
+      "quote": "Both ENDS envisions an environmentally just world",
+      "valid": true,
+      "kind": "text",
+      "y": 400,
+      "box": {
+       "x": 213,
+       "y": 400,
+       "w": 1015,
+       "h": 172
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b36",
       "quote": "Our mission",
       "valid": true,
@@ -199,24 +202,10 @@
        "h": 19
       },
       "position": "one_click"
-     },
-     {
-      "ref": "b37",
-      "quote": "Both ENDS envisions an environmentally just world",
-      "valid": true,
-      "kind": "text",
-      "y": 3248,
-      "box": {
-       "x": 90,
-       "y": 3248,
-       "w": 283,
-       "h": 197
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -248,20 +237,6 @@
        "h": 19
       },
       "position": "one_click"
-     },
-     {
-      "ref": "b37",
-      "quote": "Both ENDS envisions an environmentally just world",
-      "valid": true,
-      "kind": "text",
-      "y": 3248,
-      "box": {
-       "x": 90,
-       "y": 3248,
-       "w": 283,
-       "h": 197
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -306,20 +281,6 @@
        "y": 104,
        "w": 796,
        "h": 72
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b11",
-      "quote": "Both ENDS envisions an environmentally just world",
-      "valid": true,
-      "kind": "text",
-      "y": 400,
-      "box": {
-       "x": 213,
-       "y": 400,
-       "w": 1015,
-       "h": 172
       },
       "position": "first_screen"
      }
@@ -536,54 +497,17 @@
   "partner_logos": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
-  },
-  "ratings_awards": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
     "evidence": [
      {
-      "ref": "i24",
-      "note": "Partos 9001 quality certification logo in the footer",
+      "ref": "i21",
+      "note": "Nationale Postcode Loterij logo in footer",
       "valid": true,
       "kind": "image",
       "y": 3504,
       "box": {
-       "x": 1204,
+       "x": 800,
        "y": 3504,
-       "w": 146,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i23",
-      "note": "ISO 9001 certification logo in the footer",
-      "valid": true,
-      "kind": "image",
-      "y": 3504,
-      "box": {
-       "x": 1107,
-       "y": 3504,
-       "w": 74,
+       "w": 285,
        "h": 55
       },
       "position": "lower"
@@ -592,7 +516,105 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i21",
+      "note": "Nationale Postcode Loterij funder logo in the footer, linking to the lottery's page for Both ENDS",
+      "valid": true,
+      "kind": "image",
+      "y": 3504,
+      "box": {
+       "x": 800,
+       "y": 3504,
+       "w": 285,
+       "h": 55
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l39",
+      "quote": "ISO 9001",
+      "valid": true,
+      "kind": "link",
+      "y": 3545,
+      "box": {
+       "x": 1107,
+       "y": 3545,
+       "w": 74,
+       "h": 17
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l40",
+      "quote": "Partos 9001",
+      "valid": true,
+      "kind": "link",
+      "y": 3545,
+      "box": {
+       "x": 1204,
+       "y": 3545,
+       "w": 146,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l39",
+      "quote": "ISO 9001",
+      "valid": true,
+      "kind": "link",
+      "y": 3545,
+      "box": {
+       "x": 1107,
+       "y": 3545,
+       "w": 74,
+       "h": 17
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l40",
+      "quote": "Partos 9001",
+      "valid": true,
+      "kind": "link",
+      "y": 3545,
+      "box": {
+       "x": 1204,
+       "y": 3545,
+       "w": 146,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "press": {
    "coder_a": {
@@ -633,16 +655,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "Support us",
+      "ref": "l6",
+      "quote": "SUPPORT US",
       "valid": true,
-      "kind": "text",
-      "y": 63,
+      "kind": "link",
+      "y": 59,
       "box": {
-       "x": 1010,
-       "y": 63,
-       "w": 98,
-       "h": 18
+       "x": 995,
+       "y": 59,
+       "w": 128,
+       "h": 26
       },
       "position": "first_screen"
      }
@@ -775,16 +797,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "About us",
+      "ref": "l11",
+      "quote": "ABOUT US",
       "valid": true,
-      "kind": "text",
-      "y": 602,
+      "kind": "link",
+      "y": 596,
       "box": {
-       "x": 671,
-       "y": 602,
-       "w": 98,
-       "h": 22
+       "x": 649,
+       "y": 596,
+       "w": 142,
+       "h": 34
       },
       "position": "first_screen"
      }
@@ -808,20 +830,6 @@
        "h": 34
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "filled red 'ABOUT US' button centred under the intro paragraph; the only button in the hero",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
@@ -836,18 +844,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "What's new at Both ENDS?",
+      "ref": "b11",
+      "quote": "collaborate with more than 500 partner organisations worldwide",
       "valid": true,
       "kind": "text",
-      "y": 1758,
+      "y": 400,
       "box": {
-       "x": 90,
-       "y": 1758,
-       "w": 771,
-       "h": 56
+       "x": 213,
+       "y": 400,
+       "w": 1015,
+       "h": 172
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
       "ref": "b13",
@@ -884,23 +892,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b22",
-      "quote": "Below you will find the latest news, updates, blogs from our staff, the most recent publications and upcoming events.",
+      "ref": "l4",
+      "quote": "COOPERATION",
       "valid": true,
-      "kind": "text",
-      "y": 1758,
+      "kind": "link",
+      "y": 54,
       "box": {
-       "x": 90,
-       "y": 1758,
-       "w": 771,
-       "h": 56
+       "x": 635,
+       "y": 54,
+       "w": 163,
+       "h": 36
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -958,28 +967,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "wide banner photo of a group of people seated under a tree by a river",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "photo"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "i4",
-      "note": "full-width banner photo of a group seated on benches under a large tree by a river, with the headline over it",
+      "note": "wide photo strip of people meeting under a tree by a river",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -994,16 +983,12 @@
     ],
     "value": "photo"
    },
-   "status": "agreed",
-   "value": "photo"
-  },
-  "hero_subject": {
-   "coder_a": {
+   "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "community group gathered outdoors by a river",
+      "note": "photo banner fills only about a quarter of the first screen (y 90 to 340); the rest is the mission paragraph and a section heading on white",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1016,14 +1001,37 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "text"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "group gathered in an outdoor meeting, roles unclear",
+      "valid": true,
+      "kind": "image",
+      "y": 90,
+      "box": {
+       "x": 0,
+       "y": 90,
+       "w": 1440,
+       "h": 250
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "i4",
-      "note": "a gathering of some thirty adults meeting outdoors under a tree",
+      "note": "banner photo of a group of people gathered at benches under a large tree by a river, a community meeting",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -1046,7 +1054,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "banner photo of people gathered under a tree",
+      "note": "group of people sitting at tables under a large tree beside a river",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -1067,7 +1075,7 @@
     "evidence": [
      {
       "ref": "i4",
-      "note": "group of adults meeting under a tree",
+      "note": "banner photo of a group meeting under a tree",
       "valid": true,
       "kind": "image",
       "y": 90,
@@ -1080,27 +1088,13 @@
       "position": "first_screen"
      },
      {
-      "ref": "i6",
-      "note": "market vendors with produce, dossier tile",
+      "ref": "i5",
+      "note": "market traders in Uganda, dossier thumbnail",
       "valid": true,
       "kind": "image",
       "y": 814,
       "box": {
        "x": 100,
-       "y": 814,
-       "w": 380,
-       "h": 238
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i8",
-      "note": "man installing a solar water pump with onlookers",
-      "valid": true,
-      "kind": "image",
-      "y": 814,
-      "box": {
-       "x": 960,
        "y": 814,
        "w": 380,
        "h": 238
@@ -1118,45 +1112,16 @@
   "children_pictured": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i8",
-      "note": "photo of solar water pump with children at right edge",
-      "valid": true,
-      "kind": "image",
-      "y": 814,
-      "box": {
-       "x": 960,
-       "y": 814,
-       "w": 380,
-       "h": 238
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i6",
-      "note": "small child seated among market women",
-      "valid": true,
-      "kind": "image",
-      "y": 814,
-      "box": {
-       "x": 100,
-       "y": 814,
-       "w": 380,
-       "h": 238
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i8",
-      "note": "children standing behind the solar pump",
+      "ref": "i7",
+      "note": "two young boys standing beside a solar panel, dossier thumbnail at the bottom of the first screen",
       "valid": true,
       "kind": "image",
       "y": 814,
@@ -1172,9 +1137,7 @@
     "present": true,
     "position": "first_screen"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "status": "dispute"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1196,23 +1159,22 @@
  },
  "observations": {
   "coder_a": [
-   "No donation form or button; 'Support us' sits in the nav styled as a pill, and the page reads as news and policy output (dossiers, publications, blogs).",
-   "Footer shows Postcode Loterij, ISO 9001, Partos 9001 and ANBI marks; coded neither partner_logos nor ratings_awards (one funder logo, rest certifications).",
-   "Content is organised by 'dossiers' (policy themes) rather than by beneficiaries or programmes.",
-   "Every latest-news item is a policy piece; no individual stories or reach numbers except the '500 partner organisations'.",
-   "Mission appears only in the footer; first-screen text is a vision sentence using 'envisions'."
+   "The long mission paragraph is on the first screen, repeated word for word in the footer under 'Our mission'.",
+   "Work is organised as 'dossiers' (policy themes) rather than programmes or countries, and the news feed is mostly blogs and publications with download buttons.",
+   "Quality and governance seals (ISO 9001, Partos 9001, ANBI) sit next to a Postcode Lottery logo in the footer.",
+   "Nav button 'Support us' is styled as a pill but its target page is not visible, so donate_ask rests on the label.",
+   "Hero banner is a short low-resolution photo strip behind the slogan, with the menu overlaid on a red gradient."
   ],
   "coder_b": [
-   "The organisation describes its work only in abstract verbs ('strengthen and connect civil society actors', 'promote environmentally just practices', 'tackle the systems'); I coded says_what false. Concrete work (a small grants fund, a mining case study, COP31) shows up only in publication and news teasers.",
-   "Thematic 'dossiers' are the main content block below the intro, framing the organisation by policy themes rather than programmes or places.",
-   "Publications have direct PDF 'Download' buttons on the homepage, a research-output emphasis aimed at policy readers.",
-   "Footer row mixes a funder logo (Nationale Postcode Loterij), quality certifications (ISO 9001, Partos 9001) and the Dutch ANBI tax status; I coded the single funder logo as not a partner group and the 9001 certifications as seals, but the codebook does not say whether quality-management certifications count.",
-   "A news item reports an award to a partner organisation (Mother Nature Cambodia), not to Both ENDS; partners' awards have no code.",
-   "Language switchers (EN/NL flags plus Google Translate) sit in the header."
+   "Thematic 'dossiers' (trade and investment, energy transition) take the place of programme descriptions; the organisation presents itself through policy themes and publications rather than activities.",
+   "The 'Latest' grid mixes news, staff blogs and downloadable research reports, with a 'Download' button on publications, a knowledge-broker style.",
+   "The tagline 'Connecting people for change' appears in the logo and as the headline, and the mission paragraph is repeated word for word in the footer.",
+   "says_who rests on 'civil society actors', a broad kind of organisation; says_what is false because the self-description uses abstract verbs ('strengthen and connect', 'promote ... practices and processes').",
+   "A partner's award (Mother Nature Cambodia's Human Rights Tulip) is the top news item, putting partners' achievements first."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

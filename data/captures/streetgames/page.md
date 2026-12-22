@@ -6,7 +6,7 @@
 - meta description: StreetGames is a UK charity on a mission to bring sport to young people’s doorsteps.
 - html lang: en-GB
 - page height: 7136 px (first screen is y < 900)
-- captured: 2026-12-22T00:07:16+00:00
+- captured: 2026-12-22T04:08:22+00:00
 
 ## Segments (screenshots in data/raw/streetgames/seg/)
 
@@ -36,11 +36,11 @@ b10 | y=1199 | 18px main | Sport makes young people safer, happier, and healthie
 b11 | y=1329 | 18px main | We believe every young person deserves a chance to participate. We need your support to transform this system and change lives.
 b12 | y=1152 | 36px h2 main | WHEN SPORT IS A PRIVILEGE, YOUNG PEOPLE LOSE OUT. WE FIGHT FOR ACCESS AND UNLOCK OPPORTUNITY ACROSS THE UK.
 b13 | y=1656 | 36px h2 main | We’re on a mission to bring sport to young people’s doorsteps. How Will You Play Your Part?
-b14 | y=2086 | 28px h3 main ->l6 | Partner
-b15 | y=2127 | 28px h3 main ->l6 | with us
-b16 | y=2035 | 28px h3 main ->l7 | Young
-b17 | y=2075 | 28px h3 main ->l7 | people
-b18 | y=2106 | 28px h3 main ->l8 | Support us
+b14 | y=2088 | 28px h3 main ->l6 | Partner
+b15 | y=2129 | 28px h3 main ->l6 | with us
+b16 | y=2038 | 28px h3 main ->l7 | Young
+b17 | y=2078 | 28px h3 main ->l7 | people
+b18 | y=2101 | 28px h3 main ->l8 | Support us
 b19 | y=2449 | 36px h2 main | The lessons taught in sport, and the attitudes gained through sport have really set me up personally and professionally.
 b20 | y=2748 | 18px main | The StreetGames 2025/26 Impact Report is our annual report of the difference access to sport and physical activity has made to the lives of young people living in low-income, under-served communities across the UK.
 b21 | y=2879 | 18px main ->l9 | Find out more
@@ -188,6 +188,5 @@ i13 | y=5728 | 179x135 | main img | Sport Wales Logo | sport-wales-logo_full-col
 i14 | y=5728 | 179x135 | main img | (no alt) | TeamGBLogo-768x512-1-aspect-ratio-348-490.avif
 i15 | y=5728 | 179x135 | main img | (no alt) | Pears_Logo_COLOUR-1-aspect-ratio-1603-794-1024x507.png
 i16 | y=5728 | 179x135 | main img | City Bridge Foundation | CityBridgeFoundation_Logo_Horizontal_BlackColour.png
-i17 | y=5728 | 179x135 | main img | Comic Relief Logo | Comic_Relief_logo.svg-1024x1024.png
-i18 | y=6777 | 139x140 | footer img | StreetGames logo | white-logo.svg
-i19 | y=6957 | 139x40 | footer img ->l26 | Fundraising Regulator badge with validation link | white
+i17 | y=6777 | 139x140 | footer img | StreetGames logo | white-logo.svg
+i18 | y=6957 | 139x40 | footer img ->l26 | Fundraising Regulator badge with validation link | white

@@ -1,50 +1,235 @@
 {
-  "site_id": "tamerinst",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b16 and the programme list show reading campaigns, youth and child protection work in Palestine."},
-  "codes": {
-    "headline": {"value": "Tamer Institute for Community Education", "evidence": [{"ref": "b12", "quote": "Tamer Institute for"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": false, "evidence": []},
-    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "Palestinian"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b12", "quote": "Tamer Institute for"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l13", "quote": "Donate Now"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b47", "quote": "Join our newsletter"}]},
-    "primary_cta": {"value": "learn", "label": "LEARN MORE", "evidence": [{"ref": "l12", "quote": "LEARN MORE"}]},
-    "primary_audience": {"value": "general", "evidence": [{"ref": "b31", "quote": "Events & Activites"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "illustration", "evidence": [{"ref": "s0", "note": "cream background with large red petal-shaped graphics; no photo"}]},
-    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "abstract red shapes and centred title text"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photo of a girl reading a book in front of bookshelves"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "young girl reading"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "tamerinst",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Palestinian community-education NGO: programmes such as Reading Campaigns and Safe Spaces (b20, b23) and children's books point to programme delivery."
+ },
+ "codes": {
+  "headline": {
+   "value": "Tamer Institute forCommunity Education",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Tamer Institute forCommunity Education"
+    }
+   ]
   },
-  "observations": [
-    "First screen has a placeholder subtitle (the organisation name repeated three times) and no description of the work.",
-    "The photo hero with the slogan 'Towards a Free & Safe Palestinian Learning Society' sits below the first screen in a carousel.",
-    "Publications (books, audio, visual) are a major homepage section; the organisation sells its own children's books (menu Books).",
-    "Event teaser frames work around Gaza and psychological distress; the homepage is bilingual (English and Arabic).",
-    "Programme names appear as link labels without descriptions, so says_what is coded false."
-  ]
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b24",
+     "quote": "Voices from Palestine"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Tamer Institute forCommunity Education"
+    }
+   ]
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b15",
+     "quote": "Donate Now"
+    },
+    {
+     "ref": "b8",
+     "quote": "Donate"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b42",
+     "quote": "Join our newsletter"
+    },
+    {
+     "ref": "l37",
+     "quote": "Submit"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "learn",
+   "label": "LEARN MORE",
+   "evidence": [
+    {
+     "ref": "b14",
+     "quote": "LEARN MORE"
+    },
+    {
+     "ref": "b15",
+     "quote": "Donate Now"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "general",
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Tamer Institute forCommunity Education"
+    },
+    {
+     "ref": "b30",
+     "quote": "Events & Activites"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "centred name in large type with two buttons on a cream field with red petal shapes; no photo"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "type and abstract red shapes"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "carousel slide photo of a girl reading a picture book, just below the first screen"
+    },
+    {
+     "ref": "i3",
+     "note": "photo of children seated in a circle on a parachute"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "girl about 8 reading"
+    },
+    {
+     "ref": "i3",
+     "note": "group of children in a circle"
+    }
+   ]
+  },
+  "says_who": {
+   "present": false,
+   "evidence": []
+  },
+  "says_what": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "The hero repeats the organisation name three times: the h1 and a subtitle that reads as a placeholder ('Tamer Institute for Community Education' x3).",
+  "The first screen is pure identity with two buttons; the real message ('Towards a Free & Safe Palestinian Learning Society') is a carousel slide below the fold.",
+  "Cultural production (paper, visual and audio publications, and a book store) is a core offer shown as a row of book covers, not a service or an appeal.",
+  "The event listing is an academic-style dialogue on children's testimonies during the Gaza war; it is the only place the war is named.",
+  "Page is bilingual (ENG/AR switch) and the event poster is in Arabic."
+ ]
 }

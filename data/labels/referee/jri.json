@@ -1,8 +1,14 @@
 {
-  "site_id": "jri",
-  "model": "Claude Opus",
-  "decisions": {
-    "lead_frame": {"choice": "B", "reason": "b15 'Social Justice Resources for Every Journey' and b16 'paths to healing, learning & empowerment' read as a brand slogan with no concrete activity, which fits identity."},
-    "ratings_awards": {"choice": "B", "reason": "i26 (CARF) and i27 (Joint Commission) are healthcare accreditation badges (b112), not a charity rating, transparency seal or award, and are closer to the excluded regulator badges."}
+ "site_id": "jri",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "says_where": {
+   "choice": "B",
+   "reason": "b24 names Bristol County only in the Sheriff's Office's name, not as a place JRI works."
+  },
+  "ev_activity_numbers": {
+   "choice": "B",
+   "reason": "b40/b41 '100+ programs' counts programmes, and the 15,000 is people served, not outputs delivered."
   }
+ }
 }

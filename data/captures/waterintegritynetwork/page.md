@@ -6,7 +6,7 @@
 - meta description: The Water Integrity Network is putting integrity at the heart of water management and the delivery of water and sanitation services.
 - html lang: en
 - page height: 5634 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:54+00:00
+- captured: 2026-12-22T04:10:17+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/waterintegritynetwork/seg/)

@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy coalition (borderline membership body): b18 says its investor members use shareholder engagement to press corporations on social and environmental issues; also takes donations (l15).",
-   "coder_b": "Shareholder-advocacy coalition: b15 says shareholders call corporations to address their impacts on people and planet, and b39 asks for gifts to fund this work. Its members are investors, but it campaigns on social and environmental issues rather than serving a profession or trade."
+   "coder_a": "Faith- and values-based investor coalition doing shareholder advocacy on corporate impacts on people and planet (b15, b27), with a donate button.",
+   "coder_b": "Shareholder-advocacy coalition working for people outside its membership: b15 'Shareholders calling the world's most powerful corporations to address their impacts on people and planet', with a donation appeal (b39)."
   }
  },
  "codes": {
@@ -15,7 +15,7 @@
    "evidence": [
     {
      "ref": "b15",
-     "quote": "Shareholders calling",
+     "quote": "Shareholders callingthe world’s most powerful corporations",
      "kind": "text",
      "box": {
       "x": 72,
@@ -40,13 +40,7 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b18 'a coalition of over 300 global institutional investors' and b34 name institutional investors, a group defined by livelihood, as the members ICCR works with and speaks for.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
@@ -63,16 +57,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b34",
-     "quote": "Membership in ICCR is open to any institutional investor interested in promoting corporate social responsibility.",
+     "ref": "b18",
+     "quote": "a coalition of over 300 global institutional investors",
      "kind": "text",
      "box": {
-      "x": 294,
-      "y": 2691,
-      "w": 492,
-      "h": 50
+      "x": 644,
+      "y": 887,
+      "w": 581,
+      "h": 136
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -82,20 +76,32 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b18",
-     "quote": "have leveraged their role as shareholders to call for improved performance",
+     "ref": "b15",
+     "quote": "Shareholders callingthe world’s most powerful corporations to address their impacts on people and planet.",
      "kind": "text",
      "box": {
-      "x": 644,
-      "y": 887,
-      "w": 581,
-      "h": 136
+      "x": 72,
+      "y": 346,
+      "w": 439,
+      "h": 206
      },
      "position": "first_screen"
     },
     {
+     "ref": "b27",
+     "quote": "pressing corporations to adopt and implement policies and practices",
+     "kind": "text",
+     "box": {
+      "x": 75,
+      "y": 1849,
+      "w": 1289,
+      "h": 79
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b15",
-     "quote": "Shareholders callingthe world’s most powerful corporations to address their impacts on people and planet.",
+     "quote": "Shareholders callingthe world’s most powerful corporations to address their impacts",
      "kind": "text",
      "box": {
       "x": 72,
@@ -137,7 +143,7 @@
    "evidence": [
     {
      "ref": "b15",
-     "quote": "Shareholders calling",
+     "quote": "Shareholders callingthe world’s most powerful corporations to address their impacts on people and planet.",
      "kind": "text",
      "box": {
       "x": 72,
@@ -340,14 +346,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b40",
-     "quote": "Support Us Today",
+     "ref": "b38",
+     "quote": "Help Us Create the Change We Want to See",
      "kind": "text",
      "box": {
-      "x": 98,
-      "y": 3255,
-      "w": 135,
-      "h": 19
+      "x": 63,
+      "y": 2996,
+      "w": 528,
+      "h": 95
      },
      "position": "lower"
     },
@@ -364,26 +370,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b39",
-     "quote": "Your gift supports corporate engagements and research",
+     "ref": "b38",
+     "quote": "Help Us Create the Change We Want to See",
      "kind": "text",
      "box": {
       "x": 63,
-      "y": 3108,
-      "w": 526,
-      "h": 107
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b40",
-     "quote": "Support Us Today",
-     "kind": "text",
-     "box": {
-      "x": 98,
-      "y": 3255,
-      "w": 135,
-      "h": 19
+      "y": 2996,
+      "w": 528,
+      "h": 95
      },
      "position": "lower"
     }
@@ -429,18 +423,6 @@
       "h": 36
      },
      "position": "lower"
-    },
-    {
-     "ref": "b43",
-     "quote": "Subscribe to ICCR's eNewsletter",
-     "kind": "text",
-     "box": {
-      "x": 192,
-      "y": 3554,
-      "w": 434,
-      "h": 18
-     },
-     "position": "lower"
     }
    ]
   },
@@ -450,14 +432,26 @@
    "label": "Join Us!",
    "evidence": [
     {
-     "ref": "l16",
-     "quote": "Join Us!",
-     "kind": "link",
+     "ref": "b16",
+     "quote": "Join us!",
+     "kind": "text",
      "box": {
-      "x": 72,
-      "y": 616,
-      "w": 128,
-      "h": 58
+      "x": 107,
+      "y": 635,
+      "w": 58,
+      "h": 19
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "light teal Join Us! button under the hero headline",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
@@ -481,7 +475,7 @@
    "evidence": [
     {
      "ref": "b34",
-     "quote": "Membership in ICCR is open to any institutional investor",
+     "quote": "Membership in ICCR is open to any institutional investor interested in promoting corporate social responsibility.",
      "kind": "text",
      "box": {
       "x": 294,
@@ -490,6 +484,18 @@
       "h": 50
      },
      "position": "lower"
+    },
+    {
+     "ref": "l16",
+     "quote": "Join Us!",
+     "kind": "link",
+     "box": {
+      "x": 72,
+      "y": 616,
+      "w": 128,
+      "h": 58
+     },
+     "position": "first_screen"
     },
     {
      "ref": "b34",
@@ -578,43 +584,54 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "i3",
-     "note": "right half: black-and-white street photo of Wall Street bull statue next to a red-hand crosswalk signal",
-     "kind": "image",
+     "ref": "s0",
+     "note": "black-and-white photo of the Wall Street bull statue with a red pedestrian signal, right half of screen",
+     "kind": "segment",
      "box": {
-      "x": 600,
-      "y": 123,
-      "w": 840,
-      "h": 671
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "photo of the Wall Street Charging Bull statue beside a red 'don't walk' crossing signal, right half of s0",
-     "kind": "image",
+     "ref": "s0",
+     "note": "photo of the Wall Street Charging Bull beside a red 'don't walk' pedestrian signal fills the right half of the hero",
+     "kind": "segment",
      "box": {
-      "x": 600,
-      "y": 123,
-      "w": 840,
-      "h": 671
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
    ]
   },
   "hero_subject": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "s0 shows a Wall Street street scene with a landmark statue and no people, which fits place better than products or supplies.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "bronze bull statue on a New York street beside a red hand crossing signal",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "people_pictured": {
    "status": "agreed",
@@ -623,7 +640,7 @@
    "evidence": [
     {
      "ref": "i4",
-     "note": "photo of a woman executive with colleagues in the Current Initiatives card",
+     "note": "photo of a businesswoman with glasses in the Current Initiatives card",
      "kind": "image",
      "box": {
       "x": 75,
@@ -634,8 +651,20 @@
      "position": "lower"
     },
     {
+     "ref": "i11",
+     "note": "member collage photo of people",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 2523,
+      "w": 1440,
+      "h": 480
+     },
+     "position": "lower"
+    },
+    {
      "ref": "i4",
-     "note": "news slider thumbnail of a woman in glasses in an office",
+     "note": "woman in glasses in an office, news card thumbnail",
      "kind": "image",
      "box": {
       "x": 75,
@@ -647,7 +676,7 @@
     },
     {
      "ref": "i7",
-     "note": "Advancing Worker Justice card: protesters holding 'Raise America' signs",
+     "note": "workers at a protest holding 'RAISE AMERICA' placards, Advancing Worker Justice card",
      "kind": "image",
      "box": {
       "x": 337,
@@ -659,7 +688,7 @@
     },
     {
      "ref": "i11",
-     "note": "member collage of many adult faces behind the Membership section",
+     "note": "collage of member faces behind the ICCR Membership band",
      "kind": "image",
      "box": {
       "x": 0,
@@ -686,24 +715,24 @@
  },
  "observations": {
   "coder_a": [
-   "The audience is investors and the 'people and planet' beneficiaries are never named; the page sells shareholder leverage on corporations, not services.",
-   "A $6 trillion figure is members' managed assets, not the organisation's own money, so not coded as claim_money.",
-   "Homepage also carries a link to a sister initiative (Investor Alliance for Human Rights) in the top bar.",
-   "Issue cards (climate, worker justice, health equity) work as the programme menu; no individual stories or beneficiary voices anywhere."
+   "Hero image uses a Wall Street bull with a red stop signal as a visual metaphor; no people on the first screen.",
+   "Gives a $6 trillion managed-assets figure for its investor members, not coded as claim_money because it is not the organisation's own money.",
+   "Current Initiatives card carousel is a news feed of press releases on corporate campaigns.",
+   "Menu has a sister-initiative logo (Investor Alliance for Human Rights) beside Donate."
   ],
   "coder_b": [
-   "The main scale claim is the members' financial weight: '$6 trillion in managed assets' belongs to member investors, not to the organisation, so claim_money does not fit. No code captures the size or clout of members.",
-   "The hero photo is symbolic: Wall Street's Charging Bull facing a 'don't walk' signal. It is a visual metaphor for restraining corporations, with no people. Metaphor imagery may recur among advocacy groups.",
-   "Recruiting institutional members ranks equal with donating: the hero button 'Join Us!' and a full Membership section go to institutional membership. primary_cta 'join' groups this with volunteering, and 'partner' might fit better.",
-   "Litigation and policy are presented as tactics ('Policy/Litigation' menu), and a sister initiative's logo (Investor Alliance for Human Rights) sits in the utility nav. No code covers campaign tactics or affiliated brands.",
-   "outcome_claim rests on the button 'Examples Of Our Members’ Impact' (target /our-impact/). This label is not on the listed set ('Impact', 'Results', 'Our impact'), but I counted it because it names impact and goes to the impact page.",
-   "The faith identity appears only in the name ('Interfaith'). No religious content or imagery appears on the homepage."
+   "Scale is expressed through the members' financial weight ('more than $6 trillion in managed assets'); this is not money the organisation raised or spent, so claim_money is false, but the figure does the work of a scale claim.",
+   "The hero relies on a visual metaphor (the Wall Street bull stopped by a 'don't walk' signal) rather than people or places affected.",
+   "The page carries two asks to two audiences: membership for institutional investors in the hero and a donation appeal to individuals lower down ('Your gift supports corporate engagements and research').",
+   "'Policy/Litigation' is a top-level menu item, and a sub-brand ('Investor Alliance for Human Rights, an initiative of ICCR') sits in the utility bar.",
+   "The footer gives a separate postal address to receive checks, an offline giving channel.",
+   "outcome_claim rests on the 'Examples Of Our Members' Impact' button to /our-impact/, which credits the impact to members rather than to ICCR."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy NGO: b30 says it brings torturers to justice and frees people jailed for their opinions."
+   "reason": "National section of a global human rights campaigning movement: b30 says it brings torturers to justice, changes oppressive laws and frees jailed people.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Advocacy NGO (Australian section of Amnesty International): b30 'We bring torturers to justice, change oppressive laws and free people'."
+   "reason": "Human rights advocacy NGO (Australian section of Amnesty): b30 'We bring torturers to justice, change oppressive laws and free people ... jailed for voicing their opinions'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b18",
-      "quote": "Kids in Custody",
+      "quote": "An Open Letter to Kids in Custody",
       "valid": true,
       "kind": "text",
       "y": 677,
@@ -102,7 +104,7 @@
      },
      {
       "ref": "b30",
-      "quote": "people around the world jailed for voicing their opinions",
+      "quote": "free people around the world jailed for voicing their opinions",
       "valid": true,
       "kind": "text",
       "y": 1656,
@@ -128,7 +130,7 @@
     "evidence": [
      {
       "ref": "b30",
-      "quote": "We bring torturers to justice, change oppressive laws",
+      "quote": "We bring torturers to justice, change oppressive laws and free people around the world",
       "valid": true,
       "kind": "text",
       "y": 1656,
@@ -149,7 +151,7 @@
     "evidence": [
      {
       "ref": "b30",
-      "quote": "We bring torturers to justice, change oppressive laws and free people around the world jailed for voicing their opinions.",
+      "quote": "We bring torturers to justice, change oppressive laws and free people around the world jailed for voicing their opinions",
       "valid": true,
       "kind": "text",
       "y": 1656,
@@ -174,61 +176,61 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
-      "quote": "Afghanistan: Taliban must halt forced evictions",
+      "ref": "b1",
+      "quote": "AUSTRALIA",
       "valid": true,
       "kind": "text",
-      "y": 2282,
+      "y": 6,
       "box": {
-       "x": 122,
-       "y": 2282,
-       "w": 320,
-       "h": 114
+       "x": 2,
+       "y": 6,
+       "w": 13,
+       "h": 57
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b35",
-      "quote": "Afghanistan: Taliban must halt forced evictions in Kabul",
+      "ref": "b1",
+      "quote": "AUSTRALIA",
       "valid": true,
       "kind": "text",
-      "y": 2282,
+      "y": 6,
       "box": {
-       "x": 122,
-       "y": 2282,
-       "w": 320,
-       "h": 114
+       "x": 2,
+       "y": 6,
+       "w": 13,
+       "h": 57
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b38",
-      "quote": "Australia",
+      "ref": "b50",
+      "quote": "Amnesty International Australia",
       "valid": true,
       "kind": "text",
-      "y": 2202,
+      "y": 3589,
       "box": {
-       "x": 623,
-       "y": 2202,
-       "w": 54,
-       "h": 16
+       "x": 72,
+       "y": 3589,
+       "w": 1285,
+       "h": 31
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "mission_statement": {
    "coder_a": {
@@ -266,16 +268,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l10",
-      "quote": "DONATE NOW",
+      "ref": "b14",
+      "quote": "Donate now",
       "valid": true,
-      "kind": "link",
-      "y": 742,
+      "kind": "text",
+      "y": 751,
       "box": {
-       "x": 123,
-       "y": 742,
-       "w": 177,
-       "h": 46
+       "x": 145,
+       "y": 751,
+       "w": 111,
+       "h": 29
       },
       "position": "first_screen"
      }
@@ -296,20 +298,6 @@
        "y": 677,
        "w": 300,
        "h": 59
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l10",
-      "quote": "DONATE NOW",
-      "valid": true,
-      "kind": "link",
-      "y": 742,
-      "box": {
-       "x": 123,
-       "y": 742,
-       "w": 177,
-       "h": 46
       },
       "position": "first_screen"
      }
@@ -443,8 +431,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b22",
+      "quote": "Wins",
+      "valid": true,
+      "kind": "text",
+      "y": 847,
+      "box": {
+       "x": 780,
+       "y": 847,
+       "w": 76,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b30",
-      "quote": "free people around the world jailed for voicing their opinions",
+      "quote": "change oppressive laws and free people around the world jailed for voicing their opinions",
       "valid": true,
       "kind": "text",
       "y": 1656,
@@ -458,14 +460,28 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
+      "ref": "b22",
+      "quote": "Wins",
+      "valid": true,
+      "kind": "text",
+      "y": 847,
+      "box": {
+       "x": 780,
+       "y": 847,
+       "w": 76,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b30",
-      "quote": "We bring torturers to justice, change oppressive laws and free people",
+      "quote": "We bring torturers to justice, change oppressive laws and free people around the world jailed",
       "valid": true,
       "kind": "text",
       "y": 1656,
@@ -479,11 +495,11 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "ev_story": {
    "coder_a": {
@@ -684,20 +700,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l10",
-      "quote": "DONATE NOW",
-      "valid": true,
-      "kind": "link",
-      "y": 742,
-      "box": {
-       "x": 123,
-       "y": 742,
-       "w": 177,
-       "h": 46
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l9",
       "quote": "DONATE",
       "valid": true,
@@ -708,6 +710,20 @@
        "y": 0,
        "w": 83,
        "h": 70
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 751,
+      "box": {
+       "x": 145,
+       "y": 751,
+       "w": 111,
+       "h": 29
       },
       "position": "first_screen"
      }
@@ -759,6 +775,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b2",
+      "quote": "Act now",
+      "valid": true,
+      "kind": "text",
+      "y": 27,
+      "box": {
+       "x": 361,
+       "y": 27,
+       "w": 60,
+       "h": 15
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b15",
       "quote": "Add your name",
       "valid": true,
@@ -769,20 +799,6 @@
        "y": 642,
        "w": 117,
        "h": 24
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l3",
-      "quote": "ACT NOW",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 352,
-       "y": 0,
-       "w": 90,
-       "h": 70
       },
       "position": "first_screen"
      }
@@ -851,28 +867,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b49",
-      "quote": "Sign up for emails with Amnesty",
-      "valid": true,
-      "kind": "text",
-      "y": 2971,
-      "box": {
-       "x": 157,
-       "y": 2971,
-       "w": 425,
-       "h": 44
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b49",
+      "ref": "b46",
       "quote": "Sign up for emails with Amnesty",
       "valid": true,
       "kind": "text",
@@ -886,7 +881,42 @@
       "position": "lower"
      },
      {
-      "ref": "l32",
+      "ref": "l29",
+      "quote": "SUBSCRIBE TO US",
+      "valid": true,
+      "kind": "link",
+      "y": 3191,
+      "box": {
+       "x": 522,
+       "y": 3191,
+       "w": 172,
+       "h": 59
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "Sign up for emails with Amnesty",
+      "valid": true,
+      "kind": "text",
+      "y": 2971,
+      "box": {
+       "x": 157,
+       "y": 2971,
+       "w": 425,
+       "h": 44
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l29",
       "quote": "SUBSCRIBE TO US",
       "valid": true,
       "kind": "link",
@@ -912,22 +942,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l10",
-      "quote": "DONATE NOW",
+      "ref": "b14",
+      "quote": "Donate now",
       "valid": true,
-      "kind": "link",
-      "y": 742,
+      "kind": "text",
+      "y": 751,
       "box": {
-       "x": 123,
-       "y": 742,
-       "w": 177,
-       "h": 46
+       "x": 145,
+       "y": 751,
+       "w": 111,
+       "h": 29
       },
       "position": "first_screen"
      }
     ],
     "value": "donate",
-    "label": "DONATE NOW"
+    "label": "Donate now"
    },
    "coder_b": {
     "type": "category",
@@ -952,7 +982,7 @@
    },
    "status": "agreed",
    "value": "donate",
-   "label": "DONATE NOW"
+   "label": "Donate now"
   },
   "primary_audience": {
    "coder_a": {
@@ -973,41 +1003,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
-      "quote": "the generosity and passion of people like you",
-      "valid": true,
-      "kind": "text",
-      "y": 1656,
-      "box": {
-       "x": 336,
-       "y": 1656,
-       "w": 768,
-       "h": 80
-      },
-      "position": "lower"
-     }
-    ],
-    "value": "supporters"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "l3",
-      "quote": "ACT NOW",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 352,
-       "y": 0,
-       "w": 90,
-       "h": 70
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b50",
+      "ref": "b47",
       "quote": "Sign up to email alerts for human rights action.",
       "valid": true,
       "kind": "text",
@@ -1019,6 +1015,26 @@
        "h": 80
       },
       "position": "lower"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero tabs offer a donation, 'Add your name' and an open letter; menu leads with ACT NOW and GET INVOLVED",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "supporters"
@@ -1083,7 +1099,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width hero photo with three selectable campaign slides along the bottom (Owen Chow, Rokiatou Doumbia, Kids Need Better)",
+      "note": "hero slider with three slide tabs along the bottom (Secure justice, Add your name, Kids Need Better); full-bleed black-and-white portrait",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1103,7 +1119,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width hero with three slide tabs along the bottom (Secure justice, Add your name, Kids need better); the active tab is bright, the other two greyed",
+      "note": "full-width black-and-white photo with three slide tabs along the bottom, the first one active",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1112,20 +1128,6 @@
        "y": 0,
        "w": 1440,
        "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i12",
-      "note": "one of three full-width hero backgrounds (i12, i13, i14) at y=0",
-      "valid": true,
-      "kind": "image",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 820
       },
       "position": "first_screen"
      }
@@ -1141,7 +1143,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "black and white portrait of a young man, Owen Chow, in front of a brick wall",
+      "note": "portrait of Owen Chow, a jailed activist the campaign is about, standing against a brick wall",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1161,7 +1163,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "black-and-white photo of a young man (Owen Chow, the jailed activist the slide campaigns for) standing against a brick wall",
+      "note": "Owen Chow, the jailed activist named in the appeal, standing before a brick wall",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1185,7 +1187,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "portrait of Owen Chow in the hero",
+      "note": "black-and-white portrait photo of a young man in the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1196,6 +1198,20 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "story card photo of protesters",
+      "valid": true,
+      "kind": "image",
+      "y": 922,
+      "box": {
+       "x": 1187,
+       "y": 922,
+       "w": 240,
+       "h": 160
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1206,7 +1222,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero photo of Owen Chow standing against a brick wall",
+      "note": "portrait of Owen Chow filling the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1231,20 +1247,6 @@
        "h": 160
       },
       "position": "lower"
-     },
-     {
-      "ref": "i15",
-      "note": "woman in a headscarf and a small child behind a wall",
-      "valid": true,
-      "kind": "image",
-      "y": 820,
-      "box": {
-       "x": 0,
-       "y": 820,
-       "w": 720,
-       "h": 706
-      },
-      "position": "first_screen"
      }
     ],
     "present": true,
@@ -1265,8 +1267,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i15",
-      "note": "photo behind the 'We challenge injustice' slogan: a small child in pink stands beside a woman in a headscarf at the right edge",
+      "ref": "i14",
+      "note": "displacement photo behind the 'We challenge injustice' text: a small child in pink beside an adult, right edge",
       "valid": true,
       "kind": "image",
       "y": 820,
@@ -1304,23 +1306,22 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a three-slide campaign selector, each slide framed as a named individual or campaign with its own label (Secure justice, Add your name, Kids Need Better).",
-   "Only the first slide's donate button is highlighted; the other two slides are dimmed.",
-   "Acknowledgement of Traditional Owners appears in the header and footer.",
-   "'Wins' section presents annual hope stories as articles rather than numbers.",
-   "Large 'Join/Sign in' portal link in the header is a member account entry, not a donation or sign-up ask."
+   "The hero is a three-slide set of named-person campaigns (Owen Chow, Rokiatou Doumbia, an open letter for children in custody), each tied to one action: donate, add your name, read.",
+   "A 'Wins' block and 'The movement works' claim frame successes (letters that gave activists hope, stories of humanity) as proof; the numbers are about supporters, not outcomes.",
+   "The country is built into the header ('AUSTRALIA', a tagline 'Always was, always will be') and an Acknowledgement of Country link, a local-identity element.",
+   "A full-bleed email sign-up closes the page, over a photo of a man looking up while holding a flag.",
+   "A mix of national news and international stories (Afghanistan, Hungary) is shown as the news feed."
   ],
   "coder_b": [
-   "Hero carousel is built around named individuals at risk (Owen Chow, Rokiatou Doumbia), each paired with a different ask (donate, add your name, open letter); the person's case is the ask.",
-   "A 'Wins' section heading sits on the first screen over story teasers; a section explicitly labelled as wins or victories is a success-framing device the codebook only catches if an outcome is spelled out.",
-   "The slogan directly addresses the visitor as an equal ('stand for equality, freedom and justice with people just like you'), framing supporters and rights-holders as the same group.",
-   "Acknowledgement of Country banner beside the logo ('Always was always will be') and a footer warning about images of deceased people are local cultural-protocol signals no code captures.",
-   "A member portal ('Join/Sign in') sits in the header, signalling a membership model not captured by the ask codes.",
-   "says_where relies on news teasers and region tags (Afghanistan, Australia); the 'AUSTRALIA' label in the logo was not counted as a place of work."
+   "A 'Wins' section of success stories sits right at the fold, before any news.",
+   "Peer framing addresses the visitor as part of the movement ('people just like you', '10 million people strong, the movement works').",
+   "Acknowledgement of Country and an 'Always was, always will be' badge under the logo, plus a warning about images of deceased people.",
+   "The hero carousel exposes three parallel asks at once (donate, add your name, open letter) as slide tabs.",
+   "A members' portal ('Join/Sign in') sits in the header beside Donate."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

@@ -5,9 +5,9 @@
 - title: HOPE '87 – Hundreds of Original Projects for Employment
 - html lang: en-US
 - page height: 3450 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:26+00:00
+- captured: 2026-12-22T04:00:57+00:00
 - a cookie notice or site chooser was dismissed before capture
-- 39 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 32 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/hope87/seg/)
 
@@ -149,4 +149,4 @@ i3 | y=1195 | 480x540 | main img | (no alt) | V2.png
 i4 | y=1195 | 480x540 | main img | (no alt) | IMG-20260208-WA0060-600x800.jpg
 i5 | y=2353 | 720x720 | main img ->l31 | 📊 HOPE’87 conducted a 3-day training on “Establishing Practical & Participatory MEL Systems” for 07 NPO partners under the BeST project, funded by @minbz the Dutch Ministry of Foreign Affairs. The tr | 702280430_18177396067396055_1207574182051846846_nfull.webp
 i6 | y=3234 | 108x108 | footer img | (no alt) | guetesiegel_hope87.png
-i7 | y=103 | 1440x807 | main background | (no alt) | IMG_20210827_164013_0.jpeg
+i7 | y=103 | 1440x807 | main background | (no alt) | 11.png

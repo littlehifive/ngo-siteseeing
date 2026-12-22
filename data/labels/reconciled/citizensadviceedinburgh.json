@@ -1,0 +1,1374 @@
+{
+ "site_id": "citizensadviceedinburgh",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery charity: b39 'We provide general advice on any issue brought to us' through volunteer-run bureaux.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Local advice charity delivering free services to the public: b9 'Your free, confidential, independent and impartial advice' and b39 'We provide general advice on any issue brought to us'.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Welcome to Citizens Advice",
+      "valid": true,
+      "kind": "text",
+      "y": 350,
+      "box": {
+       "x": 671,
+       "y": 350,
+       "w": 640,
+       "h": 58
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 671,
+       "y": 392,
+       "w": 640,
+       "h": 151
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Welcome to Citizens Advice Edinburgh",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Welcome to Citizens Advice Edinburgh",
+      "span": [
+       "b7",
+       "b8"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 350,
+      "box": {
+       "x": 671,
+       "y": 350,
+       "w": 640,
+       "h": 193
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Welcome to Citizens Advice Edinburgh",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Welcome to Citizens Advice Edinburgh"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "help over 13,000 local citizens",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 37,
+       "y": 5094,
+       "w": 374,
+       "h": 163
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "We provide general advice on any issue brought to us",
+      "valid": true,
+      "kind": "text",
+      "y": 3926,
+      "box": {
+       "x": 783,
+       "y": 3926,
+       "w": 551,
+       "h": 77
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "We specialize in: Welfare Rights (Benefits), Debt, Budgeting, Housing",
+      "valid": true,
+      "kind": "text",
+      "y": 2892,
+      "box": {
+       "x": 783,
+       "y": 2892,
+       "w": 530,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Your free, confidential, independent and impartial advice",
+      "valid": true,
+      "kind": "text",
+      "y": 550,
+      "box": {
+       "x": 671,
+       "y": 550,
+       "w": 484,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b39",
+      "quote": "We provide general advice on any issue brought to us. We also have specialist advisers in each bureau who provide advice and representation on more complex issues.",
+      "valid": true,
+      "kind": "text",
+      "y": 3926,
+      "box": {
+       "x": 783,
+       "y": 3926,
+       "w": 551,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 671,
+       "y": 392,
+       "w": 640,
+       "h": 151
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 671,
+       "y": 392,
+       "w": 640,
+       "h": 151
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Leith",
+      "valid": true,
+      "kind": "text",
+      "y": 916,
+      "box": {
+       "x": 37,
+       "y": 916,
+       "w": 500,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b41",
+      "quote": "outreach locations across Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 4130,
+      "box": {
+       "x": 783,
+       "y": 4130,
+       "w": 552,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Welcome to Citizens Advice",
+      "valid": true,
+      "kind": "text",
+      "y": 350,
+      "box": {
+       "x": 671,
+       "y": 350,
+       "w": 640,
+       "h": 58
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Your free, confidential, independent and impartial advice",
+      "valid": true,
+      "kind": "text",
+      "y": 550,
+      "box": {
+       "x": 671,
+       "y": 550,
+       "w": 484,
+       "h": 19
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Welcome to Citizens Advice Edinburgh",
+      "span": [
+       "b7",
+       "b8"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 350,
+      "box": {
+       "x": 671,
+       "y": 350,
+       "w": 640,
+       "h": 193
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "help over 13,000 local citizens",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 37,
+       "y": 5094,
+       "w": 374,
+       "h": 163
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "help over 13,000 local citizens"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "Each year volunteers help over 13,000 local citizens",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 37,
+       "y": 5094,
+       "w": 374,
+       "h": 163
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "Each year volunteers help over 13,000 local citizens"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "help over 13,000 local citizens"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b47",
+      "quote": "their training and experience with CAE has been instrumental in finding paid employment or changing career",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 496,
+       "y": 5094,
+       "w": 445,
+       "h": 134
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "contributing over 80,000 hours of service to bureaux in Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 37,
+       "y": 5094,
+       "w": 374,
+       "h": 163
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "NHS Lothian and the Scottish Legal Aid Board",
+      "valid": true,
+      "kind": "text",
+      "y": 4028,
+      "box": {
+       "x": 783,
+       "y": 4028,
+       "w": 561,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "we run outreach projects with a range of partners and funders, such as NHS Lothian and the Scottish Legal Aid Board.",
+      "valid": true,
+      "kind": "text",
+      "y": 4028,
+      "box": {
+       "x": 783,
+       "y": 4028,
+       "w": 561,
+       "h": 77
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "SmartCarbon 'Level 1: Committed' award badge in footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6530,
+      "box": {
+       "x": 409,
+       "y": 6530,
+       "w": 278,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i15",
+      "note": "SmartCarbon 'Level 1: Committed' award badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 6530,
+      "box": {
+       "x": 409,
+       "y": 6530,
+       "w": 278,
+       "h": 70
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "SUPPORT US",
+      "valid": true,
+      "kind": "link",
+      "y": 45,
+      "box": {
+       "x": 964,
+       "y": 45,
+       "w": 106,
+       "h": 32
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b44",
+      "quote": "Make a Donation",
+      "valid": true,
+      "kind": "text",
+      "y": 4966,
+      "box": {
+       "x": 649,
+       "y": 4966,
+       "w": 142,
+       "h": 23
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b59",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 5959,
+      "box": {
+       "x": 1149,
+       "y": 5959,
+       "w": 59,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l28",
+      "quote": "Make a Donation",
+      "valid": true,
+      "kind": "link",
+      "y": 4948,
+      "box": {
+       "x": 606,
+       "y": 4948,
+       "w": 228,
+       "h": 59
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b48",
+      "quote": "Please consider being a supporter of Citizens Advice Edinburgh!",
+      "valid": true,
+      "kind": "text",
+      "y": 5094,
+      "box": {
+       "x": 1012,
+       "y": 5094,
+       "w": 387,
+       "h": 163
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l37",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 5955,
+      "box": {
+       "x": 1149,
+       "y": 5955,
+       "w": 59,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 1247,
+       "y": 44,
+       "w": 156,
+       "h": 66
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "text",
+      "y": 4966,
+      "box": {
+       "x": 280,
+       "y": 4966,
+       "w": 83,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 1247,
+       "y": 44,
+       "w": 156,
+       "h": 66
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l27",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 4948,
+      "box": {
+       "x": 208,
+       "y": 4948,
+       "w": 228,
+       "h": 59
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 1247,
+       "y": 44,
+       "w": 156,
+       "h": 66
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "VOLUNTEER"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "VOLUNTEER",
+      "valid": true,
+      "kind": "link",
+      "y": 44,
+      "box": {
+       "x": 1247,
+       "y": 44,
+       "w": 156,
+       "h": 66
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled blue VOLUNTEER button top right of the header; the hero has no button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "VOLUNTEER"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "VOLUNTEER"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Get the help you need in 3 easy steps:",
+      "valid": true,
+      "kind": "text",
+      "y": 1266,
+      "box": {
+       "x": 37,
+       "y": 1266,
+       "w": 765,
+       "h": 52
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l2",
+      "quote": "GET ADVICE",
+      "valid": true,
+      "kind": "link",
+      "y": 45,
+      "box": {
+       "x": 611,
+       "y": 45,
+       "w": 99,
+       "h": 32
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Your free, confidential, independent and impartial advice",
+      "valid": true,
+      "kind": "text",
+      "y": 550,
+      "box": {
+       "x": 671,
+       "y": 550,
+       "w": 484,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "Get the help you need in 3 easy steps:",
+      "valid": true,
+      "kind": "text",
+      "y": 1266,
+      "box": {
+       "x": 37,
+       "y": 1266,
+       "w": 765,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b50",
+      "quote": "Benjamin Napier, Chief Executive",
+      "valid": true,
+      "kind": "text",
+      "y": 5606,
+      "box": {
+       "x": 68,
+       "y": 5606,
+       "w": 415,
+       "h": 59
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b50",
+      "quote": "Benjamin Napier, Chief Executive, Citizens Advice Edinburgh",
+      "valid": true,
+      "kind": "text",
+      "y": 5606,
+      "box": {
+       "x": 68,
+       "y": 5606,
+       "w": 415,
+       "h": 59
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of Edinburgh skyline at dusk with church spires, headline overlaid right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "wide photo of the Edinburgh skyline at dusk with church spires on the left fills most of the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "cityscape and spires, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "cityscape of Edinburgh rooftops and the Firth of Forth; no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "man holding a 'Debt happens. You're not alone' sign",
+      "valid": true,
+      "kind": "image",
+      "y": 2705,
+      "box": {
+       "x": 95,
+       "y": 2705,
+       "w": 562,
+       "h": 554
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i10",
+      "note": "two advisers at desks, one on the phone",
+      "valid": true,
+      "kind": "image",
+      "y": 3841,
+      "box": {
+       "x": 95,
+       "y": 3841,
+       "w": 562,
+       "h": 473
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "group of volunteers/staff posed outside a building",
+      "valid": true,
+      "kind": "image",
+      "y": 5333,
+      "box": {
+       "x": 0,
+       "y": 5333,
+       "w": 1440,
+       "h": 487
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "photo of a man holding a 'DEBT HAPPENS. You're not alone' sign",
+      "valid": true,
+      "kind": "image",
+      "y": 2705,
+      "box": {
+       "x": 95,
+       "y": 2705,
+       "w": 562,
+       "h": 554
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i10",
+      "note": "photo of two men at desks talking on phones, advisers at work",
+      "valid": true,
+      "kind": "image",
+      "y": 3841,
+      "box": {
+       "x": 95,
+       "y": 3841,
+       "w": 562,
+       "h": 473
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "group photo of adults standing outside a stone building",
+      "valid": true,
+      "kind": "image",
+      "y": 5333,
+      "box": {
+       "x": 0,
+       "y": 5333,
+       "w": 1440,
+       "h": 487
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Christmas opening-hours notice sits directly under the hero and fills the rest of the first screen.",
+   "Homepage is built around a 3-step 'get help' flow (self-help, nearest location, what to bring), a service-user how-to rather than an appeal.",
+   "Pitches volunteers as the core workforce ('83% ... trained volunteers', 80,000 hours); volunteering and donation are both prominent.",
+   "Footer shows regulator authorisations (FCA, Immigration Advice Authority) and charity numbers."
+  ],
+  "coder_b": [
+   "An operational Christmas opening-hours notice, with drop-in dates for each location, fills the lower first screen and runs into s1; drop-in access details dominate the page more than any message about the organisation.",
+   "Most of the page is a numbered service-access funnel ('Get the help you need in 3 easy steps': self-help database, nearest location, what to bring); no code captures this kind of triage navigation for service users.",
+   "Volunteers are framed as the core of the charity ('lifeblood', 83% of workers are volunteers) and as beneficiaries themselves (employability); outcome_claim was coded on that volunteer outcome, a borderline case because volunteers are not the population served.",
+   "says_who rests on 'local citizens' of Edinburgh, a place-qualified but very broad group; the organisation serves the general public of one city.",
+   "The footer leans on regulatory status (Financial Conduct Authority, Immigration Advice Authority) as a trust signal; these are registrations and were not coded as ratings.",
+   "Video i20 (y=3353, beside 'What do we help with?') is blank in s2; it was not used as evidence for any code."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

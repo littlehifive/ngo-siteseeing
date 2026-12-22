@@ -6,7 +6,7 @@
 - meta description: Shiksha - Education for undeprivileged children and youth Delhi and Gurgaon
 - html lang: en-US
 - page height: 12091 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:56+00:00
+- captured: 2026-12-22T04:07:02+00:00
 - 26 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/shikshatrust/seg/)
@@ -194,19 +194,17 @@ i15 | y=5517 | 380x286 | main img | (no alt) | 5-1-1024x770.jpeg
 i16 | y=5405 | 310x232 | main img | (no alt) | 4-1.jpeg
 i17 | y=5597 | 310x232 | main img | (no alt) | 11-1-1536x1152.jpeg
 i18 | y=6839 | 480x270 | main img | Free vaccines | 1-1.jpeg
-i19 | y=9989 | 300x95 | main img | SBI Foundation | SBI-Foundation-300x95.jpeg
-i20 | y=9989 | 225x225 | main img | MuseoCamera | MuseoCamera.jpeg
-i21 | y=9989 | 260x160 | main img | LetzDreamLogo | LetzDreamLogo.webp
-i22 | y=9989 | 145x54 | main img | andaz-logo | andaz-logo.svg
-i23 | y=9989 | 300x78 | main img | CP Kukreja Architects Logo | CP-Kukreja-Architects-Logo-300x78.png
-i24 | y=10512 | 300x69 | main img | GuideStar India | guidestarindia_shikshatrust_ngo_delhi-300x69.png
-i25 | y=10512 | 280x80 | main img | Charities Aid Foundation India | charities_aid_foundation_india_CAF_shikshatrust_ngo_delhi.gi
-i26 | y=10512 | 300x194 | main img | GlobalGiving | globalgiving_accreditation_shikshatrust_ngo_delhi-300x194.jp
-i27 | y=10957 | 300x300 | main img ->l58 | Endorser-Logo_solid_blue_RGB | Endorser-Logo_solid_blue_RGB-p3h43ofpqucrchmqdygr528lfe9xz7d
-i28 | y=119 | 1420x799 | main video | Shiksha Trust School video | OzddSsFr7Lg
-i29 | y=6124 | 1420x427 | main background | (no alt) | 4-768x1129.jpeg
-i30 | y=7608 | 1140x500 | main background | (no alt) | WhatsApp-Image-2024-08-15-at-17.47.54.jpeg
-i31 | y=7608 | 1140x500 | main background | (no alt) | 6.jpeg
-i32 | y=7608 | 1140x500 | main background | (no alt) | 13.jpeg
-i33 | y=8427 | 866x516 | main background | (no alt) | 2.jpeg
-i34 | y=9264 | 1140x450 | main background | (no alt) | 15.jpeg
+i19 | y=9989 | 225x225 | main img | MuseoCamera | MuseoCamera.jpeg
+i20 | y=9989 | 260x160 | main img | LetzDreamLogo | LetzDreamLogo.webp
+i21 | y=9989 | 145x54 | main img | andaz-logo | andaz-logo.svg
+i22 | y=10512 | 300x69 | main img | GuideStar India | guidestarindia_shikshatrust_ngo_delhi-300x69.png
+i23 | y=10512 | 280x80 | main img | Charities Aid Foundation India | charities_aid_foundation_india_CAF_shikshatrust_ngo_delhi.gi
+i24 | y=10512 | 300x194 | main img | GlobalGiving | globalgiving_accreditation_shikshatrust_ngo_delhi-300x194.jp
+i25 | y=10957 | 300x300 | main img ->l58 | Endorser-Logo_solid_blue_RGB | Endorser-Logo_solid_blue_RGB-p3h43ofpqucrchmqdygr528lfe9xz7d
+i26 | y=119 | 1420x799 | main video | Shiksha Trust School video | OzddSsFr7Lg
+i27 | y=6124 | 1420x427 | main background | (no alt) | 4-768x1129.jpeg
+i28 | y=7608 | 1140x500 | main background | (no alt) | WhatsApp-Image-2024-08-15-at-17.47.54.jpeg
+i29 | y=7608 | 1140x500 | main background | (no alt) | 6.jpeg
+i30 | y=7608 | 1140x500 | main background | (no alt) | 13.jpeg
+i31 | y=8427 | 866x516 | main background | (no alt) | 2.jpeg
+i32 | y=9264 | 1140x450 | main background | (no alt) | 15.jpeg

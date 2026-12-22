@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy organisation: b15 says it fights for sexual violence survivors and has passed more than 87 laws.",
-   "coder_b": "Advocacy nonprofit: b15 says it started by fighting for survivors of sexual violence and has passed more than 87 laws."
+   "coder_a": "Advocacy nonprofit: b9 and b15 say it began as an effort for sexual assault survivors and has passed more than 87 laws.",
+   "coder_b": "Advocacy nonprofit for sexual assault survivors' rights: b9 'Rise began in 2014 as an effort to bring equality to sexual assault survivors' and b15 'we've passed more than 87 laws'."
   }
  },
  "codes": {
@@ -58,7 +58,7 @@
     },
     {
      "ref": "b9",
-     "quote": "bring equality to sexual assault survivors",
+     "quote": "sexual assault survivors across the country and around the world",
      "kind": "text",
      "box": {
       "x": 345,
@@ -70,7 +70,7 @@
     },
     {
      "ref": "b15",
-     "quote": "fighting for survivors of sexual violence",
+     "quote": "We started by fighting for survivors of sexual violence",
      "kind": "text",
      "box": {
       "x": 210,
@@ -88,20 +88,20 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b15",
-     "quote": "we’ve passed more than 87 laws",
+     "ref": "b85",
+     "quote": "teach you how to pass your own law",
      "kind": "text",
      "box": {
-      "x": 210,
-      "y": 1695,
-      "w": 431,
-      "h": 132
+      "x": 100,
+      "y": 8717,
+      "w": 319,
+      "h": 75
      },
      "position": "lower"
     },
     {
      "ref": "b15",
-     "quote": "we’ve passed more than 87 laws",
+     "quote": "collectively, we've passed more than 87 laws",
      "kind": "text",
      "box": {
       "x": 210,
@@ -113,7 +113,7 @@
     },
     {
      "ref": "b85",
-     "quote": "gathered our experience to teach you how to pass your own law",
+     "quote": "have gathered our experience to teach you how to pass your own law",
      "kind": "text",
      "box": {
       "x": 100,
@@ -131,14 +131,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b19",
-     "quote": "Legislative Reform Movement in U.S. History",
+     "ref": "b15",
+     "quote": "recent US history",
      "kind": "text",
      "box": {
-      "x": 393,
-      "y": 2528,
-      "w": 654,
-      "h": 87
+      "x": 210,
+      "y": 1695,
+      "w": 431,
+      "h": 132
      },
      "position": "lower"
     },
@@ -155,26 +155,14 @@
      "position": "lower"
     },
     {
-     "ref": "s2",
-     "note": "map of the US states under 'Hope is contagious', with text inviting visitors to explore survivor rights by state",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 2700,
-      "w": 1440,
-      "h": 1800
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b69",
-     "quote": "Art Exhibit at UN Headquarters",
+     "ref": "b43",
+     "quote": "Team America",
      "kind": "text",
      "box": {
-      "x": 1056,
-      "y": 6410,
-      "w": 261,
-      "h": 60
+      "x": 267,
+      "y": 4775,
+      "w": 80,
+      "h": 17
      },
      "position": "lower"
     }
@@ -213,7 +201,7 @@
   },
   "lead_frame": {
    "status": "agreed",
-   "value": "identity",
+   "value": "ask",
    "evidence": [
     {
      "ref": "b7",
@@ -236,18 +224,6 @@
       "y": 411,
       "w": 438,
       "h": 62
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "brand slogan centred over a background video of a woman writing in an empty legislative chamber; no button besides Play video",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
      },
      "position": "first_screen"
     }
@@ -259,18 +235,6 @@
    "position": "lower",
    "value": "112 Mil. People Impacted By Our Laws",
    "evidence": [
-    {
-     "ref": "b24",
-     "quote": "People Impacted By Our Laws",
-     "kind": "text",
-     "box": {
-      "x": 634,
-      "y": 3121,
-      "w": 156,
-      "h": 30
-     },
-     "position": "lower"
-    },
     {
      "ref": "b25",
      "quote": "112",
@@ -292,6 +256,39 @@
       "y": 3121,
       "w": 156,
       "h": 30
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b24",
+     "span": [
+      "b24",
+      "b25",
+      "b26"
+     ],
+     "quote": "People Impacted By Our Laws 112 Mil.",
+     "kind": "text",
+     "box": {
+      "x": 634,
+      "y": 3075,
+      "w": 156,
+      "h": 76
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b27",
+     "span": [
+      "b27",
+      "b28"
+     ],
+     "quote": "Organizers Trained in Our Community 2,000",
+     "kind": "text",
+     "box": {
+      "x": 886,
+      "y": 3075,
+      "w": 162,
+      "h": 76
      },
      "position": "lower"
     }
@@ -343,161 +340,9 @@
   },
   "claim_org_people": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
-  },
-  "outcome_claim": {
-   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b15",
-     "quote": "we’ve passed more than 87 laws",
-     "kind": "text",
-     "box": {
-      "x": 210,
-      "y": 1695,
-      "w": 431,
-      "h": 132
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l35",
-     "quote": "Our Impact",
-     "kind": "link",
-     "box": {
-      "x": 604,
-      "y": 8744,
-      "w": 71,
-      "h": 17
-     },
-     "position": "one_click"
-    },
-    {
-     "ref": "b15",
-     "quote": "we’ve passed more than 87 laws",
-     "kind": "text",
-     "box": {
-      "x": 210,
-      "y": 1695,
-      "w": 431,
-      "h": 132
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b21",
-     "quote": "123",
-     "kind": "text",
-     "box": {
-      "x": 190,
-      "y": 3075,
-      "w": 56,
-      "h": 47
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l35",
-     "quote": "Our Impact",
-     "kind": "link",
-     "box": {
-      "x": 604,
-      "y": 8744,
-      "w": 71,
-      "h": 17
-     },
-     "position": "one_click"
-    }
-   ]
-  },
-  "ev_story": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b55",
-     "quote": "Meet those who Rise to the occasion",
-     "kind": "text",
-     "box": {
-      "x": 425,
-      "y": 5292,
-      "w": 591,
-      "h": 47
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i12",
-     "note": "named portrait of programme alum Cameron Marsh",
-     "kind": "image",
-     "box": {
-      "x": 100,
-      "y": 5377,
-      "w": 347,
-      "h": 400
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b56",
-     "quote": "Cameron Marsh",
-     "kind": "text",
-     "box": {
-      "x": 208,
-      "y": 5808,
-      "w": 131,
-      "h": 24
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i12",
-     "note": "portrait of Cameron Marsh captioned 'Rise Justice Labs Pilot Program Alum', one of three named alumni cards",
-     "kind": "image",
-     "box": {
-      "x": 100,
-      "y": 5377,
-      "w": 347,
-      "h": 400
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l19",
-     "quote": "What Were You Wearing?- Confronting Victim-Blaming for Sexual Assault",
-     "kind": "link",
-     "box": {
-      "x": 120,
-      "y": 6621,
-      "w": 627,
-      "h": 51
-     },
-     "position": "lower"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b27",
-     "quote": "Organizers Trained in Our Community",
-     "kind": "text",
-     "box": {
-      "x": 886,
-      "y": 3121,
-      "w": 162,
-      "h": 30
-     },
-     "position": "lower"
-    },
     {
      "ref": "b28",
      "quote": "2,000",
@@ -524,6 +369,102 @@
     },
     {
      "ref": "b30",
+     "span": [
+      "b30",
+      "b31",
+      "b32"
+     ],
+     "quote": "incubated through the Rise Justice Labs accelerator program 28 Teams",
+     "kind": "text",
+     "box": {
+      "x": 1137,
+      "y": 3075,
+      "w": 165,
+      "h": 106
+     },
+     "position": "lower"
+    }
+   ]
+  },
+  "outcome_claim": {
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b15",
+     "quote": "collectively, we’ve passed more than 87 laws",
+     "kind": "text",
+     "box": {
+      "x": 210,
+      "y": 1695,
+      "w": 431,
+      "h": 132
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b15",
+     "quote": "collectively, we've passed more than 87 laws",
+     "kind": "text",
+     "box": {
+      "x": 210,
+      "y": 1695,
+      "w": 431,
+      "h": 132
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b20",
+     "span": [
+      "b20",
+      "b21"
+     ],
+     "quote": "Laws Passed 123",
+     "kind": "text",
+     "box": {
+      "x": 168,
+      "y": 3075,
+      "w": 100,
+      "h": 61
+     },
+     "position": "lower"
+    }
+   ]
+  },
+  "ev_story": {
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
+  },
+  "ev_activity_numbers": {
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "28",
+     "kind": "text",
+     "box": {
+      "x": 1143,
+      "y": 3075,
+      "w": 44,
+      "h": 47
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b30",
      "quote": "incubated through the Rise Justice Labs accelerator program",
      "kind": "text",
      "box": {
@@ -531,6 +472,23 @@
       "y": 3121,
       "w": 159,
       "h": 60
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b30",
+     "span": [
+      "b30",
+      "b31",
+      "b32"
+     ],
+     "quote": "incubated through the Rise Justice Labs accelerator program 28 Teams",
+     "kind": "text",
+     "box": {
+      "x": 1137,
+      "y": 3075,
+      "w": 165,
+      "h": 106
      },
      "position": "lower"
     }
@@ -541,30 +499,6 @@
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b20",
-     "quote": "Laws Passed",
-     "kind": "text",
-     "box": {
-      "x": 168,
-      "y": 3121,
-      "w": 100,
-      "h": 15
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b15",
-     "quote": "we’ve passed more than 87 laws",
-     "kind": "text",
-     "box": {
-      "x": 210,
-      "y": 1695,
-      "w": 431,
-      "h": 132
-     },
-     "position": "lower"
-    },
     {
      "ref": "b21",
      "quote": "123",
@@ -586,6 +520,34 @@
       "y": 3121,
       "w": 100,
       "h": 15
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b15",
+     "quote": "we've passed more than 87 laws",
+     "kind": "text",
+     "box": {
+      "x": 210,
+      "y": 1695,
+      "w": 431,
+      "h": 132
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b20",
+     "span": [
+      "b20",
+      "b21"
+     ],
+     "quote": "Laws Passed 123",
+     "kind": "text",
+     "box": {
+      "x": 168,
+      "y": 3075,
+      "w": 100,
+      "h": 61
      },
      "position": "lower"
     }
@@ -627,14 +589,14 @@
      "position": "lower"
     },
     {
-     "ref": "b62",
-     "quote": "Rise in the Press",
-     "kind": "text",
+     "ref": "i3",
+     "note": "Forbes, New York Times, Time, Today and The Daily Show logos in a row",
+     "kind": "image",
      "box": {
-      "x": 586,
-      "y": 6055,
-      "w": 268,
-      "h": 47
+      "x": 489,
+      "y": 2208,
+      "w": 137,
+      "h": 38
      },
      "position": "lower"
     },
@@ -652,7 +614,7 @@
     },
     {
      "ref": "i2",
-     "note": "New York Times masthead in the 'As seen on' row with Forbes, TIME, Today and The Daily Show",
+     "note": "New York Times logo in an 'As seen on' row with Forbes, Time, Today and The Daily Show",
      "kind": "image",
      "box": {
       "x": 237,
@@ -664,7 +626,7 @@
     },
     {
      "ref": "b70",
-     "quote": "NBC Bay Area",
+     "quote": "July 27, 2022 — NBC Bay Area",
      "kind": "text",
      "box": {
       "x": 1056,
@@ -700,6 +662,18 @@
      "position": "first_screen"
     },
     {
+     "ref": "b54",
+     "quote": "Donate to support our work",
+     "kind": "text",
+     "box": {
+      "x": 991,
+      "y": 5027,
+      "w": 285,
+      "h": 72
+     },
+     "position": "lower"
+    },
+    {
      "ref": "l6",
      "quote": "GIVE",
      "kind": "link",
@@ -731,26 +705,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l17",
+     "ref": "b52",
      "quote": "Take action to Stop Asian Hate",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 597,
       "y": 5027,
       "w": 246,
       "h": 72
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l11",
-     "quote": "Pass my own law",
-     "kind": "link",
-     "box": {
-      "x": 613,
-      "y": 4604,
-      "w": 213,
-      "h": 37
      },
      "position": "lower"
     },
@@ -836,7 +798,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "circular 'Play video' control at the bottom centre of the hero; no hero button, only the outlined Give in the header",
+     "note": "round Play video icon button below the headline, centre of the hero video",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -848,7 +810,7 @@
     },
     {
      "ref": "s0",
-     "note": "circular 'PLAY VIDEO' control in the hero below the headline; the only button in the hero (menu has an outlined GIVE, and a SAFE EXIT utility button sits bottom right)",
+     "note": "circular 'PLAY VIDEO' play control centred under the headline, the only hero control",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -865,40 +827,52 @@
    "value": "supporters",
    "evidence": [
     {
-     "ref": "b79",
-     "quote": "Your can empower everyday citizens",
+     "ref": "b7",
+     "quote": "Pen your own rights",
      "kind": "text",
      "box": {
-      "x": 325,
-      "y": 7623,
-      "w": 789,
-      "h": 72
+      "x": 501,
+      "y": 411,
+      "w": 438,
+      "h": 62
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b11",
+     "quote": "Help us change the world",
+     "kind": "text",
+     "box": {
+      "x": 543,
+      "y": 1255,
+      "w": 204,
+      "h": 22
      },
      "position": "lower"
     },
     {
-     "ref": "b36",
-     "quote": "I want to:",
+     "ref": "b7",
+     "quote": "Pen your own rights",
      "kind": "text",
      "box": {
-      "x": 677,
-      "y": 4430,
-      "w": 86,
-      "h": 24
+      "x": 501,
+      "y": 411,
+      "w": 438,
+      "h": 62
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b79",
-     "quote": "empower everyday citizens with the tools to innovate democracy and pen their own rights into existence",
-     "kind": "text",
+     "ref": "s0",
+     "note": "menu 'Discover Rise / Change the world / Rise with us' and headline invite visitors to act and organise",
+     "kind": "segment",
      "box": {
-      "x": 325,
-      "y": 7623,
-      "w": 789,
-      "h": 72
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -926,7 +900,7 @@
    "evidence": [
     {
      "ref": "i26",
-     "note": "autoplaying background video with a Play video control",
+     "note": "full-screen autoplay video of a woman speaking, with a Play video control",
      "kind": "image",
      "box": {
       "x": 0,
@@ -938,7 +912,7 @@
     },
     {
      "ref": "i26",
-     "note": "full-screen autoplaying background video with a Play video control",
+     "note": "full-screen background video of a woman speaking, with a play control",
      "kind": "image",
      "box": {
       "x": 0,
@@ -951,24 +925,18 @@
    ]
   },
   "hero_subject": {
-   "status": "agreed",
-   "value": "people_served",
+   "status": "refereed",
+   "reason": "s0 shows a woman's face in a video with no stated role, so she is not presented as a person served.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
+   "value": "people_other",
    "evidence": [
     {
      "ref": "s0",
-     "note": "young woman writing at a desk in a dim lecture hall, centre",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "a lone young woman writing at a desk in an empty wood-panelled legislative chamber, shown as a citizen penning her own rights",
+     "note": "close-up of an unnamed woman's face speaking, dimmed behind the headline",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -986,8 +954,20 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "i26",
+     "note": "woman's face in the hero video",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "s0",
-     "note": "woman writing in a lecture hall in the hero video",
+     "note": "hero video close-up of a woman's face",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -998,20 +978,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i26",
-     "note": "background video still of a woman writing in an empty chamber",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i1",
-     "note": "black-and-white photo of a woman with a raised fist at the 'What were you wearing?' exhibit",
+     "note": "woman in white coat raising her fist at the 'What were you wearing?' exhibit",
      "kind": "image",
      "box": {
       "x": 730,
@@ -1022,11 +990,11 @@
      "position": "lower"
     },
     {
-     "ref": "i12",
-     "note": "portrait of Cameron Marsh",
+     "ref": "i13",
+     "note": "portrait of Paris Hilton",
      "kind": "image",
      "box": {
-      "x": 100,
+      "x": 547,
       "y": 5377,
       "w": 347,
       "h": 400
@@ -1050,25 +1018,25 @@
  },
  "observations": {
   "coder_a": [
-   "Safe Exit button fixed at bottom right of the first screen (links to google.com) for survivors in unsafe situations.",
-   "Celebrity alumni (Paris Hilton) shown as programme alumni in a 'Meet those who Rise' row; sits between story and endorsement.",
-   "Interactive US map for state-by-state survivor rights, plus a 'Why do you Rise?' self-selection grid of nine paths.",
-   "Headline is a teaser slogan with no button; the framing of 'Pass your own law' only appears in the page title, not the page.",
-   "Hero person is a single woman in an empty lecture hall; unclear whether she is a participant, so hero_subject is a judgment call."
+   "Menu of nine 'I want to:' action tiles is a self-sorting entry point to different audiences (survivors, would-be lawmakers, donors).",
+   "Celebrity alumni (Paris Hilton) appear as programme alumni, not endorsers or beneficiaries; no code captures programme-alumni profiles.",
+   "A 'Safe exit' button on the first screen is a survivor-safety feature that no code captures.",
+   "Interactive US state map for survivor rights; lead_frame is a judgement call between ask and identity for the 'Pen your own rights' slogan.",
+   "The Instagram section is a broken embed ('Aggregate your social feeds' widget advert)."
   ],
   "coder_b": [
-   "A 'SAFE EXIT' button on the first screen sends survivors to google.com: a safety feature for at-risk visitors that no code captures.",
-   "A 'Why do you Rise? I want to:' grid routes visitors by intent (survivor resources, pass a law, host an exhibit, donate): a self-selection pattern I expect on other sites.",
-   "Celebrities (Paris Hilton, Chloe Flower) are shown as programme alumni with name and cohort only, no quote. I coded ev_story from these captioned cards; they also work as celebrity association without counting as endorsement.",
-   "The page cites two law counts ('more than 87 laws' in text, '123 Laws Passed' in the stats row). For a legislative advocacy group I treated laws passed as a quantified outcome; the codebook does not say whether policy wins count as outcome numbers.",
-   "An interactive US map of survivor rights by state works as a public information tool rather than a claim about the organisation.",
-   "A broken Instagram embed shows a widget vendor's placeholder ('Aggregate your social feeds'), and the closing line has a typo ('Your can empower')."
+   "A 'Safe exit' button sits on the first screen for survivors who need to leave the site quickly.",
+   "Celebrity programme alumni (Paris Hilton, Chloe Flower) are presented as people served, blurring ev_story, endorsement and supporters.",
+   "An 'I want to:' grid sends visitors to nine campaigns by intent (learn my rights, pass my own law, take action, donate), and an interactive US map shows survivor rights by state.",
+   "The organisation calls itself 'The Most Successful Legislative Reform Movement in U.S. History', and its law count varies between blocks (87 in the text, 123 in the stats).",
+   "The Instagram feed widget did not load and shows a third-party placeholder ('Aggregate your social feeds').",
+   "lead_frame coded ask: 'Pen your own rights' is an imperative to the visitor, though it also works as a brand slogan for the organisation's law-writing model."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

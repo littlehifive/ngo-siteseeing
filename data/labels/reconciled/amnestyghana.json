@@ -1,0 +1,1257 @@
+{
+ "site_id": "amnestyghana",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Human rights advocacy organisation: b13 says it campaigns to end abuses of human rights.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Human rights advocacy organisation: b13 says it is part of a movement 'who campaign to end abuses of human rights', and the page runs petitions for individual cases.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggesthuman rights campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join us for the biggest human rights campaign",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggest",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join us for the biggest human rights campaign",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "join us for the biggest human rights campaign"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "who campaign to end abuses of human rights",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b38",
+      "quote": "AMNESTY INTERNATIONAL GHANA DEEPENS JOURNALISTS’ HUMAN RIGHTS REPORTING SKILLS",
+      "valid": true,
+      "kind": "text",
+      "y": 2988,
+      "box": {
+       "x": 113,
+       "y": 2988,
+       "w": 525,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Amnesty International Ghana was established in the year 1973",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Amnesty International Ghana was established in the year 1973",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggesthuman rights campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "JOIN NOW",
+      "valid": true,
+      "kind": "text",
+      "y": 456,
+      "box": {
+       "x": 1300,
+       "y": 456,
+       "w": 71,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggest",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Write for Rights 2026",
+      "valid": true,
+      "kind": "text",
+      "y": 379,
+      "box": {
+       "x": 1199,
+       "y": 379,
+       "w": 197,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "over 150 countries and territories",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "over 150 countries and territories"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "in over 150 countries and territories",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "in over 150 countries and territories"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "value": "over 150 countries and territories"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "established in the year 1973",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "established in the year 1973",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "a global movement of more than 10 million people",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "a global movement of more than 10 million people",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 87,
+       "y": 778,
+       "w": 1266,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "IMPACT",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1048,
+       "y": 0,
+       "w": 87,
+       "h": 72
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "IMPACT",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1048,
+       "y": 0,
+       "w": 87,
+       "h": 72
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Free Marwa Arafa",
+      "valid": true,
+      "kind": "text",
+      "y": 2359,
+      "box": {
+       "x": 91,
+       "y": 2359,
+       "w": 188,
+       "h": 32
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b27",
+      "quote": "Free Rokiatou Doumbia",
+      "valid": true,
+      "kind": "text",
+      "y": 2359,
+      "box": {
+       "x": 417,
+       "y": 2359,
+       "w": 238,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Free Marwa Arafa",
+      "valid": true,
+      "kind": "text",
+      "y": 2359,
+      "box": {
+       "x": 91,
+       "y": 2359,
+       "w": 188,
+       "h": 32
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b27",
+      "quote": "Free Rokiatou Doumbia",
+      "valid": true,
+      "kind": "text",
+      "y": 2359,
+      "box": {
+       "x": 417,
+       "y": 2359,
+       "w": 238,
+       "h": 32
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "Where is Humphrey Polepole?",
+      "valid": true,
+      "kind": "text",
+      "y": 2359,
+      "box": {
+       "x": 1071,
+       "y": 2359,
+       "w": 209,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1322,
+       "y": 0,
+       "w": 118,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 1675,
+      "box": {
+       "x": 156,
+       "y": 1675,
+       "w": 472,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1322,
+       "y": 0,
+       "w": 118,
+       "h": 72
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 1675,
+      "box": {
+       "x": 156,
+       "y": 1675,
+       "w": 472,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 456,
+      "box": {
+       "x": 1300,
+       "y": 456,
+       "w": 71,
+       "h": 25
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "ACT NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 2445,
+      "box": {
+       "x": 91,
+       "y": 2445,
+       "w": 279,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 456,
+      "box": {
+       "x": 1300,
+       "y": 456,
+       "w": 71,
+       "h": 25
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "ACT NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 2445,
+      "box": {
+       "x": 91,
+       "y": 2445,
+       "w": 279,
+       "h": 42
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l27",
+      "quote": "SEE MORE PETITIONS",
+      "valid": true,
+      "kind": "link",
+      "y": 2525,
+      "box": {
+       "x": 646,
+       "y": 2525,
+       "w": 148,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 456,
+      "box": {
+       "x": 1300,
+       "y": 456,
+       "w": 71,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "JOIN NOW"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "JOIN NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 456,
+      "box": {
+       "x": 1300,
+       "y": 456,
+       "w": 71,
+       "h": 25
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "JOIN NOW"
+   },
+   "status": "agreed",
+   "value": "action",
+   "label": "JOIN NOW"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggesthuman rights campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "join us for the biggest",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 770,
+       "y": 186,
+       "w": 626,
+       "h": 168
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "TAKE ACTIONS",
+      "valid": true,
+      "kind": "text",
+      "y": 1976,
+      "box": {
+       "x": 623,
+       "y": 1976,
+       "w": 195,
+       "h": 47
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "supporters"
+   },
+   "status": "agreed",
+   "value": "supporters"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a crowd holding yellow Write for Rights placards, headline overlaid at right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "full-width group photo of campaigners in Write for Rights shirts holding yellow placards",
+      "valid": true,
+      "kind": "image",
+      "y": 72,
+      "box": {
+       "x": 0,
+       "y": 72,
+       "w": 1440,
+       "h": 540
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "group of campaigners holding Write for Rights signs",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "crowd_action"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "a group of activists holding 'I Write for Rights' placards",
+      "valid": true,
+      "kind": "image",
+      "y": 72,
+      "box": {
+       "x": 0,
+       "y": 72,
+       "w": 1440,
+       "h": 540
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "crowd_action"
+   },
+   "status": "agreed",
+   "value": "crowd_action"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of a group of adults with placards",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i9",
+      "note": "hero group photo of campaigners",
+      "valid": true,
+      "kind": "image",
+      "y": 72,
+      "box": {
+       "x": 0,
+       "y": 72,
+       "w": 1440,
+       "h": 540
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "portrait of Marwa Arafa on a petition card",
+      "valid": true,
+      "kind": "image",
+      "y": 2046,
+      "box": {
+       "x": 77,
+       "y": 2046,
+       "w": 307,
+       "h": 300
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Page is built around Write for Rights 2026 (hero, petitions) with named prisoners of conscience as portrait cards: a campaign-case format.",
+   "Local identity is carried by a global-movement boilerplate (10 million people, 150 countries) rather than Ghana-specific work.",
+   "Join Amnesty is a membership drive, repeated in the nav, three-up row, banner and footer; membership is not volunteering under the codebook.",
+   "Nav 'Get Involved' goes to the homepage itself (target /), so it is a dead generic label.",
+   "Petition JOIN NOW button was coded as action because its target is the petitions page."
+  ],
+  "coder_b": [
+   "The national section presents the global movement's figures (10 million people, over 150 countries) as its own scale, beside its own founding year.",
+   "Membership is the recurring recruitment ask (nav 'Join Amnesty', 'Become a member' mid-page, closing banner and footer); no code captures a membership ask, and ask_volunteer was left false because becoming a member is not framed as volunteering or fundraising.",
+   "The hero 'JOIN NOW' button goes to the same page as 'See more petitions', so it was coded as an action ask despite its join label.",
+   "Petition cards feature individual cases from other countries (the global Write for Rights cases); the only Ghana-specific issue is a witchcraft-accusations appeal whose image carries an unattributed 'I'm not a witch' quote beside portraits of elderly women.",
+   "The news strip mixes a job advert and a director appointment with research report launches, so organisational news sits beside campaign content.",
+   "says_what was coded present on 'campaign to end abuses of human rights' plus a journalist-training news item; the campaigning claim alone is borderline abstract."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

@@ -1,265 +1,50 @@
 {
- "site_id": "amnesty",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Advocacy organisation: b28 'a global movement of more than 10 million people ... who campaign to end abuses of human rights'."
- },
- "codes": {
-  "headline": {
-   "value": "Taliban must halt forced evictions in Kabul",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Taliban must halt forced evictions in Kabul"
-    }
-   ]
+  "site_id": "amnesty",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Global human rights campaigning organisation: b28 says it is a movement of more than 10 million people who campaign to end human rights abuses."},
+  "codes": {
+    "headline": {"value": "Taliban must halt forced evictions in Kabul", "evidence": [{"ref": "b10", "quote": "Taliban must halt forced evictions in Kabul"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [{"ref": "b10", "quote": "forced evictions in Kabul"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b10", "quote": "Taliban must halt forced evictions in Kabul"}, {"ref": "b11", "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "in over 150 countries and territories", "evidence": [{"ref": "b28", "quote": "in over 150 countries and territories"}]},
+    "claim_age": {"present": true, "value": "Since 1961", "evidence": [{"ref": "b41", "quote": "Since 1961"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "value": "more than 10 million people", "evidence": [{"ref": "b28", "quote": "global movement of more than 10 million people"}]},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [{"ref": "b16", "quote": "Free Rokiatou Doumbia"}, {"ref": "b19", "quote": "Free Imaan and Hadi"}]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "DONATE NOW"}]},
+    "ask_action": {"present": true, "evidence": [{"ref": "b14", "quote": "Take action now and make a difference"}, {"ref": "b17", "quote": "Act Now"}]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "b47", "quote": "Write a letter, volunteer, donate"}, {"ref": "l51", "quote": "Volunteer"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "READ MORE", "evidence": [{"ref": "b12", "quote": "Read More"}, {"ref": "s0", "note": "yellow Read More button under the hero headline, in a black frame"}]},
+    "primary_audience": {"value": "supporters", "evidence": [{"ref": "b14", "quote": "Take action now and make a difference"}, {"ref": "b47", "quote": "Write a letter, volunteer, donate"}]},
+    "financials": {"present": true, "evidence": [{"ref": "l43", "quote": "Finances"}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "l47", "quote": "Annual report archive"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-width aerial photo of a Kabul neighbourhood with headline overlay"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "rows of houses in Omid-e Sabz township, no people visible"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "portrait of a woman in hijab on a petition card, bottom of first screen"}, {"ref": "i3", "note": "portrait of a man and a woman on a petition card"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b11",
-     "quote": "predominantly Shia-Hazara neighbourhood"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b37",
-     "quote": "Amnesty International briefing to the UN Security Council on the situation in Gaza"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Kabul"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_reach": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_places": {
-   "present": true,
-   "value": "over 150 countries and territories",
-   "evidence": [
-    {
-     "ref": "b28",
-     "quote": "over 150 countries and territories"
-    }
-   ]
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b41",
-     "quote": "Since 1961"
-    }
-   ]
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": true,
-   "value": "more than 10 million people",
-   "evidence": [
-    {
-     "ref": "b28",
-     "quote": "more than 10 million people"
-    }
-   ]
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "Free Rokiatou Doumbia"
-    },
-    {
-     "ref": "b19",
-     "quote": "Free Imaan and Hadi"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b8",
-     "quote": "Donate Now"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b14",
-     "quote": "Take action now and make a difference"
-    },
-    {
-     "ref": "b17",
-     "quote": "Act Now"
-    }
-   ]
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b47",
-     "quote": "volunteer"
-    },
-    {
-     "ref": "l51",
-     "quote": "Volunteer"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "financials": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l43",
-     "quote": "Finances"
-    }
-   ]
-  },
-  "annual_report": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l47",
-     "quote": "Annual report archive"
-    }
-   ]
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "four portraits of named individuals in the petition cards, bottom of first screen"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": false,
-   "evidence": []
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "problem",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "Taliban must halt forced evictions in Kabul"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "learn",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Read More"
-    }
-   ],
-   "label": "Read More"
-  },
-  "primary_audience": {
-   "value": "supporters",
-   "evidence": [
-    {
-     "ref": "b14",
-     "quote": "Take action now and make a difference"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "full-bleed aerial photo of a Kabul neighbourhood behind the headline"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "buildings and streets of a township in Kabul, no people"
-    }
-   ]
-  }
- },
- "observations": [
-  "Petition cards ('Act Now') feature named individuals in illustrated halftone portraits under the first screen.",
-  "Hero is a research or news item on a specific abuse; the donate button is only in the menu as a yellow tab.",
-  "Brand uses a black and yellow system, with the yellow Donate Now tab as the single coloured menu item.",
-  "Mission-like sentence 'We campaign for a world where human rights are enjoyed by all' lacks a framing word, so not coded as mission.",
-  "'Trending topics' section links to issue pages."
- ]
+  "observations": [
+    "The first screen leads with a single current research story; the hero is an exposure of abuse, with the call to act placed immediately below as four individual-case petition cards.",
+    "Individual prisoners of conscience are the engine of the action section: each card is a named person with a photo and an Act Now button.",
+    "Navigation and body copy rely on three verbs for supporters (write a letter, volunteer, donate) with petition-signing first.",
+    "The mission appears as an aspiration headline ('We campaign for a world where human rights are enjoyed by all') under a grey band, not framed as a mission.",
+    "News tiles use full-bleed photojournalism with white label captions; trending topics are the only thematic entry points besides the menu."
+  ]
 }

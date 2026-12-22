@@ -4,9 +4,10 @@
   "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Grantmaking foundation: b9 'To provide funding to entities that create and deliver... programs'; the site's own subtitle is 'A Charitable Foundation' and it has a Grants menu.",
-   "coder_b": "Grantmaking foundation: the logo reads 'A Charitable Foundation' and b9 states its mission is 'To provide funding to entities that create and deliver' programmes, with a 'Grants' menu item."
-  }
+   "coder_a": "Grantmaking foundation: b9 states its mission is to provide funding to entities that deliver programmes, and the logo reads 'A Charitable Foundation' with a Grants menu.",
+   "coder_b": "Grantmaking foundation: logo tagline 'A Charitable Foundation' and b9 mission 'To provide funding to entities that create and deliver' programmes."
+  },
+  "excluded_as": "foundation"
  },
  "codes": {
   "headline": {
@@ -107,20 +108,8 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b7",
-     "quote": "in the Washington Community",
-     "kind": "text",
-     "box": {
-      "x": 150,
-      "y": 310,
-      "w": 722,
-      "h": 158
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b9",
-     "quote": "Washington, DC metropolitan area",
+     "quote": "the Washington, DC metropolitan area",
      "kind": "text",
      "box": {
       "x": 267,
@@ -175,7 +164,7 @@
     },
     {
      "ref": "b9",
-     "quote": "To provide funding to entities that create and deliver innovative",
+     "quote": "To provide funding to entities that create and deliver innovative, compassionate and well-managed programs",
      "kind": "text",
      "box": {
       "x": 267,
@@ -347,10 +336,10 @@
     },
     {
      "ref": "i7",
-     "note": "carousel of partner logos (Bread for the City, Capital Area Food Bank, Capital Caring Health and others)",
+     "note": "carousel of partner logos (Brookland Senior Services, Byteback, Capital Area Food Bank, Capital Caring Health, Children's National Hospital)",
      "kind": "image",
      "box": {
-      "x": -184,
+      "x": 80,
       "y": 1959,
       "w": 224,
       "h": 112
@@ -370,23 +359,11 @@
      "position": "lower"
     },
     {
-     "ref": "i8",
-     "note": "Bread for the City logo in the Community Partners carousel",
+     "ref": "i7",
+     "note": "first of a row of partner logos (senior services, Byte Back, Capital Area Food Bank, Capital Caring Health, Children's National Hospital)",
      "kind": "image",
      "box": {
       "x": 80,
-      "y": 1959,
-      "w": 224,
-      "h": 112
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i11",
-     "note": "Capital Area Food Bank logo in the Community Partners carousel",
-     "kind": "image",
-     "box": {
-      "x": 872,
       "y": 1959,
       "w": 224,
       "h": 112
@@ -463,25 +440,31 @@
    ]
   },
   "primary_cta": {
-   "status": "refereed",
-   "reason": "In s0 only the top edge of the 'ABOUT TWH' button (l8, y=891; label b10 at y=903) shows at the fold and its text is not visible, so the first screen has no readable call to action beyond the plain-text menu.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_a",
-   "value": "none",
-   "label": "",
+   "status": "agreed",
+   "value": "learn",
+   "label": "About TWH",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "no button on the first screen apart from the menu; 'ABOUT TWH' button sits just below the fold",
-     "kind": "segment",
+     "ref": "l8",
+     "quote": "ABOUT TWH",
+     "kind": "link",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "x": 631,
+      "y": 891,
+      "w": 178,
+      "h": 45
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l8",
+     "quote": "ABOUT TWH",
+     "kind": "link",
+     "box": {
+      "x": 631,
+      "y": 891,
+      "w": 178,
+      "h": 45
      },
      "position": "first_screen"
     }
@@ -553,7 +536,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "photo of a smiling older man and a young boy laughing on grass, with green headline band",
+     "note": "wide photo of a smiling older man and a young boy on grass with a green headline band",
      "kind": "image",
      "box": {
       "x": 0,
@@ -565,7 +548,7 @@
     },
     {
      "ref": "i2",
-     "note": "full-width photo of a smiling older man hugging a young boy on grass, right half, with the headline on a green band at left",
+     "note": "full-width hero photo of an older man and a young boy laughing on grass, right half",
      "kind": "image",
      "box": {
       "x": 0,
@@ -579,23 +562,23 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "people_other",
    "evidence": [
     {
-     "ref": "i2",
-     "note": "older man and boy",
-     "kind": "image",
+     "ref": "s0",
+     "note": "older man and child laughing together on grass; stock-style, no role stated",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 159,
+      "y": 0,
       "w": 1440,
-      "h": 463
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i2",
-     "note": "an older man, matching the elderly residents the foundation serves, with a young boy",
+     "note": "stock-style family scene: grandfather and grandson playing on grass",
      "kind": "image",
      "box": {
       "x": 0,
@@ -614,7 +597,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "older man and young boy in the hero",
+     "note": "older man hugging a young boy",
      "kind": "image",
      "box": {
       "x": 0,
@@ -626,7 +609,7 @@
     },
     {
      "ref": "i2",
-     "note": "older man and young boy on grass",
+     "note": "older man and young boy in the hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -638,7 +621,7 @@
     },
     {
      "ref": "i3",
-     "note": "collage of older adults with carers, playing cards, and outdoors",
+     "note": "collage of older adults with carers and friends",
      "kind": "image",
      "box": {
       "x": 45,
@@ -657,7 +640,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "young boy, about 6, in the hero photo",
+     "note": "young boy about six years old",
      "kind": "image",
      "box": {
       "x": 0,
@@ -669,7 +652,7 @@
     },
     {
      "ref": "i2",
-     "note": "a young boy of about six in the hero photo",
+     "note": "young boy, about six, in the hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -690,23 +673,22 @@
  },
  "observations": {
   "coder_a": [
-   "A foundation that funds other organisations; the 'Community Partners' row shows the grantees and partners it works with.",
-   "A three-stat strip about ageing in America (75%, 103B, 10K) frames the need as problem statistics and says nothing about the foundation's own results.",
-   "The hero photo is a stock-style image of an older man and a child, which does not obviously match the focus on elderly and terminally ill residents.",
-   "Founding year 1888 is used as the opening of the main headline."
+   "Hero shows a child, though the mission names only elderly and terminally ill residents; an imagery-mission mismatch typical of stock photography.",
+   "Problem statistics (75% of Americans 65+, 103B on in-home care, 10K baby boomers a day) are national context figures, not claims about the organisation.",
+   "The only ask is a news-and-updates form; funding flows out through Grants, so the homepage addresses grant applicants rather than donors."
   ],
   "coder_b": [
-   "The only statistics are national problem figures (75% of Americans 65+, $103B spent on in-home care, 10K baby boomers turning 65 a day), framed as 'a changing health care landscape' rather than as the foundation's own results.",
-   "Imagery looks like stock photography (posed smiling older adults); nothing ties the people pictured to grantees or programmes.",
-   "Heritage plus conversion: 'Since 1888' and the name 'The Washington Home' suggest a former care institution now acting as a charitable foundation, a pattern the scope screen may meet again.",
-   "The only first-screen button ('ABOUT TWH', y=891) is cut off at the bottom edge of s0, so primary_cta 'learn' rests on a barely visible button.",
-   "No donate ask at all; the page speaks to grantee organisations and the local community."
+   "The founding year carries the headline ('Since 1888'), so longevity is the lead message for a foundation with no donation ask.",
+   "The stats band gives national problem figures on US ageing and care costs ('75% of Americans 65+', '103B Spent on In-Home Care') rather than local data or figures about the foundation's own grants.",
+   "Grantees appear as 'Community Partners' in a logo carousel that mixes a hospital, a food bank and a digital-skills charity.",
+   "The hero photo pairs an older man with a young child, although the mission names elderly and terminally ill residents.",
+   "The footer copyright reads 2027, a year ahead of the capture date."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

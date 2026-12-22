@@ -6,7 +6,7 @@
 - meta description: Founded in 2005, Witness Against Torture seeks to end torture worldwide, close the Guantánamo detention center, and seek reparations for torture victims.
 - html lang: en-US
 - page height: 1573 px (first screen is y < 900)
-- captured: 2026-12-22T00:10:39+00:00
+- captured: 2026-12-22T04:10:56+00:00
 
 ## Segments (screenshots in data/raw/witnessagainsttorture/seg/)
 

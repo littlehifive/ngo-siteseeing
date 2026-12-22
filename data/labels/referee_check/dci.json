@@ -1,14 +1,26 @@
 {
- "site_id": "dci",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_who": {
-   "choice": "A",
-   "reason": "b62 invites performers and volunteers to participate, which names no population served."
-  },
-  "says_what": {
-   "choice": "A",
-   "reason": "b29/b58 are schedule and event listings and b62 states only an aim, with no stated activity."
+  "site_id": "dci",
+  "model": "Claude Haiku",
+  "decisions": {
+    "headline": {
+      "choice": "A",
+      "reason": "The header 'Drum Corps International' is brand text (ignored as logo); the most prominent content text on s0 is the active carousel news slide b18 '5 27 schedule details to keep on your radar'."
+    },
+    "says_what": {
+      "choice": "B",
+      "reason": "b49 'DCI World Championship Prelims' with b50 'Watch Live' is a programme or event name with no description of the activity, and b52-b53 describe ways to take part, not what DCI does."
+    },
+    "lead_frame": {
+      "choice": "A",
+      "reason": "The first screen (s0) leads with the news carousel, so news."
+    },
+    "hero_media": {
+      "choice": "A",
+      "reason": "s0 shows a full-width photo with carousel arrows left and right, which meets the carousel definition."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "s0: uniformed performers in formation on the field are participants in the organisation's activity, so people_served."
+    }
   }
- }
 }

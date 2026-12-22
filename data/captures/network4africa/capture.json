@@ -3,7 +3,7 @@
  "name": "Network for Africa",
  "source_url": "https://network4africa.org/",
  "source": "pilot",
- "captured_at": "2026-12-22T00:01:28+00:00",
+ "captured_at": "2026-12-22T04:03:36+00:00",
  "robots": {
   "allowed": true,
   "note": "allowed by robots.txt"
@@ -22,6 +22,53 @@
   },
   "doc_height": 2664,
   "hidden_offscreen_blocks": 19,
+  "hidden_clipped": 3,
+  "design": {
+   "page_bg": "rgb(221, 122, 0)",
+   "body_font": "Roboto",
+   "header": {
+    "position": "fixed",
+    "height": 100,
+    "bg": "rgb(59, 51, 48)"
+   },
+   "sections": [
+    {
+     "y0": 0,
+     "y1": 120,
+     "fill": "rgb(221, 122, 0)"
+    },
+    {
+     "y0": 120,
+     "y1": 760,
+     "fill": "rgb(215, 99, 0)"
+    },
+    {
+     "y0": 760,
+     "y1": 1440,
+     "fill": "rgb(221, 122, 0)"
+    },
+    {
+     "y0": 1440,
+     "y1": 1760,
+     "fill": "rgb(117, 19, 26)"
+    },
+    {
+     "y0": 1760,
+     "y1": 2040,
+     "fill": "rgb(181, 44, 29)"
+    },
+    {
+     "y0": 2040,
+     "y1": 2480,
+     "fill": "rgb(117, 19, 26)"
+    },
+    {
+     "y0": 2480,
+     "y1": 2680,
+     "fill": "rgb(96, 16, 21)"
+    }
+   ]
+  },
   "blocks": [
    {
     "text": "About",
@@ -29,6 +76,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 1,
     "link_text": true,
@@ -45,6 +96,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 2,
     "link_text": true,
@@ -61,6 +116,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 3,
     "link_text": true,
@@ -77,6 +136,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 4,
     "link_text": true,
@@ -93,6 +156,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "nav",
     "link": 5,
     "link_text": true,
@@ -109,6 +176,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "nav",
     "link": 6,
     "link_text": false,
@@ -120,45 +191,17 @@
     }
    },
    {
-    "text": "Search for:",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 400,
-    "region": "nav",
-    "link": null,
-    "link_text": false,
-    "box": {
-     "x": 1289,
-     "y": 24,
-     "w": 49,
-     "h": 35
-    }
-   },
-   {
-    "text": "Search Button",
-    "tag": "span",
-    "heading": null,
-    "font_px": 16,
-    "font_weight": 700,
-    "region": "nav",
-    "link": 8,
-    "link_text": false,
-    "box": {
-     "x": 1289,
-     "y": 52,
-     "w": 63,
-     "h": 19
-    }
-   },
-   {
     "text": "About Us",
     "tag": "h2",
     "heading": "h2",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(181, 44, 29)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 9,
+    "link": 8,
     "link_text": true,
     "box": {
      "x": 120,
@@ -173,6 +216,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(78, 68, 64)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -189,8 +236,12 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 10,
+    "link": 9,
     "link_text": true,
     "box": {
      "x": 420,
@@ -205,6 +256,10 @@
     "heading": "h4",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(143, 22, 27)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -221,8 +276,12 @@
     "heading": "h2",
     "font_px": 24,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(117, 19, 26)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "header",
-    "link": 12,
+    "link": 11,
     "link_text": true,
     "box": {
      "x": 190,
@@ -237,6 +296,10 @@
     "heading": null,
     "font_px": 14,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(78, 68, 64)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "header",
     "link": null,
     "link_text": false,
@@ -253,8 +316,12 @@
     "heading": "h2",
     "font_px": 24,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(117, 19, 26)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "header",
-    "link": 14,
+    "link": 13,
     "link_text": true,
     "box": {
      "x": 435,
@@ -269,6 +336,10 @@
     "heading": null,
     "font_px": 14,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(78, 68, 64)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "header",
     "link": null,
     "link_text": false,
@@ -285,8 +356,12 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 15,
+    "link": 14,
     "link_text": true,
     "box": {
      "x": 533,
@@ -301,6 +376,10 @@
     "heading": "h4",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(143, 22, 27)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -317,8 +396,12 @@
     "heading": null,
     "font_px": 13,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
-    "link": 28,
+    "link": 27,
     "link_text": true,
     "box": {
      "x": 970,
@@ -333,6 +416,10 @@
     "heading": "h2",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -349,6 +436,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -365,8 +456,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
-    "link": 29,
+    "link": 28,
     "link_text": false,
     "box": {
      "x": 248,
@@ -381,6 +476,10 @@
     "heading": "h2",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -397,6 +496,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -413,8 +516,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
-    "link": 30,
+    "link": 29,
     "link_text": false,
     "box": {
      "x": 533,
@@ -429,6 +536,10 @@
     "heading": "h2",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -445,6 +556,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -461,8 +576,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
-    "link": 31,
+    "link": 30,
     "link_text": false,
     "box": {
      "x": 818,
@@ -477,6 +596,10 @@
     "heading": "h2",
     "font_px": 30,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -493,6 +616,10 @@
     "heading": null,
     "font_px": 18,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -509,8 +636,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
-    "link": 32,
+    "link": 31,
     "link_text": false,
     "box": {
      "x": 1103,
@@ -525,6 +656,10 @@
     "heading": "h4",
     "font_px": 20,
     "font_weight": 600,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -541,6 +676,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -557,8 +696,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(68, 68, 68)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
-    "link": 33,
+    "link": 32,
     "link_text": false,
     "box": {
      "x": 838,
@@ -573,6 +716,10 @@
     "heading": "h4",
     "font_px": 20,
     "font_weight": 700,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -589,6 +736,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -605,6 +756,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -621,6 +776,10 @@
     "heading": "h4",
     "font_px": 20,
     "font_weight": 700,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -637,6 +796,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -653,6 +816,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 700,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -669,6 +836,10 @@
     "heading": "h4",
     "font_px": 20,
     "font_weight": 700,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -685,6 +856,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -701,6 +876,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -717,6 +896,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -733,6 +916,10 @@
     "heading": "h4",
     "font_px": 20,
     "font_weight": 700,
+    "font_family": "Oswald",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "letter_spacing": null,
     "region": "main",
     "link": null,
     "link_text": false,
@@ -749,8 +936,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 36,
+    "link": 35,
     "link_text": true,
     "box": {
      "x": 223,
@@ -765,8 +956,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 37,
+    "link": 36,
     "link_text": true,
     "box": {
      "x": 302,
@@ -781,8 +976,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 38,
+    "link": 37,
     "link_text": true,
     "box": {
      "x": 380,
@@ -797,8 +996,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 39,
+    "link": 38,
     "link_text": true,
     "box": {
      "x": 475,
@@ -813,8 +1016,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 40,
+    "link": 39,
     "link_text": true,
     "box": {
      "x": 551,
@@ -829,8 +1036,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 41,
+    "link": 40,
     "link_text": true,
     "box": {
      "x": 713,
@@ -845,8 +1056,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 42,
+    "link": 41,
     "link_text": true,
     "box": {
      "x": 800,
@@ -861,8 +1076,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 43,
+    "link": 42,
     "link_text": true,
     "box": {
      "x": 892,
@@ -877,8 +1096,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 44,
+    "link": 43,
     "link_text": true,
     "box": {
      "x": 987,
@@ -893,8 +1116,12 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
-    "link": 45,
+    "link": 44,
     "link_text": true,
     "box": {
      "x": 1119,
@@ -909,6 +1136,10 @@
     "heading": null,
     "font_px": 16,
     "font_weight": 400,
+    "font_family": "Roboto",
+    "color": "rgb(255, 255, 255)",
+    "transform": null,
+    "letter_spacing": null,
     "region": "footer",
     "link": null,
     "link_text": false,
@@ -926,7 +1157,8 @@
     "alt": "About Us",
     "src": "https://network4africa.org/wp-content/uploads/2018/08/network-for-africa-moon_1600x700-1600x700.jpg",
     "region": "main",
-    "link": 11,
+    "link": 10,
+    "radius": "0px",
     "box": {
      "x": 0,
      "y": 100,
@@ -940,6 +1172,7 @@
     "src": "https://network4africa.org/wp-content/uploads/2026/12/Jemma-Becky-visit-a-group-2-300x300.jpg",
     "region": "main",
     "link": null,
+    "radius": "0px",
     "box": {
      "x": 190,
      "y": 889,
@@ -952,7 +1185,8 @@
     "alt": "A woman is sitting on a mat with several bars of soap, while another woman is leaning in to purchase some",
     "src": "https://network4africa.org/wp-content/uploads/2026/11/CH-SHG-member-selling-soap-e1793965675912-300x300.jpg",
     "region": "main",
-    "link": 13,
+    "link": 12,
+    "radius": "0px",
     "box": {
      "x": 435,
      "y": 889,
@@ -965,7 +1199,8 @@
     "alt": "In a church hall overlooking green valleys in rural Rwanda, around 25 genocide survivors meet to support each other through trauma counselling. 💚 Most are women in their sixties and seventies who far",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/957386434_18379046857209566_3418384850714311768_nthumb.webp",
     "region": "main",
-    "link": 16,
+    "link": 15,
+    "radius": "0px",
     "box": {
      "x": 780,
      "y": 901,
@@ -978,7 +1213,8 @@
     "alt": "Give once, help twice 🧡 today! From today, @PayPal will match UK donations to Network for Africa, up to £250 per person, while funds last. How to give today: 1️⃣ Log in to your PayPal UK Personal acc",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/939789771_18377352847209566_4419755379575064643_nthumb.webp",
     "region": "main",
-    "link": 17,
+    "link": 16,
+    "radius": "0px",
     "box": {
      "x": 899,
      "y": 901,
@@ -991,7 +1227,8 @@
     "alt": "Give once, help twice 🧡 From Tuesday 1 December (#GivingTuesday), @PayPal will match UK donations to Network for Africa, up to £250 per person, while funds last. Your gift helps people who have lived",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/939846003_18377350516209566_941495584994145613_nthumb.webp",
     "region": "main",
-    "link": 18,
+    "link": 17,
+    "radius": "0px",
     "box": {
      "x": 1018,
      "y": 901,
@@ -1004,7 +1241,8 @@
     "alt": "Meet a member of one of our self-help groups in northern Uganda, with the piglet she bought. Many families here are still living with what war left behind: deep poverty and painful memories that make ",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/912686906_18375759730209566_8929467706183893402_nthumb.webp",
     "region": "main",
-    "link": 19,
+    "link": 18,
+    "radius": "0px",
     "box": {
      "x": 1137,
      "y": 901,
@@ -1017,7 +1255,8 @@
     "alt": "Today is World Mental Health Day, and this year’s theme is “Lived Experiences Heard: Real Voices, Real Change.” We can’t think of a better voice to share than Dorine’s. Dorine is a psychology graduate",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/843315321_18370045753209566_2970104891245872723_nthumb.webp",
     "region": "main",
-    "link": 20,
+    "link": 19,
+    "radius": "0px",
     "box": {
      "x": 780,
      "y": 1020,
@@ -1030,7 +1269,8 @@
     "alt": "Tomorrow's World Mental Health Day theme is “Lived experiences heard: real voices, real change.” So this month, we’re sharing Dorine’s story in her own words. Dorine is a counsellor in Burundi. Last y",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/838041832_18369357628209566_6354429188427123446_nthumb.webp",
     "region": "main",
-    "link": 21,
+    "link": 20,
+    "radius": "0px",
     "box": {
      "x": 899,
      "y": 1020,
@@ -1043,7 +1283,8 @@
     "alt": "This summer, @eulenspiegeltyll and @judy_marvelous visited Rwanda, where they met up with our partner organisation Survivors Fund and saw the impact of our peer counselling work on the mental health o",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/832706232_18368954056209566_7215489677653649484_nthumb.webp",
     "region": "main",
-    "link": 22,
+    "link": 21,
+    "radius": "0px",
     "box": {
      "x": 1018,
      "y": 1020,
@@ -1056,7 +1297,8 @@
     "alt": "Have you caught up on our latest blog yet? In it, @anotherbloodycyclist Henry Ellis shares his visit to our Sierra Leone partner @networkforsalone, witnessing the impact of mental health work during h",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/830938637_18368947885209566_2467083022526082460_nthumb.webp",
     "region": "main",
-    "link": 23,
+    "link": 22,
+    "radius": "0px",
     "box": {
      "x": 1137,
      "y": 1020,
@@ -1069,7 +1311,8 @@
     "alt": "🚲 The most meaningful stop of the journey so far. Nine months after leaving South London, four days in Port Loko, Sierra Leone gave @anotherbloodycyclist Henry Ellis an opportunity to see the work hi",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/800826183_18365622925209566_499868226510962048_nthumb.webp",
     "region": "main",
-    "link": 24,
+    "link": 23,
+    "radius": "0px",
     "box": {
      "x": 780,
      "y": 1139,
@@ -1082,7 +1325,8 @@
     "alt": "Our 2026 and 2027 London Marathon runners Judy & Till are currently travelling in Rwanda! Yesterday, they visited a peer counselling group for young genocide survivors with our Rwandan partner organis",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/784426971_18363154441209566_941988802204681418_nthumb.webp",
     "region": "main",
-    "link": 25,
+    "link": 24,
+    "radius": "0px",
     "box": {
      "x": 899,
      "y": 1139,
@@ -1095,7 +1339,8 @@
     "alt": "Africans have the answers — if only the international community would listen. Our founder Rebecca Tinsley has written for Pan African Visions about the remarkable reconciliation process led by Fambul ",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/781976886_18362967298209566_4033414398737474216_nlow.webp",
     "region": "main",
-    "link": 26,
+    "link": 25,
+    "radius": "0px",
     "box": {
      "x": 1018,
      "y": 1139,
@@ -1108,7 +1353,8 @@
     "alt": "✨ Hollywood reckons it'd take an alien invasion to unite humanity. We're not holding our breath. While conflict continues, so does the trauma it leaves behind. That's where we come in. Since Network f",
     "src": "https://network4africa.org/wp-content/uploads/sb-instagram-feed-images/772853424_18361711207209566_4216118298599237206_nthumb.webp",
     "region": "main",
-    "link": 27,
+    "link": 26,
+    "radius": "0px",
     "box": {
      "x": 1137,
      "y": 1139,
@@ -1129,6 +1375,16 @@
      "y": 13,
      "w": 116,
      "h": 100
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 34
     }
    },
    {
@@ -1142,6 +1398,16 @@
      "y": 42,
      "w": 43,
      "h": 26
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1155,6 +1421,16 @@
      "y": 42,
      "w": 59,
      "h": 26
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1168,6 +1444,16 @@
      "y": 42,
      "w": 40,
      "h": 26
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1181,6 +1467,16 @@
      "y": 42,
      "w": 56,
      "h": 26
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1194,6 +1490,16 @@
      "y": 42,
      "w": 126,
      "h": 26
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1207,6 +1513,16 @@
      "y": 30,
      "w": 94,
      "h": 50
+    },
+    "style": {
+     "bg": "rgb(213, 77, 19)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "3px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1220,19 +1536,16 @@
      "y": 40,
      "w": 20,
      "h": 23
-    }
-   },
-   {
-    "kind": "button",
-    "text": "SEARCH BUTTON",
-    "href": null,
-    "internal": null,
-    "region": "nav",
-    "box": {
-     "x": 1290,
-     "y": 63,
-     "w": 36,
-     "h": 36
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1246,6 +1559,16 @@
      "y": 371,
      "w": 107,
      "h": 45
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "none",
+     "font": "Oswald",
+     "size": 30
     }
    },
    {
@@ -1259,6 +1582,16 @@
      "y": 549,
      "w": 496,
      "h": 39
+    },
+    "style": {
+     "bg": "rgb(117, 19, 26)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1272,6 +1605,16 @@
      "y": 100,
      "w": 1440,
      "h": 630
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1285,6 +1628,16 @@
      "y": 1128,
      "w": 211,
      "h": 65
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(117, 19, 26)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "none",
+     "font": "Oswald",
+     "size": 24
     }
    },
    {
@@ -1298,6 +1651,16 @@
      "y": 889,
      "w": 225,
      "h": 233
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1311,6 +1674,16 @@
      "y": 1128,
      "w": 215,
      "h": 65
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(117, 19, 26)",
+     "border": null,
+     "radius": "0px",
+     "weight": 600,
+     "transform": "none",
+     "font": "Oswald",
+     "size": 24
     }
    },
    {
@@ -1324,6 +1697,16 @@
      "y": 1277,
      "w": 127,
      "h": 21
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1337,6 +1720,16 @@
      "y": 901,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1350,6 +1743,16 @@
      "y": 901,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1363,6 +1766,16 @@
      "y": 901,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1376,6 +1789,16 @@
      "y": 901,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1389,6 +1812,16 @@
      "y": 1020,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1402,6 +1835,16 @@
      "y": 1020,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1415,6 +1858,16 @@
      "y": 1020,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1428,6 +1881,16 @@
      "y": 1020,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1441,6 +1904,16 @@
      "y": 1139,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1454,6 +1927,16 @@
      "y": 1139,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1467,6 +1950,16 @@
      "y": 1139,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1480,6 +1973,16 @@
      "y": 1139,
      "w": 113,
      "h": 113
+    },
+    "style": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(181, 44, 29)",
+     "border": null,
+     "radius": "0px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 18
     }
    },
    {
@@ -1493,6 +1996,16 @@
      "y": 1269,
      "w": 169,
      "h": 34
+    },
+    "style": {
+     "bg": "rgb(64, 139, 209)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "4px",
+     "weight": 400,
+     "transform": "none",
+     "font": "Roboto",
+     "size": 13
     }
    },
    {
@@ -1506,6 +2019,16 @@
      "y": 1630,
      "w": 149,
      "h": 54
+    },
+    "style": {
+     "bg": "rgb(221, 122, 1)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "3px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1519,6 +2042,16 @@
      "y": 1630,
      "w": 149,
      "h": 54
+    },
+    "style": {
+     "bg": "rgb(221, 122, 1)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "3px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1532,6 +2065,16 @@
      "y": 1630,
      "w": 149,
      "h": 54
+    },
+    "style": {
+     "bg": "rgb(221, 122, 1)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "3px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1545,6 +2088,16 @@
      "y": 1630,
      "w": 149,
      "h": 54
+    },
+    "style": {
+     "bg": "rgb(221, 122, 1)",
+     "color": "rgb(255, 255, 255)",
+     "border": null,
+     "radius": "3px",
+     "weight": 700,
+     "transform": "uppercase",
+     "font": "Roboto",
+     "size": 16
     }
    },
    {
@@ -1750,7 +2303,7 @@
    ],
    "timers": 60
   },
-  "load_seconds": 2.04,
+  "load_seconds": 1.0,
   "cookie_banner": {
    "clicked": [
     "text:Accept"

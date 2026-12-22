@@ -1,26 +1,26 @@
 {
- "site_id": "arcworld",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "A",
-   "reason": "The largest type in s0 is the drawn 'ARC Alliance of Religions and Conservation' banner, while b8 is 16px."
-  },
-  "lead_frame": {
-   "choice": "A",
-   "reason": "The banner name plus b9 'ARC is a secular body that...' is an identity line with no concrete activity."
-  },
-  "outcome_claim": {
-   "choice": "A",
-   "reason": "b24 reports a new wildlife sanctuary including a community forest supported by ARC, a conservation outcome tied to its work."
-  },
-  "endorsement": {
-   "choice": "A",
-   "reason": "b34 is a UN Secretary-General quote about faith communities in general, not praise of ARC."
-  },
-  "children_pictured": {
-   "choice": "B",
-   "reason": "i21 shows young schoolchildren in red uniforms and i9 shows a child washing hands."
+  "site_id": "arcworld",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ev_story": {
+      "choice": "A",
+      "reason": "b20 tells a 1991 story of Fachruddin Mangunjaya, a WWF-Indonesia conservation worker, in a 2019 news post; he is not someone the organisation serves."
+    },
+    "ev_outcome_numbers": {
+      "choice": "B",
+      "reason": "b24 says a government created the 30,000-hectare sanctuary and ARC only 'supported' a community forest, so the figure is not attributed to ARC's work."
+    },
+    "endorsement": {
+      "choice": "A",
+      "reason": "The Ban Ki-moon quote (b33-b34) praises faith communities in general and does not name or endorse the organisation."
+    },
+    "hero_media": {
+      "choice": "B",
+      "reason": "s0 shows the banner photo covering well under a third of the first screen, with text columns dominating."
+    },
+    "children_pictured": {
+      "choice": "uncertain",
+      "reason": "i21 is a small thumbnail of schoolgirls in uniform reading, and their ages cannot be judged as under or over 13."
+    }
   }
- }
 }

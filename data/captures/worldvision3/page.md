@@ -6,7 +6,7 @@
 - meta description: Donate to World Vision today to support vulnerable children in fragile and developing countries. Find out more about how you can help these causes today.
 - html lang: en
 - page height: 8096 px (first screen is y < 900)
-- captured: 2026-12-22T00:10:58+00:00
+- captured: 2026-12-22T04:11:16+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 3 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

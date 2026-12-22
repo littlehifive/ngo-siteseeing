@@ -1,18 +1,22 @@
 {
- "site_id": "femnet",
- "model": "Claude Sonnet",
- "decisions": {
-  "outcome_claim": {
-   "choice": "A",
-   "reason": "b55 says only 'impacting the lives' of women and girls, with no specific change."
-  },
-  "ev_activity_numbers": {
-   "choice": "A",
-   "reason": "b56/b57 '12 Regional & Global Advocacy Spaces Influenced Annually' is a count of outputs."
-  },
-  "ratings_awards": {
-   "choice": "A",
-   "reason": "i11 NGOsource equivalency determination is a compliance status badge, not a rating, transparency seal or award."
+  "site_id": "femnet",
+  "model": "Claude Haiku",
+  "decisions": {
+    "headline": {
+      "choice": "B",
+      "reason": "The visible carousel slide in s0 carries 'WELCOME TO FEMNET' (b7, 30px h1) with body text; the '16 DAYS' line is a section heading below the carousel, so the carousel rule points to the welcome slide."
+    },
+    "lead_frame": {
+      "choice": "B",
+      "reason": "The welcome slide describes the network and its membership, which is identity rather than a problem, solution or ask."
+    },
+    "ratings_awards": {
+      "choice": "uncertain",
+      "reason": "i11 is an NGOsource Equivalency Determination under 'Certifications'; it is not a rating, quality certification or regulator registration, so the codebook does not clearly cover it."
+    },
+    "primary_audience": {
+      "choice": "B",
+      "reason": "l9 'FEMNET MEMBERS' and b8 'key policy dialogues and outcomes' address member organisations and policy practitioners, which is institutions; there is no donor or service appeal."
+    }
   }
- }
 }

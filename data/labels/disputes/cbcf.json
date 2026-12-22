@@ -1,0 +1,36 @@
+{
+ "site_id": "cbcf",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Health charity (Canadian Cancer Society page): b19 and b44 say it funds research and offers a support system for people living with cancer."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Not the organisation's homepage: the Canadian Breast Cancer Foundation address now opens a Canadian Cancer Society 'Ways to give' campaign page (b11 'Canadian Cancer Society', b12 'October is Breast Cancer Awareness Month', breadcrumb l14 'Ways to give').",
+    "excluded_as": "not_org_site"
+   }
+  },
+  "financials": {
+   "question": "Does the homepage show or link to financial information?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l39",
+      "quote": "Annual reports",
+      "valid": true,
+      "y": 6380,
+      "position": "one_click"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

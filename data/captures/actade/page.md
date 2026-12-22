@@ -5,7 +5,7 @@
 - title: Actade – African Center for Trade and Development
 - html lang: en-US
 - page height: 3137 px (first screen is y < 900)
-- captured: 2026-12-21T23:50:18+00:00
+- captured: 2026-12-22T03:54:22+00:00
 - 7 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/actade/seg/)
@@ -132,12 +132,9 @@ i4 | y=1285 | 328x224 | main img ->l15 | Climate Change Action | Man-in-a-blue-t
 i5 | y=1860 | 360x216 | main img | blank image | blank-image-100x60.jpg
 i6 | y=1860 | 360x216 | main img | blank image | blank-image-100x60.jpg
 i7 | y=1860 | 360x216 | main img | blank image | blank-image-100x60.jpg
-i8 | y=2553 | 263x126 | main img | (no alt) | WhatsApp-Image-2024-05-06-at-13.02.24_8762c7e6.jpg
-i9 | y=2543 | 263x146 | main img | (no alt) | international-institute-for-environment-and-development-iied
-i10 | y=2561 | 263x109 | main img | (no alt) | konrad-1536x639.png
-i11 | y=2576 | 228x80 | main img | (no alt) | dgf.png
-i12 | y=2553 | 263x126 | main img | (no alt) | WhatsApp-Image-2024-05-06-at-13.02.24_8762c7e6.jpg
-i13 | y=2543 | 263x146 | main img | (no alt) | international-institute-for-environment-and-development-iied
-i14 | y=173 | 1440x742 | main background | (no alt) | ACTATED-129-scaled.jpg
-i15 | y=173 | 1440x742 | main background | (no alt) | DSC_9828.jpg
-i16 | y=915 | 1440x255 | main background | (no alt) | background-image01.png
+i8 | y=2543 | 263x146 | main img | (no alt) | international-institute-for-environment-and-development-iied
+i9 | y=2561 | 263x109 | main img | (no alt) | konrad-1536x639.png
+i10 | y=2576 | 228x80 | main img | (no alt) | dgf.png
+i11 | y=2553 | 263x126 | main img | (no alt) | WhatsApp-Image-2024-05-06-at-13.02.24_8762c7e6.jpg
+i12 | y=173 | 1440x742 | main background | (no alt) | DSC_9828.jpg
+i13 | y=915 | 1440x255 | main background | (no alt) | background-image01.png

@@ -1,14 +1,14 @@
 {
  "site_id": "twaweza",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
-  "says_who": {
-   "choice": "B",
-   "reason": "b10 names 'citizens ... in Tanzania, Kenya and Uganda' and b31 'East African citizens with special attention on women, youth and other marginalised people', groups with a place or situation qualifier that the organisation works for."
-  },
-  "ev_external": {
+  "ask_newsletter": {
    "choice": "A",
-   "reason": "b19 is a call for proposals inviting firms to bid for a future evaluation, not a reference to an existing independent evaluation or study assessing the work."
+   "reason": "l32 'NEWSLETTER' goes to a Mailchimp campaign archive, not a subscribe form or link."
+  },
+  "hero_subject": {
+   "choice": "A",
+   "reason": "s0: two schoolboys walking on a road with no explicit role in the work, so other people."
   }
  }
 }

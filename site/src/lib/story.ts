@@ -1,13 +1,11 @@
 // Builds the wall's scroll story from the exported summary. Every number is computed, none typed.
 import type { Codebook, StoryStep, Summary } from "./types";
 
-const agree = (n: number, one: string, many: string) => (n === 1 ? one : many);
-
 // "a, b and c"
 const joinList = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
 const joinOr = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")}, or ${xs[xs.length - 1]}`);
 
-// How category options read inside a sentence ("14 open by asking you to give or act").
+// How category options read inside a sentence ("14% open with an appeal to give or act").
 const PHRASE: Record<string, Record<string, string>> = {
   lead_frame: {
     problem: "a problem",
@@ -65,12 +63,17 @@ function categoryRanking(summary: Summary, codebook: Codebook, code: string) {
 export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
   const N = summary.n_sites;
   const C = summary.n_coded;
+  // Share of coded homepages, rounded; never shows 0% for a real case.
+  const pc = (n: number) => {
+    const v = (100 * n) / Math.max(1, C);
+    return n > 0 && v < 1 ? "under 1%" : `${Math.round(v)}%`;
+  };
   const steps: StoryStep[] = [
     {
       id: "intro",
       mode: { kind: "grid", sort: "hue" },
-      title: `${N} homepages, cut off where the screen ends.`,
-      body: `Each tile is what a desktop browser showed before anyone scrolled. For now they're sorted by colour.`,
+      title: `${N.toLocaleString("en")} homepages, cut off where the screen ends.`,
+      body: "Each tile is the first screen a desktop browser showed, before any scrolling. Here they are sorted by colour.",
     },
   ];
 
@@ -80,25 +83,22 @@ export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
     const donateMain = cta.find((o) => o.value === "donate")?.n ?? 0;
     const otherCta = cta.filter((o) => o.value !== "donate");
     if (d.fs === C) {
-      // Everyone asks on the first screen, so the telling split is whether giving is the main button.
       steps.push({
         id: "donate",
         mode: { kind: "category", code: "primary_cta" },
-        title: `All ${C} ask for money before you scroll.`,
+        title: "Every homepage asks for money before you scroll.",
         body:
-          `On ${donateMain} of them, donating is also the biggest button on the screen.` +
-          (otherCta.length
-            ? ` On ${joinList(otherCta.map((o) => `${o.n} it's ${phrase("primary_cta", o.value, o.label)}`))}.`
-            : ""),
+          `On ${pc(donateMain)}, donating is also the biggest button on the screen.` +
+          (otherCta.length ? ` On ${joinList(otherCta.slice(0, 3).map((o) => `${pc(o.n)} it is ${phrase("primary_cta", o.value, o.label)}`))}.` : ""),
       });
     } else {
       steps.push({
         id: "donate",
         mode: { kind: "position", code: "donate_ask" },
-        title: `${d.fs} of ${C} ${agree(d.fs, "asks", "ask")} for money before you scroll.`,
+        title: `${pc(d.fs)} ask for money before you scroll.`,
         body:
-          (d.lower ? `${d.lower} more ${agree(d.lower, "asks", "ask")} further down the page. ` : "") +
-          (d.absent ? `${d.absent} never ${agree(d.absent, "asks", "ask")} on the homepage.` : "The rest ask further down the page."),
+          (d.lower ? `${pc(d.lower)} ask further down the page. ` : "") +
+          (d.absent ? `${pc(d.absent)} never ask on the homepage.` : "The rest ask further down the page."),
       });
     }
 
@@ -108,11 +108,10 @@ export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
       steps.push({
         id: "lead",
         mode: { kind: "category", code: "lead_frame" },
-        title: `${top.n} ${agree(top.n, "opens", "open")} with ${phrase("lead_frame", top.value, top.label)}.`,
-        body:
-          (rest.length
-            ? `${joinList(rest.slice(0, 3).map((o, i) => `${o.n} ${i === 0 ? agree(o.n, "starts", "start") + " " : ""}with ${phrase("lead_frame", o.value, o.label)}`))}. `
-            : "") + "The coders read the headline and the hero image together to decide.",
+        title: `${pc(top.n)} open with ${phrase("lead_frame", top.value, top.label)}.`,
+        body: rest.length
+          ? `${joinList(rest.slice(0, 3).map((o, i) => `${pc(o.n)} ${i === 0 ? "start " : ""}with ${phrase("lead_frame", o.value, o.label)}`))}. Headline and hero image were read together.`
+          : "Headline and hero image were read together.",
       });
     }
 
@@ -123,10 +122,8 @@ export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
       steps.push({
         id: "subject",
         mode: { kind: "category", code: "hero_subject" },
-        title: served
-          ? `${served.n} ${agree(served.n, "puts", "put")} the people ${agree(served.n, "it serves", "they serve")} in the hero image.`
-          : "None lead with a picture of the people they serve.",
-        body: others.length ? `Others show ${joinOr(others.map((o) => `${phrase("hero_subject", o.value, o.label)} (${o.n})`))}.` : "",
+        title: served ? `${pc(served.n)} put the people they serve in the hero image.` : "None lead with a picture of the people they serve.",
+        body: others.length ? `Others show ${joinOr(others.map((o) => `${phrase("hero_subject", o.value, o.label)} (${pc(o.n)})`))}.` : "",
       });
     }
 
@@ -134,34 +131,32 @@ export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
     steps.push({
       id: "reach",
       mode: { kind: "position", code: "claim_reach" },
-      title: `${r.fs + r.lower} ${agree(r.fs + r.lower, "says", "say")} how many people ${agree(r.fs + r.lower, "it has", "they have")} reached.`,
-      body: `${r.fs} ${agree(r.fs, "puts", "put")} that number on the first screen and ${r.lower} further down. ${r.absent} give no count at all.`,
+      title: `${pc(r.fs + r.lower)} say how many people they have reached.`,
+      body: `${pc(r.fs)} put that number on the first screen and ${pc(r.lower)} further down. ${pc(r.absent)} give no count.`,
     });
 
     const e = positionCounts(summary, "ev_external");
     steps.push({
       id: "evidence",
       mode: { kind: "position", code: "ev_external" },
-      title: `${e.fs + e.lower} ${agree(e.fs + e.lower, "mentions", "mention")} outside research or an evaluation on the homepage.`,
-      body:
-        (e.click ? `Another ${e.click} ${agree(e.click, "links", "link")} to it from the menu or footer. ` : "") +
-        `The coders found nothing on ${e.absent}, which doesn't mean those organisations have never been evaluated.`,
+      title: `${pc(e.fs + e.lower)} cite outside research or an evaluation on the homepage.`,
+      body: (e.click ? `Another ${pc(e.click)} link to it from the menu or footer. ` : "") + `${pc(e.absent)} show none.`,
     });
 
     const f = positionCounts(summary, "financials");
     steps.push({
       id: "financials",
       mode: { kind: "position", code: "financials" },
-      title: `${f.fs + f.lower} ${agree(f.fs + f.lower, "puts", "put")} financial information on the homepage itself.`,
-      body: `${f.click} ${agree(f.click, "links", "link")} to it from the menu or footer. ${f.absent} do neither.`,
+      title: `${pc(f.fs + f.lower)} show financial information on the homepage itself.`,
+      body: `${pc(f.click)} link to it from the menu or footer. ${pc(f.absent)} do neither.`,
     });
   }
 
   steps.push({
     id: "explore",
     mode: { kind: "grid", sort: "hue" },
-    title: "Sort them however you like.",
-    body: C > 0 ? "Group the homepages by any label, or pick one to see where it turns up on each page." : "The labels aren't ready yet, so for now you can sort by name, colour or page length.",
+    title: "Sort them your way.",
+    body: C > 0 ? "Group the homepages by any label, or pick one to see where it appears on each page." : "Labels are not ready yet. Sort by name, colour or page length.",
   });
   return steps;
 }

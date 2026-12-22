@@ -9,6 +9,7 @@ from PIL import Image
 
 from .common import captured_ids, read_json, write_json
 from .paths import FIRST_SCREEN_H, capture_dir, raw_dir
+from .redact import redact_text
 
 SEG_H = 1800  # CSS px of page per segment after the first screen
 MAX_SEGMENTS = 8  # after s0
@@ -114,6 +115,8 @@ def prepare_site(site_id: str) -> dict:
         out.append("- a cookie notice or site chooser was dismissed before capture")
     if d.get("hidden_offscreen_blocks"):
         out.append(f"- {d['hidden_offscreen_blocks']} text blocks were off-screen horizontally (carousel slides not showing) and are omitted")
+    if d.get("hidden_clipped"):
+        out.append(f"- {d['hidden_clipped']} text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted")
     out.append("")
     out.append("## Segments (screenshots in data/raw/%s/seg/)\n" % site_id)
     for s in segs:
@@ -153,7 +156,7 @@ def prepare_site(site_id: str) -> dict:
         alt = im["alt"] or "(no alt)"
         link = f" ->{im['link']}" if im["link"] else ""
         out.append(f"{im['id']} | y={b['y']} | {b['w']}x{b['h']} | {im['region']} {im['kind']}{link} | {alt} | {fname}")
-    (capture_dir(site_id) / "page.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (capture_dir(site_id) / "page.md").write_text(redact_text("\n".join(out) + "\n"), encoding="utf-8")
     return {"id": site_id, "blocks": len(blocks), "links": len(links), "images": len(images), "segments": len(segs)}
 
 

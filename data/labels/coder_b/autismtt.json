@@ -1,0 +1,63 @@
+{
+  "site_id": "autismtt",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Advocacy and support NGO for autistic people: b11 'an advocate and support organization to families and the community affected by Autism Spectrum'."},
+  "codes": {
+    "headline": {"value": null, "evidence": []},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "families and the community affected by Autism Spectrum"},
+      {"ref": "b13", "quote": "individuals on the autism spectrum"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b39", "quote": "We launched our We Grow Dreams garden project"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo reads 'Autistic Society of Trinidad & Tobago' above the wordmark"},
+      {"ref": "b9", "quote": "The Autistic Society of Trinidad & Tobago"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Vision"},
+      {"ref": "b12", "quote": "Mission Statement"},
+      {"ref": "b13", "quote": "To work together with families and the wider community to advocate for, support, and empower individuals on the autism spectrum"}
+    ]},
+    "lead_frame": {"value": "other", "evidence": [{"ref": "s0", "note": "first screen holds only the logo, the menu and a photo collage; no message text"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "no button on the first screen; only the plain-text menu including 'Donate'"}]},
+    "primary_audience": {"value": "service_users", "evidence": [{"ref": "l7", "quote": "What is Autism?"}, {"ref": "b23", "quote": "Ask the OT – Aliya Drakes"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "single collage image of event photos filling the lower half of s0"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "collage of programme activities: a group in matching T-shirts, children modelling clay, an awareness walk with a 'Raising Up Autistic Voices' banner"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photo collage of people at an information booth, a group portrait and an awareness walk"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "a girl of about ten modelling clay at a table, lower right of the collage"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The first screen carries no message text at all: logo, menu and a photo collage, so headline is null and lead_frame is other.",
+    "Below the vision and mission the homepage is a blog-style news feed (28 pages) of event flyers with category and hashtag links.",
+    "The 'Upcoming Events' widget is empty ('There is no Event'), a visible sign of an unmaintained page element.",
+    "Identity-first language runs through the page ('Autistic Society', 'our autistic adults and children', a 'Raising Up Autistic Voices' banner).",
+    "says_what rests on a news teaser about launching a garden project; the mission itself names only abstract aims (advocate, support, empower).",
+    "Event flyers feature a senator and a corporate executive as speakers, a form of association with notables the codes do not capture."
+  ]
+}

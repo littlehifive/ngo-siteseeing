@@ -2,50 +2,91 @@
   "site_id": "communitylinks",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Local programme-delivery charity: b31 describes its free advice service and b20 its youth qualifications, and b63 gives its registered charity number."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Local community charity: b30 describes its free advice service and b19 its qualifications for young people in East London."},
   "codes": {
-    "headline": {"value": "Generating change and improving lives in East London", "evidence": [{"ref": "b16", "quote": "Generating change and improving lives in East London"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "improving lives in East London"}, {"ref": "b20", "quote": "for 16-19 year olds"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b20", "quote": "Offering qualifications in Maths, English, ESOL, Digital Skills, and Customer Service for 16-19 year olds."}, {"ref": "b31", "quote": "Our Advice service aims to give people the knowledge and confidence to solve complicated problems"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "East London"}, {"ref": "b33", "quote": "Canning Town"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b23", "quote": "We believe everyone can thrive if they have 3 basic things: good people around them, a good place to live and a purpose in life."}, {"ref": "l16", "quote": "Our vision"}]},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b16", "quote": "Generating change and improving lives in East London"}, {"ref": "b17", "quote": "We support people in coming together, overcoming barriers, building purpose and making the most of the place they live in."}]},
+    "headline": {"value": "Generating change and improving lives in East London", "evidence": [{"ref": "b15", "quote": "Generating change and improving lives in East London"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "improving lives in East London"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b19", "quote": "Offering qualifications in Maths, English, ESOL, Digital Skills, and Customer Service for 16-19 year olds."},
+      {"ref": "b30", "quote": "Our Advice service aims to give people the knowledge and confidence to solve complicated problems"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "improving lives in East London"},
+      {"ref": "b24", "quote": "From our base in east London"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "We believe everyone can thrive if they have 3 basic things: good people around them, a good place to live and a purpose in life."},
+      {"ref": "l15", "quote": "Our vision"}
+    ]},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "b15", "quote": "Generating change and improving lives in East London"}
+    ]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "b16", "quote": "Generating change and improving lives in East London"}, {"ref": "b37", "quote": "Our Youth and Employment services enable people to realise their potential by removing barriers to success, building confidence and improving life skills."}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b35", "quote": "Jane Morrison, Participant, Create Your Future, Community Links"}, {"ref": "i8", "note": "portrait of a smiling woman beside her quoted words, captioned with her name"}]},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "Generating change and improving lives in East London"},
+      {"ref": "b36", "quote": "Our Youth and Employment services enable people to realise their potential by removing barriers to success, building confidence and improving life skills."}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b33", "quote": "I want to study education at degree level - I have always wanted to work in education. I know I can get there."},
+      {"ref": "b34", "quote": "Jane Morrison, Participant, Create Your Future"}
+    ]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "i3", "note": "The National Lottery Community Fund logo in the footer, beside the Catch22 parent-group logo"}, {"ref": "l32", "quote": "The National Lottery Community Fund"}]},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "i3", "note": "The National Lottery Community Fund logo in the footer, under the Catch22 'Proud to be part of' logo"},
+      {"ref": "l31", "quote": "The National Lottery Community Fund"}
+    ]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
     "donate_ask": {"present": false, "evidence": []},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b50", "quote": "Sign up for our newsletter"}, {"ref": "l26", "quote": "Sign up"}]},
-    "primary_cta": {"value": "learn", "label": "About Us", "evidence": [{"ref": "l14", "quote": "About Us"}, {"ref": "s0", "note": "outlined 'About Us' button with an arrow below the hero photo, the only button in the hero"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b27", "quote": "Need advice"}, {"ref": "b31", "quote": "Our Advice service aims to give people the knowledge and confidence to solve complicated problems"}]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b49", "quote": "Sign up for our newsletter"},
+      {"ref": "l25", "quote": "Sign up"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "About Us", "evidence": [
+      {"ref": "b17", "quote": "About Us"},
+      {"ref": "s0", "note": "outlined 'About Us' button with arrow below the hero photo, right"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "l8", "quote": "Free Advice"},
+      {"ref": "l12", "quote": "Community Services"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i7", "note": "photo of young women in a classroom or workshop, right of the headline panel"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "young women in headscarves talking around a table, presented as participants"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i7", "note": "young women seated at a workshop table"}, {"ref": "i8", "note": "portrait of participant Jane Morrison"}]},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i7", "note": "hero photo of women talking around a table, right of the text panel, over a blue-tinted photo of a building"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i7", "note": "women, several in headscarves, smiling and gesturing in a group session, presented as participants"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i7", "note": "photo of women in a group session"},
+      {"ref": "i8", "note": "portrait of participant Jane Morrison"}
+    ]},
     "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b34", "quote": "I want to study education at degree level - I have always wanted to work in education. I know I can get there."}, {"ref": "b35", "quote": "Jane Morrison, Participant"}]}
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b33", "quote": "I want to study education at degree level - I have always wanted to work in education. I know I can get there."},
+      {"ref": "b34", "quote": "Jane Morrison, Participant"}
+    ]}
   },
   "observations": [
-    "There is no donation ask anywhere on the homepage. It is written for local residents (advice topics, room hire, what's on) rather than donors.",
-    "Its advice centre's street address and an embedded map sit in the body of the page, which emphasises physical, local access.",
-    "The footer says 'Proud to be part of Catch22', and the 'Our vision' link goes to the parent group's website. Group membership or parent-organisation affiliation is not captured by any code.",
-    "A policy role ('apply the learning from our local work to influence ... national change', the Early Action Task Force) sits alongside local services.",
-    "'Room Hire' in the top menu points to earned income or a community-venue role.",
-    "b43 dates the Early Action Task Force to 2011, but that is a convened group, not the organisation's founding, so claim_age is false."
+    "The homepage carries no donation ask at all; the top menu instead lists Room Hire and What's on, presenting the charity as a local venue and service hub.",
+    "It presents itself as part of Catch22 ('Proud to be part of'), and its 'Our vision' link leads to the parent charity's site.",
+    "Local services sit beside national policy work: 'we apply the learning from our local work to influence and achieve positive national change', plus the Early Action Task Force.",
+    "The advice section embeds a street map and walk-in address, a service-locator element aimed at clients.",
+    "A named framework (the '3Ps': people, place, purpose) summarises its theory of change.",
+    "A banner promotes the charity's own documentary on YouTube under an unrelated 'Planning an event' heading."
   ]
 }

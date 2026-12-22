@@ -1,18 +1,18 @@
 {
- "site_id": "kentwildlifetrust",
- "model": "Claude Sonnet",
- "decisions": {
-  "mission_statement": {
-   "choice": "A",
-   "reason": "b37 'Here are our goals:' with 'Goal 1 - We defend and restore' (b22) uses the explicit framing word goal."
-  },
-  "ev_activity_numbers": {
-   "choice": "A",
-   "reason": "b17 'manage over 9,000 acres of land' is a count of an output of its work."
-  },
-  "hero_media": {
-   "choice": "A",
-   "reason": "s0 shows real photographs (nightjar, cranes) with a teal halftone treatment, so a photograph dominates."
+  "site_id": "kentwildlifetrust",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "'Kent's wildlife' (b33) and 'species' and 'ecosystems' across the county (b17) are broad groups with place qualifiers only, not a specific animal group, species or habitat."
+    },
+    "ev_outcome_numbers": {
+      "choice": "B",
+      "reason": "'manage over 9,000 acres of land' (b17) is land under management, an activity scale, not a measured change in conditions."
+    },
+    "hero_media": {
+      "choice": "A",
+      "reason": "The dominant visual is a cut-out photograph of a nightjar over a photographic background (s0); the teal treatment does not make it illustration."
+    }
   }
- }
 }

@@ -5,7 +5,7 @@
 - title: SHOFCO - Community Power Through Collective Action
 - html lang: en-US
 - page height: 4869 px (first screen is y < 900)
-- captured: 2026-12-22T00:15:51+00:00
+- captured: 2026-12-22T04:16:18+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/shofco/seg/)

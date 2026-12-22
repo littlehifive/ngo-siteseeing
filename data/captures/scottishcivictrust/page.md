@@ -5,7 +5,7 @@
 - title: Home | Scottish Civic Trust
 - html lang: en
 - page height: 3506 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:27+00:00
+- captured: 2026-12-22T04:06:31+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 11 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -112,8 +112,8 @@ l21 | y=561 | button | Toggle autoplay
 l22 | y=539 | link | Get advice & support -> /advice-support
 l23 | y=581 | button | Go to slide 1
 l24 | y=581 | button | Go to slide 2
-l25 | y=581 | button | Go to slide 3
-l26 | y=579 | button | Go to slide 4
+l25 | y=579 | button | Go to slide 3
+l26 | y=581 | button | Go to slide 4
 l27 | y=581 | button | Go to slide 5
 l28 | y=581 | button | Go to slide 6
 l29 | y=813 | link | Planning Support Access planning advice and support to help you respond to proposals affecting your  -> /activities/planning-support

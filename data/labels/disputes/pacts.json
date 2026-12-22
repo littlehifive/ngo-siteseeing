@@ -1,0 +1,93 @@
+{
+ "site_id": "pacts",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "AUTOMATED VEHICLES: SETTING THE SAFETY FOUNDATIONS",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "text drawn in the carousel banner image at top left of the first screen, above 'Exploring the evidence, challenges and opportunities'",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "The Parliamentary Advisory Council for Transport Safety",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "The Parliamentary Advisory Council for Transport Safety",
+      "valid": true,
+      "y": 767,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel banner announcing a PACTS conference on 14 December 2026",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "The Parliamentary Advisory Council for Transport Safety",
+      "valid": true,
+      "y": 767,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "carousel banner above the name announces a PACTS conference on automated vehicles",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "graphic",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "blue text banner with a rendered image of cars on a laptop screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "objects",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "conference banner: event text on the left, rendered self-driving cars on a laptop screen on the right",
+      "valid": true,
+      "y": 220,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

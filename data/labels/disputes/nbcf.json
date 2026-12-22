@@ -1,0 +1,43 @@
+{
+ "site_id": "nbcf",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Grantmaking research funder: b38 says it funds breast cancer research and has invested over $250 million in more than 650 research grants, with no programmes of its own.",
+    "excluded_as": "foundation"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Donor-funded health charity: b38 says it funds breast cancer research grants towards Zero Deaths; it raises its own funds and is not an intermediary for other charities."
+   }
+  },
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "people in Australia are diagnosed every day",
+      "valid": true,
+      "y": 1762,
+      "position": "lower"
+     },
+     {
+      "ref": "l87",
+      "quote": "Living with Breast Cancer",
+      "valid": true,
+      "y": 6502,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

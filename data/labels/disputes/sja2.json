@@ -1,0 +1,84 @@
+{
+ "site_id": "sja2",
+ "disputes": {
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b62",
+      "quote": "If they had been anxious about me being female, I wouldn't be here.",
+      "valid": true,
+      "y": 4502,
+      "position": "lower"
+     },
+     {
+      "ref": "b71",
+      "quote": "helped save a man's life",
+      "valid": true,
+      "y": 4959,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Would you know what to do?",
+      "valid": true,
+      "y": 912,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Donate",
+      "valid": true,
+      "y": 64,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "yellow filled Donate pill at top right of the header is the only button on the first screen; the hero's 'Would you know what to do?' button sits just below the fold",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "annual_report": {
+   "question": "Does the homepage show or link to an annual or impact report?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l17",
+      "quote": "Because of your support, last year:",
+      "valid": true,
+      "y": 1342,
+      "position": "one_click"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Faith-based human rights advocacy NGO working at the UN (b14 'we use human rights as our tool to advocate'), not a congregation."
+   "reason": "Advocacy NGO: b14 says it uses human rights to advocate for dignity, peace and environmental justice with marginalized communities, at the UN.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Faith-based human rights advocacy NGO at the UN: b14 'we use human rights as our tool to advocate for dignity, peace, and environmental justice'; it is not itself a congregation."
+   "reason": "Faith-based human rights advocacy NGO: b14 'we use human rights as our tool to advocate for dignity, peace, and environmental justice', working at the United Nations rather than in evangelism.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -30,20 +32,6 @@
        "y": 255,
        "w": 481,
        "h": 119
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b13",
-      "quote": "United Nations",
-      "valid": true,
-      "kind": "text",
-      "y": 312,
-      "box": {
-       "x": 285,
-       "y": 312,
-       "w": 345,
-       "h": 62
       },
       "position": "first_screen"
      }
@@ -84,20 +72,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "some of the world’s most marginalized communities",
-      "valid": true,
-      "kind": "text",
-      "y": 407,
-      "box": {
-       "x": 196,
-       "y": 407,
-       "w": 488,
-       "h": 70
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b48",
       "quote": "people experiencing extreme poverty and social injustices",
       "valid": true,
@@ -113,28 +87,14 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "stands with some of the world’s most marginalized communities",
-      "valid": true,
-      "kind": "text",
-      "y": 407,
-      "box": {
-       "x": 196,
-       "y": 407,
-       "w": 488,
-       "h": 70
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b40",
-      "quote": "We support Franciscans and their allies",
+      "quote": "We support Franciscans and their allies through regional programs",
       "valid": true,
       "kind": "text",
       "y": 1604,
@@ -148,7 +108,7 @@
      },
      {
       "ref": "b48",
-      "quote": "people experiencing extreme poverty and social injustices",
+      "quote": "Amplifying the voices of people experiencing extreme poverty and social injustices.",
       "valid": true,
       "kind": "text",
       "y": 2421,
@@ -162,33 +122,33 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "says_what": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "we use human rights as our tool to advocate for dignity, peace, and environmental justice",
+      "ref": "b58",
+      "quote": "We work with the United Nations in various ways to ensure that the testimonies of Franciscans are heard",
       "valid": true,
       "kind": "text",
-      "y": 407,
+      "y": 2948,
       "box": {
-       "x": 196,
-       "y": 407,
-       "w": 488,
+       "x": 728,
+       "y": 2948,
+       "w": 502,
        "h": 70
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -208,16 +168,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b58",
-      "quote": "We work with the United Nations in various ways to ensure that the testimonies of Franciscans are heard by the international community.",
+      "ref": "b59",
+      "quote": "One of them is to invite sisters and brothers to join us in Geneva or New York.",
       "valid": true,
       "kind": "text",
-      "y": 2948,
+      "y": 3044,
       "box": {
        "x": 728,
-       "y": 2948,
-       "w": 502,
-       "h": 70
+       "y": 3044,
+       "w": 503,
+       "h": 46
       },
       "position": "lower"
      }
@@ -235,7 +195,7 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "FI welcomes partners for UPR pre-sessions Uganda",
+      "quote": "Uganda",
       "valid": true,
       "kind": "text",
       "y": 1060,
@@ -248,16 +208,16 @@
       "position": "lower"
      },
      {
-      "ref": "b59",
-      "quote": "join us in Geneva or New York",
+      "ref": "b41",
+      "quote": "Africa",
       "valid": true,
       "kind": "text",
-      "y": 3044,
+      "y": 1837,
       "box": {
-       "x": 728,
-       "y": 3044,
-       "w": 503,
-       "h": 46
+       "x": 717,
+       "y": 1837,
+       "w": 45,
+       "h": 22
       },
       "position": "lower"
      }
@@ -268,20 +228,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b17",
-      "quote": "FI welcomes partners for UPR pre-sessions Uganda",
-      "valid": true,
-      "kind": "text",
-      "y": 1060,
-      "box": {
-       "x": 196,
-       "y": 1060,
-       "w": 352,
-       "h": 59
-      },
-      "position": "lower"
-     },
      {
       "ref": "b30",
       "quote": "Franciscans visit oil-affected communities as they prepare for Uganda’s UPR",
@@ -297,16 +243,16 @@
       "position": "lower"
      },
      {
-      "ref": "b59",
-      "quote": "join us in Geneva or New York",
+      "ref": "b41",
+      "quote": "Africa",
       "valid": true,
       "kind": "text",
-      "y": 3044,
+      "y": 1837,
       "box": {
-       "x": 728,
-       "y": 3044,
-       "w": 503,
-       "h": 46
+       "x": 717,
+       "y": 1837,
+       "w": 45,
+       "h": 22
       },
       "position": "lower"
      }
@@ -408,20 +354,6 @@
        "y": 255,
        "w": 481,
        "h": 119
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b14",
-      "quote": "stands with some of the world’s most marginalized communities",
-      "valid": true,
-      "kind": "text",
-      "y": 407,
-      "box": {
-       "x": 196,
-       "y": 407,
-       "w": 488,
-       "h": 70
       },
       "position": "first_screen"
      }
@@ -716,16 +648,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b68",
-      "quote": "Support our work today with a donation!",
+      "ref": "l38",
+      "quote": "DONATE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 3913,
+      "kind": "link",
+      "y": 4024,
       "box": {
-       "x": 694,
-       "y": 3913,
-       "w": 516,
-       "h": 70
+       "x": 1051,
+       "y": 4024,
+       "w": 192,
+       "h": 48
       },
       "position": "lower"
      }
@@ -825,6 +757,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b70",
+      "quote": "Subscribe",
+      "valid": true,
+      "kind": "text",
+      "y": 4278,
+      "box": {
+       "x": 284,
+       "y": 4278,
+       "w": 170,
+       "h": 48
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b72",
       "quote": "Sign up for our newsletter",
       "valid": true,
@@ -835,20 +781,6 @@
        "y": 4423,
        "w": 462,
        "h": 46
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l40",
-      "quote": "SUBSCRIBE",
-      "valid": true,
-      "kind": "link",
-      "y": 4496,
-      "box": {
-       "x": 990,
-       "y": 4496,
-       "w": 166,
-       "h": 48
       },
       "position": "lower"
      }
@@ -933,10 +865,24 @@
        "h": 48
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "blue 'LEARN MORE' pill under the hero text, centre left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "learn",
-    "label": "LEARN MORE"
+    "label": "Learn More"
    },
    "status": "agreed",
    "value": "learn",
@@ -947,18 +893,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b58",
-      "quote": "We work with the United Nations in various ways",
+      "ref": "b14",
+      "quote": "advocate for dignity, peace, and environmental justice",
       "valid": true,
       "kind": "text",
-      "y": 2948,
+      "y": 407,
       "box": {
-       "x": 728,
-       "y": 2948,
-       "w": 502,
+       "x": 196,
+       "y": 407,
+       "w": 488,
        "h": 70
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -967,32 +913,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "Latest",
+      "ref": "s0",
+      "note": "identity headline, a Learn More button and a news strip below; Donate is a small menu button",
       "valid": true,
-      "kind": "text",
-      "y": 740,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 196,
-       "y": 740,
-       "w": 110,
-       "h": 48
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b45",
-      "quote": "Our Focus",
-      "valid": true,
-      "kind": "text",
-      "y": 2039,
-      "box": {
-       "x": 196,
-       "y": 2039,
-       "w": 176,
-       "h": 48
-      },
-      "position": "lower"
      }
     ],
     "value": "general"
@@ -1056,7 +988,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of a street march with friars in brown habits holding climate justice signs; a sliver of a next slide at right edge",
+      "note": "photo of a climate march with two friars in habits and protest signs, right half of first screen",
       "valid": true,
       "kind": "image",
       "y": 202,
@@ -1076,7 +1008,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large rounded photo on the right half of a climate march, with the headline text panel on the left",
+      "note": "headline and text panel on the left; the photo on the right covers well under a third of the screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1087,12 +1019,25 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "607x420 banner photo of a climate march",
+      "valid": true,
+      "kind": "image",
+      "y": 202,
+      "box": {
+       "x": 832,
+       "y": 202,
+       "w": 607,
+       "h": 420
+      },
+      "position": "first_screen"
      }
     ],
-    "value": "photo"
+    "value": "text"
    },
-   "status": "agreed",
-   "value": "photo"
+   "status": "dispute"
   },
   "hero_subject": {
    "coder_a": {
@@ -1100,7 +1045,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "crowd marching with flags and handwritten signs",
+      "note": "marchers with banners and flags, two Franciscan friars in front",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1119,16 +1064,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "Franciscan friars in habits marching with placards ('Less talk more actions for climate') among a crowd with red flags",
+      "ref": "s0",
+      "note": "Franciscan friars in brown habits marching with climate justice placards and red flags",
       "valid": true,
-      "kind": "image",
-      "y": 202,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 832,
-       "y": 202,
-       "w": 607,
-       "h": 420
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1144,7 +1089,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "marchers including friars at a climate protest",
+      "note": "photo of marchers and friars at a climate march",
       "valid": true,
       "kind": "image",
       "y": 202,
@@ -1153,20 +1098,6 @@
        "y": 202,
        "w": 607,
        "h": 420
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "people at a UN pre-session",
-      "valid": true,
-      "kind": "image",
-      "y": 812,
-      "box": {
-       "x": 196,
-       "y": 812,
-       "w": 411,
-       "h": 231
       },
       "position": "first_screen"
      }
@@ -1192,8 +1123,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "i3",
+      "note": "people at the UPR pre-sessions in a meeting room",
+      "valid": true,
+      "kind": "image",
+      "y": 812,
+      "box": {
+       "x": 196,
+       "y": 812,
+       "w": 411,
+       "h": 231
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "i15",
-      "note": "friars and women walking past the flags at the UN in Geneva",
+      "note": "friars and women walking past flags at the UN in Geneva",
       "valid": true,
       "kind": "image",
       "y": 2820,
@@ -1202,20 +1147,6 @@
        "y": 2820,
        "w": 670,
        "h": 414
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i17",
-      "note": "a nun holding a report in front of a UN seal",
-      "valid": true,
-      "kind": "image",
-      "y": 3793,
-      "box": {
-       "x": 88,
-       "y": 3793,
-       "w": 574,
-       "h": 310
       },
       "position": "lower"
      }
@@ -1264,19 +1195,18 @@
  },
  "observations": {
   "coder_a": [
-   "Identity is the central device: Franciscan habits appear in the hero, the UN-grounds photo and the Support Us photo (a sister holding a report at the UN).",
-   "Homepage is organised around UN processes (UPR, COP31, IGWG treaty); news teasers use UN jargon with no explanation.",
-   "The vision is a bulleted list under 'Our Vision' (counted as mission_statement via the heading rule).",
-   "No numbers anywhere; the 'Our Impact' section is three activity statements, not results, so outcome_claim is false.",
-   "Regional programmes are shown as four globe icons (Africa, Americas, Asia-Pacific, Europe) rather than named countries.",
-   "A job ad is mixed into the Latest news feed."
+   "Identity is explicitly religious-institutional: Franciscan friars and sisters are both the subject of photos and the people the organisation 'supports'; the grassroots are framed as Franciscans rather than as affected populations.",
+   "Heavy emphasis on UN process (UPR pre-sessions, treaty negotiations, Geneva and New York); the news feed is a record of advocacy activity.",
+   "The 'Our Impact' section lists three activities (bring attention, hold governments accountable, strengthen partners) with no outcome or figure.",
+   "Hero image has a partly visible next slide at the right edge but no arrows or dots, so coded as photo."
   ],
   "coder_b": [
-   "UN advocacy is the whole positioning: tagline, headline, a 'Franciscans at the UN' section and news on the UPR, COP31 and a treaty working group. No code records the policy venue or institutional advocacy channel.",
-   "Intermediary model: the people it supports are mainly its own religious community ('Franciscans and their allies', 'sisters and brothers'), who carry grassroots testimony to the UN. The faith identity runs through every section.",
-   "An 'Our Impact' heading lists activities ('We bring attention...', 'We hold governments accountable and demand positive change') rather than outcomes; I coded outcome_claim false. Impact-labelled sections with no outcomes may recur.",
-   "Region icons (Africa, Americas, Asia-Pacific, Europe) present 'regional programs' as the work structure.",
-   "The news feed right under the hero mixes advocacy news with a job advert ('We’re hiring')."
+   "The whole identity is built on proximity to the UN: the logo tagline, the headline, a 'Franciscans at the UN' section, and news about the UPR, a treaty working group and COP31.",
+   "Religious identity is visual (friars in habits in the hero and UN photos) while the stated method is secular human rights advocacy.",
+   "An 'Our Impact' section lists activities ('We bring attention...', 'We hold governments accountable...') rather than results, so it was not coded as an outcome claim.",
+   "The page carries no figures at all: no reach, age, places or money claims.",
+   "A job advert ('We're hiring: Advocacy Officer') sits in the Latest news strip alongside policy news.",
+   "hero_media was coded text under the one-third rule: the hero photo covers about a sixth of the first screen."
   ]
  },
  "models": {

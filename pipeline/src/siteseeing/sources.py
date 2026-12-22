@@ -837,9 +837,12 @@ def build_frame(refresh: bool = False, out: Path = SOURCES / "frame.csv",
 
 
 def draw(n: int, seed: int, frame: Path = SOURCES / "frame.csv",
-         out: Path = SOURCES / "pilot.csv") -> list[dict]:
-    """Seeded random sample, stratified by source; each source gets its frame share, floored at 35%."""
+         out: Path = SOURCES / "pilot.csv", exclude: list[Path] | None = None) -> list[dict]:
+    """Seeded random sample, stratified by source; each source gets its frame share, floored at 35%.
+    Ids listed in the `exclude` CSVs (an earlier draw) are left out of the frame first."""
     rows = _read_csv(frame)
+    drawn = {r["id"] for p in (exclude or []) for r in _read_csv(p)}
+    rows = [r for r in rows if r["id"] not in drawn]
     strata: dict[str, list[dict]] = defaultdict(list)
     for r in sorted(rows, key=lambda r: r["id"]):
         strata[r["source"]].append(r)
@@ -867,7 +870,7 @@ def draw(n: int, seed: int, frame: Path = SOURCES / "frame.csv",
             picked.append({"id": r["id"], "name": r["name"], "url": r["url"], "group_note": note})
     picked.sort(key=lambda r: r["id"])
     _write_csv(out, PILOT_COLUMNS, picked)
-    print(f"pilot written: {out} ({len(picked)} rows, seed {seed})")
+    print(f"sample written: {out} ({len(picked)} rows, seed {seed})")
     for s in sources:
         print(f"  {s}: {alloc[s]} drawn of {len(strata[s])} in frame "
               f"(frame share {len(strata[s]) / total:.0%}, draw share {alloc[s] / n:.0%})")

@@ -1,0 +1,58 @@
+{
+ "site_id": "godan",
+ "disputes": {
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b136",
+      "quote": "300",
+      "valid": true,
+      "y": 7364,
+      "position": "lower"
+     },
+     {
+      "ref": "b137",
+      "quote": "Households Reached with Improved Nutrition",
+      "valid": true,
+      "y": 7416,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "headline, paragraph and buttons on a white grid background fill the left; the only hero image, a framework diagram at right, covers well under a third of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "illustration",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "right side: illustrated nine-part wheel diagram of the Kiringai 9Ses over a drawn landscape; left is headline text",
+      "valid": true,
+      "y": 202,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

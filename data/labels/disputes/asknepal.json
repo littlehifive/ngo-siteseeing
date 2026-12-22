@@ -14,10 +14,10 @@
       "position": "first_screen"
      },
      {
-      "ref": "b14",
-      "quote": "Empowering rural Nepal through sustainable farming and community development.",
+      "ref": "b12",
+      "quote": "Our NGO provides crucial aid in Organic Farming, Governance, and Accountability",
       "valid": true,
-      "y": 213,
+      "y": 600,
       "position": "first_screen"
      }
     ]
@@ -35,23 +35,30 @@
     ]
    }
   },
-  "ev_story": {
-   "question": "Does the homepage tell or link to an individual's story?",
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
    "A": {
     "present": true,
     "evidence": [
      {
-      "ref": "b70",
-      "quote": "Thanks to ASK Nepal, I have learned new skills for organic farming",
+      "ref": "b53",
+      "quote": "Awareness",
       "valid": true,
-      "y": 7734,
+      "y": 6172,
       "position": "lower"
      },
      {
-      "ref": "b71",
-      "quote": "Motilal Lamichhane",
+      "ref": "b54",
+      "quote": "Spread awareness about ASK Nepal’s mission and work in empowering rural communities in Nepal.",
       "valid": true,
-      "y": 8042,
+      "y": 6202,
+      "position": "lower"
+     },
+     {
+      "ref": "b72",
+      "quote": "Volunteer, Donate, Advocate.",
+      "valid": true,
+      "y": 8281,
       "position": "lower"
      }
     ]
@@ -59,52 +66,25 @@
    "B": {
     "present": false,
     "evidence": []
-   }
-  },
-  "hero_subject": {
-   "question": "What does the dominant first-screen visual show?",
-   "A": {
-    "value": "supporters",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "cartoon figure carrying a donation-style box, presented as a helper rather than a person served",
-      "valid": true,
-      "y": 191,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "graphic",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "flat vector illustration of a smiling man holding produce",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
    }
   },
   "children_pictured": {
    "question": "Do images on the homepage show people who appear to be children?",
    "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
     "present": true,
     "evidence": [
      {
       "ref": "i3",
-      "note": "schoolgirls in uniform, the one in the middle appears about 11 to 12",
+      "note": "school-age girls in uniform at computers",
       "valid": true,
       "y": 1169,
       "position": "lower"
      }
     ]
-   },
-   "B": {
-    "present": false,
-    "evidence": []
    }
   }
  }

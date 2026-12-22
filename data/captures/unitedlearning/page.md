@@ -6,7 +6,7 @@
 - meta description: A group of independent schools and academies which aims to provide excellent education to children and young people across the country.
 - html lang: en-GB
 - page height: 3173 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:27+00:00
+- captured: 2026-12-22T04:09:50+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/unitedlearning/seg/)

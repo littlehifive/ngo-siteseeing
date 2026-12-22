@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b29 and b30 describe drop-in centre, outreach van and sexual health services for women who sex work."
+   "reason": "Programme-delivery and advocacy charity: b13 says it stands with women who sex work, with outreach and drop-in services.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b22 and b29 describe its sexual health clinic, drop-in centre and outreach van for women who sex work, and b86 gives a registered charity number."
+   "reason": "Registered charity delivering support services: b13 'We stand with women who sex work', with a drop-in centre, outreach van and nurse clinic (b28, b21) and a donation ask (l9).",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -20,7 +22,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
       "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.",
       "valid": true,
       "kind": "text",
@@ -41,7 +43,7 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
       "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.",
       "valid": true,
       "kind": "text",
@@ -66,7 +68,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
       "quote": "women who sex work",
       "valid": true,
       "kind": "text",
@@ -87,8 +89,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "women who sex work",
+      "ref": "b13",
+      "quote": "We stand with women who sex work",
       "valid": true,
       "kind": "text",
       "y": 298,
@@ -101,7 +103,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b62",
+      "ref": "b61",
       "quote": "women who are sex working or thinking about it",
       "valid": true,
       "kind": "text",
@@ -127,7 +129,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
+      "ref": "b20",
       "quote": "I’d like to book a sexual health check",
       "valid": true,
       "kind": "text",
@@ -141,16 +143,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b30",
-      "quote": "condoms, a sexual health check, to report a crime, someone to listen to you or a nice hot meal",
+      "ref": "b21",
+      "quote": "our own clinic at MASH run by our fantastic nurse offering full sexual health screenings",
       "valid": true,
       "kind": "text",
-      "y": 1591,
+      "y": 906,
       "box": {
-       "x": 80,
-       "y": 1591,
-       "w": 508,
-       "h": 80
+       "x": 770,
+       "y": 906,
+       "w": 257,
+       "h": 109
       },
       "position": "lower"
      }
@@ -162,7 +164,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
+      "ref": "b20",
       "quote": "I’d like to book a sexual health check",
       "valid": true,
       "kind": "text",
@@ -176,7 +178,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b22",
+      "ref": "b21",
       "quote": "We have our own clinic at MASH run by our fantastic nurse offering full sexual health screenings.",
       "valid": true,
       "kind": "text",
@@ -190,7 +192,7 @@
       "position": "lower"
      },
      {
-      "ref": "b29",
+      "ref": "b28",
       "quote": "from our van which we take out onto the streets on weeknights",
       "valid": true,
       "kind": "text",
@@ -216,21 +218,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "our centre on Fairfield Street",
-      "valid": true,
-      "kind": "text",
-      "y": 1479,
-      "box": {
-       "x": 80,
-       "y": 1479,
-       "w": 512,
-       "h": 80
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b63",
+      "ref": "b62",
       "quote": "Manchester city centre",
       "valid": true,
       "kind": "text",
@@ -251,7 +239,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
+      "ref": "b28",
       "quote": "from our centre on Fairfield Street, in local saunas",
       "valid": true,
       "kind": "text",
@@ -265,7 +253,7 @@
       "position": "lower"
      },
      {
-      "ref": "b37",
+      "ref": "b36",
       "quote": "Research into the Prevalence of Sex Work in Wigan",
       "valid": true,
       "kind": "text",
@@ -279,7 +267,7 @@
       "position": "lower"
      },
      {
-      "ref": "b63",
+      "ref": "b62",
       "quote": "in Manchester city centre",
       "valid": true,
       "kind": "text",
@@ -322,7 +310,27 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
+      "quote": "We stand with women who sex work and help you to experience good health, safety and emotional wellbeing.",
+      "valid": true,
+      "kind": "text",
+      "y": 298,
+      "box": {
+       "x": 80,
+       "y": 298,
+       "w": 450,
+       "h": 244
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
       "quote": "help you to experience good health, safety and emotional wellbeing",
       "valid": true,
       "kind": "text",
@@ -337,26 +345,6 @@
      }
     ],
     "value": "solution"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b14",
-      "quote": "We stand with women who sex work",
-      "valid": true,
-      "kind": "text",
-      "y": 298,
-      "box": {
-       "x": 80,
-       "y": 298,
-       "w": 450,
-       "h": 244
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "identity"
    },
    "status": "dispute"
   },
@@ -403,7 +391,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b61",
       "quote": "For 30 years, MASH has stood by women",
       "valid": true,
       "kind": "text",
@@ -424,7 +412,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b61",
       "quote": "For 30 years, MASH has stood by women",
       "valid": true,
       "kind": "text",
@@ -484,7 +472,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b64",
+      "ref": "b63",
       "quote": "Women tell us that MASH helps them to feel safer, listened to, empowered",
       "valid": true,
       "kind": "text",
@@ -505,7 +493,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b64",
+      "ref": "b63",
       "quote": "Women tell us that MASH helps them to feel safer, listened to, empowered",
       "valid": true,
       "kind": "text",
@@ -617,7 +605,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "Charity Governance Awards 2022 winner badge in footer",
+      "note": "Charity Governance Awards winner 2022 seal in the footer",
       "valid": true,
       "kind": "image",
       "y": 3736,
@@ -631,7 +619,7 @@
      },
      {
       "ref": "i4",
-      "note": "The Queen's Award for Voluntary Service crest in footer",
+      "note": "The Queen's Award for Voluntary Service badge in the footer",
       "valid": true,
       "kind": "image",
       "y": 3736,
@@ -652,7 +640,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "Charity Governance Awards Winner 2022 badge in the footer",
+      "note": "Charity Governance Awards 'Winner 2022' star badge in the footer",
       "valid": true,
       "kind": "image",
       "y": 3736,
@@ -725,7 +713,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l10",
+      "ref": "l9",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -739,16 +727,30 @@
       "position": "first_screen"
      },
      {
-      "ref": "l27",
-      "quote": "Please donate now",
+      "ref": "b57",
+      "quote": "£14 could cover the cost of a hot drink",
       "valid": true,
-      "kind": "link",
-      "y": 2976,
+      "kind": "text",
+      "y": 2855,
       "box": {
        "x": 880,
-       "y": 2976,
-       "w": 165,
-       "h": 46
+       "y": 2855,
+       "w": 463,
+       "h": 90
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b58",
+      "quote": "Please donate now",
+      "valid": true,
+      "kind": "text",
+      "y": 2990,
+      "box": {
+       "x": 901,
+       "y": 2990,
+       "w": 122,
+       "h": 18
       },
       "position": "lower"
      }
@@ -760,7 +762,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l10",
+      "ref": "l9",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -774,7 +776,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l27",
+      "ref": "l26",
       "quote": "Please donate now",
       "valid": true,
       "kind": "link",
@@ -817,7 +819,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l26",
+      "ref": "l25",
       "quote": "Volunteer",
       "valid": true,
       "kind": "link",
@@ -831,7 +833,7 @@
       "position": "lower"
      },
      {
-      "ref": "l25",
+      "ref": "l24",
       "quote": "Fundraise",
       "valid": true,
       "kind": "link",
@@ -852,7 +854,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l25",
+      "ref": "l24",
       "quote": "Fundraise",
       "valid": true,
       "kind": "link",
@@ -866,7 +868,7 @@
       "position": "lower"
      },
      {
-      "ref": "l26",
+      "ref": "l25",
       "quote": "Volunteer",
       "valid": true,
       "kind": "link",
@@ -892,7 +894,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b69",
+      "ref": "b68",
       "quote": "Please sign up to our email community.",
       "valid": true,
       "kind": "text",
@@ -906,7 +908,7 @@
       "position": "lower"
      },
      {
-      "ref": "l29",
+      "ref": "l28",
       "quote": "Sign up",
       "valid": true,
       "kind": "link",
@@ -927,7 +929,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b69",
+      "ref": "b68",
       "quote": "Please sign up to our email community.",
       "valid": true,
       "kind": "text",
@@ -941,7 +943,7 @@
       "position": "lower"
      },
      {
-      "ref": "l29",
+      "ref": "l28",
       "quote": "Sign up",
       "valid": true,
       "kind": "link",
@@ -967,7 +969,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
+      "ref": "b14",
       "quote": "I’d like to visit the MASH drop-in centre",
       "valid": true,
       "kind": "text",
@@ -988,22 +990,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "I’d like to visit the MASH drop-in centre",
+      "ref": "l9",
+      "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 831,
+      "kind": "link",
+      "y": 43,
       "box": {
-       "x": 50,
-       "y": 831,
-       "w": 242,
-       "h": 57
+       "x": 1271,
+       "y": 43,
+       "w": 89,
+       "h": 46
       },
       "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "four large coloured 'I'd like to...' service tiles across the bottom of the first screen (drop-in, speak to someone, sexual health check, refer); only a small Donate button in the header",
+      "note": "filled dark-blue 'Donate' button at top right beside the white menu pill; the hero has no button and the service cards link below the fold",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1016,19 +1018,17 @@
       "position": "first_screen"
      }
     ],
-    "value": "get_help",
-    "label": "I’d like to visit the MASH drop-in centre"
+    "value": "donate",
+    "label": "Donate"
    },
-   "status": "agreed",
-   "value": "get_help",
-   "label": "I’d like to visit the MASH drop-in centre"
+   "status": "dispute"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
+      "ref": "b14",
       "quote": "I’d like to visit the MASH drop-in centre",
       "valid": true,
       "kind": "text",
@@ -1042,18 +1042,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b19",
-      "quote": "You’re never alone.",
+      "ref": "b17",
+      "quote": "I’d like to speak to someone at MASH",
       "valid": true,
       "kind": "text",
-      "y": 906,
+      "y": 831,
       "box": {
        "x": 410,
-       "y": 906,
-       "w": 260,
-       "h": 109
+       "y": 831,
+       "w": 185,
+       "h": 57
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -1062,7 +1062,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b14",
+      "ref": "b13",
       "quote": "help you to experience good health, safety and emotional wellbeing",
       "valid": true,
       "kind": "text",
@@ -1076,18 +1076,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b27",
-      "quote": "Welcome to MASH. We’re so glad to see you here.",
+      "ref": "b14",
+      "quote": "I’d like to visit the MASH drop-in centre",
       "valid": true,
       "kind": "text",
-      "y": 1284,
+      "y": 831,
       "box": {
-       "x": 80,
-       "y": 1284,
-       "w": 506,
-       "h": 86
+       "x": 50,
+       "y": 831,
+       "w": 242,
+       "h": 57
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -1134,7 +1134,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l33",
+      "ref": "l32",
       "quote": "Our Board",
       "valid": true,
       "kind": "link",
@@ -1146,44 +1146,16 @@
        "h": 14
       },
       "position": "one_click"
-     },
-     {
-      "ref": "b41",
-      "quote": "Jackie Driver, MASH Chair",
-      "valid": true,
-      "kind": "text",
-      "y": 2321,
-      "box": {
-       "x": 128,
-       "y": 2321,
-       "w": 353,
-       "h": 99
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b41",
-      "quote": "Jackie Driver, MASH Chair",
-      "valid": true,
-      "kind": "text",
-      "y": 2321,
-      "box": {
-       "x": 128,
-       "y": 2321,
-       "w": 353,
-       "h": 99
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l33",
+      "ref": "l32",
       "quote": "Our Board",
       "valid": true,
       "kind": "link",
@@ -1198,27 +1170,27 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "pink-toned photo of a smiling woman receiving something through a van window, right half; blue panel with headline at left",
+      "ref": "s0",
+      "note": "full-bleed duotone photo of a MASH worker handing an item through a van window to a smiling woman, right half",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 775
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1229,8 +1201,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i6",
-      "note": "pink duotone photo of a smiling woman at a van window handing something to an outstretched arm, right half of the hero; blue text panel on the left",
+      "ref": "i2",
+      "note": "full-width pink-tinted photo of a MASH worker in the outreach van handing something through the window; a blue panel overlays the left half",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1238,7 +1210,7 @@
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 780
+       "h": 775
       },
       "position": "first_screen"
      }
@@ -1253,16 +1225,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "alt text: MASH worker handing something through van window to a woman",
+      "ref": "s0",
+      "note": "outreach worker's arm passing something through a van window to a woman",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 775
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1274,7 +1246,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "MASH outreach worker handing something through the van window (alt text confirms)",
+      "note": "a smiling woman in the MASH van passing something out through the window",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1298,28 +1270,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a worker and a woman at a van window",
-      "valid": true,
-      "kind": "image",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 775
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "hero photo of a smiling woman at a van window and an outstretched arm",
+      "note": "MASH worker handing something through a van window to a woman",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1333,7 +1284,42 @@
      },
      {
       "ref": "s1",
-      "note": "photo of two women talking on a sofa in the drop-in centre, right of 'Welcome to MASH'",
+      "note": "video still of two women talking in the drop-in centre",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "outreach worker in the van",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 775
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "photo of two women talking on sofas in the drop-in centre, right of the welcome text",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1375,7 +1361,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b44",
+      "ref": "b43",
       "quote": "‘MASH is very nice and a good place to come for a brew and advice’",
       "valid": true,
       "kind": "text",
@@ -1387,6 +1373,20 @@
        "h": 25
       },
       "position": "lower"
+     },
+     {
+      "ref": "b45",
+      "quote": "MASH Service User",
+      "valid": true,
+      "kind": "text",
+      "y": 2110,
+      "box": {
+       "x": 646,
+       "y": 2110,
+       "w": 153,
+       "h": 22
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1396,7 +1396,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b44",
+      "ref": "b43",
       "quote": "MASH is very nice and a good place to come for a brew and advice",
       "valid": true,
       "kind": "text",
@@ -1406,6 +1406,20 @@
        "y": 2013,
        "w": 633,
        "h": 25
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b45",
+      "quote": "MASH Service User",
+      "valid": true,
+      "kind": "text",
+      "y": 2110,
+      "box": {
+       "x": 646,
+       "y": 2110,
+       "w": 153,
+       "h": 22
       },
       "position": "lower"
      }
@@ -1420,20 +1434,18 @@
  },
  "observations": {
   "coder_a": [
-   "First screen is built around four service-access tiles ('I'd like to visit / speak to someone / book a check / refer someone') aimed at users and referrers, so the homepage doubles as a service entry point.",
-   "A persistent 'Exit this site' button is a safety feature for users in risky situations.",
-   "Tone is intimate and second person ('you are very welcome', 'You're never alone'); the hero photo is colour-washed, which obscures faces.",
-   "The donation ask is a concrete price item (GBP 14 buys a hot drink, an attack alarm and food from the van).",
-   "A news teaser is an invitation to tender for research, aimed at institutions.",
-   "Press-less, evidence-less page; credibility rests on two awards, a 30-year track record and a service-user quote."
+   "Four colour-block 'I'd like to...' tiles on the first screen route service users (visit, talk, health check) and referrers; they act as the main CTA and are first-person.",
+   "A fixed 'Exit this site' safety button and a language selector sit over the first screen; safety-for-visitors design the codebook does not capture.",
+   "Hero image is tinted with a duotone overlay and the person pictured is anonymised.",
+   "Donation appeal is a unit-price framing ('GBP 14 could cover...') in the footer panel.",
+   "A freephone number ('Prefer to talk?') is shown in the footer; contact alternatives are foregrounded."
   ],
   "coder_b": [
-   "A persistent 'Exit this site' quick-exit button sits on the first screen, a safety feature for at-risk service users that no code captures.",
-   "The first screen routes visitors into services with four 'I'd like to...' tiles (visit, speak, book a check, refer), including a referral path for partner agencies. Their links sit just below the fold. I coded primary_cta as get_help from the tiles rather than the small header Donate.",
-   "Harm-reduction offers (needle exchange, condoms, attack alarms, outreach van, saunas) and second-person address to service users ('help you', 'You're never alone') make this a service-user homepage with donors secondary.",
-   "Rights language is attached to the newsletter ('fight for choice, freedom and power for all women') rather than to a petition. Advocacy stance without an action ask is not captured.",
-   "The footer carries governance signals (Our Board, Safeguarding Policies, Complaints Policy, Fundraising Regulator badge), and the news feed includes an invitation to tender for research the organisation is commissioning.",
-   "Leadership: the chair is named and quoted inside a news teaser about Trustees Week. I counted it as a named leader, not as 'staff named in news'."
+   "A fixed 'Exit this site' quick-escape button sits on the first screen, a safety feature for users at risk.",
+   "Four self-selection cards ('I'd like to visit...', '...speak to someone', '...book a sexual health check', '...refer someone') route visitors, including a referral path for partner agencies.",
+   "The page lists harm-reduction services and outreach modes in plain terms: needle exchange, condoms, outreach van on weeknights, saunas, home visits.",
+   "The voice is solidarity and rights ('We stand with women', 'fight for choice, freedom and power for all women') rather than need or rescue.",
+   "A news teaser quotes the chair by name (Jackie Driver, MASH Chair); news teasers do not count for leadership, so it rests on the 'Our Board' footer link."
   ]
  },
  "models": {

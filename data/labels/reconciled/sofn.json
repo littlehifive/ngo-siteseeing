@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership network and discussion society: b16 says it runs events and a magazine for members, and l51 'Join as a member'; it runs no programmes for a served population."
+   "reason": "Membership network: b14 says it is a network of groups and individuals who share an understanding of religion and worldviews, and its work is events, a magazine and membership for that community.",
+   "excluded_as": "membership"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Membership network for discussion of religion: b14 'We are a network of groups and individuals who share the understanding...', with paid membership (l51 'Join as a member'), a members' magazine and local group meetings rather than programmes for a served population."
+   "reason": "Members' discussion network: b14 'We are a network of groups and individuals who share the understanding' and 'explore together', with a members' magazine (b43) and events rather than programmes for others.",
+   "excluded_as": "membership"
   },
   "status": "agreed",
   "in_scope": false
@@ -20,21 +22,21 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "Exploring and promoting religion and worldviews as valuable human creations",
+      "ref": "b8",
+      "quote": "Sea of Faith Network",
       "valid": true,
       "kind": "text",
-      "y": 315,
+      "y": 214,
       "box": {
        "x": 180,
-       "y": 315,
-       "w": 937,
-       "h": 127
+       "y": 214,
+       "w": 638,
+       "h": 80
       },
       "position": "first_screen"
      }
     ],
-    "value": "Exploring and promoting religion and worldviews as valuable human creations",
+    "value": "Sea of Faith Network",
     "value_supported": true
    },
    "coder_b": {
@@ -58,7 +60,8 @@
     "value": "Sea of Faith Network",
     "value_supported": true
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "Sea of Faith Network"
   },
   "says_who": {
    "coder_a": {
@@ -69,13 +72,26 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b70",
+      "quote": "educational resources and materials for out-of-school hours religion and philosophy clubs",
+      "valid": true,
+      "kind": "text",
+      "y": 5006,
+      "box": {
+       "x": 196,
+       "y": 5006,
+       "w": 656,
+       "h": 46
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "says_what": {
    "coder_a": {
@@ -83,7 +99,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "we publish a regular high-quality magazine",
+      "quote": "We have regular in-person and online events, both in local groups and nationally, and we publish a regular high-quality magazine.",
       "valid": true,
       "kind": "text",
       "y": 1055,
@@ -117,8 +133,8 @@
       "position": "lower"
      },
      {
-      "ref": "b78",
-      "quote": "Solarity is the network’s offer of educational resources and materials for out-of-school hours religion and philosophy clubs.",
+      "ref": "b70",
+      "quote": "Solarity is the network's offer of educational resources and materials for out-of-school hours religion and philosophy clubs.",
       "valid": true,
       "kind": "text",
       "y": 5006,
@@ -143,16 +159,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b42",
-      "quote": "at the Liverpool Quaker Meeting House",
+      "ref": "b43",
+      "quote": "members of the UK Network",
       "valid": true,
       "kind": "text",
-      "y": 2256,
+      "y": 3107,
       "box": {
-       "x": 1292,
-       "y": 2256,
-       "w": 222,
-       "h": 148
+       "x": 180,
+       "y": 3107,
+       "w": 519,
+       "h": 47
       },
       "position": "lower"
      }
@@ -164,22 +180,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b41",
-      "quote": "Merseyside & North Wales group meeting (Liverpool)",
-      "valid": true,
-      "kind": "text",
-      "y": 2211,
-      "box": {
-       "x": 1292,
-       "y": 2211,
-       "w": 204,
-       "h": 42
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b47",
-      "quote": "all members of the UK Network",
+      "ref": "b43",
+      "quote": "posted free to all members of the UK Network",
       "valid": true,
       "kind": "text",
       "y": 3107,
@@ -204,8 +206,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b76",
-      "quote": "it does have an educational purpose",
+      "ref": "b68",
+      "quote": "The Network has no creed, but it does have an educational purpose.",
       "valid": true,
       "kind": "text",
       "y": 4838,
@@ -225,7 +227,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b76",
+      "ref": "b68",
       "quote": "it does have an educational purpose. One of our charitable objects is to 'advance the education of the public in religious studies with particular reference to religious faith seen as a human creation.'",
       "valid": true,
       "kind": "text",
@@ -250,20 +252,6 @@
    "coder_a": {
     "type": "category",
     "evidence": [
-     {
-      "ref": "b8",
-      "quote": "Sea of Faith Network",
-      "valid": true,
-      "kind": "text",
-      "y": 214,
-      "box": {
-       "x": 180,
-       "y": 214,
-       "w": 638,
-       "h": 80
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b9",
       "quote": "Exploring and promoting religion and worldviews as valuable human creations",
@@ -359,30 +347,15 @@
   "claim_age": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b46",
-      "quote": "The Network has published a magazine since 1990.",
-      "valid": true,
-      "kind": "text",
-      "y": 3037,
-      "box": {
-       "x": 180,
-       "y": 3037,
-       "w": 509,
-       "h": 47
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b46",
+      "ref": "b42",
       "quote": "The Network has published a magazine since 1990.",
       "valid": true,
       "kind": "text",
@@ -399,9 +372,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "claim_money": {
    "coder_a": {
@@ -423,6 +394,12 @@
   "claim_org_people": {
    "coder_a": {
     "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
     "evidence": [
      {
       "ref": "b26",
@@ -441,12 +418,6 @@
     ],
     "present": true,
     "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
    },
    "status": "dispute"
   },
@@ -622,7 +593,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l52",
+      "ref": "l47",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -657,7 +628,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l52",
+      "ref": "l47",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -721,10 +692,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l16",
+      "ref": "b32",
       "quote": "Volunteer role: Sofia books and reviews editor",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 2295,
       "box": {
        "x": 744,
@@ -761,7 +732,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
+      "ref": "b81",
       "quote": "you can subscribe with your email address below for free",
       "valid": true,
       "kind": "text",
@@ -773,20 +744,6 @@
        "h": 47
       },
       "position": "lower"
-     },
-     {
-      "ref": "l50",
-      "quote": "Submit",
-      "valid": true,
-      "kind": "link",
-      "y": 6167,
-      "box": {
-       "x": 1136,
-       "y": 6167,
-       "w": 124,
-       "h": 52
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -796,7 +753,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
+      "ref": "b81",
       "quote": "you can subscribe with your email address below for free as a ‘Friend of the Network’",
       "valid": true,
       "kind": "text",
@@ -806,20 +763,6 @@
        "y": 6224,
        "w": 501,
        "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l50",
-      "quote": "Submit",
-      "valid": true,
-      "kind": "link",
-      "y": 6167,
-      "box": {
-       "x": 1136,
-       "y": 6167,
-       "w": 124,
-       "h": 52
       },
       "position": "lower"
      }
@@ -836,21 +779,21 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l9",
+      "ref": "b12",
       "quote": "Find out more and pre-order",
       "valid": true,
-      "kind": "link",
-      "y": 524,
+      "kind": "text",
+      "y": 534,
       "box": {
-       "x": 903,
-       "y": 524,
-       "w": 327,
-       "h": 46
+       "x": 917,
+       "y": 534,
+       "w": 273,
+       "h": 25
       },
       "position": "first_screen"
      }
     ],
-    "value": "learn",
+    "value": "buy",
     "label": "Find out more and pre-order"
    },
    "coder_b": {
@@ -871,11 +814,11 @@
       "position": "first_screen"
      }
     ],
-    "value": "learn",
+    "value": "buy",
     "label": "Find out more and pre-order"
    },
    "status": "agreed",
-   "value": "learn",
+   "value": "buy",
    "label": "Find out more and pre-order"
   },
   "primary_audience": {
@@ -883,18 +826,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "All our events are open to anyone",
+      "ref": "b9",
+      "quote": "Exploring and promoting religion and worldviews as valuable human creations",
       "valid": true,
       "kind": "text",
-      "y": 1055,
+      "y": 315,
       "box": {
        "x": 180,
-       "y": 1055,
-       "w": 504,
-       "h": 102
+       "y": 315,
+       "w": 937,
+       "h": 127
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "general"
@@ -903,18 +846,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b82",
-      "quote": "If you are new to Sea of Faith then start here.",
+      "ref": "b9",
+      "quote": "Exploring and promoting religion and worldviews as valuable human creations",
       "valid": true,
       "kind": "text",
-      "y": 5595,
+      "y": 315,
       "box": {
        "x": 180,
-       "y": 5595,
-       "w": 521,
-       "h": 47
+       "y": 315,
+       "w": 937,
+       "h": 127
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Now for pre-order: Don Cupitt book",
+      "valid": true,
+      "kind": "text",
+      "y": 498,
+      "box": {
+       "x": 210,
+       "y": 498,
+       "w": 447,
+       "h": 33
+      },
+      "position": "first_screen"
      }
     ],
     "value": "general"
@@ -979,7 +936,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "full-width photo of the sea with the headline text over it",
+      "note": "full-width photo of the sea under a blue sky behind the headline",
       "valid": true,
       "kind": "image",
       "y": 115,
@@ -999,7 +956,7 @@
     "evidence": [
      {
       "ref": "i17",
-      "note": "full-width photo of open sea and sky behind the hero text",
+      "note": "full-width background photo of open sea and sky behind the hero text",
       "valid": true,
       "kind": "image",
       "y": 115,
@@ -1023,7 +980,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "calm sea and sky background, no people",
+      "note": "open sea and sky; no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1067,27 +1024,13 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "news card photo of a group on a video call",
+      "note": "News carousel card: grid of video-call participants (AGM); a man in a cap in the Library cards in s2",
       "valid": true,
       "kind": "segment",
       "y": 900,
       "box": {
        "x": 0,
        "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s3",
-      "note": "library card photo of a man in a cap and prayer shawl",
-      "valid": true,
-      "kind": "segment",
-      "y": 4500,
-      "box": {
-       "x": 0,
-       "y": 4500,
        "w": 1440,
        "h": 1800
       },
@@ -1102,7 +1045,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "first News & Events card: video-call grid of AGM participants' faces, lower middle",
+      "note": "AGM news tile at lower left shows a grid of people on a video call",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1116,7 +1059,7 @@
      },
      {
       "ref": "s2",
-      "note": "second Library card: photo of an older man in a cap at the Berlin Marathon",
+      "note": "Worldviews Navigator tile shows a photo of a man in a cap and scarf",
       "valid": true,
       "kind": "segment",
       "y": 2700,
@@ -1173,18 +1116,19 @@
  },
  "observations": {
   "coder_a": [
-   "Organisation is about religious thought and discussion for its own members and the public; no beneficiary population or service delivery, so many codes are structurally absent.",
-   "Homepage is a sequence of coloured sections, one per site area (news, magazine, library, education, about, join), separated by wave shapes.",
-   "Promotes a book pre-order as a banner in the hero, a commercial rather than donor ask.",
-   "An embedded video (i16) showed a blocked-content message in the capture."
+   "Organisation promotes a viewpoint (religion as a human creation) and a community of discussion; no beneficiary group exists, so the who-it-serves and impact codes mostly find nothing.",
+   "Each section sits on its own coloured wave panel (News, Sofia, Library, Education, About, Join), a tile menu duplicating the nav.",
+   "The embedded intro video is blocked in the screenshot ('We couldn't verify the security of your connection').",
+   "A new book pre-order banner in the hero is a sales appeal for a product tied to a founding thinker.",
+   "Sofia magazine 'since 1990' is the only age cue, and it dates the magazine, not the organisation, so claim_age is false."
   ],
   "coder_b": [
-   "The hero headline is just the organisation's name in the largest type, with the slogan in smaller type below. Under the largest-type rule the name became the headline, though the slogan carries the message.",
-   "A time-bound product promotion (pre-order of a Don Cupitt essay collection) sits inside the hero and supplies its only button. primary_cta has no 'buy or pre-order' option, so it was coded learn.",
-   "The page is built like a members' society: magazine, library of reviews and articles, AGM results, local group meetings. There is no served population, problem or impact, and it was scoped out as a membership network.",
-   "An AGM news item gives '8 steering group members and 3 trustees elected'. It was not coded as claim_org_people because it reports governance, not scale.",
-   "Free email subscription is framed as becoming a 'Friend of the Network', so the newsletter and the supporter tier are the same thing.",
-   "The embedded Vimeo video (i16) showed a 'couldn't verify the security of your connection' block in the capture."
+   "The embedded video next to 'Who we are and what we do' (i16) rendered as a 'We couldn't verify the security of your connection' error box in s1.",
+   "The homepage is organised around publications: a book pre-order banner on the first screen, the quarterly Sofia magazine, and a searchable library of reviews and essays.",
+   "'The Network has no creed' is repeated three times, positioning the organisation by what it does not require of members.",
+   "A free 'Friend of the Network' email tier sits beside paid membership and donation, all routed to one 'Join or donate' page.",
+   "claim_org_people rests on a news teaser about AGM elections (8 steering group members, 3 trustees); this is a governance count rather than a scale claim.",
+   "Scope is borderline between membership and other: an ideas society with public events and an RE education arm, but its core is members exploring together."
   ]
  },
  "models": {

@@ -1,0 +1,229 @@
+{
+  "site_id": "bdmlr",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Animal-welfare charity: b1 and b25 show a marine animal rescue hotline and stranding rescues."
+  },
+  "codes": {
+    "headline": {
+      "value": "Help us protect them",
+      "evidence": [
+        {
+          "ref": "b10",
+          "quote": "Help us protect them"
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "slide text 'help BDMLR protect marine animals'; seal pup pictured"
+        },
+        {
+          "ref": "b12",
+          "quote": "You can help whales"
+        }
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b1",
+          "quote": "Rescue Hotline:"
+        }
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b25",
+          "quote": "Double Stranding for Dorset"
+        }
+      ]
+    },
+    "mission_statement": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_reach": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_places": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_age": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": false,
+      "evidence": []
+    },
+    "outcome_claim": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b16",
+          "quote": "Total Callouts"
+        }
+      ]
+    },
+    "ev_outcome_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": false,
+      "evidence": []
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l5",
+          "quote": "Donate"
+        }
+      ]
+    },
+    "ask_action": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": false,
+      "evidence": []
+    },
+    "financials": {
+      "present": false,
+      "evidence": []
+    },
+    "annual_report": {
+      "present": false,
+      "evidence": []
+    },
+    "leadership": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l28",
+          "quote": "Meet the Team"
+        },
+        {
+          "ref": "l29",
+          "quote": "Patrons and Trustees"
+        }
+      ]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "i5",
+          "note": "two rescuers in orange kit beside a stranded whale on a beach"
+        }
+      ]
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    },
+    "lead_frame": {
+      "value": "ask",
+      "evidence": [
+        {
+          "ref": "b10",
+          "quote": "Help us protect them"
+        }
+      ]
+    },
+    "primary_cta": {
+      "value": "join",
+      "label": "JOIN OCEAN ALLIES",
+      "evidence": [
+        {
+          "ref": "l9",
+          "quote": "JOIN OCEAN ALLIES"
+        }
+      ]
+    },
+    "primary_audience": {
+      "value": "donors",
+      "evidence": [
+        {
+          "ref": "b11",
+          "quote": "Join Ocean Allies"
+        }
+      ]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "framed slide of a white seal pup on rocks with Ocean Allies badges and yellow text"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "place",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "grey seal pup lying on seaweed"
+        }
+      ]
+    }
+  },
+  "observations": [
+    "Two-slide hero carousel (seal pup / Ocean Allies and a whale slide, b12) with no visible arrows or dots in s0, so coded photo not carousel.",
+    "Most prominent first-screen text, 'Join Ocean Allies today', is drawn in the image and absent from Blocks; I coded the h1 block instead.",
+    "A 24-hour rescue hotline number sits at the top of every page, a service-user signal on an animal charity.",
+    "Stats row (total callouts, per-species counts as icons, courses held) has digits in Blocks but species labels only as silhouettes; the 4568/142/44 figures are unlabelled in text.",
+    "Courses and training for volunteer rescuers (medics) are promoted alongside the appeal."
+  ]
+}

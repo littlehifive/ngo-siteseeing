@@ -5,8 +5,9 @@
 - title: The Washington Home – A Charitable Foundation
 - html lang: en-US
 - page height: 2430 px (first screen is y < 900)
-- captured: 2026-12-22T00:08:44+00:00
+- captured: 2026-12-22T04:09:28+00:00
 - 4 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 3 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/thewashingtonhome/seg/)
 
@@ -47,9 +48,8 @@ b24 | y=2267 | 21px footer | P 202.966.3720 F 202.354.5247
 b25 | y=2162 | 21px h4 footer | Connect With Us
 b26 | y=2200 | 21px footer ->l9 | info@TheWashingtonHome.org
 b27 | y=2162 | 21px h4 footer | Receive TWH News & Updates
-b28 | y=2202 | 14px footer | Constant Contact Use. Please leave this field blank.
-b29 | y=2340 | 16px footer ->l11 | Privacy Policy
-b30 | y=2376 | 16px footer | © 2027 The Washington Home. All Rights Reserved.
+b28 | y=2340 | 16px footer ->l11 | Privacy Policy
+b29 | y=2376 | 16px footer | © 2027 The Washington Home. All Rights Reserved.
 
 ## Links and buttons
 
@@ -85,14 +85,12 @@ i3 | y=997 | 1350x260 | main img | (no alt) | 7733_TWH_Website_Homepage-Collage_
 i4 | y=1415 | 41x56 | main img | (no alt) | clipboard-icon.svg
 i5 | y=1415 | 51x50 | main img | (no alt) | money-icon.svg
 i6 | y=1415 | 49x49 | main img | (no alt) | bars-icon.svg
-i7 | y=1959 | 224x112 | main img | (no alt) | black_women_thriving.png
-i8 | y=1959 | 224x112 | main img | (no alt) | twh_bread_for_the_city.png
-i9 | y=1959 | 224x112 | main img | (no alt) | brookland_senior_services_logo_2.png
-i10 | y=1959 | 224x112 | main img | (no alt) | byteback_logo.png
-i11 | y=1959 | 224x112 | main img | (no alt) | CAFB_logo.png
-i12 | y=1959 | 224x112 | main img | (no alt) | capital_caring_health_logo_v1.png
-i13 | y=1959 | 224x112 | main img | (no alt) | childrens_national_hospital_logo.png
-i14 | y=2248 | 26x26 | footer img | (no alt) | menu-insta-icon.svg
-i15 | y=1257 | 1350x158 | main background | (no alt) | 
-i16 | y=1415 | 1350x370 | main background | (no alt) | 
-i17 | y=1959 | 1440x152 | main background | (no alt) | 
+i7 | y=1959 | 224x112 | main img | (no alt) | brookland_senior_services_logo_2.png
+i8 | y=1959 | 224x112 | main img | (no alt) | byteback_logo.png
+i9 | y=1959 | 224x112 | main img | (no alt) | CAFB_logo.png
+i10 | y=1959 | 224x112 | main img | (no alt) | capital_caring_health_logo_v1.png
+i11 | y=1959 | 224x112 | main img | (no alt) | childrens_national_hospital_logo.png
+i12 | y=2248 | 26x26 | footer img | (no alt) | menu-insta-icon.svg
+i13 | y=1257 | 1350x158 | main background | (no alt) | 
+i14 | y=1415 | 1350x370 | main background | (no alt) | 
+i15 | y=1959 | 1440x152 | main background | (no alt) | 

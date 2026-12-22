@@ -23,6 +23,9 @@ jobs:
         working-directory: site
     steps:
       - uses: actions/checkout@v4
+      - name: Refuse to publish credentials copied from captured pages
+        working-directory: .
+        run: python3 pipeline/src/siteseeing/redact.py scan
       - uses: pnpm/action-setup@v4
         with:
           version: 10

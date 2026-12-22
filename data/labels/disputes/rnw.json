@@ -1,0 +1,51 @@
+{
+ "site_id": "rnw",
+ "disputes": {
+  "ask_action": {
+   "question": "Does the homepage ask visitors to take advocacy action?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l22",
+      "quote": "International Women's Day campaign",
+      "valid": true,
+      "y": 3564,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two women in conversation at a workshop; role not clear",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "i14",
+      "note": "two smiling women talking at a table in a workshop room with other participants blurred behind; file name refers to a Tech 4 Stories training event",
+      "valid": true,
+      "y": 140,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

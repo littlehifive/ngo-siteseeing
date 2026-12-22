@@ -1,0 +1,51 @@
+{
+ "site_id": "projectveritas",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Investigative media outlet rather than a programme or advocacy NGO: b10 'We are journalists exposing corruption', and the page is a feed of undercover news stories.",
+    "excluded_as": "other"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Donor-funded investigative watchdog and advocacy nonprofit: b10 'We are journalists exposing corruption' and b29 describe exposing misconduct; borderline as a media body."
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Veritas 2025 Year in Review",
+      "valid": true,
+      "y": 170,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "the large featured story card on the left is the hero link; the menu Donate button is outlined, not filled",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "y": 16,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

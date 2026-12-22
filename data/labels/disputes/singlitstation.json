@@ -1,0 +1,32 @@
+{
+ "site_id": "singlitstation",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "banner at fold has previous/next arrows left and right",
+      "valid": true,
+      "y": 900,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "centred headline on a plain field fills the first screen; only a thin strip of the campaign banner shows at the bottom",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

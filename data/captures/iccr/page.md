@@ -6,7 +6,7 @@
 - meta description: Interfaith Center on Corporate Responsibility - coalition of faith- and values-based investors who view shareholder engagement with corporations as a powerful catalyst for change. Our statement, “inspired by faith, committed to action” sets forth our pledge to be active owners, and to engage meaningfully with the companies in our portfolios through the process of shareholder engagement that we pioneered more than 50 years ago
 - html lang: en
 - page height: 4102 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:37+00:00
+- captured: 2026-12-22T04:01:13+00:00
 - 153 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/iccr/seg/)

@@ -1,0 +1,89 @@
+{
+ "site_id": "capeusa",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l25",
+      "quote": "CAPE USA",
+      "valid": true,
+      "y": 4891,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "press": {
+   "question": "Does the homepage show press coverage?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "READ ON DEADLINE",
+      "valid": true,
+      "y": 2443,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "graphic",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "dark studio-lamp background with centred white headline text",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "objects",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "dark full-bleed background photo of a stage spotlight in the top left, behind the headline",
+      "valid": true,
+      "y": -82,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "people_pictured": {
+   "question": "Are people shown in images on the homepage?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "showrunners-2026.jpg beside 'Meet our 2026 participants', apparently a photo of the incubator class; the segment renders it blank",
+      "valid": true,
+      "y": 2091,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

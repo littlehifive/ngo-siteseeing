@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy NGO and disabled people's organisation: b17 says it works with government and public bodies to influence rights and benefits for Disabled people (it also offers membership, but advocacy and advice are its main work)."
+   "reason": "Advocacy and advice charity: b16 and b17 say it is a Disabled People's Organisation working to influence rights, benefits and opportunities for Disabled people.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Advocacy charity (Disabled People's Organisation): b17 says it works with Government to influence change for Disabled people, and b101 gives a registered charity number."
+   "reason": "Disabled-led advocacy charity: b17 says it works with government and others 'to influence regional and national change for better rights' for Disabled people, with a donate ask.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -67,7 +69,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "working for Disabled people",
+      "quote": "led by, run by, and working for Disabled people",
       "valid": true,
       "kind": "text",
       "y": 429,
@@ -99,6 +101,20 @@
        "h": 47
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "economic opportunities for Disabled people",
+      "valid": true,
+      "kind": "text",
+      "y": 501,
+      "box": {
+       "x": 734,
+       "y": 501,
+       "w": 518,
+       "h": 103
+      },
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -113,8 +129,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b21",
+      "quote": "we are the official and only sellers of the genuine Radar Key",
+      "valid": true,
+      "kind": "text",
+      "y": 1003,
+      "box": {
+       "x": 321,
+       "y": 1003,
+       "w": 786,
+       "h": 75
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b17",
-      "quote": "influence regional and national change for better rights",
+      "quote": "We work with other DPOs, public bodies, businesses and Government across the UK",
       "valid": true,
       "kind": "text",
       "y": 501,
@@ -125,6 +155,27 @@
        "h": 103
       },
       "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "we are the official and only sellers of the genuine Radar Key",
+      "valid": true,
+      "kind": "text",
+      "y": 1003,
+      "box": {
+       "x": 321,
+       "y": 1003,
+       "w": 786,
+       "h": 75
+      },
+      "position": "lower"
      },
      {
       "ref": "b40",
@@ -142,42 +193,7 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b17",
-      "quote": "We work with other DPOs, public bodies, businesses and Government across the UK to influence regional and national change for better rights, accessibility, benefits",
-      "valid": true,
-      "kind": "text",
-      "y": 501,
-      "box": {
-       "x": 734,
-       "y": 501,
-       "w": 518,
-       "h": 103
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b21",
-      "quote": "we are the official and only sellers of the genuine Radar Key",
-      "valid": true,
-      "kind": "text",
-      "y": 1003,
-      "box": {
-       "x": 321,
-       "y": 1003,
-       "w": 786,
-       "h": 75
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
@@ -189,7 +205,7 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "across the UK",
+      "quote": "across the UK to influence regional and national change",
       "valid": true,
       "kind": "text",
       "y": 501,
@@ -210,7 +226,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "the UK’s leading Disabled People's Organisation",
+      "quote": "Disability Rights UK is the UK's leading Disabled People's Organisation",
       "valid": true,
       "kind": "text",
       "y": 429,
@@ -224,7 +240,7 @@
      },
      {
       "ref": "b17",
-      "quote": "Government across the UK",
+      "quote": "across the UK",
       "valid": true,
       "kind": "text",
       "y": 501,
@@ -296,20 +312,6 @@
        "y": 291,
        "w": 513,
        "h": 112
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "Disability Rights UK is the UK’s leading Disabled People's Organisation (DPO)",
-      "valid": true,
-      "kind": "text",
-      "y": 429,
-      "box": {
-       "x": 734,
-       "y": 429,
-       "w": 492,
-       "h": 47
       },
       "position": "first_screen"
      }
@@ -513,7 +515,7 @@
      },
      {
       "ref": "i24",
-      "note": "Sport England logo in the funder row",
+      "note": "Sport England logo in the supporters grid",
       "valid": true,
       "kind": "image",
       "y": 6398,
@@ -547,16 +549,16 @@
       "position": "lower"
      },
      {
-      "ref": "s4",
-      "note": "logo wall under 'We are supported by': Sport England, Legal Education Foundation, Department for Education, Three Guineas Trust, Arts Council England, City Bridge Foundation, Access to Justice Foundation",
+      "ref": "i24",
+      "note": "Sport England logo, first of seven supporter logos with Legal Education Foundation, Department for Education, Three Guineas Trust, Arts Council England, City Bridge Foundation, Access to Justice",
       "valid": true,
-      "kind": "segment",
-      "y": 6300,
+      "kind": "image",
+      "y": 6398,
       "box": {
-       "x": 0,
-       "y": 6300,
-       "w": 1440,
-       "h": 1130
+       "x": 210,
+       "y": 6398,
+       "w": 165,
+       "h": 83
       },
       "position": "lower"
      }
@@ -574,7 +576,7 @@
     "evidence": [
      {
       "ref": "i32",
-      "note": "footer badge 'Charity Governance Awards Winner'",
+      "note": "footer badge: Charity Governance Awards winner 2025",
       "valid": true,
       "kind": "image",
       "y": 6784,
@@ -588,7 +590,7 @@
      },
      {
       "ref": "i33",
-      "note": "footer Advice Quality Standard badge",
+      "note": "footer badge: Advice Quality Standard",
       "valid": true,
       "kind": "image",
       "y": 6799,
@@ -609,7 +611,7 @@
     "evidence": [
      {
       "ref": "i32",
-      "note": "footer seal 'Charity Governance Awards Winner 2025'",
+      "note": "footer badge: Charity Governance Awards WINNER",
       "valid": true,
       "kind": "image",
       "y": 6784,
@@ -618,6 +620,20 @@
        "y": 6784,
        "w": 150,
        "h": 150
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i33",
+      "note": "footer badge: Advice Quality Standard certification",
+      "valid": true,
+      "kind": "image",
+      "y": 6799,
+      "box": {
+       "x": 682,
+       "y": 6799,
+       "w": 120,
+       "h": 120
       },
       "position": "lower"
      }
@@ -782,20 +798,6 @@
        "h": 58
       },
       "position": "lower"
-     },
-     {
-      "ref": "l34",
-      "quote": "SUBMIT",
-      "valid": true,
-      "kind": "link",
-      "y": 2901,
-      "box": {
-       "x": 1300,
-       "y": 2901,
-       "w": 81,
-       "h": 38
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -857,8 +859,22 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b10",
+      "quote": "Guidance & Resources",
+      "valid": true,
+      "kind": "text",
+      "y": 129,
+      "box": {
+       "x": 649,
+       "y": 129,
+       "w": 162,
+       "h": 19
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b16",
-      "quote": "working for Disabled people",
+      "quote": "led by, run by, and working for Disabled people",
       "valid": true,
       "kind": "text",
       "y": 429,
@@ -869,20 +885,6 @@
        "h": 47
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b57",
-      "quote": "Featured products from the shop",
-      "valid": true,
-      "kind": "text",
-      "y": 3045,
-      "box": {
-       "x": 363,
-       "y": 3045,
-       "w": 714,
-       "h": 58
-      },
-      "position": "lower"
      }
     ],
     "value": "service_users"
@@ -905,16 +907,16 @@
       "position": "lower"
      },
      {
-      "ref": "b64",
-      "quote": "Featured resources",
+      "ref": "b78",
+      "quote": "Become a member of Disability Rights UK and make your voice heard",
       "valid": true,
       "kind": "text",
-      "y": 3489,
+      "y": 4671,
       "box": {
-       "x": 511,
-       "y": 3489,
-       "w": 418,
-       "h": 58
+       "x": 174,
+       "y": 4671,
+       "w": 491,
+       "h": 19
       },
       "position": "lower"
      }
@@ -1024,14 +1026,28 @@
        "h": 17
       },
       "position": "one_click"
+     },
+     {
+      "ref": "b81",
+      "quote": "Our Staff",
+      "valid": true,
+      "kind": "text",
+      "y": 5281,
+      "box": {
+       "x": 621,
+       "y": 5281,
+       "w": 198,
+       "h": 58
+      },
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "one_click"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "one_click"
+   "position": "lower"
   },
   "hero_media": {
    "coder_a": {
@@ -1039,7 +1055,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "framed photo of a woman speaking in a glass meeting room, left half, beside text on a dark purple field",
+      "note": "dark purple field with the headline text on the right; the meeting photo on the left fills under a third of the screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1052,30 +1068,30 @@
       "position": "first_screen"
      }
     ],
-    "value": "photo"
+    "value": "text"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "photo of a woman speaking to two people across a table in a glass-walled office, left half of the purple hero band",
+      "ref": "s0",
+      "note": "purple hero panel with headline and two paragraphs at right; the meeting photo at left covers about a sixth of the screen",
       "valid": true,
-      "kind": "image",
-      "y": 322,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 150,
-       "y": 322,
-       "w": 560,
-       "h": 379
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "photo"
+    "value": "text"
    },
    "status": "agreed",
-   "value": "photo"
+   "value": "text"
   },
   "hero_subject": {
    "coder_a": {
@@ -1083,7 +1099,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman leading a meeting with two colleagues in an office",
+      "note": "woman speaking to two people in a glass-walled meeting room",
       "valid": true,
       "kind": "image",
       "y": 322,
@@ -1096,14 +1112,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "workers"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "i2",
-      "note": "woman presenting in a meeting, apparently staff at work (file named DRUK - Katrina Morris)",
+      "note": "woman speaking to two people across a meeting table in a glass-walled office",
       "valid": true,
       "kind": "image",
       "y": 322,
@@ -1116,10 +1132,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "workers"
+    "value": "people_other"
    },
    "status": "agreed",
-   "value": "workers"
+   "value": "people_other"
   },
   "people_pictured": {
    "coder_a": {
@@ -1127,7 +1143,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of three people in a meeting",
+      "note": "three people in a meeting",
       "valid": true,
       "kind": "image",
       "y": 322,
@@ -1138,6 +1154,20 @@
        "h": 379
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i19",
+      "note": "CEO smiling in a wheelchair",
+      "valid": true,
+      "kind": "image",
+      "y": 5377,
+      "box": {
+       "x": 150,
+       "y": 5377,
+       "w": 267,
+       "h": 253
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1148,7 +1178,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of three adults in a meeting",
+      "note": "photo of a woman in a meeting with two people, first screen left",
       "valid": true,
       "kind": "image",
       "y": 322,
@@ -1159,6 +1189,34 @@
        "h": 379
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "young person in a wheelchair with a carer",
+      "valid": true,
+      "kind": "image",
+      "y": 1483,
+      "box": {
+       "x": 1023,
+       "y": 1483,
+       "w": 267,
+       "h": 166
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i19",
+      "note": "CEO Kamran Mallick smiling in a wheelchair",
+      "valid": true,
+      "kind": "image",
+      "y": 5377,
+      "box": {
+       "x": 150,
+       "y": 5377,
+       "w": 267,
+       "h": 253
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1174,7 +1232,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "news thumbnail of a young disabled girl in a wheelchair with a carer",
+      "note": "young disabled person in a wheelchair with a carer, appears a child",
       "valid": true,
       "kind": "image",
       "y": 1483,
@@ -1195,7 +1253,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "young girl in a wheelchair with a carer beside her, news teaser on childhood disability poverty",
+      "note": "young girl in a wheelchair being kissed by an adult carer, news card on childhood disability poverty",
       "valid": true,
       "kind": "image",
       "y": 1483,
@@ -1235,19 +1293,19 @@
  },
  "observations": {
   "coder_a": [
-   "The organisation sells products: a Radar Key (a key to accessible toilets) in a hero-style carousel slide and a 'Featured products from the shop' row with prices. Earned income and a shop are not captured by any code.",
-   "Capitalised 'Disabled people' and 'DPO' (Disabled People's Organisation) appear throughout. It frames itself as led by the group it serves, which says_who does not record.",
-   "The most recent news item warns people not to give to street fundraisers collecting in its name. This is an anti-fraud notice rather than an ask.",
-   "Five named senior staff with portraits sit in an 'Our Staff' block, and a 'Become a member' block gives a membership ask as an alternative to donating.",
-   "The 'Upcoming events' section rendered empty, so the page shows a heading with nothing under it."
+   "The identity claim 'We are Disabled people leading change' makes organisational control by disabled people the lead message, ahead of any service or result.",
+   "A carousel promoting the sale of the Radar Key (a product) sits directly under the hero; the shop (handbooks, key) is a revenue line shown as featured products with prices.",
+   "A news item warns the public not to give to street fundraisers using the charity's name, an unusual fraud notice at the top of the news list.",
+   "Five staff portraits with names and titles are shown in full; staff photos use green foliage backdrops and alt text describes disability and appearance.",
+   "Funders appear as a labelled 'We are supported by' grid including a government department and lottery bodies."
   ],
   "coder_b": [
-   "The homepage sells products with prices (Radar Key £5, Disability Rights Handbook £52) and frames the Radar Key as earned income for campaigning; trading income is not captured by any code.",
-   "Lived-experience framing: 'led by, run by, and working for Disabled people'; the staff section shows the CEO in a wheelchair. No code captures whether leaders share the identity of the people served.",
-   "A membership ask ('Become a member ... make your voice heard') is a separate block; ask_volunteer does not cover membership.",
-   "News teasers include a fraud warning ('Please do not give to street fundraisers collecting in DR UK name') and a 'Vote for Us!' charity poll (a nomination, so not coded as an award).",
-   "Footer badges include Advice Quality Standard, Living Wage Employer and Cyber Essentials accreditations; only the Charity Governance Awards seal fits ratings_awards.",
-   "An 'Upcoming events' heading has no content beneath it; hero_subject is a judgement call (the person in the meeting could be staff or a leader)."
+   "Earned income is prominent: a carousel slide and a shop strip sell the Radar Key (as 'the official and only sellers') and the Disability Rights Handbook with prices.",
+   "Identity framing stresses lived-experience leadership ('led by, run by, and working for Disabled people'), and staff portraits include the CEO in a wheelchair.",
+   "A news item warns 'Please do not give to street fundraisers collecting in DR UK name', a fraud notice no code captures.",
+   "The footer shows a Living Wage Employer and Cyber Essentials badges as well as governance and advice-quality badges; I counted only the award and the advice quality certification as ratings_awards.",
+   "The 'Upcoming events' section renders empty in s3, with no listings in Blocks or Images.",
+   "A hidden h1 'Home Page' (b14) is not visible in s0; I took the 46px hero line as the headline."
   ]
  },
  "models": {

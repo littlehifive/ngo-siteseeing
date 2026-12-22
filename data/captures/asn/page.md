@@ -6,7 +6,7 @@
 - meta description: Abortion Support Network supports people who need to travel within Europe to have a safe, legal abortion. We run a helpline, supporting 1000+ people every year.
 - html lang: en-GB
 - page height: 2403 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:51+00:00
+- captured: 2026-12-22T03:55:28+00:00
 
 ## Segments (screenshots in data/raw/asn/seg/)
 

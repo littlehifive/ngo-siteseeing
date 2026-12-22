@@ -1,0 +1,1372 @@
+{
+ "site_id": "gulabigang",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Women's rights and livelihoods movement in Uttar Pradesh: b20 says it supports and trains women, b26 describes a women's movement against domestic violence.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Women's rights movement and NGO: b20 says it supports and trains women for livelihoods and protection from abuse in rural Uttar Pradesh.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "huge white 'DONATE' over a pink bar reading 'FOR THE POOR WOMAN DONATE NOW', centre-left of the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "DONATE FOR THE POOR WOMAN DONATE NOW",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white 'DONATE' over the hero photo, left of centre, with 'FOR THE POOR WOMAN' in a pink band beneath it; this carousel slide's text is not held in Blocks as shown",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "DONATE FOR THE POOR WOMAN",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "DONATE FOR THE POOR WOMAN DONATE NOW"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "the poor in rural areas",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 589,
+       "y": 889,
+       "w": 263,
+       "h": 90
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "For the poor woman",
+      "valid": true,
+      "kind": "text",
+      "y": 358,
+      "box": {
+       "x": 562,
+       "y": 358,
+       "w": 316,
+       "h": 38
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "the poor in rural areas",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 589,
+       "y": 889,
+       "w": 263,
+       "h": 90
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Support and train women to enhance their basic skills",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 975,
+       "y": 889,
+       "w": 271,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Support and train women to enhance their basic skills to become economically secure",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 975,
+       "y": 889,
+       "w": 271,
+       "h": 114
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b39",
+      "quote": "Providing facilities for a complete wedding within local community",
+      "valid": true,
+      "kind": "text",
+      "y": 2736,
+      "box": {
+       "x": 221,
+       "y": 2736,
+       "w": 245,
+       "h": 90
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "a village in Northern India",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 191,
+       "y": 889,
+       "w": 277,
+       "h": 114
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b26",
+      "quote": "Banda District of Uttar Pradesh",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Banda District of Uttar Pradesh in Northern India",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b41",
+      "quote": "Bangalipura community of Badausa village",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "Our Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 852,
+      "box": {
+       "x": 1049,
+       "y": 852,
+       "w": 121,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "Support and train women to enhance their basic skills",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 975,
+       "y": 889,
+       "w": 271,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "Our Vision",
+      "valid": true,
+      "kind": "text",
+      "y": 852,
+      "box": {
+       "x": 667,
+       "y": 852,
+       "w": 105,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b19",
+      "quote": "Our Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 852,
+      "box": {
+       "x": 1049,
+       "y": 852,
+       "w": 121,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "Support and train women to enhance their basic skills",
+      "valid": true,
+      "kind": "text",
+      "y": 889,
+      "box": {
+       "x": 975,
+       "y": 889,
+       "w": 271,
+       "h": 114
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "'DONATE' headline and 'FOR THE POOR WOMAN DONATE NOW' bar",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text reads 'DONATE / FOR THE POOR WOMAN' with a 'DONATE NOW' link in the pink band",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 889,
+       "y": 414,
+       "w": 337,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "formed in 2006",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "formed in 2006 by Sampat Pal Devi",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "currently Prema employs 500 women of the community, each earning upto Rs. 150 per day",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "helped Prema Rambahori, a dalit woman, set up a leaf-plate making business",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "helped Prema Rambahori, a dalit woman, set up a leaf-plate making business",
+      "valid": true,
+      "kind": "text",
+      "y": 2292,
+      "box": {
+       "x": 611,
+       "y": 2292,
+       "w": 262,
+       "h": 114
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "helped Prema Rambahori, a dalit woman, set up a leaf-plate making business",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "500 women of the community, each earning upto Rs. 150 per day",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b41",
+      "quote": "currently Prema employs 500 women of the community, each earning upto Rs. 150 per day",
+      "valid": true,
+      "kind": "text",
+      "y": 2235,
+      "box": {
+       "x": 930,
+       "y": 2235,
+       "w": 360,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 5,
+      "box": {
+       "x": 1179,
+       "y": 5,
+       "w": 106,
+       "h": 36
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "text",
+      "y": 414,
+      "box": {
+       "x": 214,
+       "y": 414,
+       "w": 1012,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 5,
+      "box": {
+       "x": 1179,
+       "y": 5,
+       "w": 106,
+       "h": 36
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 889,
+       "y": 414,
+       "w": 337,
+       "h": 65
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l14",
+      "quote": "DONATE $50",
+      "valid": true,
+      "kind": "link",
+      "y": 1227,
+      "box": {
+       "x": 135,
+       "y": 1227,
+       "w": 124,
+       "h": 37
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 889,
+       "y": 414,
+       "w": 337,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 414,
+      "box": {
+       "x": 889,
+       "y": 414,
+       "w": 337,
+       "h": 65
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE NOW"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "text",
+      "y": 12,
+      "box": {
+       "x": 1200,
+       "y": 12,
+       "w": 64,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "For the poor woman",
+      "valid": true,
+      "kind": "text",
+      "y": 358,
+      "box": {
+       "x": 562,
+       "y": 358,
+       "w": 316,
+       "h": 38
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero is a donation appeal with a DONATE NOW link and a DONATE button in the header",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "formed in 2006 by Sampat Pal Devi",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l22",
+      "quote": "Team Gulabi",
+      "valid": true,
+      "kind": "link",
+      "y": 4834,
+      "box": {
+       "x": 150,
+       "y": 4834,
+       "w": 83,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "formed in 2006 by Sampat Pal Devi",
+      "valid": true,
+      "kind": "text",
+      "y": 1344,
+      "box": {
+       "x": 735,
+       "y": 1344,
+       "w": 555,
+       "h": 281
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l22",
+      "quote": "Team Gulabi",
+      "valid": true,
+      "kind": "link",
+      "y": 4834,
+      "box": {
+       "x": 150,
+       "y": 4834,
+       "w": 83,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a woman in a pink sari receiving a trophy from an official on stage",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of an award presentation fills the hero behind the text; no slide controls visible",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "awards-ceremony photo, woman in pink sari and officials in formal wear",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "officials"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a woman in a pink sari receives a trophy from a woman in white beside a man in a blue jacket at a staged event",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "officials"
+   },
+   "status": "agreed",
+   "value": "officials"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero photo of people at an award ceremony",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "photo of women in pink saris raising hands",
+      "valid": true,
+      "kind": "image",
+      "y": 1293,
+      "box": {
+       "x": 135,
+       "y": 1293,
+       "w": 278,
+       "h": 404
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero photo of four people at an award presentation",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "photo of women in pink saris raising their hands",
+      "valid": true,
+      "kind": "image",
+      "y": 1293,
+      "box": {
+       "x": 135,
+       "y": 1293,
+       "w": 278,
+       "h": 404
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i10",
+      "note": "gallery photo with several young children standing at left behind women holding sticks",
+      "valid": true,
+      "kind": "image",
+      "y": 3691,
+      "box": {
+       "x": 150,
+       "y": 3691,
+       "w": 283,
+       "h": 212
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i12",
+      "note": "gallery photo of a seated group with young girls in front",
+      "valid": true,
+      "kind": "image",
+      "y": 3691,
+      "box": {
+       "x": 720,
+       "y": 3691,
+       "w": 283,
+       "h": 212
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Bank account number, IFSC code and 12A/80G registration are printed on the homepage under 'Registration & Compliance Details'; no code captures this payment and tax-status disclosure.",
+   "Donation buttons at fixed dollar amounts ($50, $100, $500) via PayPal suggest an international donor audience.",
+   "The hero shows an award ceremony, not people served, and the 'Awards' link is only in the footer.",
+   "Pink sari and bamboo stick imagery serves as a brand identity throughout.",
+   "Hero carousel text (b14 'raise your helping hand DONATE NOW') is a second slide not shown in s0."
+  ],
+  "coder_b": [
+   "A 'Registration & Compliance Details' table lists registration numbers, NGO Darpan ID, 12A, 80G and CSR registration, plus full bank account details for direct transfer.",
+   "The hero photo shows what looks like an award presentation, but no text names an award; the only award signal is a footer 'Awards' link, so ratings_awards is false.",
+   "The page is founder-centred: Sampat Pal Devi's origin story sits on the first screen under 'Our History' and her quote appears in the welcome text.",
+   "Donation asks are preset USD amounts ($50/$100/$500) linking to PayPal, plus a PayPal dropdown in the footer, on an Indian grassroots site.",
+   "'Join the Ultimate Revolution for Rights / Join Now' leads to a membership account page; coded as neither ask_action nor ask_volunteer.",
+   "The 'Our Efforts' cards include income services (wedding facilities, cottage-industry products) alongside rights work."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

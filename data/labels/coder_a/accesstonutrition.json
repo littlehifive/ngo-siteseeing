@@ -1,221 +1,50 @@
 {
- "site_id": "accesstonutrition",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Advocacy and accountability nonprofit: b18 says it challenges the food industry and equips policy makers and investors with data (borderline research body, but acts as a market-pressure advocate)."
- },
- "codes": {
-  "headline": {
-   "value": "Nutrition Markets Impact",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Nutrition Markets Impact"
-    }
-   ]
+  "site_id": "accesstonutrition",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Advocacy nonprofit: b18 'independent global nonprofit' that challenges the food industry using public indexes; funded by donors (b65), not a grantmaker, though close to a research publisher."},
+  "codes": {
+    "headline": {"value": "Nutrition Markets Impact", "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [{"ref": "b38", "quote": "An assessment of 18 major retailers across six countries"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b36", "quote": "An assessment of the role of commercial complementary foods in children's diets in Kenya and Bangladesh."}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b22", "quote": "Our vision"}, {"ref": "b25", "quote": "Derive at least half of their sales from healthy products by 2030"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "across six countries", "evidence": [{"ref": "b38", "quote": "across six countries"}]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "l7", "quote": "Impact"}, {"ref": "l16", "quote": "Discover more about our impact"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b38", "quote": "An assessment of 18 major retailers"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b58", "quote": "Subscribe"}]},
+    "primary_cta": {"value": "learn", "label": "Read the report", "evidence": [{"ref": "b16", "quote": "Read the report"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b18", "quote": "We challenge the food industry"}, {"ref": "b24", "quote": "Food Companies"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l3", "quote": "Governance"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a smiling woman reaching for a supermarket shelf"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i2", "note": "shopper in a supermarket aisle, shown as a consumer"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "woman shopping in a supermarket"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i7", "note": "news card photo of a small child eating, Kenya story"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "policy makers, investors, innovators"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "We challenge the food industry"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b36",
-     "quote": "Kenya and Bangladesh"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Nutrition Markets Impact"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l7",
-     "quote": "Impact"
-    }
-   ]
-  },
-  "ev_story": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_newsletter": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l25",
-     "quote": "Subscribe"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "learn",
-   "label": "Read the report",
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "Read the report"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "institutions",
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "policy makers, investors, innovators"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "full-bleed photo of a smiling woman reaching for products in a supermarket aisle, with a blue circle featuring the report"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "i2",
-     "note": "woman shopping in a supermarket"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i2",
-     "note": "smiling woman shopping in supermarket aisle"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i7",
-     "note": "young child eating, news card photo"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Audience is the food industry, investors and policy makers; the organisation is a watchdog that ranks companies, not a service provider.",
-  "Featured circle overlay on the hero promotes the latest report.",
-  "Statement that it takes no money from the food industry appears twice (independence claim).",
-  "Indexes and assessments (retail, premix suppliers) are presented as the main products.",
-  "Says_where relies on an assessment description naming Kenya and Bangladesh."
- ]
+  "observations": [
+    "Audience is the food industry, investors and policy makers, named as three icon cards ('Food Companies', 'Investors', 'Policy makers') with a target for each; no direct service to people.",
+    "A disclaimer that it takes no money from the food industry appears three times (asterisk under the intro, footer), a transparency-of-independence claim not covered by a code.",
+    "Output is benchmarking: named indexes and assessments (Retail, Healthy Starts, Vitamin Premix) shown as the main products.",
+    "The 'Funders' link sits in the utility bar, and funders are named only behind a link; no logos on the homepage.",
+    "Scope is borderline: closer to a research and benchmarking body than a delivery NGO."
+  ]
 }

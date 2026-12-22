@@ -5,7 +5,7 @@
 - title: Home - IMKT
 - html lang: en-US
 - page height: 1704 px (first screen is y < 900)
-- captured: 2026-12-21T23:58:57+00:00
+- captured: 2026-12-22T04:01:19+00:00
 
 ## Segments (screenshots in data/raw/imkt/seg/)
 

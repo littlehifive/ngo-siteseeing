@@ -1,0 +1,26 @@
+{
+ "site_id": "batcon",
+ "model": "Claude Haiku",
+ "decisions": {
+  "lead_frame": {
+   "choice": "A",
+   "reason": "b12 'Protecting Bats Globally' names the activity (protecting bats) as the headline, so it says what the organisation does rather than being a bare slogan."
+  },
+  "ask_action": {
+   "choice": "B",
+   "reason": "l36 'ACT NOW' goes to /build-hope/, one of three giving cards under the 'Take Action' heading (b59 JOIN, b65 Donate), so the signal is a donation appeal, which the codebook excludes."
+  },
+  "primary_cta": {
+   "choice": "B",
+   "reason": "The only hero link behind the small pop-up is 'Join the cause' (l19), whose target /join-us is the Support/giving page, so by target it is donate; the header DONATE (s0) is a menu button."
+  },
+  "hero_media": {
+   "choice": "A",
+   "reason": "In s0 the headline type fills the field and the bats video (i33) is a 300px strip with no visible imagery, so no photo or video fills a third of the first screen."
+  },
+  "hero_subject": {
+   "choice": "A",
+   "reason": "s0 shows only oversized headline letters on a grey field, with no people, animals or place visible."
+  }
+ }
+}

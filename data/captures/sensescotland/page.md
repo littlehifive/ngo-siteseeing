@@ -6,7 +6,7 @@
 - meta description: Sense Scotland's vision is for the people we work with to live meaningful and independent lives in a world which supports them to achieve their own ambitions.
 - html lang: en-GB
 - page height: 5455 px (first screen is y < 900)
-- captured: 2026-12-22T00:05:43+00:00
+- captured: 2026-12-22T04:06:47+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/sensescotland/seg/)

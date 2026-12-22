@@ -1,234 +1,50 @@
 {
- "site_id": "equiterre",
- "coder": "coder_a",
- "model": "Claude Sonnet",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Environmental advocacy organisation: b70 says it has worked for nearly 30 years on food, transport, climate and consumption; campaigns and petitions on the page."
- },
- "codes": {
-  "headline": {
-   "value": "Equilibrium",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "huge serif word 'Equilibrium' (animated from Equity/terre) across the hero"
-    }
-   ]
+  "site_id": "equiterre",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Environmental advocacy charity: b63 says it works for a more environmentally responsible and equitable society, with campaigns and a charity number in b114."},
+  "codes": {
+    "headline": {"value": "Equilibrium", "evidence": [{"ref": "b12", "quote": "Equi"}, {"ref": "b14", "quote": "librium"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": false, "evidence": []},
+    "says_where": {"present": true, "evidence": [{"ref": "b24", "quote": "new data centres in Quebec"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b15", "quote": "Towards a more equitable and environmentally responsible world."}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b63", "quote": "For nearly 30 years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b80", "quote": "over 130,000 people"}]},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l7", "quote": "Donate"}, {"ref": "b3", "quote": "Discover other ways to give"}]},
+    "ask_action": {"present": true, "evidence": [{"ref": "l11", "quote": "I want to take action"}, {"ref": "b29", "quote": "Add your voice"}]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b55", "quote": "Subscribe to our newsletter"}]},
+    "primary_cta": {"value": "action", "label": "I want to take action", "evidence": [{"ref": "l11", "quote": "I want to take action"}]},
+    "primary_audience": {"value": "supporters", "evidence": [{"ref": "l11", "quote": "I want to take action"}, {"ref": "b22", "quote": "Take action now"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l65", "quote": "Team"}]},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i22", "note": "full-screen autoplaying background video of a climate march"}]},
+    "hero_subject": {"value": "crowd_action", "evidence": [{"ref": "s0", "note": "crowd with protest signs, smiling woman with arms raised"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "protesters in background video"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": false,
-   "evidence": []
-  },
-  "says_what": {
-   "present": false,
-   "evidence": []
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b29",
-     "quote": "new data centres in Quebec"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b17",
-     "quote": "Towards a more equitable and environmentally responsible world."
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_places": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b70",
-     "quote": "For nearly 30 years"
-    }
-   ]
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b91",
-     "quote": "over 130,000 people"
-    }
-   ]
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b3",
-     "quote": "Discover other ways to give"
-    },
-    {
-     "ref": "l7",
-     "quote": "Donate"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "I want to take action"
-    },
-    {
-     "ref": "b27",
-     "quote": "Take action now"
-    }
-   ]
-  },
-  "ask_volunteer": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_newsletter": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b61",
-     "quote": "Subscribe to our newsletter"
-    }
-   ]
-  },
-  "primary_cta": {
-   "value": "action",
-   "label": "I want to take action",
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "I want to take action"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "supporters",
-   "evidence": [
-    {
-     "ref": "b27",
-     "quote": "Take action now"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l65",
-     "quote": "Team"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "video",
-   "evidence": [
-    {
-     "ref": "i22",
-     "note": "full-bleed autoplay background video of a climate march"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "crowd_action",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "crowd with protest signs, woman in red hat cheering"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i22",
-     "note": "video of marchers with signs"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": false,
-   "evidence": []
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Headline 'Equilibrium' is an animated word built from the brand name (Equi-ty / Equi-librium / ter-re); text is split across blocks.",
-  "Three hero cards (take action / support / learn) route visitors by intent rather than a single CTA.",
-  "Take-action section features live campaigns (data centre moratorium, stickers, ultra-fast fashion) with petitions.",
-  "Large decorative footer slogan 'For a sustainable world' sits above a second newsletter form.",
-  "News strip is mostly opinion letters and press reactions on federal policy."
- ]
+  "observations": [
+    "Hero is a word animation cycling Equity / Equilibrium / Equiterre over a protest video; three intent buttons (take action, support, learn) sit at the fold.",
+    "A 'Take action now' campaign block and open-letter opinion pieces dominate the page; it reads as advocacy with no beneficiary stories.",
+    "Alert bar above the header promotes gifts of listed stocks; not used as the headline.",
+    "Says what it does only through four topic areas and campaigns, so says_what was coded absent as abstract.",
+    "Newsletter form appears twice, and in the footer it comes with a '130,000 people' supporter count."
+  ]
 }

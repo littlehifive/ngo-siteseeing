@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Legal advocacy NGO: b108 calls it an independent non-profit of human rights lawyers and b90 says it brings cases in courts.",
-   "coder_b": "Legal-advocacy NGO: b108 'An independent non-profit of human rights lawyers and jurists working in fragile and conflict-affected areas' that brings cases for victims (b90)."
+   "coder_a": "Frontline human-rights legal organisation: b21 says it is a women-led legal organisation seeking justice for victims and b108 calls it an independent non-profit of human rights lawyers.",
+   "coder_b": "Human-rights legal NGO: b108 'An independent non-profit of human rights lawyers and jurists working in fragile and conflict-affected areas', b90 'It brings cases in domestic, regional and international courts'."
   }
  },
  "codes": {
@@ -42,20 +42,8 @@
   "says_who": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
-    {
-     "ref": "b21",
-     "quote": "justice for victims and accountability of the perpetrators",
-     "kind": "text",
-     "box": {
-      "x": 760,
-      "y": 878,
-      "w": 596,
-      "h": 171
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b82",
      "quote": "survivors of sexual and gender based violence",
@@ -69,20 +57,20 @@
      "position": "lower"
     },
     {
-     "ref": "b21",
-     "quote": "justice in crisis and conflicts. Our aim is to ensure justice for victims",
+     "ref": "b86",
+     "quote": "child victims and survivors",
      "kind": "text",
      "box": {
-      "x": 760,
-      "y": 878,
-      "w": 596,
-      "h": 171
+      "x": 531,
+      "y": 4319,
+      "w": 366,
+      "h": 110
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
      "ref": "b82",
-     "quote": "representing survivors of sexual and gender based violence",
+     "quote": "representing survivors of sexual and gender based violence in individual cases",
      "kind": "text",
      "box": {
       "x": 78,
@@ -136,18 +124,6 @@
      "position": "lower"
     },
     {
-     "ref": "b82",
-     "quote": "representing survivors of sexual and gender based violence in individual cases",
-     "kind": "text",
-     "box": {
-      "x": 78,
-      "y": 4319,
-      "w": 376,
-      "h": 110
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b90",
      "quote": "It brings cases in domestic, regional and international courts, supports national authorities to investigate and prosecute serious crimes",
      "kind": "text",
@@ -179,20 +155,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "b73",
-     "quote": "18 countries",
-     "kind": "text",
-     "box": {
-      "x": 992,
-      "y": 3262,
-      "w": 128,
-      "h": 14
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b15",
-     "quote": "Myanmar",
+     "quote": "Myanmar – Aid workers arbitrarily detained and tortured to death in Sagaing",
      "kind": "text",
      "box": {
       "x": 86,
@@ -201,18 +165,6 @@
       "h": 165
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b44",
-     "quote": "explore our work on the ground",
-     "kind": "text",
-     "box": {
-      "x": 1030,
-      "y": 2249,
-      "w": 336,
-      "h": 43
-     },
-     "position": "lower"
     },
     {
      "ref": "b48",
@@ -225,14 +177,51 @@
       "h": 12
      },
      "position": "lower"
+    },
+    {
+     "ref": "b57",
+     "quote": "Myanmar",
+     "kind": "text",
+     "box": {
+      "x": 188,
+      "y": 3019,
+      "w": 49,
+      "h": 12
+     },
+     "position": "lower"
     }
    ]
   },
   "mission_statement": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "present": true,
+   "position": "first_screen",
+   "evidence": [
+    {
+     "ref": "b21",
+     "quote": "Our aim is to ensure justice for victims and accountability of the perpetrators.",
+     "kind": "text",
+     "box": {
+      "x": 760,
+      "y": 878,
+      "w": 596,
+      "h": 171
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b21",
+     "quote": "Our aim is to ensure justice for victims and accountability of the perpetrators.",
+     "kind": "text",
+     "box": {
+      "x": 760,
+      "y": 878,
+      "w": 596,
+      "h": 171
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "lead_frame": {
    "status": "agreed",
@@ -279,7 +268,7 @@
    "evidence": [
     {
      "ref": "b73",
-     "quote": "18 countries",
+     "quote": "18 countries · 6 regions",
      "kind": "text",
      "box": {
       "x": 992,
@@ -334,7 +323,7 @@
     },
     {
      "ref": "b76",
-     "quote": "LAW key strategic litigations over the past decade",
+     "quote": "Explore LAW key strategic litigations over the past decade",
      "kind": "text",
      "box": {
       "x": 81,
@@ -365,13 +354,7 @@
    "evidence": []
   },
   "ev_story": {
-   "status": "refereed",
-   "reason": "The b38 card names one person's case ('Saadia Mosbah, still detained, must be released immediately') and shows her portrait i4, so a named individual's case is shown and linked.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
@@ -388,8 +371,20 @@
      "position": "lower"
     },
     {
+     "ref": "b38",
+     "quote": "Saadia Mosbah, still detained, must be released immediately",
+     "kind": "text",
+     "box": {
+      "x": 989,
+      "y": 1674,
+      "w": 354,
+      "h": 116
+     },
+     "position": "lower"
+    },
+    {
      "ref": "i4",
-     "note": "portrait of Saadia Mosbah beside her case teaser",
+     "note": "portrait of Saadia Mosbah in a yellow headwrap on the news card",
      "kind": "image",
      "box": {
       "x": 964,
@@ -473,14 +468,14 @@
    "label": "Read More",
    "evidence": [
     {
-     "ref": "l14",
+     "ref": "b16",
      "quote": "Read More",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 86,
-      "y": 662,
-      "w": 163,
-      "h": 52
+      "x": 114,
+      "y": 679,
+      "w": 77,
+      "h": 17
      },
      "position": "first_screen"
     },
@@ -499,46 +494,17 @@
    ]
   },
   "primary_audience": {
-   "status": "agreed",
-   "value": "general",
-   "evidence": [
-    {
-     "ref": "b25",
-     "quote": "Latest News",
-     "kind": "text",
-     "box": {
-      "x": 50,
-      "y": 1298,
-      "w": 224,
-      "h": 41
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
-     "quote": "Latest News",
-     "kind": "text",
-     "box": {
-      "x": 50,
-      "y": 1298,
-      "w": 224,
-      "h": 41
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b105",
-     "quote": "Questions, partnership enquiries or media requests",
-     "kind": "text",
-     "box": {
-      "x": 50,
-      "y": 5523,
-      "w": 378,
-      "h": 46
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "financials": {
    "status": "agreed",
@@ -564,7 +530,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed dark photo slide with a white headline card and left and right arrow buttons",
+     "note": "full-bleed dark photo with a white slide card, prev and next arrows at left and right edges",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -576,7 +542,7 @@
     },
     {
      "ref": "s0",
-     "note": "full-width slide with left and right arrow controls at the edges; white news card over a dark photo",
+     "note": "full-width photo slide with previous and next arrow buttons at left and right edges",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -589,24 +555,26 @@
    ]
   },
   "hero_subject": {
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
+  },
+  "people_pictured": {
    "status": "agreed",
-   "value": "people_served",
+   "present": true,
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "dark photo of a hand holding a cigarette and a person hunched with arms over their head",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i13",
-     "note": "staged dark photo: a hand holding a cigarette in the foreground and a blurred person cowering with hands over face, evoking a victim of detention and torture",
+     "note": "hero photo of a person with arms over their head and a hand holding a cigarette",
      "kind": "image",
      "box": {
       "x": 0,
@@ -615,29 +583,10 @@
       "h": 720
      },
      "position": "first_screen"
-    }
-   ]
-  },
-  "people_pictured": {
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "hero photo of a hand and a hunched person",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     },
     {
      "ref": "i13",
-     "note": "hero photo of a hand with a cigarette and a cowering person",
+     "note": "a hand holding a cigarette and a blurred person hugging themselves in the hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -649,7 +598,7 @@
     },
     {
      "ref": "i2",
-     "note": "crowd of Rohingya protesters holding signs 'We want our home back'",
+     "note": "large crowd of Rohingya protesters holding signs",
      "kind": "image",
      "box": {
       "x": 51,
@@ -661,7 +610,7 @@
     },
     {
      "ref": "i4",
-     "note": "portrait of a woman in a yellow headscarf (Saadia Mosbah)",
+     "note": "portrait of a woman in a yellow headwrap",
      "kind": "image",
      "box": {
       "x": 964,
@@ -688,25 +637,25 @@
  },
  "observations": {
   "coder_a": [
-   "No donate, newsletter or volunteer ask anywhere; the only action is Contact us. The page is written for institutions, litigants and the press rather than for individual donors.",
-   "The hero is a news carousel: the lead item is a breaking atrocity report, so the first screen shows a problem story, not the organisation's offer.",
-   "Interactive world map with an 18-country list, plus a 'LAW Cases Map' nav item, makes where-we-work a central feature.",
-   "A closing quote from the executive director has name and organisation but no role, so leadership was coded false.",
-   "Footer logo image failed to load (broken image at the bottom of s3)."
+   "The first screen is a news carousel slide about a specific atrocity (detained and killed aid workers); the organisation's general description appears only at the fold.",
+   "An interactive world map lists 18 countries by name in six regions; the 'where we work' visual doubles as a scale claim.",
+   "Case-oriented framing: 'Accountability, case by case', a LAW Cases Map nav item, and named detainees (Saadia Mosbah) as the human face of a case.",
+   "A pull quote from the executive on a photo of hands joined; the quote is from staff, so it is neither endorsement nor beneficiary voice.",
+   "No donation button anywhere on the page; the only filled button in the header is 'Contact us'."
   ],
   "coder_b": [
-   "No donation, action or newsletter ask anywhere; the only conversion paths are 'Contact us' and 'Complaints & Feedback', which is unusual and suggests an institution-funded legal NGO.",
-   "A 'Complaints & Feedback' button sits beside 'Learn about us' in the main about block (and again in the footer): an accountability-to-beneficiaries signal no code records.",
-   "b21 'Our aim is to ensure justice for victims' reads as a mission statement but uses 'aim', which is not on the framing-word list, so mission_statement was coded false.",
-   "An interactive world map with clickable country dots and region chips is the 'Where we work' section; maps as a scope signal may recur.",
-   "A closing quote from Antonia Mulvey is labelled only 'Legal Action Worldwide', with no role shown, so it does not meet leadership or endorsement; staff or leader quotes with the role missing are a gap.",
-   "'Women-led' appears in the identity line (b21): leadership identity as a framing has no code. The hero figure's age is unclear (possibly a girl); children_pictured left false."
+   "There is no donation, volunteer or newsletter route anywhere on the homepage; the only asks are 'Contact us' and a 'Complaints & Feedback' button placed beside 'Learn about us'.",
+   "An interactive world map lists 18 countries by region, including a crisis ('Rohingya Crisis') as if it were a country.",
+   "Identity is framed by who leads ('a women-led frontline legal organisation') as well as by what it does.",
+   "The hero carousel and the news cards repeat the same item (Myanmar aid workers), so news fills both the hero and the first section below it.",
+   "The closing quote is from Antonia Mulvey with no role shown, so it counts neither as leadership nor as endorsement.",
+   "The Saadia Mosbah card was coded as an individual's case (ev_story) under the 'Accountability for Aid Workers' programme; the page does not say outright that LAW represents her."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

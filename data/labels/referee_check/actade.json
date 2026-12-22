@@ -1,10 +1,14 @@
 {
- "site_id": "actade",
- "model": "Claude Sonnet",
- "decisions": {
-  "primary_audience": {
-   "choice": "A",
-   "reason": "b12 and b15 are about policy ideas and budget formulation, written for policy institutions, while b23 'News and Updates' is only a news list."
+  "site_id": "actade",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_what": {
+      "choice": "B",
+      "reason": "b12 names a means, 'generating innovative policy ideas and policy alternatives', and b34 names a 'national stakeholder dialogue', so the activity is concrete."
+    },
+    "primary_audience": {
+      "choice": "A",
+      "reason": "b12 addresses policy ideas to policymakers and stakeholders, which fits the institutions audience; b11 and b23 are generic labels."
+    }
   }
- }
 }

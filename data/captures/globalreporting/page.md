@@ -5,7 +5,7 @@
 - title: GRI - Home
 - html lang: en
 - page height: 2600 px (first screen is y < 900)
-- captured: 2026-12-21T23:57:45+00:00
+- captured: 2026-12-22T04:00:23+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/globalreporting/seg/)

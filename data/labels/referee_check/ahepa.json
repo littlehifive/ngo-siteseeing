@@ -1,0 +1,22 @@
+{
+  "site_id": "ahepa",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "A",
+      "reason": "b43 'grassroots association of American citizens of Greek heritage' names a specific group the organisation serves."
+    },
+    "claim_places": {
+      "choice": "A",
+      "reason": "b43 'more than 400 chapters' counts the organisation's own local units, which are member communities under claim_org_people rather than geographic places, so claim_places is not present."
+    },
+    "claim_org_people": {
+      "choice": "A",
+      "reason": "b43 'more than 400 chapters' is a count of the organisation's own member units, which the claim_org_people definition covers."
+    },
+    "leadership": {
+      "choice": "A",
+      "reason": "b25 'A Message from Executive Director Basil N. Mossaidis' names the leader and role on the homepage, one click away."
+    }
+  }
+}

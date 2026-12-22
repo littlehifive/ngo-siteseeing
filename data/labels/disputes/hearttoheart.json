@@ -1,0 +1,141 @@
+{
+ "site_id": "hearttoheart",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "underserved communities and disaster zones",
+      "valid": true,
+      "y": 464,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b42",
+      "quote": "supports our mission to strengthen communities, improve global health, and ensure access to vital medical care",
+      "valid": true,
+      "y": 2610,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Healthcare for aHealthier World",
+      "valid": true,
+      "y": 308,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Trusted healthcare nonprofit organization",
+      "valid": true,
+      "y": 464,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Healthcare for aHealthier World",
+      "valid": true,
+      "y": 308,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Trusted healthcare nonprofit organization providing medical aid",
+      "valid": true,
+      "y": 464,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "1.1M Volunteer Hours",
+      "span": [
+       "b27",
+       "b28"
+      ],
+      "valid": true,
+      "y": 1938,
+      "position": "lower"
+     },
+     {
+      "ref": "b29",
+      "quote": "Our dedicated volunteers have contributed more than 1.1 million hours of service.",
+      "valid": true,
+      "y": 2053,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "video",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "dark full-bleed background video of a child in a blue shirt, pause button bottom right; donation pop-up covers about a fifth of the screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "dimmed full-bleed hero image behind the pop-up, with three circular slide thumbnails at the right edge and a pause control at bottom right",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

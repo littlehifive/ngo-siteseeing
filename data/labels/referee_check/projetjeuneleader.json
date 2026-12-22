@@ -1,10 +1,22 @@
 {
- "site_id": "projetjeuneleader",
- "model": "Claude Sonnet",
- "decisions": {
-  "ratings_awards": {
-   "choice": "A",
-   "reason": "s2 footer 'A proud member of' with the HundrED Global Collection badge is a membership or selection listing, not a rating seal or award."
+  "site_id": "projetjeuneleader",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_org_people": {
+      "choice": "A",
+      "reason": "b25 'partner middle schools across 15 regions' counts partner organisations the programme serves."
+    },
+    "ratings_awards": {
+      "choice": "B",
+      "reason": "i20, the HundrED Global Collection 2026 logo in the footer, is an independent selection recognition, not a finalist or nominee place."
+    },
+    "primary_audience": {
+      "choice": "A",
+      "reason": "b10 and b11 speak to education-system change and proof of results for institutions; the only donor cue is the header 'Support Us' link."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "s0 centres on the educator leading the class with students around her, so workers is the focus rather than people served."
+    }
   }
- }
 }

@@ -1,0 +1,17 @@
+{
+ "site_id": "fashionforrelief",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": true,
+    "reason": "Charity that runs fashion fundraising events for causes; b10 says it is dedicated to improving the lives of those living in adversity, and b8 appeals for children in London."
+   },
+   "B": {
+    "in_scope": false,
+    "reason": "Fundraising charity for other causes: b8 asks donors to support the Mayor's Fund for London, b26 points to 'the charities and causes we have supported', and b28 counts money raised across its fundraisers.",
+    "excluded_as": "foundation"
+   }
+  }
+ }
+}

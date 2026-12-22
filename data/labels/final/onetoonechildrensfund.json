@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery charity: b19 says Mentor Mothers provide in-home healthcare in South Africa.",
-   "coder_b": "Programme-delivery charity: b19 says its Mentor Mothers provide in-home healthcare in Mankosi, and b22 describes leadership programmes for young refugees it runs."
+   "coder_a": "Programme-delivery NGO: b19 says Mentor Mothers provide in-home healthcare in Mankosi, South Africa, and b22 describes leadership programmes for refugees.",
+   "coder_b": "Programme-delivery NGO despite 'Fund' in its name: b19 says its Mentor Mothers provide in-home healthcare in Mankosi, and b22 describes leadership programmes for refugees."
   }
  },
  "codes": {
@@ -15,7 +15,7 @@
    "evidence": [
     {
      "ref": "b8",
-     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…",
+     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE",
      "kind": "text",
      "box": {
       "x": 290,
@@ -27,7 +27,7 @@
     },
     {
      "ref": "b8",
-     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE…",
+     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE",
      "kind": "text",
      "box": {
       "x": 290,
@@ -57,6 +57,18 @@
      "position": "first_screen"
     },
     {
+     "ref": "b9",
+     "quote": "vulnerable families in underserved, communities",
+     "kind": "text",
+     "box": {
+      "x": 324,
+      "y": 644,
+      "w": 791,
+      "h": 79
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b10",
      "quote": "young refugees and asylum seekers in the UK",
      "kind": "text",
@@ -76,18 +88,6 @@
       "x": 773,
       "y": 2630,
       "w": 386,
-      "h": 136
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b26",
-     "quote": "teenagers living with HIV",
-     "kind": "text",
-     "box": {
-      "x": 778,
-      "y": 3462,
-      "w": 376,
       "h": 136
      },
      "position": "lower"
@@ -187,17 +187,28 @@
    "evidence": []
   },
   "lead_frame": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "b8 is a slogan fragment with no stated need or activity, so identity, despite the donate button.",
    "referees": {
     "referee": "B",
-    "check": "A"
+    "check": "B"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_b",
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b8",
+     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE",
+     "kind": "text",
+     "box": {
+      "x": 290,
+      "y": 220,
+      "w": 861,
+      "h": 132
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "claim_reach": {
    "status": "agreed",
@@ -287,7 +298,7 @@
     },
     {
      "ref": "b19",
-     "quote": "is transforming the lives of vulnerable mothers and babies",
+     "quote": "transforming the lives of vulnerable mothers and babies",
      "kind": "text",
      "box": {
       "x": 773,
@@ -365,14 +376,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b14",
-     "quote": "Donate to the 25 year anniversary fund",
-     "kind": "text",
+     "ref": "l11",
+     "quote": "DONATE TO THE 25 YEAR ANNIVERSARY FUND",
+     "kind": "link",
      "box": {
-      "x": 527,
-      "y": 1577,
-      "w": 386,
-      "h": 20
+      "x": 493,
+      "y": 1556,
+      "w": 454,
+      "h": 62
      },
      "position": "lower"
     },
@@ -432,14 +443,14 @@
      "position": "lower"
     },
     {
-     "ref": "b37",
-     "quote": "Subscribe",
+     "ref": "b38",
+     "quote": "Sign up with your email address to receive news and updates.",
      "kind": "text",
      "box": {
-      "x": 633,
-      "y": 5431,
-      "w": 174,
-      "h": 43
+      "x": 517,
+      "y": 5489,
+      "w": 406,
+      "h": 21
      },
      "position": "lower"
     },
@@ -454,23 +465,35 @@
       "h": 21
      },
      "position": "lower"
+    },
+    {
+     "ref": "l20",
+     "quote": "SIGN UP",
+     "kind": "link",
+     "box": {
+      "x": 1034,
+      "y": 5547,
+      "w": 134,
+      "h": 53
+     },
+     "position": "lower"
     }
    ]
   },
   "primary_cta": {
    "status": "agreed",
    "value": "learn",
-   "label": "READ OUR STORY",
+   "label": "Read our story",
    "evidence": [
     {
-     "ref": "b11",
-     "quote": "Read our story",
-     "kind": "text",
+     "ref": "l8",
+     "quote": "READ OUR STORY",
+     "kind": "link",
      "box": {
-      "x": 647,
-      "y": 851,
-      "w": 146,
-      "h": 20
+      "x": 613,
+      "y": 830,
+      "w": 214,
+      "h": 62
      },
      "position": "first_screen"
     },
@@ -485,18 +508,6 @@
       "h": 62
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "filled green 'READ OUR STORY' button centred at the bottom of the first screen; the menu Donate is only an outlined box",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
     }
    ]
   },
@@ -505,40 +516,52 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "b14",
-     "quote": "Donate to the 25 year anniversary fund",
-     "kind": "text",
-     "box": {
-      "x": 527,
-      "y": 1577,
-      "w": 386,
-      "h": 20
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l11",
-     "quote": "DONATE TO THE 25 YEAR ANNIVERSARY FUND",
+     "ref": "l5",
+     "quote": "DONATE",
      "kind": "link",
      "box": {
-      "x": 493,
-      "y": 1556,
-      "w": 454,
-      "h": 62
+      "x": 1306,
+      "y": 26,
+      "w": 114,
+      "h": 46
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "s3",
-     "note": "Instagram tiles promote a 'Triple-It' donation matching appeal ('our target has been met', 'Now you can Triple-It')",
-     "kind": "segment",
+     "ref": "b8",
+     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE",
+     "kind": "text",
      "box": {
-      "x": 0,
-      "y": 4500,
-      "w": 1440,
-      "h": 1800
+      "x": 290,
+      "y": 220,
+      "w": 861,
+      "h": 132
      },
-     "position": "lower"
+     "position": "first_screen"
+    },
+    {
+     "ref": "b8",
+     "quote": "THE CHILDREN WHO NEED US TO GO THE EXTRA MILE",
+     "kind": "text",
+     "box": {
+      "x": 290,
+      "y": 220,
+      "w": 861,
+      "h": 132
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l5",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 1306,
+      "y": 26,
+      "w": 114,
+      "h": 46
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -565,20 +588,20 @@
    "value": "video",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "full-width autoplaying background video of a boy's face, headline over it",
-     "kind": "segment",
+     "ref": "i12",
+     "note": "autoplaying background video of a smiling child, dark and cropped, with the headline over it",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": -47,
       "w": 1440,
-      "h": 900
+      "h": 642
      },
      "position": "first_screen"
     },
     {
      "ref": "i12",
-     "note": "1440x642 background video across the top of the first screen, showing a close-up of a boy's face behind the headline",
+     "note": "autoplaying background video filling the top half of the first screen behind the headline",
      "kind": "image",
      "box": {
       "x": 0,
@@ -596,7 +619,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "close-up of a young boy's face",
+     "note": "close-up of a smiling child's face in the background video",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -608,7 +631,7 @@
     },
     {
      "ref": "s0",
-     "note": "close-up of a young boy's face in the hero video, under the headline 'THE CHILDREN WHO NEED US'",
+     "note": "background video shows a close-up of a laughing child's face, centre of the hero",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -626,20 +649,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "i12",
-     "note": "background video of a boy's face",
-     "kind": "image",
+     "ref": "s0",
+     "note": "background video close-up of a smiling child",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": -47,
+      "y": 0,
       "w": 1440,
-      "h": 642
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i12",
-     "note": "hero video close-up of a boy's face",
+     "note": "hero video showing a close-up of a laughing child",
      "kind": "image",
      "box": {
       "x": 0,
@@ -651,7 +674,7 @@
     },
     {
      "ref": "i3",
-     "note": "two women, one in a green uniform, seated in a home",
+     "note": "photo of a Mentor Mother in a green shirt with a woman",
      "kind": "image",
      "box": {
       "x": 242,
@@ -663,7 +686,7 @@
     },
     {
      "ref": "i4",
-     "note": "group of young people holding certificates",
+     "note": "group photo of Future Leaders participants holding certificates",
      "kind": "image",
      "box": {
       "x": 730,
@@ -681,8 +704,20 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "s0",
+     "note": "background video close-up of a smiling child",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "i12",
-     "note": "background video of a boy",
+     "note": "hero video shows a laughing young child close up",
      "kind": "image",
      "box": {
       "x": 0,
@@ -694,31 +729,7 @@
     },
     {
      "ref": "i6",
-     "note": "two young children",
-     "kind": "image",
-     "box": {
-      "x": 730,
-      "y": 3737,
-      "w": 468,
-      "h": 349
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i12",
-     "note": "hero video shows a boy who appears about 11 or 12",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": -47,
-      "w": 1440,
-      "h": 642
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i6",
-     "note": "two small children, toddlers or pre-schoolers, in a home (Bright Start)",
+     "note": "photo of two small children sitting indoors, Bright Start",
      "kind": "image",
      "box": {
       "x": 730,
@@ -739,24 +750,25 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is an emotive close-up of a child's face in a video with a cut-off ellipsis headline; the organisation does not state its work until the text below.",
-   "Two separate programme areas (South Africa and UK refugees) presented as 'Our Work' cards, plus 'Graduated Projects' for finished programmes.",
-   "A 25th-anniversary campaign (Stardust 2026, anniversary fund) occupies the first scroll; an embedded video area appears blank in the screenshot.",
-   "Programme-cycle diagram ('cycle of saving lives') used as an explanatory graphic.",
-   "Body text includes problem statistics (70% of children in HIV-affected households) which count only as problem framing."
+   "A 25-year anniversary celebration (Stardust 2026) with its own donate-to-anniversary-fund appeal takes the first block under the intro; the embedded anniversary video is blank in s1.",
+   "A cycle diagram (the One to One cycle of saving lives) explains the programme model as a graphic; its text is legible only in the image.",
+   "A 'Graduated Projects' section keeps completed projects on the homepage with problem statistics (70% of children in HIV-affected households).",
+   "Instagram reel thumbnails serve as the social-proof and update feed; a Fundraising Regulator badge is the only credential.",
+   "The first-screen headline is a sentence fragment ending in an ellipsis, with the sense completed only by the intro paragraph below."
   ],
   "coder_b": [
-   "Large 'cycle of saving lives' infographic (i2) shows the programme model as a chain of interventions from pregnancy to government adoption; a theory-of-change diagram no code captures.",
-   "Programmes are split into current work and 'Graduated Projects', presenting finished projects as a track record.",
-   "The 25-year anniversary is a recurring hook (headline link, 'Stardust 2026' event, anniversary donation fund); anniversaries work as both an age claim and a fundraising campaign.",
-   "Two embedded YouTube videos (i13, i14) rendered as blank space in the capture, so their content could not be coded.",
-   "An embedded Instagram feed carries fundraising-campaign messaging (Triple-It matching) that appears nowhere in the page text."
+   "The page is built around a 25-year anniversary (Stardust 2026 celebrations, an anniversary video and a 'Donate to the 25 year anniversary fund' button), so organisational age doubles as a fundraising hook.",
+   "A 'Graduated Projects' section presents finished programmes (Better Together, Bright Start) alongside current ones, framing past work as handed on rather than ended.",
+   "A lifecycle diagram (i2) maps the Mentor Mother model onto stages from pregnancy to early childhood and ends in 'Government adoption and scale up', a scale-through-government theory of change no code captures.",
+   "The Instagram feed tiles carry match-campaign text ('Triple-It', 'our target has been met') that reads as a second, unlabelled donation appeal.",
+   "s1 is blank where the anniversary video (i13, y=1075) sits; coded from Images.",
+   "lead_frame coded identity: the headline 'The children who need us to go the extra mile' implies need but names no concrete problem."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

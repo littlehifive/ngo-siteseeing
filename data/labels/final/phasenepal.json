@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b10 says it works with remote Himalayan communities on health, education and livelihoods, and b22 describes flood relief.",
-   "coder_b": "Programme-delivery NGO: b10 'PHASE Nepal works with remote Himalayan Communities aiming to reduce poverty by improving Health, Education and Livelihood Opportunities'."
+   "coder_a": "Programme-delivery NGO: b10 says PHASE Nepal works with remote Himalayan communities to reduce poverty through health, education and livelihoods.",
+   "coder_b": "Programme-delivery NGO: b10 says it works with remote Himalayan communities on health, education and livelihoods, and b22 describes its flood relief work."
   }
  },
  "codes": {
@@ -76,8 +76,20 @@
    "position": "lower",
    "evidence": [
     {
+     "ref": "b19",
+     "quote": "We conduct research",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 2202,
+      "w": 644,
+      "h": 156
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b22",
-     "quote": "mobilized its team to affected communities to provide emergency relief",
+     "quote": "PHASE Nepal mobilized its team to affected communities to provide emergency relief",
      "kind": "text",
      "box": {
       "x": 120,
@@ -98,18 +110,6 @@
       "h": 156
      },
      "position": "lower"
-    },
-    {
-     "ref": "b22",
-     "quote": "PHASE Nepal mobilized its team to affected communities to provide emergency relief, assess immediate needs",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 2851,
-      "w": 536,
-      "h": 156
-     },
-     "position": "lower"
     }
    ]
   },
@@ -120,7 +120,7 @@
    "evidence": [
     {
      "ref": "b9",
-     "quote": "Nepal",
+     "quote": "Practical Help Achieving Self-Empowerment (PHASE) Nepal",
      "kind": "text",
      "box": {
       "x": 418,
@@ -131,16 +131,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b27",
-     "quote": "Bajura",
+     "ref": "b9",
+     "quote": "(PHASE) Nepal",
      "kind": "text",
      "box": {
-      "x": 802,
-      "y": 3920,
-      "w": 48,
-      "h": 20
+      "x": 418,
+      "y": 556,
+      "w": 605,
+      "h": 64
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "b10",
@@ -151,18 +151,6 @@
       "y": 924,
       "w": 758,
       "h": 52
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b22",
-     "quote": "northern and central Nepal",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 2851,
-      "w": 536,
-      "h": 156
      },
      "position": "lower"
     },
@@ -181,10 +169,17 @@
    ]
   },
   "mission_statement": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "lead_frame": {
    "status": "agreed",
@@ -384,43 +379,55 @@
   },
   "primary_audience": {
    "status": "agreed",
-   "value": "general",
+   "value": "donors",
    "evidence": [
     {
-     "ref": "b10",
-     "quote": "PHASE Nepal works with remote Himalayan Communities",
+     "ref": "l11",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 1221,
+      "y": 46,
+      "w": 99,
+      "h": 34
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b22",
+     "quote": "a dedicated flood response fund",
      "kind": "text",
      "box": {
-      "x": 331,
-      "y": 924,
-      "w": 758,
-      "h": 52
+      "x": 120,
+      "y": 2851,
+      "w": 536,
+      "h": 156
      },
      "position": "lower"
     },
     {
-     "ref": "b11",
-     "quote": "Our Work",
-     "kind": "text",
+     "ref": "l11",
+     "quote": "DONATE",
+     "kind": "link",
      "box": {
-      "x": 646,
-      "y": 1173,
-      "w": 148,
-      "h": 46
+      "x": 1221,
+      "y": 46,
+      "w": 99,
+      "h": 34
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b24",
-     "quote": "Recent Updates",
-     "kind": "text",
+     "ref": "s0",
+     "note": "first screen shows only the name over a photo; the orange Donate pill is the only button",
+     "kind": "segment",
      "box": {
-      "x": 590,
-      "y": 3190,
-      "w": 260,
-      "h": 46
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -448,7 +455,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed darkened photo of women seated in a circle on a mountainside listening to a woman holding a chart, with the organisation name overlaid",
+     "note": "full-bleed darkened photo of women sitting in a circle on a Himalayan mountainside listening to a presenter, with text overlaid",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -460,7 +467,7 @@
     },
     {
      "ref": "i16",
-     "note": "full-bleed photo of village women seated in a circle on a mountainside around a facilitator, darkened behind the title",
+     "note": "full-screen background photo behind the name and menu",
      "kind": "image",
      "box": {
       "x": 0,
@@ -478,7 +485,7 @@
    "evidence": [
     {
      "ref": "i16",
-     "note": "village women gathered in a circle in the Himalayas, facilitator at right",
+     "note": "village women and a child gathered around a health educator with a leaflet",
      "kind": "image",
      "box": {
       "x": 0,
@@ -490,7 +497,7 @@
     },
     {
      "ref": "i16",
-     "note": "group of women and a child gathered for a session led by a woman holding a picture sheet",
+     "note": "village women seated in a circle on a mountainside listening to a facilitator holding a flipchart",
      "kind": "image",
      "box": {
       "x": 0,
@@ -509,7 +516,7 @@
    "evidence": [
     {
      "ref": "i16",
-     "note": "hero photo of a circle of women with a facilitator",
+     "note": "photo of village women gathered on a mountainside",
      "kind": "image",
      "box": {
       "x": 0,
@@ -521,7 +528,7 @@
     },
     {
      "ref": "i16",
-     "note": "village women seated in a circle with a facilitator",
+     "note": "women in a group session on a Himalayan hillside",
      "kind": "image",
      "box": {
       "x": 0,
@@ -533,7 +540,7 @@
     },
     {
      "ref": "i5",
-     "note": "woman in a field holding tomatoes",
+     "note": "woman holding harvested tomatoes in a garden",
      "kind": "image",
      "box": {
       "x": 913,
@@ -552,7 +559,7 @@
    "evidence": [
     {
      "ref": "i4",
-     "note": "photo of a group of smiling schoolchildren with backpacks in the Our Work row",
+     "note": "photo of a group of smiling schoolchildren with backpacks",
      "kind": "image",
      "box": {
       "x": 547,
@@ -564,7 +571,7 @@
     },
     {
      "ref": "i16",
-     "note": "small child with pigtails standing among the seated women, centre of the hero",
+     "note": "small girl with pigtails standing in the middle of the women's circle",
      "kind": "image",
      "box": {
       "x": 0,
@@ -575,20 +582,8 @@
      "position": "first_screen"
     },
     {
-     "ref": "i3",
-     "note": "infant lying on a weighing scale",
-     "kind": "image",
-     "box": {
-      "x": 180,
-      "y": 1319,
-      "w": 347,
-      "h": 297
-     },
-     "position": "lower"
-    },
-    {
      "ref": "i4",
-     "note": "schoolchildren seated with new school bags",
+     "note": "young schoolchildren sitting with new school bags",
      "kind": "image",
      "box": {
       "x": 547,
@@ -609,24 +604,24 @@
  },
  "observations": {
   "coder_a": [
-   "First screen has no headline beyond the organisation name and no hero button; the only action on screen is the orange Donate button in the menu.",
-   "Pull quote that works as a description of the organisation ('PHASE Nepal works with remote Himalayan Communities aiming to reduce poverty') sits just below the first screen and is not framed as a mission.",
-   "Emergency flash-flood response (2026) gets a full section and the last news carousel slot, with a dedicated flood response fund mentioned in text but no appeal button.",
-   "A Project Locations section shows district maps and names five districts instead of giving a place count.",
-   "A Research Programme section is given the same weight as the three service areas, framed as evidence-based working."
+   "The first screen is a photo with only the organisation's expanded name; the substantive description of the work appears only in a quote block just below the fold.",
+   "'Project Locations' shows district maps with project areas marked and completed projects, a place signal without counts.",
+   "A flood-response section and slider in 2026 shows an emergency appeal lodged within a development NGO page, with a donation fund mentioned.",
+   "The quote-style statement (with doubled opening quote marks) works as the mission line but has no framing word, so mission_statement is false.",
+   "A research programme gets a full-width section with a claim to work 'based on the evidence', which is the organisation's own research, not external evidence."
   ],
   "coder_b": [
-   "The first screen holds only the organisation's spelled-out name over a photo; the one descriptive line sits just below the fold, styled as a quote (with doubled quotation marks) but unattributed.",
-   "A 'Project Locations' section shows a Nepal map with highlighted districts and district-level project maps: places shown as maps rather than counts.",
-   "A Research Programme section says the organisation conducts its own research 'to ensure interventions are effective'; internal research was not coded as ev_external.",
-   "A current crisis response (2026 flash floods) gets its own feature and the news carousel, with mention of a dedicated flood response fund but no fund-specific donation button.",
-   "The only donation route is a header button to a GlobalGiving page; Nepal appears in the organisation's name on the first screen, which was not coded as says_where."
+   "'Project Locations' shows maps of Nepal with project districts shaded and five district names; places are shown by mapping rather than counting.",
+   "A 'Research Programme' section presents the NGO as evidence-driven ('We are committed to working based on the evidence'), describing its own research rather than external evaluation.",
+   "The flood relief section is the most current content and mentions a dedicated flood response fund, but its only button is 'Read More'; the donate link goes off-site to GlobalGiving.",
+   "The organisation's statement is set as a pull-quote with a quotation-mark graphic, though it is the NGO describing itself, not a person speaking.",
+   "Footer phone links point to web.archive.org copies, which suggests the site was rebuilt from an archive."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

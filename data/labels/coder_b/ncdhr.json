@@ -1,0 +1,98 @@
+{
+  "site_id": "ncdhr",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Dalit rights advocacy campaign: b15 says it works to end caste-based discrimination and spread awareness of Dalit rights across 15 Indian states."},
+  "codes": {
+    "headline": {"value": null, "evidence": []},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header banner reads 'National Campaign on Dalit Human Rights': names Dalits as the people it speaks for"},
+      {"ref": "b14", "quote": "What we do for Dalit Rights?"},
+      {"ref": "b19", "quote": "to hold the State accountable for all Human Rights violations committed against Dalits"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "works to spread awareness about Dalit issues and rights"},
+      {"ref": "b18", "quote": "to bring international attention and media coverage to Dalit rights"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "It works in 15 states all over India"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [
+      {"ref": "s0", "note": "organisation name in a large red banner above a background video of a sketched portrait of Dr Ambedkar; no other message"}
+    ]},
+    "claim_reach": {"present": true, "value": "People Impacted 206400", "evidence": [
+      {"ref": "b10", "quote": "People Impacted 206400"}
+    ]},
+    "claim_places": {"present": true, "value": "It works in 15 states all over India", "evidence": [
+      {"ref": "b15", "quote": "It works in 15 states all over India"}
+    ]},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "was founded in 1998"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Total Volunteers 217"}
+    ]},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "Successful projects 1043"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b45", "quote": "Our Trusted Media Partners"},
+      {"ref": "i6", "note": "row of media outlet logos (Indian Express, Mint, The Wire, Dainik Jagran, Dainik Bhaskar, News18) presented as partners"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l9", "quote": "Donate now"},
+      {"ref": "b49", "quote": "Help us by DONATING."},
+      {"ref": "l13", "quote": "DONATE NOW"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "l10", "quote": "BECOME A VOLUNTEER Join us now"},
+      {"ref": "b51", "quote": "BECOME A VOLUNTEER AND HELP KEEP HAPPY SMILES EVERYWHERE"}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [
+      {"ref": "s0", "note": "first screen shows only the banner, the menu and a background video with no button or play control"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "name banner, generic menu and an Ambedkar video; no first-screen ask or service offer"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "video", "evidence": [
+      {"ref": "i12", "note": "full-width autoplaying YouTube video filling the first screen below the menu"}
+    ]},
+    "hero_subject": {"value": "officials", "evidence": [
+      {"ref": "s0", "note": "sketched portrait of Dr B. R. Ambedkar, the Dalit political leader, fills the video frame"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header banner includes a portrait of Dr Ambedkar at top left"},
+      {"ref": "i12", "note": "video shows a sketched portrait of Dr Ambedkar"},
+      {"ref": "i4", "note": "photo of villagers gathered around a map on the ground"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "photo of a craftsman at work with a young child standing at right"},
+      {"ref": "i5", "note": "photo of a young boy sitting by a stove"},
+      {"ref": "i15", "note": "background photo of a smiling boy of about ten holding sugarcane"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The org name sits only in a logo banner (image) and no text block appears on the first screen, so headline is null; the banner text is by far the largest type a visitor sees.",
+    "A 'STATS' panel lists crime rates against Dalits (one crime every 18 minutes, 3 Dalit women raped every day), framing the problem in numbers beside the mission text; a pie chart labelled Literacy, Health, Safety has no figures.",
+    "'The objectives of NCDHR are:' introduces a list of aims, but 'objectives' is not a listed framing word, so mission_statement is false.",
+    "Media outlets (Indian Express, The Wire, News18) are labelled 'Our Trusted Media Partners' and coded as partner_logos under the codebook rule, though they may in fact be coverage.",
+    "Dr Ambedkar's image appears twice on the first screen (header portrait and the hero video), using a historical icon rather than people served as the visual anchor.",
+    "Page shows template residue ('[/vc_column_inner][/vc_column_inner]') and every main menu item except COVID-19 points to '/', suggesting an under-maintained site."
+  ]
+}

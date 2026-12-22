@@ -1,22 +1,18 @@
 {
- "site_id": "kakenyasdream",
- "model": "Claude Sonnet",
- "decisions": {
-  "headline": {
-   "choice": "B",
-   "reason": "b16 is the largest text on the first screen (s0 hero has only buttons) so it is the headline."
-  },
-  "ev_story": {
-   "choice": "A",
-   "reason": "i22 is a stock phone mockup whose 'Student Spotlight' text is illegible in s3, and 'Read their stories' is generic."
-  },
-  "ev_activity_numbers": {
-   "choice": "B",
-   "reason": "b36 'Internet Access to 34 Rural Schools' is a count of facilities served."
-  },
-  "leadership": {
-   "choice": "A",
-   "reason": "The founder's name and title in i22 are tiny and illegible in the decorative mockup (s3), and no leadership link exists."
+  "site_id": "kakenyasdream",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_age": {
+      "choice": "B",
+      "reason": "'girls supported to receive a quality education since 2009' (b19) is a cumulative counter, a reporting period, not a stated founding year or duration."
+    },
+    "ev_story": {
+      "choice": "A",
+      "reason": "The subscribe-banner phone screen (s3) shows a named 'Student Spotlight: Jackline Kantai' with a student photo, a named individual's story."
+    },
+    "ev_activity_numbers": {
+      "choice": "B",
+      "reason": "'Kakenya's Dream Brings Internet Access to 34 Rural Schools' (b36) counts facilities equipped, an activity number."
+    }
   }
- }
 }

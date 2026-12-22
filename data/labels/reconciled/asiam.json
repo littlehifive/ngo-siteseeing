@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Autism charity running advice, support programmes and advocacy: b27 says it runs support programmes and an information line."
+   "reason": "Autism charity delivering advice, support programmes and advocacy: b27 says it runs child, family and adult support programmes and makes policy submissions.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery and advocacy charity: b27 says it runs child, family and adult support programmes and does policy work for Autistic people in Ireland."
+   "reason": "Programme-delivery and advocacy charity: b12 'AsIAm is Ireland’s Autism charity' providing advice, support programmes and policy work for Autistic people.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -30,6 +32,20 @@
        "y": 303,
        "w": 386,
        "h": 179
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "As I Am",
+      "valid": true,
+      "kind": "text",
+      "y": 481,
+      "box": {
+       "x": 251,
+       "y": 481,
+       "w": 339,
+       "h": 175
       },
       "position": "first_screen"
      }
@@ -167,7 +183,7 @@
      },
      {
       "ref": "b27",
-      "quote": "We run Child and Family support programmes as well as Adult Support and Wellbeing programmes",
+      "quote": "We advocate for our community by raising awareness of Autism and providing training and",
       "valid": true,
       "kind": "text",
       "y": 2155,
@@ -176,6 +192,20 @@
        "y": 2155,
        "w": 410,
        "h": 852
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b43",
+      "quote": "AsIAm’s Autism ID Card is a useful tool for Autistic people of all ages",
+      "valid": true,
+      "kind": "text",
+      "y": 4958,
+      "box": {
+       "x": 730,
+       "y": 4958,
+       "w": 459,
+       "h": 160
       },
       "position": "lower"
      }
@@ -192,16 +222,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b1",
-      "quote": "Ireland's Autism Charity",
+      "ref": "b12",
+      "quote": "Ireland’s Autism charity",
       "valid": true,
       "kind": "text",
-      "y": 11,
+      "y": 693,
       "box": {
-       "x": 191,
-       "y": 11,
-       "w": 179,
-       "h": 17
+       "x": 120,
+       "y": 693,
+       "w": 586,
+       "h": 141
       },
       "position": "first_screen"
      }
@@ -228,7 +258,7 @@
      },
      {
       "ref": "b12",
-      "quote": "make Irish society a more inclusive and accepting place",
+      "quote": "AsIAm is Ireland’s Autism charity",
       "valid": true,
       "kind": "text",
       "y": 693,
@@ -270,26 +300,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "AsIAm is Ireland’s Autism charity",
-      "valid": true,
-      "kind": "text",
-      "y": 693,
-      "box": {
-       "x": 120,
-       "y": 693,
-       "w": 586,
-       "h": 141
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "identity"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "b10",
       "quote": "Learn...",
       "valid": true,
@@ -304,8 +314,46 @@
       "position": "first_screen"
      },
      {
+      "ref": "b11",
+      "quote": "As I Am",
+      "valid": true,
+      "kind": "text",
+      "y": 481,
+      "box": {
+       "x": 251,
+       "y": 481,
+       "w": 339,
+       "h": 175
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Learn... As I Am",
+      "span": [
+       "b10",
+       "b11"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 303,
+      "box": {
+       "x": 176,
+       "y": 303,
+       "w": 414,
+       "h": 353
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b12",
-      "quote": "AsIAm is Ireland’s Autism charity.",
+      "quote": "AsIAm is Ireland’s Autism charity",
       "valid": true,
       "kind": "text",
       "y": 693,
@@ -647,20 +695,6 @@
        "h": 80
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l16",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "link",
-      "y": 3641,
-      "box": {
-       "x": 250,
-       "y": 3641,
-       "w": 462,
-       "h": 80
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -723,20 +757,6 @@
        "y": 3641,
        "w": 462,
        "h": 80
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l52",
-      "quote": "Fundraise",
-      "valid": true,
-      "kind": "link",
-      "y": 8229,
-      "box": {
-       "x": 730,
-       "y": 8229,
-       "w": 220,
-       "h": 33
       },
       "position": "lower"
      }
@@ -850,7 +870,7 @@
      },
      {
       "ref": "s0",
-      "note": "large green floating 'Donate' pill button bottom right; the hero itself has no button",
+      "note": "large green 'Donate' pill button bottom right; the hero itself has no button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -875,32 +895,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "How Can We Help?",
+      "ref": "b12",
+      "quote": "advice, resources, and guidance",
       "valid": true,
       "kind": "text",
-      "y": 1054,
+      "y": 693,
       "box": {
-       "x": 545,
-       "y": 1054,
-       "w": 351,
-       "h": 58
+       "x": 120,
+       "y": 693,
+       "w": 586,
+       "h": 141
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b15",
-      "quote": "Autistic Adult",
+      "ref": "b4",
+      "quote": "Advice & Guidance",
       "valid": true,
       "kind": "text",
-      "y": 1360,
+      "y": 104,
       "box": {
-       "x": 299,
-       "y": 1360,
-       "w": 123,
-       "h": 21
+       "x": 469,
+       "y": 104,
+       "w": 169,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -909,32 +929,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "How Can We Help?",
+      "ref": "l1",
+      "quote": "Contact Our Autism Information Line Monday - Thursday 10am to 3pm",
       "valid": true,
-      "kind": "text",
-      "y": 1054,
+      "kind": "link",
+      "y": 10,
       "box": {
-       "x": 545,
-       "y": 1054,
-       "w": 351,
-       "h": 58
+       "x": 497,
+       "y": 10,
+       "w": 514,
+       "h": 20
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b54",
-      "quote": "How can I tell if my child is Autistic?",
+      "ref": "l4",
+      "quote": "ADVICE & GUIDANCE",
       "valid": true,
-      "kind": "text",
-      "y": 6587,
+      "kind": "link",
+      "y": 91,
       "box": {
-       "x": 274,
-       "y": 6587,
-       "w": 354,
-       "h": 24
+       "x": 459,
+       "y": 91,
+       "w": 210,
+       "h": 41
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "service_users"
@@ -979,19 +999,49 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b89",
+      "quote": "Governance",
+      "valid": true,
+      "kind": "text",
+      "y": 8301,
+      "box": {
+       "x": 970,
+       "y": 8301,
+       "w": 83,
+       "h": 17
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l59",
+      "quote": "Governance",
+      "valid": true,
+      "kind": "link",
+      "y": 8295,
+      "box": {
+       "x": 970,
+       "y": 8295,
+       "w": 220,
+       "h": 33
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
@@ -999,27 +1049,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hand-lettered pill shapes reading Learn... As I Am, heart and book line drawings on cream background",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "illustration"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "hand-lettered headline in purple and orange pill shapes on a beige field, with faint white line-art doodles (book, hand) and a heart icon; no photo",
+      "note": "hand-lettered slogan bubbles on cream background with doodles, no photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1034,7 +1064,28 @@
     ],
     "value": "text"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hand-lettered 'Learn... As I Am' in coloured pills with a heart icon and faint doodles on a beige field; no photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "agreed",
+   "value": "text"
   },
   "hero_subject": {
    "coder_a": {
@@ -1042,7 +1093,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "type and doodle graphics, no photo",
+      "note": "coloured speech-bubble type and heart icon",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1062,7 +1113,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "type in coloured pills plus heart and book line icons",
+      "note": "type in coloured pill shapes, heart icon, outline drawings of a book and a hand",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1086,7 +1137,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "photo of a woman drawing with a young boy",
+      "note": "mother and young boy drawing together",
       "valid": true,
       "kind": "image",
       "y": 2044,
@@ -1107,7 +1158,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "photo of a woman drawing with a young boy, About Us section",
+      "note": "photo of a woman and a young boy drawing with coloured pencils, About Us section",
       "valid": true,
       "kind": "image",
       "y": 2044,
@@ -1132,20 +1183,6 @@
        "h": 428
       },
       "position": "lower"
-     },
-     {
-      "ref": "i14",
-      "note": "news photo of a woman beside the AsIAm logo",
-      "valid": true,
-      "kind": "image",
-      "y": 5548,
-      "box": {
-       "x": 588,
-       "y": 5548,
-       "w": 280,
-       "h": 187
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1161,7 +1198,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "young boy colouring with a woman",
+      "note": "young boy drawing with his mother",
       "valid": true,
       "kind": "image",
       "y": 2044,
@@ -1182,7 +1219,7 @@
     "evidence": [
      {
       "ref": "i8",
-      "note": "boy of about 4 drawing with a woman",
+      "note": "young boy, about 4, drawing with a woman",
       "valid": true,
       "kind": "image",
       "y": 2044,
@@ -1196,7 +1233,7 @@
      },
      {
       "ref": "i26",
-      "note": "toddlers and young children seated on the floor",
+      "note": "toddlers and preschool children smiling",
       "valid": true,
       "kind": "image",
       "y": 3414,
@@ -1236,23 +1273,23 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is pure playful lettering (Learn... As I Am) with no photo; the brand's hand-drawn style carries the identity.",
-   "Audience routing on the homepage: four 'I am an autistic adult / parent / organisation / employer' tiles.",
-   "Phone line hours (Autism Information Line) are shown in the top bar, a service-access signal.",
-   "Only statistic is a problem stat in a speech bubble (1 in 20 school-going children are Autistic).",
-   "Events widget shows 'No items found', and the resource library promotes multilingual (Mandarin, Ukrainian) booklets."
+   "Audience self-selection tiles ('I Am An... Autistic Adult / Parent / Organisation / Employer') act as a navigation device by who the visitor is.",
+   "Information line hours are in the top bar; practical help (FAQs, resources in Mandarin and Ukrainian, ID card) takes more space than fundraising.",
+   "Autistic-led governance is stated in the About text; a stat about prevalence (1 in 20 school children) sits in a speech bubble.",
+   "Playful hand-lettered typography and bright colour bubbles as brand voice; hero has no photograph.",
+   "Upcoming Events block displays 'No items found.' on the live page."
   ],
   "coder_b": [
-   "Audience-routing block 'How Can We Help? I Am An... Autistic Adult / Parent / Organisation / Employer' sends each visitor type to a different service page; no code captures self-selection by visitor type.",
-   "An FAQ accordion on diagnosis and daily life, an Autism ID Card application and a multilingual resource library make the homepage a service portal more than a fundraising page.",
-   "The CEO appointment and founder farewell appear only as news teasers, so leadership is coded false although both leaders are named on the page.",
-   "Footer shows a 'Charities Institute Ireland 2026 Member' badge; I treated sector-body membership as neither a rating nor a partner logo.",
-   "Prevalence statistic '1 in 20 school-going children in Ireland are Autistic' in a speech bubble frames the cause without being a reach claim.",
-   "Values listed as six coloured pills (Supportive, Confident, Proactive...) under About Us."
+   "A 'How Can We Help? I Am An...' row routes visitors by who they are (Autistic adult, parent, organisation, employer), so the page works as a service directory.",
+   "The organisation describes itself as Autistic-led and uses identity-first language ('Autistic people', capitalised) throughout.",
+   "A row of brand-value pills (Supportive, Confident, Proactive, Reliable, Personable, Informative) stands in for a mission statement.",
+   "The 'Upcoming Events' module shows 'No items found.', an empty block high on the page.",
+   "Resources are offered in Mandarin and Ukrainian, aimed at migrant and refugee families; policy positions (Budget 2027, EPSEN Act) appear only as news items.",
+   "The footer shows a Charities Institute Ireland member badge, a membership mark, not a rating."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

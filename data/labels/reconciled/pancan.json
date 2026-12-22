@@ -1,0 +1,1329 @@
+{
+ "site_id": "pancan",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Patient-support, research-funding and advocacy nonprofit: b25 states its mission around pancreatic cancer research, community and patient advocacy.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Patient-support and advocacy charity: b13 offers free personalised Patient Services and b25 says it advances research, builds community and advocates for pancreatic cancer patients.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [],
+    "value": null
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide text drawn in the image at upper left, partly overlapped by the donation pop-up but legible",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Registration for PanCAN PURPLESTRIDE is Open!",
+    "value_supported": true
+   },
+   "status": "dispute"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "everyone impacted by pancreatic cancer",
+      "valid": true,
+      "kind": "text",
+      "y": 1218,
+      "box": {
+       "x": 150,
+       "y": 1218,
+       "w": 636,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "improve the lives of everyone impacted by pancreatic cancer",
+      "valid": true,
+      "kind": "text",
+      "y": 1218,
+      "box": {
+       "x": 150,
+       "y": 1218,
+       "w": 636,
+       "h": 82
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b59",
+      "quote": "Patient & Caregiver Services",
+      "valid": true,
+      "kind": "text",
+      "y": 3312,
+      "box": {
+       "x": 150,
+       "y": 3312,
+       "w": 175,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Contact PanCAN Patient Services for free, in-depth and personalized resources and information on pancreatic cancer.",
+      "valid": true,
+      "kind": "text",
+      "y": 542,
+      "box": {
+       "x": 150,
+       "y": 542,
+       "w": 548,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Contact PanCAN Patient Services for free, in-depth and personalized resources and information on pancreatic cancer.",
+      "valid": true,
+      "kind": "text",
+      "y": 542,
+      "box": {
+       "x": 150,
+       "y": 542,
+       "w": 548,
+       "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "Free Educational Packet",
+      "valid": true,
+      "kind": "text",
+      "y": 587,
+      "box": {
+       "x": 1136,
+       "y": 587,
+       "w": 152,
+       "h": 19
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "Affiliate Chair, Michigan Affiliate",
+      "valid": true,
+      "kind": "text",
+      "y": 1802,
+      "box": {
+       "x": 540,
+       "y": 1802,
+       "w": 344,
+       "h": 55
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "Affiliate Chair, Michigan Affiliate",
+      "valid": true,
+      "kind": "text",
+      "y": 1802,
+      "box": {
+       "x": 540,
+       "y": 1802,
+       "w": 344,
+       "h": 55
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "Our mission is to take bold action to improve the lives of everyone impacted by pancreatic cancer",
+      "valid": true,
+      "kind": "text",
+      "y": 1218,
+      "box": {
+       "x": 150,
+       "y": 1218,
+       "w": 636,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "Our mission is to take bold action to improve the lives of everyone impacted by pancreatic cancer",
+      "valid": true,
+      "kind": "text",
+      "y": 1218,
+      "box": {
+       "x": 150,
+       "y": 1218,
+       "w": 636,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide behind the pop-up: 'Registration for PanCAN PURPLESTRIDE is Open!' with a Register Now button; the pop-up covers under half the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide behind the pop-up invites visitors to register for the PurpleStride walk: 'Join us at the ultimate walk to end pancreatic cancer', REGISTER NOW",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "For more than two decades",
+      "valid": true,
+      "kind": "text",
+      "y": 1102,
+      "box": {
+       "x": 150,
+       "y": 1102,
+       "w": 623,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "For more than two decades",
+      "valid": true,
+      "kind": "text",
+      "y": 1102,
+      "box": {
+       "x": 150,
+       "y": 1102,
+       "w": 623,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i30",
+      "note": "Charity Navigator four-star rating badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 3415,
+      "box": {
+       "x": 270,
+       "y": 3415,
+       "w": 90,
+       "h": 90
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i29",
+      "note": "Candid Platinum Transparency 2026 seal in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 3414,
+      "box": {
+       "x": 150,
+       "y": 3414,
+       "w": 90,
+       "h": 90
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i29",
+      "note": "Candid Platinum Transparency 2026 seal in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 3414,
+      "box": {
+       "x": 150,
+       "y": 3414,
+       "w": 90,
+       "h": 90
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i30",
+      "note": "Charity Navigator four-star rating badge",
+      "valid": true,
+      "kind": "image",
+      "y": 3415,
+      "box": {
+       "x": 270,
+       "y": 3415,
+       "w": 90,
+       "h": 90
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "pop-up with a Give Now button: 3X Your Impact, $100,000 Challenge Gift; also a Donate Now menu button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l11",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 76,
+      "box": {
+       "x": 1033,
+       "y": 76,
+       "w": 190,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 76,
+      "box": {
+       "x": 1033,
+       "y": 76,
+       "w": 190,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "centre pop-up '3X YOUR IMPACT TO FIGHT PANCREATIC CANCER, $100,000 Challenge Gift' with a GIVE NOW button, and a 'Bradford Z. donated $80' notification with a Donate button at lower left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l62",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 2579,
+      "box": {
+       "x": 833,
+       "y": 2579,
+       "w": 215,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l91",
+      "quote": "Be an Advocate",
+      "valid": true,
+      "kind": "link",
+      "y": 3294,
+      "box": {
+       "x": 571,
+       "y": 3294,
+       "w": 97,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i17",
+      "note": "news card graphic: Speak up. Stand together. Contact Congress.",
+      "valid": true,
+      "kind": "image",
+      "y": 1575,
+      "box": {
+       "x": 150,
+       "y": 1575,
+       "w": 360,
+       "h": 221
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l91",
+      "quote": "Be an Advocate",
+      "valid": true,
+      "kind": "link",
+      "y": 3294,
+      "box": {
+       "x": 571,
+       "y": 3294,
+       "w": 97,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l12",
+      "quote": "PURPLESTRIDE",
+      "valid": true,
+      "kind": "link",
+      "y": 76,
+      "box": {
+       "x": 1233,
+       "y": 76,
+       "w": 190,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l93",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 3336,
+      "box": {
+       "x": 571,
+       "y": 3336,
+       "w": 60,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide: 'Join us at the ultimate walk to end pancreatic cancer in communities nationwide' with a REGISTER NOW button for the PurpleStride fundraising walk",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l93",
+      "quote": "Volunteer",
+      "valid": true,
+      "kind": "link",
+      "y": 3336,
+      "box": {
+       "x": 571,
+       "y": 3336,
+       "w": 60,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l89",
+      "quote": "Donate & Fundraise",
+      "valid": true,
+      "kind": "link",
+      "y": 3252,
+      "box": {
+       "x": 571,
+       "y": 3252,
+       "w": 121,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "Get Our Latest News!",
+      "valid": true,
+      "kind": "text",
+      "y": 2824,
+      "box": {
+       "x": 930,
+       "y": 2824,
+       "w": 279,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b78",
+      "quote": "Get Our Latest News!",
+      "valid": true,
+      "kind": "text",
+      "y": 2824,
+      "box": {
+       "x": 930,
+       "y": 2824,
+       "w": 279,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "grey Register Now button under the PurpleStride hero text, left of the pop-up",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "REGISTER NOW"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "hero ps text",
+      "valid": true,
+      "kind": "link",
+      "y": 164,
+      "box": {
+       "x": 165,
+       "y": 164,
+       "w": 540,
+       "h": 301
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "REGISTER NOW button in the hero slide, linking to PurpleStride walk registration; the pop-up covers well under half the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "REGISTER NOW"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "REGISTER NOW"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Contact PanCAN Patient Services",
+      "valid": true,
+      "kind": "text",
+      "y": 542,
+      "box": {
+       "x": 150,
+       "y": 542,
+       "w": 548,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Contact PanCAN Patient Services",
+      "valid": true,
+      "kind": "text",
+      "y": 542,
+      "box": {
+       "x": 150,
+       "y": 542,
+       "w": 548,
+       "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l6",
+      "quote": "FACING PANCREATIC CANCER",
+      "valid": true,
+      "kind": "link",
+      "y": 62,
+      "box": {
+       "x": 126,
+       "y": 62,
+       "w": 280,
+       "h": 80
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l97",
+      "quote": "Reports & Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 3291,
+      "box": {
+       "x": 751,
+       "y": 3291,
+       "w": 128,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l97",
+      "quote": "Reports & Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 3291,
+      "box": {
+       "x": 751,
+       "y": 3291,
+       "w": 128,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slider with left and right arrows at the edges",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slider with Previous and Next arrows at the left and right edges",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two smiling women in purple PurpleStride T-shirts and visors on the right half of the slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i33",
+      "note": "two smiling women in purple PurpleStride walk shirts and caps",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 400
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "status": "agreed",
+   "value": "supporters"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "photo of two women in PurpleStride shirts in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i33",
+      "note": "hero background photo of two women at the PurpleStride walk",
+      "valid": true,
+      "kind": "image",
+      "y": 114,
+      "box": {
+       "x": 0,
+       "y": 114,
+       "w": 1440,
+       "h": 400
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i18",
+      "note": "news card photo of three women at an event",
+      "valid": true,
+      "kind": "image",
+      "y": 1575,
+      "box": {
+       "x": 540,
+       "y": 1575,
+       "w": 360,
+       "h": 221
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "A donation pop-up (3X Your Impact, $100,000 Challenge Gift) and a live donor toast ('Bradford Z. donated $80') overlay the first screen; the pop-up covers under half of it, so hero and CTA were coded from the slide behind.",
+   "Headline set to null: the hero text is drawn in an image behind the pop-up and no block holds it (pop-up rule); a coder reading the headline rule alone might code the PurpleStride slide text.",
+   "A year-end giving block with preset amounts ($50 to $250) and a mailing address for donations sits low on the page.",
+   "A patient-services strip (phone line, contact form, free educational packet) is offered directly under the hero, ahead of any donation content.",
+   "Mixed audience: patients and caregivers in the first screen, donors and walkers in the pop-up and hero."
+  ],
+  "coder_b": [
+   "Two giving prompts sit on top of the first screen: a matched-gift pop-up ('3X your impact', $100,000 challenge gift) and a live 'Bradford Z. donated $80' social-proof notification.",
+   "The first screen doubles as a health-information portal: a disease statistic ('67,000 Americans will be diagnosed') with quick links to symptoms and a risk check.",
+   "The donation band stresses independence from the state: 'PanCAN receives no government support and relies on the generosity of donors'.",
+   "A video library of expert talks (nutrition, clinical trials, earlier detection, awareness in the Black community) gives the homepage an educational role.",
+   "The hero headline is drawn in an image and partly overlapped by the pop-up; it was copied from s0 because it stays legible, though the pop-up rule could be read as making it null."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

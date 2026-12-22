@@ -1,291 +1,50 @@
 {
- "site_id": "naammh",
- "coder": "coder_a",
- "model": "Claude Sonnet",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Programme-delivery NGO: b16 says it works on drought, water projects and farmer education in Maharashtra."
- },
- "codes": {
-  "headline": {
-   "value": "Blaming droughts won't help ...",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Blaming droughts won't help ..."
-    }
-   ]
+  "site_id": "naammh",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b16 says it educates farmers and revives canals and water projects for drought-hit farmers in Maharashtra."},
+  "codes": {
+    "headline": {"value": "Blaming droughts won't help ...", "evidence": [{"ref": "b13", "quote": "Blaming droughts won't help"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "agonising voices of farmers in Maharashtra"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b16", "quote": "educating farmers, restoring balance in the use of stored and ground water, reviving existing canals and abandoned water projects"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "farmers in Maharashtra"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b98", "quote": "We aim to facilitate development in deprived villages and add happiness to the lives of people across the nation"}]},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b13", "quote": "Blaming droughts won't help"}, {"ref": "s0", "note": "hero photo of farmers working a field at sunset under the headline"}]},
+    "claim_reach": {"present": true, "value": "12169522 Farmers Benefitted", "evidence": [{"ref": "b31", "quote": "12169522"}, {"ref": "b30", "quote": "Farmers Benefitted"}]},
+    "claim_places": {"present": true, "value": "2187 Villages", "evidence": [{"ref": "b64", "quote": "2187 Villages"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b16", "quote": "in September 2015"}]},
+    "claim_money": {"present": true, "value": "Army Martyrs Financial Aid 102 Lakhs", "evidence": [{"ref": "b38", "quote": "Financial Aid"}, {"ref": "b39", "quote": "102"}]},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b78", "quote": "The surrounding villages now have sufficient water for irrigation, throughout the year."}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "b93", "quote": "I am a very poor farmer owning only two acres of land"}, {"ref": "b94", "quote": "Sandip Tatyasaheb Kakade, Kutubkheda, Aurangabad"}]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b43", "quote": "393075"}, {"ref": "b72", "quote": "385 farm ponds constructed in 77 village."}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b88", "quote": "Our Partners"}, {"ref": "i21", "note": "grid of eight partner logos (SMDF, Travlex, Persistent, Yazaki, BASF and others)"}]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "b11", "quote": "DONATE"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l6", "quote": "CONTRIBUTE"}, {"ref": "b87", "quote": "Volunteer"}]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "evidence": [{"ref": "s0", "note": "hero has only the headline over a photo and no button; menu items are all styled alike"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b84", "quote": "Be A Part Of NAAM Foundation"}, {"ref": "b11", "quote": "DONATE"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "b16", "quote": "spearheaded by Nana Patekar and Makarand Anaspure"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i3", "note": "full-width banner photo of three farm workers bent over a crop field at sunset"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "farmers working in a field, filling the banner"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "farm workers in a field"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i13", "note": "Pilot Projects tile showing rows of children eating a meal"}]},
+    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b93", "quote": "I am a very poor farmer owning only two acres of land"}, {"ref": "b94", "quote": "Sandip Tatyasaheb Kakade"}]}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "farmers in Maharashtra"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "educating farmers, restoring balance in the use of stored and ground water, reviving existing canals and abandoned water projects"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "farmers in Maharashtra"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "problem",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Blaming droughts won't help ..."
-    },
-    {
-     "ref": "b16",
-     "quote": "devastating drought conditions"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b31",
-     "quote": "12169522"
-    }
-   ],
-   "value": "12169522 Farmers Benefitted"
-  },
-  "claim_places": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b66",
-     "quote": "2187 Villages"
-    }
-   ],
-   "value": "2187 Villages"
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "in September 2015"
-    }
-   ],
-   "value": "Since September 2015"
-  },
-  "claim_money": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b39",
-     "quote": "102"
-    }
-   ],
-   "value": "Army Martyrs Financial Aid 102 Lakhs"
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b80",
-     "quote": "The surrounding villages now have sufficient water for irrigation, throughout the year."
-    }
-   ]
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b96",
-     "quote": "Sandip Tatyasaheb Kakade, Kutubkheda, Aurangabad"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b43",
-     "quote": "393075"
-    },
-    {
-     "ref": "b74",
-     "quote": "385 farm ponds constructed in 77 village."
-    }
-   ]
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b90",
-     "quote": "Our Partners"
-    },
-    {
-     "ref": "i23",
-     "note": "MGM University logo in partner wall"
-    }
-   ]
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l9",
-     "quote": "DONATE"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b89",
-     "quote": "Volunteer"
-    }
-   ]
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "primary_cta": {
-   "value": "none",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "No button in the hero; only the nav and a headline over a photo"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b86",
-     "quote": "Be A Part Of NAAM Foundation"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "spearheaded by Nana Patekar and Makarand Anaspure"
-    }
-   ]
-  },
-  "hero_media": {
-   "value": "photo",
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "Full-width banner photo of farmers working a field at sunset with headline over it"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "three farmers bending over crops"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "farmers working in a field"
-    },
-    {
-     "ref": "i12",
-     "note": "patient being examined"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i15",
-     "note": "children seated at a long table eating, pilot projects"
-    }
-   ]
-  },
-  "beneficiary_voice": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b95",
-     "quote": "I am a very poor farmer owning only two acres of land"
-    }
-   ]
-  }
- },
- "observations": [
-  "Founded by film actor Nana Patekar and Makarand Anaspure; celebrity founders are named in the first intro paragraph as the origin story.",
-  "Contribution tiles are split by donor type (Individuals, Corporates, Volunteer), with a corporate partner logo wall of 16 companies.",
-  "Impact counters mix very large raw numbers (12,169,522 farmers, 393,075 trees) with Indian units (lakhs) and no explanation.",
-  "Marathi slogan 'Naam kari kaam' appears over a large empty block; video block and Latest Update cards render blank in the capture.",
-  "Welfare programmes beyond water: mass marriages, widow welfare, army martyrs' families, disaster relief, shown as project cards.",
-  "Hero text is repeated (small and large 'Blaming droughts won't help ...') and incomplete, ending in an ellipsis."
- ]
+  "observations": [
+    "Impact is shown as a six-column counter strip (farmers, families, army martyrs' aid, trees, students, widows) plus a separate water-conservation panel with silt volumes and dumper counts, all in Indian digit grouping.",
+    "Programme list includes 'Army Welfare' and 'Army Martyrs' financial aid, a beneficiary group beyond farmers that no code distinguishes.",
+    "The 'Our Latest Update' news section renders as four empty cards in the screenshot.",
+    "Founders are two celebrities (named in the intro paragraph); no code captures celebrity-founded status.",
+    "Hero headline repeats twice (small and large) and is an unfinished sentence ending in an ellipsis."
+  ]
 }

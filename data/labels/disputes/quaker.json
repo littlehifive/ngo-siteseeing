@@ -1,0 +1,51 @@
+{
+ "site_id": "quaker",
+ "disputes": {
+  "ask_newsletter": {
+   "question": "Does the homepage offer an email or newsletter sign-up?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l48",
+      "quote": "Newsletters",
+      "valid": true,
+      "y": 3460,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "large photo of flood-damaged buildings and a riverbed with small figures, left half of the first screen",
+      "valid": true,
+      "y": 465,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "blue band with the welcome heading at top; the featured news photo and the faith video each fill well under a third of the screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

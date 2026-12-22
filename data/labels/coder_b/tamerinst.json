@@ -2,29 +2,17 @@
   "site_id": "tamerinst",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO in Palestine: runs reading campaigns, youth programmes and training for protection workers (b20, b23) and takes donations (l13); despite the name it is not a school or university."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Palestinian community education NGO: the Programs section lists reading campaigns, youth work and training for protection workers, and it publishes children's books."},
   "codes": {
     "headline": {"value": "Tamer Institute for Community Education", "evidence": [{"ref": "b12", "quote": "Tamer Institute forCommunity Education"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b23", "quote": "Training and Capacity Building for Protection Workers"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b20", "quote": "Reading Campaigns"},
-      {"ref": "b23", "quote": "Training and Capacity Building for Protection Workers"},
-      {"ref": "b39", "quote": "invite you to attend a series of community-based psychological and research dialogues"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "Palestinian LearningSociety"},
-      {"ref": "b25", "quote": "Voices from Palestine"},
-      {"ref": "b36", "quote": "Displaced Palestinian Children from Gaza"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b22", "quote": "Training and Capacity Building for Protection Workers"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b20", "quote": "Reading Campaigns"}, {"ref": "b22", "quote": "Training and Capacity Building for Protection Workers"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "Towards a Free & SafePalestinian LearningSociety"}, {"ref": "b24", "quote": "Voices from Palestine"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b12", "quote": "Tamer Institute forCommunity Education"}
-    ]},
-    "claim_reach": {"present": false, "value": null, "evidence": []},
-    "claim_places": {"present": false, "value": null, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b12", "quote": "Tamer Institute forCommunity Education"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
@@ -37,48 +25,27 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l8", "quote": "DONATE"},
-      {"ref": "l13", "quote": "DONATE NOW"},
-      {"ref": "l35", "quote": "Donate Now"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l8", "quote": "DONATE"}, {"ref": "l13", "quote": "DONATE NOW"}, {"ref": "l34", "quote": "Donate Now"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b47", "quote": "Join our newsletter"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "Donate Now", "evidence": [
-      {"ref": "l13", "quote": "DONATE NOW"}
-    ]},
-    "primary_audience": {"value": "general", "evidence": [
-      {"ref": "b27", "quote": "Publications"},
-      {"ref": "b31", "quote": "Events & Activites"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b42", "quote": "Join our newsletter"}, {"ref": "l37", "quote": "Submit"}]},
+    "primary_cta": {"value": "learn", "label": "LEARN MORE", "evidence": [{"ref": "l12", "quote": "LEARN MORE"}, {"ref": "s0", "note": "two equal outlined hero buttons, LEARN MORE above DONATE NOW; LEARN MORE comes first"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "s0", "note": "first screen shows only the organisation name with Learn more and Donate buttons; menu covers programmes, cultural production, resource centre, media and books"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "text", "evidence": [
-      {"ref": "s0", "note": "organisation name, placeholder text and two outlined buttons centred on a cream background with large red leaf shapes at the edges; no photo"}
-    ]},
-    "hero_subject": {"value": "graphic", "evidence": [
-      {"ref": "s0", "note": "type and abstract red leaf shapes only"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "photo of a young girl reading a picture book in front of bookshelves (first carousel slide, just below the first screen)"},
-      {"ref": "i3", "note": "photo of children sitting in a circle around a coloured parachute on sand"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "a girl of about 7 reading a book"},
-      {"ref": "i3", "note": "a group of young children seated in a circle"}
-    ]},
+    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "centred organisation name and two buttons on a cream field with large abstract red petal shapes; no photo"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "type over abstract red shapes"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "photo of a young girl reading a picture book in front of bookshelves"}, {"ref": "i3", "note": "photo of children sitting in a circle around a parachute play cloth"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "girl of about 7 reading a book"}, {"ref": "i3", "note": "group of young children seated in a circle"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen has no message. It shows the name as the h1, then the name repeated three times as body text, which looks like leftover template filler.",
-    "Publishing is central: Paper, Visual and Audio publication sections, a strip of Arabic children's book covers, and 'Books' (a book store) in the main nav and footer. No code captures the organisation's own publications or products for sale.",
-    "The site is bilingual, with an AR/ENG toggle in the header.",
-    "The event listing names the context directly ('Displaced Palestinian Children from Gaza During the Genocide'), so the crisis framing sits inside an event title, not in a problem headline.",
-    "says_who was coded present only from the programme title 'Training and Capacity Building for Protection Workers'. Children are the evident audience (photos, book covers, the event) but are not named outside the event listing.",
-    "The event invites people to research dialogues 'discussing the outcomes of the \"Return Home\" initiative'. This was not coded as ev_external because no independent evaluator or study of the work is named in visible text."
+    "The hero subheading (b13) repeats the organisation name three times. This looks like template filler left on the live first screen.",
+    "Publishing is presented as a core output: a Books store in the menu, Paper/Visual/Audio publication tabs and a strip of Arabic children's book covers. The homepage sells the organisation's own books.",
+    "The substantive message ('Towards a Free & Safe Palestinian Learning Society', over a photo of a girl reading) sits in a carousel just below the fold, while the first screen shows only the name.",
+    "Much of the imagery is in Arabic only (event poster, programme card, book covers), and an AR/ENG toggle sits in the header.",
+    "An event listing uses the word 'Genocide' in its title and discusses outcomes of the organisation's 'Return Home' initiative with displaced children from Gaza. This is an explicit political framing inside programme content.",
+    "says_who rests only on a programme title naming protection workers as trainees. The page names no end beneficiaries outside event listings."
   ]
 }

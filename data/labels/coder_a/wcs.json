@@ -2,48 +2,279 @@
   "site_id": "wcs",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Conservation NGO (also runs zoos): b28 says it conserves habitat and b84 asks supporters to help safeguard ecosystems."},
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Conservation NGO: b36 'help save wildlife' and b21 describe wildlife and habitat protection programmes."
+  },
   "codes": {
-    "headline": {"value": "2026 Favorites", "evidence": [{"ref": "b16", "quote": "2026 Favorites"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [{"ref": "b28", "quote": "Conserves habitat for more than"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b21", "quote": "Starting about 100 miles southeast of New York City, the Hudson Canyon"}]},
-    "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "news", "evidence": [{"ref": "b17", "quote": "2026 gave us plenty to celebrate."}]},
-    "claim_reach": {"present": true, "value": "3.5 million visitors", "evidence": [{"ref": "b33", "quote": "3.5 million visitors"}]},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": false, "evidence": []},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": true, "evidence": [{"ref": "b30", "quote": "480+ local partners"}]},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "l19", "quote": "VIEW IMPACT REPORT"}, {"ref": "b29", "quote": "40% of the world’s biodiversity"}]},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": true, "evidence": [{"ref": "b45", "quote": "Mongabay"}, {"ref": "b49", "quote": "The New York Times"}]},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l10", "quote": "DONATE NOW"}, {"ref": "l50", "quote": "3X YOUR SUPPORT!"}]},
-    "ask_action": {"present": true, "evidence": [{"ref": "l16", "quote": "SPEAK OUT - HUDSON CANYON"}]},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "b54", "quote": "Sign Up for Email Updates"}]},
-    "primary_cta": {"value": "donate", "label": "DONATE NOW", "evidence": [{"ref": "l10", "quote": "DONATE NOW"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b35", "quote": "Please donate to help save wildlife"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "l19", "quote": "VIEW IMPACT REPORT"}]},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "behind the pop-up: dark video banner on top and a large box turtle photo filling the rest; pop-up covers under half"}]},
-    "hero_subject": {"value": "place", "evidence": [{"ref": "i11", "note": "box turtle (animal) photo with no people"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i4", "note": "man crouching in a green field, labelled Partners"}]},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+    "headline": {
+      "value": "2026 Favorites",
+      "evidence": [
+        {
+          "ref": "b16",
+          "quote": "2026 Favorites"
+        }
+      ]
+    },
+    "says_who": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b17",
+          "quote": "Sumatran tigers"
+        }
+      ]
+    },
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b17",
+          "quote": "a box turtle rescue aided by our Bronx Zoo"
+        }
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b21",
+          "quote": "Starting about 100 miles southeast of New York City"
+        }
+      ]
+    },
+    "mission_statement": {
+      "present": false,
+      "evidence": []
+    },
+    "lead_frame": {
+      "value": "news",
+      "evidence": [
+        {
+          "ref": "b16",
+          "quote": "2026 Favorites"
+        },
+        {
+          "ref": "b17",
+          "quote": "2026 gave us plenty to celebrate"
+        }
+      ]
+    },
+    "claim_reach": {
+      "present": true,
+      "value": "3.5 million visitors welcomed in 2025",
+      "evidence": [
+        {
+          "ref": "b32",
+          "quote": "Welcomed in 2025"
+        },
+        {
+          "ref": "b33",
+          "quote": "3.5 million visitors"
+        }
+      ]
+    },
+    "claim_places": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_age": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_money": {
+      "present": false,
+      "evidence": []
+    },
+    "claim_org_people": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b30",
+          "quote": "480+ local partners"
+        }
+      ]
+    },
+    "outcome_claim": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b28",
+          "quote": "Conserves habitat for more than"
+        },
+        {
+          "ref": "b29",
+          "quote": "40% of the world"
+        }
+      ]
+    },
+    "ev_story": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_activity_numbers": {
+      "present": false,
+      "evidence": []
+    },
+    "ev_outcome_numbers": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b28",
+          "quote": "Conserves habitat for more than"
+        },
+        {
+          "ref": "b29",
+          "quote": "40% of the world"
+        }
+      ]
+    },
+    "ev_external": {
+      "present": false,
+      "evidence": []
+    },
+    "partner_logos": {
+      "present": false,
+      "evidence": []
+    },
+    "ratings_awards": {
+      "present": false,
+      "evidence": []
+    },
+    "press": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b45",
+          "quote": "Mongabay"
+        },
+        {
+          "ref": "b49",
+          "quote": "The New York Times"
+        }
+      ]
+    },
+    "endorsement": {
+      "present": false,
+      "evidence": []
+    },
+    "donate_ask": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "l50",
+          "quote": "3X Your Support!"
+        },
+        {
+          "ref": "b13",
+          "quote": "Donate Now"
+        }
+      ]
+    },
+    "ask_action": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b19",
+          "quote": "Take Action"
+        },
+        {
+          "ref": "b22",
+          "quote": "Speak Out"
+        }
+      ]
+    },
+    "ask_volunteer": {
+      "present": false,
+      "evidence": []
+    },
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b54",
+          "quote": "Sign Up for Email Updates"
+        }
+      ]
+    },
+    "primary_cta": {
+      "value": "donate",
+      "evidence": [
+        {
+          "ref": "b13",
+          "quote": "Donate Now"
+        }
+      ],
+      "label": "Donate Now"
+    },
+    "primary_audience": {
+      "value": "donors",
+      "evidence": [
+        {
+          "ref": "b13",
+          "quote": "Donate Now"
+        }
+      ]
+    },
+    "financials": {
+      "present": false,
+      "evidence": []
+    },
+    "annual_report": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "b27",
+          "quote": "WCS Impact Report"
+        }
+      ]
+    },
+    "leadership": {
+      "present": false,
+      "evidence": []
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "dimmed box-turtle photo behind the pop-up fills the lower first screen; a dark video banner sits on top"
+        }
+      ]
+    },
+    "hero_subject": {
+      "value": "place",
+      "evidence": [
+        {
+          "ref": "s0",
+          "note": "animals (box turtle, banner video of scenery) behind the pop-up"
+        }
+      ]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {
+          "ref": "s1",
+          "note": "photo of a man crouching in a vegetable plot and a crowd of zoo visitors in the impact-report row"
+        }
+      ]
+    },
+    "children_pictured": {
+      "present": false,
+      "evidence": []
+    },
+    "beneficiary_voice": {
+      "present": false,
+      "evidence": []
+    }
   },
   "observations": [
-    "A 'Nature's Strongholds' donation pop-up with a '3X Your Support' match button sits over the first screen; it covers under half, so the page behind was coded for headline and hero.",
-    "Navigation is a dark left sidebar rather than a top bar; the page mixes conservation work with zoo and aquarium promotion (membership, branded products).",
-    "'In the news' shows outlet names with the organisation's staff quoted, a form of earned-media proof.",
-    "Impact report block uses three icon-style stats (biodiversity share, partners, zoo visitors). Visitor counts are an audience metric, so claim_reach was a judgement call."
+    "A 'Nature's Strongholds / 3X your support' donation pop-up (gorilla photo) covers about a quarter of the first screen; the page behind it was coded.",
+    "Hero stack: video banner with 'We Stand for Wildlife' slogan, then a '2026 Favorites' year-in-review feature; the two compete for headline (coded the larger 56px text).",
+    "Mixes zoo membership, merchandise and ticketing links with field conservation in the nav, so the homepage serves visitors and donors at once.",
+    "Impact summary uses three icon cards (biodiversity, partners, visitors) instead of programme outcomes.",
+    "Press shown as dated 'In the news' items with outlet names."
   ]
 }

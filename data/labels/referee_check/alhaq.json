@@ -1,18 +1,14 @@
 {
- "site_id": "alhaq",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_where": {
-   "choice": "B",
-   "reason": "Neither b9 nor b19 names a place where Al-Haq works; Europe is the addressee and Israel is a campaign subject."
-  },
-  "ev_story": {
-   "choice": "A",
-   "reason": "b24 links to a named individual's case, 'Shireen Abu Akleh: The Extrajudicial Killing of a Journalist'."
-  },
-  "primary_audience": {
-   "choice": "B",
-   "reason": "The first-screen b9 'A Call to Europe and the International Community' addresses institutions."
+  "site_id": "alhaq",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ev_story": {
+      "choice": "A",
+      "reason": "b24 'Shireen Abu Akleh: The Extrajudicial Killing of a Journalist' presents a named individual's case on the homepage."
+    },
+    "primary_cta": {
+      "choice": "A",
+      "reason": "The only hero element is the text link l16 to an advocacy statement (/advocacy/28051.html), which is learn (read more) and counts as a hero call to action."
+    }
   }
- }
 }

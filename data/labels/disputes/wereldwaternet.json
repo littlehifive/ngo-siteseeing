@@ -1,0 +1,17 @@
+{
+ "site_id": "wereldwaternet",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Body attached to government: international arm of Amsterdam's water utility; b38 says it works directly with the City of Amsterdam and the Amstel, Gooi and Vecht Water Authority, whose logos fill the footer.",
+    "excluded_as": "government"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Non-profit water programme organisation running Water Operators' Partnerships in 12 countries (b35) and seeking funders (l34), though closely linked to Amsterdam's public water bodies (b38)."
+   }
+  }
+ }
+}

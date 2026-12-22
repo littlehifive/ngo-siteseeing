@@ -6,7 +6,8 @@
 - meta description: Volunteer in Armenia in education, healthcare, IT, arts, and more. Share your skills and experience Armenian culture.
 - html lang: en-US
 - page height: 7417 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:23+00:00
+- captured: 2026-12-22T03:55:16+00:00
+- 1 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/armenianvolunteer/seg/)
 
@@ -255,19 +256,17 @@ i5 | y=3823 | 374x210 | main img | (no alt) | hqdefault.jpg
 i6 | y=4265 | 370x247 | main img | (no alt) | sofia-debernardi-cascade-sunset.jpg
 i7 | y=4265 | 370x247 | main img | (no alt) | Taline-Kavoukian-AVC-1200x800.jpg
 i8 | y=4265 | 370x247 | main img | (no alt) | tacarra-portrait-scaled-1200x800.jpg
-i9 | y=4974 | 174x174 | main img | (no alt) | hike.png
-i10 | y=4974 | 174x174 | main img | (no alt) | tumo-180x180.jpg
-i11 | y=4974 | 174x174 | main img | (no alt) | AUA_ACE_RGB_HL-2-180x180.png
-i12 | y=4974 | 174x174 | main img | (no alt) | essential-solutions-180x180.png
-i13 | y=4974 | 174x174 | main img | (no alt) | mic-1-180x180.png
-i14 | y=4974 | 174x174 | main img | (no alt) | birthright_logo-2-1-180x180.png
-i15 | y=4974 | 174x174 | main img | (no alt) | picsart-2-180x180.png
-i16 | y=5879 | 136x129 | main img | (no alt) | 750-alumni-1.png
-i17 | y=5879 | 136x119 | main img | Paris | 52-countries-1.png
-i18 | y=5879 | 136x125 | main img | Paris | partners-1.png
-i19 | y=84 | 1440x27 | header svg | (no alt) | 
-i20 | y=5394 | 1170x400 | main svg | (no alt) | 
-i21 | y=819 | 1440x81 | main svg | (no alt) | 
-i22 | y=1492 | 770x433 | main video | Celebrating 25 Years of AVC | Anniversary Dinner Highlights | XbKOwfkbuq0
-i23 | y=1462 | 1440x508 | main background | (no alt) | mountains.png
-i24 | y=6161 | 1440x500 | main background | (no alt) | 2-resized.jpg
+i9 | y=4974 | 174x174 | main img | (no alt) | EIF-1-180x180.png
+i10 | y=4974 | 174x174 | main img | (no alt) | Researchers-for-Bio-Heating-Solutions-180x180.png
+i11 | y=4974 | 174x174 | main img | (no alt) | hike-180x180.png
+i12 | y=4974 | 174x174 | main img | (no alt) | tumo-180x180.jpg
+i13 | y=4974 | 174x174 | main img | (no alt) | birthright_logo-2-1-180x180.png
+i14 | y=5879 | 136x129 | main img | (no alt) | 750-alumni-1.png
+i15 | y=5879 | 136x119 | main img | Paris | 52-countries-1.png
+i16 | y=5879 | 136x125 | main img | Paris | partners-1.png
+i17 | y=84 | 1440x27 | header svg | (no alt) | 
+i18 | y=5394 | 1170x400 | main svg | (no alt) | 
+i19 | y=819 | 1440x81 | main svg | (no alt) | 
+i20 | y=1492 | 770x433 | main video | Celebrating 25 Years of AVC | Anniversary Dinner Highlights | XbKOwfkbuq0
+i21 | y=1462 | 1440x508 | main background | (no alt) | mountains.png
+i22 | y=6161 | 1440x500 | main background | (no alt) | 2-resized.jpg

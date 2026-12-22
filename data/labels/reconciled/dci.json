@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Arts/sports events body: a non-profit that runs the junior drum corps competition circuit; the page is mostly ticketed events, scores and streaming (b31 'Upcoming Events', l11 'Schedule & Tickets'), not donor-funded social-impact work."
+   "reason": "Performing-arts and competition body: the page sells tickets to tours and streams shows (b8, b50); b53 states a purpose of marching music performing arts, not a social one.",
+   "excluded_as": "other"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Competition league and sanctioning body for member drum corps, closest to a membership association: b6 'Marching Music's Major League' and the page is built around tickets, scores, corps classes and live streams, not social-impact programmes."
+   "reason": "Performing-arts competition and events body whose stated purpose is not social: b53 'our mission of bringing the life-enriching benefits and enjoyment of marching music performing arts', with schedules, scores and tickets throughout.",
+   "excluded_as": "other"
   },
   "status": "agreed",
   "in_scope": false
@@ -20,46 +22,45 @@
     "type": "text",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Caballeros unveil 2027 production",
+      "ref": "b18",
+      "quote": "5 '27 schedule details to keep on your radar",
       "valid": true,
       "kind": "text",
       "y": 680,
       "box": {
        "x": 683,
        "y": 680,
-       "w": 165,
+       "w": 178,
        "h": 53
       },
       "position": "first_screen"
      }
     ],
-    "value": "Caballeros unveil 2027 production",
+    "value": "5 '27 schedule details to keep on your radar",
     "value_supported": true
    },
    "coder_b": {
     "type": "text",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Caballeros unveil 2027 production",
+      "ref": "b5",
+      "quote": "Drum Corps International",
       "valid": true,
       "kind": "text",
-      "y": 680,
+      "y": 159,
       "box": {
-       "x": 683,
-       "y": 680,
-       "w": 165,
-       "h": 53
+       "x": 275,
+       "y": 159,
+       "w": 237,
+       "h": 46
       },
       "position": "first_screen"
      }
     ],
-    "value": "Caballeros unveil 2027 production",
+    "value": "Drum Corps International",
     "value_supported": true
    },
-   "status": "agreed",
-   "value": "Caballeros unveil 2027 production"
+   "status": "dispute"
   },
   "says_who": {
    "coder_a": {
@@ -70,53 +71,20 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b62",
-      "quote": "an aspiring performer ready to take your place on some of the world",
-      "valid": true,
-      "kind": "text",
-      "y": 2542,
-      "box": {
-       "x": 125,
-       "y": 2542,
-       "w": 522,
-       "h": 187
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "status": "dispute"
-  },
-  "says_what": {
-   "coder_a": {
-    "type": "presence",
     "evidence": [],
     "present": false,
     "position": "absent"
    },
-   "coder_b": {
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "Highlights: 2027 DCI Tour Schedule",
-      "valid": true,
-      "kind": "text",
-      "y": 680,
-      "box": {
-       "x": 1423,
-       "y": 680,
-       "w": 183,
-       "h": 53
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b58",
+      "ref": "b49",
       "quote": "DCI World Championship Prelims",
       "valid": true,
       "kind": "text",
@@ -130,40 +98,16 @@
       "position": "lower"
      },
      {
-      "ref": "b62",
-      "quote": "volunteer at one of our events",
+      "ref": "b50",
+      "quote": "Watch Live",
       "valid": true,
       "kind": "text",
-      "y": 2542,
+      "y": 1899,
       "box": {
-       "x": 125,
-       "y": 2542,
-       "w": 522,
-       "h": 187
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "status": "dispute"
-  },
-  "says_where": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b38",
-      "quote": "Shelton, CT",
-      "valid": true,
-      "kind": "text",
-      "y": 1109,
-      "box": {
-       "x": 640,
-       "y": 1109,
-       "w": 81,
-       "h": 19
+       "x": 820,
+       "y": 1899,
+       "w": 76,
+       "h": 26
       },
       "position": "lower"
      }
@@ -173,63 +117,35 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b34",
-      "quote": "Central U.S.",
-      "valid": true,
-      "kind": "text",
-      "y": 993,
-      "box": {
-       "x": 435,
-       "y": 993,
-       "w": 83,
-       "h": 19
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b38",
-      "quote": "Shelton, CT",
-      "valid": true,
-      "kind": "text",
-      "y": 1109,
-      "box": {
-       "x": 640,
-       "y": 1109,
-       "w": 81,
-       "h": 19
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b44",
-      "quote": "Camarillo, CA",
-      "valid": true,
-      "kind": "text",
-      "y": 1339,
-      "box": {
-       "x": 635,
-       "y": 1339,
-       "w": 96,
-       "h": 19
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "mission_statement": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b53",
       "quote": "our mission of bringing the life-enriching benefits and enjoyment of marching music performing arts to people around the world",
       "valid": true,
       "kind": "text",
@@ -250,7 +166,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b53",
       "quote": "join us in our mission of bringing the life-enriching benefits and enjoyment of marching music performing arts to people around the world",
       "valid": true,
       "kind": "text",
@@ -276,15 +192,15 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Caballeros unveil 2027 production",
+      "ref": "b18",
+      "quote": "5 '27 schedule details to keep on your radar",
       "valid": true,
       "kind": "text",
       "y": 680,
       "box": {
        "x": 683,
        "y": 680,
-       "w": 165,
+       "w": 178,
        "h": 53
       },
       "position": "first_screen"
@@ -296,38 +212,37 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Caballeros unveil 2027 production",
+      "ref": "b5",
+      "quote": "Drum Corps International",
       "valid": true,
       "kind": "text",
-      "y": 680,
+      "y": 159,
       "box": {
-       "x": 683,
-       "y": 680,
-       "w": 165,
-       "h": 53
+       "x": 275,
+       "y": 159,
+       "w": 237,
+       "h": 46
       },
       "position": "first_screen"
      },
      {
-      "ref": "s0",
-      "note": "hero background is the Hawthorne Caballeros 2027 'Erode' show poster beside a performer, with a carousel of news cards",
+      "ref": "b6",
+      "quote": "Marching Music's Major League",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "text",
+      "y": 170,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 578,
+       "y": 170,
+       "w": 319,
+       "h": 22
       },
       "position": "first_screen"
      }
     ],
-    "value": "news"
+    "value": "identity"
    },
-   "status": "agreed",
-   "value": "news"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -508,7 +423,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b87",
+      "ref": "b78",
       "quote": "Our Partners",
       "valid": true,
       "kind": "text",
@@ -522,15 +437,15 @@
       "position": "lower"
      },
      {
-      "ref": "i24",
-      "note": "sponsor logo row (DeMoulin, Innovative Percussion, Yokohama and others)",
+      "ref": "i25",
+      "note": "Yokohama Tire Corporation logo in the partner row",
       "valid": true,
       "kind": "image",
       "y": 4341,
       "box": {
-       "x": -173,
+       "x": 548,
        "y": 4341,
-       "w": 179,
+       "w": 169,
        "h": 60
       },
       "position": "lower"
@@ -543,7 +458,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b87",
+      "ref": "b78",
       "quote": "Our Partners",
       "valid": true,
       "kind": "text",
@@ -557,15 +472,15 @@
       "position": "lower"
      },
      {
-      "ref": "i24",
-      "note": "DeMoulin Bros. logo, first of a partner logo carousel (Pageantry Innovations, PepWear, Yokohama, Visit Indy, BAC and others)",
+      "ref": "i23",
+      "note": "Pageantry Innovations logo, first in the 'Our Partners' logo carousel with PepWear, Yokohama, Visit Indy, B.A.C. and Arts Council of Indianapolis",
       "valid": true,
       "kind": "image",
       "y": 4341,
       "box": {
-       "x": -173,
+       "x": 214,
        "y": 4341,
-       "w": 179,
+       "w": 120,
        "h": 60
       },
       "position": "lower"
@@ -646,6 +561,20 @@
        "h": 22
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "l18",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 212,
+      "box": {
+       "x": 1031,
+       "y": 212,
+       "w": 88,
+       "h": 62
+      },
+      "position": "first_screen"
      }
     ],
     "present": true,
@@ -681,20 +610,6 @@
        "h": 62
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l88",
-      "quote": "BECOME A FRIEND OF DCI",
-      "valid": true,
-      "kind": "link",
-      "y": 4530,
-      "box": {
-       "x": 534,
-       "y": 4530,
-       "w": 158,
-       "h": 18
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -726,7 +641,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b53",
       "quote": "someone looking to volunteer at one of our events",
       "valid": true,
       "kind": "text",
@@ -747,7 +662,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b62",
+      "ref": "b53",
       "quote": "someone looking to volunteer at one of our events",
       "valid": true,
       "kind": "text",
@@ -820,7 +735,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l30",
+      "ref": "l28",
       "quote": "SEE MORE",
       "valid": true,
       "kind": "link",
@@ -841,7 +756,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l30",
+      "ref": "l28",
       "quote": "SEE MORE",
       "valid": true,
       "kind": "link",
@@ -856,7 +771,7 @@
      },
      {
       "ref": "s0",
-      "note": "highlighted blue active carousel card 'Caballeros unveil 2027 production' with SEE MORE, centre of the hero",
+      "note": "highlighted blue news card in the hero carousel, centre bottom, with 'SEE MORE' link",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -870,7 +785,7 @@
      }
     ],
     "value": "learn",
-    "label": "SEE MORE"
+    "label": "See More"
    },
    "status": "agreed",
    "value": "learn",
@@ -880,40 +795,6 @@
    "coder_a": {
     "type": "category",
     "evidence": [
-     {
-      "ref": "l11",
-      "quote": "Schedule & Tickets",
-      "valid": true,
-      "kind": "link",
-      "y": 212,
-      "box": {
-       "x": 341,
-       "y": 212,
-       "w": 169,
-       "h": 62
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "general"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b31",
-      "quote": "Upcoming Events",
-      "valid": true,
-      "kind": "text",
-      "y": 891,
-      "box": {
-       "x": 135,
-       "y": 891,
-       "w": 300,
-       "h": 86
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b8",
       "quote": "Schedule & Tickets",
@@ -925,6 +806,40 @@
        "y": 227,
        "w": 129,
        "h": 31
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b3",
+      "quote": "Watch Live",
+      "valid": true,
+      "kind": "text",
+      "y": 11,
+      "box": {
+       "x": 504,
+       "y": 11,
+       "w": 74,
+       "h": 31
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen is a news carousel over a field-show photo; menu offers Schedule & Tickets, Scores, News, Shop for fans",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -991,7 +906,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo slides with previous/next arrows and three news cards over the image",
+      "note": "full-width aerial photo of a marching show with a three-slide news carousel, arrows left and right, along the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1010,52 +925,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero with previous/next arrows and a row of sliding news cards over a background photo",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "carousel"
-   },
-   "status": "agreed",
-   "value": "carousel"
-  },
-  "hero_subject": {
-   "coder_a": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "smiling performer holding a flag pole, with show artwork 'Erode' at left",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "people_served"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "i35",
-      "note": "smiling color guard performer raising a flag pole, right half, beside the Caballeros 2027 show poster",
+      "ref": "i30",
+      "note": "full-width aerial photo of a drum corps performing on a stadium field, upper half of s0",
       "valid": true,
       "kind": "image",
       "y": 274,
@@ -1068,18 +939,17 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "photo"
    },
-   "status": "agreed",
-   "value": "people_served"
+   "status": "dispute"
   },
-  "people_pictured": {
+  "hero_subject": {
    "coder_a": {
-    "type": "presence",
+    "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "performer in costume holding a flag, right half of hero",
+      "note": "aerial view of a drum corps performing on a football field with red banners",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1090,6 +960,63 @@
        "h": 900
       },
       "position": "first_screen"
+     }
+    ],
+    "value": "people_other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "aerial view of a corps of uniformed performers in formation on a football field",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "aerial photo of dozens of performers on a field",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i14",
+      "note": "performer in a pose, Participate section",
+      "valid": true,
+      "kind": "image",
+      "y": 2290,
+      "box": {
+       "x": 720,
+       "y": 2290,
+       "w": 595,
+       "h": 418
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1099,8 +1026,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i35",
-      "note": "hero photo of a drum corps color guard performer",
+      "ref": "i30",
+      "note": "aerial photo of uniformed drum corps performers on a stadium field",
       "valid": true,
       "kind": "image",
       "y": 274,
@@ -1113,22 +1040,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i8",
-      "note": "brass players in uniform on the 2027 Summer Tour event card",
-      "valid": true,
-      "kind": "image",
-      "y": 1080,
-      "box": {
-       "x": 125,
-       "y": 1080,
-       "w": 369,
-       "h": 210
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i15",
-      "note": "performer pointing, Participate section",
+      "ref": "i14",
+      "note": "photo of a performer in costume gesturing, Participate section",
       "valid": true,
       "kind": "image",
       "y": 2290,
@@ -1185,18 +1098,17 @@
  },
  "observations": {
   "coder_a": [
-   "Commercial sponsor ads (a Yokohama tyre banner saying 'Donate $100 to your favorite drum corps', a DeMoulin ad, a T-shirt ad) sit in banner slots; the first-screen banner counts as a donation ask for the presence code.",
-   "The page works as a fan and events portal: ticket schedule, scores, live streaming and a shop, with the ask to donate in the header only.",
-   "Participants are teenage and young-adult performers; I did not code anyone as a child.",
-   "The mission sentence is buried in the 'Participate' section far down the page.",
-   "The 'Donate' menu link points to /ways-to-donate while the header link points to a deprecated URL."
+   "The page is a ticketing and fan portal: event schedule with dates and cities, live-stream and ticket links, scores and shop in the menu.",
+   "Paid third-party ads (Yokohama 'Donate $100 to your favorite drum corps', a gift list banner) take up space beside the content, which none of the codes capture.",
+   "Header shows sibling brands (DrumLine Battle, SoundSport) as logos, and the competition classes are promoted as image tiles.",
+   "Performers are young adults and teenagers (junior corps); none judged clearly under 13."
   ],
   "coder_b": [
-   "Paid display advertising runs on the homepage (a Yokohama tyre ad above the logo offering to donate $100 to a corps, a DeMoulin uniform ad, a T-shirt ad), which no code captures.",
-   "The page functions as a sports-league portal: tickets, scores, live streaming through a commercial partner, a shop, and corps class tiers. Coded out of scope as closest to a membership association.",
-   "Headline choice: the largest type in the hero is the 'ERODE' show title drawn in the background poster; I used the active carousel card text instead, since the poster art illustrates that slide.",
-   "The Participate block addresses several audiences at once (performers, volunteers, judges, host families, corporate partners), a multi-audience pattern the primary_audience code cannot express.",
-   "Performers shown are teenagers and young adults; none appear under 13."
+   "Third-party display ads (DCI Magazine banner on the first screen, a Yokohama tire 'Donate $100 to your favorite drum corps' promotion, a gift-guide ad, a Marine band ad) sit among the content; no code captures advertising on an NGO homepage.",
+   "The page is built like a sports league site: event schedule filtered by U.S. region, live-stream 'Watch Live' links to a paid streaming partner, scores, a shop and ticket gifting.",
+   "Headline call: the only text larger than the 22px news-card titles is the 32px 'Drum Corps International' site title beside the logo, so I coded the name as headline and lead_frame identity; if that wordmark is treated as the logo, the headline would be a news-card title and lead_frame news.",
+   "Participation is split into audition, perform, judge, host a corps and corporate partnership routes, mixing service-user, volunteer and partner asks in one block.",
+   "Performers pictured are teenagers and young adults in junior corps; no one appears under 13."
   ]
  },
  "models": {

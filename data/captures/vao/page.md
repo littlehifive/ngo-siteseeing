@@ -5,7 +5,7 @@
 - title: Home - Vision Action
 - html lang: en
 - page height: 2488 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:36+00:00
+- captured: 2026-12-22T04:10:11+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -35,7 +35,7 @@ b11 | y=1200 | 70px main | 326
 b12 | y=1271 | 16px main | children received vision screening through Vision Action programmes in Ethiopia and Ghana
 b13 | y=1200 | 70px main | 53,248
 b14 | y=1271 | 16px main | pairs of glasses were provided through Vision Action activities in Ethiopia, Ghana and Sierra Leone
-b15 | y=1200 | 70px main | 1,226
+b15 | y=1200 | 70px main | 1,230
 b16 | y=1539 | 30px h2 main | Other ways to get involved
 b17 | y=1867 | 20px main ->l10 | Partner with us
 b18 | y=1921 | 14px main ->l11 | Read more

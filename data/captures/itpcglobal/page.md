@@ -6,7 +6,7 @@
 - meta description: ITPC is an issue-based global organization working to achieve health and social justice for all through robust community engagement.
 - html lang: en
 - page height: 3167 px (first screen is y < 900)
-- captured: 2026-12-21T23:59:27+00:00
+- captured: 2026-12-22T04:01:53+00:00
 - 17 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/itpcglobal/seg/)

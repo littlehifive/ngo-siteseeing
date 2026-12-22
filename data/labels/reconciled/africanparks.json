@@ -1,0 +1,1453 @@
+{
+ "site_id": "africanparks",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Conservation NGO: b11-b12 say it is a non-profit that manages protected areas with governments and communities.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Conservation NGO that delivers programmes: b11-b12 say it is a non-profit that manages protected areas with governments and local communities.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "African Parks is a non-profit conservation organisation",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 302,
+       "y": 392,
+       "w": 837,
+       "h": 136
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "African Parks is a non-profit conservation organisation that takes on direct responsibility for the rehabilitation and long-term management of protected areas in partnership with governments and local communities",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "African Parks is a non-profit conservation organisation",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 302,
+       "y": 392,
+       "w": 837,
+       "h": 136
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "African Parks is a non-profit conservation organisation",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "African Parks is a non-profit conservation organisation that takes on direct responsibility for the rehabilitation and long-term management of protected areas in partnership with governments and local communities"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "long-term management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b47",
+      "quote": "protect Africa's last wild landscapes",
+      "valid": true,
+      "kind": "text",
+      "y": 4190,
+      "box": {
+       "x": 849,
+       "y": 4190,
+       "w": 489,
+       "h": 96
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "takes on direct responsibility for the rehabilitation and long-term management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "takes on direct responsibility for the rehabilitation and long-term management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "conservation law enforcement, species restoration, monitoring and research",
+      "valid": true,
+      "kind": "text",
+      "y": 1399,
+      "box": {
+       "x": 90,
+       "y": 1399,
+       "w": 379,
+       "h": 145
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Akagera, Rwanda",
+      "valid": true,
+      "kind": "text",
+      "y": 1908,
+      "box": {
+       "x": 861,
+       "y": 1908,
+       "w": 130,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Akagera, Rwanda",
+      "valid": true,
+      "kind": "text",
+      "y": 1908,
+      "box": {
+       "x": 861,
+       "y": 1908,
+       "w": 130,
+       "h": 20
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "Akagera National Park is central Africa’s largest protected wetland and Rwanda’s savannah refuge",
+      "valid": true,
+      "kind": "text",
+      "y": 2229,
+      "box": {
+       "x": 773,
+       "y": 2229,
+       "w": 544,
+       "h": 76
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b37",
+      "quote": "A group of critically endangered black rhino has been reintroduced into Matusadona National Park",
+      "valid": true,
+      "kind": "text",
+      "y": 3075,
+      "box": {
+       "x": 745,
+       "y": 3075,
+       "w": 302,
+       "h": 121
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "takes on direct responsibility for the rehabilitation and long-term management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "takes on direct responsibility for the rehabilitation and long-term management of protected areas",
+      "valid": true,
+      "kind": "text",
+      "y": 556,
+      "box": {
+       "x": 341,
+       "y": 556,
+       "w": 759,
+       "h": 99
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "25 Years of Collective Impact",
+      "valid": true,
+      "kind": "text",
+      "y": 3222,
+      "box": {
+       "x": 70,
+       "y": 3222,
+       "w": 603,
+       "h": 61
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "it has been 25 years since the organisation’s inception",
+      "valid": true,
+      "kind": "text",
+      "y": 3222,
+      "box": {
+       "x": 70,
+       "y": 3222,
+       "w": 603,
+       "h": 61
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b37",
+      "quote": "A group of critically endangered black rhino has been reintroduced into Matusadona National Park, marking a full-circle moment for the park and a significant conservation milestone",
+      "valid": true,
+      "kind": "text",
+      "y": 3075,
+      "box": {
+       "x": 745,
+       "y": 3075,
+       "w": 302,
+       "h": 121
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "Thank you to our partners and donors for their generous support.",
+      "valid": true,
+      "kind": "text",
+      "y": 3499,
+      "box": {
+       "x": 295,
+       "y": 3499,
+       "w": 851,
+       "h": 35
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i11",
+      "note": "The Wildcat Foundation logo in the partner carousel with EU, Postcode Lottery and Natura Africae",
+      "valid": true,
+      "kind": "image",
+      "y": 3589,
+      "box": {
+       "x": 1018,
+       "y": 3589,
+       "w": 224,
+       "h": 86
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "Thank you to our partners and donors for their generous support.",
+      "valid": true,
+      "kind": "text",
+      "y": 3499,
+      "box": {
+       "x": 295,
+       "y": 3499,
+       "w": 851,
+       "h": 35
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "Stichting Natura Africae logo in the partners and donors carousel",
+      "valid": true,
+      "kind": "image",
+      "y": 3589,
+      "box": {
+       "x": 226,
+       "y": 3589,
+       "w": 224,
+       "h": 93
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i10",
+      "note": "EU flag logo in the partners and donors carousel",
+      "valid": true,
+      "kind": "image",
+      "y": 3589,
+      "box": {
+       "x": 754,
+       "y": 3589,
+       "w": 224,
+       "h": 86
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "National Geographic recently provided an update",
+      "valid": true,
+      "kind": "text",
+      "y": 2811,
+      "box": {
+       "x": 745,
+       "y": 2811,
+       "w": 297,
+       "h": 58
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "'Featured in National Geographic' badge on the migration news tile",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 1207,
+       "y": 36,
+       "w": 105,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b48",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 4321,
+      "box": {
+       "x": 1066,
+       "y": 4321,
+       "w": 54,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 1207,
+       "y": 36,
+       "w": 105,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b47",
+      "quote": "By donating to us, you are making a difference",
+      "valid": true,
+      "kind": "text",
+      "y": 4190,
+      "box": {
+       "x": 849,
+       "y": 4190,
+       "w": 489,
+       "h": 96
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l26",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 4306,
+      "box": {
+       "x": 1032,
+       "y": 4306,
+       "w": 122,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "GET UPDATES",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 857,
+       "y": 36,
+       "w": 151,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b41",
+      "quote": "Sign Up For African Parks Stories",
+      "valid": true,
+      "kind": "text",
+      "y": 4115,
+      "box": {
+       "x": 80,
+       "y": 4115,
+       "w": 311,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "GET UPDATES",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 857,
+       "y": 36,
+       "w": 151,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b41",
+      "quote": "Sign Up For African Parks Stories",
+      "valid": true,
+      "kind": "text",
+      "y": 4115,
+      "box": {
+       "x": 80,
+       "y": 4115,
+       "w": 311,
+       "h": 82
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 1207,
+       "y": 36,
+       "w": 105,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 1207,
+       "y": 36,
+       "w": 105,
+       "h": 55
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "hero has no button; the filled blue DONATE button at top right is the only filled button, beside outlined GET UPDATES and GET INVOLVED",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 36,
+      "box": {
+       "x": 1207,
+       "y": 36,
+       "w": 105,
+       "h": 55
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "African Parks is a non-profit conservation organisation",
+      "valid": true,
+      "kind": "text",
+      "y": 392,
+      "box": {
+       "x": 302,
+       "y": 392,
+       "w": 837,
+       "h": 136
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "first screen is a descriptive identity statement over video; menu is About, Parks, Work, Newsroom plus updates and donate buttons",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "Annual Report 2025 cover image, with link",
+      "valid": true,
+      "kind": "image",
+      "y": 2725,
+      "box": {
+       "x": 70,
+       "y": 2725,
+       "w": 625,
+       "h": 430
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "Annual Report 2025",
+      "valid": true,
+      "kind": "text",
+      "y": 3181,
+      "box": {
+       "x": 70,
+       "y": 3181,
+       "w": 197,
+       "h": 25
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "cover of the Annual Report 2025, '25 Years of Collective Impact'",
+      "valid": true,
+      "kind": "image",
+      "y": 2725,
+      "box": {
+       "x": 70,
+       "y": 2725,
+       "w": 625,
+       "h": 430
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "Annual Report 2025",
+      "valid": true,
+      "kind": "text",
+      "y": 3181,
+      "box": {
+       "x": 70,
+       "y": 3181,
+       "w": 197,
+       "h": 25
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 4559,
+      "box": {
+       "x": 70,
+       "y": 4559,
+       "w": 67,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l29",
+      "quote": "Our People",
+      "valid": true,
+      "kind": "link",
+      "y": 4559,
+      "box": {
+       "x": 70,
+       "y": 4559,
+       "w": 67,
+       "h": 16
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "full-screen autoplay background video of rangers moving a rhino toward crates",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": -80,
+       "y": 0,
+       "w": 1600,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "full-screen autoplaying background video, 1600x900",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": -80,
+       "y": 0,
+       "w": 1600,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "video frame fills the whole first screen behind the headline",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "status": "agreed",
+   "value": "video"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rangers handling a black rhino translocation across the full screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rangers in uniform pulling a black rhino on a rope towards a row of transport crates in grassland",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rangers in the hero video",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "classroom of schoolchildren",
+      "valid": true,
+      "kind": "image",
+      "y": 1068,
+      "box": {
+       "x": 530,
+       "y": 1068,
+       "w": 380,
+       "h": 267
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "rangers handling a rhino in the hero video",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "classroom full of schoolchildren at desks",
+      "valid": true,
+      "kind": "image",
+      "y": 1068,
+      "box": {
+       "x": 530,
+       "y": 1068,
+       "w": 380,
+       "h": 267
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i5",
+      "note": "annual report cover photo of a young man fishing with a pole in a wetland, others behind",
+      "valid": true,
+      "kind": "image",
+      "y": 2725,
+      "box": {
+       "x": 70,
+       "y": 2725,
+       "w": 625,
+       "h": 430
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo of schoolchildren at desks in a classroom",
+      "valid": true,
+      "kind": "image",
+      "y": 1068,
+      "box": {
+       "x": 530,
+       "y": 1068,
+       "w": 380,
+       "h": 267
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s2",
+      "note": "Annual Report cover shows a boy and others wading",
+      "valid": true,
+      "kind": "segment",
+      "y": 2700,
+      "box": {
+       "x": 0,
+       "y": 2700,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "primary-school-age children in uniform seated at desks in a classroom",
+      "valid": true,
+      "kind": "image",
+      "y": 1068,
+      "box": {
+       "x": 530,
+       "y": 1068,
+       "w": 380,
+       "h": 267
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Interactive Africa map ('Explore the Parks') with a per-park card; place is the organising principle, with 22 parks listed in the footer by country.",
+   "Footer 'Tax Details' lists donation routes by country (US, UK, Netherlands, South Africa), a donor-jurisdiction signal no code captures.",
+   "Annual report is the lead 'Latest Impact' tile, framed around '25 Years of Collective Impact' rather than outcomes numbers.",
+   "No numbers of any kind on the homepage despite a large operation; message is carried by the identity sentence and imagery."
+  ],
+  "coder_b": [
+   "The hero shows an operational moment (a rhino translocation) rather than a scenic landscape or wildlife portrait, putting staff at work at the centre.",
+   "An interactive map 'Explore the Parks' with a dropdown of parks and a park card ('Visit the Park') turns the homepage partly into a tourism gateway.",
+   "The footer lists every managed park by name and country (23 parks), giving a full geographic portfolio without a stated count.",
+   "A news card says National Geographic covered the Great Nile Migration, tagged 'Featured in National Geographic' on its image; coded not as press because the coverage is of the migration, not explicitly of the organisation.",
+   "Outcome coded from the black rhino reintroduction teaser under the heading 'Latest Impact'; it reads as both an activity (translocation) and a conservation result.",
+   "The footer has a 'Tax Details' column with country-specific giving routes (US, UK, Netherlands, South Africa), signalling a multi-country donor base."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

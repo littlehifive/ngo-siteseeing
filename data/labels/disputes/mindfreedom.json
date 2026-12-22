@@ -1,0 +1,65 @@
+{
+ "site_id": "mindfreedom",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b40",
+      "quote": "Thank you for helping us oppose the expansion of civil commitment in Oregon!",
+      "valid": true,
+      "y": 4184,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "join",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "Joining",
+      "valid": true,
+      "y": 699,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "first hero text link line in the blue welcome circle: 'The Benefits of Joining MindFreedom International'",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Donate",
+      "valid": true,
+      "y": 131,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "Donate",
+      "valid": true,
+      "y": 760,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

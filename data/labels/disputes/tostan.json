@@ -1,11 +1,30 @@
 {
  "site_id": "tostan",
  "disputes": {
-  "primary_audience": {
-   "question": "Who does the homepage mainly address?",
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
    "A": {
-    "value": "general",
+    "value": "identity",
     "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Empowering Communities to lead their own development",
+      "valid": true,
+      "y": 406,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Empowering Communities to lead their own development",
+      "valid": true,
+      "y": 406,
+      "position": "first_screen"
+     },
      {
       "ref": "b11",
       "quote": "We implement an education program",
@@ -14,8 +33,11 @@
       "position": "first_screen"
      }
     ]
-   },
-   "B": {
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
     "value": "institutions",
     "evidence": [
      {
@@ -24,13 +46,25 @@
       "valid": true,
       "y": 2686,
       "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "donors",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "impact figures and stories link in the hero, a green 'How to support' button and a Donate tab",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
      },
      {
-      "ref": "b76",
-      "quote": "our Supporters",
+      "ref": "l5",
+      "quote": "How to support",
       "valid": true,
-      "y": 4907,
-      "position": "lower"
+      "y": 37,
+      "position": "first_screen"
      }
     ]
    }

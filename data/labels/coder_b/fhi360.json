@@ -1,0 +1,65 @@
+{
+  "site_id": "fhi360",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "International development NGO delivering programmes: b17 'FHI 360 is a nonprofit organization' and b15 describes a neglected-tropical-diseases programme 'implemented by FHI 360'."
+  },
+  "codes": {
+    "headline": {"value": "Putting opportunity within reach", "evidence": [{"ref": "b12", "quote": "Putting opportunity within reach"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "a schistosomiasis impact assessment in June 2024 as part the U.S. government-funded Act to End Neglected Tropical Diseases (NTDs)"},
+      {"ref": "b37", "quote": "FHI 360 design classroom and extracurricular activities to meet the unique needs of students at Trenton Central High"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "in Bekwai, Ghana"},
+      {"ref": "b23", "quote": "United States"},
+      {"ref": "b44", "quote": "Protecting mothers and babies from air pollution in Nepal"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b47", "quote": "united by a shared goal: to open pathways for people everywhere"}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b12", "quote": "Putting opportunity within reach"}, {"ref": "b13", "quote": "FHI 360 has spent more than 50 years developing bold solutions to global challenges"}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": true, "value": "in over 60 countries around the world", "evidence": [{"ref": "b47", "quote": "in over 60 countries around the world"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b13", "quote": "FHI 360 has spent more than 50 years"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b68", "quote": "Sign up for our mailing list and receive the latest updates from FHI 360"}]},
+    "primary_cta": {"value": "learn", "label": "Our stories", "evidence": [{"ref": "l12", "quote": "Our stories"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b50", "quote": "We are committed to building collaborative relationships with governments, local communities, academic institutions, foundations"}, {"ref": "l29", "quote": "Business opportunities"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "near full-width photo of a masked woman at a lab table fills the bottom third of the first screen below the text panel"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "i2", "note": "laboratory technician preparing stool slides for testing (caption b15)"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "masked laboratory technician preparing slides"},
+      {"ref": "i3", "note": "portrait of Imam Azalshoh holding a booklet"},
+      {"ref": "i14", "note": "video of high school students seated in a classroom"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage has no donation ask at all; below the fold it courts partners, job seekers and contractors ('Business opportunities', 'Contract mechanisms', 'Small business'), the profile of a contract-funded implementer.",
+    "A 'Low bandwidth' toggle and a language chooser sit in the top bar, adapting the site to low-connectivity visitors.",
+    "Where it works is shown as an interactive world map of regional bubbles rather than a country list.",
+    "The people named and pictured are delivery agents: a laboratory technician and an imam who promotes TB awareness. Neither is someone served, so ev_story was coded false.",
+    "Groups served appear only in story and video teasers (tuberculosis patients, high school students, mothers and babies in Nepal), so says_who was coded false. The photo caption names the funder ('U.S. government-funded ... implemented by FHI 360').",
+    "The video and story cards show teenagers (high school students, a Warsaw engineering workshop) but no one clearly under 13."
+  ]
+}

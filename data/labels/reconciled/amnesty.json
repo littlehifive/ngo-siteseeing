@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy organisation: b28 'a global movement of more than 10 million people ... who campaign to end abuses of human rights'."
+   "reason": "Global human rights campaigning organisation: b28 says it is a movement of more than 10 million people who campaign to end human rights abuses.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Human rights advocacy NGO: b28 'a global movement of more than 10 million people ... who campaign to end abuses of human rights'."
+   "reason": "Human rights advocacy NGO: b28 'a global movement of more than 10 million people ... who campaign to end abuses of human rights'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -64,24 +66,9 @@
   "says_who": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b11",
-      "quote": "predominantly Shia-Hazara neighbourhood",
-      "valid": true,
-      "kind": "text",
-      "y": 292,
-      "box": {
-       "x": 44,
-       "y": 292,
-       "w": 718,
-       "h": 50
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -89,29 +76,16 @@
     "present": false,
     "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "says_what": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b37",
-      "quote": "Amnesty International briefing to the UN Security Council on the situation in Gaza",
-      "valid": true,
-      "kind": "text",
-      "y": 2103,
-      "box": {
-       "x": 548,
-       "y": 2103,
-       "w": 342,
-       "h": 82
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -148,9 +122,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "says_where": {
    "coder_a": {
@@ -158,7 +130,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Kabul",
+      "quote": "forced evictions in Kabul",
       "valid": true,
       "kind": "text",
       "y": 186,
@@ -247,6 +219,20 @@
        "h": 81
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue",
+      "valid": true,
+      "kind": "text",
+      "y": 292,
+      "box": {
+       "x": 44,
+       "y": 292,
+       "w": 718,
+       "h": 50
+      },
+      "position": "first_screen"
      }
     ],
     "value": "problem"
@@ -270,7 +256,7 @@
      },
      {
       "ref": "b11",
-      "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue",
+      "quote": "Ongoing forced evictions in predominantly Shia-Hazara neighbourhood continue alongside arbitrary arrest and detention",
       "valid": true,
       "kind": "text",
       "y": 292,
@@ -313,7 +299,7 @@
     "evidence": [
      {
       "ref": "b28",
-      "quote": "over 150 countries and territories",
+      "quote": "in over 150 countries and territories",
       "valid": true,
       "kind": "text",
       "y": 1341,
@@ -328,7 +314,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "over 150 countries and territories"
+    "value": "in over 150 countries and territories"
    },
    "coder_b": {
     "type": "presence",
@@ -355,7 +341,7 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "over 150 countries and territories"
+   "value": "in over 150 countries and territories"
   },
   "claim_age": {
    "coder_a": {
@@ -427,7 +413,7 @@
     "evidence": [
      {
       "ref": "b28",
-      "quote": "more than 10 million people",
+      "quote": "global movement of more than 10 million people",
       "valid": true,
       "kind": "text",
       "y": 1341,
@@ -684,16 +670,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "Donate Now",
+      "ref": "l9",
+      "quote": "DONATE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 27,
+      "kind": "link",
+      "y": 0,
       "box": {
-       "x": 1344,
-       "y": 27,
-       "w": 74,
-       "h": 19
+       "x": 1322,
+       "y": 0,
+       "w": 118,
+       "h": 72
       },
       "position": "first_screen"
      }
@@ -807,7 +793,7 @@
     "evidence": [
      {
       "ref": "b47",
-      "quote": "volunteer",
+      "quote": "Write a letter, volunteer, donate",
       "valid": true,
       "kind": "text",
       "y": 2506,
@@ -840,20 +826,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b47",
-      "quote": "Write a letter, volunteer, donate",
-      "valid": true,
-      "kind": "text",
-      "y": 2506,
-      "box": {
-       "x": 944,
-       "y": 2506,
-       "w": 393,
-       "h": 38
-      },
-      "position": "lower"
-     },
      {
       "ref": "l51",
       "quote": "Volunteer",
@@ -910,10 +882,24 @@
        "h": 25
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "yellow Read More button under the hero headline, in a black frame",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "learn",
-    "label": "Read More"
+    "label": "READ MORE"
    },
    "coder_b": {
     "type": "category",
@@ -938,7 +924,7 @@
    },
    "status": "agreed",
    "value": "learn",
-   "label": "Read More"
+   "label": "READ MORE"
   },
   "primary_audience": {
    "coder_a": {
@@ -957,6 +943,20 @@
        "h": 47
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b47",
+      "quote": "Write a letter, volunteer, donate",
+      "valid": true,
+      "kind": "text",
+      "y": 2506,
+      "box": {
+       "x": 944,
+       "y": 2506,
+       "w": 393,
+       "h": 38
+      },
+      "position": "lower"
      }
     ],
     "value": "supporters"
@@ -979,18 +979,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "l13",
-      "quote": "ACT NOW",
+      "ref": "s0",
+      "note": "petition cards begin at the fold under the take-action heading; Donate Now and Get Involved in the menu",
       "valid": true,
-      "kind": "link",
-      "y": 1152,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 66,
-       "y": 1152,
-       "w": 291,
-       "h": 42
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "supporters"
@@ -1115,7 +1115,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed aerial photo of a Kabul neighbourhood behind the headline",
+      "note": "full-width aerial photo of a Kabul neighbourhood with headline overlay",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1135,7 +1135,7 @@
     "evidence": [
      {
       "ref": "i10",
-      "note": "full-width aerial photo of a Kabul neighbourhood behind the headline",
+      "note": "full-width photo of a hillside neighbourhood in Kabul behind the headline",
       "valid": true,
       "kind": "image",
       "y": 72,
@@ -1159,7 +1159,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "buildings and streets of a township in Kabul, no people",
+      "note": "rows of houses in Omid-e Sabz township, no people visible",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1179,7 +1179,7 @@
     "evidence": [
      {
       "ref": "i10",
-      "note": "homes and streets of Omid-e Sabz township, Kabul, with no people visible",
+      "note": "homes and infrastructure of Omid-e Sabz township, Kabul, no people visible",
       "valid": true,
       "kind": "image",
       "y": 72,
@@ -1202,29 +1202,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "four portraits of named individuals in the petition cards, bottom of first screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "i2",
-      "note": "portrait of Rokiatou Doumbia on a petition card",
+      "note": "portrait of a woman in hijab on a petition card, bottom of first screen",
       "valid": true,
       "kind": "image",
       "y": 753,
@@ -1238,7 +1217,42 @@
      },
      {
       "ref": "i3",
-      "note": "portrait of Imaan Mazari-Hazir and Hadi Ali Chattha",
+      "note": "portrait of a man and a woman on a petition card",
+      "valid": true,
+      "kind": "image",
+      "y": 753,
+      "box": {
+       "x": 391,
+       "y": 753,
+       "w": 319,
+       "h": 300
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "portrait of Rokiatou Doumbia on a petition card, top edge visible at the fold",
+      "valid": true,
+      "kind": "image",
+      "y": 753,
+      "box": {
+       "x": 52,
+       "y": 753,
+       "w": 319,
+       "h": 300
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "portrait of Imaan and Hadi on a petition card",
       "valid": true,
       "kind": "image",
       "y": 753,
@@ -1270,7 +1284,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "Gaza news tile, middle of the second news row: a woman carrying a baby and a small child walking past rubble",
+      "note": "Gaza news photo, centre of the lower news row: a small child walking beside a woman carrying a baby through rubble",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1308,23 +1322,22 @@
  },
  "observations": {
   "coder_a": [
-   "Petition cards ('Act Now') feature named individuals in illustrated halftone portraits under the first screen.",
-   "Hero is a research or news item on a specific abuse; the donate button is only in the menu as a yellow tab.",
-   "Brand uses a black and yellow system, with the yellow Donate Now tab as the single coloured menu item.",
-   "Mission-like sentence 'We campaign for a world where human rights are enjoyed by all' lacks a framing word, so not coded as mission.",
-   "'Trending topics' section links to issue pages."
+   "The first screen leads with a single current research story; the hero is an exposure of abuse, with the call to act placed immediately below as four individual-case petition cards.",
+   "Individual prisoners of conscience are the engine of the action section: each card is a named person with a photo and an Act Now button.",
+   "Navigation and body copy rely on three verbs for supporters (write a letter, volunteer, donate) with petition-signing first.",
+   "The mission appears as an aspiration headline ('We campaign for a world where human rights are enjoyed by all') under a grey band, not framed as a mission.",
+   "News tiles use full-bleed photojournalism with white label captions; trending topics are the only thematic entry points besides the menu."
   ],
   "coder_b": [
-   "Four petition cards for named individuals at risk ('Free Rokiatou Doumbia', 'Where is Humphrey Polepole?') put individual case advocacy right below the hero; a code separating case-based petitions from issue campaigns may be useful.",
-   "The hero is a news-style demand addressed to a government ('Taliban must halt...') with a Read More button; the ask to the visitor comes in the next section, not in the hero.",
-   "The hero photo has a visible photo caption and credit ('© Jawad'); visible photo credits and captions are not captured.",
-   "Scale is told through the membership movement ('more than 10 million people') rather than people helped; no beneficiary counts appear.",
-   "The latest-news grid names five countries in its headlines (Ecuador, El Salvador, Venezuela, Gaza, Saudi Arabia), showing global breadth through news rather than a list of programmes.",
-   "Volunteer only links to a careers subdomain; the 'Join' footer link points to membership, which none of the ask codes covers."
+   "The hero is a news demand addressed to a government ('Taliban must halt...'), not a message about the organisation.",
+   "Directly under the hero, Write for Rights petition cards put named individuals at risk ('Free ...', 'Where is ...?') with Act Now buttons.",
+   "The organisation frames itself as a movement of people ('more than 10 million people') rather than a service provider.",
+   "Populations are named only inside news items (Shia-Hazara residents, women searchers of missing persons), so says_who was coded false.",
+   "A 'Trending topics' row sorts content by issue (Technology, Discrimination, Death Penalty)."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

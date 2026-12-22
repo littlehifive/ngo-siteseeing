@@ -6,7 +6,7 @@
 - meta description: Amnesty International is a global movement of more than 10 million people in over 150 countries and territories who campaign for human rights
 - html lang: en-GB
 - page height: 3257 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:05+00:00
+- captured: 2026-12-22T03:54:56+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/amnesty3/seg/)

@@ -1,49 +1,223 @@
 {
-  "site_id": "spiinc",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Fiscal sponsor for open source software projects: b2 says it handles administrative tasks so projects need not run their own legal entity; it serves software projects, not a donor-funded social-impact mission."},
-  "codes": {
-    "headline": {"value": null, "evidence": []},
-    "says_who": {"present": true, "evidence": [{"ref": "b2", "quote": "fiscal sponsor for organizations that develop open source software and hardware"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b2", "quote": "handling their non-technical administrative tasks"}]},
-    "says_where": {"present": false, "evidence": []},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b2", "quote": "Our mission is to help substantial and significant open source projects"}]},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b2", "quote": "Software in the Public Interest (SPI) is a non-profit corporation"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "b5", "quote": "incorporated as a non-profit organization on June 16, 1997"}]},
-    "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": false, "evidence": []},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l4", "quote": "Donations"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "none", "label": "", "evidence": [{"ref": "s0", "note": "only plain text and menu links, no button"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b3", "quote": "Projects interested in becoming associated with SPI should read"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "l13", "quote": "Board of Directors"}]},
-    "hero_media": {"value": "text", "evidence": [{"ref": "s0", "note": "plain white page of text under a small logo and blue menu"}]},
-    "hero_subject": {"value": "none", "evidence": [{"ref": "s0", "note": "no dominant visual, only a small logo top left"}]},
-    "people_pictured": {"present": false, "evidence": []},
-    "children_pictured": {"present": false, "evidence": []},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "spiinc",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": false,
+  "reason": "Fiscal sponsor: b2 says SPI acts 'as a fiscal sponsor for organizations that develop open source software and hardware'.",
+  "excluded_as": "foundation"
+ },
+ "codes": {
+  "headline": {
+   "value": "Software in the Public Interest (SPI) is a non-profit corporation registered in the state of New York founded to act as a fiscal sponsor for organizations that develop open source software and hardware.",
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "Software in the Public Interest (SPI) is a non-profit corporation registered in the state of New York founded to act as a fiscal sponsor for organizations that develop open source software and hardware."
+    }
+   ]
   },
-  "observations": [
-    "Plain wiki-style page of dense paragraphs with no hero, photos or calls to action; it reads like an administrative notice board.",
-    "Legal status is foregrounded: incorporation date, IRS 501(c)(3) ruling and tax deductibility explained in prose.",
-    "Governance documents (By-Laws, Certificate of Incorporation, Board of Directors) are linked in the body as the transparency offer.",
-    "Audience is the open source projects it sponsors, not beneficiaries or general donors; 'members' are individuals who join."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "organizations that develop open source software and hardware"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "handling their non-technical administrative tasks"
+    }
+   ]
+  },
+  "says_where": {
+   "present": false,
+   "evidence": []
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "Our mission is to help substantial and significant open source projects"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b5",
+     "quote": "incorporated as a non-profit organization on June 16, 1997"
+    }
+   ]
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l4",
+     "quote": "Donations"
+    },
+    {
+     "ref": "b12",
+     "quote": "See the donations page for details on how to contribute"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l13",
+     "quote": "Board of Directors"
+    },
+    {
+     "ref": "b8",
+     "quote": "It has a Board of Directors which includes four officers"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "Software in the Public Interest (SPI) is a non-profit corporation"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "none",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "no button or hero link; only plain menu and text links"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b2",
+     "quote": "fiscal sponsor for organizations that develop open source software and hardware"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "text",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "text-only page, small logo top left, no hero image"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "graphic",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "only the SPI logo and body text on white"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "Plain text page with no imagery apart from the logo; reads as an administrative reference page.",
+  "Describes legal status in detail (incorporation date, IRS 501(c)(3) ruling, by-laws), as credibility through legal standing.",
+  "Audience is the open source projects it sponsors; donors are secondary and sent to a Donations page.",
+  "Page is a wiki-managed site; footer credits the CMS and licence."
+ ]
 }

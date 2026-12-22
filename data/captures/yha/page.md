@@ -6,7 +6,7 @@
 - meta description: Discover high-quality, low-cost hostels, camping & glamping across England & Wales. Suitable for families & backpackers. Book with YHA for the best price.
 - html lang: en
 - page height: 5551 px (first screen is y < 900)
-- captured: 2026-12-22T00:11:29+00:00
+- captured: 2026-12-22T04:11:38+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 4 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

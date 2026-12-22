@@ -1,0 +1,63 @@
+{
+  "site_id": "yorkshiredalesriverstrust",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Not the rivers trust's homepage: the address now serves 'VanVentures', a van-life travel blog (b8 'Van Life in the UK — The Honest Version', b77 '© 2026 VanVentures').", "excluded_as": "not_org_site"},
+  "codes": {
+    "headline": {"value": "Van Life in the UK — The Honest Version", "evidence": [{"ref": "b8", "quote": "Van Life in the UK — The Honest Version"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "Detailed stopover reviews, parking strategies, and the advice van lifers actually need."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "Van Life in the UK"},
+      {"ref": "b10", "quote": "articles from real van travels across the UK"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b8", "quote": "Van Life in the UK — The Honest Version"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "All Posts", "evidence": [
+      {"ref": "l8", "quote": "All Posts"},
+      {"ref": "s0", "note": "filled red 'All Posts' pill, first of a row of category filter buttons below the hero"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b10", "quote": "Whether you’re planning your next trip or just after a good read about life on the road, you’re in the right place."}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i2", "note": "full-width aerial photo (1440x477) of a road winding between lochs and rocky islands behind the headline"}
+    ]},
+    "hero_subject": {"value": "place", "evidence": [
+      {"ref": "i2", "note": "aerial landscape of a coastal road and water, no people"}
+    ]},
+    "people_pictured": {"present": false, "evidence": []},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The capture URL redirects from the rivers trust to vanventures.co.uk; nothing on the page mentions the Yorkshire Dales Rivers Trust, rivers or conservation.",
+    "The page is a current, actively updated blog (posts to December 2026), so a lapsed charity domain can look healthy and professional while carrying unrelated content.",
+    "The site positions itself against social media ('Not the Instagram version'), a framing of authenticity rather than mission.",
+    "Codes were filled for the blog as found; says_what and says_where describe the blog's own offer (stopover reviews across the UK), not a charity's work."
+  ]
+}

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery humanitarian NGO: b12 says it delivers humanitarian medical aid in all 50 U.S. states and 90+ countries."
+   "reason": "Programme-delivery humanitarian NGO: b12 says it delivers humanitarian medical aid in the US and 90+ countries, funded by donations.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Humanitarian programme-delivery NGO: b12 'Humanitarian medical aid in all 50 U.S. states and 90+ countries' and b58 says it equips health professionals."
+   "reason": "Humanitarian programme-delivery NGO: b12 'Humanitarian medical aid in all 50 U.S. states and 90+ countries' with a donation form and aid tracker.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -34,7 +36,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "Anytime. Anywhere.Anyone in Need.",
+    "value": "Anytime. Anywhere. Anyone in Need.",
     "value_supported": true
    },
    "coder_b": {
@@ -55,11 +57,11 @@
       "position": "first_screen"
      }
     ],
-    "value": "Anytime. Anywhere.Anyone in Need.",
+    "value": "Anytime. Anywhere. Anyone in Need.",
     "value_supported": true
    },
    "status": "agreed",
-   "value": "Anytime. Anywhere.Anyone in Need."
+   "value": "Anytime. Anywhere. Anyone in Need."
   },
   "says_who": {
    "coder_a": {
@@ -88,7 +90,7 @@
     "evidence": [
      {
       "ref": "b58",
-      "quote": "health professionals in resource-poor communities",
+      "quote": "Direct Relief equips health professionals in resource-poor communities",
       "valid": true,
       "kind": "text",
       "y": 4198,
@@ -149,7 +151,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "Humanitarian medical aid in all 50 U.S. states",
+      "quote": "Humanitarian medical aid in all 50 U.S. states and 90+ countries.",
       "valid": true,
       "kind": "text",
       "y": 493,
@@ -203,7 +205,7 @@
      },
      {
       "ref": "b29",
-      "quote": "in Nepal",
+      "quote": "a health facility supported by Direct Relief in Nepal",
       "valid": true,
       "kind": "text",
       "y": 2025,
@@ -224,7 +226,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "all 50 U.S. states",
+      "quote": "in all 50 U.S. states",
       "valid": true,
       "kind": "text",
       "y": 493,
@@ -238,7 +240,7 @@
      },
      {
       "ref": "b29",
-      "quote": "supported by Direct Relief in Nepal",
+      "quote": "a health facility supported by Direct Relief in Nepal",
       "valid": true,
       "kind": "text",
       "y": 2025,
@@ -263,14 +265,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l72",
+      "ref": "l74",
       "quote": "Mission",
       "valid": true,
       "kind": "link",
-      "y": 7445,
+      "y": 7474,
       "box": {
        "x": 106,
-       "y": 7445,
+       "y": 7474,
        "w": 49,
        "h": 16
       },
@@ -284,14 +286,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l72",
+      "ref": "l74",
       "quote": "Mission",
       "valid": true,
       "kind": "link",
-      "y": 7445,
+      "y": 7474,
       "box": {
        "x": 106,
-       "y": 7445,
+       "y": 7474,
        "w": 49,
        "h": 16
       },
@@ -307,40 +309,6 @@
   },
   "lead_frame": {
    "coder_a": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b10",
-      "quote": "You don't have to donate. That's why it's so extraordinary if you do.",
-      "valid": true,
-      "kind": "text",
-      "y": 143,
-      "box": {
-       "x": 408,
-       "y": 143,
-       "w": 624,
-       "h": 28
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "donation amount box and DONATE button directly under the hero headline",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "ask"
-   },
-   "coder_b": {
     "type": "category",
     "evidence": [
      {
@@ -373,6 +341,26 @@
      }
     ],
     "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Anytime. Anywhere.Anyone in Need.",
+      "valid": true,
+      "kind": "text",
+      "y": 383,
+      "box": {
+       "x": 785,
+       "y": 383,
+       "w": 314,
+       "h": 89
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
    },
    "status": "dispute"
   },
@@ -423,7 +411,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "all 50 U.S. states and 90+ countries",
+      "quote": "in all 50 U.S. states and 90+ countries",
       "valid": true,
       "kind": "text",
       "y": 493,
@@ -438,7 +426,7 @@
     ],
     "present": true,
     "position": "first_screen",
-    "value": "Humanitarian medical aid in all 50 U.S. states and 90+ countries."
+    "value": "all 50 U.S. states and 90+ countries"
    },
    "status": "agreed",
    "present": true,
@@ -451,7 +439,7 @@
     "evidence": [
      {
       "ref": "b52",
-      "quote": "78-year history",
+      "quote": "in its 78-year history",
       "valid": true,
       "kind": "text",
       "y": 3627,
@@ -597,7 +585,7 @@
     "evidence": [
      {
       "ref": "b32",
-      "quote": "every person whose life is improved or saved",
+      "quote": "Everything Direct Relief does, every person whose life is improved or saved",
       "valid": true,
       "kind": "text",
       "y": 2384,
@@ -620,107 +608,49 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b75",
-      "quote": "Channeling Medicines for Ethiopia, With the Help of Santa Barbara Connection",
-      "valid": true,
-      "kind": "text",
-      "y": 5158,
-      "box": {
-       "x": 101,
-       "y": 5158,
-       "w": 379,
-       "h": 346
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b76",
-      "quote": "Serkaddis Alemu",
-      "valid": true,
-      "kind": "text",
-      "y": 5516,
-      "box": {
-       "x": 101,
-       "y": 5516,
-       "w": 359,
-       "h": 137
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b76",
-      "quote": "That’s the response Serkaddis Alemu gives when asked why she and so many others spend so many late nights working",
-      "valid": true,
-      "kind": "text",
-      "y": 5516,
-      "box": {
-       "x": 101,
-       "y": 5516,
-       "w": 359,
-       "h": 137
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "404,277,171",
+      "ref": "b20",
+      "quote": "doses of medicine",
       "valid": true,
       "kind": "text",
-      "y": 1231,
+      "y": 1344,
       "box": {
        "x": 815,
-       "y": 1231,
-       "w": 382,
-       "h": 85
+       "y": 1344,
+       "w": 123,
+       "h": 15
       },
       "position": "lower"
      },
      {
-      "ref": "b25",
-      "quote": "24,255",
+      "ref": "b24",
+      "quote": "deliveries",
       "valid": true,
       "kind": "text",
-      "y": 1428,
+      "y": 1511,
       "box": {
        "x": 815,
-       "y": 1428,
-       "w": 145,
-       "h": 58
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "2,751",
-      "valid": true,
-      "kind": "text",
-      "y": 1428,
-      "box": {
-       "x": 1076,
-       "y": 1428,
-       "w": 118,
-       "h": 58
+       "y": 1511,
+       "w": 69,
+       "h": 15
       },
       "position": "lower"
      }
@@ -760,16 +690,16 @@
       "position": "lower"
      },
      {
-      "ref": "b27",
-      "quote": "2,751",
+      "ref": "b80",
+      "quote": "Direct Relief sent 535 shipments of requested medical aid",
       "valid": true,
       "kind": "text",
-      "y": 1428,
+      "y": 6192,
       "box": {
-       "x": 1076,
-       "y": 1428,
-       "w": 118,
-       "h": 58
+       "x": 100,
+       "y": 6192,
+       "w": 578,
+       "h": 39
       },
       "position": "lower"
      }
@@ -838,7 +768,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "accolades strip in hero: Charity Watch Top-Rated, Charity Navigator 'PERFECT', Forbes '100% efficient'",
+      "note": "first-screen accolades graphic: Charity Watch Top-Rated 'A+', Charity Navigator 'Perfect', Forbes '100% efficient'",
       "valid": true,
       "kind": "image",
       "y": 684,
@@ -863,20 +793,6 @@
        "h": 18
       },
       "position": "lower"
-     },
-     {
-      "ref": "b48",
-      "quote": "Seoul Peace Prize",
-      "valid": true,
-      "kind": "text",
-      "y": 2846,
-      "box": {
-       "x": 1145,
-       "y": 2846,
-       "w": 104,
-       "h": 15
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -887,7 +803,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "accolades strip in the hero: 'A+' CharityWatch Top-Rated seal, 'PERFECT' Charity Navigator, '100% efficient' Forbes",
+      "note": "accolades strip under the donate form: 'A+' CharityWatch top-rated, 'PERFECT' Charity Navigator, '100%' efficient Forbes",
       "valid": true,
       "kind": "image",
       "y": 684,
@@ -938,91 +854,19 @@
   "press": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i5",
-      "note": "Forbes masthead logo in the accolades row",
-      "valid": true,
-      "kind": "image",
-      "y": 2881,
-      "box": {
-       "x": 424,
-       "y": 2881,
-       "w": 275,
-       "h": 138
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i6",
-      "note": "Fast Company masthead logo in the accolades row",
-      "valid": true,
-      "kind": "image",
-      "y": 2881,
-      "box": {
-       "x": 742,
-       "y": 2881,
-       "w": 275,
-       "h": 138
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "Forbes masthead with '100% efficient' in the hero accolades strip",
-      "valid": true,
-      "kind": "image",
-      "y": 684,
-      "box": {
-       "x": 785,
-       "y": 684,
-       "w": 437,
-       "h": 138
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i5",
-      "note": "Forbes masthead under '100% Efficiency Rating, Top 10 U.S. Charities'",
-      "valid": true,
-      "kind": "image",
-      "y": 2881,
-      "box": {
-       "x": 424,
-       "y": 2881,
-       "w": 275,
-       "h": 138
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i6",
-      "note": "Fast Company masthead under 'Top 10 Most Innovative Non-Profits'",
-      "valid": true,
-      "kind": "image",
-      "y": 2881,
-      "box": {
-       "x": 742,
-       "y": 2881,
-       "w": 275,
-       "h": 138
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "endorsement": {
    "coder_a": {
@@ -1060,16 +904,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l9",
-      "quote": "DONATE",
+      "ref": "b15",
+      "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 608,
+      "kind": "text",
+      "y": 621,
       "box": {
-       "x": 981,
-       "y": 608,
-       "w": 160,
-       "h": 44
+       "x": 1030,
+       "y": 621,
+       "w": 62,
+       "h": 18
       },
       "position": "first_screen"
      }
@@ -1095,6 +939,20 @@
       "position": "first_screen"
      },
      {
+      "ref": "l8",
+      "quote": "You don't have to donate. That's why it's so extraordinary if you do.",
+      "valid": true,
+      "kind": "link",
+      "y": 147,
+      "box": {
+       "x": 408,
+       "y": 147,
+       "w": 624,
+       "h": 21
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "l9",
       "quote": "DONATE",
       "valid": true,
@@ -1107,20 +965,6 @@
        "h": 44
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l42",
-      "quote": "DONATE MONTHLY",
-      "valid": true,
-      "kind": "link",
-      "y": 4883,
-      "box": {
-       "x": 172,
-       "y": 4883,
-       "w": 139,
-       "h": 22
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1227,14 +1071,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b90",
+      "ref": "b92",
       "quote": "Get stories, emergency updates, and humanitarian impact delivered to your inbox.",
       "valid": true,
       "kind": "text",
-      "y": 6946,
+      "y": 6974,
       "box": {
        "x": 432,
-       "y": 6946,
+       "y": 6974,
        "w": 577,
        "h": 19
       },
@@ -1248,14 +1092,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b90",
+      "ref": "b92",
       "quote": "Get stories, emergency updates, and humanitarian impact delivered to your inbox.",
       "valid": true,
       "kind": "text",
-      "y": 6946,
+      "y": 6974,
       "box": {
        "x": 432,
-       "y": 6946,
+       "y": 6974,
        "w": 577,
        "h": 19
       },
@@ -1307,10 +1151,24 @@
        "h": 44
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "dollar amount field and DONATE button under the hero headline, right half",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donate",
-    "label": "DONATE"
+    "label": "Donate"
    },
    "status": "agreed",
    "value": "donate",
@@ -1321,18 +1179,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b32",
-      "quote": "You don't have to donate.",
+      "ref": "b10",
+      "quote": "You don't have to donate. That's why it's so extraordinary if you do.",
       "valid": true,
       "kind": "text",
-      "y": 2384,
+      "y": 143,
       "box": {
-       "x": 218,
-       "y": 2384,
-       "w": 476,
-       "h": 107
+       "x": 408,
+       "y": 143,
+       "w": 624,
+       "h": 28
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 608,
+      "box": {
+       "x": 981,
+       "y": 608,
+       "w": 160,
+       "h": 44
+      },
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1355,18 +1227,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b62",
-      "quote": "Three Ways to Support Direct Relief’s Work.",
+      "ref": "s0",
+      "note": "hero donation form with charity-rating badges beneath it",
       "valid": true,
-      "kind": "text",
-      "y": 4391,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 156,
-       "y": 4391,
-       "w": 792,
-       "h": 49
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1379,28 +1251,28 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b103",
+      "ref": "b105",
       "quote": "Financials",
       "valid": true,
       "kind": "text",
-      "y": 7339,
+      "y": 7367,
       "box": {
        "x": 421,
-       "y": 7339,
+       "y": 7367,
        "w": 93,
        "h": 19
       },
       "position": "one_click"
      },
      {
-      "ref": "l77",
+      "ref": "l79",
       "quote": "Financial Policies",
       "valid": true,
       "kind": "link",
-      "y": 7479,
+      "y": 7508,
       "box": {
        "x": 421,
-       "y": 7479,
+       "y": 7508,
        "w": 108,
        "h": 16
       },
@@ -1414,28 +1286,28 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b103",
+      "ref": "b105",
       "quote": "Financials",
       "valid": true,
       "kind": "text",
-      "y": 7339,
+      "y": 7367,
       "box": {
        "x": 421,
-       "y": 7339,
+       "y": 7367,
        "w": 93,
        "h": 19
       },
       "position": "one_click"
      },
      {
-      "ref": "l77",
+      "ref": "l79",
       "quote": "Financial Policies",
       "valid": true,
       "kind": "link",
-      "y": 7479,
+      "y": 7508,
       "box": {
        "x": 421,
-       "y": 7479,
+       "y": 7508,
        "w": 108,
        "h": 16
       },
@@ -1454,14 +1326,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l74",
+      "ref": "l76",
       "quote": "Annual Reports",
       "valid": true,
       "kind": "link",
-      "y": 7377,
+      "y": 7405,
       "box": {
        "x": 421,
-       "y": 7377,
+       "y": 7405,
        "w": 96,
        "h": 16
       },
@@ -1475,14 +1347,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l74",
+      "ref": "l76",
       "quote": "Annual Reports",
       "valid": true,
       "kind": "link",
-      "y": 7377,
+      "y": 7405,
       "box": {
        "x": 421,
-       "y": 7377,
+       "y": 7405,
        "w": 96,
        "h": 16
       },
@@ -1501,14 +1373,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l83",
+      "ref": "l85",
       "quote": "Leadership",
       "valid": true,
       "kind": "link",
-      "y": 7411,
+      "y": 7439,
       "box": {
        "x": 1051,
-       "y": 7411,
+       "y": 7439,
        "w": 69,
        "h": 16
       },
@@ -1522,14 +1394,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l83",
+      "ref": "l85",
       "quote": "Leadership",
       "valid": true,
       "kind": "link",
-      "y": 7411,
+      "y": 7439,
       "box": {
        "x": 1051,
-       "y": 7411,
+       "y": 7439,
        "w": 69,
        "h": 16
       },
@@ -1549,7 +1421,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width photo of an aid worker with an orange backpack facing a van, text panel on right",
+      "note": "full-width faded photo of a woman with an emergency response backpack facing a van, behind the text panel on the right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1569,7 +1441,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-width photo of an aid worker with an Emergency Medical Response backpack walking toward a van, text panel overlaid on the right",
+      "note": "full-width photo of an aid worker with a Direct Relief 'Emergency Medical Response' backpack walking toward a van, fills most of s0 below the banner",
       "valid": true,
       "kind": "image",
       "y": 221,
@@ -1592,28 +1464,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "aid worker with Direct Relief Emergency Medical Response backpack beside a health van",
-      "valid": true,
-      "kind": "image",
-      "y": 221,
-      "box": {
-       "x": 0,
-       "y": 221,
-       "w": 1440,
-       "h": 754
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "workers"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "s0",
-      "note": "aid worker seen from behind wearing a Direct Relief 'Emergency Medical Response' backpack, another worker by a van",
+      "note": "aid worker with a Direct Relief Emergency Medical Response backpack, centre-left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1628,6 +1480,26 @@
     ],
     "value": "workers"
    },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "aid worker seen from behind carrying an emergency medical response backpack, a woman at a clinic van ahead",
+      "valid": true,
+      "kind": "image",
+      "y": 221,
+      "box": {
+       "x": 0,
+       "y": 221,
+       "w": 1440,
+       "h": 754
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
    "status": "agreed",
    "value": "workers"
   },
@@ -1636,55 +1508,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "hero photo of two women at a van, one with a Direct Relief backpack",
+      "ref": "s0",
+      "note": "two women beside a van, one wearing a Direct Relief backpack",
       "valid": true,
-      "kind": "image",
-      "y": 221,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 221,
+       "y": 0,
        "w": 1440,
-       "h": 754
+       "h": 900
       },
       "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i1",
-      "note": "hero photo of an aid worker with a backpack and a woman by a van",
-      "valid": true,
-      "kind": "image",
-      "y": 221,
-      "box": {
-       "x": 0,
-       "y": 221,
-       "w": 1440,
-       "h": 754
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen"
-  },
-  "children_pictured": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
+     },
      {
       "ref": "i3",
-      "note": "young girl laughing under a scarf outside a health facility in Nepal",
+      "note": "girl playing outside a health facility in Nepal",
       "valid": true,
       "kind": "image",
       "y": 1710,
@@ -1698,11 +1537,25 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
+     {
+      "ref": "i1",
+      "note": "aid worker with backpack and a woman by a van",
+      "valid": true,
+      "kind": "image",
+      "y": 221,
+      "box": {
+       "x": 0,
+       "y": 221,
+       "w": 1440,
+       "h": 754
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "i3",
       "note": "young girl playing with a scarf outside a health facility in Nepal",
@@ -1718,8 +1571,48 @@
       "position": "lower"
      },
      {
+      "ref": "i10",
+      "note": "doctor treating a young patient",
+      "valid": true,
+      "kind": "image",
+      "y": 3761,
+      "box": {
+       "x": 100,
+       "y": 3761,
+       "w": 610,
+       "h": 344
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "young girl laughing under a pink cloth",
+      "valid": true,
+      "kind": "image",
+      "y": 1710,
+      "box": {
+       "x": 684,
+       "y": 1710,
+       "w": 540,
+       "h": 317
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i12",
-      "note": "toddlers with a doctor at a community health center",
+      "note": "paediatric patient in a California clinic",
       "valid": true,
       "kind": "image",
       "y": 4504,
@@ -1730,18 +1623,39 @@
        "h": 200
       },
       "position": "lower"
-     },
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
-      "ref": "i19",
-      "note": "young boy standing between tents at a camp",
+      "ref": "i3",
+      "note": "young girl of about five playing outside a health facility in Nepal",
       "valid": true,
       "kind": "image",
-      "y": 6363,
+      "y": 1710,
       "box": {
-       "x": 527,
-       "y": 6363,
-       "w": 387,
-       "h": 218
+       "x": 684,
+       "y": 1710,
+       "w": 540,
+       "h": 317
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i12",
+      "note": "toddler patient at a community health center with a doctor",
+      "valid": true,
+      "kind": "image",
+      "y": 4504,
+      "box": {
+       "x": 156,
+       "y": 4504,
+       "w": 355,
+       "h": 200
       },
       "position": "lower"
      }
@@ -1773,19 +1687,19 @@
  },
  "observations": {
   "coder_a": [
-   "A thin banner above the hero reads 'You don't have to donate. That's why it's so extraordinary if you do.' It is a reverse-psychology donation appeal and repeats in the orange 'Giving is Good Medicine' block.",
-   "A live 'Aid Tracker' shows running totals since 1 Jan (dollars, doses, pounds, deliveries) with an 'unaudited' note. A real-time counter is a pattern the codebook has no code for.",
-   "Four accolades (Charity Navigator, Forbes, Fast Company, Seoul Peace Prize) appear twice: in the hero and in a full row lower down. Forbes and Fast Company are media logos used as ratings, so press and ratings_awards overlap here.",
-   "The hero has an inline donation amount field with a DONATE button, so giving is possible on the first screen without a click.",
-   "The page is year-end framed ('Over the holidays', 'Good Things Happened in 2026', holiday giving survey)."
+   "A live 'Aid Tracker' shows year-to-date totals (dollar value of aid, doses, pounds, deliveries) with a timestamp and an 'unaudited' note, an unusual real-time scale display.",
+   "The first screen opens with a reverse appeal ('You don't have to donate. That's why it's so extraordinary if you do') and places an inline donation amount box next to the headline.",
+   "A four-up credibility strip (Charity Navigator, Forbes, Fast Company, Seoul Peace Prize) makes third-party ratings the main proof section; Forbes and Fast Company are coded as rankings, not press.",
+   "Money is counted in-kind: the headline total is the value of medical aid delivered, not funds raised.",
+   "The 'In Focus' and 'Latest' sections mix rating news with disaster and operational updates."
   ],
   "coder_b": [
-   "A live 'Aid Tracker' shows running year-to-date totals with an update timestamp and the caveat 'Totals are unaudited'.",
-   "The page frames giving as voluntary and extraordinary ('You don't have to donate...'), repeated in a top banner and a mid-page donate band.",
-   "Neutrality claims ('Nongovernmental. Nonsectarian. Apolitical.') sit beside an efficiency slogan ('Efficient. Effective. Transparent.'); no code captures political or religious neutrality claims.",
-   "A 'Become a Partner' card asks companies for products, logistics or services (in-kind corporate giving), an ask type the codebook has no code for.",
-   "Financials coded from the footer column heading 'Financials' (its links: Annual Reports, Donation Policies, In-Kind Valuation, Financial Policies); none of the link labels is on the financials list. '2,751 healthcare providers supported' coded as activity numbers, not claim_org_people.",
-   "The newsletter block ('Hear From Direct Relief') shows text but the form area rendered empty; coded present from the text."
+   "A live 'Aid Tracker' counter (dollars of aid, doses, pounds, deliveries, providers) is timestamped to the minute and flagged 'Totals are unaudited', a real-time scale display no code captures as such.",
+   "Donation copy is framed around voluntariness ('You don't have to donate. That's why it's so extraordinary if you do.'), repeated in the top banner and the mid-page donate band.",
+   "Ratings and rankings appear three times (first-screen badge strip, a four-column accolades band, and two 'In Focus' news cards), making credibility the most repeated theme after the donate ask.",
+   "The footer is organised into Financials, Accreditation and Governance columns, including an 'In-Kind Valuation' link explaining how donated goods are valued, which matters because most aid totals are in-kind.",
+   "'2,751 healthcare providers supported' could be organisations served (claim_org_people) or health workers supported (ev_activity_numbers only); I coded it under ev_activity_numbers only, following the health-worker exclusion.",
+   "The 'Hear From Direct Relief' newsletter band renders as an empty black area in s4; I coded the sign-up from its text (b92)."
   ]
  },
  "models": {

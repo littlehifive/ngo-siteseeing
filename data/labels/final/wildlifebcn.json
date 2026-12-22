@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Regional wildlife conservation charity: b85 says its mission is protecting and restoring wildlife and wild places, and it manages nature reserves.",
-   "coder_b": "Regional conservation charity funded by members and donors: l24 'We manage nature reserves' and b85 states its mission to protect and restore wildlife; membership here is supporter membership, not a professional body."
+   "coder_a": "Environmental charity: b41 says its mission is protecting and restoring wildlife and wild places in three English counties.",
+   "coder_b": "Regional wildlife conservation charity: b41 says its mission is protecting and restoring wildlife and wild places across Bedfordshire, Cambridgeshire and Northamptonshire."
   }
  },
  "codes": {
@@ -14,7 +14,7 @@
    "value": "Secure a Wilder Future for our Waterways",
    "evidence": [
     {
-     "ref": "b79",
+     "ref": "b35",
      "quote": "Secure a Wilder Future for our Waterways",
      "kind": "text",
      "box": {
@@ -26,7 +26,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b79",
+     "ref": "b35",
      "quote": "Secure a Wilder Future for our Waterways",
      "kind": "text",
      "box": {
@@ -40,62 +40,37 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "Submenu link l26 'Advice for landowners' (under 'What we do', target /about-us/advice-landowners) names landowners, a group defined by situation that excludes most people, as a group the trust serves with advice; on_page links count.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "l26",
-     "quote": "Advice for landowners",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 442,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "says_what": {
    "status": "agreed",
    "present": true,
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l24",
-     "quote": "We manage nature reserves",
-     "kind": "link",
+     "ref": "b35",
+     "quote": "Waterways",
+     "kind": "text",
      "box": {
-      "x": 370,
-      "y": 352,
-      "w": 282,
-      "h": 45
+      "x": 330,
+      "y": 417,
+      "w": 781,
+      "h": 142
      },
      "position": "first_screen"
     },
     {
-     "ref": "l24",
-     "quote": "We manage nature reserves",
-     "kind": "link",
+     "ref": "b35",
+     "quote": "Wilder Future for our Waterways",
+     "kind": "text",
      "box": {
-      "x": 370,
-      "y": 352,
-      "w": 282,
-      "h": 45
+      "x": 330,
+      "y": 417,
+      "w": 781,
+      "h": 142
      },
      "position": "first_screen"
     },
     {
-     "ref": "b85",
-     "quote": "protecting and restoring wildlife and wild places",
+     "ref": "b41",
+     "quote": "wildlife and wild places across Bedfordshire, Cambridgeshire & Northamptonshire",
      "kind": "text",
      "box": {
       "x": 408,
@@ -104,10 +79,17 @@
       "h": 113
      },
      "position": "lower"
-    },
+    }
+   ]
+  },
+  "says_what": {
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "evidence": [
     {
-     "ref": "b106",
-     "quote": "Two years on from a water vole reintroduction",
+     "ref": "b62",
+     "quote": "water vole reintroduction which saw the species return to the Nene Wetlands for the first time in 30 years",
      "kind": "text",
      "box": {
       "x": 579,
@@ -116,16 +98,52 @@
       "h": 130
      },
      "position": "lower"
+    },
+    {
+     "ref": "b50",
+     "quote": "Wildlife Training Workshops",
+     "kind": "text",
+     "box": {
+      "x": 141,
+      "y": 2128,
+      "w": 438,
+      "h": 134
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b51",
+     "quote": "Learn new skills and get closer to nature",
+     "kind": "text",
+     "box": {
+      "x": 192,
+      "y": 2261,
+      "w": 336,
+      "h": 22
+     },
+     "position": "lower"
     }
    ]
   },
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b85",
+     "ref": "i1",
+     "note": "header logo reads Wildlife Trust for Beds, Cambs & Northants",
+     "kind": "image",
+     "box": {
+      "x": 18,
+      "y": 110,
+      "w": 255,
+      "h": 100
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b41",
      "quote": "across Bedfordshire, Cambridgeshire & Northamptonshire",
      "kind": "text",
      "box": {
@@ -137,7 +155,19 @@
      "position": "lower"
     },
     {
-     "ref": "b85",
+     "ref": "i1",
+     "note": "logo at top left reads 'Wildlife Trust for Beds, Cambs & Northants'",
+     "kind": "image",
+     "box": {
+      "x": 18,
+      "y": 110,
+      "w": 255,
+      "h": 100
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b41",
      "quote": "across Bedfordshire, Cambridgeshire & Northamptonshire",
      "kind": "text",
      "box": {
@@ -145,18 +175,6 @@
       "y": 1051,
       "w": 624,
       "h": 113
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b102",
-     "quote": "New Super National Nature Reserve launched in the North Chilterns",
-     "kind": "text",
-     "box": {
-      "x": 223,
-      "y": 2990,
-      "w": 265,
-      "h": 85
      },
      "position": "lower"
     }
@@ -168,7 +186,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b85",
+     "ref": "b41",
      "quote": "The Wildlife Trust BCN mission is to create a wilder future",
      "kind": "text",
      "box": {
@@ -180,8 +198,8 @@
      "position": "lower"
     },
     {
-     "ref": "b85",
-     "quote": "The Wildlife Trust BCN mission is to create a wilder future by protecting and restoring wildlife and wild places",
+     "ref": "b41",
+     "quote": "The Wildlife Trust BCN mission is to create a wilder future",
      "kind": "text",
      "box": {
       "x": 408,
@@ -198,7 +216,7 @@
    "value": "ask",
    "evidence": [
     {
-     "ref": "b79",
+     "ref": "b35",
      "quote": "Secure a Wilder Future for our Waterways",
      "kind": "text",
      "box": {
@@ -210,7 +228,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b80",
+     "ref": "b36",
      "quote": "Donate for Wilder Waterways",
      "kind": "text",
      "box": {
@@ -222,7 +240,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "b79",
+     "ref": "b35",
      "quote": "Secure a Wilder Future for our Waterways",
      "kind": "text",
      "box": {
@@ -234,7 +252,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -285,8 +303,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b106",
-     "quote": "which saw the species return to the Nene Wetlands for the first time in 30 years",
+     "ref": "b62",
+     "quote": "the species return to the Nene Wetlands for the first time in 30 years",
      "kind": "text",
      "box": {
       "x": 579,
@@ -297,7 +315,19 @@
      "position": "lower"
     },
     {
-     "ref": "b106",
+     "ref": "b61",
+     "quote": "Conservationists celebrate successful 2026 for water voles in Northants wetland",
+     "kind": "text",
+     "box": {
+      "x": 579,
+      "y": 2990,
+      "w": 281,
+      "h": 113
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b62",
      "quote": "a water vole reintroduction which saw the species return to the Nene Wetlands for the first time in 30 years",
      "kind": "text",
      "box": {
@@ -346,7 +376,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b109",
+     "ref": "b65",
      "quote": "has been awarded the prestigious Christopher Cadbury Medal",
      "kind": "text",
      "box": {
@@ -358,7 +388,7 @@
      "position": "lower"
     },
     {
-     "ref": "b109",
+     "ref": "b65",
      "quote": "has been awarded the prestigious Christopher Cadbury Medal",
      "kind": "text",
      "box": {
@@ -389,7 +419,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -401,31 +431,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l63",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 307,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l63",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 307,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -444,19 +450,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l55",
-     "quote": "Take action for a wilder future",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 577,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l94",
+     "ref": "l51",
      "quote": "Sign the petition",
      "kind": "link",
      "box": {
@@ -468,19 +462,19 @@
      "position": "lower"
     },
     {
-     "ref": "l55",
-     "quote": "Take action for a wilder future",
+     "ref": "l48",
+     "quote": "Take Action",
      "kind": "link",
      "box": {
-      "x": 370,
-      "y": 577,
-      "w": 282,
-      "h": 45
+      "x": 720,
+      "y": 857,
+      "w": 261,
+      "h": 135
      },
      "position": "first_screen"
     },
     {
-     "ref": "l94",
+     "ref": "l51",
      "quote": "Sign the petition",
      "kind": "link",
      "box": {
@@ -496,55 +490,31 @@
   "ask_volunteer": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "l52",
-     "quote": "Volunteer",
+     "ref": "l69",
+     "quote": "Volunteering",
      "kind": "link",
      "box": {
-      "x": 370,
-      "y": 442,
-      "w": 282,
-      "h": 45
+      "x": 732,
+      "y": 4768,
+      "w": 95,
+      "h": 19
      },
-     "position": "first_screen"
+     "position": "lower"
     },
     {
-     "ref": "l64",
-     "quote": "Fundraise for us",
+     "ref": "l69",
+     "quote": "Volunteering",
      "kind": "link",
      "box": {
-      "x": 370,
-      "y": 352,
-      "w": 282,
-      "h": 45
+      "x": 732,
+      "y": 4768,
+      "w": 95,
+      "h": 19
      },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l64",
-     "quote": "Fundraise for us",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 352,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l52",
-     "quote": "Volunteer",
-     "kind": "link",
-     "box": {
-      "x": 370,
-      "y": 442,
-      "w": 282,
-      "h": 45
-     },
-     "position": "first_screen"
+     "position": "lower"
     }
    ]
   },
@@ -554,19 +524,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l4",
-     "quote": "E-News",
-     "kind": "link",
-     "box": {
-      "x": 727,
-      "y": 62,
-      "w": 77,
-      "h": 27
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l102",
+     "ref": "l59",
      "quote": "Get email updates",
      "kind": "link",
      "box": {
@@ -590,7 +548,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l102",
+     "ref": "l59",
      "quote": "Get email updates",
      "kind": "link",
      "box": {
@@ -609,7 +567,7 @@
    "label": "Donate for Wilder Waterways",
    "evidence": [
     {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -621,7 +579,7 @@
      "position": "first_screen"
     },
     {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -629,6 +587,18 @@
       "y": 588,
       "w": 320,
       "h": 76
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "large red-orange pill button centred under the hero headline",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -639,7 +609,19 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "b86",
+     "ref": "b36",
+     "quote": "Donate for Wilder Waterways",
+     "kind": "text",
+     "box": {
+      "x": 597,
+      "y": 615,
+      "w": 246,
+      "h": 22
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b42",
      "quote": "Support our work by becoming a member.",
      "kind": "text",
      "box": {
@@ -651,7 +633,7 @@
      "position": "lower"
     },
     {
-     "ref": "l88",
+     "ref": "l45",
      "quote": "Donate for Wilder Waterways",
      "kind": "link",
      "box": {
@@ -663,16 +645,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b86",
-     "quote": "Support our work by becoming a member.",
-     "kind": "text",
+     "ref": "l2",
+     "quote": "Become a member",
+     "kind": "link",
      "box": {
-      "x": 497,
-      "y": 1173,
-      "w": 446,
-      "h": 29
+      "x": 1170,
+      "y": 10,
+      "w": 171,
+      "h": 33
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -699,38 +681,8 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "full-width darkened photo of an otter on a snowy log, headline and button overlaid",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "full-width photo of an otter on a snowy log, with the Wilder Future Fund logo bottom left and the headline and donate button centred",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "hero_subject": {
-   "status": "agreed",
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "i7",
-     "note": "otter on a fallen tree in snow, no people",
+     "ref": "i2",
+     "note": "full-width photo of an otter on a snowy log with Wilder Future Fund logo",
      "kind": "image",
      "box": {
       "x": 0,
@@ -741,8 +693,38 @@
      "position": "first_screen"
     },
     {
-     "ref": "i7",
-     "note": "an otter standing on a fallen tree in snow, no people",
+     "ref": "i2",
+     "note": "full-width photo of an otter on a snowy fallen tree with the Wilder Future Fund badge",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 223,
+      "w": 1440,
+      "h": 634
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "hero_subject": {
+   "status": "agreed",
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i2",
+     "note": "otter standing on a fallen tree in snow",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 223,
+      "w": 1440,
+      "h": 634
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i2",
+     "note": "an otter in a snowy riverside setting; no people",
      "kind": "image",
      "box": {
       "x": 0,
@@ -760,8 +742,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "i9",
-     "note": "people on a wild walk, shown on the Gift Memberships tile",
+     "ref": "i4",
+     "note": "two people walking through a meadow on a wild walk",
      "kind": "image",
      "box": {
       "x": 720,
@@ -772,8 +754,8 @@
      "position": "lower"
     },
     {
-     "ref": "i9",
-     "note": "two people walking through woodland",
+     "ref": "i4",
+     "note": "two women walking through long grass in woodland",
      "kind": "image",
      "box": {
       "x": 720,
@@ -784,8 +766,8 @@
      "position": "lower"
     },
     {
-     "ref": "i10",
-     "note": "person in a woolly hat kneeling in long grass",
+     "ref": "i5",
+     "note": "person in a woolly hat crouching in a meadow",
      "kind": "image",
      "box": {
       "x": 0,
@@ -796,8 +778,8 @@
      "position": "lower"
     },
     {
-     "ref": "i12",
-     "note": "group cheering at the North Chilterns nature reserve launch",
+     "ref": "i7",
+     "note": "group of adults cheering at a nature reserve launch",
      "kind": "image",
      "box": {
       "x": 198,
@@ -824,24 +806,24 @@
  },
  "observations": {
   "coder_a": [
-   "A seasonal appeal (Wilder Future Fund, Christmas gift memberships) takes over the hero; membership is the main route to giving, with a 'Become a member' strip above the header.",
-   "Four-tile grid under the mission mixes a petition (Save Natural England), gift memberships, workshops and a shop, so the ask is spread across action, membership and retail.",
-   "Wildlife is the hero subject; people appear mainly in tiles and news, and no service users are quoted.",
-   "Opening tagline 'The best way to protect nature near you' is a local-focus claim that no code records."
+   "Membership is pushed repeatedly: top banner, JOIN US nav button, mission block, and a gift membership tile.",
+   "Quad of promo tiles mixes advocacy petition (Save Natural England), gift memberships, training workshops and shop.",
+   "News teasers centre on the CEO and species reintroduction rather than on people helped.",
+   "A named funding campaign (Wilder Future Fund) with its own logo leads the hero."
   ],
   "coder_b": [
-   "Membership is the standing ask, separate from donation: a 'Become a member' top bar, a JOIN US nav item with lifetime and gift memberships, and a member button under the mission. No code captures membership as a revenue ask.",
-   "Commerce sits next to giving: shop, coppice products, lottery, adopt-a-species and Christmas gift memberships.",
-   "The hero is a named restricted appeal (Wilder Future Fund / Wilder Waterways) with its own logo, rather than a general donation ask.",
-   "The imagery is animals and landscapes; the one outcome shown is ecological (water voles back on the Nene Wetlands). I coded outcome_claim true, but the codebook defines outcomes as changes in people's lives.",
-   "says_who rests only on the submenu label 'Advice for landowners'; the page names no other specific population.",
-   "A fixed social 'Share' rail runs down the left edge of the first screen."
+   "Membership is the main relationship offered: a top banner ('The best way to protect nature near you. Become a member'), a JOIN US menu tab, a mid-page member ask and Christmas gift memberships.",
+   "The hero appeal is for a named fund ('Wilder Future Fund') shown with its own logo badge, rather than for the organisation generally.",
+   "The petition, hosted on the national federation's action site, defends a government agency ('Save Natural England: Nature's protector is under threat').",
+   "The shop sells branded merchandise and 'adopt a species' packs alongside paid training workshops, so trading income gets equal tiles with the petition and membership.",
+   "The CEO's award and a reserve launch with a minister appear as news cards; leadership and partner credibility are carried by news rather than dedicated sections.",
+   "A vertical social-share rail and an animated snowfall effect over the hero are persistent first-screen elements."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

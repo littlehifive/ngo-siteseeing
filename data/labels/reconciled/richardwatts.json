@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Almshouse and local grants charity: b11 and b12 say it provides almshouse accommodation and grants (ambiguous, it also funds others, but it runs housing)."
+   "reason": "Local almshouse and grants charity: b11 and b12 say it provides almshouse accommodation and grants to people in Medway, so it delivers services itself.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Local almshouse charity delivering services: b11 'Provide almshouse accommodation' and b12 grants mostly to individuals, so its main work is not funding other organisations; it is endowed (b9) rather than visibly donor-funded, which makes this borderline."
+   "reason": "Local almshouse charity that runs its own housing as well as giving grants: b11 'Provide almshouse accommodation', b12 'Provide grants to people, schools and organisations'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -18,16 +20,48 @@
   "headline": {
    "coder_a": {
     "type": "text",
-    "evidence": [],
-    "value": null
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "charity name in large white type on the blue header band, drawn as an image (logo), top left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Richard Watts Charities",
+    "value_supported": true
    },
    "coder_b": {
     "type": "text",
-    "evidence": [],
-    "value": null
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Richard Watts Charities thrive today due to the generosity and vision of Richard Watts (1513-1579).",
+      "valid": true,
+      "kind": "text",
+      "y": 583,
+      "box": {
+       "x": 286,
+       "y": 583,
+       "w": 809,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Richard Watts Charities thrive today due to the generosity and vision of Richard Watts (1513-1579).",
+    "value_supported": true
    },
    "status": "agreed",
-   "value": null
+   "value": "Richard Watts Charities"
   },
   "says_who": {
    "coder_a": {
@@ -56,7 +90,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "provide assistance to people living, or schools and organisations based within, the Medway unitary authority area",
+      "quote": "people living, or schools and organisations based within, the Medway unitary authority area",
       "valid": true,
       "kind": "text",
       "y": 727,
@@ -70,7 +104,7 @@
      },
      {
       "ref": "b15",
-      "quote": "working with the people of Rochester",
+      "quote": "the people of Rochester",
       "valid": true,
       "kind": "text",
       "y": 781,
@@ -206,7 +240,7 @@
      },
      {
       "ref": "b15",
-      "quote": "the people of Rochester",
+      "quote": "working with the people of Rochester",
       "valid": true,
       "kind": "text",
       "y": 781,
@@ -229,55 +263,18 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
-  },
-  "lead_frame": {
-   "coder_a": {
-    "type": "category",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "The Charities provide assistance in times of need",
+      "ref": "b10",
+      "quote": "Our current aims are to:",
       "valid": true,
       "kind": "text",
-      "y": 583,
+      "y": 637,
       "box": {
        "x": 286,
-       "y": 583,
-       "w": 809,
-       "h": 36
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "solution"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b9",
-      "quote": "The Charities provide assistance in times of need and enable people to live as independently as possible.",
-      "valid": true,
-      "kind": "text",
-      "y": 583,
-      "box": {
-       "x": 286,
-       "y": 583,
-       "w": 809,
-       "h": 36
+       "y": 637,
+       "w": 187,
+       "h": 18
       },
       "position": "first_screen"
      },
@@ -296,10 +293,91 @@
       "position": "first_screen"
      }
     ],
-    "value": "solution"
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Our current aims are to:",
+      "valid": true,
+      "kind": "text",
+      "y": 637,
+      "box": {
+       "x": 286,
+       "y": 637,
+       "w": 187,
+       "h": 18
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "Provide almshouse accommodation",
+      "valid": true,
+      "kind": "text",
+      "y": 655,
+      "box": {
+       "x": 315,
+       "y": 655,
+       "w": 275,
+       "h": 18
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "status": "agreed",
-   "value": "solution"
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name of the charity is the only large text on the first screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Richard Watts Charities thrive today due to the generosity and vision of Richard Watts (1513-1579).",
+      "valid": true,
+      "kind": "text",
+      "y": 583,
+      "box": {
+       "x": 286,
+       "y": 583,
+       "w": 809,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
   },
   "claim_reach": {
    "coder_a": {
@@ -345,7 +423,7 @@
     "evidence": [
      {
       "ref": "b15",
-      "quote": "has been working with the people of Rochester for over 400 years",
+      "quote": "for over 400 years",
       "valid": true,
       "kind": "text",
       "y": 781,
@@ -366,7 +444,7 @@
     "evidence": [
      {
       "ref": "b15",
-      "quote": "for over 400 years",
+      "quote": "Richard Watts Charity was established and has been working with the people of Rochester for over 400 years",
       "valid": true,
       "kind": "text",
       "y": 781,
@@ -647,7 +725,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button on first screen, only the menu bar",
+      "note": "no button on the first screen apart from the tab menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -668,7 +746,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button anywhere on the first screen: title bar, menu, a panorama photo, then body text",
+      "note": "no button or hero link on the first screen; only the grey menu bar and body text",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -682,16 +760,30 @@
      }
     ],
     "value": "none",
-    "label": null
+    "label": ""
    },
    "status": "agreed",
    "value": "none",
-   "label": null
+   "label": ""
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Almshouses",
+      "valid": true,
+      "kind": "link",
+      "y": 149,
+      "box": {
+       "x": 380,
+       "y": 149,
+       "w": 188,
+       "h": 36
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b14",
       "quote": "We are only allowed to provide assistance to people living",
@@ -713,38 +805,37 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "We are only allowed to provide assistance to people living, or schools and organisations based within, the Medway unitary authority area.",
+      "ref": "b16",
+      "quote": "For those interested in the work the Charities do now",
       "valid": true,
       "kind": "text",
-      "y": 727,
+      "y": 853,
       "box": {
        "x": 286,
-       "y": 727,
-       "w": 822,
+       "y": 853,
+       "w": 855,
        "h": 36
       },
       "position": "first_screen"
      },
      {
-      "ref": "l3",
-      "quote": "Almshouses",
+      "ref": "s0",
+      "note": "chair's welcome text for all visitors; menu splits between Almshouses, the Six Poor Travellers' House, History and Contact",
       "valid": true,
-      "kind": "link",
-      "y": 149,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 380,
-       "y": 149,
-       "w": 188,
-       "h": 36
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "general"
    },
-   "status": "agreed",
-   "value": "service_users"
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -851,7 +942,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "wide panoramic photo of the almshouse buildings and gardens under the menu",
+      "note": "wide panoramic photo of the red-brick almshouse buildings and flower beds across the centre",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -871,7 +962,7 @@
     "evidence": [
      {
       "ref": "i5",
-      "note": "wide panoramic photo of the Victorian almshouse buildings and flower beds under the menu",
+      "note": "wide panoramic photo of the Victorian almshouse buildings and flower beds across the full width under the menu",
       "valid": true,
       "kind": "image",
       "y": 186,
@@ -895,7 +986,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "historic brick almshouse buildings and flower beds, no people",
+      "note": "almshouse buildings and gardens, no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -914,16 +1005,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero panorama shows almshouse buildings, lawns and flower beds; no people",
+      "ref": "i5",
+      "note": "almshouse buildings, lawns and flower beds, no people",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 186,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 230,
+       "y": 186,
+       "w": 982,
+       "h": 350
       },
       "position": "first_screen"
      }
@@ -987,17 +1078,17 @@
  },
  "observations": {
   "coder_a": [
-   "No headline: the site name sits in a banner image and the page opens with a plain paragraph of body text; the whole page is a signed letter from the Chair.",
-   "Historic-endowment framing (founder Richard Watts, 1513-1579, 'over 400 years') rather than needs or results; no donation ask at all.",
-   "Eligibility restriction to one local authority area is stated up front, a service-user rather than donor orientation."
+   "Old-style site: a plain text welcome letter signed by the Chair, a tab menu and a banner of building photos; no donate, news or social links.",
+   "Eligibility is stated up front: support is limited to people and organisations in the Medway area.",
+   "A hidden Heritage Open Days notice (blocks at negative y) is not visible and was ignored.",
+   "History (founder born 1513, died 1579) is a core theme; the founder's dates appear in the first paragraph."
   ],
   "coder_b": [
-   "The homepage is a signed welcome letter from the Chair, set in 16px body text with no headline. I coded headline null because the only large text, 'Richard Watts Charities', is the logo image.",
-   "Heritage dominates: the founder's dates (1513-1579), 400 years of work, custodianship of the Six Poor Travellers' House and a History menu. The charity presents itself as a historic institution as much as a service provider.",
-   "The page states a legal limit on who it may help ('We are only allowed to provide assistance to people living ... within the Medway unitary authority area'). No code captures eligibility rules.",
-   "There is no ask of any kind (no donate, volunteer or newsletter). The charity appears to run on an endowment.",
-   "'Our current aims are to:' introduces a list of objectives. I did not count it as mission_statement because 'aims' is not one of the listed framing words, but it is a close synonym of 'goal'.",
-   "Hidden header blocks at negative y hold an old Heritage Open Days event notice that a visitor does not see. I ignored them."
+   "The homepage is a welcome letter from the Chair, signed by name, that points visitors to other pages instead of showing content.",
+   "Heritage dominates: the founder's life dates (1513-1579), a History menu, and custodianship of the Six Poor Travellers' House listed as one of the charity's aims.",
+   "The page says outright whom the charity is not allowed to help (only people, schools and organisations within Medway), a boundary statement rarely seen on homepages.",
+   "An endowed charity: there is no donation, volunteer or sign-up ask anywhere on the page.",
+   "A fixed footer band overlaps the body text at the fold (b16 is hidden in s0). Repeated 'Watts Opening' Heritage Open Days banner blocks sit above the page (negative y) and are not visible, so they were not coded."
   ]
  },
  "models": {

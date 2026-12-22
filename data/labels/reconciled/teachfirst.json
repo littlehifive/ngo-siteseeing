@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: b21 says it recruits and trains teachers for schools in deprived communities."
+   "reason": "Education charity running programmes: b21 says it recruits and trains people to teach in schools serving the most deprived communities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery charity: a registered charity (b71) that says 'we recruit and train outstanding people to teach in schools serving the most deprived communities' (b21); it trains teachers rather than being a school."
+   "reason": "Programme-delivery charity: b21 says it recruits and trains people to teach in schools serving the most deprived communities.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -18,48 +20,16 @@
   "headline": {
    "coder_a": {
     "type": "text",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "Winter shutdown",
-      "valid": true,
-      "kind": "text",
-      "y": 337,
-      "box": {
-       "x": 20,
-       "y": 337,
-       "w": 353,
-       "h": 58
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "Winter shutdown",
-    "value_supported": true
+    "evidence": [],
+    "value": null
    },
    "coder_b": {
     "type": "text",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "Winter shutdown",
-      "valid": true,
-      "kind": "text",
-      "y": 337,
-      "box": {
-       "x": 20,
-       "y": 337,
-       "w": 353,
-       "h": 58
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "Winter shutdown",
-    "value_supported": true
+    "evidence": [],
+    "value": null
    },
    "status": "agreed",
-   "value": "Winter shutdown"
+   "value": null
   },
   "says_who": {
    "coder_a": {
@@ -101,16 +71,16 @@
       "position": "lower"
      },
      {
-      "ref": "b26",
-      "quote": "teachers and pupils in the poorest areas",
+      "ref": "b32",
+      "quote": "Pupils in the poorest areas",
       "valid": true,
       "kind": "text",
-      "y": 1644,
+      "y": 1838,
       "box": {
-       "x": 373,
-       "y": 1644,
-       "w": 694,
-       "h": 24
+       "x": 814,
+       "y": 1838,
+       "w": 447,
+       "h": 22
       },
       "position": "lower"
      }
@@ -174,20 +144,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
-      "quote": "1 in 3 children in the UK",
-      "valid": true,
-      "kind": "text",
-      "y": 1029,
-      "box": {
-       "x": 95,
-       "y": 1029,
-       "w": 575,
-       "h": 54
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b37",
       "quote": "RE trainee, West Midlands",
       "valid": true,
@@ -210,7 +166,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "1 in 3 children in the UK",
+      "quote": "children in the UK",
       "valid": true,
       "kind": "text",
       "y": 1029,
@@ -310,26 +266,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "Teach First offices will be closed for a short break from 19 December",
-      "valid": true,
-      "kind": "text",
-      "y": 419,
-      "box": {
-       "x": 20,
-       "y": 419,
-       "w": 492,
-       "h": 54
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "other"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "b13",
       "quote": "Winter shutdown",
       "valid": true,
@@ -342,23 +278,29 @@
        "h": 58
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b14",
-      "quote": "Teach First offices will be closed for a short break from 19 December and will reopen on 4 January.",
-      "valid": true,
-      "kind": "text",
-      "y": 419,
-      "box": {
-       "x": 20,
-       "y": 419,
-       "w": 492,
-       "h": 54
-      },
-      "position": "first_screen"
      }
     ],
-    "value": "news"
+    "value": "other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Every child deserves a brilliant teacher",
+      "valid": true,
+      "kind": "text",
+      "y": 974,
+      "box": {
+       "x": 95,
+       "y": 974,
+       "w": 423,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "identity"
    },
    "status": "dispute"
   },
@@ -538,20 +480,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b37",
-      "quote": "RE trainee, West Midlands",
-      "valid": true,
-      "kind": "text",
-      "y": 2762,
-      "box": {
-       "x": 480,
-       "y": 2762,
-       "w": 223,
-       "h": 54
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l5",
       "quote": "Read Laetitia's story",
       "valid": true,
@@ -723,6 +651,20 @@
        "h": 56
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b48",
+      "quote": "Fund a future",
+      "valid": true,
+      "kind": "text",
+      "y": 3615,
+      "box": {
+       "x": 1138,
+       "y": 3615,
+       "w": 117,
+       "h": 24
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -746,16 +688,15 @@
       "position": "first_screen"
      },
      {
-      "ref": "b48",
-      "quote": "Fund a future",
+      "ref": "l16",
       "valid": true,
-      "kind": "text",
-      "y": 3615,
+      "kind": "link",
+      "y": 3441,
       "box": {
-       "x": 1138,
-       "y": 3615,
-       "w": 117,
-       "h": 24
+       "x": 1048,
+       "y": 3441,
+       "w": 298,
+       "h": 233
       },
       "position": "lower"
      }
@@ -870,26 +811,40 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b23",
-      "quote": "Find the teaching route that's right for you.",
+      "ref": "b5",
+      "quote": "Become a teacher",
       "valid": true,
       "kind": "text",
-      "y": 1371,
+      "y": 98,
       "box": {
-       "x": 95,
-       "y": 1371,
-       "w": 372,
-       "h": 24
+       "x": 395,
+       "y": 98,
+       "w": 151,
+       "h": 23
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "supporters"
+    "value": "service_users"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
+      "ref": "b5",
+      "quote": "Become a teacher",
+      "valid": true,
+      "kind": "text",
+      "y": 98,
+      "box": {
+       "x": 395,
+       "y": 98,
+       "w": 151,
+       "h": 23
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b23",
       "quote": "Find the teaching route that's right for you.",
       "valid": true,
@@ -900,27 +855,14 @@
        "y": 1371,
        "w": 372,
        "h": 24
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l4",
-      "quote": "Train to teach",
-      "valid": true,
-      "kind": "link",
-      "y": 1416,
-      "box": {
-       "x": 95,
-       "y": 1416,
-       "w": 123,
-       "h": 46
       },
       "position": "lower"
      }
     ],
     "value": "service_users"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "service_users"
   },
   "financials": {
    "coder_a": {
@@ -959,35 +901,65 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l18",
+      "quote": "Our people",
+      "valid": true,
+      "kind": "link",
+      "y": 3909,
+      "box": {
+       "x": 270,
+       "y": 3909,
+       "w": 93,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l18",
+      "quote": "Our people",
+      "valid": true,
+      "kind": "link",
+      "y": 3909,
+      "box": {
+       "x": 270,
+       "y": 3909,
+       "w": 93,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "darkened full-bleed photo of secondary school pupils in uniform in a classroom",
+      "ref": "s0",
+      "note": "darkened full-bleed photo of uniformed pupils in a classroom behind the notice text",
       "valid": true,
-      "kind": "image",
-      "y": 189,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 189,
+       "y": 0,
        "w": 1440,
-       "h": 697
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -999,7 +971,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "full-width darkened photo of secondary school pupils in uniform sitting in a classroom, with the notice text overlaid on the left",
+      "note": "darkened full-width classroom photo of secondary school pupils filling the hero behind the winter shutdown notice",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1023,7 +995,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "pupils in uniform seated together, facing camera",
+      "note": "group of secondary school pupils in uniform in a classroom",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1043,7 +1015,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "pupils in school uniform, the group the charity's teachers serve",
+      "note": "group of secondary school pupils in uniform sitting in a classroom",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1067,7 +1039,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "group of pupils in uniform",
+      "note": "pupils in uniform",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1088,7 +1060,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "secondary school pupils in a classroom",
+      "note": "pupils in uniform in a classroom, hero photo on the first screen",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1102,7 +1074,7 @@
      },
      {
       "ref": "i3",
-      "note": "a teacher celebrating with pupils outdoors",
+      "note": "teacher celebrating with smiling pupils",
       "valid": true,
       "kind": "image",
       "y": 1022,
@@ -1111,20 +1083,6 @@
        "y": 1022,
        "w": 615,
        "h": 462
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "portrait of Laetitia, a trainee teacher, in a classroom",
-      "valid": true,
-      "kind": "image",
-      "y": 2474,
-      "box": {
-       "x": 798,
-       "y": 2474,
-       "w": 222,
-       "h": 514
       },
       "position": "lower"
      }
@@ -1142,7 +1100,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "secondary pupils, several who look about 11 to 13",
+      "note": "secondary school pupils, some look about 11 to 13",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1163,7 +1121,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "among the pupils, a boy in the middle row and a girl at the right edge appear about 11 to 12",
+      "note": "several pupils in the hero, including a boy at centre, appear to be about 11 to 12 years old",
       "valid": true,
       "kind": "image",
       "y": 189,
@@ -1186,36 +1144,65 @@
   "beneficiary_voice": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "Nothing beats making a difference in pupils’ lives.",
+      "valid": true,
+      "kind": "text",
+      "y": 2596,
+      "box": {
+       "x": 480,
+       "y": 2596,
+       "w": 258,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "Nothing beats making a difference in pupils’ lives.",
+      "valid": true,
+      "kind": "text",
+      "y": 2596,
+      "box": {
+       "x": 480,
+       "y": 2596,
+       "w": 258,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "lower"
   }
  },
  "observations": {
   "coder_a": [
-   "First screen is a closure notice ('Winter shutdown') over a dimmed photo, so the hero carries no mission or ask; the real message starts at y~970.",
-   "The audience is mainly prospective teachers and schools (menu: Become a teacher, Develop in school, Partner with us), not donors; Donate is a single yellow button.",
-   "Four problem statistics ('Why it matters') are framed as challenges, not results.",
-   "Testimonials are from trainee teachers and teachers, who are the organisation's staff rather than the pupils served.",
-   "Mission is phrased as 'united in the belief that', close to but not exactly 'we believe'; coded as a mission statement."
+   "The first screen is a winter-shutdown notice over a photo, so headline is null and the lead is 'other'; the real message starts below the fold.",
+   "A 'Why it matters' block gives four problem statistics on cards, with no organisation outcome numbers.",
+   "A story carousel of programme participants (trainee and serving teachers) with quote cards and 'Read story' buttons.",
+   "Four routes into the organisation (train, hire teachers, strengthen your school, fund) are shown as icon tiles.",
+   "The mission code rests on 'united in the belief' with no explicit 'mission' word; a judgement call."
   ],
   "coder_b": [
-   "The hero slot is used for an operational notice ('Winter shutdown', office closure dates, where to raise safeguarding concerns), not a message about the work. lead_frame was coded news, but 'other' is equally defensible. The codebook has no category for administrative notices.",
-   "Recruitment is the main ask: 'Become a teacher' leads the nav, 'Train to teach' is the only body button, and the closing tiles split into four audiences (train, hire, strengthen your school, fund). primary_audience was coded service_users for prospective trainees, but no category fits applicants to a career programme well.",
-   "The quoted people are the charity's trainee and serving teachers ('Nothing beats making a difference in pupils' lives'). They were coded neither beneficiary_voice nor endorsement because they are participants who deliver the work and do not praise the organisation. The codebook does not say how to treat programme participants who are also the workforce.",
-   "A 'Why it matters' block gives four problem statistics (over 2 million children facing disadvantage, 5x more teacher vacancies, and others). No code records problem statistics.",
-   "A Fundraising Regulator badge appears in the footer. It is a regulator registration, so it was not coded as a rating.",
-   "The hero pupils are secondary age. Only a couple look under 13, so children_pictured is borderline."
+   "The whole hero is a 'Winter shutdown' office-closure notice (h1 over the hero photo), so the first screen carries no organisational message; headline coded null and lead_frame coded from the first message below it (b18).",
+   "A 'Why it matters' block of four problem statistics (2 million children facing disadvantage, 5x teacher vacancies) sits high on the page; the problem is quantified but no reach or outcome figures are given anywhere.",
+   "Story carousel features Teach First trainees and teachers, not pupils; I treated trainees as programme participants (served) for ev_story and beneficiary_voice, which is arguable since pupils are the ultimate beneficiaries.",
+   "The homepage is segmented by audience into four tiles: train to teach, hire teachers, strengthen your school, fund a future; recruiting teachers dominates over donating.",
+   "Children in the hero are secondary pupils; some look 11 to 12, others clearly teenagers."
   ]
  },
  "models": {

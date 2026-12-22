@@ -1,23 +1,43 @@
 {
   "site_id": "btfthyroid",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Patient-support charity: b56 describes a thyroid query service and helpline that assisted 2500+ people, and b107 shows it is a registered charity."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Patient-support health charity: b56 describes its thyroid query service and helpline and b61 its research funding for people with thyroid disease."},
   "codes": {
     "headline": {"value": "Thyroid and pregnancy", "evidence": [{"ref": "b9", "quote": "Thyroid and pregnancy"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b14", "quote": "living better with thyroid disease"}, {"ref": "b47", "quote": "help people to live better with thyroid disease"}, {"ref": "b41", "quote": "others living with thyroid conditions"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b56", "quote": "people assisted by our thyroid query service and helpline each year"}, {"ref": "b61", "quote": "invested into research since 1997 to improve diagnosis and management of thyroid disorders"}]},
-    "says_where": {"present": false, "evidence": []},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "living better with thyroid disease"},
+      {"ref": "b47", "quote": "help people to live better with thyroid disease"},
+      {"ref": "b41", "quote": "others living with thyroid conditions"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health during conception, pregnancy and after birth."},
+      {"ref": "b56", "quote": "people assisted by our thyroid query service and helpline"},
+      {"ref": "b61", "quote": "invested into research since 1997 to improve diagnosis and management of thyroid disorders"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "s0", "note": "logo top left reads 'British Thyroid Foundation' (country in the organisation's own name)"},
+      {"ref": "b107", "quote": "The British Thyroid Foundation is a registered charity: England and Wales"}
+    ]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "solution", "evidence": [{"ref": "b9", "quote": "Thyroid and pregnancy"}, {"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health during conception, pregnancy and after birth."}]},
-    "claim_reach": {"present": true, "value": "2500+ people assisted by our thyroid query service and helpline each year", "evidence": [{"ref": "b55", "quote": "2500+"}, {"ref": "b56", "quote": "people assisted by our thyroid query service and helpline each year"}]},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b10", "quote": "Explore information and support to help you manage your thyroid health"}
+    ]},
+    "claim_reach": {"present": true, "value": "2500+ people assisted by our thyroid query service and helpline each year", "evidence": [
+      {"ref": "b55", "quote": "2500+ people assisted by our thyroid query service and helpline each year"}
+    ]},
     "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [{"ref": "b61", "quote": "since 1997"}]},
-    "claim_money": {"present": true, "evidence": [{"ref": "b60", "quote": "£600k+"}, {"ref": "b61", "quote": "invested into research since 1997"}]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": true, "evidence": [
+      {"ref": "b60", "quote": "£600k+ invested into research since 1997"}
+    ]},
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": false, "evidence": []},
-    "ev_story": {"present": true, "evidence": [{"ref": "b65", "quote": "Ruby's story - hypothyroidism"}, {"ref": "b66", "quote": "Ruby’s symptoms were dismissed before she was finally diagnosed with hypothyroidism."}]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b65", "quote": "Ruby's story - hypothyroidism"},
+      {"ref": "b66", "quote": "Ruby’s symptoms were dismissed before she was finally diagnosed with hypothyroidism."}
+    ]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
@@ -25,27 +45,50 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l3", "quote": "Donate"}, {"ref": "b46", "quote": "Make a donation"}]},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l3", "quote": "Donate"},
+      {"ref": "b46", "quote": "Make a donation"}
+    ]},
     "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "b40", "quote": "Volunteer with us"}, {"ref": "b43", "quote": "Fundraise for us"}]},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b40", "quote": "Volunteer with us"},
+      {"ref": "b43", "quote": "Fundraise for us"},
+      {"ref": "b30", "quote": "register today for this sell-out event"}
+    ]},
     "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "learn", "label": "Read more", "evidence": [{"ref": "l13", "quote": "Read more"}, {"ref": "s0", "note": "large yellow 'Read more' button in the teal hero panel, left side"}]},
-    "primary_audience": {"value": "service_users", "evidence": [{"ref": "b80", "quote": "How can we help?"}, {"ref": "b85", "quote": "Find useful information on managing your thyroid condition"}]},
+    "primary_cta": {"value": "learn", "label": "Read more", "evidence": [
+      {"ref": "b11", "quote": "Read more"},
+      {"ref": "s0", "note": "yellow 'Read more' button under the hero headline, left panel"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b10", "quote": "help you manage your thyroid health"},
+      {"ref": "l6", "quote": "Information and support"}
+    ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "hero slide with photo on the right and teal text panel on the left; previous and next arrow buttons under the text"}, {"ref": "l14", "quote": "Next"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "smiling pregnant woman sitting on a sofa, illustrating the thyroid and pregnancy information"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "pregnant woman on a sofa"}, {"ref": "i14", "note": "young man and woman talking"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "s2", "note": "top left: photo of a young boy hugged by a woman and a teenage girl, beside 'Our impact last year'"}]},
+    "hero_media": {"value": "carousel", "evidence": [
+      {"ref": "s0", "note": "hero slide with photo on right two-thirds and prev/next arrow buttons under the text panel"},
+      {"ref": "l14", "quote": "Next"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i1", "note": "smiling pregnant woman on a sofa, illustrating the thyroid and pregnancy information"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "photo of a smiling pregnant woman"},
+      {"ref": "i14", "note": "photo of a young man and a woman talking"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "s2", "note": "top left: photo of a young boy (about 7) hugged by a teenage girl and a woman, beside 'Our impact last year'"}
+    ]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The page is split by audience: patient information cards, plus one card for healthcare professionals ('Find the latest guidance and training').",
-    "Membership is a header button and a footer panel ('Join the BTF to receive member benefits'), and a Shop link sits beside Donate: several routes to give money besides a donation.",
-    "A 'Join our events' row lists third-party half marathons with registration deadlines, so challenge-event fundraising gets its own section.",
-    "The 'Our impact last year' heading sits over reach and service-availability figures (helpline users, '7 days a week', hours of peer support), not outcomes.",
-    "No place of work is named apart from 'British' in the organisation's name, fundraising-event cities and the footer registration line, so says_where was coded absent.",
-    "Has a Fundraising Regulator badge in the footer; I treated it as a regulator badge, not a rating."
+    "Membership is pushed as a separate product: a blue 'Membership' button in the header beside Donate and a footer 'Become a member' panel.",
+    "The page works as a health-information hub: a 'How can we help?' grid sorts content by stage (exploring, living with, treatments) and includes a tile for healthcare professionals.",
+    "The 'Personal stories' carousel titles each story with the person's name and diagnosis ('Shannon's story - Graves' disease'), framing stories as condition case studies.",
+    "One impact stat is an availability claim ('7 days a week' telephone volunteers) rather than a count; another is a vague '1000s' of hours of peer support.",
+    "The story carousel in s1 renders all five slides' text stacked on top of each other; coded from Blocks.",
+    "Third-party running events (Royal Parks, Cardiff, Hackney half marathons) get their own section."
   ]
 }

@@ -1,12 +1,13 @@
 {
  "site_id": "globalreporting",
  "scope": {
-  "in_scope": true,
+  "in_scope": false,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Borderline: independent not-for-profit standard-setter (b30) with a Donate Now button; not a membership association or company, but sells services to corporates.",
-   "coder_b": "Independent not-for-profit standard-setter with a Donate button (b30 'an independent not-for-profit organization'); not one of the excluded types, though its users are companies and it is close to a standards body."
-  }
+   "coder_a": "Standards body: b30 says GRI leads a multi-stakeholder process to develop sustainability reporting standards, sold with training and memberships to organisations.",
+   "coder_b": "Standards body: b10 'The global leader for sustainability reporting' and b30 say GRI develops and refines sustainability reporting standards for companies."
+  },
+  "excluded_as": "think_tank"
  },
  "codes": {
   "headline": {
@@ -40,29 +41,10 @@
    ]
   },
   "says_who": {
-   "status": "refereed",
-   "reason": "b15 'We help companies to improve their sustainability reporting' names companies as the clients served, a defined group that excludes most people, unlike generic 'people' or 'communities'.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b15",
-     "quote": "We help companies to improve their sustainability reporting",
-     "kind": "text",
-     "box": {
-      "x": 80,
-      "y": 855,
-      "w": 604,
-      "h": 65
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "says_what": {
    "status": "agreed",
@@ -83,7 +65,7 @@
     },
     {
      "ref": "b11",
-     "quote": "Our sustainability reporting standards, tools and training empower organizations of all sizes",
+     "quote": "Our sustainability reporting standards, tools and training",
      "kind": "text",
      "box": {
       "x": 880,
@@ -109,7 +91,7 @@
   },
   "says_where": {
    "status": "refereed",
-   "reason": "b28 'Research by GRI and PwC in Japan' is a news item about the organisation's own work that names a country, which the says_where include rule counts.",
+   "reason": "b28 reports the organisation's own research conducted in Japan, a news item about its work in a place.",
    "referees": {
     "referee": "A",
     "check": "A"
@@ -201,7 +183,7 @@
     },
     {
      "ref": "b11",
-     "quote": "For nearly 30 years",
+     "quote": "For nearly 30 years we have provided the common global language",
      "kind": "text",
      "box": {
       "x": 880,
@@ -250,22 +232,16 @@
    "evidence": []
   },
   "ev_external": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b28 reports research by GRI and research partner PwC assessing the effect of GRI reporting on market valuations.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b28",
-     "quote": "Research by GRI and PwC in Japan reveals a strong association",
-     "kind": "text",
-     "box": {
-      "x": 536,
-      "y": 1576,
-      "w": 326,
-      "h": 65
-     },
-     "position": "lower"
-    },
     {
      "ref": "b28",
      "quote": "Research by GRI and PwC in Japan reveals a strong association between GRI reporting and premium market valuations",
@@ -310,14 +286,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l10",
+     "ref": "b9",
      "quote": "Donate Now",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 1237,
-      "y": 23,
-      "w": 123,
-      "h": 38
+      "x": 1253,
+      "y": 33,
+      "w": 91,
+      "h": 17
      },
      "position": "first_screen"
     },
@@ -353,14 +329,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l27",
+     "ref": "b42",
      "quote": "Sign up for GRI News",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 960,
-      "y": 2339,
-      "w": 229,
-      "h": 38
+      "x": 986,
+      "y": 2349,
+      "w": 161,
+      "h": 17
      },
      "position": "lower"
     },
@@ -414,14 +390,14 @@
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b15",
-     "quote": "We help companies to improve their sustainability reporting",
+     "ref": "b11",
+     "quote": "empower organizations of all sizes",
      "kind": "text",
      "box": {
-      "x": 80,
-      "y": 855,
-      "w": 604,
-      "h": 65
+      "x": 880,
+      "y": 331,
+      "w": 486,
+      "h": 137
      },
      "position": "first_screen"
     },
@@ -438,16 +414,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b19",
-     "quote": "Join the GRI Networks, our global network of organizations",
+     "ref": "b11",
+     "quote": "empower organizations of all sizes",
      "kind": "text",
      "box": {
-      "x": 756,
-      "y": 964,
-      "w": 449,
-      "h": 47
+      "x": 880,
+      "y": 331,
+      "w": 486,
+      "h": 137
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -470,12 +446,18 @@
    "evidence": []
   },
   "hero_media": {
-   "status": "agreed",
-   "value": "photo",
+   "status": "refereed",
+   "reason": "s0 shows the photo at about 29% of the first screen beside a large blue text panel, under one third, so text.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
+   "value": "text",
    "evidence": [
     {
      "ref": "s0",
-     "note": "photo of a woman holding a girl, facing wind turbines at sunset, left half",
+     "note": "blue text panel with the headline fills the right side; the photo on the left covers about 29% of the first screen, under a third",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -487,7 +469,7 @@
     },
     {
      "ref": "i3",
-     "note": "photo of a woman carrying a girl, seen from behind, facing wind turbines at sunset; left half of the hero beside a blue text panel",
+     "note": "800x470 photo of a woman holding a girl in front of wind turbines",
      "kind": "image",
      "box": {
       "x": 0,
@@ -501,11 +483,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "people_other",
    "evidence": [
     {
      "ref": "s0",
-     "note": "stock-style photo of woman and child from behind, turbines beyond; ambiguous with place",
+     "note": "mother and daughter facing a wind farm; no organisational role",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -517,7 +499,7 @@
     },
     {
      "ref": "i3",
-     "note": "stock-style image of a mother and young daughter looking at a wind farm, standing for 'people and planet'",
+     "note": "a woman carrying a young girl, seen from behind, facing wind turbines at sunset; no role shown",
      "kind": "image",
      "box": {
       "x": 0,
@@ -535,14 +517,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "woman and girl in hero photo",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "woman and girl seen from behind",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "y": 134,
+      "w": 800,
+      "h": 470
      },
      "position": "first_screen"
     },
@@ -560,7 +542,7 @@
     },
     {
      "ref": "i2",
-     "note": "aerial photo of many cyclists on a paved square",
+     "note": "aerial view of many cyclists on a paved square",
      "kind": "image",
      "box": {
       "x": 80,
@@ -578,20 +560,20 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "young girl with pigtails in hero photo",
-     "kind": "segment",
+     "ref": "i3",
+     "note": "young girl with plaits held by a woman",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
+      "y": 134,
+      "w": 800,
+      "h": 470
      },
      "position": "first_screen"
     },
     {
      "ref": "i3",
-     "note": "girl with pigtails, about 5, held by a woman",
+     "note": "a small girl with pigtails held by a woman",
      "kind": "image",
      "box": {
       "x": 0,
@@ -612,23 +594,22 @@
  },
  "observations": {
   "coder_a": [
-   "B2B service tone: academy courses, membership networks, reporting tools. The organisation sells to companies while also showing a donate button.",
-   "Credibility rests on market share ('62% of global market capitalization'), which no code captures.",
-   "No people served, no places, no stories; hero photo is generic stock imagery of sustainability.",
-   "A satisfaction rating ('Rated 4.5/5') for its own academy appears as a promotional claim."
+   "Page is written for companies and sustainability professionals: standards, academy courses, membership networks and report services, with a market-capitalisation figure as proof of adoption.",
+   "A Donate Now button sits in the header although the services are paid or member-based.",
+   "Hero imagery (mother and child in front of wind turbines) is stock-style and unrelated to any people the organisation serves."
   ],
   "coder_b": [
-   "The homepage reads as business-to-business: it sells training and certification (GRI Academy, 'Rated 4.5/5 for satisfaction'), a paid membership network and reporting services to companies and professionals.",
-   "Scale is claimed as market adoption ('trusted by thousands of organizations... companies that accounted for 62% of global market capitalization'); no code captures uptake or adoption claims.",
-   "The hero photo (mother and child before wind turbines) is symbolic stock imagery, not people served; hero_subject people_served is a weak fit because no option covers symbolic models.",
-   "ev_external was coded from a news teaser on GRI's own research with PwC Japan about reporting and market value; it assesses the standards' value to firms, not change in people's lives.",
-   "A 'Sign In' account link and 'Public policy' menu item sit beside 'Donate Now'; the donate button is the only giving signal and nothing explains what donations fund."
+   "A standards body with a 'Donate Now' button in the header, although nothing else on the page asks for gifts.",
+   "Paid services lead the page below the hero: a GRI Academy with professional certifications ('Rated 4.5/5 for satisfaction') and a membership programme for organisations.",
+   "Scale is claimed as adoption ('companies that accounted for 62% of global market capitalization'), a kind of reach no code captures.",
+   "The hero photo (a child and woman facing wind turbines) is symbolic; it shows no part of the organisation's work.",
+   "The photo covers under a third of the first screen, so hero_media was coded text; the PwC study counted for ev_external although GRI co-authored it."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

@@ -1,0 +1,89 @@
+{
+ "site_id": "fowode",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Catalyzing Citizens Agency for Enhanced Accountability",
+      "valid": true,
+      "y": 675,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Catalyzing Citizens Agency for Enhanced Accountability",
+      "valid": true,
+      "y": 675,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "Leaders Nurtured for Gender Responsive Policy Making. 30,000",
+      "span": [
+       "b66",
+       "b67"
+      ],
+      "valid": true,
+      "y": 4930,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "donors",
+    "evidence": [
+     {
+      "ref": "b105",
+      "quote": "Click here to donate today",
+      "valid": true,
+      "y": 667,
+      "position": "first_screen"
+     },
+     {
+      "ref": "l13",
+      "quote": "Donate",
+      "valid": true,
+      "y": 19,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen mixes a donation pop-up with an abstract programme slide; menu is mostly informational (About us, What we do, Publications)",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

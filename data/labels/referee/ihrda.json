@@ -1,22 +1,14 @@
 {
- "site_id": "ihrda",
- "model": "Claude Opus",
- "decisions": {
-  "mission_statement": {
-   "choice": "B",
-   "reason": "b39 'IHRDA believes that the African Human Rights System is better utilised when...' is the organisation's belief, introduced by the 'believe' framing word in the third person."
-  },
-  "ratings_awards": {
-   "choice": "A",
-   "reason": "b31 'an award-winning pan-African non-profit organisation' names no award, seal or rating; a bare 'award-winning' adjective does not show an award."
-  },
-  "primary_cta": {
-   "choice": "B",
-   "reason": "The hero slider has only arrows, and the most prominent button in s0 is the large red YouTube play control on the i13 'Who We Are' video, a watch action (learn)."
-  },
-  "hero_media": {
-   "choice": "A",
-   "reason": "In s0 the visible part of the i13 video (about 1080x373 px) slightly exceeds the slider (1120x350 px), and its bright footage, title and red play button carry more visual weight than the dark slider."
+  "site_id": "ihrda",
+  "model": "Claude Sonnet",
+  "decisions": {
+    "ratings_awards": {
+      "choice": "B",
+      "reason": "b28 'award-winning pan-African non-profit' claims awards won."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "s0 shows a lawyer at a courtroom microphone under 'Defend' and pro bono representation, presented as delivering the work."
+    }
   }
- }
 }

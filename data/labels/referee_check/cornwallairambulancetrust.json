@@ -1,10 +1,18 @@
 {
- "site_id": "cornwallairambulancetrust",
- "model": "Claude Sonnet",
- "decisions": {
-  "endorsement": {
-   "choice": "B",
-   "reason": "b34 is the charity's own appeal and b35 names its own paramedic, not an outside endorser."
+  "site_id": "cornwallairambulancetrust",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "A",
+      "reason": "b23 'people a day on average receiving roadside critical care' names people defined by their situation (roadside critical care)."
+    },
+    "mission_statement": {
+      "choice": "B",
+      "reason": "l7 'Mission' is a menu link, one of the listed labels, and is one click away."
+    },
+    "leadership": {
+      "choice": "A",
+      "reason": "l44 'Meet your crew' links to /team/ (footer, b123), a close variant whose target confirms the team/leadership topic."
+    }
   }
- }
 }

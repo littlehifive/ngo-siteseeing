@@ -1,0 +1,77 @@
+{
+  "site_id": "christianagency",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Faith-based national programme NGO in South Sudan: b40 says it is a non-governmental organisation working on peacebuilding, education, livelihoods, GBV and WASH, and the page lists its donor-funded projects."},
+  "codes": {
+    "headline": {"value": "Regional Climate Resilience Program (RCRP) Newsletter", "evidence": [{"ref": "b19", "quote": "Regional Climate Resilience Program (RCRP) Newsletter"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "Education and Skills for South Sudan’s Youth in the Agri-Value Chain Sector"},
+      {"ref": "b33", "quote": "empowered youth and women from diverse background in Jonglei state and central equatoria States"},
+      {"ref": "b35", "quote": "among the youth, women and wider communities living in Jonglei State"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "a new 4-year, EU-funded Agri-TVET initiative"},
+      {"ref": "b31", "quote": "The program provides higher education through E-learning centers in 3 regions of South Sudan"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "Education and Skills for South Sudan’s Youth"},
+      {"ref": "b24", "quote": "Annual cultural peace festival, Bor Jonglei"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "b19", "quote": "Regional Climate Resilience Program (RCRP) Newsletter"},
+      {"ref": "b20", "quote": "Job Openings At CAPAD"}
+    ]},
+    "claim_reach": {"present": true, "value": "The event brought together over 50+ young people", "evidence": [
+      {"ref": "b23", "quote": "The event brought together over 50+ young people"}
+    ]},
+    "claim_places": {"present": true, "value": "E-learning centers in 3 regions of South Sudan", "evidence": [
+      {"ref": "b31", "quote": "E-learning centers in 3 regions of South Sudan"}
+    ]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b40", "quote": "founded in 2007"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b28", "quote": "Supported by F2A through Dutch Ministry of Foreign Affairs and YWCA world."},
+      {"ref": "b58", "quote": "Partner Links"},
+      {"ref": "l45", "quote": "UNHCR"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l1", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l1", "quote": "Donate"}]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b18", "quote": "Archives"},
+      {"ref": "b20", "quote": "Job Openings At CAPAD"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l33", "quote": "Our Team"}]},
+    "hero_media": {"value": "illustration", "evidence": [{"ref": "i2", "note": "large designed recruitment graphic ('We're hiring – Join CAPaD's ARISE-GREEN Project Team') with logo and purple panel fills most of the lower first screen"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "i2", "note": "text, logo and colour panels of a job advertisement; no photo"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "young dancers in traditional dress and orange T-shirts at the Bor peace festival"},
+      {"ref": "i4", "note": "group photo of participants at the youth discourse on financial accountability"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "front-row boys at the peace festival who appear about 10-12, among older teenagers"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage is a WordPress blog archive (h1 'Archives') rather than a designed landing page: post titles and excerpts stand in for a hero, which makes the headline and lead codes depend on whatever was posted last.",
+    "A job advertisement is the first-screen visual, so recruitment of staff, not giving, is the most prominent message.",
+    "Projects are listed by date range and funder ('Supported by Norwegian People's Aid', 'with funding from USAID'), crediting institutional donors inside each project title.",
+    "Group names (youth, women, IDPs, Jonglei communities) appear only in post and project excerpts; I counted the project descriptions as the organisation's own statements rather than news teasers.",
+    "Children_pictured is borderline: the festival photo mixes teenagers with front-row boys who look about 10-12; outcome language ('empowered youth and women', 'created awareness') is too abstract to count."
+  ]
+}

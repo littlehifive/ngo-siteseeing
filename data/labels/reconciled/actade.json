@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy and policy NGO in Uganda: b12 says it influences trade and public policy; programmes on participatory budgeting and climate action."
+   "reason": "Policy advocacy NGO in Uganda: b12 and b15-b21 describe work on trade policy, participatory budgeting and climate adaptation.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme and advocacy NGO in Uganda: runs programmes (b15 participatory budgeting, b18 trade empowerment) and community dialogues alongside policy work, so not a research-only think tank."
+   "reason": "Ugandan policy advocacy NGO with programmes (b14-b21: participatory budgeting, trade empowerment, climate action) and community dialogues, so not a research-only think tank.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -49,24 +51,9 @@
   "says_what": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b12",
-      "quote": "generating innovative policy ideas and policy alternatives",
-      "valid": true,
-      "kind": "text",
-      "y": 1047,
-      "box": {
-       "x": 201,
-       "y": 1047,
-       "w": 1038,
-       "h": 120
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
@@ -103,9 +90,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "says_where": {
    "coder_a": {
@@ -113,7 +98,7 @@
     "evidence": [
      {
       "ref": "b18",
-      "quote": "domestic trade in Uganda",
+      "quote": "promoting the development of domestic trade in Uganda",
       "valid": true,
       "kind": "text",
       "y": 1566,
@@ -134,7 +119,7 @@
     "evidence": [
      {
       "ref": "b18",
-      "quote": "promoting the development of domestic trade in Uganda",
+      "quote": "ACTADE focuses on promoting the development of domestic trade in Uganda.",
       "valid": true,
       "kind": "text",
       "y": 1566,
@@ -148,7 +133,7 @@
      },
      {
       "ref": "b28",
-      "quote": "peer learning activity in Tororo district (Photo by ACTADE)",
+      "quote": "peer to peer learning activity in Tororo district (Photo by ACTADE)",
       "valid": true,
       "kind": "text",
       "y": 2192,
@@ -174,7 +159,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "established for the purpose of influencing and facilitating",
+      "quote": "It was established for the purpose of influencing and facilitating the development and promotion of trade",
       "valid": true,
       "kind": "text",
       "y": 1047,
@@ -221,7 +206,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "first screen is a group photo and menu with no message text",
+      "note": "full-width group photo of workshop participants, no headline text",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -241,7 +226,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "first screen is only the menu and a full-width group photo; no headline or message text",
+      "note": "first screen holds only the menu and a large group photo; no headline or message",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -303,7 +288,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "established in November 2000",
+      "quote": "was initially established in November 2000",
       "valid": true,
       "kind": "text",
       "y": 1047,
@@ -324,7 +309,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "initially established in November 2000",
+      "quote": "was initially established in November 2000",
       "valid": true,
       "kind": "text",
       "y": 1047,
@@ -468,22 +453,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i9",
-      "note": "IIED logo in Our Partners row",
+      "ref": "b42",
+      "quote": "Our Partners",
       "valid": true,
-      "kind": "image",
-      "y": 2543,
+      "kind": "text",
+      "y": 2464,
       "box": {
-       "x": 151,
-       "y": 2543,
-       "w": 263,
-       "h": 146
+       "x": 625,
+       "y": 2464,
+       "w": 190,
+       "h": 37
       },
       "position": "lower"
      },
      {
-      "ref": "i10",
-      "note": "Konrad Adenauer Stiftung logo",
+      "ref": "i9",
+      "note": "Konrad Adenauer Stiftung logo in the partner row with IIED, DGF and IDRC",
       "valid": true,
       "kind": "image",
       "y": 2561,
@@ -492,20 +477,6 @@
        "y": 2561,
        "w": 263,
        "h": 109
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i11",
-      "note": "Democratic Governance Facility logo",
-      "valid": true,
-      "kind": "image",
-      "y": 2576,
-      "box": {
-       "x": 753,
-       "y": 2576,
-       "w": 228,
-       "h": 80
       },
       "position": "lower"
      }
@@ -531,16 +502,30 @@
       "position": "lower"
      },
      {
-      "ref": "s1",
-      "note": "logo row at the bottom: IIED, Konrad Adenauer Stiftung, Democratic Governance Facility, IDRC Canada",
+      "ref": "i9",
+      "note": "Konrad Adenauer Stiftung logo in the partners row",
       "valid": true,
-      "kind": "segment",
-      "y": 900,
+      "kind": "image",
+      "y": 2561,
       "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
+       "x": 443,
+       "y": 2561,
+       "w": 263,
+       "h": 109
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i8",
+      "note": "IIED logo in the partners row",
+      "valid": true,
+      "kind": "image",
+      "y": 2543,
+      "box": {
+       "x": 151,
+       "y": 2543,
+       "w": 263,
+       "h": 146
       },
       "position": "lower"
      }
@@ -691,14 +676,14 @@
      }
     ],
     "value": "none",
-    "label": null
+    "label": ""
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button or call to action on the first screen, only the menu and a phone number",
+      "note": "no button or link on the first screen apart from the menu and phone number",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -724,7 +709,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "public policy challenges",
+      "quote": "generating innovative policy ideas and policy alternatives",
       "valid": true,
       "kind": "text",
       "y": 1047,
@@ -742,6 +727,20 @@
    "coder_b": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Who we are",
+      "valid": true,
+      "kind": "text",
+      "y": 984,
+      "box": {
+       "x": 633,
+       "y": 984,
+       "w": 175,
+       "h": 37
+      },
+      "position": "lower"
+     },
      {
       "ref": "b23",
       "quote": "News and Updates",
@@ -817,16 +816,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-width group photo of workshop participants; two background images listed, no visible slide controls",
+      "ref": "i12",
+      "note": "full-width group photo of smiling workshop participants in front of a screen",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 173,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 173,
        "w": 1440,
-       "h": 900
+       "h": 742
       },
       "position": "first_screen"
      }
@@ -837,8 +836,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i14",
-      "note": "full-width posed group photo of about 40 people at an event, screen behind them reading 'Understanding the Climate-Migration: Lessons from COP27'; no slide controls visible",
+      "ref": "i12",
+      "note": "full-width group photo filling the first screen below the header",
       "valid": true,
       "kind": "image",
       "y": 173,
@@ -861,28 +860,28 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "large group of smiling workshop participants in a conference room",
+      "ref": "i12",
+      "note": "large seated and standing group at a climate and migration dialogue",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 173,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 173,
        "w": 1440,
-       "h": 900
+       "h": 742
       },
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "group of adult participants at an ACTADE climate-migration dialogue, seated and standing in rows; participants in the organisation's work rather than a protest",
+      "note": "posed group of about forty adults at a climate-migration dialogue in front of a screen and ACTADE / Konrad Adenauer banners; roles not indicated",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -895,26 +894,26 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "status": "agreed",
-   "value": "people_served"
+   "value": "people_other"
   },
   "people_pictured": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "group photo of about 40 people",
+      "ref": "i12",
+      "note": "group of workshop participants",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 173,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 173,
        "w": 1440,
-       "h": 900
+       "h": 742
       },
       "position": "first_screen"
      }
@@ -926,8 +925,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i14",
-      "note": "group photo of event participants",
+      "ref": "i12",
+      "note": "hero group photo of dialogue participants",
       "valid": true,
       "kind": "image",
       "y": 173,
@@ -940,8 +939,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "i2",
+      "note": "community meeting under a shelter, Participatory Budgeting card",
+      "valid": true,
+      "kind": "image",
+      "y": 1285,
+      "box": {
+       "x": 166,
+       "y": 1285,
+       "w": 328,
+       "h": 185
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i3",
-      "note": "woman speaking into a microphone at a panel",
+      "note": "woman speaking into a microphone at a panel, Trade Empowerment card",
       "valid": true,
       "kind": "image",
       "y": 1285,
@@ -998,21 +1011,21 @@
  },
  "observations": {
   "coder_a": [
-   "First screen has no text at all, only a group photo and the menu.",
-   "Partners row is mostly institutional funders (IIED, KAS, DGF, IDRC).",
-   "News teasers carry photo captions with places (Tororo, Alebtong) and farmers, but no quotes.",
-   "Nav has dropdowns whose labels are not in the link list, so they could not be checked."
+   "No headline text on the first screen: the hero is a bare group photo from a funder-backed dialogue (Konrad Adenauer Stiftung branding visible on screen), so the page opens with an event photo rather than a message.",
+   "The long 'Who we are' paragraph is the only description of purpose; the three programmes are described in abstract terms and read as institutional policy work.",
+   "Funder and partner logos (IIED, KAS, DGF, IDRC) are the main credibility element.",
+   "News teasers carry empty placeholder images and 'admin' bylines, which suggests low editorial polish."
   ],
   "coder_b": [
-   "The first screen has no headline or text at all: a full-bleed group photo of a policy dialogue event fills it. Convening (dialogues, workshops) is presented as the organisation's identity.",
-   "The 'Our Work' section is three named programme cards with one-sentence descriptions; programme listings as a homepage element are not coded.",
-   "News teasers start with photo captions ('Photo: An elderly man from Alebtong district...') and are bylined 'admin'. The individual in the caption is not the subject of a story, so ev_story is false.",
-   "The 'Our Partners' logos are mostly funders (Konrad Adenauer Stiftung, IDRC, Democratic Governance Facility), which suggests institutional donor dependence; no individual giving route exists.",
-   "hero_subject was hard: a posed group photo of workshop participants fits neither people_served nor crowd_action well. Coded people_served."
+   "The first screen is only an event group photo (a 2022 climate-migration dialogue) with no headline and no button: the photo alone carries the message.",
+   "'Who we are' opens with founding history (a technical discussion group set up in 2000), an origin-story framing.",
+   "The page makes no ask of any kind: no donate, newsletter, volunteer or action prompt.",
+   "Partner logos (IIED, Konrad Adenauer Stiftung, DGF, IDRC) are the only credibility signal.",
+   "News thumbnails i5-i7 are listed as 'blank image', but s1 shows real photos; coded from the screenshot. Several menu items (Our Work, Publications, Media) link back to the homepage."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

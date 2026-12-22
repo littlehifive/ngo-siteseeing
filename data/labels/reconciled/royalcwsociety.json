@@ -1,0 +1,1286 @@
+{
+ "site_id": "royalcwsociety",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Charity and network working on youth, education, equality and environment campaigns across the Commonwealth (b11, b15, hero campaign); has a Friends scheme, borderline with a membership body.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Network charity running youth, literacy and environment programmes for people beyond its membership: b15 'support vital initiatives like increasing children's literacy, reducing plastic pollution, and promoting equality across the Commonwealth'.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white and yellow text over the beach clean-up photo in the carousel slide, lower half of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "1,000,000+ pieces of plastic removed from Commonwealth waters",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "giant white '1,000,000+' with yellow 'pieces of plastic removed' drawn across the bottom of the hero banner; the line continues 'from Commonwealth waters' just below the fold",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "1,000,000+ pieces of plastic removed from Commonwealth waters",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "1,000,000+ pieces of plastic removed from Commonwealth waters"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "improving the lives and prospects of Commonwealth citizens across the world",
+      "valid": true,
+      "kind": "text",
+      "y": 1353,
+      "box": {
+       "x": 270,
+       "y": 1353,
+       "w": 290,
+       "h": 113
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "improving the lives and prospects of Commonwealth citizens across the world",
+      "valid": true,
+      "kind": "text",
+      "y": 1353,
+      "box": {
+       "x": 270,
+       "y": 1353,
+       "w": 290,
+       "h": 113
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text '1,000,000+ pieces of plastic removed from Commonwealth waters' with the Clean Oceans Plastics Campaign logo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "support vital initiatives like increasing children's literacy, reducing plastic pollution",
+      "valid": true,
+      "kind": "text",
+      "y": 2325,
+      "box": {
+       "x": 270,
+       "y": 2325,
+       "w": 289,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero banner text for the Commonwealth Clean Oceans Plastics Campaign: '1,000,000+ pieces of plastic removed', over a photo of girls with litter-picking gloves and bags on a beach",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text 'from Commonwealth waters'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "across the Commonwealth",
+      "valid": true,
+      "kind": "text",
+      "y": 2325,
+      "box": {
+       "x": 270,
+       "y": 2325,
+       "w": 289,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Our Vision and Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 1221,
+      "box": {
+       "x": 270,
+       "y": 1221,
+       "w": 184,
+       "h": 22
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b11",
+      "quote": "committed to improving the lives and prospects of Commonwealth citizens across the world",
+      "valid": true,
+      "kind": "text",
+      "y": 1353,
+      "box": {
+       "x": 270,
+       "y": 1353,
+       "w": 290,
+       "h": 113
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Our Vision and Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 1221,
+      "box": {
+       "x": 270,
+       "y": 1221,
+       "w": 184,
+       "h": 22
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b11",
+      "quote": "committed to improving the lives and prospects of Commonwealth citizens across the world",
+      "valid": true,
+      "kind": "text",
+      "y": 1353,
+      "box": {
+       "x": 270,
+       "y": 1353,
+       "w": 290,
+       "h": 113
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero states '1,000,000+ pieces of plastic removed from Commonwealth waters'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide leads with an achievement figure, '1,000,000+ pieces of plastic removed', for the Clean Oceans campaign",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Founded on 26 June 1868",
+      "valid": true,
+      "kind": "text",
+      "y": 1839,
+      "box": {
+       "x": 270,
+       "y": 1839,
+       "w": 281,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Founded on 26 June 1868",
+      "valid": true,
+      "kind": "text",
+      "y": 1839,
+      "box": {
+       "x": 270,
+       "y": 1839,
+       "w": 281,
+       "h": 142
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero text '1,000,000+ pieces of plastic removed from Commonwealth waters'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero figure '1,000,000+ pieces of plastic removed'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "'1,000,000+ pieces of plastic removed' drawn in large type across the lower hero banner",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero figure '1,000,000+ pieces of plastic removed from Commonwealth waters'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "Commonwealth Sport and King's Baton Relay Glasgow 2026 logos beside the campaign logo at top of hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "co-branded lockup at the top of the hero banner: Commonwealth Sport logo and 'King's Baton Relay Glasgow 2026' beside the RCS campaign logo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "text",
+      "y": 66,
+      "box": {
+       "x": 1100,
+       "y": 66,
+       "w": 67,
+       "h": 18
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 57,
+      "box": {
+       "x": 1057,
+       "y": 57,
+       "w": 152,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "SIGN UP FOR OUR NEWSLETTER",
+      "valid": true,
+      "kind": "text",
+      "y": 3637,
+      "box": {
+       "x": 236,
+       "y": 3637,
+       "w": 418,
+       "h": 30
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "SIGN UP FOR OUR NEWSLETTER",
+      "valid": true,
+      "kind": "text",
+      "y": 3637,
+      "box": {
+       "x": 236,
+       "y": 3637,
+       "w": 418,
+       "h": 30
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l29",
+      "quote": "Submit",
+      "valid": true,
+      "kind": "link",
+      "y": 4004,
+      "box": {
+       "x": 253,
+       "y": 4004,
+       "w": 926,
+       "h": 41
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b1",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "text",
+      "y": 66,
+      "box": {
+       "x": 1100,
+       "y": 66,
+       "w": 67,
+       "h": 18
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 57,
+      "box": {
+       "x": 1057,
+       "y": 57,
+       "w": 152,
+       "h": 36
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "a network of individuals and organisations",
+      "valid": true,
+      "kind": "text",
+      "y": 1353,
+      "box": {
+       "x": 270,
+       "y": 1353,
+       "w": 290,
+       "h": 113
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "NEWS AND PUBLICATIONS",
+      "valid": true,
+      "kind": "text",
+      "y": 186,
+      "box": {
+       "x": 1015,
+       "y": 186,
+       "w": 181,
+       "h": 18
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "LATEST NEWS",
+      "valid": true,
+      "kind": "text",
+      "y": 2653,
+      "box": {
+       "x": 253,
+       "y": 2653,
+       "w": 113,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Our Year in Review 2026",
+      "valid": true,
+      "kind": "text",
+      "y": 2887,
+      "box": {
+       "x": 755,
+       "y": 2887,
+       "w": 318,
+       "h": 32
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "Our Year in Review 2026",
+      "valid": true,
+      "kind": "text",
+      "y": 2887,
+      "box": {
+       "x": 755,
+       "y": 2887,
+       "w": 318,
+       "h": 32
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo slide with previous and next arrows at left and right edges",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo slide with faint previous and next arrows at the left and right edges (l14, l15)",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "young volunteer and four girls in school T-shirts holding gloves on a beach clean-up",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "smiling schoolgirls in T-shirts and gloves taking part in a beach clean-up for the campaign",
+      "valid": true,
+      "kind": "image",
+      "y": 276,
+      "box": {
+       "x": 0,
+       "y": 276,
+       "w": 1440,
+       "h": 892
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "agreed",
+   "value": "people_served"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "five people at a beach clean-up in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "group of girls and a young woman on a beach clean-up",
+      "valid": true,
+      "kind": "image",
+      "y": 276,
+      "box": {
+       "x": 0,
+       "y": 276,
+       "w": 1440,
+       "h": 892
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "schoolchildren waving Union and other flags (s1)",
+      "valid": true,
+      "kind": "image",
+      "y": 1202,
+      "box": {
+       "x": 576,
+       "y": 1202,
+       "w": 629,
+       "h": 440
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "black-and-white photo of Queen Elizabeth II at the 1968 centenary (s1)",
+      "valid": true,
+      "kind": "image",
+      "y": 1688,
+      "box": {
+       "x": 576,
+       "y": 1688,
+       "w": 629,
+       "h": 440
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "four young girls in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "several girls who appear about 9 to 12 in the hero",
+      "valid": true,
+      "kind": "image",
+      "y": 276,
+      "box": {
+       "x": 0,
+       "y": 276,
+       "w": 1440,
+       "h": 892
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "primary-age children with flags (s1)",
+      "valid": true,
+      "kind": "image",
+      "y": 1202,
+      "box": {
+       "x": 576,
+       "y": 1202,
+       "w": 629,
+       "h": 440
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The hero is a campaign slide whose headline exists only as text drawn in the image; its button sits just below the first screen, so the Donate button in the header is the only first-screen call to action.",
+   "Three colour-block panels (vision, history, become a Friend) with a royal photo and a state banquet photo signal heritage and patronage rather than programme delivery.",
+   "News area is dominated by events, royal and diplomatic occasions and a new CEO announcement; none concerns beneficiaries.",
+   "The newsletter form below the news rendered mostly blank in screenshots; coded from Blocks.",
+   "Several link targets look mis-wired (the vision text links to /Events/high-commissioners-banquet)."
+  ],
+  "coder_b": [
+   "The hero message is text drawn into the banner image, with no matching text block; headline and lead were read from s0.",
+   "Heritage and royalty carry much of the page: an 1868 founding, a Royal Charter from Queen Victoria, a photo of Queen Elizabeth II, Nelson Mandela as a past speaker, and news of royal events.",
+   "'Become a Friend' sells supporter status with 'exclusive access to events' at Westminster Abbey, a membership-style ask that no code captures.",
+   "Segment s2 is blank where Blocks list the newsletter form labels and the footer text (charity number, office address); these were coded from Blocks.",
+   "The newsletter form asks 'Which Commonwealth region are you from?', which shows a transnational audience, but no specific country of work is named on the page.",
+   "The CEO appointment appears only as a news headline, so leadership was not coded."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

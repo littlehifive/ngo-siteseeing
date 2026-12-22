@@ -1,18 +1,22 @@
 {
- "site_id": "ladiesofliberty",
- "model": "Claude Sonnet",
- "decisions": {
-  "ev_story": {
-   "choice": "B",
-   "reason": "l62 '#FreeMariaOropeza' is a link whose label names an individual."
-  },
-  "leadership": {
-   "choice": "B",
-   "reason": "l61 'Meet The Team' is a footer link to a team page, equivalent to the listed 'Our team'/'Team' labels."
-  },
-  "children_pictured": {
-   "choice": "B",
-   "reason": "i11 shows two women each holding a baby."
+  "site_id": "ladiesofliberty",
+  "model": "Claude Haiku",
+  "decisions": {
+    "claim_reach": {
+      "choice": "B",
+      "reason": "b27 '3200' is labelled 'Active members', a membership count (claim_org_people), not people reached."
+    },
+    "ev_story": {
+      "choice": "B",
+      "reason": "l62 '#FreeMariaOropeza' names an individual's case in a campaign, which the ev_story include list covers."
+    },
+    "hero_subject": {
+      "choice": "B",
+      "reason": "s0 shows five women presented as LOLA Social Chapters members under the 'Join The LOLA Chapter Program' button, so they are programme participants."
+    },
+    "children_pictured": {
+      "choice": "B",
+      "reason": "i11 shows a woman holding a baby, and a baby is a child under 13."
+    }
   }
- }
 }

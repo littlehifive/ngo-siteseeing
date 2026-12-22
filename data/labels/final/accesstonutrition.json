@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Advocacy and accountability nonprofit: b18 says it challenges the food industry and equips policy makers and investors with data (borderline research body, but acts as a market-pressure advocate).",
-   "coder_b": "Advocacy (industry accountability) nonprofit: b18 'We challenge the food industry' with company assessments and donor funding (b65); it publishes research but uses it to press companies and policymakers, so not a research-only think tank."
+   "coder_a": "Advocacy nonprofit: b18 'independent global nonprofit' that challenges the food industry using public indexes; funded by donors (b65), not a grantmaker, though close to a research publisher.",
+   "coder_b": "Donor-funded accountability and advocacy nonprofit: b18 says it challenges the food industry and equips policymakers and investors with data; its indexes serve that campaign, so it is more than a research-only think tank."
   }
  },
  "codes": {
@@ -41,34 +41,9 @@
   },
   "says_who": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b18",
-     "quote": "policy makers, investors, innovators",
-     "kind": "text",
-     "box": {
-      "x": 311,
-      "y": 1367,
-      "w": 818,
-      "h": 289
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b18",
-     "quote": "ensure that policy makers, investors, innovators, and other food system actors are equipped with the data and insights they need",
-     "kind": "text",
-     "box": {
-      "x": 311,
-      "y": 1367,
-      "w": 818,
-      "h": 289
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "says_what": {
    "status": "agreed",
@@ -76,14 +51,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b18",
-     "quote": "We challenge the food industry",
+     "ref": "b38",
+     "quote": "An assessment of 18 major retailers across six countries",
      "kind": "text",
      "box": {
-      "x": 311,
-      "y": 1367,
-      "w": 818,
-      "h": 289
+      "x": 828,
+      "y": 3444,
+      "w": 276,
+      "h": 69
      },
      "position": "lower"
     },
@@ -101,13 +76,25 @@
     },
     {
      "ref": "b38",
-     "quote": "An assessment of 18 major retailers across six countries",
+     "quote": "An assessment of 18 major retailers across six countries on how their policies and practices affect access to nutritious, affordable food",
      "kind": "text",
      "box": {
       "x": 828,
       "y": 3444,
       "w": 276,
       "h": 69
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b40",
+     "quote": "evaluation of the nutrition policies and practices of the world’s 11 largest producers of fortificants",
+     "kind": "text",
+     "box": {
+      "x": 828,
+      "y": 3618,
+      "w": 270,
+      "h": 51
      },
      "position": "lower"
     }
@@ -120,7 +107,7 @@
    "evidence": [
     {
      "ref": "b36",
-     "quote": "Kenya and Bangladesh",
+     "quote": "An assessment of the role of commercial complementary foods in children's diets in Kenya and Bangladesh.",
      "kind": "text",
      "box": {
       "x": 828,
@@ -157,16 +144,34 @@
    ]
   },
   "mission_statement": {
-   "status": "refereed",
-   "reason": "b22 heading 'Our vision' sits directly over b25 'Derive at least half of their sales from healthy products by 2030' (and b27, b29), a goal sentence explicitly framed as the vision.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
+    {
+     "ref": "b22",
+     "quote": "Our vision",
+     "kind": "text",
+     "box": {
+      "x": 260,
+      "y": 2123,
+      "w": 272,
+      "h": 57
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b25",
+     "quote": "Derive at least half of their sales from healthy products by 2030",
+     "kind": "text",
+     "box": {
+      "x": 301,
+      "y": 2512,
+      "w": 184,
+      "h": 74
+     },
+     "position": "lower"
+    },
     {
      "ref": "b22",
      "quote": "Our vision",
@@ -231,17 +236,30 @@
    "evidence": []
   },
   "claim_places": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "b38 'across six countries' is a count of countries covered by the assessment.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b38",
+     "quote": "across six countries",
+     "kind": "text",
+     "box": {
+      "x": 828,
+      "y": 3444,
+      "w": 276,
+      "h": 69
+     },
+     "position": "lower"
+    }
+   ],
+   "value": "across six countries"
   },
   "claim_age": {
    "status": "agreed",
@@ -279,6 +297,18 @@
      "position": "one_click"
     },
     {
+     "ref": "l16",
+     "quote": "Discover more about our impact",
+     "kind": "link",
+     "box": {
+      "x": 873,
+      "y": 2128,
+      "w": 307,
+      "h": 52
+     },
+     "position": "one_click"
+    },
+    {
      "ref": "l7",
      "quote": "Impact",
      "kind": "link",
@@ -287,6 +317,18 @@
       "y": 51,
       "w": 82,
       "h": 78
+     },
+     "position": "one_click"
+    },
+    {
+     "ref": "l16",
+     "quote": "Discover more about our impact",
+     "kind": "link",
+     "box": {
+      "x": 873,
+      "y": 2128,
+      "w": 307,
+      "h": 52
      },
      "position": "one_click"
     }
@@ -299,17 +341,29 @@
    "evidence": []
   },
   "ev_activity_numbers": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
+   "status": "refereed",
+   "reason": "b38 '18 major retailers' assessed is a count of assessment outputs.",
    "referees": {
-    "referee": "B",
+    "referee": "A",
     "check": "A"
    },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "winner": "coder_a",
+   "present": true,
+   "position": "lower",
+   "evidence": [
+    {
+     "ref": "b38",
+     "quote": "An assessment of 18 major retailers",
+     "kind": "text",
+     "box": {
+      "x": 828,
+      "y": 3444,
+      "w": 276,
+      "h": 69
+     },
+     "position": "lower"
+    }
+   ]
   },
   "ev_outcome_numbers": {
    "status": "agreed",
@@ -371,14 +425,26 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l25",
+     "ref": "b58",
      "quote": "Subscribe",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 736,
-      "y": 5147,
-      "w": 144,
-      "h": 52
+      "x": 760,
+      "y": 5163,
+      "w": 70,
+      "h": 19
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b53",
+     "quote": "Follow our impact",
+     "kind": "text",
+     "box": {
+      "x": 310,
+      "y": 4897,
+      "w": 317,
+      "h": 108
      },
      "position": "lower"
     },
@@ -445,13 +511,25 @@
    "evidence": [
     {
      "ref": "b18",
-     "quote": "policy makers, investors, innovators",
+     "quote": "We challenge the food industry",
      "kind": "text",
      "box": {
       "x": 311,
       "y": 1367,
       "w": 818,
       "h": 289
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b24",
+     "quote": "Food Companies",
+     "kind": "text",
+     "box": {
+      "x": 293,
+      "y": 2413,
+      "w": 211,
+      "h": 87
      },
      "position": "lower"
     },
@@ -468,16 +546,16 @@
      "position": "lower"
     },
     {
-     "ref": "b33",
-     "quote": "Companies, investors, policymakers and consumer organizations all have a role to play",
-     "kind": "text",
+     "ref": "l13",
+     "quote": "Read the report",
+     "kind": "link",
      "box": {
-      "x": 260,
-      "y": 3499,
-      "w": 366,
-      "h": 178
+      "x": 1073,
+      "y": 728,
+      "w": 187,
+      "h": 52
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -495,29 +573,54 @@
   },
   "leadership": {
    "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "present": true,
+   "position": "one_click",
+   "evidence": [
+    {
+     "ref": "l3",
+     "quote": "Governance",
+     "kind": "link",
+     "box": {
+      "x": 894,
+      "y": 19,
+      "w": 85,
+      "h": 19
+     },
+     "position": "one_click"
+    },
+    {
+     "ref": "l3",
+     "quote": "Governance",
+     "kind": "link",
+     "box": {
+      "x": 894,
+      "y": 19,
+      "w": 85,
+      "h": 19
+     },
+     "position": "one_click"
+    }
+   ]
   },
   "hero_media": {
    "status": "agreed",
    "value": "photo",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "full-bleed photo of a smiling woman reaching for products in a supermarket aisle, with a blue circle featuring the report",
-     "kind": "segment",
+     "ref": "i2",
+     "note": "full-width photo of a smiling woman reaching for a supermarket shelf",
+     "kind": "image",
      "box": {
       "x": 0,
-      "y": 0,
+      "y": 133,
       "w": 1440,
-      "h": 900
+      "h": 922
      },
      "position": "first_screen"
     },
     {
      "ref": "i2",
-     "note": "full-width photo of a smiling woman reaching for a product on a supermarket shelf, headline over the left half",
+     "note": "full-width photo of a woman reaching for products on a supermarket shelf behind the headline",
      "kind": "image",
      "box": {
       "x": 0,
@@ -531,11 +634,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "people_other",
    "evidence": [
     {
      "ref": "i2",
-     "note": "woman shopping in a supermarket",
+     "note": "shopper in a supermarket aisle, shown as a consumer",
      "kind": "image",
      "box": {
       "x": 0,
@@ -547,7 +650,7 @@
     },
     {
      "ref": "s0",
-     "note": "stock-style photo of a woman shopping in a supermarket, right half; a consumer, the people whose diets the work aims to improve",
+     "note": "smiling woman shopper in a supermarket aisle, right half; stock-style consumer image",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -566,7 +669,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "smiling woman shopping in supermarket aisle",
+     "note": "woman shopping in a supermarket",
      "kind": "image",
      "box": {
       "x": 0,
@@ -578,7 +681,7 @@
     },
     {
      "ref": "i2",
-     "note": "woman reaching for a product on a supermarket shelf",
+     "note": "woman shopping in a supermarket",
      "kind": "image",
      "box": {
       "x": 0,
@@ -590,13 +693,25 @@
     },
     {
      "ref": "i7",
-     "note": "young child eating from a cup, news card",
+     "note": "young child eating from a spoon outdoors",
      "kind": "image",
      "box": {
       "x": 260,
       "y": 4156,
       "w": 293,
       "h": 180
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i10",
+     "note": "woman in a yellow sweater reaching for a shelf in a shop",
+     "kind": "image",
+     "box": {
+      "x": 1110,
+      "y": 4661,
+      "w": 260,
+      "h": 260
      },
      "position": "lower"
     }
@@ -609,7 +724,7 @@
    "evidence": [
     {
      "ref": "i7",
-     "note": "young child eating, news card photo",
+     "note": "news card photo of a small child eating, Kenya story",
      "kind": "image",
      "box": {
       "x": 260,
@@ -621,7 +736,7 @@
     },
     {
      "ref": "i7",
-     "note": "a small child of about 2 to 4 eating outdoors, news card about young children in Kenya",
+     "note": "toddler eating, news card about young children in Kenya",
      "kind": "image",
      "box": {
       "x": 260,
@@ -642,24 +757,24 @@
  },
  "observations": {
   "coder_a": [
-   "Audience is the food industry, investors and policy makers; the organisation is a watchdog that ranks companies, not a service provider.",
-   "Featured circle overlay on the hero promotes the latest report.",
-   "Statement that it takes no money from the food industry appears twice (independence claim).",
-   "Indexes and assessments (retail, premix suppliers) are presented as the main products.",
-   "Says_where relies on an assessment description naming Kenya and Bangladesh."
+   "Audience is the food industry, investors and policy makers, named as three icon cards ('Food Companies', 'Investors', 'Policy makers') with a target for each; no direct service to people.",
+   "A disclaimer that it takes no money from the food industry appears three times (asterisk under the intro, footer), a transparency-of-independence claim not covered by a code.",
+   "Output is benchmarking: named indexes and assessments (Retail, Healthy Starts, Vitamin Premix) shown as the main products.",
+   "The 'Funders' link sits in the utility bar, and funders are named only behind a link; no logos on the homepage.",
+   "Scope is borderline: closer to a research and benchmarking body than a delivery NGO."
   ],
   "coder_b": [
-   "Prominent independence disclaimer: 'ATNi does not accept any funding, gifts, sponsorships, or in-kind contributions from the food and beverage industry', repeated in the footer; no code captures conflict-of-interest or funding-source statements.",
-   "The main offer is research products ('The latest indexes', 'Tools designed to drive market transformation'): company and retailer assessments as the organisation's work, a benchmark or watchdog model the codebook has no code for.",
-   "The 'Our vision' section is phrased as targets for other actors (food companies to derive half of sales from healthy products by 2030), not a vision for beneficiaries.",
-   "No donation ask anywhere; the only conversion is a newsletter form, shown twice. The audience is institutions throughout.",
-   "says_who coded true on the institutional actors it equips (policy makers, investors); the codebook does not say whether such audiences count as a population served. Counts of companies assessed and countries covered coded as ev_activity_numbers and claim_places, also borderline."
+   "The headline is the three-word brand tagline 'Nutrition Markets Impact', while the hero's featured circle promotes a report launch ('Healthy Starts 2026').",
+   "'Our vision' is written as targets for other actors (food companies, investors, policymakers) rather than for people served: a market-change theory of change.",
+   "An independence disclaimer (no funding from the food and beverage industry) appears twice, under the intro and in the footer.",
+   "Corporate indexes and assessments are the headline products; scope was borderline with think_tank and was coded in scope because the page frames the research as challenging the industry.",
+   "Imagery is stock photos of shoppers in supermarket aisles; people served are absent apart from one news thumbnail."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

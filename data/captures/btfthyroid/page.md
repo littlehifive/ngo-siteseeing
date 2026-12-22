@@ -6,7 +6,7 @@
 - meta description: We provide evidence-based information and support to help people in the UK to live better with thyroid disease.
 - html lang: en
 - page height: 6872 px (first screen is y < 900)
-- captured: 2026-12-21T23:52:43+00:00
+- captured: 2026-12-22T03:56:12+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 2 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

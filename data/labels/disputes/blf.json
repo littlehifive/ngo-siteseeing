@@ -1,61 +1,23 @@
 {
  "site_id": "blf",
  "disputes": {
-  "ratings_awards": {
-   "question": "Does the homepage show a charity rating, seal or award?",
-   "A": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "i18",
-      "note": "PIF TICK 'Trusted Information Creator' certification seal in the footer",
-      "valid": true,
-      "y": 5540,
-      "position": "lower"
-     }
-    ]
-   },
-   "B": {
-    "present": false,
-    "evidence": []
-   }
-  },
-  "leadership": {
-   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "b49",
-      "quote": "Our CEO, Sarah Sleet",
-      "valid": true,
-      "y": 4804,
-      "position": "lower"
-     }
-    ]
-   }
-  },
   "beneficiary_voice": {
    "question": "Is a person served by the organisation quoted in their own words?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
     "present": true,
     "evidence": [
      {
-      "ref": "b52",
-      "quote": "Having asthma isn't a barrier for me",
+      "ref": "b48",
+      "quote": "\"Having asthma isn't a barrier for me. It's shown me what I'm capable of\"",
       "valid": true,
       "y": 4708,
       "position": "lower"
      }
     ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
    }
   }
  }

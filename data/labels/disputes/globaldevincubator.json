@@ -1,0 +1,66 @@
+{
+ "site_id": "globaldevincubator",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "aerial photo of workers laying rebar mesh, right half of the first screen",
+      "valid": true,
+      "y": 172,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large red headline and text on white fill the left half; the aerial photo on the right covers about 28% of the first screen, under a third",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "663x546 aerial photo of a construction site",
+      "valid": true,
+      "y": 172,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "workers",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "tiny workers in orange vests on a rebar grid seen from above",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "aerial view of construction workers in orange laying steel rebar mesh, a metaphor for building rather than the organisation's own staff or clients",
+      "valid": true,
+      "y": 172,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

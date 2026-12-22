@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b22 and b25 describe community-led health work and systems change in Kenya, with b16 citing facilities equipped.",
-   "coder_b": "Programme-delivery NGO: b22 calls it a Kenyan-led organisation and b12/b16 count health workers it supports and facilities it equips."
+   "coder_a": "Programme-delivery NGO: b18 says it improves health outcomes in Kenyan communities through a community-led model.",
+   "coder_b": "Programme-delivery health NGO: b18 calls it a Kenyan-founded, Kenyan-led organisation improving health outcomes with communities, and b24 describes its youth sexual and reproductive health initiatives."
   }
  },
  "codes": {
@@ -51,19 +51,7 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b16",
-     "quote": "facilities equipped to manage obstetric hemorrhage",
-     "kind": "text",
-     "box": {
-      "x": 925,
-      "y": 890,
-      "w": 136,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society",
      "kind": "text",
      "box": {
@@ -75,7 +63,19 @@
      "position": "lower"
     },
     {
-     "ref": "b16",
+     "ref": "b10",
+     "quote": "professional community health workers supported",
+     "kind": "text",
+     "box": {
+      "x": 565,
+      "y": 890,
+      "w": 129,
+      "h": 55
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b12",
      "quote": "facilities equipped to manage obstetric hemorrhage",
      "kind": "text",
      "box": {
@@ -87,26 +87,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b25",
-     "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society to make the Kenyan health system work better",
+     "ref": "b21",
+     "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society",
      "kind": "text",
      "box": {
       "x": 180,
       "y": 1630,
       "w": 519,
       "h": 124
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b28",
-     "quote": "Lwala’s youth-led sexual and reproductive health initiatives give young people the skills and space to lead",
-     "kind": "text",
-     "box": {
-      "x": 730,
-      "y": 2043,
-      "w": 492,
-      "h": 99
      },
      "position": "lower"
     }
@@ -118,7 +106,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b22",
+     "ref": "b18",
      "quote": "Lwala is a Kenyan-founded, Kenyan-led organization",
      "kind": "text",
      "box": {
@@ -130,8 +118,8 @@
      "position": "lower"
     },
     {
-     "ref": "b22",
-     "quote": "Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve",
+     "ref": "b18",
+     "quote": "Lwala is a Kenyan-founded, Kenyan-led organization rooted in the communities we serve.",
      "kind": "text",
      "box": {
       "x": 730,
@@ -142,7 +130,7 @@
      "position": "lower"
     },
     {
-     "ref": "b25",
+     "ref": "b21",
      "quote": "make the Kenyan health system work better for the communities it serves",
      "kind": "text",
      "box": {
@@ -161,7 +149,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b22",
+     "ref": "b18",
      "quote": "we believe that communities should be in the driver's seat",
      "kind": "text",
      "box": {
@@ -173,7 +161,7 @@
      "position": "lower"
     },
     {
-     "ref": "b22",
+     "ref": "b18",
      "quote": "we believe that communities should be in the driver's seat",
      "kind": "text",
      "box": {
@@ -225,59 +213,10 @@
   },
   "claim_places": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "value": "1540 facilities equipped to manage obstetric hemorrhage",
-   "evidence": [
-    {
-     "ref": "b15",
-     "quote": "1540",
-     "kind": "text",
-     "box": {
-      "x": 935,
-      "y": 805,
-      "w": 115,
-      "h": 87
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b16",
-     "quote": "facilities equipped to manage obstetric hemorrhage",
-     "kind": "text",
-     "box": {
-      "x": 925,
-      "y": 890,
-      "w": 136,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b15",
-     "quote": "1540",
-     "kind": "text",
-     "box": {
-      "x": 935,
-      "y": 805,
-      "w": 115,
-      "h": 87
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b16",
-     "quote": "facilities equipped to manage obstetric hemorrhage",
-     "kind": "text",
-     "box": {
-      "x": 925,
-      "y": 890,
-      "w": 136,
-      "h": 55
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "value": null,
+   "evidence": []
   },
   "claim_age": {
    "status": "agreed",
@@ -300,43 +239,19 @@
   "outcome_claim": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "one_click",
    "evidence": [
     {
-     "ref": "b10",
-     "quote": "skilled delivery rate",
-     "kind": "text",
-     "box": {
-      "x": 396,
-      "y": 890,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l8",
+     "ref": "l3",
      "quote": "OUR IMPACT",
      "kind": "link",
      "box": {
-      "x": 645,
-      "y": 970,
-      "w": 150,
-      "h": 50
+      "x": 814,
+      "y": 0,
+      "w": 133,
+      "h": 54
      },
      "position": "one_click"
-    },
-    {
-     "ref": "b10",
-     "quote": "skilled delivery rate",
-     "kind": "text",
-     "box": {
-      "x": 396,
-      "y": 890,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
     },
     {
      "ref": "l3",
@@ -360,125 +275,15 @@
   },
   "ev_activity_numbers": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "professional community health workers supported",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 890,
-      "w": 129,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b16",
-     "quote": "facilities equipped to manage obstetric hemorrhage",
-     "kind": "text",
-     "box": {
-      "x": 925,
-      "y": 890,
-      "w": 136,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "professional community health workers supported",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 890,
-      "w": 129,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b14",
-     "quote": "community health groups equipped to drive change",
-     "kind": "text",
-     "box": {
-      "x": 745,
-      "y": 890,
-      "w": 132,
-      "h": 55
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b16",
-     "quote": "facilities equipped to manage obstetric hemorrhage",
-     "kind": "text",
-     "box": {
-      "x": 925,
-      "y": 890,
-      "w": 136,
-      "h": 55
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_outcome_numbers": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b8",
-     "quote": "95",
-     "kind": "text",
-     "box": {
-      "x": 405,
-      "y": 805,
-      "w": 58,
-      "h": 87
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b10",
-     "quote": "skilled delivery rate",
-     "kind": "text",
-     "box": {
-      "x": 396,
-      "y": 890,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b8",
-     "quote": "95",
-     "kind": "text",
-     "box": {
-      "x": 405,
-      "y": 805,
-      "w": 58,
-      "h": 87
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b10",
-     "quote": "skilled delivery rate",
-     "kind": "text",
-     "box": {
-      "x": 396,
-      "y": 890,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_external": {
    "status": "agreed",
@@ -492,38 +297,38 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "i3",
-     "note": "row of six partner logos under 'Our Partners': Kenya government, Vanderbilt, Patchwork Collective, Big Bang Philanthropy, Co-Impact, CRI Foundation",
-     "kind": "image",
-     "box": {
-      "x": 180,
-      "y": 2874,
-      "w": 138,
-      "h": 105
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i3",
-     "note": "Government of Kenya coat of arms, first of six partner logos under 'Our Partners'",
-     "kind": "image",
-     "box": {
-      "x": 180,
-      "y": 2874,
-      "w": 138,
-      "h": 105
-     },
-     "position": "lower"
-    },
-    {
      "ref": "s2",
-     "note": "'Our Partners' logo row at the top: Kenya government, Vanderbilt University Medical Center, The Patchwork Collective, Big Bang Philanthropy, Co-Impact, CRI Foundation",
+     "note": "row of six partner logos (Kenya MoH, Vanderbilt, Patchwork Collective, Big Bang Philanthropy, Co-Impact, CRI Foundation) under Our Partners",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 2700,
       "w": 1440,
       "h": 1035
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b31",
+     "quote": "Our Partners",
+     "kind": "text",
+     "box": {
+      "x": 609,
+      "y": 2709,
+      "w": 222,
+      "h": 60
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "Government of Kenya coat of arms in a logo row with Vanderbilt University Medical Center, The Patchwork Collective, Big Bang Philanthropy, Co-Impact and CRI Foundation",
+     "kind": "image",
+     "box": {
+      "x": 180,
+      "y": 2874,
+      "w": 138,
+      "h": 105
      },
      "position": "lower"
     }
@@ -554,7 +359,7 @@
    "evidence": [
     {
      "ref": "l6",
-     "quote": "DONATE",
+     "quote": "Donate",
      "kind": "link",
      "box": {
       "x": 1158,
@@ -621,7 +426,7 @@
    "evidence": [
     {
      "ref": "l32",
-     "quote": "SIGN-UP FOR UPDATES",
+     "quote": "Sign-up for updates",
      "kind": "link",
      "box": {
       "x": 195,
@@ -648,11 +453,11 @@
   "primary_cta": {
    "status": "agreed",
    "value": "learn",
-   "label": "READ OUR 2025 ANNUAL REPORT",
+   "label": "Read our 2025 annual report",
    "evidence": [
     {
      "ref": "l7",
-     "quote": "READ OUR 2025 ANNUAL REPORT",
+     "quote": "Read our 2025 annual report",
      "kind": "link",
      "box": {
       "x": 180,
@@ -671,52 +476,35 @@
       "y": 666,
       "w": 335,
       "h": 50
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "filled green pill button under the headline, the only hero button",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
    ]
   },
   "primary_audience": {
-   "status": "agreed",
-   "value": "institutions",
-   "evidence": [
-    {
-     "ref": "b25",
-     "quote": "convenes coalitions of government officials, implementing partners, and civil society",
-     "kind": "text",
-     "box": {
-      "x": 180,
-      "y": 1630,
-      "w": 519,
-      "h": 124
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
-     "quote": "Lwala convenes coalitions of government officials, implementing partners, and civil society",
-     "kind": "text",
-     "box": {
-      "x": 180,
-      "y": 1630,
-      "w": 519,
-      "h": 124
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b30",
-     "quote": "Partnerships for growth and change",
-     "kind": "text",
-     "box": {
-      "x": 180,
-      "y": 2331,
-      "w": 397,
-      "h": 106
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "financials": {
    "status": "agreed",
@@ -731,7 +519,7 @@
    "evidence": [
     {
      "ref": "l7",
-     "quote": "READ OUR 2025 ANNUAL REPORT",
+     "quote": "Read our 2025 annual report",
      "kind": "link",
      "box": {
       "x": 180,
@@ -742,14 +530,14 @@
      "position": "one_click"
     },
     {
-     "ref": "b7",
-     "quote": "Read our 2025 annual report",
-     "kind": "text",
+     "ref": "l7",
+     "quote": "READ OUR 2025 ANNUAL REPORT",
+     "kind": "link",
      "box": {
-      "x": 200,
-      "y": 679,
-      "w": 295,
-      "h": 22
+      "x": 180,
+      "y": 666,
+      "w": 335,
+      "h": 50
      },
      "position": "one_click"
     }
@@ -767,7 +555,7 @@
    "evidence": [
     {
      "ref": "i11",
-     "note": "full-width autoplaying background video, close-up of a woman in a green headwrap with a tablet",
+     "note": "full-width autoplaying background video",
      "kind": "image",
      "box": {
       "x": 0,
@@ -779,7 +567,7 @@
     },
     {
      "ref": "i11",
-     "note": "full-width autoplaying background video (kind video) behind the headline",
+     "note": "full-width background video filling the hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -792,17 +580,34 @@
    ]
   },
   "hero_subject": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "uncertain"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "close-up of a woman in a headscarf looking at a tablet in a clinic, baby behind at left",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "close-up of a woman in a mint headscarf looking at a device held out by another person's hand in a clinic room, a baby blurred at left",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "people_pictured": {
    "status": "agreed",
@@ -811,7 +616,7 @@
    "evidence": [
     {
      "ref": "i11",
-     "note": "background video of a woman in a clinic",
+     "note": "hero background video of a woman in a clinic",
      "kind": "image",
      "box": {
       "x": 0,
@@ -823,7 +628,7 @@
     },
     {
      "ref": "i11",
-     "note": "hero video frame: close-up of a woman in a headwrap",
+     "note": "hero video of a woman in a clinic",
      "kind": "image",
      "box": {
       "x": 0,
@@ -835,7 +640,7 @@
     },
     {
      "ref": "i2",
-     "note": "photo of six people, mostly women in navy shirts, standing in a line outdoors",
+     "note": "five community health workers in uniform standing in a field",
      "kind": "image",
      "box": {
       "x": 730,
@@ -854,7 +659,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "blurred infant in striped clothes at far left of the hero video",
+     "note": "blurred baby at far left of the hero video",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -866,19 +671,7 @@
     },
     {
      "ref": "i9",
-     "note": "round photo of a woman holding a baby in the footer band",
-     "kind": "image",
-     "box": {
-      "x": 285,
-      "y": 3146,
-      "w": 176,
-      "h": 176
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i9",
-     "note": "circular photo of a smiling woman holding a baby, others behind her",
+     "note": "circular photo of a smiling woman holding a baby",
      "kind": "image",
      "box": {
       "x": 285,
@@ -899,25 +692,24 @@
  },
  "observations": {
   "coder_a": [
-   "Headline is a values slogan, so the first screen carries no concrete activity; the four stat cards immediately below the hero do the work.",
-   "Strong systems and policy framing (convening government and civil society), which reads as aimed at institutions rather than individual donors.",
-   "Hero is a cropped autoplay video; its subject (health worker or patient) cannot be told from the crop.",
-   "Stat cards mix an outcome rate (95% skilled delivery) with outputs (health workers supported, facilities equipped) in one row.",
-   "A named Kenyan-founded, Kenyan-led identity is used as a legitimacy claim."
+   "The four stat cards on the first screen show a '%' and captions but the figures did not render (animated counters), so no numbers could be coded.",
+   "Page is built as alternating video/photo and text sections, each with a pill button to a section page (model, systems change, youth).",
+   "The closing band repeats the hero slogan with a circular photo of a woman and baby and a donate button.",
+   "Partners listed include the Kenya Ministry of Health, which signals government alignment."
   ],
   "coder_b": [
-   "Local ownership is a core claim ('Kenyan-founded, Kenyan-led organization'). Localisation or who leads the organisation is not captured by any code.",
-   "Systems-change framing: the organisation presents itself as convening government and partners and changing health policy, with the Kenyan Ministry of Health first in the partner row. Government partnership is not separated from funder logos.",
-   "The impact stats row sits right at the fold with no date, baseline or source, and the '95% skilled delivery rate' is not explicitly attributed. I counted it as an outcome number and outcome claim.",
-   "Footer 'Report a Concern' links to an external whistleblowing hotline. A safeguarding or complaints channel is a transparency signal the codebook lacks.",
-   "says_who coded false: only 'communities' and 'young people' appear. 'Kenyan' qualifies the health system, not the population served.",
-   "Video is the main storytelling format (three embedded players, one made by a partner organisation), and the headline is repeated as a closing banner above the footer."
+   "The four stat cards on the first screen were captured without their numbers (only '%' and labels such as 'skilled delivery rate'), probably because the counters animate on scroll; no number codes were coded from them.",
+   "Local leadership is the central claim: 'Kenyan-founded, Kenyan-led' and the slogan 'When communities lead, change is lasting' appears twice.",
+   "The page pitches systems change (coalitions with government, changing health policies) more than direct service delivery.",
+   "Video is used heavily: a hero video plus three embedded players, one made by a partner organisation (Bloodwater).",
+   "The footer links a third-party 'Report a Concern' hotline, a visible safeguarding mechanism.",
+   "outcome_claim rests only on the 'Our impact' menu link; the page text states aims and activities but no attributed outcome."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

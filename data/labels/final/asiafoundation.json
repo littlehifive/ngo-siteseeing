@@ -4,14 +4,14 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "International development NGO: b18 says it partners with governments, civil society and communities across Asia and the Pacific on development and policy challenges; it runs programmes rather than mainly funding others.",
-   "coder_b": "Programme-delivery development NGO despite the 'Foundation' name: b18 'we've partnered with governments, civil society, and communities across Asia and the Pacific to help solve complex development and public policy challenges'; it runs programmes (b21 'Let's Read') rather than mainly funding others."
+   "coder_a": "Development organisation that runs its own programmes: b14 says it partners with governments and communities across Asia and the Pacific; Let's Read (b17) is a programme it delivers.",
+   "coder_b": "Development organisation that runs its own programmes despite the 'Foundation' name: b14 'we’ve partnered with governments, civil society, and communities across Asia and the Pacific' and b16 'Featured Program'."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "Solving Together AI Agency and Resiliency",
+   "value": "Solving Together",
    "evidence": [
     {
      "ref": "b8",
@@ -27,13 +27,17 @@
     },
     {
      "ref": "b8",
-     "quote": "Solving Together",
+     "span": [
+      "b8",
+      "b9"
+     ],
+     "quote": "Solving Together AI Agency and Resiliency",
      "kind": "text",
      "box": {
       "x": 59,
       "y": 455,
       "w": 961,
-      "h": 150
+      "h": 301
      },
      "position": "first_screen"
     }
@@ -46,25 +50,18 @@
    "evidence": []
   },
   "says_what": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "B",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b18",
+     "ref": "b14",
      "quote": "across Asia and the Pacific",
      "kind": "text",
      "box": {
@@ -76,7 +73,19 @@
      "position": "lower"
     },
     {
-     "ref": "b18",
+     "ref": "s0",
+     "note": "logo 'The Asia Foundation' top-left; region in the organisation's name",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b14",
      "quote": "communities across Asia and the Pacific",
      "kind": "text",
      "box": {
@@ -88,7 +97,7 @@
      "position": "lower"
     },
     {
-     "ref": "b35",
+     "ref": "b31",
      "quote": "Building trust in Vietnam’s AI-driven internet",
      "kind": "text",
      "box": {
@@ -124,38 +133,18 @@
      "position": "first_screen"
     },
     {
-     "ref": "l7",
-     "quote": "EXPLORE AI AGENCY AND RESILIENCY",
-     "kind": "link",
-     "box": {
-      "x": 60,
-      "y": 776,
-      "w": 310,
-      "h": 45
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b8",
-     "quote": "Solving Together",
+     "span": [
+      "b8",
+      "b9"
+     ],
+     "quote": "Solving Together AI Agency and Resiliency",
      "kind": "text",
      "box": {
       "x": 59,
       "y": 455,
       "w": 961,
-      "h": 150
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b9",
-     "quote": "AI Agency and Resiliency",
-     "kind": "text",
-     "box": {
-      "x": 60,
-      "y": 456,
-      "w": 811,
-      "h": 300
+      "h": 301
      },
      "position": "first_screen"
     }
@@ -181,7 +170,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b18",
+     "ref": "b14",
      "quote": "For more than 70 years",
      "kind": "text",
      "box": {
@@ -193,7 +182,7 @@
      "position": "lower"
     },
     {
-     "ref": "b18",
+     "ref": "b14",
      "quote": "For more than 70 years",
      "kind": "text",
      "box": {
@@ -224,8 +213,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b67",
-     "quote": "Land Rights Reforms Improved Filipino Women",
+     "ref": "b63",
+     "quote": "Land Rights Reforms Improved Filipino Women’s Agency",
      "kind": "text",
      "box": {
       "x": 733,
@@ -236,19 +225,7 @@
      "position": "lower"
     },
     {
-     "ref": "b69",
-     "quote": "Transformed a Mongolian Family",
-     "kind": "text",
-     "box": {
-      "x": 1070,
-      "y": 7295,
-      "w": 291,
-      "h": 111
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b65",
+     "ref": "b61",
      "quote": "How Vietnam’s Women-led Businesses are Turning Digital Skills into Growth",
      "kind": "text",
      "box": {
@@ -260,7 +237,7 @@
      "position": "lower"
     },
     {
-     "ref": "b69",
+     "ref": "b65",
      "quote": "How Transitioning from Coal to Renewable Energy Transformed a Mongolian Family’s Life",
      "kind": "text",
      "box": {
@@ -279,8 +256,8 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b69",
-     "quote": "How Transitioning from Coal to Renewable Energy Transformed a Mongolian Family",
+     "ref": "b65",
+     "quote": "How Transitioning from Coal to Renewable Energy Transformed a Mongolian Family’s Life",
      "kind": "text",
      "box": {
       "x": 1070,
@@ -291,14 +268,14 @@
      "position": "lower"
     },
     {
-     "ref": "b69",
+     "ref": "l28",
      "quote": "How Transitioning from Coal to Renewable Energy Transformed a Mongolian Family’s Life",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 1070,
-      "y": 7295,
-      "w": 291,
-      "h": 111
+      "y": 7048,
+      "w": 311,
+      "h": 390
      },
      "position": "lower"
     }
@@ -395,7 +372,7 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b77",
+     "ref": "b73",
      "quote": "Get Our Latest Insights",
      "kind": "text",
      "box": {
@@ -407,7 +384,7 @@
      "position": "lower"
     },
     {
-     "ref": "b77",
+     "ref": "b73",
      "quote": "Get Our Latest Insights",
      "kind": "text",
      "box": {
@@ -468,7 +445,7 @@
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b18",
+     "ref": "b14",
      "quote": "partnered with governments, civil society, and communities",
      "kind": "text",
      "box": {
@@ -480,28 +457,28 @@
      "position": "lower"
     },
     {
-     "ref": "b18",
-     "quote": "we’ve partnered with governments, civil society, and communities",
+     "ref": "b29",
+     "quote": "Latest Thinking",
      "kind": "text",
      "box": {
-      "x": 60,
-      "y": 1340,
-      "w": 613,
-      "h": 80
+      "x": 228,
+      "y": 3949,
+      "w": 608,
+      "h": 100
      },
      "position": "lower"
     },
     {
-     "ref": "b26",
-     "quote": "Advance Responsive and Effective Public Policies and Institutions",
-     "kind": "text",
+     "ref": "l3",
+     "quote": "OUR INSIGHTS",
+     "kind": "link",
      "box": {
-      "x": 271,
-      "y": 2911,
-      "w": 411,
-      "h": 149
+      "x": 1034,
+      "y": 2,
+      "w": 93,
+      "h": 67
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -542,9 +519,9 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l31",
+     "ref": "b69",
      "quote": "2025 Annual Report",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 60,
       "y": 7678,
@@ -573,9 +550,9 @@
    "position": "one_click",
    "evidence": [
     {
-     "ref": "l33",
+     "ref": "b71",
      "quote": "Our Leadership",
-     "kind": "link",
+     "kind": "text",
      "box": {
       "x": 60,
       "y": 7740,
@@ -604,7 +581,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed photo slide with previous and next arrows bottom right; slides titled Solving Together plus a theme",
+     "note": "full-bleed photo with Previous Slide and Next Slide arrows",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -616,20 +593,8 @@
     },
     {
      "ref": "s0",
-     "note": "full-screen photo slide with previous/next slide arrows at bottom right",
+     "note": "full-bleed photo slide with previous/next arrows bottom right",
      "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i2",
-     "note": "hero slide photo of two women at a laptop",
-     "kind": "image",
      "box": {
       "x": 0,
       "y": 0,
@@ -646,7 +611,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "two women in headscarves at a laptop in a Digital Community Center training, Malaysia",
+     "note": "two women learning with a laptop at a digital community centre",
      "kind": "image",
      "box": {
       "x": 0,
@@ -657,9 +622,9 @@
      "position": "first_screen"
     },
     {
-     "ref": "s0",
-     "note": "two women in headscarves looking at a laptop in a training room, a participant being shown something by another woman",
-     "kind": "segment",
+     "ref": "i2",
+     "note": "two women in headscarves at a laptop; alt says participants and trainers of a digital skills programme",
+     "kind": "image",
      "box": {
       "x": 0,
       "y": 0,
@@ -677,7 +642,7 @@
    "evidence": [
     {
      "ref": "i2",
-     "note": "photo of two women at a laptop during a training",
+     "note": "two women in headscarves working at a laptop in a training room",
      "kind": "image",
      "box": {
       "x": 0,
@@ -689,7 +654,7 @@
     },
     {
      "ref": "i2",
-     "note": "hero photo of two women in headscarves at a laptop",
+     "note": "hero photo of two women working at a laptop",
      "kind": "image",
      "box": {
       "x": 0,
@@ -698,18 +663,6 @@
       "h": 900
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i4",
-     "note": "children sitting on a mat reading books",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 1741,
-      "w": 1440,
-      "h": 694
-     },
-     "position": "lower"
     }
    ]
   },
@@ -720,7 +673,7 @@
    "evidence": [
     {
      "ref": "i4",
-     "note": "photo of children reading books on a mat, Let's Read Cambodia",
+     "note": "children reading picture books on a mat, Let's Read mobile library",
      "kind": "image",
      "box": {
       "x": 0,
@@ -732,7 +685,7 @@
     },
     {
      "ref": "i4",
-     "note": "Let's Read banner: a group of young children sitting on a mat reading picture books",
+     "note": "children sitting on a mat reading picture books, Let's Read programme",
      "kind": "image",
      "box": {
       "x": 0,
@@ -753,25 +706,24 @@
  },
  "observations": {
   "coder_a": [
-   "The hero is a rotating thematic slogan ('Solving Together' plus a theme such as AI Agency and Resiliency) rather than a statement of problem or work.",
-   "Four numbered 'impact areas' are written as abstract goals, so I did not count them as says_what.",
-   "Big feature panels for one named programme (Let's Read) and the 2030 strategy, each with a text card over a photo.",
-   "News items include funder and partner announcements (Google.org, Australia) as organisational credibility but without logos.",
-   "Donate sits only in the footer quick links; the page is aimed at institutional readers."
+   "Hero is a slogan plus a topical theme ('AI Agency and Resiliency') in very large serif type over a photo, in a carousel.",
+   "Four numbered 'impact areas' act as the organisation's programme taxonomy and are the main navigation device mid-page.",
+   "Strategy 2030 gets its own full-width banner: strategy document presented as a headline asset.",
+   "News feed items are mostly partnerships and funding announcements (Google.org, Australia), signalling institutional audience.",
+   "Country-coded image file names suggest a deliberate multi-country spread of stories."
   ],
   "coder_b": [
-   "The brand tagline 'Solving Together' is repeated as the fixed first line of every hero slide, in the large statement below the hero and in the strategy block; a recurring slogan structures the page.",
-   "A published strategy ('Strategy 2030: Solving Together for Lasting Progress') gets its own full-width section; strategy documents are a transparency/planning signal with no code.",
-   "Work is presented as numbered 'impact areas' with abstract aims (public policies, future-ready economies), plus thematic 'action pathways' in the hero (AI agency, future of work, urban governance).",
-   "The 'Latest Thinking' section presents the organisation as a source of analysis (insights newsletter 'InsightWorks'), a knowledge/thought-leadership positioning the codebook does not capture.",
-   "Government and corporate funding news (Australia, Google.org) is shown as news rather than a logo wall, so funders are visible without counting for partner_logos.",
-   "says_what and outcome_claim rest on a featured programme title and story teasers; the page's own statements of activity stay abstract ('help solve complex development and public policy challenges'), so both are borderline."
+   "The Strategy 2030 slogan 'Solving Together' recurs three times (hero, the section under it, the strategy banner), so the brand line carries the page.",
+   "Eight 'Latest Thinking' news cards fill the middle of the page, positioning the organisation as a policy and knowledge actor more than a service provider.",
+   "Impact areas are four numbered abstract goals ('Build Inclusive Future-Ready Economies') with no description of activities; the page states almost no concrete activity or figures beyond '70 years'.",
+   "outcome_claim rests on story-card headlines that report changes ('Transformed a Mongolian Family’s Life') without naming the organisation as the cause; borderline.",
+   "The newsletter form offers two products, including a branded monthly analysis ('InsightWorks'), aimed at a policy readership."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": null,
+ "referee_check_model": null
 }

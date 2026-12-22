@@ -1,24 +1,58 @@
 {
   "site_id": "accesstonutrition",
   "coder": "coder_b",
-  "model": "claude-opus-5-5",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy (industry accountability) nonprofit: b18 'We challenge the food industry' with company assessments and donor funding (b65); it publishes research but uses it to press companies and policymakers, so not a research-only think tank."},
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {
+    "in_scope": true,
+    "reason": "Donor-funded accountability and advocacy nonprofit: b18 says it challenges the food industry and equips policymakers and investors with data; its indexes serve that campaign, so it is more than a research-only think tank."
+  },
   "codes": {
-    "headline": {"value": "Nutrition Markets Impact", "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b18", "quote": "ensure that policy makers, investors, innovators, and other food system actors are equipped with the data and insights they need"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b18", "quote": "We challenge the food industry, and ensure that policy makers, investors, innovators, and other food system actors are equipped with the data and insights they need"}, {"ref": "b38", "quote": "An assessment of 18 major retailers across six countries"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b36", "quote": "children's diets in Kenya and Bangladesh"}, {"ref": "b45", "quote": "Four out of five young children in Kenya are consuming commercial foods"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b22", "quote": "Our vision"}, {"ref": "b25", "quote": "Derive at least half of their sales from healthy products by 2030"}]},
-    "lead_frame": {"value": "identity", "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]},
-    "claim_reach": {"present": false, "evidence": []},
-    "claim_places": {"present": true, "value": "18 major retailers across six countries", "evidence": [{"ref": "b38", "quote": "18 major retailers across six countries"}]},
+    "headline": {
+      "value": "Nutrition Markets Impact",
+      "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]
+    },
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {
+      "present": true,
+      "evidence": [
+        {"ref": "b18", "quote": "We challenge the food industry, and ensure that policy makers, investors, innovators, and other food system actors are equipped with the data and insights they need"},
+        {"ref": "b38", "quote": "An assessment of 18 major retailers across six countries on how their policies and practices affect access to nutritious, affordable food"},
+        {"ref": "b40", "quote": "evaluation of the nutrition policies and practices of the world’s 11 largest producers of fortificants"}
+      ]
+    },
+    "says_where": {
+      "present": true,
+      "evidence": [
+        {"ref": "b36", "quote": "children's diets in Kenya and Bangladesh"},
+        {"ref": "b45", "quote": "Four out of five young children in Kenya are consuming commercial foods"}
+      ]
+    },
+    "mission_statement": {
+      "present": true,
+      "evidence": [
+        {"ref": "b22", "quote": "Our vision"},
+        {"ref": "b25", "quote": "Derive at least half of their sales from healthy products by 2030"}
+      ]
+    },
+    "lead_frame": {
+      "value": "identity",
+      "evidence": [{"ref": "b13", "quote": "Nutrition Markets Impact"}]
+    },
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "l7", "quote": "Impact"}]},
+    "outcome_claim": {
+      "present": true,
+      "evidence": [
+        {"ref": "l7", "quote": "Impact"},
+        {"ref": "l16", "quote": "Discover more about our impact"}
+      ]
+    },
     "ev_story": {"present": false, "evidence": []},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b38", "quote": "An assessment of 18 major retailers"}, {"ref": "b40", "quote": "the world’s 11 largest producers of fortificants"}]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
@@ -28,23 +62,59 @@
     "donate_ask": {"present": false, "evidence": []},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [{"ref": "l25", "quote": "Subscribe"}, {"ref": "b66", "quote": "Subscribe to our updates"}]},
-    "primary_cta": {"value": "learn", "label": "Read the report", "evidence": [{"ref": "l13", "quote": "Read the report"}]},
-    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b18", "quote": "policy makers, investors, innovators, and other food system actors"}, {"ref": "b33", "quote": "Companies, investors, policymakers and consumer organizations all have a role to play"}]},
+    "ask_newsletter": {
+      "present": true,
+      "evidence": [
+        {"ref": "b53", "quote": "Follow our impact"},
+        {"ref": "l25", "quote": "Subscribe"},
+        {"ref": "b66", "quote": "Subscribe to our updates"}
+      ]
+    },
+    "primary_cta": {
+      "value": "learn",
+      "label": "Read the report",
+      "evidence": [{"ref": "l13", "quote": "Read the report"}]
+    },
+    "primary_audience": {
+      "value": "institutions",
+      "evidence": [
+        {"ref": "b18", "quote": "policy makers, investors, innovators, and other food system actors"},
+        {"ref": "l13", "quote": "Read the report"}
+      ]
+    },
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a smiling woman reaching for a product on a supermarket shelf, headline over the left half"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "stock-style photo of a woman shopping in a supermarket, right half; a consumer, the people whose diets the work aims to improve"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "woman reaching for a product on a supermarket shelf"}, {"ref": "i7", "note": "young child eating from a cup, news card"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i7", "note": "a small child of about 2 to 4 eating outdoors, news card about young children in Kenya"}]},
+    "leadership": {
+      "present": true,
+      "evidence": [{"ref": "l3", "quote": "Governance"}]
+    },
+    "hero_media": {
+      "value": "photo",
+      "evidence": [{"ref": "i2", "note": "full-width photo of a woman reaching for products on a supermarket shelf behind the headline"}]
+    },
+    "hero_subject": {
+      "value": "people_other",
+      "evidence": [{"ref": "s0", "note": "smiling woman shopper in a supermarket aisle, right half; stock-style consumer image"}]
+    },
+    "people_pictured": {
+      "present": true,
+      "evidence": [
+        {"ref": "i2", "note": "woman shopping in a supermarket"},
+        {"ref": "i7", "note": "young child eating from a spoon outdoors"},
+        {"ref": "i10", "note": "woman in a yellow sweater reaching for a shelf in a shop"}
+      ]
+    },
+    "children_pictured": {
+      "present": true,
+      "evidence": [{"ref": "i7", "note": "toddler eating, news card about young children in Kenya"}]
+    },
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "Prominent independence disclaimer: 'ATNi does not accept any funding, gifts, sponsorships, or in-kind contributions from the food and beverage industry', repeated in the footer; no code captures conflict-of-interest or funding-source statements.",
-    "The main offer is research products ('The latest indexes', 'Tools designed to drive market transformation'): company and retailer assessments as the organisation's work, a benchmark or watchdog model the codebook has no code for.",
-    "The 'Our vision' section is phrased as targets for other actors (food companies to derive half of sales from healthy products by 2030), not a vision for beneficiaries.",
-    "No donation ask anywhere; the only conversion is a newsletter form, shown twice. The audience is institutions throughout.",
-    "says_who coded true on the institutional actors it equips (policy makers, investors); the codebook does not say whether such audiences count as a population served. Counts of companies assessed and countries covered coded as ev_activity_numbers and claim_places, also borderline."
+    "The headline is the three-word brand tagline 'Nutrition Markets Impact', while the hero's featured circle promotes a report launch ('Healthy Starts 2026').",
+    "'Our vision' is written as targets for other actors (food companies, investors, policymakers) rather than for people served: a market-change theory of change.",
+    "An independence disclaimer (no funding from the food and beverage industry) appears twice, under the intro and in the footer.",
+    "Corporate indexes and assessments are the headline products; scope was borderline with think_tank and was coded in scope because the page frames the research as challenging the industry.",
+    "Imagery is stock photos of shoppers in supermarket aisles; people served are absent apart from one news thumbnail."
   ]
 }

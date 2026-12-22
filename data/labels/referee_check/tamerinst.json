@@ -1,22 +1,14 @@
 {
- "site_id": "tamerinst",
- "model": "Claude Sonnet",
- "decisions": {
-  "says_who": {
-   "choice": "A",
-   "reason": "b23 'Protection Workers' are people trained, not people served, and no served group is named."
-  },
-  "says_what": {
-   "choice": "A",
-   "reason": "b20 and b23 are programme names with no description, and b39 is an event invitation."
-  },
-  "primary_cta": {
-   "choice": "A",
-   "reason": "l12 LEARN MORE sits first and l13 DONATE NOW second in s0, both styled as identical outlined buttons, so the higher one wins."
-  },
-  "hero_media": {
-   "choice": "B",
-   "reason": "s0 shows type and buttons on cream with decorative red shapes and no illustration or image of anything."
+  "site_id": "tamerinst",
+  "model": "Claude Haiku",
+  "decisions": {
+    "says_who": {
+      "choice": "B",
+      "reason": "b22 'Training and Capacity Building for Protection Workers' names protection workers as the group served."
+    },
+    "says_what": {
+      "choice": "B",
+      "reason": "b22 'Training and Capacity Building' names a concrete activity, training, and is not only a programme name."
+    }
   }
- }
 }

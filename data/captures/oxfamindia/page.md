@@ -5,15 +5,15 @@
 - title: Oxfam India | NGO Working For Child Education, Inequality, Women Empowerment
 - meta description: Oxfam India is the best non profit organization working to support child education, empowering women & fighting against inequality in India. You can support Oxfam India by online donation.
 - html lang: en
-- page height: 5407 px (first screen is y < 900)
-- captured: 2026-12-22T00:02:24+00:00
+- page height: 5321 px (first screen is y < 900)
+- captured: 2026-12-22T04:04:17+00:00
 
 ## Segments (screenshots in data/raw/oxfamindia/seg/)
 
 - `s0` y 0 to 900 (first screen, before scrolling)
 - `s1` y 900 to 2700
 - `s2` y 2700 to 4500
-- `s3` y 4500 to 5407
+- `s3` y 4500 to 5321
 
 ## Blocks
 
@@ -104,30 +104,30 @@ b79 | y=4021 | 16px main | Category
 b80 | y=4040 | 12px main ->l38 | Select your Cause
 b81 | y=4286 | 32px h2 main | Oxfam in News
 b82 | y=4334 | 16px h5 main | Get our latest news and find our current press releases
-b83 | y=4555 | 17px main | Oxfam India is pleased to inform our well-wishers and supporters that the Delhi High Court has a stayed the cancellation of our tax-free status till the next hearing scheduled for 18th November, 2026. Hence, we will be able to provide you 80G tax exemption for all your donations till that date. We once again thank you for your support. We will keep you informed of further developments as they happen. Oxfam India continues to need your support to help us continue our work during these tough times. We would be grateful if you could mobilise more support for us through your friends and families. Your SUPPORT is invaluable in building an equal India.
-b84 | y=4925 | 15px footer | Oxfam India is a registered Non-profit under Section 8 of the Indian Companies Act, 2013
-b85 | y=4840 | 22px h5 footer | Our Work
-b86 | y=4884 | 15px footer ->l47 | Economic Justice
-b87 | y=4916 | 15px footer ->l48 | Essential Services
-b88 | y=4948 | 15px footer ->l49 | Gender Justice
-b89 | y=4980 | 15px footer ->l50 | Humanitarian Response and DRR
-b90 | y=5012 | 15px footer ->l51 | Private Sector Engagement
-b91 | y=5044 | 15px footer ->l52 | Social Inclusion
-b92 | y=4840 | 22px h5 footer | Get Involved
-b93 | y=4884 | 15px footer ->l53 | Donate
-b94 | y=4916 | 15px footer ->l54 | How to Donate
-b95 | y=4948 | 15px footer ->l55 | How to Cancel Monthly Donation
-b96 | y=4980 | 15px footer ->l56 | Contact Donor Relations Team
-b97 | y=5012 | 15px footer ->l57 | FAQ's
-b98 | y=5044 | 15px footer ->l58 | Procurement
-b99 | y=5076 | 15px footer ->l59 | Trailwalker
-b100 | y=5108 | 15px footer ->l60 | Sitemap
-b101 | y=5140 | 15px footer ->l61 | Privacy & Security
-b102 | y=5172 | 15px footer ->l62 | News
-b103 | y=5204 | 15px footer ->l63 | Policy
-b104 | y=4840 | 22px h5 footer | Connect with Us
-b105 | y=5280 | 15px footer | Disclaimer: Please note that the donation products mentioned are to illustrate activities and the change that your donation can make to the lives of marginalized and vulnerable people. Oxfam India, based on the need on the ground, will allocate resources to areas that need funds the most.
-b106 | y=5331 | 15px footer | Data Security: Oxfam India is committed to protecting your privacy. Any information you supply us with will be held by Oxfam India and used to communicate with you about Oxfam India’s work.. We also do not store any sensitive information like your credit card or bank details.
+b83 | y=4469 | 17px main | Oxfam India is pleased to inform our well-wishers and supporters that the Delhi High Court has a stayed the cancellation of our tax-free status till the next hearing scheduled for 18th November, 2026. Hence, we will be able to provide you 80G tax exemption for all your donations till that date. We once again thank you for your support. We will keep you informed of further developments as they happen. Oxfam India continues to need your support to help us continue our work during these tough times. We would be grateful if you could mobilise more support for us through your friends and families. Your SUPPORT is invaluable in building an equal India.
+b84 | y=4839 | 15px footer | Oxfam India is a registered Non-profit under Section 8 of the Indian Companies Act, 2013
+b85 | y=4754 | 22px h5 footer | Our Work
+b86 | y=4798 | 15px footer ->l40 | Economic Justice
+b87 | y=4830 | 15px footer ->l41 | Essential Services
+b88 | y=4862 | 15px footer ->l42 | Gender Justice
+b89 | y=4894 | 15px footer ->l43 | Humanitarian Response and DRR
+b90 | y=4926 | 15px footer ->l44 | Private Sector Engagement
+b91 | y=4958 | 15px footer ->l45 | Social Inclusion
+b92 | y=4754 | 22px h5 footer | Get Involved
+b93 | y=4798 | 15px footer ->l46 | Donate
+b94 | y=4830 | 15px footer ->l47 | How to Donate
+b95 | y=4862 | 15px footer ->l48 | How to Cancel Monthly Donation
+b96 | y=4894 | 15px footer ->l49 | Contact Donor Relations Team
+b97 | y=4926 | 15px footer ->l50 | FAQ's
+b98 | y=4958 | 15px footer ->l51 | Procurement
+b99 | y=4990 | 15px footer ->l52 | Trailwalker
+b100 | y=5022 | 15px footer ->l53 | Sitemap
+b101 | y=5054 | 15px footer ->l54 | Privacy & Security
+b102 | y=5086 | 15px footer ->l55 | News
+b103 | y=5118 | 15px footer ->l56 | Policy
+b104 | y=4754 | 22px h5 footer | Connect with Us
+b105 | y=5194 | 15px footer | Disclaimer: Please note that the donation products mentioned are to illustrate activities and the change that your donation can make to the lives of marginalized and vulnerable people. Oxfam India, based on the need on the ground, will allocate resources to areas that need funds the most.
+b106 | y=5245 | 15px footer | Data Security: Oxfam India is committed to protecting your privacy. Any information you supply us with will be held by Oxfam India and used to communicate with you about Oxfam India’s work.. We also do not store any sensitive information like your credit card or bank details.
 
 ## Links and buttons
 
@@ -180,33 +180,26 @@ l36 | y=3279 | link | WORKING PAPERS -> /oxfam-workingpapers
 l37 | y=3279 | link | ANNUAL REPORTS -> /oxfam-annualreports
 l38 | y=4022 | button | SELECT YOUR CAUSE
 l39 | y=4096 | button | Subscribe Now
-l40 | y=4410 | link | Times of India -> timesofindia.indiatimes.com/india/pharma-firms-in-16-nations-evading-tax-of-3-8b
-l41 | y=4410 | link | Hindustan Times -> hindustantimes.com/analysis/nations-must-develop-action-plans-to-tackle-inequali
-l42 | y=4410 | link | Dainik Bhaskar -> dbpost.com/all-dalit-all-women-football-club-of-bihar-shatters-stereotypes/
-l43 | y=4410 | link | TRT World -> youtube.com/watch
-l44 | y=4410 | link | Channel 4 News -> channel4.com/news/hundreds-dead-and-thousands-still-stranded-after-india-floods
-l45 | y=4410 | link | Al Jazeera -> aljazeera.com/indepth/opinion/india-forests-threat-180425104442969.html
-l46 | y=4410 | link | TV9 -> tv9.com
 
 ### footer
 
-l47 | y=4884 | link | Economic Justice -> /programdetails/3/economic-justice
-l48 | y=4916 | link | Essential Services -> /programdetails/2/essential-services
-l49 | y=4948 | link | Gender Justice -> /programdetails/4/gender-justice
-l50 | y=4980 | link | Humanitarian Response and DRR -> /programdetails/1/humanitarian-response-and-drr
-l51 | y=5012 | link | Private Sector Engagement -> /programdetails/17/private-sector-engagement
-l52 | y=5044 | link | Social Inclusion -> /programdetails/60/social-inclusion
-l53 | y=4884 | link | Donate -> /donate
-l54 | y=4916 | link | How to Donate -> /get-involved/how-to-donate
-l55 | y=4948 | link | How to Cancel Monthly Donation -> /mgp-donation-cancel.htm
-l56 | y=4980 | link | Contact Donor Relations Team -> /get-involved/contact-donor-relations-team
-l57 | y=5012 | link | FAQ's -> /faqs
-l58 | y=5044 | link | Procurement -> /procurement
-l59 | y=5076 | link | Trailwalker -> trailwalker.oxfamindia.org
-l60 | y=5108 | link | Sitemap -> /sitemap
-l61 | y=5140 | link | Privacy & Security -> /privacy-security
-l62 | y=5172 | link | News -> /media/news-update
-l63 | y=5204 | link | Policy -> /hrpolicy
+l40 | y=4798 | link | Economic Justice -> /programdetails/3/economic-justice
+l41 | y=4830 | link | Essential Services -> /programdetails/2/essential-services
+l42 | y=4862 | link | Gender Justice -> /programdetails/4/gender-justice
+l43 | y=4894 | link | Humanitarian Response and DRR -> /programdetails/1/humanitarian-response-and-drr
+l44 | y=4926 | link | Private Sector Engagement -> /programdetails/17/private-sector-engagement
+l45 | y=4958 | link | Social Inclusion -> /programdetails/60/social-inclusion
+l46 | y=4798 | link | Donate -> /donate
+l47 | y=4830 | link | How to Donate -> /get-involved/how-to-donate
+l48 | y=4862 | link | How to Cancel Monthly Donation -> /mgp-donation-cancel.htm
+l49 | y=4894 | link | Contact Donor Relations Team -> /get-involved/contact-donor-relations-team
+l50 | y=4926 | link | FAQ's -> /faqs
+l51 | y=4958 | link | Procurement -> /procurement
+l52 | y=4990 | link | Trailwalker -> trailwalker.oxfamindia.org
+l53 | y=5022 | link | Sitemap -> /sitemap
+l54 | y=5054 | link | Privacy & Security -> /privacy-security
+l55 | y=5086 | link | News -> /media/news-update
+l56 | y=5118 | link | Policy -> /hrpolicy
 
 ## Images
 
@@ -227,13 +220,6 @@ i12 | y=3683 | 235x115 | main img | (no alt) | logo3.jpg
 i13 | y=3683 | 234x115 | main img | (no alt) | logo12.jpg
 i14 | y=3683 | 235x115 | main img | (no alt) | logo4.jpg
 i15 | y=3877 | 80x80 | main img | img | news-letter.png
-i16 | y=4410 | 95x39 | main img ->l40 | Times of India | download.png
-i17 | y=4410 | 95x62 | main img ->l41 | Hindustan Times | Hindustan-Times-Logo-PNG-03118-768x341.png
-i18 | y=4410 | 95x50 | main img ->l42 | Dainik Bhaskar | DB-Logo.jpg
-i19 | y=4410 | 95x63 | main img ->l43 | TRT World | trt_world_logo.jpg
-i20 | y=4410 | 58x74 | main img ->l44 | Channel 4 News | channel-4-news-logo.png
-i21 | y=4410 | 74x74 | main img ->l45 | Al Jazeera | aljazeera.jpeg
-i22 | y=4410 | 95x64 | main img ->l46 | TV9 | Tv9_Telugu.gif
-i23 | y=4728 | 670x40 | main img | OxfamIndia Payment | card-stripe.png
-i24 | y=4838 | 150x70 | footer img | (no alt) | footer-logo.png
-i25 | y=2249 | 1440x339 | main background | (no alt) | counter_bg.jpg
+i16 | y=4642 | 670x40 | main img | OxfamIndia Payment | card-stripe.png
+i17 | y=4752 | 150x70 | footer img | (no alt) | footer-logo.png
+i18 | y=2249 | 1440x339 | main background | (no alt) | counter_bg.jpg

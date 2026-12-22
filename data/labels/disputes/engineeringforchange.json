@@ -1,0 +1,36 @@
+{
+ "site_id": "engineeringforchange",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Membership body: b11 says it helps 'our members' and the page centres on a member forum and 68051 members.",
+    "excluded_as": "membership"
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Donor-funded nonprofit running fellowships and impact projects for sustainable development: b38 'customized problem-solving teams to move your sustainability projects forward', l55 'Fund Us'."
+   }
+  },
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "Africa’s Resource-Constrained Settings",
+      "valid": true,
+      "y": 2024,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

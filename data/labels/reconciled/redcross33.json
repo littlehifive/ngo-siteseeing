@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "National Red Cross society delivering first aid training and humanitarian services: b10 describes its First Aid training department."
+   "reason": "National Red Cross society delivering first aid training and humanitarian programmes: b10 describes its first aid department, an image states its mission for vulnerable communities.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Humanitarian NGO (national Red Cross society): b10 describes its first aid training, i3 states a mission to save and improve the lives of vulnerable communities in Zambia, and l8 asks for donations."
+   "reason": "National Red Cross society delivering services: b10 says it offers first aid training, and an infographic reports its Restoring Family Links programme.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -72,16 +74,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "mission/vision graphic reads 'OUR MISSION: To save and improve the lives of vulnerable communities in Zambia'",
+      "ref": "s1",
+      "note": "mission graphic, top-left tile: 'OUR MISSION To save and improve the lives of vulnerable communities in Zambia.'",
       "valid": true,
-      "kind": "image",
-      "y": 1017,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 120,
-       "y": 1017,
-       "w": 383,
-       "h": 256
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
       },
       "position": "lower"
      }
@@ -143,30 +145,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l16",
-      "quote": "ZRCS presence",
+      "ref": "b14",
+      "quote": "Zambia Red Cross Society",
       "valid": true,
-      "kind": "link",
-      "y": 1017,
+      "kind": "text",
+      "y": 1957,
       "box": {
-       "x": 528,
-       "y": 1017,
-       "w": 383,
-       "h": 389
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s1",
-      "note": "vision card reads 'Resilient and empowered communities across Zambia'",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1564
+       "x": 120,
+       "y": 1957,
+       "w": 211,
+       "h": 21
       },
       "position": "lower"
      }
@@ -178,30 +166,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "graphic text: 'Resilient and empowered communities across Zambia' and 'vulnerable communities in Zambia'",
+      "ref": "s1",
+      "note": "middle tile is a map titled 'Zambia Red Cross Society branches' over a map of Zambia; the mission tile says 'communities in Zambia'",
       "valid": true,
-      "kind": "image",
-      "y": 1017,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 120,
-       "y": 1017,
-       "w": 383,
-       "h": 256
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
       },
       "position": "lower"
      },
      {
-      "ref": "i4",
-      "note": "map titled 'Zambia Red Cross Society Branches' showing branch locations across Zambia",
+      "ref": "b14",
+      "quote": "Zambia Red Cross Society",
       "valid": true,
-      "kind": "image",
-      "y": 1017,
+      "kind": "text",
+      "y": 1957,
       "box": {
-       "x": 528,
-       "y": 1017,
-       "w": 383,
-       "h": 256
+       "x": 120,
+       "y": 1957,
+       "w": 211,
+       "h": 21
       },
       "position": "lower"
      }
@@ -219,7 +207,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "image card at left headed OUR VISION and OUR MISSION: 'To save and improve the lives of vulnerable communities in Zambia'",
+      "note": "graphic at left with 'OUR VISION' and 'OUR MISSION' labels and a purpose sentence under each",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -239,16 +227,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "graphic with headings 'OUR VISION' (Resilient and empowered communities across Zambia) and 'OUR MISSION' (To save and improve the lives of vulnerable communities in Zambia)",
+      "ref": "s1",
+      "note": "top-left tile drawn as an image: 'OUR VISION Resilient and empowered communities across Zambia.' and 'OUR MISSION To save and improve the lives of vulnerable communities in Zambia.'",
       "valid": true,
-      "kind": "image",
-      "y": 1017,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 120,
-       "y": 1017,
-       "w": 383,
-       "h": 256
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
       },
       "position": "lower"
      }
@@ -284,6 +272,20 @@
    "coder_b": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "b9",
+      "quote": "First Aid",
+      "valid": true,
+      "kind": "text",
+      "y": 538,
+      "box": {
+       "x": 170,
+       "y": 538,
+       "w": 150,
+       "h": 47
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b10",
       "quote": "ZRCS offers comprehensive training",
@@ -433,7 +435,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "Restoring Family Links infographic card with output counts (2,263 messages delivered, 16,787 phone calls, 25,426 phones charged, 17,403 Wi-Fi connections)",
+      "note": "'Restoring Family Links Program' infographic: 2,283 messages delivered, 16,787 phone calls, 25,426 phones charged, 17,403 free Wi-Fi connections",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -453,16 +455,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i5",
-      "note": "Restoring Family Links Program infographic: 2,383 messages successfully delivered, 18,787 successful phone calls, 25,426 phones charged, 17,403 free 30-minute Wi-Fi connections provided",
+      "ref": "s1",
+      "note": "Restoring Family Links Program infographic, middle column: '18,787 successful phone calls', '2,383 messages successfully delivered', '25,426 phones charged using free power sources', '17,403 free 30-minute Wi-Fi connections provided'",
       "valid": true,
-      "kind": "image",
-      "y": 1405,
+      "kind": "segment",
+      "y": 900,
       "box": {
-       "x": 528,
-       "y": 1405,
-       "w": 383,
-       "h": 256
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
       },
       "position": "lower"
      }
@@ -727,7 +729,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "promoting a culture of safety, prevention, and rapid response in workplaces and communities",
+      "quote": "offers comprehensive training that empowers individuals",
       "valid": true,
       "kind": "text",
       "y": 608,
@@ -740,14 +742,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "general"
+    "value": "service_users"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "b10",
-      "quote": "Through the First Aid (FA) department",
+      "quote": "Through the First Aid (FA) department, ZRCS offers comprehensive training",
       "valid": true,
       "kind": "text",
       "y": 608,
@@ -760,24 +762,23 @@
       "position": "first_screen"
      },
      {
-      "ref": "s1",
-      "note": "below the hero, only a mission/vision graphic, a branch map and a programme infographic",
+      "ref": "l9",
+      "quote": "See more",
       "valid": true,
-      "kind": "segment",
-      "y": 900,
+      "kind": "link",
+      "y": 788,
       "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1564
+       "x": 607,
+       "y": 788,
+       "w": 153,
+       "h": 46
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "general"
    },
-   "status": "agreed",
-   "value": "general"
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -836,7 +837,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "slide 2 of 4 with dots, arrows and a '2 / 4' counter below the photo",
+      "note": "full-width photo slide with '2 / 4' counter, dash indicators and previous/next arrows below",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -855,27 +856,27 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero slider with progress bars, '2 / 4' counter and previous/next arrows bottom right",
+      "ref": "b12",
+      "quote": "2 / 4",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "text",
+      "y": 718,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 1033,
+       "y": 718,
+       "w": 42,
+       "h": 24
       },
       "position": "first_screen"
      },
      {
-      "ref": "l11",
-      "quote": "Next slide",
+      "ref": "l10",
+      "quote": "Previous slide",
       "valid": true,
       "kind": "link",
       "y": 710,
       "box": {
-       "x": 1273,
+       "x": 1163,
        "y": 710,
        "w": 40,
        "h": 40
@@ -894,7 +895,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "volunteers in orange Red Cross shirts giving first aid to a person on the ground",
+      "note": "Red Cross first aiders in orange shirts and caps practising CPR on a field at an event",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -913,16 +914,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "people in orange shirts and Red Cross caps practising first aid on casualties at an outdoor event",
+      "ref": "s0",
+      "note": "wide photo of Red Cross volunteers in orange shirts and white caps practising first aid on a casualty on a playing field",
       "valid": true,
-      "kind": "image",
-      "y": 207,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 207,
+       "y": 0,
        "w": 1440,
-       "h": 430
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -937,16 +938,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "photo of first aid volunteers treating a casualty at an outdoor event",
+      "ref": "s0",
+      "note": "first aiders and bystanders in the slide photo",
       "valid": true,
-      "kind": "image",
-      "y": 207,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 207,
+       "y": 0,
        "w": 1440,
-       "h": 430
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -959,7 +960,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of first aiders in orange shirts and white caps treating casualties on grass",
+      "note": "hero photo of volunteers practising first aid",
       "valid": true,
       "kind": "image",
       "y": 207,
@@ -1016,16 +1017,17 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a four-slide carousel, one department per slide; the slide captured depends on timing.",
-   "Lower page is a grid of brochure-style image cards and four YouTube videos with no readable text, so most content is only in images.",
-   "Brand is the Red Cross emblem and a national-society identity, with no financial or leadership links."
+   "Page is thin: one carousel slide on first aid training, then a few image cards linking to a brochure and videos; most content sits in images (mission/vision graphic, branch map, Restoring Family Links infographic).",
+   "Videos are listed with titles only in alt text (e.g. an anniversary video, a data privacy video) and show no visible captions.",
+   "Footer has only a postal address and social links, no menu.",
+   "Layout looks partly broken (a cards grid with large gaps), so some content may be missing from the capture."
   ],
   "coder_b": [
-   "Almost everything below the hero is drawn inside images: the mission and vision, a branch map and a programme infographic. Text-only extraction misses all of it, so coding depended on the screenshots.",
-   "Four embedded YouTube videos (for example one on the society's 61 years) appear in the image list but rendered blank in the screenshot. Their titles are not visible, so I did not code them, including for claim_age.",
-   "The infographic reports outputs of a family-tracing service (phone calls, messages, phones charged, Wi-Fi connections), a kind of service for displaced people that is unusual on a homepage.",
-   "A branch map of the whole country stands in for a places count: it shows national reach visually without giving a number.",
-   "says_who rests on 'vulnerable communities in Zambia'. I counted it because of the place qualifier, but it is close to the excluded generic 'those in need'."
+   "The right-hand column of four YouTube embeds (i6 to i9) is blank in the screenshots; they were coded from the Images list, whose titles exist only as attributes and were not coded.",
+   "The mission, vision, branch map and programme statistics are all images rather than text, so the homepage carries almost no running text below the hero.",
+   "The branch map tile links to a PDF brochure ('ZRCS presence') rather than a web page.",
+   "One video is titled 'Our data our privacy', an unusual data-protection message to the communities served.",
+   "The headline is the slide title 'First Aid', a programme name; read as the headline rather than a bare section label."
   ]
  },
  "models": {

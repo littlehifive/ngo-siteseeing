@@ -4,8 +4,8 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Faith-based relief and development NGO that runs programmes and advocacy: meta description calls it the relief and development agency of the Catholic Church in Scotland; b16 describes advocacy on mining.",
-   "coder_b": "Faith-based relief, development and advocacy NGO (Caritas Scotland): b16 'engaged in advocacy on mining and extractives', with an Advent relief appeal (b7) and Real Gifts that 'provide real support' (b18)."
+   "coder_a": "Faith-based relief and development NGO: b16 says it does advocacy on mining as part of the Caritas network and the page runs a donor appeal for people in need.",
+   "coder_b": "Faith-based international aid and advocacy charity (Caritas Scotland): b16 describes its advocacy on mining, and b24 reports its work with Caritas South Sudan."
   }
  },
  "codes": {
@@ -46,22 +46,16 @@
    "evidence": []
   },
   "says_what": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b16 states that SCIAF carries out advocacy on mining and extractives, a named activity area.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b16",
-     "quote": "is engaged in advocacy on mining and extractives across the world",
-     "kind": "text",
-     "box": {
-      "x": 948,
-      "y": 1479,
-      "w": 379,
-      "h": 88
-     },
-     "position": "lower"
-    },
     {
      "ref": "b16",
      "quote": "SCIAF, as part of the Caritas network, is engaged in advocacy on mining and extractives across the world",
@@ -79,32 +73,8 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
-    {
-     "ref": "b14",
-     "quote": "a remarkable story of courage from Colombia where illegal gold mining is devastating the River Atrato",
-     "kind": "text",
-     "box": {
-      "x": 525,
-      "y": 1479,
-      "w": 384,
-      "h": 120
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b14",
-     "quote": "a remarkable story of courage from Colombia where illegal gold mining is devastating the River Atrato",
-     "kind": "text",
-     "box": {
-      "x": 525,
-      "y": 1479,
-      "w": 384,
-      "h": 120
-     },
-     "position": "lower"
-    },
     {
      "ref": "b24",
      "quote": "the Abyei region of South Sudan",
@@ -113,6 +83,42 @@
       "x": 103,
       "y": 4371,
       "w": 371,
+      "h": 120
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i13",
+     "note": "header logo reads 'SCIAF Uniting for a just world Caritas Scotland', with the country in the organisation's name",
+     "kind": "image",
+     "box": {
+      "x": 39,
+      "y": 26,
+      "w": 194,
+      "h": 70
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b24",
+     "quote": "from Viewpark in North Lanarkshire to the Abyei region of South Sudan",
+     "kind": "text",
+     "box": {
+      "x": 103,
+      "y": 4371,
+      "w": 371,
+      "h": 120
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b27",
+     "quote": "the children of St Eunan’s Primary in Clydebank have been learning",
+     "kind": "text",
+     "box": {
+      "x": 525,
+      "y": 4371,
+      "w": 386,
       "h": 120
      },
      "position": "lower"
@@ -142,18 +148,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "l9",
-     "quote": "Give today",
-     "kind": "link",
-     "box": {
-      "x": 68,
-      "y": 606,
-      "w": 154,
-      "h": 58
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b8",
      "quote": "Offer people light during their darkest hour this Advent.",
      "kind": "text",
@@ -166,14 +160,26 @@
      "position": "first_screen"
     },
     {
-     "ref": "l9",
-     "quote": "Give today",
-     "kind": "link",
+     "ref": "b7",
+     "quote": "2026 Advent Appeal",
+     "kind": "text",
      "box": {
       "x": 68,
-      "y": 606,
-      "w": 154,
-      "h": 58
+      "y": 334,
+      "w": 477,
+      "h": 170
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b8",
+     "quote": "Offer people light during their darkest hour this Advent.",
+     "kind": "text",
+     "box": {
+      "x": 68,
+      "y": 546,
+      "w": 510,
+      "h": 24
      },
      "position": "first_screen"
     }
@@ -242,43 +248,25 @@
    "evidence": []
   },
   "partner_logos": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "s3 footer shows Caritas Internationalis and CIDSE logos as a group of institutional affiliates.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_a",
    "present": true,
    "position": "lower",
    "evidence": [
     {
      "ref": "s3",
-     "note": "footer logos of Caritas Internationalis and CIDSE (network partners), right side of footer",
+     "note": "footer logos of Caritas Internationalis and CIDSE, the networks SCIAF belongs to",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 4500,
       "w": 1440,
       "h": 1217
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i15",
-     "note": "Caritas Internationalis logo in the footer",
-     "kind": "image",
-     "box": {
-      "x": 1198,
-      "y": 5151,
-      "w": 139,
-      "h": 60
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i16",
-     "note": "CIDSE network logo in the footer, below Caritas",
-     "kind": "image",
-     "box": {
-      "x": 1176,
-      "y": 5251,
-      "w": 160,
-      "h": 60
      },
      "position": "lower"
     }
@@ -308,6 +296,18 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "l3",
+     "quote": "Donate",
+     "kind": "link",
+     "box": {
+      "x": 1297,
+      "y": 26,
+      "w": 104,
+      "h": 43
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "l9",
      "quote": "Give today",
      "kind": "link",
@@ -332,26 +332,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "l3",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1297,
-      "y": 26,
-      "w": 104,
-      "h": 43
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l9",
+     "ref": "b9",
      "quote": "Give today",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 68,
-      "y": 606,
-      "w": 154,
-      "h": 58
+      "x": 94,
+      "y": 623,
+      "w": 102,
+      "h": 24
      },
      "position": "first_screen"
     }
@@ -383,18 +371,6 @@
       "y": 4749,
       "w": 381,
       "h": 38
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l25",
-     "quote": "Sign Up",
-     "kind": "link",
-     "box": {
-      "x": 657,
-      "y": 4903,
-      "w": 126,
-      "h": 58
      },
      "position": "lower"
     },
@@ -442,26 +418,26 @@
      "position": "first_screen"
     },
     {
+     "ref": "b9",
+     "quote": "Give today",
+     "kind": "text",
+     "box": {
+      "x": 94,
+      "y": 623,
+      "w": 102,
+      "h": 24
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "s0",
-     "note": "cyan button inside frosted panel on the hero, plus a floating Donate button bottom right",
+     "note": "filled turquoise 'Give today' button in the hero text panel at left",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l9",
-     "quote": "Give today",
-     "kind": "link",
-     "box": {
-      "x": 68,
-      "y": 606,
-      "w": 154,
-      "h": 58
      },
      "position": "first_screen"
     }
@@ -484,40 +460,28 @@
      "position": "first_screen"
     },
     {
-     "ref": "b18",
-     "quote": "Real Gifts make a world of difference.",
-     "kind": "text",
-     "box": {
-      "x": 737,
-      "y": 1948,
-      "w": 585,
-      "h": 120
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b8",
-     "quote": "Offer people light during their darkest hour this Advent.",
+     "ref": "b7",
+     "quote": "2026 Advent Appeal",
      "kind": "text",
      "box": {
       "x": 68,
-      "y": 546,
-      "w": 510,
-      "h": 24
+      "y": 334,
+      "w": 477,
+      "h": 170
      },
      "position": "first_screen"
     },
     {
-     "ref": "b18",
-     "quote": "Simple gifts to bring joy to your loved ones",
-     "kind": "text",
+     "ref": "l3",
+     "quote": "Donate",
+     "kind": "link",
      "box": {
-      "x": 737,
-      "y": 1948,
-      "w": 585,
-      "h": 120
+      "x": 1297,
+      "y": 26,
+      "w": 104,
+      "h": 43
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -545,7 +509,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "full-bleed photo of children playing near tents in a camp, appeal panel on the left",
+     "note": "full-bleed photo of children beside tents in a camp",
      "kind": "image",
      "box": {
       "x": 0,
@@ -557,7 +521,7 @@
     },
     {
      "ref": "i1",
-     "note": "full-screen photo of boys among tents in a displacement camp, with the appeal text in a frosted panel at left",
+     "note": "full-bleed photo of children among tents in a displacement camp, filling the first screen behind the text panel",
      "kind": "image",
      "box": {
       "x": 0,
@@ -575,7 +539,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "several children by tents in a displacement camp",
+     "note": "boys and children at tents in a displacement camp",
      "kind": "image",
      "box": {
       "x": 0,
@@ -587,7 +551,7 @@
     },
     {
      "ref": "i1",
-     "note": "young boys standing and crouching beside tents in a camp",
+     "note": "young boys playing on the ground beside tents in a camp, presented as the people the appeal would help",
      "kind": "image",
      "box": {
       "x": 0,
@@ -606,7 +570,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "children and adults at a tented camp",
+     "note": "children and adults beside tents",
      "kind": "image",
      "box": {
       "x": 0,
@@ -618,7 +582,7 @@
     },
     {
      "ref": "i1",
-     "note": "hero photo of boys in a tent camp",
+     "note": "children and adults in a tent camp",
      "kind": "image",
      "box": {
       "x": 0,
@@ -627,6 +591,30 @@
       "h": 900
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "i6",
+     "note": "woman in an orange shawl holding a young goat",
+     "kind": "image",
+     "box": {
+      "x": 103,
+      "y": 1801,
+      "w": 600,
+      "h": 451
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i20",
+     "note": "man watering crops with a hose",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 3075,
+      "w": 1440,
+      "h": 580
+     },
+     "position": "lower"
     }
    ]
   },
@@ -637,7 +625,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "young boys playing by tents",
+     "note": "young boys playing near tents",
      "kind": "image",
      "box": {
       "x": 0,
@@ -649,7 +637,7 @@
     },
     {
      "ref": "i1",
-     "note": "hero photo of young boys, roughly 4 to 10, beside tents",
+     "note": "young boys in the hero photo",
      "kind": "image",
      "box": {
       "x": 0,
@@ -658,6 +646,18 @@
       "h": 900
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "i3",
+     "note": "girl holding a Real Gifts card",
+     "kind": "image",
+     "box": {
+      "x": 103,
+      "y": 1100,
+      "w": 389,
+      "h": 292
+     },
+     "position": "lower"
     }
    ]
   },
@@ -670,24 +670,25 @@
  },
  "observations": {
   "coder_a": [
-   "Seasonal religious framing (Advent, prayers in the newsletter blurb, a children's nativity news item) sits alongside humanitarian appeal.",
-   "A 'Real Gifts' charity gift shop (buy a goat or similar for someone) is promoted as a second giving route and has its own block and a shop menu item.",
-   "No figures at all on the page: no reach, places or money numbers; credibility comes from the Caritas network logos.",
-   "Mid-page 'We Are the River' film event and a mining advocacy item show campaigning mixed with fundraising."
+   "Seasonal appeal (Advent) takes over the whole hero, with a floating Donate button that stays on screen.",
+   "Real Gifts (buy a goat or similar as a present) is a second giving product with its own section and shop link.",
+   "Catholic identity shows through the Caritas network, prayers in the newsletter pitch, and school-nativity news items.",
+   "The page has no numbers at all: no reach, outcomes or finances on the homepage.",
+   "An About Us video block with a play control sits mid-page."
   ],
   "coder_b": [
-   "A catalogue of 'Real Gifts' (symbolic gifts such as a goat, bought for loved ones) and a separate Shop link mix donation with retail and gifting. The codebook has no code for gift catalogues.",
-   "The religious calendar frames the content: Advent appeal, 'modern day Marys and Josephs', Laudato Si', and a newsletter offering 'prayers'. Faith framing is a recurring identity signal that no code captures.",
-   "Church-network affiliation (Caritas Internationalis, CIDSE) appears as footer logos and in the text 'as part of the Caritas network'. I coded the logos as partner_logos, though they are network memberships rather than funders.",
-   "The page carries no numbers at all: no reach, places, money or outcomes.",
-   "Supporter-side news dominates (a Scottish parish's thank-you letter, a primary school's nativity lesson), showing the domestic church community rather than programme results.",
-   "A 'Fundraising Regulator: committed to good fundraising' badge sits in the footer. Under the codebook it is a regulator badge, so not a rating."
+   "Catholic identity runs through the page: an Advent appeal, 'modern day Marys and Josephs' in schools, advocacy 'grounded in Pope Francis's encyclical Laudato Si'', and prayers offered in the newsletter.",
+   "'Real Gifts', charity gift cards for named items, get a full section and a shop link, so the page leads with seasonal gift giving.",
+   "The homepage has no figures at all: no reach, places, founding year or money.",
+   "The organisation never says whom it serves beyond 'people who need it the most'; the only specific places come from news teasers and a film event about Colombia.",
+   "Caritas Internationalis and CIDSE logos appear in the footer as network affiliations. I did not count them as partner logos.",
+   "School engagement in Scotland (a primary school news item) appears alongside overseas work, so the site also serves Catholic schools and parishes."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

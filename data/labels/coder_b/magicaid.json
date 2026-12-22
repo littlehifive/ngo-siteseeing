@@ -1,0 +1,88 @@
+{
+  "site_id": "magicaid",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery nonprofit: b10 'We train medical students and clinicians to use magic as a tool to ease fear' in pediatric patients."},
+  "codes": {
+    "headline": {"value": "MagicAid", "evidence": [{"ref": "s0", "note": "organisation name set as the largest text, drawn in an image centred under the spade logo; tagline 'Bridging magic and medicine...one smile at a time' below it"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "spark joy in pediatric patients"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "We train medical students and clinicians to use magic as a tool to ease fear, build trust, and spark joy in pediatric patients"}
+    ]},
+    "says_where": {"present": false, "evidence": []},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "s0", "note": "first screen shows only the spade logo, the name MagicAid and the slogan 'Bridging magic and medicine...one smile at a time'"}]},
+    "claim_reach": {"present": true, "value": "5000+ PATIENTS REACHED", "evidence": [
+      {"ref": "b18", "quote": "5000+ PATIENTS REACHED"}
+    ]},
+    "claim_places": {"present": true, "value": "10+ HOSPITALS NATIONWIDE", "evidence": [
+      {"ref": "b14", "quote": "10+ HOSPITALS NATIONWIDE"}
+    ]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "Magic therapy that helps kids heal faster"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b28", "quote": "After seeing him go through the chemo, it was nice to see him smile"},
+      {"ref": "i14", "note": "photo of Brett Dowling with his son Ian beside the quote"}
+    ]},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "600+ MEDICAL STUDENTS TRAINED"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "PARTNER HOSPITALS & SCHOOLS"},
+      {"ref": "i6", "note": "Weill Cornell Medical College seal in the partner logo strip"},
+      {"ref": "s1", "note": "strip of medical school logos (Stony Brook, Weill Cornell, Loma Linda, New York Medical College, NYU Grossman Long Island, Brown) under 'Partner hospitals & schools'"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l13", "quote": "Support Now"},
+      {"ref": "b24", "quote": "Help us expand to more hospitals and bring smiles to more kids"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "Start a MagicAid chapter and train your team in bedside magic therapy"}
+    ]},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "none", "label": null, "evidence": [{"ref": "s0", "note": "first screen shows only the logo, name and slogan with the top of a photo; the hero buttons sit below the fold at y=1098 and the menu Donate is plain text like the other items"}]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l13", "quote": "Support Now"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "illustration", "evidence": [{"ref": "i1", "note": "large red spade-and-cross logo graphic centred on a white field; a photo shows only as a strip along the bottom of the first screen"}]},
+    "hero_subject": {"value": "graphic", "evidence": [{"ref": "s0", "note": "spade logo, wordmark and slogan fill the upper two-thirds; only the tops of two heads show in the photo strip below"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "photo of a boy patient laughing as a medical student performs a magic trick at a hospital table"},
+      {"ref": "i13", "note": "photo of a young boy at a table in a hospital playroom"},
+      {"ref": "i14", "note": "photo of Brett Dowling with his son Ian"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i4", "note": "boy patient who appears about 10 to 12, wearing ear protectors"},
+      {"ref": "i13", "note": "young boy of about 6 to 8 in a hospital playroom"}
+    ]},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "For about six months we really lived at the hospital, so as a parent, MagicAid was very beneficial"},
+      {"ref": "b29", "quote": "Brett Dowling, Ian's Dad"}
+    ]}
+  },
+  "observations": [
+    "The first screen carries no text blocks at all: the logo, name and slogan are images, and the hero message 'Magic therapy that helps kids heal faster' starts just below the fold (y=908).",
+    "The homepage splits its asks by audience: 'For Medical Schools & Hospitals' (start a chapter) and 'For Donors & Supporters' (donate).",
+    "A volunteer Member Portal for chapter leaders sits at the bottom of the page and in the menu ('Volunteers' goes to /members, not a recruitment page).",
+    "The only voice of a person served is a parent of a patient (Ian's Dad); beneficiary_voice and ev_story were coded on the family as the people served.",
+    "Partner institutions are elite medical schools, presented as validation of a novel therapy."
+  ]
+}

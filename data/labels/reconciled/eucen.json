@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership association of universities: b21 'largest multidisciplinary association for University Lifelong Learning in Europe' and 'Become a member' (b72)."
+   "reason": "Membership association of universities: b21 'largest multidisciplinary association for University Lifelong Learning in Europe' and 'Become a member' with member benefits in b72-b82.",
+   "excluded_as": "membership"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Membership association of universities: b21 'the largest multidisciplinary association for University Lifelong Learning in Europe', with b72 'Become a member' and a members' room."
+   "reason": "Membership association of universities: b21 'the largest multidisciplinary association for University Lifelong Learning in Europe' and a 'Become a member' section listing benefits to member institutions (b72-b81).",
+   "excluded_as": "membership"
   },
   "status": "agreed",
   "in_scope": false
@@ -81,9 +83,24 @@
   "says_what": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "through our research, lobbying and activities",
+      "valid": true,
+      "kind": "text",
+      "y": 680,
+      "box": {
+       "x": 86,
+       "y": 680,
+       "w": 430,
+       "h": 137
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -101,26 +118,14 @@
        "h": 137
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b78",
-      "quote": "allows us to share exclusive information with our members",
-      "valid": true,
-      "kind": "text",
-      "y": 5510,
-      "box": {
-       "x": 575,
-       "y": 5510,
-       "w": 290,
-       "h": 199
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "first_screen"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
   },
   "says_where": {
    "coder_a": {
@@ -149,7 +154,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "Strengthening University Lifelong Learning in Europe",
+      "quote": "University Lifelong Learning in Europe",
       "valid": true,
       "kind": "text",
       "y": 276,
@@ -160,20 +165,6 @@
        "h": 373
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b65",
-      "quote": "Tartu (EE), 02-04 June 2027",
-      "valid": true,
-      "kind": "text",
-      "y": 4600,
-      "box": {
-       "x": 539,
-       "y": 4600,
-       "w": 211,
-       "h": 18
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -219,7 +210,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
    "coder_b": {
     "type": "category",
@@ -255,8 +246,7 @@
     ],
     "value": "identity"
    },
-   "status": "agreed",
-   "value": "identity"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -319,19 +309,29 @@
     "evidence": [
      {
       "ref": "b32",
-      "quote": "38 countries",
-      "span": [
-       "b32",
-       "b33"
-      ],
+      "quote": "38",
       "valid": true,
       "kind": "text",
       "y": 2264,
       "box": {
-       "x": 522,
+       "x": 546,
        "y": 2264,
+       "w": 71,
+       "h": 74
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "countries",
+      "valid": true,
+      "kind": "text",
+      "y": 2333,
+      "box": {
+       "x": 522,
+       "y": 2333,
        "w": 118,
-       "h": 92
+       "h": 23
       },
       "position": "lower"
      }
@@ -450,11 +450,7 @@
     "evidence": [
      {
       "ref": "b30",
-      "quote": "171 Members",
-      "span": [
-       "b30",
-       "b31"
-      ],
+      "quote": "171",
       "valid": true,
       "kind": "text",
       "y": 2264,
@@ -462,7 +458,21 @@
        "x": 250,
        "y": 2264,
        "w": 107,
-       "h": 92
+       "h": 74
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b31",
+      "quote": "Members",
+      "valid": true,
+      "kind": "text",
+      "y": 2333,
+      "box": {
+       "x": 253,
+       "y": 2333,
+       "w": 102,
+       "h": 23
       },
       "position": "lower"
      }
@@ -549,19 +559,29 @@
     "evidence": [
      {
       "ref": "b34",
-      "quote": "82 EU projects",
-      "span": [
-       "b34",
-       "b35"
-      ],
+      "quote": "82",
       "valid": true,
       "kind": "text",
       "y": 2264,
       "box": {
-       "x": 788,
+       "x": 823,
        "y": 2264,
+       "w": 71,
+       "h": 74
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b35",
+      "quote": "EU projects",
+      "valid": true,
+      "kind": "text",
+      "y": 2333,
+      "box": {
+       "x": 788,
+       "y": 2333,
        "w": 141,
-       "h": 92
+       "h": 23
       },
       "position": "lower"
      }
@@ -731,28 +751,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b121",
-      "quote": "Join our newsletters",
-      "valid": true,
-      "kind": "text",
-      "y": 6938,
-      "box": {
-       "x": 857,
-       "y": 6938,
-       "w": 213,
-       "h": 28
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b121",
+      "ref": "b113",
       "quote": "Join our newsletters",
       "valid": true,
       "kind": "text",
@@ -766,7 +765,42 @@
       "position": "lower"
      },
      {
-      "ref": "l72",
+      "ref": "l66",
+      "quote": "Sign Up",
+      "valid": true,
+      "kind": "link",
+      "y": 7151,
+      "box": {
+       "x": 887,
+       "y": 7151,
+       "w": 111,
+       "h": 52
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b113",
+      "quote": "Join our newsletters",
+      "valid": true,
+      "kind": "text",
+      "y": 6938,
+      "box": {
+       "x": 857,
+       "y": 6938,
+       "w": 213,
+       "h": 28
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l66",
       "quote": "Sign Up",
       "valid": true,
       "kind": "link",
@@ -792,27 +826,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "Read More",
-      "valid": true,
-      "kind": "text",
-      "y": 883,
-      "box": {
-       "x": 112,
-       "y": 883,
-       "w": 92,
-       "h": 17
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "learn",
-    "label": "Read More"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
       "ref": "l19",
       "quote": "READ MORE",
       "valid": true,
@@ -825,10 +838,31 @@
        "h": 51
       },
       "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "READ MORE"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "Read More",
+      "valid": true,
+      "kind": "text",
+      "y": 883,
+      "box": {
+       "x": 112,
+       "y": 883,
+       "w": 92,
+       "h": 17
+      },
+      "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "filled orange 'READ MORE' button at the bottom-left of the hero, under the intro text; outlined 'BECOME A MEMBER' button in the header",
+      "note": "filled orange 'READ MORE' button under the hero text, bottom left at the fold",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -846,25 +880,39 @@
    },
    "status": "agreed",
    "value": "learn",
-   "label": "Read More"
+   "label": "READ MORE"
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b72",
-      "quote": "Become a member",
+      "ref": "l18",
+      "quote": "BECOME A MEMBER",
       "valid": true,
-      "kind": "text",
-      "y": 5113,
+      "kind": "link",
+      "y": 55,
       "box": {
-       "x": 474,
-       "y": 5113,
-       "w": 493,
+       "x": 1222,
+       "y": 55,
+       "w": 189,
        "h": 66
       },
-      "position": "lower"
+      "position": "first_screen"
+     },
+     {
+      "ref": "b21",
+      "quote": "We represent this educational level in Europe",
+      "valid": true,
+      "kind": "text",
+      "y": 680,
+      "box": {
+       "x": 86,
+       "y": 680,
+       "w": 430,
+       "h": 137
+      },
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -873,32 +921,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b73",
-      "quote": "Join our community and unlock exclusive opportunities!",
+      "ref": "l18",
+      "quote": "BECOME A MEMBER",
       "valid": true,
-      "kind": "text",
-      "y": 5205,
+      "kind": "link",
+      "y": 55,
       "box": {
-       "x": 418,
-       "y": 5205,
-       "w": 603,
-       "h": 28
+       "x": 1222,
+       "y": 55,
+       "w": 189,
+       "h": 66
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b81",
-      "quote": "By understanding your institution’s expertise and interests",
+      "ref": "s0",
+      "note": "menu of Strategic Themes, Shaping Policy, ULLL Hub, Projects, Journal, Member's room; hero describes an association of universities",
       "valid": true,
-      "kind": "text",
-      "y": 5510,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 949,
-       "y": 5510,
-       "w": 296,
-       "h": 199
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "institutions"
@@ -946,7 +994,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "welcome video caption 'Pascal Paschoud, President of eucen'",
+      "note": "welcome video frame captioned 'Pascal Paschoud, President of eucen, Executive Director of Formation Continue UNIL-EPFL'",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -966,22 +1014,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i17",
-      "note": "welcome video still captioned 'Pascal Paschoud, President of eucen, Executive Director of Formation Continue UNIL-EPFL'",
-      "valid": true,
-      "kind": "image",
-      "y": 1794,
-      "box": {
-       "x": 150,
-       "y": 1794,
-       "w": 570,
-       "h": 321
-      },
-      "position": "lower"
-     },
-     {
       "ref": "s1",
-      "note": "'Welcome!' video at upper left with the on-screen caption naming Pascal Paschoud as President of eucen",
+      "note": "welcome video still with burned-in caption 'Pascal Paschoud, President of eucen', left side under 'Welcome!'",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1006,8 +1040,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i18",
-      "note": "blue-tinted photo of three adults at a table",
+      "ref": "i16",
+      "note": "full-width blue-tinted photo of three adults working at a table",
       "valid": true,
       "kind": "image",
       "y": 138,
@@ -1026,8 +1060,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i18",
-      "note": "full-width blue-tinted background photo behind the hero text",
+      "ref": "i16",
+      "note": "full-width blue-tinted background photo of three people at a desk",
       "valid": true,
       "kind": "image",
       "y": 138,
@@ -1041,7 +1075,7 @@
      },
      {
       "ref": "s0",
-      "note": "duotone blue photo of three adults studying at a table fills the first screen",
+      "note": "photo fills the hero behind the headline",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1065,7 +1099,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "three adult learners/educators working together at a desk",
+      "note": "three adults bending over a document, smiling, blue duotone",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1078,14 +1112,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "three adult learners smiling over notebooks at a table, presented as lifelong learners",
+      "note": "adult learners working at a desk with a tutor leaning over them, presented as university lifelong learners",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1100,24 +1134,23 @@
     ],
     "value": "people_served"
    },
-   "status": "agreed",
-   "value": "people_served"
+   "status": "dispute"
   },
   "people_pictured": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i18",
+      "ref": "s0",
       "note": "three adults in hero photo",
       "valid": true,
-      "kind": "image",
-      "y": 138,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 138,
+       "y": 0,
        "w": 1440,
-       "h": 806
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1129,22 +1162,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i18",
-      "note": "hero photo of three adults studying together",
+      "ref": "s0",
+      "note": "hero photo of three adults studying",
       "valid": true,
-      "kind": "image",
-      "y": 138,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 138,
+       "y": 0,
        "w": 1440,
-       "h": 806
+       "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "i17",
-      "note": "welcome video of the eucen president speaking to camera",
+      "ref": "i15",
+      "note": "welcome video of the eucen president speaking",
       "valid": true,
       "kind": "image",
       "y": 1794,
@@ -1158,7 +1191,7 @@
      },
      {
       "ref": "i4",
-      "note": "blue-tinted photo of people looking at a screen",
+      "note": "blue-tinted photo of people at a screen for Digital learning",
       "valid": true,
       "kind": "image",
       "y": 2785,
@@ -1215,18 +1248,18 @@
  },
  "observations": {
   "coder_a": [
-   "Membership body for universities; recruitment of institutional members ('Become a member', three member benefits) is the main ask instead of donations.",
-   "Stat strip counts members, countries, EU projects and '1 mission'.",
-   "Large events block (webinars, annual conference) dominates the middle of the page.",
-   "A podcast promotion and a president welcome video replace beneficiary stories."
+   "The page sells membership: a 'Become a member' header button and a three-benefit section.",
+   "Upcoming events (webinars, conference) take a large share of the page, with register buttons.",
+   "Stats row of members, countries, EU projects and '1 mission' reads as organisational scale, not reach.",
+   "Welcome video from the president and a podcast promo sit mid-page."
   ],
   "coder_b": [
-   "Out of scope as a membership association; much of the page is a member-recruitment pitch ('Become a member', three member benefits including 'privileged access to restricted policy groups within the European Commission').",
-   "The stats row adds a playful '1 mission' next to real counts (171 members, 38 countries, 82 EU projects); not coded as a mission statement.",
-   "Event promotion takes a large share of the page (webinars, global seminar, annual conference), each with a 'Register!' button; event registration has no code.",
-   "A sector definition is quoted at length near the top ('What do we understand by University Lifelong Learning?'); explaining the field rather than the organisation.",
-   "Own podcast ('Follow our new Podcasts!', Spotify link) and a president's welcome video are featured as engagement channels.",
-   "Hero people are stock-style learners in a blue duotone; coded as people_served, though for an association the 'served' are member institutions."
+   "The stats row closes with a tongue-in-cheek '1 mission' card beside members, countries and EU projects.",
+   "A large block defines the field itself (the 2007 ULLL definition), a definitional move rather than a statement of results.",
+   "A membership pitch lists three benefits to institutions (networking, exclusive EU policy news, priority on project proposals), confirming the member-serving focus.",
+   "Events (webinar series, a global seminar, the 57th annual conference) take more page area than any programme content, each with a Register button.",
+   "A podcast series and a welcome video from the president are promoted side by side under 'Welcome!'.",
+   "says_who was coded false: the page names a field (University Lifelong Learning) rather than a population or kind of organisation it serves; member institutions are implied only."
   ]
  },
  "models": {

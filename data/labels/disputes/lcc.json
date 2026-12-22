@@ -1,21 +1,36 @@
 {
  "site_id": "lcc",
  "disputes": {
-  "leadership": {
-   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "problem",
     "evidence": [
      {
-      "ref": "l36",
-      "quote": "Staff Team",
+      "ref": "b14",
+      "quote": "Urgent action is needed to save lives.",
       "valid": true,
-      "y": 8918,
-      "position": "one_click"
+      "y": 544,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "ask",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Fix London's danger hotspots",
+      "valid": true,
+      "y": 374,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Add your name",
+      "valid": true,
+      "y": 637,
+      "position": "first_screen"
      }
     ]
    }

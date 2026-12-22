@@ -1,10 +1,18 @@
 {
- "site_id": "mcc",
- "model": "Claude Sonnet",
- "decisions": {
-  "ask_action": {
-   "choice": "B",
-   "reason": "b57-b59 under 'Get involved' offer 'Advocacy initiatives' (l30 to /get-involved/advocacy) as a specific advocacy way to act, alongside volunteer and kits."
+  "site_id": "mcc",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ev_activity_numbers": {
+      "choice": "A",
+      "reason": "b47 '452 Projects' counts the organisation's delivered projects, an output."
+    },
+    "partner_logos": {
+      "choice": "A",
+      "reason": "The homepage footer 'Partners' block (b107) has partner logo images (b108, b110) and a 'Go to Accord network' link (b109)."
+    },
+    "ask_action": {
+      "choice": "A",
+      "reason": "l30 'Advocacy initiatives' names a topic and links to an advocacy page; it does not ask the visitor to act."
+    }
   }
- }
 }

@@ -2,8 +2,8 @@
   "site_id": "oneacrefund",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b12 says One Acre Fund supplies farmers with farm supplies and training, and the page asks for donations."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b12 'One Acre Fund supplies farmers with the farm supplies and training they need to grow more food'."},
   "codes": {
     "headline": {"value": "Farmers are the key to achieving food security and prosperity.", "evidence": [{"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."}]},
     "says_who": {"present": true, "evidence": [
@@ -21,10 +21,10 @@
     "mission_statement": {"present": false, "evidence": []},
     "lead_frame": {"value": "solution", "evidence": [
       {"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."},
-      {"ref": "b12", "quote": "One Acre Fund supplies farmers with the farm supplies and training they need"}
+      {"ref": "b12", "quote": "One Acre Fund supplies farmers with the farm supplies and training"}
     ]},
-    "claim_reach": {"present": true, "value": "In 2025, One Acre Fund served 5.9 million farming households", "evidence": [
-      {"ref": "b63", "quote": "In 2025, One Acre Fund served 5.9 million farming households"}
+    "claim_reach": {"present": true, "value": "In 2025, One Acre Fund served 5.9 million farming households across 10 countries", "evidence": [
+      {"ref": "b63", "quote": "In 2025, One Acre Fund served 5.9 million farming households across 10 countries"}
     ]},
     "claim_places": {"present": true, "value": "in the 9 countries in Sub-Saharan Africa", "evidence": [
       {"ref": "b18", "quote": "in the 9 countries in Sub-Saharan Africa"},
@@ -37,17 +37,17 @@
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": true, "evidence": [
       {"ref": "b22", "quote": "larger harvests and 45% more farm income on the same plot of land"},
-      {"ref": "b63", "quote": "delivering approximately $600 million in impact"}
+      {"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."}
     ]},
     "ev_story": {"present": true, "evidence": [
       {"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."},
-      {"ref": "b29", "quote": "Tulalumba (Tula) Luvinga"},
-      {"ref": "l16", "quote": "From The Ground Up: How Jacqueline went from growing food for subsistence to growing businesses"}
+      {"ref": "b42", "quote": "How Jacqueline went from growing food for subsistence to growing businesses"},
+      {"ref": "b38", "quote": "How Tryson built an enterprise from the ground up"}
     ]},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": true, "evidence": [
-      {"ref": "b22", "quote": "45% more farm income"},
-      {"ref": "b63", "quote": "approximately $600 million in impact"}
+      {"ref": "b22", "quote": "45% more farm income on the same plot of land"},
+      {"ref": "b63", "quote": "delivering approximately $600 million in impact"}
     ]},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
@@ -56,7 +56,7 @@
     "endorsement": {"present": false, "evidence": []},
     "donate_ask": {"present": true, "evidence": [
       {"ref": "l8", "quote": "Donate"},
-      {"ref": "l12", "quote": "Donate once"},
+      {"ref": "b24", "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."},
       {"ref": "l14", "quote": "Donate now"}
     ]},
     "ask_action": {"present": false, "evidence": []},
@@ -65,27 +65,25 @@
       {"ref": "b31", "quote": "Subscribe to our newsletter"},
       {"ref": "b70", "quote": "Sign up to One Acre Fund's Newsletter"}
     ]},
-    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
-      {"ref": "l8", "quote": "Donate"},
-      {"ref": "s0", "note": "filled red arrow-shaped Donate button top right is the only styled button; the hero text panel has only a plain 'What we do' text link"}
+    "primary_cta": {"value": "learn", "label": "What we do", "evidence": [
+      {"ref": "l9", "quote": "What we do"}
     ]},
     "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b24", "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."},
-      {"ref": "b36", "quote": "Donate now and give farmers the tools and training"}
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "b23", "quote": "Invest in small-scale farms in Sub-Saharan Africa."}
     ]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
     "hero_media": {"value": "photo", "evidence": [
-      {"ref": "i2", "note": "1440x600 photo of a woman farmer standing in her field fills the first screen below the headline"}
+      {"ref": "i2", "note": "full-width photo of a smiling woman farmer standing in her field among young trees, below the headline box"}
     ]},
     "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i2", "note": "smiling woman farmer in a field of young crops; alt 'Female small farmer and her crops'"}
+      {"ref": "i2", "note": "woman smallholder farmer in her own field, presented as a farmer the organisation supplies"}
     ]},
     "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "woman farmer standing in her field"},
-      {"ref": "i7", "note": "smiling farmer with a hoe over her shoulder"},
-      {"ref": "i8", "note": "Tulalumba Luvinga reaching into maize plants"}
+      {"ref": "i2", "note": "hero photo of a woman farmer in her field"},
+      {"ref": "i8", "note": "photo of Tulalumba Luvinga reaching up to inspect her maize"}
     ]},
     "children_pictured": {"present": false, "evidence": []},
     "beneficiary_voice": {"present": true, "evidence": [
@@ -93,10 +91,11 @@
     ]}
   },
   "observations": [
-    "Four-icon 'We serve / We work / We supply / We deliver' strip states population, place, activity and outcome in one row; a compact theory-of-change device no code captures as a unit.",
-    "Repeated 'From The Ground Up' campaign line ties the donation banner to the named farmer stories; a branded campaign theme running through the page.",
-    "A section titled 'Insights and data: Measuring our progress' presents the organisation's own measurement and data library as a transparency signal, separate from external evaluation and from financials.",
-    "Primary CTA was a judgement call: the hero has only a plain 'What we do' text link while the menu has a filled red Donate button; I coded donate because the hero has no button, but the codebook does not say whether a hero text link counts as a hero button.",
-    "Children: a blurred background figure in i7 and a young-looking woman in i14 could be adolescents; none clearly under 13, so coded false."
+    "The headline makes an argument about farmers as a group ('Farmers are the key to achieving food security and prosperity') rather than about the organisation or a crisis; I coded it solution because the hero copy states what One Acre Fund supplies.",
+    "A four-part 'We serve / We work / We supply / We deliver' strip with illustrated icons sums up the model in one row.",
+    "Donation copy uses investment language ('Invest in small-scale farms') and an inline amount field with a currency switch, and frames the gift as a year of services for one farm family.",
+    "An 'Insights and data: Measuring our progress' panel promotes the organisation's own measurement and publications, which a reader might take for external evidence.",
+    "Several farmer stories describe asset building (taxi, motorbike, cattle, shops), so the page frames success as entrepreneurship as well as food security.",
+    "The footer photo shows young farmers who look like teenagers; none appear under 13."
   ]
 }

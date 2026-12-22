@@ -1,0 +1,93 @@
+{
+ "site_id": "californiaagainstslavery",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "A Connected and Collaborating California",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "tagline drawn as an image in large light capitals at top right, above the menu (alt text of i2)",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "Find Local Resources and Services",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Find Local Resources and Services",
+      "valid": true,
+      "y": 277,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "tagline 'A Connected and Collaborating California' is the largest text; resource map and shelter announcement sit below it",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Find Local Resources and Services",
+      "valid": true,
+      "y": 277,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Click the map to see what's available in your region.",
+      "valid": true,
+      "y": 344,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "graphic",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "clickable regional map graphic of California",
+      "valid": true,
+      "y": 200,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "place",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "drawn map of California divided into regions",
+      "valid": true,
+      "y": 200,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

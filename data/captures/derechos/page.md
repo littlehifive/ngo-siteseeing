@@ -1,0 +1,339 @@
+# Equipo Nizkor
+
+- id: `derechos`
+- url: https://www.derechos.org/
+- title: Equipo Nizkor
+- meta description: Equipo Nizkor es una organizacion internacional de defensa de las libertades civiles y para la aplicación del derecho internacional
+- html lang: None
+- page height: 2059 px (first screen is y < 900)
+- captured: 2026-12-22T02:42:56+00:00
+
+## Segments (screenshots in data/raw/derechos/seg/)
+
+- `s0` y 0 to 900 (first screen, before scrolling)
+- `s1` y 900 to 2059
+
+## Blocks
+
+Format: id | y | font px, heading, region | text. `->lN` marks text that is a link label.
+
+b1 | y=17 | 13px main ->l1 | Equipo Nizkor | Proyecto Desaparecidos | Radio Nizkor
+b2 | y=89 | 13px main | En derechos.orgEn derechos.netEn desaparecidos.org En radionizkor.org
+b3 | y=181 | 13px main | Donaciones
+b4 | y=200 | 13px main ->l5 | Donaciones on-line (con tarjetas de crédito)
+b5 | y=230 | 13px main ->l6 | Información para Donaciones (a través de Bancos
+b6 | y=264 | 13px main | Información
+b7 | y=283 | 13px main ->l7 | Archivos de audio
+b8 | y=298 | 13px main ->l8 | Prensa y Medios
+b9 | y=313 | 13px main ->l9 | Últimos Documentos
+b10 | y=328 | 13px main ->l10 | Por Temas
+b11 | y=343 | 13px main ->l11 | Por Países
+b12 | y=358 | 13px main ->l12 | ONGs
+b13 | y=375 | 13px main ->l13 | Mapa del Sitio
+b14 | y=395 | 13px main | Estado de excepción y Libertades Civiles
+b15 | y=429 | 13px main ->l14 | Privacidad y contrainteligencia
+b16 | y=444 | 13px main ->l15 | Estado de Excepción
+b17 | y=459 | 13px main ->l16 | Turkey
+b18 | y=474 | 13px main ->l17 | Arab absolute monarchies
+b19 | y=491 | 13px main ->l18 | Unnamed Persons Detained
+b20 | y=511 | 13px main | DD.HH. y Paz
+b21 | y=530 | 13px main ->l19 | Nuclear Threat
+b22 | y=545 | 13px main ->l20 | Islamic paramilitary organizations
+b23 | y=560 | 13px main ->l21 | Guerra en Afganistán
+b24 | y=575 | 13px main ->l22 | Conflicto en el Mar de China Oriental
+b25 | y=605 | 13px main ->l23 | Conflicto entre China e India
+b26 | y=620 | 13px main ->l24 | DPRK - ROK Conflict
+b27 | y=635 | 13px main ->l25 | Crisis en Egipto
+b28 | y=650 | 13px main ->l26 | Seguimiento: Guerra en Iraq
+b29 | y=665 | 13px main ->l27 | Guerra en Iraq
+b30 | y=680 | 13px main ->l28 | Guerra en Irán
+b31 | y=695 | 13px main ->l29 | 'Chilcot' Report
+b32 | y=710 | 13px main ->l30 | KLA and Organ Trafficking
+b33 | y=725 | 13px main ->l31 | Guerra en Libia
+b34 | y=740 | 13px main ->l32 | Guerra en Malí
+b35 | y=755 | 13px main ->l33 | Nagorno-Karabakh Conflict
+b36 | y=770 | 13px main ->l34 | Russian Affairs
+b37 | y=785 | 13px main ->l35 | Cuestión Sáhara Occidental
+b38 | y=800 | 13px main ->l36 | Guerra en Siria
+b39 | y=815 | 13px main ->l37 | South Ossetia Conflict
+b40 | y=830 | 13px main ->l38 | Ukraine Conflict
+b41 | y=847 | 13px main ->l39 | Crimen de Agresión
+b42 | y=867 | 13px main | DESC
+b43 | y=886 | 13px main ->l40 | DESC
+
+---- end of first screen (y = 900) in reading order; later blocks may still have small y ----
+
+b44 | y=901 | 13px main ->l41 | Inflación y pobreza energética
+b45 | y=916 | 13px main ->l42 | Corrupción
+b46 | y=931 | 13px main ->l43 | Información económica
+b47 | y=946 | 13px main ->l44 | Deflación y crisis financiera int'l
+b48 | y=961 | 13px main ->l45 | 'Brexit' and its consequences
+b49 | y=976 | 13px main ->l46 | Gas, petróleo y electricidad
+b50 | y=991 | 13px main ->l47 | Crisis alimentaria
+b51 | y=1006 | 13px main ->l48 | Crisis social española
+b52 | y=1021 | 13px main ->l49 | Catalunya
+b53 | y=1038 | 13px main ->l50 | Crisis económica española
+b54 | y=1058 | 13px main | Impunidad y DD.HH.
+b55 | y=1077 | 13px main ->l51 | Impunidad
+b56 | y=1092 | 13px main ->l52 | Caso Mauthausen
+b57 | y=1107 | 13px main ->l53 | Caso SS Totenkopf
+b58 | y=1122 | 13px main ->l54 | Caso Scilingo
+b59 | y=1137 | 13px main ->l55 | Caso Pinochet
+b60 | y=1152 | 13px main ->l56 | Franquismo e impunidad
+b61 | y=1167 | 13px main ->l57 | Juicios en Argentina
+b62 | y=1182 | 13px main ->l58 | Colombia: Negociaciones de paz con las FARC
+b63 | y=1212 | 13px main ->l59 | Colombia: Negociaciones de paz con el ELN
+b64 | y=1242 | 13px main ->l60 | Philippines: Peace Negotiations
+b65 | y=1257 | 13px main ->l61 | Philippines: War against the Islamic State in Lanao
+b66 | y=1287 | 13px main ->l62 | Violencia en México
+b67 | y=1302 | 13px main ->l63 | Informes sobre DD.HH. en Colombia
+b68 | y=1332 | 13px main ->l64 | CPI/ICC
+b69 | y=1349 | 13px main ->l65 | Tratados Internacionales de DD.HH.
+b70 | y=1384 | 13px main | Derecho Indígena
+b71 | y=1403 | 13px main ->l66 | Página general sobre los derechos de los pueblos indígenas
+b72 | y=1433 | 13px main ->l67 | Cuestión indígena en Bolivia
+b73 | y=1448 | 13px main ->l68 | Acuerdo Repsol - APG IG
+b74 | y=1463 | 13px main ->l69 | Aplicación Derecho a Consulta
+b75 | y=1478 | 13px main ->l70 | Legislación y jurisprudencia en Colombia
+b76 | y=1508 | 13px main ->l71 | La masacre de Bagua en Perú
+b77 | y=1523 | 13px main ->l72 | Conflictos indígenas en Argentina
+b78 | y=1538 | 13px main ->l73 | Pueblo Kichwa de Sarayaku (Ecuador) y sentencia de la CorteIDH [audio]
+b79 | y=1585 | 13px main ->l74 | Instrumentos internacionales sobre derechos de los pueblos indígenas
+b80 | y=1635 | 13px main | Donaciones
+b81 | y=1654 | 13px main ->l75 | Acerca de Derechos
+b82 | y=1669 | 13px main ->l76 | Donaciones on-line
+b83 | y=1684 | 13px main ->l77 | Librería Online
+b84 | y=1699 | 13px main ->l78 | Información para Donaciones vía Bancos
+b85 | y=1733 | 13px main | Publicaciones
+b86 | y=1752 | 13px main ->l79 | Biblioteca
+b87 | y=1767 | 13px main ->l80 | Librería Online
+b88 | y=1782 | 13px main ->l81 | Ko'aga Roñe'etaRevista de DDHH
+b89 | y=1816 | 13px main | Comunicaciones
+b90 | y=1835 | 13px main ->l82 | Contáctanos
+b91 | y=1850 | 13px main ->l83 | Instrucciones PGP
+b92 | y=1865 | 13px main ->l84 | Claves Públicas
+b93 | y=1880 | 13px main ->l85 | Enlaces
+b94 | y=1899 | 13px main | Venta de libros y documentos
+b95 | y=1918 | 13px main | Estatutos de los Tribunales Internacionales de Nuremberg (1945) a Sierra Leona (2002)Recopilación por el Equipo Nizkor.
+b96 | y=149 | 13px main | El Equipo Nizkor considera que el primer paso en la lucha contra las violaciones a los derechos humanos es la información, clara, precisa y a tiempo. Es mucho más fácil matar, torturar o violar derechos cuando se hace en secreto. Por eso hemos creado estas páginas, donde encontrarás la información de los conflictos y situaciones más graves, así como la información necesaria para poder organizarte de la manera más eficaz posible.
+b97 | y=722 | 13px main ->l86 | Argentina - Bolivia - Brasil - Colombia - Costa Rica - Cuba - Chile - República Dominicana - Ecuador - El Salvador - Guatemala - Haití - Honduras - Mexico - Nicaragua - Paraguay - Panamá - Perú - Uruguay - VenezuelaEspaña - Europa- United States
+b98 | y=857 | 18px main ->l109 | Nuclear Threat
+b99 | y=955 | 16px main | "Defining International Aggression - The Search for World Peace". Por Benjamin Ferencz. Texto completo de Vol 1 y Vol 2 disponible en HTML!
+b100 | y=1109 | 18px main ->l113 | La política exterior de la UE y los falsos paradigmas
+b101 | y=1240 | 18px main ->l114 | Sáhara Occidental | Western Sahara
+b102 | y=1342 | 18px main ->l115 | Database on National Implementation of International Criminal Law for Serious Crimes
+b103 | y=49 | 13px main ->l117 | English | FrançaisHome Antigua
+b104 | y=83 | 13px main | De Actualidad
+b105 | y=102 | 13px main ->l120 | Información de Radio Nizkor
+b106 | y=117 | 13px main | Guerra en Oriente Medio: Declaración del Global Institute for the Prevention of Aggression sobre la situación en la República Islámica de Irán (07mar26)
+b107 | y=192 | 13px main | United States: National Security Science & Technology Strategy (Aug 2026)
+b108 | y=237 | 13px main | United States: National Security Strategy of the United States of America (Nov. 2025)
+b109 | y=282 | 13px main ->l124 | La política exterior de la UE se basa en paradigmas falsos. Por Gregorio Dionis.
+b110 | y=331 | 13px main | Documentos destacados
+b111 | y=350 | 13px main ->l125 | Intermarium: The Anti-Communist Catholic Strategy in Twentieth-Century México
+b112 | y=395 | 13px main ->l126 | Sentencia de la Cámara Federal de Casación Penal ratificando condena por crímenes contra la humanidad durante la Dictadura contra varios jueces
+b113 | y=470 | 13px main ->l127 | Sentencia condenatoria de José Miguel Narváez con relación al asesinato del periodista Jaime Garzón
+b114 | y=530 | 13px main ->l128 | Informe sobre la persecución sistemática contra la Asamblea del Pueblo Guaraní Itika Guasu
+b115 | y=575 | 13px main | UNODC: Monitoreo de territorios afectados por cultivos ilícitos 2016 - Colombia
+b116 | y=620 | 13px main ->l130 | An Appraisal of the Technology of Political Control
+b117 | y=663 | 13px main | ENG:
+b118 | y=691 | 13px main | Congressional Research Service: Regulatory Reform 10 Years After the Financial Crisis: Systemic Risk Regulation of Non-Bank Financial Institutions
+b119 | y=766 | 13px main | Congressional Research Service: Yemen: Civil War and Regional Intervention
+b120 | y=811 | 13px main | Congressional Research Service: U.S. Special Operations Forces (SOF): Background and Issues for Congress
+b121 | y=871 | 13px main | UN Security Council: Resolution 2401 (2018) demanding a cessation of hostilities in Syria
+b122 | y=916 | 13px main ->l135 | Beyond the Caliphate: Islamic State activity outside the group's defined Wilayat - Belgium
+b123 | y=961 | 13px main ->l136 | The Report of the Iraq Inquiry - Executive Summary
+b124 | y=995 | 13px main | Uso ilegal de la fuerza
+b125 | y=1014 | 13px main | "Defining International Aggression". By Benjamin Ferencz. Full text of Vol 1 and Vol 2 now available in HTML!
+b126 | y=1102 | 13px main | Webpage on:The crime of Aggression under International Law
+b127 | y=1163 | 13px main | In depth audio documents on:International Law & Nuclear Weapons
+b128 | y=1242 | 13px main | Documentos audio
+b129 | y=1261 | 13px main | ESL/SPA:
+b130 | y=1289 | 13px main ->l142 | Declaración de Gregorio Dionis en la causa contra ex oficiales del DAS y donde se explican las actividades de contrainteligencia y persecución en contra de Claudia Julieta Duque
+b131 | y=1379 | 13px main ->l143 | Informe final del Ministerio Fiscal ante el Tribunal Supremo en la Causa Especial 20907/2017 sobre el secesionismo catalán
+b132 | y=1439 | 13px main ->l144 | El Ministro boliviano Luis Alberto Sánchez convierte el derecho a consulta en una farsa
+b133 | y=1484 | 13px main ->l145 | Entrevista al senador colombiano Alexander López sobre la Juridicción Especial para la Paz
+b134 | y=1542 | 13px main | ENG:
+b135 | y=1570 | 13px main | Bolivia: YPFB uses a faked consultation against the APG IG, falsifying indigenous jurisdiction, that has been promoted by the Ministry of Hydrocarbons.
+b136 | y=1645 | 13px main ->l147 | Informal comments to the media on the situation in Syria by the Permanent Representative of the Syrian Arab Republic to the United Nations.
+b137 | y=1720 | 13px main ->l148 | Press Conference by S. Lavrov, J. Kerry and S. de Mistura on the adoption of Security Council Resolution 2254 on Syria.
+b138 | y=1793 | 13px main | FRA:
+b139 | y=1821 | 13px main | Bolivie: YPFB se sert d'une consultation falsifiant la juridiction autochtone promue par le ministère des Hydrocarbures.
+b140 | y=1881 | 13px main ->l150 | Renseignements relatifs au commerce illégal d'hydrocarbures auquel se livre l'EIIL.
+b141 | y=1928 | 13px main ->l151 | Les États-Unis comptent largement sur l'argent saoudien pour soutenir les rebelles syriens.
+b142 | y=2021 | 10px main | El Equipo Nizkor está asociado con Derechos Human Rights, el Global Institute for the Prevention of Aggression,European Civil Liberties Network (ECLN) y la Campaña Global para la Libertad en la Internet (GILC).
+
+## Links and buttons
+
+Format: id | y | region, kind | label -> target
+
+### main
+
+l1 | y=17 | link | Equipo Nizkor -> /nizkor
+l2 | y=17 | link | Proyecto Desaparecidos -> desaparecidos.org
+l3 | y=17 | link | Radio Nizkor -> radionizkor.org
+l4 | y=49 | button | Busca
+l5 | y=200 | link | Donaciones on-line (con tarjetas de crédito) -> /nizkor/donate/
+l6 | y=230 | link | Información para Donaciones (a través de Bancos -> /nizkor/apoyo/
+l7 | y=283 | link | Archivos de audio -> radionizkor.org/archivo.html
+l8 | y=298 | link | Prensa y Medios -> /nizkor/media.html
+l9 | y=313 | link | Últimos Documentos -> /whatsnew.html
+l10 | y=328 | link | Por Temas -> /ddhh/
+l11 | y=343 | link | Por Países -> /ddhh/mundo.html
+l12 | y=358 | link | ONGs -> /nizkor/la/ong.html
+l13 | y=375 | link | Mapa del Sitio -> /index/esp.html
+l14 | y=429 | link | Privacidad y contrainteligencia -> /privacy/index.html
+l15 | y=444 | link | Estado de Excepción -> /nizkor/excep/
+l16 | y=459 | link | Turkey -> /nizkor/excep/
+l17 | y=474 | link | Arab absolute monarchies -> /nizkor/excep/
+l18 | y=491 | link | Unnamed Persons Detained -> /nizkor/excep/
+l19 | y=530 | link | Nuclear Threat -> /peace/nuclear/
+l20 | y=545 | link | Islamic paramilitary organizations -> /terrorism/
+l21 | y=560 | link | Guerra en Afganistán -> /nizkor/iraq/
+l22 | y=575 | link | Conflicto en el Mar de China Oriental -> /peace/china/
+l23 | y=605 | link | Conflicto entre China e India -> /peace/china/chnmain.html
+l24 | y=620 | link | DPRK - ROK Conflict -> /peace/china/chnmain.html
+l25 | y=635 | link | Crisis en Egipto -> /peace/egypt/
+l26 | y=650 | link | Seguimiento: Guerra en Iraq -> /nizkor/iraq/
+l27 | y=665 | link | Guerra en Iraq -> /nizkor/iraq/
+l28 | y=680 | link | Guerra en Irán -> /peace/iran/
+l29 | y=695 | link | 'Chilcot' Report -> /nizkor/iraq/
+l30 | y=710 | link | KLA and Organ Trafficking -> /nizkor/europa/kosovo
+l31 | y=725 | link | Guerra en Libia -> /peace/libya/
+l32 | y=740 | link | Guerra en Malí -> /peace/mali/
+l33 | y=755 | link | Nagorno-Karabakh Conflict -> /peace/russia/rusmain.html
+l34 | y=770 | link | Russian Affairs -> /peace/russia/
+l35 | y=785 | link | Cuestión Sáhara Occidental -> /peace/ws/index.html
+l36 | y=800 | link | Guerra en Siria -> /peace/syria/
+l37 | y=815 | link | South Ossetia Conflict -> /nizkor/europa/caucasus/index1.html
+l38 | y=830 | link | Ukraine Conflict -> /peace/russia/ukraine/index.html
+l39 | y=847 | link | Crimen de Agresión -> /nizkor/aggression/
+l40 | y=886 | link | DESC -> /nizkor/econ/banner.html
+l41 | y=901 | link | Inflación y pobreza energética -> /nizkor/econ/inflation/inflamain.html
+l42 | y=916 | link | Corrupción -> /nizkor/corru/
+l43 | y=931 | link | Información económica -> /nizkor/econ/
+l44 | y=946 | link | Deflación y crisis financiera int'l -> /nizkor/econ/deflation/deflamain.html
+l45 | y=961 | link | 'Brexit' and its consequences -> /nizkor/econ/
+l46 | y=976 | link | Gas, petróleo y electricidad -> /nizkor/econ/oil/oilmain.html
+l47 | y=991 | link | Crisis alimentaria -> /nizkor/econ/
+l48 | y=1006 | link | Crisis social española -> /nizkor/espana/doc/main.html
+l49 | y=1021 | link | Catalunya -> /nizkor/espana/doc/main.html
+l50 | y=1038 | link | Crisis económica española -> /nizkor/espana/doc/main.html
+l51 | y=1077 | link | Impunidad -> /nizkor/impu/
+l52 | y=1092 | link | Caso Mauthausen -> /nizkor/espana/klm/
+l53 | y=1107 | link | Caso SS Totenkopf -> /nizkor/espana/klm/
+l54 | y=1122 | link | Caso Scilingo -> /nizkor/espana/juicioral/
+l55 | y=1137 | link | Caso Pinochet -> /nizkor/chile/juicio/
+l56 | y=1152 | link | Franquismo e impunidad -> /nizkor/espana/impu/
+l57 | y=1167 | link | Juicios en Argentina -> /nizkor/arg/infomain.html
+l58 | y=1182 | link | Colombia: Negociaciones de paz con las FARC -> /nizkor/colombia/doc/paz/
+l59 | y=1212 | link | Colombia: Negociaciones de paz con el ELN -> /nizkor/colombia/doc/paz/
+l60 | y=1242 | link | Philippines: Peace Negotiations -> /nizkor/filipinas/
+l61 | y=1257 | link | Philippines: War against the Islamic State in Lanao -> /human-rights/seasia/phil.html
+l62 | y=1287 | link | Violencia en México -> /nizkor/mexico/informes.html
+l63 | y=1302 | link | Informes sobre DD.HH. en Colombia -> /nizkor/colombia/informes.html
+l64 | y=1332 | link | CPI/ICC -> /nizkor/impu/tpi/frame.html
+l65 | y=1349 | link | Tratados Internacionales de DD.HH. -> /nizkor/ley/tratado.html
+l66 | y=1403 | link | Página general sobre los derechos de los pueblos indígenas -> /nizkor/indigenas/
+l67 | y=1433 | link | Cuestión indígena en Bolivia -> /nizkor/bolivia/informes.html
+l68 | y=1448 | link | Acuerdo Repsol - APG IG -> /nizkor/bolivia/infomain.html
+l69 | y=1463 | link | Aplicación Derecho a Consulta -> /nizkor/bolivia/infomain.html
+l70 | y=1478 | link | Legislación y jurisprudencia en Colombia -> /nizkor/colombia/infomain.html
+l71 | y=1508 | link | La masacre de Bagua en Perú -> /nizkor/peru/bagua/index.html
+l72 | y=1523 | link | Conflictos indígenas en Argentina -> /nizkor/arg/infomain.html
+l73 | y=1538 | link | Pueblo Kichwa de Sarayaku (Ecuador) y sentencia de la CorteIDH -> radionizkor.org/ecuador/index.html
+l74 | y=1585 | link | Instrumentos internacionales sobre derechos de los pueblos indígenas -> /nizkor/ley/tratado.html
+l75 | y=1654 | link | Acerca de Derechos -> /about/esp.html
+l76 | y=1669 | link | Donaciones on-line -> /nizkor/donate/
+l77 | y=1684 | link | Librería Online -> /nizkor/finance/shop.php
+l78 | y=1699 | link | Información para Donaciones vía Bancos -> /nizkor/apoyo/
+l79 | y=1752 | link | Biblioteca -> /nizkor/biblio/
+l80 | y=1767 | link | Librería Online -> /nizkor/finance/shop.php
+l81 | y=1782 | link | Ko'aga Roñe'eta -> /koaga/
+l82 | y=1835 | link | Contáctanos -> /about/contacta.html
+l83 | y=1850 | link | Instrucciones PGP -> /nizkor/pgpinstr.html
+l84 | y=1865 | link | Claves Públicas -> /nizkor/pgp.html
+l85 | y=1880 | link | Enlaces -> derechos.net/links/esp/
+l86 | y=722 | link | Argentina -> /nizkor/arg/
+l87 | y=722 | link | Bolivia -> /nizkor/bolivia/
+l88 | y=722 | link | Brasil -> /nizkor/brazil/
+l89 | y=722 | link | Colombia -> /nizkor/colombia/
+l90 | y=722 | link | Costa Rica -> /nizkor/costa_rica/
+l91 | y=722 | link | Cuba -> /nizkor/cuba/
+l92 | y=722 | link | Chile -> /nizkor/chile/
+l93 | y=737 | link | República Dominicana -> /nizkor/domi/
+l94 | y=737 | link | Ecuador -> /nizkor/ecuador/
+l95 | y=737 | link | El Salvador -> /nizkor/salvador/
+l96 | y=737 | link | Guatemala -> /nizkor/guatemala/
+l97 | y=737 | link | Haití -> /nizkor/haiti/
+l98 | y=752 | link | Honduras -> /nizkor/honduras/
+l99 | y=752 | link | Mexico -> /nizkor/mexico/
+l100 | y=752 | link | Nicaragua -> /nizkor/nicaragua/
+l101 | y=752 | link | Paraguay -> /nizkor/paraguay/
+l102 | y=752 | link | Panamá -> /nizkor/panama/
+l103 | y=752 | link | Perú -> /nizkor/peru/
+l104 | y=752 | link | Uruguay -> /nizkor/uruguay/
+l105 | y=767 | link | Venezuela -> /nizkor/venezuela/
+l106 | y=782 | link | España -> /nizkor/espana/index.html
+l107 | y=782 | link | Europa -> /nizkor/europa/
+l108 | y=782 | link | United States -> /nizkor/us/
+l109 | y=859 | link | Nuclear Threat -> /peace/nuclear/
+l110 | y=957 | link | Defining International Aggression - The Search for World Peace -> /peace/dia/
+l111 | y=995 | link | Vol 1 -> /peace/dia/Vol1.html
+l112 | y=1013 | link | Vol 2 -> /peace/dia/Vol2.html
+l113 | y=1111 | link | La política exterior de la UE y los falsos paradigmas -> /nizkor/econ/oil61.html
+l114 | y=1240 | link | Sáhara Occidental | Western Sahara -> /peace/ws/wsmain.html
+l115 | y=1344 | link | Database on National Implementation of International Criminal Law for Serious Crimes -> /intlaw/
+l116 | y=1462 | link | Radio Nizkor -> radionizkor.org
+l117 | y=49 | link | English -> /nizkor/eng.html
+l118 | y=49 | link | Français -> /nizkor/fra.html
+l119 | y=64 | link | Home Antigua -> /old.html
+l120 | y=102 | link | Información de Radio Nizkor -> radionizkor.org
+l121 | y=132 | link | Declaración del Global Institute for the Prevention of Aggression sobre la situación en la República -> /nizkor/aggression/doc/gipairn2.html
+l122 | y=192 | link | National Security Science & Technology Strategy (Aug 2026) -> /nizkor/us/doc/usanss26.html
+l123 | y=237 | link | National Security Strategy of the United States of America (Nov. 2025) -> /nizkor/us/doc/usasecurity.html
+l124 | y=282 | link | La política exterior de la UE se basa en paradigmas falsos -> /nizkor/econ/oil61.html
+l125 | y=350 | link | Intermarium -> /nizkor/biblio/intermarium.html
+l126 | y=395 | link | Sentencia de la Cámara Federal de Casación Penal ratificando condena por crímenes contra la humanida -> /nizkor/arg/doc/casacionmdza.html
+l127 | y=470 | link | Sentencia condenatoria de José Miguel Narváez -> /nizkor/colombia/doc/garzon37.html
+l128 | y=530 | link | Informe sobre la persecución sistemática contra la Asamblea del Pueblo Guaraní Itika Guasu -> /nizkor/bolivia/doc/apgig240.html
+l129 | y=575 | link | Monitoreo de territorios afectados por cultivos ilícitos 2016 - Colombia -> /nizkor/corru/doc/colcoca4.html
+l130 | y=620 | link | An Appraisal of the Technology of Political Control -> /nizkor/espana/doc/atpc1.html
+l131 | y=706 | link | Regulatory Reform 10 Years After the Financial Crisis: Systemic Risk Regulation of Non-Bank Financia -> /nizkor/econ/regulation19.html
+l132 | y=781 | link | Yemen: Civil War and Regional Intervention -> /human-rights/mena/yemen/doc/civilwar.html
+l133 | y=826 | link | U.S. Special Operations Forces (SOF): Background and Issues for Congress -> /terrorism/doc/usasof1.html
+l134 | y=871 | link | Resolution 2401 (2018) demanding a cessation of hostilities in Syria -> /peace/syria/doc/unsyr827.html
+l135 | y=916 | link | Beyond the Caliphate: Islamic State activity outside the group's defined Wilayat - Belgium -> /terrorism/doc/ctcbelgium.html
+l136 | y=961 | link | The Report of the Iraq Inquiry - Executive Summary -> /nizkor/iraq/doc/chilcot21.html
+l137 | y=1014 | link | Defining International Aggression -> /peace/dia/
+l138 | y=1059 | link | Vol 1 -> /peace/dia/Vol1.html
+l139 | y=1059 | link | Vol 2 -> /peace/dia/Vol2.html
+l140 | y=1117 | link | The crime of Aggression under International Law -> /nizkor/aggression/
+l141 | y=1193 | link | International Law & Nuclear Weapons -> radionizkor.org/peace/nw.html
+l142 | y=1289 | link | Declaración de Gregorio Dionis en la causa contra ex oficiales del DAS y donde se explican las activ -> radionizkor.org/colombia/index.html
+l143 | y=1379 | link | Informe final del Ministerio Fiscal ante el Tribunal Supremo en la Causa Especial 20907/2017 sobre e -> radionizkor.org/espana/index.html
+l144 | y=1439 | link | El Ministro boliviano Luis Alberto Sánchez convierte el derecho a consulta en una farsa -> radionizkor.org/bolivia/index.html
+l145 | y=1484 | link | Entrevista al senador colombiano Alexander López sobre la Juridicción Especial para la Paz -> radionizkor.org/colombia/index.html
+l146 | y=1570 | link | YPFB uses a faked consultation against the APG IG, falsifying indigenous jurisdiction, that has been -> radionizkor.org/bolivia/index.html
+l147 | y=1645 | link | Informal comments to the media on the situation in Syria by the Permanent Representative of the Syri -> radionizkor.org/peace/index.html
+l148 | y=1720 | link | Press Conference by S. Lavrov, J. Kerry and S. de Mistura on the adoption of Security Council Resolu -> radionizkor.org/peace/index.html
+l149 | y=1821 | link | YPFB se sert d'une consultation falsifiant la juridiction autochtone promue par le ministère des Hyd -> radionizkor.org/bolivia/index.html
+l150 | y=1881 | link | Renseignements relatifs au commerce illégal d'hydrocarbures auquel se livre l'EIIL -> radionizkor.org/peace/index.html
+l151 | y=1928 | link | Les États-Unis comptent largement sur l'argent saoudien pour soutenir les rebelles syriens -> radionizkor.org/peace/index.html
+l152 | y=2021 | link | Derechos Human Rights -> /esp.html
+l153 | y=2021 | link | Global Institute for the Prevention of Aggression, -> crimeofaggression.info/the-campaign/the-global-institute-for-the-prevention-of-a
+l154 | y=2021 | link | European Civil Liberties Network (ECLN) -> ecln.org/about3.html
+l155 | y=2021 | link | Campaña Global para la Libertad en la Internet -> gilc.org
+
+## Images
+
+Format: id | y | size | region, kind | alt text | file name
+
+i1 | y=1918 | 50x55 | main img | (no alt) | estatuts2.gif
+i2 | y=49 | 239x85 | main img | EQUIPO NIZKOR | nizkor2.gif
+i3 | y=269 | 375x440 | main img | (no alt) | la4.gif
+i4 | y=955 | 110x83 | main img | (no alt) | invasion.jpg
+i5 | y=1456 | 142x40 | main img ->l116 | Radio Nizkor | radio2.gif
+i6 | y=1014 | 55x66 | main img | (no alt) | trident.jpg
+i7 | y=1102 | 50x48 | main img | (no alt) | iraqwar.jpg
+i8 | y=1163 | 45x39 | main img | (no alt) | nagasaki.jpg

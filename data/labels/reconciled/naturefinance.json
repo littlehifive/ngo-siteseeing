@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Policy and finance advocacy nonprofit: b8 'A solutions lab scaling finance and policy innovation'; b10 says it designs instruments and works on policy, so not research-only."
+   "reason": "Policy and finance-innovation NGO ('solutions lab'): b10 says it designs financial instruments and policies with governments; not research-only (borderline think tank).",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Policy and finance advocacy nonprofit, not research-only: b10 says it helps 'design new financial instruments, shape global standards, and develop enabling policies', and b15 says it works with governments; borderline think tank."
+   "reason": "Policy advocacy and advisory NGO: b10 says it helps design financial instruments, shape standards and develop policies with governments, so it is more than a research-only think tank.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -84,7 +86,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "helps design new financial instruments, shape global standards, and develop enabling policies",
+      "quote": "NatureFinance helps design new financial instruments, shape global standards, and develop enabling policies",
       "valid": true,
       "kind": "text",
       "y": 1720,
@@ -118,16 +120,16 @@
       "position": "lower"
      },
      {
-      "ref": "b15",
-      "quote": "We work with governments to advance sustainable bioeconomies",
+      "ref": "b22",
+      "quote": "We build practical frameworks and tools that embed nature into financial systems",
       "valid": true,
       "kind": "text",
-      "y": 2700,
+      "y": 3869,
       "box": {
-       "x": 37,
-       "y": 2700,
-       "w": 590,
-       "h": 115
+       "x": 734,
+       "y": 3869,
+       "w": 653,
+       "h": 55
       },
       "position": "lower"
      }
@@ -142,77 +144,19 @@
   "says_where": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b33",
-      "quote": "What Southern Africa’s regional bioeconomy strategy needs to deliver",
-      "valid": true,
-      "kind": "text",
-      "y": 5346,
-      "box": {
-       "x": 67,
-       "y": 5346,
-       "w": 346,
-       "h": 89
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b36",
-      "quote": "Can a protected area in the Amazon pay for its own conservation?",
-      "valid": true,
-      "kind": "text",
-      "y": 5346,
-      "box": {
-       "x": 543,
-       "y": 5346,
-       "w": 299,
-       "h": 89
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b33",
-      "quote": "What Southern Africa’s regional bioeconomy strategy needs to deliver",
-      "valid": true,
-      "kind": "text",
-      "y": 5346,
-      "box": {
-       "x": 67,
-       "y": 5346,
-       "w": 346,
-       "h": 89
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b36",
-      "quote": "Can a protected area in the Amazon pay for its own conservation?",
-      "valid": true,
-      "kind": "text",
-      "y": 5346,
-      "box": {
-       "x": 543,
-       "y": 5346,
-       "w": 299,
-       "h": 89
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "mission_statement": {
    "coder_a": {
@@ -285,7 +229,7 @@
      },
      {
       "ref": "b8",
-      "quote": "A solutions lab scaling finance and policy innovation for inclusive, sustainable economies",
+      "quote": "A solutions lab scaling finance and policy innovation",
       "valid": true,
       "kind": "text",
       "y": 691,
@@ -298,10 +242,9 @@
       "position": "first_screen"
      }
     ],
-    "value": "solution"
+    "value": "identity"
    },
-   "status": "agreed",
-   "value": "solution"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -663,7 +606,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button in the hero, only a down-arrow scroll tile at bottom",
+      "note": "no button in the hero apart from a down-arrow scroll icon; menu only",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -677,14 +620,14 @@
      }
     ],
     "value": "none",
-    "label": ""
+    "label": null
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero has only a scroll-down arrow box; no button apart from the menu and language switch",
+      "note": "hero has only the headline, a subtitle and a down-arrow scroll tile; no call-to-action button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -698,27 +641,41 @@
      }
     ],
     "value": "none",
-    "label": ""
+    "label": null
    },
    "status": "agreed",
    "value": "none",
-   "label": ""
+   "label": null
   },
   "primary_audience": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "design new financial instruments, shape global standards",
+      "ref": "b8",
+      "quote": "A solutions lab scaling finance and policy innovation",
       "valid": true,
       "kind": "text",
-      "y": 1720,
+      "y": 691,
       "box": {
-       "x": 734,
-       "y": 1720,
-       "w": 640,
-       "h": 205
+       "x": 94,
+       "y": 691,
+       "w": 575,
+       "h": 60
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "We work with governments to advance sustainable bioeconomies",
+      "valid": true,
+      "kind": "text",
+      "y": 2700,
+      "box": {
+       "x": 37,
+       "y": 2700,
+       "w": 590,
+       "h": 115
       },
       "position": "lower"
      }
@@ -729,30 +686,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b10",
-      "quote": "shape global standards, and develop enabling policies",
+      "ref": "b8",
+      "quote": "A solutions lab scaling finance and policy innovation for inclusive, sustainable economies",
       "valid": true,
       "kind": "text",
-      "y": 1720,
+      "y": 691,
       "box": {
-       "x": 734,
-       "y": 1720,
-       "w": 640,
-       "h": 205
+       "x": 94,
+       "y": 691,
+       "w": 575,
+       "h": 60
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b22",
-      "quote": "We build practical frameworks and tools that embed nature into financial systems, supervision, and high-impact industries.",
+      "ref": "b15",
+      "quote": "We work with governments",
       "valid": true,
       "kind": "text",
-      "y": 3869,
+      "y": 2700,
       "box": {
-       "x": 734,
-       "y": 3869,
-       "w": 653,
-       "h": 55
+       "x": 37,
+       "y": 2700,
+       "w": 590,
+       "h": 115
       },
       "position": "lower"
      }
@@ -818,15 +775,15 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-bleed photo of orange sandstone canyon walls with green frame and spiral graphic",
+      "ref": "i1",
+      "note": "full-bleed photo of orange sandstone canyon walls with a green frame and Fibonacci-spiral overlay",
       "valid": true,
-      "kind": "segment",
+      "kind": "image",
       "y": 0,
       "box": {
-       "x": 0,
+       "x": -80,
        "y": 0,
-       "w": 1440,
+       "w": 1600,
        "h": 900
       },
       "position": "first_screen"
@@ -839,7 +796,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-screen photo of orange sandstone canyon walls behind a green framed text panel",
+      "note": "full-bleed photo of orange sandstone canyon walls behind the headline frame",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -863,7 +820,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "canyon rock texture, no people",
+      "note": "sandstone rock formations, no people",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -882,15 +839,15 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "close-up of layered sandstone rock; no people",
+      "ref": "i1",
+      "note": "close-up of layered sandstone canyon rock, no people",
       "valid": true,
-      "kind": "segment",
+      "kind": "image",
       "y": 0,
       "box": {
-       "x": 0,
+       "x": -80,
        "y": 0,
-       "w": 1440,
+       "w": 1600,
        "h": 900
       },
       "position": "first_screen"
@@ -955,17 +912,19 @@
  },
  "observations": {
   "coder_a": [
-   "Audience is finance and policy institutions: no donation ask anywhere, the only action is an email sign-up in the footer.",
-   "Fibonacci spiral imagery is a repeated brand device, with a footer note explaining it.",
-   "Content is organised as three pillars and three work areas (innovative finance, nature risk, bioeconomy) rather than programmes with beneficiaries.",
-   "Borderline scope: a think-tank-like organisation, but it designs instruments and works with governments."
+   "The page is written for finance and policy professionals: no donate button, no people pictured, no stories; the only ask is an email list.",
+   "Distinctive 'Fibonacci' design motif with an explanatory footer paragraph about nature-inspired imagery.",
+   "Three numbered 'pillars' explain the theory of change in abstract terms (transforming, accelerating, building) instead of concrete activities.",
+   "Latest content is framed as Insight and Opinion pieces, signalling a thought-leadership role.",
+   "Footer shows own sub-brands (previously F4B, Sovereign Debt Hub) rather than partner logos."
   ],
   "coder_b": [
-   "No people appear anywhere. Every image is an abstract nature texture (canyon rock, leaf ribs, coral, succulent spirals) or a lab/satellite image, so the page shows no one served.",
-   "The organisation explains its own visual identity in the footer (Fibonacci imagery chosen to suggest balance in nature). No code captures self-referential design statements.",
-   "The page is built around a three-part strategic framework ('From ambition to action: our three pillars') and a systemic problem statement (economies degrade nature), with no figures, ask or credibility signals of any kind.",
-   "Scope is borderline: it calls itself a 'solutions lab' doing research, instrument design and policy work with governments, closer to a think tank than a programme NGO. I coded it in scope because it is not research-only.",
-   "says_where rests only on insight and opinion teasers (Southern Africa, the Amazon). It is unclear whether commentary pieces count as 'a news item about the organisation's work'."
+   "No person appears anywhere: all imagery is abstract nature texture (canyon rock, leaves, coral-like forms, a succulent spiral), overlaid with Fibonacci line graphics.",
+   "The footer explains the design itself (why it uses Fibonacci sequence imagery), a design rationale no code captures.",
+   "There is no ask for money or action; the only ask is a newsletter form, consistent with a site written for finance and policy professionals.",
+   "Content is framed as thought leadership: 'Insight' and 'Opinion' cards and 'three pillars' strategy text, not stories or results.",
+   "The footer logo notes a rebrand ('Previously F4B') and shows a hosted initiative (Sustainability-Linked Sovereign Debt Hub).",
+   "Scope is borderline with think_tank; coded in scope because the page describes instrument design and policy work with governments, not research alone."
   ]
  },
  "models": {

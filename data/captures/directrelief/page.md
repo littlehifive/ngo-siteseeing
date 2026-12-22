@@ -5,9 +5,10 @@
 - title: Direct Relief | Official Charity Site
 - meta description: Direct Relief, a top-rated humanitarian charity improving the health and lives of people affected by crises and disasters in the US and globally by delivering vital medical aid and expanding healthcare access to those in need.
 - html lang: en-US
-- page height: 7592 px (first screen is y < 900)
-- captured: 2026-12-21T23:55:37+00:00
+- page height: 7621 px (first screen is y < 900)
+- captured: 2026-12-22T03:58:23+00:00
 - a cookie notice or site chooser was dismissed before capture
+- 3 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/directrelief/seg/)
 
@@ -15,7 +16,7 @@
 - `s1` y 900 to 2700
 - `s2` y 2700 to 4500
 - `s3` y 4500 to 6300
-- `s4` y 6300 to 7592
+- `s4` y 6300 to 7621
 
 ## Blocks
 
@@ -107,41 +108,42 @@ b80 | y=6192 | 14px main | Over the past week, Direct Relief sent 535 shipments 
 b81 | y=6116 | 12px h3 header ->l53 | Ukraine Relief
 b82 | y=6149 | 28px h2 header ->l54 | Direct Relief and Solventum Deliver Advanced Wound Therapy Devices to Ukrainian Hospital Treating War Injuries
 b83 | y=6257 | 14px main | Direct Relief, in partnership with global healthcare company Solventum, has delivered 100 ActiV.A.C. negative pressure wound therapy devices to the First Medical Union of Lviv, home to ...
-b84 | y=6601 | 22px h3 main ->l55 | Direct Relief Survey Finds Generosity Remains Strong Despite Economic Pressures
-b85 | y=6601 | 22px h3 main ->l57 | Direct Relief to Supply Medicines for UNHCR Refugee Health Programs
-b86 | y=6638 | 22px h3 main ->l59 | Flu Season Ramps Up Just in Time for the Holidays
-b87 | y=6599 | 12px main ->l60 | Influenza
-b88 | y=6743 | 15px main ->l62 | Show More Stories
-b89 | y=6891 | 36px h2 main | Hear From Direct Relief
-b90 | y=6946 | 16px main | Get stories, emergency updates, and humanitarian impact delivered to your inbox.
-b91 | y=7260 | 16px footer ->l63 | Bluesky
-b92 | y=7260 | 16px footer ->l64 | Facebook
-b93 | y=7260 | 16px footer ->l65 | Threads
-b94 | y=7260 | 16px footer ->l66 | LinkedIn
-b95 | y=7260 | 16px footer ->l67 | Instagram
-b96 | y=7260 | 16px footer ->l68 | X
-b97 | y=7260 | 16px footer ->l69 | YouTube
-b98 | y=7339 | 16px h6 footer | About
-b99 | y=7377 | 14px footer ->l70 | Contact
-b100 | y=7411 | 14px footer ->l71 | Careers
-b101 | y=7445 | 14px footer ->l72 | Mission
-b102 | y=7479 | 14px footer ->l73 | Support & FAQs
-b103 | y=7339 | 16px h6 footer | Financials
-b104 | y=7377 | 14px footer ->l74 | Annual Reports
-b105 | y=7411 | 14px footer ->l75 | Donation Policies
-b106 | y=7445 | 14px footer ->l76 | In-Kind Valuation
-b107 | y=7479 | 14px footer ->l77 | Financial Policies
-b108 | y=7339 | 16px h6 footer | Accreditation
-b109 | y=7377 | 14px footer ->l78 | Charity Rating
-b110 | y=7411 | 14px footer ->l79 | 501(c)(3) Nonprofit
-b111 | y=7445 | 14px footer ->l80 | EIN: 95-1831116
-b112 | y=7479 | 14px footer ->l81 | Compliance & Licenses
-b113 | y=7339 | 16px h6 footer | Governance
-b114 | y=7377 | 14px footer ->l82 | Content Republishing
-b115 | y=7411 | 14px footer ->l83 | Leadership
-b116 | y=7445 | 14px footer ->l84 | Privacy Policy
-b117 | y=7479 | 14px footer ->l85 | Cookie Settings
-b118 | y=7543 | 14px footer ->l86 | 6100 Wallace Becknell Road, Santa Barbara, CA 93117805-964-4767
+b84 | y=6638 | 22px h3 main ->l55 | Channeling Medicines for Ethiopia, With the Help of Santa Barbara Connection
+b85 | y=6599 | 12px main ->l56 | Ethiopia
+b86 | y=6638 | 22px h3 main ->l58 | Ebola Response Continues in the DRC, and More
+b87 | y=6599 | 12px main ->l59 | Operational Update
+b88 | y=6638 | 22px h3 main ->l61 | Direct Relief and Solventum Deliver Advanced Wound Therapy Devices to Ukrainian Hospital Treating War Injuries
+b89 | y=6599 | 12px main ->l62 | Ukraine Relief
+b90 | y=6771 | 15px main ->l64 | Show More Stories
+b91 | y=6920 | 36px h2 main | Hear From Direct Relief
+b92 | y=6974 | 16px main | Get stories, emergency updates, and humanitarian impact delivered to your inbox.
+b93 | y=7288 | 16px footer ->l65 | Bluesky
+b94 | y=7288 | 16px footer ->l66 | Facebook
+b95 | y=7288 | 16px footer ->l67 | Threads
+b96 | y=7288 | 16px footer ->l68 | LinkedIn
+b97 | y=7288 | 16px footer ->l69 | Instagram
+b98 | y=7288 | 16px footer ->l70 | X
+b99 | y=7288 | 16px footer ->l71 | YouTube
+b100 | y=7367 | 16px h6 footer | About
+b101 | y=7405 | 14px footer ->l72 | Contact
+b102 | y=7439 | 14px footer ->l73 | Careers
+b103 | y=7474 | 14px footer ->l74 | Mission
+b104 | y=7508 | 14px footer ->l75 | Support & FAQs
+b105 | y=7367 | 16px h6 footer | Financials
+b106 | y=7405 | 14px footer ->l76 | Annual Reports
+b107 | y=7439 | 14px footer ->l77 | Donation Policies
+b108 | y=7474 | 14px footer ->l78 | In-Kind Valuation
+b109 | y=7508 | 14px footer ->l79 | Financial Policies
+b110 | y=7367 | 16px h6 footer | Accreditation
+b111 | y=7405 | 14px footer ->l80 | Charity Rating
+b112 | y=7439 | 14px footer ->l81 | 501(c)(3) Nonprofit
+b113 | y=7474 | 14px footer ->l82 | EIN: 95-1831116
+b114 | y=7508 | 14px footer ->l83 | Compliance & Licenses
+b115 | y=7367 | 16px h6 footer | Governance
+b116 | y=7405 | 14px footer ->l84 | Content Republishing
+b117 | y=7439 | 14px footer ->l85 | Leadership
+b118 | y=7474 | 14px footer ->l86 | Privacy Policy
+b119 | y=7508 | 14px footer ->l87 | Cookie Settings
 
 ## Links and buttons
 
@@ -206,42 +208,42 @@ l44 | y=4882 | link | PARTNERSHIPS -> /partnership/
 l48 | y=5670 | link | CONTINUE READING -> /2026/12/ethiopian-diaspora-direct-relief-medical-aid-amhara/
 l49 | y=6082 | link | Workers in orange vests unload boxes marked "Emergency Medical Supplies" from a truck as officials l -> /2026/12/ebola-response-continues-in-the-drc-emergency-medical-packs-support-per
 l52 | y=6082 | link | Surgeons in gowns and masks operate on a patient under blue-lit operating room lights, while someone -> /2026/12/direct-relief-solventum-deliver-wound-therapy-devices-ukraine/
-l55 | y=6601 | link | Direct Relief Survey Finds Generosity Remains Strong Despite Economic Pressures -> /2026/12/2026-holiday-charitable-giving-survey-gen-z-direct-relief/
-l56 | y=6566 | link | Direct Relief Survey Finds Generosity Remains Strong Despite Economic Pressures -> /2026/12/2026-holiday-charitable-giving-survey-gen-z-direct-relief/
-l57 | y=6601 | link | Direct Relief to Supply Medicines for UNHCR Refugee Health Programs -> /2026/12/direct-relief-unhcr-partnership-essential-medicines-refugees/
-l58 | y=6566 | link | A young boy stands between tents and a metal water tank at a camp. -> /2026/12/direct-relief-unhcr-partnership-essential-medicines-refugees/
-l59 | y=6638 | link | Flu Season Ramps Up Just in Time for the Holidays -> /2026/12/flu-hospitalizations-surge-70-percent-clinic-vaccine-outreach/
-l60 | y=6600 | link | INFLUENZA -> /issue/influenza/
-l61 | y=6566 | link | Staff at Urban Health Plan administer a vaccines to a patient. Direct Relief is providing vaccines,  -> /2026/12/flu-hospitalizations-surge-70-percent-clinic-vaccine-outreach/
-l62 | y=6730 | button | SHOW MORE STORIES
+l55 | y=6638 | link | Channeling Medicines for Ethiopia, With the Help of Santa Barbara Connection -> /2026/12/ethiopian-diaspora-direct-relief-medical-aid-amhara/
+l56 | y=6600 | link | ETHIOPIA -> /place/ethiopia/
+l57 | y=6566 | link | Channeling Medicines for Ethiopia, With the Help of Santa Barbara Connection -> /2026/12/ethiopian-diaspora-direct-relief-medical-aid-amhara/
+l58 | y=6638 | link | Ebola Response Continues in the DRC, and More -> /2026/12/ebola-response-continues-in-the-drc-emergency-medical-packs-support-per
+l59 | y=6600 | link | OPERATIONAL UPDATE -> /topic/operational-update/
+l60 | y=6566 | link | Workers in orange vests unload boxes marked "Emergency Medical Supplies" from a truck as officials l -> /2026/12/ebola-response-continues-in-the-drc-emergency-medical-packs-support-per
+l61 | y=6638 | link | Direct Relief and Solventum Deliver Advanced Wound Therapy Devices to Ukrainian Hospital Treating Wa -> /2026/12/direct-relief-solventum-deliver-wound-therapy-devices-ukraine/
+l62 | y=6600 | link | UKRAINE RELIEF -> /emergency/ukraine-crisis/
+l63 | y=6566 | link | Surgeons in gowns and masks operate on a patient under blue-lit operating room lights, while someone -> /2026/12/direct-relief-solventum-deliver-wound-therapy-devices-ukraine/
+l64 | y=6759 | button | SHOW MORE STORIES
 
 ### footer
 
-l63 | y=7240 | link | Bluesky -> bsky.app/profile/directrelief.org
-l64 | y=7240 | link | Facebook -> facebook.com/directrelief
-l65 | y=7240 | link | Threads -> threads.net/@directrelief
-l66 | y=7240 | link | LinkedIn -> linkedin.com/company/directrelief
-l67 | y=7240 | link | Instagram -> instagram.com/directrelief
-l68 | y=7240 | link | X -> x.com/directrelief
-l69 | y=7240 | link | YouTube -> youtube.com/directrelief
-l70 | y=7377 | link | Contact -> /contact/
-l71 | y=7411 | link | Careers -> /about/job-opportunities/
-l72 | y=7445 | link | Mission -> /about/
-l73 | y=7479 | link | Support & FAQs -> support.directrelief.org/hc/en-us
-l74 | y=7377 | link | Annual Reports -> /about/finance/financial-documents/
-l75 | y=7411 | link | Donation Policies -> /about/finance/donation-policies/
-l76 | y=7445 | link | In-Kind Valuation -> /about/finance/cash-and-in-kind-contributions/
-l77 | y=7479 | link | Financial Policies -> /about/finance/
-l78 | y=7377 | link | Charity Rating -> /about/charity-rating/
-l79 | y=7411 | link | 501(c)(3) Nonprofit -> /about/credentials-memberships/
-l80 | y=7445 | link | EIN: 95-1831116 -> /wp-content/uploads/IRS_501c3_Determination_Ltr.pdf
-l81 | y=7479 | link | Compliance & Licenses -> /about/credentials-memberships/
-l82 | y=7377 | link | Content Republishing -> /direct-relief-content-and-republishing-policy/
-l83 | y=7411 | link | Leadership -> /about/people/leadership/
-l84 | y=7445 | link | Privacy Policy -> /about/privacy-policy/
-l85 | y=7479 | link | Cookie Settings -> /
-l86 | y=7543 | link | 6100 Wallace Becknell Road, Santa Barbara, CA 93117 -> /contact
-l87 | y=7655 | link | 805-964-4767 -> tel:
+l65 | y=7268 | link | Bluesky -> bsky.app/profile/directrelief.org
+l66 | y=7268 | link | Facebook -> facebook.com/directrelief
+l67 | y=7268 | link | Threads -> threads.net/@directrelief
+l68 | y=7268 | link | LinkedIn -> linkedin.com/company/directrelief
+l69 | y=7268 | link | Instagram -> instagram.com/directrelief
+l70 | y=7268 | link | X -> x.com/directrelief
+l71 | y=7268 | link | YouTube -> youtube.com/directrelief
+l72 | y=7405 | link | Contact -> /contact/
+l73 | y=7439 | link | Careers -> /about/job-opportunities/
+l74 | y=7474 | link | Mission -> /about/
+l75 | y=7508 | link | Support & FAQs -> support.directrelief.org/hc/en-us
+l76 | y=7405 | link | Annual Reports -> /about/finance/financial-documents/
+l77 | y=7439 | link | Donation Policies -> /about/finance/donation-policies/
+l78 | y=7474 | link | In-Kind Valuation -> /about/finance/cash-and-in-kind-contributions/
+l79 | y=7508 | link | Financial Policies -> /about/finance/
+l80 | y=7405 | link | Charity Rating -> /about/charity-rating/
+l81 | y=7439 | link | 501(c)(3) Nonprofit -> /about/credentials-memberships/
+l82 | y=7474 | link | EIN: 95-1831116 -> /wp-content/uploads/IRS_501c3_Determination_Ltr.pdf
+l83 | y=7508 | link | Compliance & Licenses -> /about/credentials-memberships/
+l84 | y=7405 | link | Content Republishing -> /direct-relief-content-and-republishing-policy/
+l85 | y=7439 | link | Leadership -> /about/people/leadership/
+l86 | y=7474 | link | Privacy Policy -> /about/privacy-policy/
+l87 | y=7508 | link | Cookie Settings -> /
 
 ## Images
 
@@ -264,8 +266,8 @@ i14 | y=4504 | 355x200 | main img | FedEx plane on the tarmac delivering Direct 
 i15 | y=5121 | 826x456 | main img | (no alt) | ethiopia7.jpg
 i16 | y=5767 | 587x330 | main img ->l49 | Workers in orange vests unload boxes marked "Emergency Medical Supplies" from a truck as officials look on. | 0G9B8615-2-1536x1024-1.webp
 i17 | y=5767 | 587x330 | main img ->l52 | Surgeons in gowns and masks operate on a patient under blue-lit operating room lights, while someone films with a phone. | solventum1.jpg
-i18 | y=6363 | 387x217 | main img ->l56 | Direct Relief Survey Finds Generosity Remains Strong Despite Economic Pressures | DR_Jamaica_1225-47.jpg
-i19 | y=6363 | 387x218 | main img ->l58 | A young boy stands between tents and a metal water tank at a camp. | Hatay_Fieldvisit_2023_012.jpg
-i20 | y=6363 | 387x217 | main img ->l61 | Staff at Urban Health Plan administer a vaccines to a patient. Direct Relief is providing vaccines, medications, and test supplies to safety net organizations to support patient care during flu season | flu_season.jpg
+i18 | y=6363 | 387x217 | main img ->l57 | Channeling Medicines for Ethiopia, With the Help of Santa Barbara Connection | ethiopia7.jpg
+i19 | y=6363 | 387x218 | main img ->l60 | Workers in orange vests unload boxes marked "Emergency Medical Supplies" from a truck as officials look on. | 0G9B8615-2-1536x1024-1.webp
+i20 | y=6363 | 387x217 | main img ->l63 | Surgeons in gowns and masks operate on a patient under blue-lit operating room lights, while someone films with a phone. | solventum1.jpg
 i21 | y=20 | 290x55 | header svg ->l1 | Direct Relief Logo | 
-i22 | y=7235 | 243x55 | footer svg | Direct Relief Logo | 
+i22 | y=7263 | 243x55 | footer svg | Direct Relief Logo | 

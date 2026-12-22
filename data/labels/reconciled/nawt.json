@@ -1,0 +1,1214 @@
+{
+ "site_id": "nawt",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Animal welfare charity: b13 says it is a rescue and rehoming charity with rehoming centres across the south of England.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Animal-welfare charity: b13 describes a rescue and rehoming charity with four rehoming centres across the south of England.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Are you looking to",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Are you looking to rehome a... cat or dog",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Are you looking torehome a...cat or dog",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Are you looking to rehome a... cat or dog",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Are you looking to rehome a... cat or dog"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "cat or dog",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "cat or dog",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "homeless and abandoned animals",
+      "valid": true,
+      "kind": "text",
+      "y": 1263,
+      "box": {
+       "x": 274,
+       "y": 1263,
+       "w": 241,
+       "h": 65
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "is a rescue and rehoming charity with four rehoming centres",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "National Animal Welfare Trust is a rescue and rehoming charity with four rehoming centres",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b22",
+      "quote": "we now offer a pet boarding service",
+      "valid": true,
+      "kind": "text",
+      "y": 1263,
+      "box": {
+       "x": 917,
+       "y": 1263,
+       "w": 238,
+       "h": 89
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "across the south of England",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "across the south of England",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Are you looking to",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Your new best friend could be waiting for you at NAWT",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 437,
+       "y": 504,
+       "w": 501,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Are you looking torehome a...cat or dog",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Your new best friend could be waiting for you at NAWT",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 437,
+       "y": 504,
+       "w": 501,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "four rehoming centres and six charity shops",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "four rehoming centres and six charity shops operating across the south of England"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "four rehoming centres and six charity shops",
+      "valid": true,
+      "kind": "text",
+      "y": 754,
+      "box": {
+       "x": 250,
+       "y": 754,
+       "w": 596,
+       "h": 129
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "four rehoming centres and six charity shops"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "value": "four rehoming centres and six charity shops operating across the south of England"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b57",
+      "quote": "River’s story and the importance of animal wellbeing",
+      "valid": true,
+      "kind": "text",
+      "y": 2751,
+      "box": {
+       "x": 591,
+       "y": 2751,
+       "w": 243,
+       "h": 95
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b26",
+      "quote": "Tasha-Laroo",
+      "valid": true,
+      "kind": "text",
+      "y": 1958,
+      "box": {
+       "x": 274,
+       "y": 1958,
+       "w": 117,
+       "h": 23
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b57",
+      "quote": "River’s story",
+      "valid": true,
+      "kind": "text",
+      "y": 2751,
+      "box": {
+       "x": 591,
+       "y": 2751,
+       "w": 243,
+       "h": 95
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b51",
+      "quote": "just like Hugo",
+      "valid": true,
+      "kind": "text",
+      "y": 2860,
+      "box": {
+       "x": 274,
+       "y": 2860,
+       "w": 243,
+       "h": 161
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 88,
+      "box": {
+       "x": 1106,
+       "y": 88,
+       "w": 48,
+       "h": 17
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b50",
+      "quote": "Double Donations Week 2026",
+      "valid": true,
+      "kind": "text",
+      "y": 2751,
+      "box": {
+       "x": 274,
+       "y": 2751,
+       "w": 215,
+       "h": 95
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 73,
+      "box": {
+       "x": 1070,
+       "y": 73,
+       "w": 120,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l34",
+      "quote": "Make a Donation",
+      "valid": true,
+      "kind": "link",
+      "y": 3296,
+      "box": {
+       "x": 1045,
+       "y": 3296,
+       "w": 140,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Volunteer with us",
+      "valid": true,
+      "kind": "text",
+      "y": 1220,
+      "box": {
+       "x": 274,
+       "y": 1220,
+       "w": 166,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Volunteer with us",
+      "valid": true,
+      "kind": "text",
+      "y": 1220,
+      "box": {
+       "x": 274,
+       "y": 1220,
+       "w": 166,
+       "h": 23
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b70",
+      "quote": "Subscribe to our Newsletter",
+      "valid": true,
+      "kind": "text",
+      "y": 3311,
+      "box": {
+       "x": 824,
+       "y": 3311,
+       "w": 187,
+       "h": 17
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l33",
+      "quote": "Subscribe to our Newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 3296,
+      "box": {
+       "x": 810,
+       "y": 3296,
+       "w": 215,
+       "h": 48
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Cats for Rehoming",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 521,
+       "y": 568,
+       "w": 125,
+       "h": 17
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Dogs for Rehoming",
+      "valid": true,
+      "kind": "text",
+      "y": 568,
+      "box": {
+       "x": 728,
+       "y": 568,
+       "w": 129,
+       "h": 17
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Cats for Rehoming"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Cats for Rehoming",
+      "valid": true,
+      "kind": "link",
+      "y": 553,
+      "box": {
+       "x": 493,
+       "y": 553,
+       "w": 180,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "two equal white buttons 'Cats for Rehoming' and 'Dogs for Rehoming' in the hero panel; the first in reading order leads to the adoption listings",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Cats for Rehoming"
+   },
+   "status": "agreed",
+   "value": "get_help",
+   "label": "Cats for Rehoming"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Your new best friend could be waiting for you at NAWT",
+      "valid": true,
+      "kind": "text",
+      "y": 504,
+      "box": {
+       "x": 437,
+       "y": 504,
+       "w": 501,
+       "h": 23
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Are you looking torehome a...cat or dog",
+      "valid": true,
+      "kind": "text",
+      "y": 309,
+      "box": {
+       "x": 477,
+       "y": 309,
+       "w": 422,
+       "h": 212
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b14",
+      "quote": "Whether you already own a pet or are looking for a new companion, we're here to help.",
+      "valid": true,
+      "kind": "text",
+      "y": 753,
+      "box": {
+       "x": 890,
+       "y": 753,
+       "w": 297,
+       "h": 95
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "cut-out photos of a tabby cat on the left and a ginger dog on the right peeking around a grey headline panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "grey text panel with headline and two buttons dominates; cut-out photos of a cat and a dog peek from either side, well under a third of the screen",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "text"
+   },
+   "status": "dispute"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a cat and a dog, animals, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "cut-out photo of a ginger dog peering around the right of the hero panel",
+      "valid": true,
+      "kind": "image",
+      "y": 244,
+      "box": {
+       "x": 1007,
+       "y": 244,
+       "w": 225,
+       "h": 423
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "news cards show a woman with a dog and a group of staff in blue NAWT shirts holding animals",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "news card photos at the bottom: a woman kneeling with a dog in a field, and a group of staff in blue T-shirts",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "The first screen is an adoption funnel for the public (rehome a cat or dog), and a live gallery of animals awaiting homes follows with name, age, branch and status (reserved, available).",
+   "Seasonal Double Donations Week appeal appears only as a news card, not in the hero; the hero has no donate button apart from the header.",
+   "Figures of rehoming centres differ between page text (four) and meta description (five); I used the page text.",
+   "Other services (pet boarding, foster a pet) are presented as cards alongside volunteering, so revenue services sit next to asks.",
+   "Individual animal stories (River, Hugo) are used as news hooks."
+  ],
+  "coder_b": [
+   "The hero addresses prospective adopters, not donors: the first screen is a service offer (rehome a cat or dog), with Donate only in the header.",
+   "A 'still waiting for homes' strip shows named animals with status (reserved or available), location, age and breed, like a listings site; coded as ev_story because each animal is individually presented, a borderline reading.",
+   "Earned-income services are promoted alongside the mission: pet boarding 'to raise vital funds', six charity shops and a Shop button.",
+   "A matching campaign (Double Donations Week) appears only inside a news teaser, not as a homepage banner.",
+   "The footer shows sector membership (ADCH) and Fundraising Regulator badges, neither of which counts as a rating."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": false,
-   "reason": "Membership and professional body that sells qualifications and courses: b17 'Join a global community of professionals, access wide-ranging member benefits'; b14 'more than 100 qualifications and courses'."
+   "reason": "Professional body and qualifications awarder: b17 sells membership with postnominal letters and b14 sells 100+ qualifications and courses for careers; research and advocacy is secondary on the page.",
+   "excluded_as": "membership"
   },
   "coder_b": {
    "in_scope": false,
-   "reason": "Professional membership body and qualifications awarder: b17 'Join a global community of professionals... postnominal letters' and b14 '100 qualifications and courses', although b12 calls it an independent charity."
+   "reason": "Professional membership and qualifications body: the page leads with qualifications and courses (b14) and 'Become a member of RSPH... professional recognition through postnominal letters' (b16-b17); its policy reports come second.",
+   "excluded_as": "membership"
   },
   "status": "agreed",
   "in_scope": false
@@ -116,20 +118,6 @@
        "h": 43
       },
       "position": "lower"
-     },
-     {
-      "ref": "b30",
-      "quote": "improve the health of the public through research and advocacy",
-      "valid": true,
-      "kind": "text",
-      "y": 4448,
-      "box": {
-       "x": 404,
-       "y": 4448,
-       "w": 633,
-       "h": 49
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -145,7 +133,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "build a healthier future in the UK and across the world",
+      "quote": "in the UK and across the world",
       "valid": true,
       "kind": "text",
       "y": 692,
@@ -166,7 +154,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "in the UK and across the world",
+      "quote": "build a healthier future in the UK",
       "valid": true,
       "kind": "text",
       "y": 692,
@@ -220,23 +208,9 @@
        "h": 147
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b12",
-      "quote": "We are an independent charity",
-      "valid": true,
-      "kind": "text",
-      "y": 692,
-      "box": {
-       "x": 32,
-       "y": 692,
-       "w": 461,
-       "h": 49
-      },
-      "position": "first_screen"
      }
     ],
-    "value": "identity"
+    "value": "solution"
    },
    "coder_b": {
     "type": "category",
@@ -272,8 +246,7 @@
     ],
     "value": "identity"
    },
-   "status": "agreed",
-   "value": "identity"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -636,6 +609,20 @@
        "h": 38
       },
       "position": "lower"
+     },
+     {
+      "ref": "l29",
+      "quote": "Sign Up Now",
+      "valid": true,
+      "kind": "link",
+      "y": 6395,
+      "box": {
+       "x": 1282,
+       "y": 6395,
+       "w": 142,
+       "h": 48
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -651,7 +638,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero has no button; only a filled magenta Login button in the header",
+      "note": "hero has no button; only a filled Login button in the menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -665,14 +652,14 @@
      }
     ],
     "value": "none",
-    "label": null
+    "label": ""
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero has headline and subline only, no button; the only filled button is the menu 'Login' at top right, and a small survey widget sits bottom right",
+      "note": "hero has a headline and subline but no button; the only filled button is the 'Login' pill in the menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -697,6 +684,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b7",
+      "quote": "Qualifications & Training",
+      "valid": true,
+      "kind": "text",
+      "y": 101,
+      "box": {
+       "x": 608,
+       "y": 101,
+       "w": 194,
+       "h": 21
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b17",
       "quote": "Join a global community of professionals",
       "valid": true,
@@ -707,20 +708,6 @@
        "y": 1686,
        "w": 446,
        "h": 67
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b14",
-      "quote": "help you go further in your career",
-      "valid": true,
-      "kind": "text",
-      "y": 1284,
-      "box": {
-       "x": 741,
-       "y": 1284,
-       "w": 466,
-       "h": 43
       },
       "position": "lower"
      }
@@ -731,37 +718,38 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "we can help you go further in your career",
+      "ref": "b7",
+      "quote": "Qualifications & Training",
       "valid": true,
       "kind": "text",
-      "y": 1284,
+      "y": 101,
       "box": {
-       "x": 741,
-       "y": 1284,
-       "w": 466,
-       "h": 43
+       "x": 608,
+       "y": 101,
+       "w": 194,
+       "h": 21
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b17",
-      "quote": "Join a global community of professionals",
+      "ref": "b6",
+      "quote": "Become a member",
       "valid": true,
       "kind": "text",
-      "y": 1686,
+      "y": 46,
       "box": {
-       "x": 156,
-       "y": 1686,
-       "w": 446,
-       "h": 67
+       "x": 1197,
+       "y": 46,
+       "w": 134,
+       "h": 19
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
-    "value": "service_users"
+    "value": "institutions"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "institutions"
   },
   "financials": {
    "coder_a": {
@@ -819,16 +807,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "full-width photo of a laughing woman in a red scarf, with headline in a teal band bottom left",
+      "ref": "s0",
+      "note": "full-width photo of two women laughing outdoors, headline on a teal ribbon",
       "valid": true,
-      "kind": "image",
-      "y": 200,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 200,
+       "y": 0,
        "w": 1440,
-       "h": 806
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -839,16 +827,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "full-width photo of a laughing woman in a red scarf on a residential street, a second woman behind her, headline overlaid at left",
+      "ref": "i2",
+      "note": "full-width photo of a woman laughing outdoors on a residential street, filling the first screen below the header",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 200,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 200,
        "w": 1440,
-       "h": 900
+       "h": 806
       },
       "position": "first_screen"
      }
@@ -864,7 +852,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "laughing woman and a second woman outdoors in winter clothes",
+      "note": "women walking and laughing in a street, no role shown",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -877,14 +865,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "i2",
-      "note": "stock-style photo of members of the public (two women laughing outdoors), presented as the public whose health is protected",
+      "note": "a laughing woman in a scarf with another woman blurred behind; no role shown",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -897,10 +885,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "status": "agreed",
-   "value": "people_served"
+   "value": "people_other"
   },
   "people_pictured": {
    "coder_a": {
@@ -908,7 +896,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of a laughing woman and others outdoors",
+      "note": "women laughing outdoors in hero",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -929,7 +917,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of two women laughing on a street",
+      "note": "woman laughing in the street",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -940,6 +928,20 @@
        "h": 806
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "three adults looking at a tablet and notebook",
+      "valid": true,
+      "kind": "image",
+      "y": 1082,
+      "box": {
+       "x": 156,
+       "y": 1082,
+       "w": 543,
+       "h": 423
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -955,7 +957,7 @@
     "evidence": [
      {
       "ref": "i10",
-      "note": "speech therapist working with a young child (about 5-7) on the report card, around y 4543",
+      "note": "speech therapist working with a young child",
       "valid": true,
       "kind": "image",
       "y": 4543,
@@ -976,7 +978,7 @@
     "evidence": [
      {
       "ref": "i10",
-      "note": "report card photo of a speech therapist with a young child in a yellow top",
+      "note": "speech therapist holding a card for a young boy (report card 'How AHPs contribute to work and health')",
       "valid": true,
       "kind": "image",
       "y": 4543,
@@ -1016,17 +1018,18 @@
  },
  "observations": {
   "coder_a": [
-   "Homepage is mostly a catalogue for qualifications, membership and events, aimed at public health professionals rather than donors; no donate button anywhere.",
-   "Login and Become a member sit in the header; the commercial offer (courses, shop, centre area) is the main call.",
-   "A 'Why join RSPH?' video block with a play button sits mid-page.",
-   "Latest reports and news cards give policy and advocacy content (Marmot Review response, vaccination report) instead of programme results."
+   "The page sells products to professionals (qualifications, membership, events, a Why join RSPH video) before any public-health content; reports and news come lower down.",
+   "Scope is a close call: self-described as an independent charity, but the homepage reads as a professional body and awarding organisation.",
+   "A Login button is the only filled button in the first-screen menu, so primary_cta is none; members and centres have dedicated entries (Centre Area, Login).",
+   "A feedback survey widget sits over the lower right of the first screen.",
+   "Named celebrity (Dolly Parton) award in a news teaser is the only appearance of a notable person."
   ],
   "coder_b": [
-   "The homepage is built around selling to individual professionals: qualifications, online courses, career pathways, membership and paid events take the top half; policy reports come only after that.",
-   "A Shop link, a member Login button and a Centre Area portal in the header point to a revenue and membership model, with no donate ask anywhere on the page.",
-   "The organisation hands out its own awards (RSPH Health & Wellbeing Awards; a news item on an award to Dolly Parton). The codebook has no code for an NGO acting as an awarder.",
-   "A 'Quick question: How can we improve this page?' feedback widget sits on the first screen. This user-feedback pop-up is neither a donation nor a newsletter pop-up.",
-   "'More than 100 qualifications and courses' is a catalogue size, not outputs delivered, so I did not count it as ev_activity_numbers."
+   "I judged this site out of scope as a professional body: qualifications, courses, career pathways and membership with postnominal letters fill most of the page, and policy reports and campaigns come lower. It also calls itself an independent charity, which makes this a borderline call.",
+   "A feedback survey widget ('Quick question: How can we improve this page?') covers the lower right of the first screen; I did not treat it as a signal.",
+   "A 'Why join RSPH?' video with a play button sells membership mid-page.",
+   "The news row includes an award RSPH gave to Dolly Parton; the organisation appears as an awarder, which no code captures.",
+   "The logo tagline 'Vision, voice and practice' is the only values language on the page."
   ]
  },
  "models": {

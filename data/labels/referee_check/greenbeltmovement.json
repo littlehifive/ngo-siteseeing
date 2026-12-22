@@ -1,10 +1,18 @@
 {
- "site_id": "greenbeltmovement",
- "model": "Claude Sonnet",
- "decisions": {
-  "press": {
-   "choice": "B",
-   "reason": "i12 Mainichi logo sits in the b65 'Our Partners' row, shown as a partner and not as coverage."
+  "site_id": "greenbeltmovement",
+  "model": "Claude Haiku",
+  "decisions": {
+    "headline": {
+      "choice": "B",
+      "reason": "The first screen (s0) has stats cards, the 'What We Do' section label (b21) and programme card titles, with no headline message."
+    },
+    "says_who": {
+      "choice": "B",
+      "reason": "The programme names and 'restoring degraded lands' (b50) name no population; 'communities, particularly women' (b54) is unqualified and not cited, and 'forest' is not a specific habitat."
+    },
+    "primary_cta": {
+      "choice": "A",
+      "reason": "The header 'DONATE NOW' is an outlined menu button and the hero has no button; the three 'What We Do' image cards are the most prominent links and read as learn."
+    }
   }
- }
 }

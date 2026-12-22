@@ -1,0 +1,118 @@
+{
+ "site_id": "easterseals",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Easterseals Empowers People To Live Independent, Full Lives",
+      "valid": true,
+      "y": 307,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Easterseals Empowers People To Live Independent, Full Lives",
+      "valid": true,
+      "y": 307,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "provides essential services to children and adults with disabilities",
+      "valid": true,
+      "y": 622,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_org_people": {
+   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "100+",
+      "valid": true,
+      "y": 4048,
+      "position": "lower"
+     },
+     {
+      "ref": "b47",
+      "quote": "Our national network of Affiliates",
+      "valid": true,
+      "y": 4030,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_external": {
+   "question": "Does the homepage refer to external research or evaluation of its work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "l60",
+      "quote": "Research & Studies",
+      "valid": true,
+      "y": 8057,
+      "position": "one_click"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "get_help",
+    "evidence": [
+     {
+      "ref": "l15",
+      "quote": "Areas of Support",
+      "valid": true,
+      "y": 758,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "subscribe",
+    "evidence": [
+     {
+      "ref": "l17",
+      "quote": "Sign Up",
+      "valid": true,
+      "y": 758,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "three hero buttons; 'Sign Up' is the only one in the bright accent orange (same style as the header Donate button), the other two are cream",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

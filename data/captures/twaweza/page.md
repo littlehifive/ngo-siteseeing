@@ -5,7 +5,7 @@
 - title: Twaweza – Ni sisi
 - html lang: en-US
 - page height: 2768 px (first screen is y < 900)
-- captured: 2026-12-22T00:08:52+00:00
+- captured: 2026-12-22T04:09:42+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/twaweza/seg/)

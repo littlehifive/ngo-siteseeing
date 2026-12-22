@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b19 calls it an NGO serving the poor in Bangladesh, with health, WASH, microfinance and relief programmes (b25 to b32)."
+   "reason": "Programme-delivery NGO: b20 says it provides development services to disadvantaged poor women in Bangladesh, with health, WASH and microfinance programmes.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO in Bangladesh: b22 says it facilitates development services to disadvantaged poor women, and 'What we do' lists health care, microfinance, WASH and relief programmes."
+   "reason": "Programme-delivery NGO: b20 'dedicated to facilitate development services to the most disadvantaged poor women in Bangladesh', with health, WASH, microfinance and education programmes and a donate button.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -18,54 +20,23 @@
   "headline": {
    "coder_a": {
     "type": "text",
-    "evidence": [
-     {
-      "ref": "b19",
-      "quote": "NGO serving the poor in Bangladesh since 1988",
-      "valid": true,
-      "kind": "text",
-      "y": 589,
-      "box": {
-       "x": 532,
-       "y": 589,
-       "w": 346,
-       "h": 857
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "Dushtha Shasthya Kendra (DSK) – NGO serving the poor in Bangladesh since 1988",
-    "value_supported": true
+    "evidence": [],
+    "value": null
    },
    "coder_b": {
     "type": "text",
-    "evidence": [
-     {
-      "ref": "b17",
-      "quote": "Health Care Program",
-      "valid": true,
-      "kind": "text",
-      "y": 233,
-      "box": {
-       "x": 950,
-       "y": 233,
-       "w": 326,
-       "h": 37
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "Health Care Program",
-    "value_supported": true
+    "evidence": [],
+    "value": null
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": null
   },
   "says_who": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "b20",
       "quote": "the most disadvantaged poor women in Bangladesh",
       "valid": true,
       "kind": "text",
@@ -86,7 +57,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "b20",
       "quote": "the most disadvantaged poor women in Bangladesh",
       "valid": true,
       "kind": "text",
@@ -98,20 +69,6 @@
        "h": 136
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b31",
-      "quote": "Rohingya Refugee projects",
-      "valid": true,
-      "kind": "text",
-      "y": 2894,
-      "box": {
-       "x": 747,
-       "y": 2894,
-       "w": 223,
-       "h": 24
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -126,18 +83,32 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "PHC, Health System Preparedness, NCDs, SRHR, DSK Hospital and Maternity",
+      "ref": "b17",
+      "quote": "Microfinance Program",
       "valid": true,
       "kind": "text",
-      "y": 285,
+      "y": 233,
       "box": {
-       "x": 912,
-       "y": 285,
-       "w": 403,
-       "h": 64
+       "x": 947,
+       "y": 233,
+       "w": 332,
+       "h": 36
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "b23",
+      "quote": "Health care",
+      "valid": true,
+      "kind": "text",
+      "y": 2645,
+      "box": {
+       "x": 225,
+       "y": 2645,
+       "w": 97,
+       "h": 24
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -147,35 +118,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b16",
-      "quote": "PHC, Health System Preparedness, NCDs, SRHR, DSK Hospital and Maternity",
+      "ref": "b17",
+      "quote": "Microfinance Program",
       "valid": true,
       "kind": "text",
-      "y": 285,
+      "y": 233,
       "box": {
-       "x": 912,
-       "y": 285,
-       "w": 403,
-       "h": 64
+       "x": 947,
+       "y": 233,
+       "w": 332,
+       "h": 36
       },
       "position": "first_screen"
      },
      {
       "ref": "b26",
-      "quote": "Micro Finance program",
-      "valid": true,
-      "kind": "text",
-      "y": 2645,
-      "box": {
-       "x": 469,
-       "y": 2645,
-       "w": 195,
-       "h": 24
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
       "quote": "Non Formal Education",
       "valid": true,
       "kind": "text",
@@ -185,6 +142,20 @@
        "y": 2645,
        "w": 188,
        "h": 24
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b50",
+      "quote": "for DSK Durgapur Hospital in Netrakona",
+      "valid": true,
+      "kind": "text",
+      "y": 4437,
+      "box": {
+       "x": 741,
+       "y": 4437,
+       "w": 527,
+       "h": 136
       },
       "position": "lower"
      }
@@ -201,16 +172,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b19",
-      "quote": "in Bangladesh",
+      "ref": "b20",
+      "quote": "the most disadvantaged poor women in Bangladesh",
       "valid": true,
       "kind": "text",
-      "y": 589,
+      "y": 703,
       "box": {
-       "x": 532,
-       "y": 589,
+       "x": 533,
+       "y": 703,
        "w": 346,
-       "h": 857
+       "h": 136
       },
       "position": "first_screen"
      }
@@ -222,8 +193,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "poor women in Bangladesh",
+      "ref": "b20",
+      "quote": "in Bangladesh",
       "valid": true,
       "kind": "text",
       "y": 703,
@@ -236,7 +207,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b45",
+      "ref": "b43",
       "quote": "WASH Project in Cox’s Bazar",
       "valid": true,
       "kind": "text",
@@ -262,21 +233,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
-      "quote": "with the goal of enhancing their quality of life and empowering them",
-      "valid": true,
-      "kind": "text",
-      "y": 703,
-      "box": {
-       "x": 533,
-       "y": 703,
-       "w": 346,
-       "h": 136
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l37",
+      "ref": "l36",
       "quote": "VISION, MISSION, OBJECTIVES",
       "valid": true,
       "kind": "link",
@@ -291,13 +248,13 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "b20",
       "quote": "with the goal of enhancing their quality of life and empowering them",
       "valid": true,
       "kind": "text",
@@ -311,7 +268,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l37",
+      "ref": "l36",
       "quote": "VISION, MISSION, OBJECTIVES",
       "valid": true,
       "kind": "link",
@@ -337,57 +294,44 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b19",
-      "quote": "NGO serving the poor in Bangladesh since 1988",
-      "valid": true,
-      "kind": "text",
-      "y": 589,
-      "box": {
-       "x": 532,
-       "y": 589,
-       "w": 346,
-       "h": 857
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "identity"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b17",
-      "quote": "Health Care Program",
-      "valid": true,
-      "kind": "text",
-      "y": 233,
-      "box": {
-       "x": 950,
-       "y": 233,
-       "w": 326,
-       "h": 37
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b16",
-      "quote": "PHC, Health System Preparedness, NCDs, SRHR, DSK Hospital and Maternity",
+      "quote": "Intend to improve the living standard of the poor",
       "valid": true,
       "kind": "text",
-      "y": 285,
+      "y": 283,
       "box": {
-       "x": 912,
-       "y": 285,
-       "w": 403,
-       "h": 64
+       "x": 960,
+       "y": 283,
+       "w": 307,
+       "h": 67
       },
       "position": "first_screen"
      }
     ],
     "value": "solution"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide behind the pop-up: 'Health Care Program' with 'Health System Preparedness, NCDs, DSK Hospital and Maternity' and a SEE MORE button, right of a hospital photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
   },
   "claim_reach": {
    "coder_a": {
@@ -413,16 +357,38 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "first-screen graphic 'Working Area' at left, lower: 7 city corporations, 29 districts, 223 upazilas, 2,806 unions, 10,088 villages",
+      "ref": "s0",
+      "note": "left stats panel 'Working Area': 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages, partly under the pop-up edge",
       "valid": true,
-      "kind": "image",
-      "y": 620,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "29 Districts, 223 Upazilas/Thanas, 10,088 Villages"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "infographic at lower left, 'Working Area' panel: 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -431,32 +397,10 @@
     "position": "first_screen",
     "value": "7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages"
    },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i3",
-      "note": "first-screen infographic: 'Working Area 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages'",
-      "valid": true,
-      "kind": "image",
-      "y": 620,
-      "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen",
-    "value": "Working Area: 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages"
-   },
    "status": "agreed",
    "present": true,
    "position": "first_screen",
-   "value": "7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages"
+   "value": "29 Districts, 223 Upazilas/Thanas, 10,088 Villages"
   },
   "claim_age": {
    "coder_a": {
@@ -464,15 +408,15 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "since 1988",
+      "quote": "Since August 1988",
       "valid": true,
       "kind": "text",
-      "y": 589,
+      "y": 647,
       "box": {
-       "x": 532,
-       "y": 589,
-       "w": 346,
-       "h": 857
+       "x": 542,
+       "y": 647,
+       "w": 340,
+       "h": 47
       },
       "position": "first_screen"
      }
@@ -484,7 +428,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
+      "ref": "b19",
       "quote": "Since August 1988",
       "valid": true,
       "kind": "text",
@@ -498,8 +442,8 @@
       "position": "first_screen"
      },
      {
-      "ref": "i4",
-      "note": "'DSK turns 38' anniversary badge",
+      "ref": "i3",
+      "note": "'DSK turns 38' anniversary emblem, first screen right",
       "valid": true,
       "kind": "image",
       "y": 556,
@@ -524,16 +468,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "first-screen graphic 'Budget' tile, bottom left: BDT 50,199,067,372, USD 409,052,678.10 (2026-2027)",
+      "ref": "s0",
+      "note": "left stats panel 'Budget' card in the About us section",
       "valid": true,
-      "kind": "image",
-      "y": 620,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -545,32 +489,18 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "first-screen infographic: 'Budget BDT: 50,199,067,372 USD: 409,052,678.10 (2026-2027)'",
+      "ref": "s0",
+      "note": "infographic at lower left, 'Budget' panel: BDT 50,199,067,372, USD 409,052,678.10 (2026-2027)",
       "valid": true,
-      "kind": "image",
-      "y": 620,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b52",
-      "quote": "A cheque worth BDT 1.5 million was handed over",
-      "valid": true,
-      "kind": "text",
-      "y": 4437,
-      "box": {
-       "x": 741,
-       "y": 4437,
-       "w": 527,
-       "h": 136
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -585,16 +515,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "first-screen graphic 'Total Staffs' tile: 3,868 employees, female 1,515 and male 2,353 (September 2026)",
+      "ref": "s0",
+      "note": "left stats panel 'Total Staffs': 3,868 employees, female 1,515 and male 2,353",
       "valid": true,
-      "kind": "image",
-      "y": 620,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -606,16 +536,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "first-screen infographic: 'Total Staffs 3,868 Employees, Female 1,515 (39%) & Male 2,353 (61%) (September 2026)'",
+      "ref": "s0",
+      "note": "infographic at lower left, 'Total Staffs' panel: 3,868 Employees, Female 1,515 (39%) & Male 2,353 (61%) (September 2026)",
       "valid": true,
-      "kind": "image",
-      "y": 620,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 143,
-       "y": 620,
-       "w": 360,
-       "h": 202
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -636,13 +566,26 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l37",
+      "quote": "DSK'S ACHIEVEMENTS",
+      "valid": true,
+      "kind": "link",
+      "y": 3478,
+      "box": {
+       "x": 760,
+       "y": 3478,
+       "w": 197,
+       "h": 49
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "ev_story": {
    "coder_a": {
@@ -797,20 +740,6 @@
        "h": 80
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l44",
-      "quote": "Donate Now",
-      "valid": true,
-      "kind": "link",
-      "y": 4823,
-      "box": {
-       "x": 666,
-       "y": 4823,
-       "w": 92,
-       "h": 19
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -834,7 +763,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l44",
+      "ref": "l43",
       "quote": "DONATE NOW",
       "valid": true,
       "kind": "link",
@@ -843,20 +772,6 @@
        "x": 666,
        "y": 4823,
        "w": 92,
-       "h": 19
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l49",
-      "quote": "Donate Us",
-      "valid": true,
-      "kind": "link",
-      "y": 5058,
-      "box": {
-       "x": 713,
-       "y": 5058,
-       "w": 72,
        "h": 19
       },
       "position": "lower"
@@ -912,13 +827,26 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "NEWSLETTER",
+      "valid": true,
+      "kind": "link",
+      "y": 58,
+      "box": {
+       "x": 1004,
+       "y": 58,
+       "w": 98,
+       "h": 82
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "primary_cta": {
    "coder_a": {
@@ -958,10 +886,24 @@
        "h": 39
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "dark blue SEE MORE button on the carousel slide at right, partly beside the pop-up",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "learn",
-    "label": "SEE MORE"
+    "label": "See More"
    },
    "status": "agreed",
    "value": "learn",
@@ -972,30 +914,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b40",
-      "quote": "Our events",
+      "ref": "b20",
+      "quote": "Dushtha Shasthya Kendra (DSK) is dedicated to facilitate development services",
       "valid": true,
       "kind": "text",
-      "y": 3592,
+      "y": 703,
       "box": {
-       "x": 618,
-       "y": 3592,
-       "w": 188,
-       "h": 49
+       "x": 533,
+       "y": 703,
+       "w": 346,
+       "h": 136
       },
-      "position": "lower"
+      "position": "first_screen"
      },
      {
-      "ref": "b4",
-      "quote": "Tender and Notice",
+      "ref": "b10",
+      "quote": "BUDGET",
       "valid": true,
       "kind": "text",
-      "y": 20,
+      "y": 88,
       "box": {
-       "x": 1149,
-       "y": 20,
-       "w": 93,
-       "h": 17
+       "x": 735,
+       "y": 88,
+       "w": 62,
+       "h": 23
       },
       "position": "first_screen"
      }
@@ -1006,32 +948,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b40",
-      "quote": "Our events",
-      "valid": true,
-      "kind": "text",
-      "y": 3592,
-      "box": {
-       "x": 618,
-       "y": 3592,
-       "w": 188,
-       "h": 49
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "s1",
-      "note": "Bangla notice from the executive council, condolence notices and obituary pages fill most of this segment",
+      "ref": "s0",
+      "note": "first screen shows an organisational facts infographic (working area, staff, budget) and an About us summary; below are notices, condolences and event photos",
       "valid": true,
       "kind": "segment",
-      "y": 900,
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 900,
+       "y": 0,
        "w": 1440,
-       "h": 1800
+       "h": 900
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "general"
@@ -1076,9 +1004,24 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b48",
+      "quote": "Professor Dr. ASM Golam Mortuza, President of DSK",
+      "valid": true,
+      "kind": "text",
+      "y": 4423,
+      "box": {
+       "x": 160,
+       "y": 4423,
+       "w": 520,
+       "h": 164
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -1086,9 +1029,7 @@
     "present": false,
     "position": "absent"
    },
-   "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "status": "dispute"
   },
   "hero_media": {
    "coder_a": {
@@ -1096,7 +1037,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo slide 'Health Care Program' with left and right arrows, partly covered by a pop-up that is under half the screen",
+      "note": "photo slide of a hospital scene on the left with side arrows left and right and a SEE MORE button; a pop-up covers the middle",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1116,7 +1057,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slider with left and right arrows behind a small 'DSK Themes' pop-up; slide shows a hospital photo and 'Health Care Program'",
+      "note": "full-width slider with left and right arrow controls at both edges, behind the pop-up",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1139,16 +1080,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "patient in a green hospital gown and a woman at a DSK hospital bed",
+      "ref": "s0",
+      "note": "patient in a DSK hospital bed with a woman beside, left half of the slide",
       "valid": true,
-      "kind": "image",
-      "y": 150,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 84,
-       "y": 150,
-       "w": 817,
-       "h": 349
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1159,16 +1100,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hospital bed with DSH linen, a patient under green sheets and a woman beside the bed",
+      "ref": "s0",
+      "note": "carousel photo of a woman patient in a hospital bed with DSH-marked bedding, left of the slide, partly behind the pop-up",
       "valid": true,
-      "kind": "image",
-      "y": 150,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 84,
-       "y": 150,
-       "w": 817,
-       "h": 349
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1183,18 +1124,32 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "carousel photo of patients and a woman in a DSK hospital",
+      "ref": "s0",
+      "note": "hospital patient and woman in the first carousel slide",
       "valid": true,
-      "kind": "image",
-      "y": 150,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 84,
-       "y": 150,
-       "w": 817,
-       "h": 349
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i11",
+      "note": "woman receiving a consultation at a DSK health centre",
+      "valid": true,
+      "kind": "image",
+      "y": 2460,
+      "box": {
+       "x": 143,
+       "y": 2460,
+       "w": 263,
+       "h": 175
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1204,28 +1159,42 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero slide photo of a patient and a woman at a DSK hospital bed",
+      "ref": "s0",
+      "note": "carousel photo of a woman in a hospital bed, upper left",
       "valid": true,
-      "kind": "image",
-      "y": 150,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 84,
-       "y": 150,
-       "w": 817,
-       "h": 349
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "i12",
-      "note": "woman receiving a consultation at a DSK health centre",
+      "ref": "i11",
+      "note": "woman receiving a consultation at a health centre",
       "valid": true,
       "kind": "image",
       "y": 2460,
       "box": {
        "x": 143,
        "y": 2460,
+       "w": 263,
+       "h": 175
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i17",
+      "note": "Rohingya women collecting water",
+      "valid": true,
+      "kind": "image",
+      "y": 2709,
+      "box": {
+       "x": 728,
+       "y": 2709,
        "w": 263,
        "h": 175
       },
@@ -1244,13 +1213,27 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i14",
-      "note": "schoolchildren beside water filters in the What we do tile for WASH",
+      "ref": "i13",
+      "note": "schoolchildren beside water filters",
       "valid": true,
       "kind": "image",
       "y": 2460,
       "box": {
        "x": 728,
+       "y": 2460,
+       "w": 263,
+       "h": 175
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "children in a non-formal education class",
+      "valid": true,
+      "kind": "image",
+      "y": 2460,
+      "box": {
+       "x": 1020,
        "y": 2460,
        "w": 263,
        "h": 175
@@ -1265,8 +1248,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i14",
-      "note": "schoolchildren beside water filters at a school",
+      "ref": "i13",
+      "note": "young schoolchildren in white uniforms beside water filters",
       "valid": true,
       "kind": "image",
       "y": 2460,
@@ -1279,7 +1262,7 @@
       "position": "lower"
      },
      {
-      "ref": "i15",
+      "ref": "i14",
       "note": "young children studying in a non-formal education class",
       "valid": true,
       "kind": "image",
@@ -1320,20 +1303,19 @@
  },
  "observations": {
   "coder_a": [
-   "A pop-up 'DSK Themes' graphic covers the middle of the first screen. It lists eight themes (health, WASH, microfinance, humanitarian response, DRR/CCA, CBO strengthening, advocacy, non-formal education). The h1 sits behind it, so I coded the h1.",
-   "The first screen shows a stats panel drawn as an image (working area, staff, budget). The figures are readable only in the screenshot, so quote evidence is impossible and I cited the image with a note.",
-   "The middle third of the page is a wall of obituaries and condolence notices (largely in Bangla) and a Victory Day graphic. It is institutional news about the organisation's own community, not about beneficiaries.",
-   "The top bar has 'Tender and Notice', 'DSK Certificates' and 'Career', which suggests procurement and compliance audiences.",
-   "Most nav links point to '/', so the menu labels (WHO WE ARE, BUDGET, DOCUMENTS) do not reveal their targets. I did not count them for financials or leadership.",
-   "The '38th anniversary' badge appears twice (hero area and footer)."
+   "A 'DSK Themes' pop-up (about a fifth of the first screen, so the page behind it is coded) shows eight programme themes as icons; headline is null because the visible slide text is not in any block.",
+   "A stats panel drawn as an image gives working area, staff count with gender split, and budget in two currencies; coded from the image.",
+   "Much of the page is notices and obituaries (condolence notices, obituary pages, anniversary '38 years' logo) posted as images, mostly in Bangla, which shows an organisation speaking to its own network.",
+   "Events and photos feature ceremonies, cheque handovers and official visits by embassy staff and leaders, more than programme participants.",
+   "The 'What we do' grid lists ten programme areas with photos but little descriptive text."
   ],
   "coder_b": [
-   "A 'DSK Themes' pop-up of sector icons (health, WASH, microfinance, humanitarian response, DRR, advocacy) opens on load; it covers well under half the first screen.",
-   "A first-screen infographic gives working area, staff numbers split by gender, and the annual budget in BDT and USD: operational statistics presented as a transparency panel.",
-   "Much of the upper page is institutional and community notices: a Bangla statement from the executive council on national political events, condolence notices and obituaries.",
-   "The nav has 'BUDGET' and 'DOCUMENTS' dropdowns and a utility bar with 'DSK Certificates' and 'Tender and Notice'; 'Budget' is not on the financials label list, so financials is false.",
-   "A 55px h1 ('Dushtha Shasthya Kendra (DSK) – NGO serving the poor in Bangladesh since 1988') is in the DOM but not visible in s0; the headline is taken from the visible carousel slide.",
-   "Founder, President and Executive Director are named with titles only in dated 'Recent photos' captions and event listings, so leadership is coded false; 'NEWSLETTER' in the nav appears to lead to the organisation's own newsletter archive, so ask_newsletter is false."
+   "A pop-up 'DSK Themes' graphic (under half the screen) lists eight programme themes; I coded the page behind it. The visible carousel slide ('Health Care Program') differs from the slide in Blocks ('Microfinance Program'), and no block holds the visible slide's text, so headline is null under the pop-up rule.",
+   "The first screen carries an organisational facts infographic (working area down to 10,088 villages, 3,868 staff with a gender split, a USD 409 million budget), an unusual amount of institutional scale data for a hero.",
+   "Condolence notices and obituaries for board and council members fill a large block high on the page, alongside a Bangla statement from the executive council on national political violence and a Victory Day graphic.",
+   "Leaders (Executive Director, President, founder) are named only in event listings and photo captions of ceremonies with officials; I did not count these for leadership, following the news-teaser exclusion.",
+   "Institutional transparency links sit in the top bar ('DSK Certificates', 'Tender and Notice') and the menu ('BUDGET', 'DOCUMENTS'), but none uses a listed financials or annual-report label.",
+   "I counted the 'NEWSLETTER' menu link as a newsletter offer, though its target may be an archive of DSK's published newsletters rather than a sign-up."
   ]
  },
  "models": {

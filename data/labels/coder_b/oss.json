@@ -2,37 +2,21 @@
   "site_id": "oss",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": true, "reason": "Advocacy charity: b55 says it is a conservation charity that depends on public donations to keep fighting for village greens, commons and paths, and b1 calls legal action its campaigning tool; membership is offered but it is not a professional or trade body."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Conservation advocacy charity: b53 says it defends village greens, commons and public paths in England and Wales and depends on public donations."},
   "codes": {
     "headline": {"value": "Support our legal-action appeal this autumn", "evidence": [{"ref": "b15", "quote": "Support our legal-action appeal this autumn"}]},
-    "says_who": {"present": false, "evidence": []},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b1", "quote": "For us legal action is a vital campaigning tool."},
-      {"ref": "b22", "quote": "view our local correspondent network"},
-      {"ref": "b55", "quote": "We’ve been defending the open spaces people love in England and Wales since 1865."}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b22", "quote": "select volunteers or local authority locations in England or Wales"},
-      {"ref": "b50", "quote": "We win back common land in Cornwall"},
-      {"ref": "b55", "quote": "in England and Wales"}
-    ]},
+    "says_who": {"present": true, "evidence": [{"ref": "b17", "quote": "Is your village green, common or local path under threat?"}, {"ref": "b53", "quote": "fighting for village greens, commons, and public paths"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b1", "quote": "For us legal action is a vital campaigning tool."}, {"ref": "b22", "quote": "view our local correspondent network"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b22", "quote": "select volunteers or local authority locations in England or Wales"}, {"ref": "b48", "quote": "We win back common land in Cornwall"}, {"ref": "b53", "quote": "in England and Wales since 1865"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "ask", "evidence": [
-      {"ref": "b15", "quote": "Support our legal-action appeal this autumn"},
-      {"ref": "b16", "quote": "Help us fight for the open spaces and paths we all love"}
-    ]},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b15", "quote": "Support our legal-action appeal this autumn"}]},
     "claim_reach": {"present": false, "evidence": []},
     "claim_places": {"present": false, "evidence": []},
-    "claim_age": {"present": true, "evidence": [
-      {"ref": "b55", "quote": "since 1865"}
-    ]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b53", "quote": "since 1865. We are Britain’s oldest conservation charity"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b20", "quote": "Our campaigning works! See for yourself."},
-      {"ref": "b50", "quote": "We win back common land in Cornwall"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b20", "quote": "Our campaigning works! See for yourself."}, {"ref": "b48", "quote": "We win back common land in Cornwall"}, {"ref": "b47", "quote": "New village green in Leeds"}]},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
@@ -41,49 +25,27 @@
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "b1", "quote": "Our legal-action fund needs an urgent boost."},
-      {"ref": "l19", "quote": "Support our legal-action appeal this autumn"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l1", "quote": "support our legal-action appeal"}, {"ref": "l18", "quote": "Support our legal-action appeal this autumn"}, {"ref": "b53", "quote": "depend on public donations"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b52", "quote": "Receive the latest news, straight to your inbox"},
-      {"ref": "l141", "quote": "SUBSCRIBE HERE"}
-    ]},
-    "primary_cta": {"value": "join", "label": "JOIN US", "evidence": [
-      {"ref": "l18", "quote": "JOIN US"},
-      {"ref": "s0", "note": "filled pink 'JOIN US' button at top right of the header is the only styled button; the hero headline is a plain text link and the carousel has no button"}
-    ]},
-    "primary_audience": {"value": "service_users", "evidence": [
-      {"ref": "b17", "quote": "Is your village green, common or local path under threat?"},
-      {"ref": "b21", "quote": "Need help? Find your local Open Spaces volunteer or local authority contact details below"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b51", "quote": "Sign up to our monthly eZine"}, {"ref": "l56", "quote": "SUBSCRIBE HERE"}]},
+    "primary_cta": {"value": "donate", "label": "Support our legal-action appeal this autumn", "evidence": [{"ref": "l18", "quote": "Support our legal-action appeal this autumn"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b15", "quote": "Support our legal-action appeal this autumn"}, {"ref": "b1", "quote": "Our legal-action fund needs an urgent boost."}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "carousel", "evidence": [
-      {"ref": "s0", "note": "full-width landscape photo with previous and next arrows on the left and right edges"},
-      {"ref": "l21", "quote": "next arrow"}
-    ]},
-    "hero_subject": {"value": "place", "evidence": [
-      {"ref": "i2", "note": "rolling green hills and fields with castle ruins (Corfe Castle), no people"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i7", "note": "three walkers with backpacks on a woodland path"},
-      {"ref": "i8", "note": "children running after a ball with a dog on a green"},
-      {"ref": "i9", "note": "two women holding a certificate"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i8", "note": "several young children running across a grassy green after a football"}
-    ]},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "full-width landscape slide of Corfe Castle with previous and next arrows at left and right edges"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "i1", "note": "landscape photo of green hills and the ruins of Corfe Castle, no people"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i4", "note": "photo of three walkers with rucksacks on a woodland path"}, {"ref": "i6", "note": "photo of two women holding a certificate"}, {"ref": "s1", "note": "activity tiles showing walkers, horse riders and a cyclist"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i5", "note": "photo of young children running across a green with a ball and a dog"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "An embedded Google map of the local volunteer network and local-authority contacts takes up a large share of the page: a help-finding tool for the public that no code captures.",
-    "The organisation speaks for places (commons, greens, paths) rather than for a population, so says_who does not fit an advocacy group like this; I coded it false. The page addresses walkers, riders and cyclists through activity tiles, not as a named group served.",
-    "'Britain's oldest conservation charity' is a heritage and rank claim that goes beyond claim_age's founding year.",
-    "Membership ('JOIN US') is the most prominent button, separate from the legal-action appeal: a paid-membership ask that the codebook folds into join or volunteer.",
-    "News tiles report campaign wins ('We win back common land in Cornwall', 'New village green in Leeds'); the main outcome evidence comes as news headlines."
+    "A site-wide alert bar carries a legal-action appeal, framing litigation itself as the thing donors fund.",
+    "An embedded Google map of local volunteer correspondents and local authority contacts acts as a self-service help tool on the homepage.",
+    "Tiles group open space by the people who use it (walking, horse riding, cycling, parking), positioning the charity as serving recreational users.",
+    "The main menu is phrased as four questions ('What do we fight for?', 'Can we help you?', 'What can you do?', 'Need to know more?').",
+    "The news grid is mostly campaign wins and calls on government, plus an obituary of a supporter.",
+    "The footer leans on heritage: 'Britain's oldest conservation charity' founded in 1865."
   ]
 }

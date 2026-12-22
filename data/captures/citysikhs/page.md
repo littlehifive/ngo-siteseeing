@@ -5,7 +5,7 @@
 - title: City Sikhs | Professional Sikh Network
 - html lang: en-US
 - page height: 3349 px (first screen is y < 900)
-- captured: 2026-12-21T23:53:56+00:00
+- captured: 2026-12-22T03:57:07+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/citysikhs/seg/)
@@ -131,7 +131,7 @@ Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=0 | 231x77 | main img | (no alt) | city-sikhs-standard-logo.png
 i2 | y=2242 | 320x200 | main img ->l15 | Sikhs recognised in the New Year Honours List 2026 | 2026-sikh-honours-400x250.jpg
-i3 | y=2242 | 320x200 | main img ->l18 | Sikhs honoured in the Birthday Honours List 2025 | Copy-of-Birthday-2024-winners-1-e1749878603864.png
+i3 | y=2242 | 320x200 | main img ->l18 | Sikhs honoured in the Birthday Honours List 2025 | Copy-of-Birthday-2024-winners-1-400x250.png
 i4 | y=3129 | 194x75 | main img | (no alt) | lotteryfundlogo-3-300x116.png
 i5 | y=2979 | 32x32 | main img | (no alt) | facebook_32.png
 i6 | y=2979 | 32x32 | main img | (no alt) | twitter_32.png

@@ -1,0 +1,97 @@
+{
+  "site_id": "cari",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Service-delivery charity: b12 says CARI provides therapy for children affected by sexual abuse, with a helpline, family support and a donation ask (l1); a charity service, not a hospital."},
+  "codes": {
+    "headline": {"value": "Therapy & Support for Children affected by Child Sexual Abuse", "evidence": [{"ref": "b11", "quote": "Therapy & Support for Children affected by Child Sexual Abuse"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "Children affected by Child Sexual Abuse"},
+      {"ref": "b12", "quote": "children & adolescents who have been affected by sexual abuse"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b11", "quote": "Therapy & Support for Children affected by Child Sexual Abuse"},
+      {"ref": "b12", "quote": "provides child-centred therapy for children & adolescents who have been affected by sexual abuse"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "CARI (Children at Risk in Ireland)"},
+      {"ref": "b15", "quote": "our centres in Limerick, Dublin and Wexford"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b11", "quote": "Therapy & Support for Children affected by Child Sexual Abuse"},
+      {"ref": "b12", "quote": "provides child-centred therapy"}
+    ]},
+    "claim_reach": {"present": true, "value": "109 new referrals to Children At Risk in Ireland (Cari) last year", "evidence": [
+      {"ref": "b30", "quote": "Of 109 new referrals to Children At Risk in Ireland (Cari) last year"}
+    ]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b36", "quote": "Mother says daughter became ‘completely withdrawn’ after sexual assault"},
+      {"ref": "b48", "quote": "Johann Callaghan, Co. Kildare"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "s3", "note": "row of supporter logos above the footer: Government of Ireland, Our Rural Future, Project Ireland 2040, Inis Communication, Savoy Limerick, The Ireland Funds"},
+      {"ref": "i23", "note": "Tusla (Child and Family Agency) logo in the footer, beside the Pobal logo"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": true, "evidence": [
+      {"ref": "b29", "quote": "Irish Times: Rise in reports of sexually harmful behaviour among children"},
+      {"ref": "i12", "note": "RTE News masthead on a news card tagged Media Coverage"}
+    ]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "DONATE NOW"},
+      {"ref": "b24", "quote": "Donate"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": true, "evidence": [
+      {"ref": "b25", "quote": "Fundraise"},
+      {"ref": "i8", "note": "'Take part in an event' card icon under Ways to Support Us"}
+    ]},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b66", "quote": "Subscribe"},
+      {"ref": "l53", "quote": "SUBSCRIBE"}
+    ]},
+    "primary_cta": {"value": "get_help", "label": "SUPPORT: 0818 924567", "evidence": [
+      {"ref": "l11", "quote": "SUPPORT: 0818 924567"},
+      {"ref": "s0", "note": "red pill button with a phone icon under the hero text on the right, going to /helpline/"}
+    ]},
+    "primary_audience": {"value": "service_users", "evidence": [
+      {"ref": "b11", "quote": "Therapy & Support for Children affected by Child Sexual Abuse"},
+      {"ref": "b4", "quote": "Help for you"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i26", "note": "photo filling the left half of the hero: a small boy resting his arms on a rail, with sun motifs overlaid"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i26", "note": "a young child looking pensive, standing for the children the service supports"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i26", "note": "hero photo of a young boy leaning on a rail"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i26", "note": "boy who appears about five years old in the hero photo"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The hero button is the helpline phone number ('SUPPORT: 0818 924567'), so the first action offered is a call, while Donate sits in a coloured tab bar above the logo.",
+    "Services are split by audience in three cards: children and adolescents, parents and families, and professionals (teachers, social workers).",
+    "The news carousel republishes outside coverage as the charity's own posts (an 'Irish Times:' headline with the journalist's byline, an RTE News card); coded as press.",
+    "A branded podcast ('The Hope Tree Podcast') gets its own section with a named survivor guest; it is unclear whether she is a CARI client, so ev_story is a borderline call.",
+    "A FAQ accordion (when and why CARI was founded, who founded it, its philosophy) hides its answers, so founding year and founders do not count.",
+    "'109 new referrals' comes from a quoted news article about rising harmful behaviour; coded as claim_reach (referred children treated like admissions), a borderline case."
+  ]
+}

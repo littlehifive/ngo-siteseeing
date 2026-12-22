@@ -1,0 +1,117 @@
+{
+ "site_id": "wajibu",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Wajibika Kidigitali",
+      "valid": true,
+      "y": 441,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "\"Wajibika Kidigitali\"",
+      "valid": true,
+      "y": 441,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "headline is a project name over a photo of officials holding signed agreements in front of Norway and WAJIBU banners",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_places": {
+   "question": "Does the homepage give a count of countries, communities, villages or sites?",
+   "A": {
+    "present": false,
+    "value": null,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "value": "youth from 9 Higher Learning Institutions",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "youth from 9 Higher Learning Institutions",
+      "valid": true,
+      "y": 2151,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b59",
+      "quote": "usajili kwenye NeST uliongezeka kwa zaidi ya asilimia 25",
+      "valid": true,
+      "y": 5101,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_activity_numbers": {
+   "question": "Does the homepage give numbers for activities or outputs?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b55",
+      "quote": "equipped 23 community radio journalists",
+      "valid": true,
+      "y": 5101,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "ev_outcome_numbers": {
+   "question": "Does the homepage give a quantified outcome?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b59",
+      "quote": "usajili kwenye NeST uliongezeka kwa zaidi ya asilimia 25",
+      "valid": true,
+      "y": 5101,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

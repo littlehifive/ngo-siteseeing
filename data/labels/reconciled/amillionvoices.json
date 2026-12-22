@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme NGO: b22 'A Million Voices is a Norwegian non-profit' with projects in health, knowledge, livelihood and protection."
+   "reason": "Programme NGO: b22 says it is a Norwegian non-profit running projects on health, knowledge, livelihood and protection, and news items mention scholars and graduates.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Programme-delivery NGO: b22 'A Million Voices is a Norwegian non-profit. Our projects are built on the pillars of health, knowledge, livelihood and protection.'"
+   "reason": "Programme NGO: b22 'A Million Voices is a Norwegian non-profit' running projects in health, knowledge, livelihood and protection, with a scholar sponsorship programme.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -21,7 +23,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "white serif text drawn on the hero photo, lower right: 'Giving a Voice through'",
+      "note": "white serif text drawn in the slider image, lower right of the hero photo",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -42,7 +44,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large serif text drawn on the hero slider photo, right side at mid-height; the line is cut off as the animated caption builds",
+      "note": "white serif text drawn over the slider photo at the right, 'Giving a Voice / through' (rest of the line not yet shown)",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -135,7 +137,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slogan 'Giving a Voice through' on a photo of two children",
+      "note": "slogan 'Giving a Voice through' over a photo of two smiling boys",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -155,7 +157,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "slogan 'Giving a Voice through' over a photo of two smiling boys, no button",
+      "note": "slogan 'Giving a Voice through' over a photo of two smiling boys",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -279,6 +281,20 @@
        "h": 18
       },
       "position": "one_click"
+     },
+     {
+      "ref": "b27",
+      "quote": "First Licensed Professional Teacher",
+      "valid": true,
+      "kind": "text",
+      "y": 1543,
+      "box": {
+       "x": 561,
+       "y": 1543,
+       "w": 238,
+       "h": 18
+      },
+      "position": "one_click"
      }
     ],
     "present": true,
@@ -287,20 +303,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b28",
-      "quote": "Scholar graduates cum laude",
-      "valid": true,
-      "kind": "text",
-      "y": 1578,
-      "box": {
-       "x": 561,
-       "y": 1578,
-       "w": 194,
-       "h": 18
-      },
-      "position": "one_click"
-     },
      {
       "ref": "b29",
       "quote": "First A Million Voices college graduates",
@@ -311,6 +313,20 @@
        "x": 561,
        "y": 1614,
        "w": 262,
+       "h": 18
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "b28",
+      "quote": "Scholar graduates cum laude",
+      "valid": true,
+      "kind": "text",
+      "y": 1578,
+      "box": {
+       "x": 561,
+       "y": 1578,
+       "w": 194,
        "h": 18
       },
       "position": "one_click"
@@ -464,30 +480,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b6",
+      "ref": "l6",
       "quote": "DONATE",
       "valid": true,
-      "kind": "text",
-      "y": 48,
+      "kind": "link",
+      "y": 2,
       "box": {
-       "x": 1002,
-       "y": 48,
-       "w": 57,
-       "h": 18
+       "x": 982,
+       "y": 2,
+       "w": 97,
+       "h": 111
       },
       "position": "first_screen"
      },
      {
-      "ref": "b31",
-      "quote": "Donate",
+      "ref": "b35",
+      "quote": "You may also donate through Paypal and Facebook.",
       "valid": true,
       "kind": "text",
-      "y": 1374,
+      "y": 1626,
       "box": {
        "x": 955,
-       "y": 1374,
-       "w": 73,
-       "h": 30
+       "y": 1626,
+       "w": 345,
+       "h": 44
       },
       "position": "lower"
      }
@@ -513,16 +529,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b32",
-      "quote": "Bank: 2801.18.71706",
+      "ref": "b35",
+      "quote": "You may also donate through Paypal and Facebook",
       "valid": true,
       "kind": "text",
-      "y": 1468,
+      "y": 1626,
       "box": {
        "x": 955,
-       "y": 1468,
-       "w": 141,
-       "h": 18
+       "y": 1626,
+       "w": 345,
+       "h": 44
       },
       "position": "lower"
      }
@@ -591,7 +607,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "no button in hero; only carousel arrows and menu",
+      "note": "no button in the hero; only slider arrows and the text menu",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -612,7 +628,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slider has no button; the menu 'DONATE' item is plain text like the other menu items",
+      "note": "hero slide has no button; the pillar 'Read more' buttons sit below the fold",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -626,34 +642,14 @@
      }
     ],
     "value": "none",
-    "label": null
+    "label": ""
    },
    "status": "agreed",
    "value": "none",
-   "label": null
+   "label": ""
   },
   "primary_audience": {
    "coder_a": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b31",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "text",
-      "y": 1374,
-      "box": {
-       "x": 955,
-       "y": 1374,
-       "w": 73,
-       "h": 30
-      },
-      "position": "lower"
-     }
-    ],
-    "value": "donors"
-   },
-   "coder_b": {
     "type": "category",
     "evidence": [
      {
@@ -687,8 +683,27 @@
     ],
     "value": "donors"
    },
-   "status": "agreed",
-   "value": "donors"
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slogan slide and four pillar tiles of general description; menu is mostly News, About, Board, Projects, Partners, Media",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -777,7 +792,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero photo with left and right slide arrows",
+      "note": "full-width photo slider with left and right arrows",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -821,7 +836,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "two smiling young boys close to the camera",
+      "note": "close photo of two smiling boys with arms linked on dusty ground",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -841,7 +856,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "two smiling young boys, arms linked, photographed from above on bare ground",
+      "note": "two smiling young boys, arm in arm, photographed from above",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -865,28 +880,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "hero photo of two smiling boys",
-      "valid": true,
-      "kind": "image",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 640
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "i1",
-      "note": "hero photo of two young boys",
+      "note": "slider photo of two boys",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -899,13 +893,48 @@
       "position": "first_screen"
      },
      {
-      "ref": "i3",
-      "note": "children playing football in a school hall",
+      "ref": "s1",
+      "note": "strip of four photos of students and women",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1001
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "two boys in the hero slider",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 640
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "group of schoolchildren with backpacks",
       "valid": true,
       "kind": "image",
       "y": 1043,
       "box": {
-       "x": 360,
+       "x": 0,
        "y": 1043,
        "w": 360,
        "h": 240
@@ -926,7 +955,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "hero photo of two young boys",
+      "note": "two young boys, about 6 to 8 years old",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -987,23 +1016,21 @@
  },
  "observations": {
   "coder_a": [
-   "Hero slogan is split across carousel slides ('Giving a Voice through ...'), so the visible slide is incomplete.",
-   "Four colour-coded pillars (knowledge, health, livelihood, protection) form the whole message; texts stay abstract.",
-   "Donation details are bank, Vipps and IBAN numbers in the footer rather than a button.",
-   "Scholar sponsorship is the actual programme but shows only in news items and the Projects link.",
-   "Photo strip of children and women under the pillars carries the people-served imagery."
+   "The page is built on four coloured pillars (Knowledge, Health, Livelihood, Protection), each a definition of the value rather than a description of an activity.",
+   "Bank, Vipps and IBAN details are printed in the footer instead of a donation button; the donation route is a payment instruction.",
+   "Recent-news titles (graduates, first licensed teacher, office closure announcement) are the only evidence of results, and they are bare headlines.",
+   "No country of operation is named anywhere on the page; the only place word is the organisation's Norwegian base."
   ],
   "coder_b": [
-   "Four colour-blocked theme tiles (Knowledge, Health, Livelihood, Protection) under the hero carry generic sentences about why each theme matters rather than what the organisation does.",
-   "The page never names the country it works in; only the organisation's Norwegian base is stated, and the photos are the only hint of place.",
-   "Donation details are printed in full on the homepage (bank account, Vipps number, IBAN/SWIFT), a direct-transfer pattern typical of small Nordic charities.",
-   "The news list includes 'Public announcement on partnership and office closure', an organisational-status notice that no code captures.",
-   "outcome_claim coded true from news titles about scholars graduating; these are individual successes, but no scholar is named, so ev_story was coded false.",
-   "Teenage scholars in school uniform appear in the lower photo strip alongside younger children."
+   "Four colour-coded pillar tiles (knowledge, health, livelihood, protection) carry the whole message below the hero, each with a generic sentence rather than an activity.",
+   "Bank account, Vipps number, IBAN and SWIFT are printed on the homepage itself as the donation route.",
+   "No country of operation is named anywhere visible; the only place word is 'Norwegian', the organisation's own nationality.",
+   "The news list includes 'Public announcement on partnership and office closure', hinting at a wind-down alongside 2026 scholar news.",
+   "outcome_claim rests on news headlines about the first college graduates and a scholar graduating cum laude; a borderline case."
   ]
  },
  "models": {
-  "coder_a": "claude-sonnet-5-5",
-  "coder_b": "claude-opus-5-5"
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
  }
 }

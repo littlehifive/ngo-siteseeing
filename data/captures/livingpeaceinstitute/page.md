@@ -6,7 +6,7 @@
 - meta description: Breaking cycles of violence through community-based mental health and psychosocial support Evidence-based, Gender-transformative, Locally led, Engaging men and boys. Discover Our Approach Support Our Work How we do it "Through...
 - html lang: en-US
 - page height: 5657 px (first screen is y < 900)
-- captured: 2026-12-22T00:00:15+00:00
+- captured: 2026-12-22T04:02:33+00:00
 
 ## Segments (screenshots in data/raw/livingpeaceinstitute/seg/)
 
@@ -192,7 +192,8 @@ i11 | y=4934 | 111x70 | main img ->l27 | Equimundo | Equimundo-Logo.png
 i12 | y=4934 | 119x70 | main img ->l28 | Irene M. Staehelin Foundation | IMS-logo.jpg
 i13 | y=4934 | 140x70 | main img ->l29 | GIZ | GIZ-logo.png
 i14 | y=4941 | 200x56 | main img ->l30 | UNICEF | unicef-logo.jpg
-i15 | y=2563 | 140x140 | main svg | (no alt) | 
+i15 | y=4934 | 124x70 | main img ->l31 | World Bank | world-bank-logo.jpg
 i16 | y=2563 | 140x140 | main svg | (no alt) | 
 i17 | y=2563 | 140x140 | main svg | (no alt) | 
-i18 | y=0 | 1600x900 | main video | Background Video | IJ1OWy35oYk
+i18 | y=2563 | 140x140 | main svg | (no alt) | 
+i19 | y=0 | 1600x900 | main video | Background Video | IJ1OWy35oYk

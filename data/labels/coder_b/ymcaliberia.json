@@ -1,0 +1,71 @@
+{
+  "site_id": "ymcaliberia",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery youth NGO: b21 describes its Computer Training Program graduating 450 trainees and b27 a peace building initiative it launched."},
+  "codes": {
+    "headline": {"value": "YMCA Polytechnic: Making Technical Education Affor...", "evidence": [{"ref": "b10", "quote": "YMCA Polytechnic: Making Technical Education Affor..."}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b18", "quote": "The Liberia YMCA has held graduation for 450 trainees of the YMCA"},
+      {"ref": "b21", "quote": "450 trainees of the YMCA Computer Training Program"},
+      {"ref": "b27", "quote": "The Liberia YMCA has launched a new peace building initiative, the Community Dialogue"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header logo reads 'YMCA Liberia' with a map of Africa"},
+      {"ref": "b18", "quote": "The Liberia YMCA"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b10", "quote": "YMCA Polytechnic: Making Technical Education Affor..."}]},
+    "claim_reach": {"present": true, "value": "graduation for 450 trainees", "evidence": [{"ref": "b18", "quote": "graduation for 450 trainees"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "join", "label": "CLICK HERE", "evidence": [
+      {"ref": "l20", "quote": "CLICK HERE"},
+      {"ref": "b46", "quote": "YMCA Forms"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "s0", "note": "first screen is a grid of twelve dated news teasers with no ask or targeted message"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "l9", "quote": "STAFF PROFILE"}]},
+    "hero_media": {"value": "text", "evidence": [
+      {"ref": "s0", "note": "no hero image; a narrow photo-collage banner (about a sixth of the screen height) sits above a text grid of news teasers"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i1", "note": "header collage of youth in a dance group, children playing on a court, a group at desks, trainees at computers, a basketball game"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "header photo collage of young people in YMCA activities, including trainees at computers"},
+      {"ref": "i3", "note": "small news thumbnail of a group of people standing together at a meeting"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "second panel of the header collage shows young children playing on a court"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The homepage is almost entirely a news archive: twelve dated teasers, the newest from September 2020, while the footer copyright runs to 2024, so the visible content looks stale.",
+    "A nav item labelled 'Chloroquine' points to /reports, an unexplained, likely legacy label that no code captures.",
+    "The only first-screen call to action is 'YMCA Forms - CLICK HERE' to an external SurveyMonkey form; its purpose is not stated, and I coded it join on the guess that it is the membership form announced in b36.",
+    "The 450-trainee figure appears only inside news teasers; I counted it as claim_reach because training is the main service, but it is not presented as a headline statistic.",
+    "No donate, volunteer or newsletter route is offered at all; the site reads as a noticeboard for members and partners rather than a fundraising page."
+  ]
+}

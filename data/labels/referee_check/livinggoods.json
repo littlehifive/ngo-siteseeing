@@ -1,10 +1,7 @@
 {
- "site_id": "livinggoods",
- "model": "Claude Sonnet",
- "decisions": {
-  "ratings_awards": {
-   "choice": "B",
-   "reason": "i14 and i15 in the 'We Keep Good Company' row are the Candid Platinum seal and Charity Navigator four-star badge (page.html filenames), blank in the capture only because they are lazy-loaded."
+  "site_id": "livinggoods",
+  "model": "Claude Haiku",
+  "decisions": {
+    "ratings_awards": {"choice": "A", "reason": "The i14 logo row under 'awards below' (b63) is blank in s3, so no award is shown; 'the recognition we've earned' names none, and the footer 'Awards & Testimonials' link (l35) is a link to an awards page, which is not the signal itself."}
   }
- }
 }

@@ -23,6 +23,11 @@ const SEGMENTS = [
   { key: "uncertain", cls: "bg-[repeating-linear-gradient(90deg,var(--faint)_0_1px,transparent_1px_4px)]" },
 ] as const;
 
+const pct = (v: number, n: number) => {
+  const p = (100 * v) / Math.max(1, n);
+  return v > 0 && p < 0.5 ? "<1%" : `${Math.round(p)}%`;
+};
+
 export default function Ladder({ rows, n, dimensions }: { rows: LadderRow[]; n: number; dimensions: Record<string, string> }) {
   const reduce = useReducedMotion();
   const anyUncertain = rows.some((r) => r.counts.uncertain > 0);
@@ -45,7 +50,7 @@ export default function Ladder({ rows, n, dimensions }: { rows: LadderRow[]; n: 
                 type="button"
                 onClick={() => showOnWall({ kind: "position", code: r.id })}
                 className="group grid w-full grid-cols-[minmax(0,1fr)] items-center gap-x-4 gap-y-1.5 py-2 text-left md:grid-cols-[220px_minmax(0,1fr)_88px]"
-                aria-label={`${r.label}: ${r.counts.first_screen} on the first screen, ${r.counts.lower} lower, ${r.counts.one_click} one click away, ${r.counts.absent} not found. Show on the wall.`}
+                aria-label={`${r.label}: ${pct(r.counts.first_screen, n)} on the first screen, ${pct(r.counts.lower, n)} lower, ${pct(r.counts.one_click, n)} one click away, ${pct(r.counts.absent, n)} not found. Show on the wall.`}
               >
                 <span className="flex items-baseline justify-between gap-3 md:block">
                   <span className="text-[15px] text-ink group-hover:text-accent">{r.label}</span>
@@ -64,13 +69,13 @@ export default function Ladder({ rows, n, dimensions }: { rows: LadderRow[]; n: 
                         whileInView={{ scaleX: 1 }}
                         viewport={{ once: true, amount: 0.6 }}
                         transition={{ duration: 0.8, delay: i * 0.025, ease: [0.16, 1, 0.3, 1] }}
-                        title={`${POSITION_LABEL[s.key]}: ${v}`}
+                        title={`${POSITION_LABEL[s.key]}: ${pct(v, n)} (${v})`}
                       />
                     );
                   })}
                 </span>
                 <span className="hidden items-center justify-end gap-1 font-mono text-[13px] text-muted tnum md:flex">
-                  {onPage}/{n}
+                  <span title={`${onPage} of ${n}`}>{pct(onPage, n)}</span>
                   <ArrowUpRight size={14} weight="bold" className="opacity-0 transition-opacity group-hover:opacity-100" />
                 </span>
               </button>

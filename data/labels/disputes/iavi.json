@@ -1,0 +1,92 @@
+{
+ "site_id": "iavi",
+ "disputes": {
+  "says_who": {
+   "question": "Does the homepage say who the organisation serves or works with?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "developing HIV bnAbs to prevent HIV acquisition in infants",
+      "valid": true,
+      "y": 2014,
+      "position": "lower"
+     },
+     {
+      "ref": "b29",
+      "quote": "support other scientific organizations to conduct their own clinical trials",
+      "valid": true,
+      "y": 2618,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_audience": {
+   "question": "Who does the homepage mainly address?",
+   "A": {
+    "value": "institutions",
+    "evidence": [
+     {
+      "ref": "b29",
+      "quote": "We also collaborate with and support other scientific organizations to conduct their own clinical trials",
+      "valid": true,
+      "y": 2618,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "value": "general",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "We are a global nonprofit biomedical research organization",
+      "valid": true,
+      "y": 555,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "first screen offers only an 'About us' button and an information menu (Our work, About, Media & resources), with no ask aimed at a particular group",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "smiling woman in a street scene in India with other women behind",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_other",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "young woman in a headscarf smiling and reaching toward the camera in a street, other women blurred behind; nothing marks her as a trial participant or vaccine recipient",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

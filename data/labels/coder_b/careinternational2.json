@@ -1,0 +1,95 @@
+{
+  "site_id": "careinternational2",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Humanitarian programme-delivery NGO: b16 says CARE is one of the world's leading humanitarian agencies delivering life-saving assistance when disaster strikes."},
+  "codes": {
+    "headline": {"value": "EL NIÑO IS HERE. WE NEED TO ACT NOW.", "evidence": [{"ref": "b7", "quote": "EL NIÑO IS HERE. WE NEED TO ACT NOW."}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "Help women and their families recover from crisis"},
+      {"ref": "b24", "quote": "people affected by the crisis in Ukraine"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "delivering life-saving assistance when disaster strikes"},
+      {"ref": "b24", "quote": "reached over 1.2 million people affected by the crisis in Ukraine with emergency aid"},
+      {"ref": "b43", "quote": "you can lend as little as £15 to fund a small business owner to grow their business"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b17", "quote": "Nepal Flash Floods Appeal"},
+      {"ref": "b24", "quote": "the crisis in Ukraine with emergency aid"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b25", "quote": "Our mission"},
+      {"ref": "b26", "quote": "CARE works around the world to save lives, defeat poverty and achieve social justice."}
+    ]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b7", "quote": "WE NEED TO ACT NOW."},
+      {"ref": "b8", "quote": "You can help women and their communities prepare before the worst impacts are felt"}
+    ]},
+    "claim_reach": {"present": true, "value": "reached over 1.2 million people affected by the crisis in Ukraine", "evidence": [
+      {"ref": "b24", "quote": "reached over 1.2 million people"},
+      {"ref": "b50", "quote": "58.7 Million people reached directly"}
+    ]},
+    "claim_places": {"present": true, "value": "121 countries", "evidence": [
+      {"ref": "b54", "quote": "121 countries"}
+    ]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b52", "quote": "1,469 projects"}
+    ]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "l10", "quote": "SEND A CARE PACKAGE TODAY"},
+      {"ref": "b18", "quote": "Donate now to help families recover from this crisis."}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "b35", "quote": "Sign up to stand with women across the world leading the fight to end poverty."},
+      {"ref": "l22", "quote": "Sign up for email updates"}
+    ]},
+    "primary_cta": {"value": "donate", "label": "SUPPORT EARLY ACTION", "evidence": [
+      {"ref": "l8", "quote": "SUPPORT EARLY ACTION"},
+      {"ref": "s0", "note": "orange filled hero button under the El Niño headline, left of the photo; target /get-involved/support-early-action/ under an appeal to help women prepare"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "l7", "quote": "DONATE"},
+      {"ref": "b8", "quote": "You can help women and their communities prepare"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i1", "note": "photo filling the right and centre of the hero under a purple gradient: women walking on a dusty track carrying bags of hygiene supplies"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i1", "note": "women carrying bundles of emergency hygiene supplies, presented as recipients of aid"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "photo of women carrying emergency hygiene supplies in the hero"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i5", "note": "Sudan appeal card: a woman holding a baby (visible in s1)"},
+      {"ref": "i6", "note": "Ukraine appeal card: a woman hugs a young girl"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A grid of four named emergency appeals (Nepal, Gaza-Lebanon, Sudan, Ukraine) forms the core of the page; each card pairs a crisis figure with a donate line.",
+    "Giving is packaged as products: a seasonal 'Christmas CARE Package' and a gift in a Will, each with its own section and button.",
+    "A peer-lending product (Lendwithcare, lend from £15 and recycle the loan) is offered as a supporter option; the codebook has no code for loans or investment asks.",
+    "The hero button 'Support early action' goes to an on-site page (/get-involved/support-early-action/), not a donation form; coded donate because the hero copy is an appeal to help, but the target is ambiguous.",
+    "A women-and-girls gender lens runs through the hero, the mission block and the newsletter pitch."
+  ]
+}

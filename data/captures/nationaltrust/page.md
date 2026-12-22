@@ -6,9 +6,10 @@
 - meta description: Join the National Trust for Jersey in protecting the island’s unique landscapes, wildlife, and historic buildings for future generations.
 - html lang: en
 - page height: 6854 px (first screen is y < 900)
-- captured: 2026-12-22T00:01:15+00:00
+- captured: 2026-12-22T04:03:16+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 8 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
+- 2 text blocks or links were inside collapsed panels or clipped containers (not visible without clicking) and are omitted
 
 ## Segments (screenshots in data/raw/nationaltrust/seg/)
 
@@ -89,28 +90,28 @@ b61 | y=5236 | 16px main ->l25 | Learn more
 b62 | y=5358 | 16px main ->l26 | See all our properties for hire
 b63 | y=5550 | 40px main | Lots of ways to be involved
 b64 | y=5545 | 20px main | Enjoying Jersey has never been easier or more rewarding. Find out what's happening and discover the places you can visit.
-b65 | y=6031 | 16px main ->l29 | Conservation Projects
-b66 | y=6031 | 16px main ->l31 | Volunteering
-b67 | y=6031 | 16px main ->l33 | Outdoor Education
-b68 | y=6031 | 16px main ->l35 | Events
+b65 | y=6031 | 16px main ->l28 | Conservation Projects
+b66 | y=6031 | 16px main ->l30 | Volunteering
+b67 | y=6031 | 16px main ->l32 | Outdoor Education
+b68 | y=6031 | 16px main ->l34 | Events
 b69 | y=6321 | 16px footer | Get in touch with the Trust
-b70 | y=6379 | 14px footer ->l39 | 01534 483193
-b71 | y=6435 | 14px footer ->l40 | enquiries@nationaltrust.je
+b70 | y=6379 | 14px footer ->l37 | 01534 483193
+b71 | y=6435 | 14px footer ->l38 | enquiries@nationaltrust.je
 b72 | y=6490 | 14px footer | The Elms, La Chève Rue, St Mary, Jersey, JE3 3EN
 b73 | y=6319 | 16px footer | Support Us
-b74 | y=6368 | 14px footer ->l41 | Donations
-b75 | y=6415 | 14px footer ->l42 | Memberships
-b76 | y=6461 | 14px footer ->l43 | Corporate Memberships
-b77 | y=6507 | 14px footer ->l44 | Volunteering
-b78 | y=6554 | 14px footer ->l45 | Join the Team
-b79 | y=6600 | 14px footer ->l46 | Gift in Your Will
-b80 | y=6647 | 14px footer ->l47 | Fundraising
+b74 | y=6368 | 14px footer ->l39 | Donations
+b75 | y=6415 | 14px footer ->l40 | Memberships
+b76 | y=6461 | 14px footer ->l41 | Corporate Memberships
+b77 | y=6507 | 14px footer ->l42 | Volunteering
+b78 | y=6554 | 14px footer ->l43 | Join the Team
+b79 | y=6600 | 14px footer ->l44 | Gift in Your Will
+b80 | y=6647 | 14px footer ->l45 | Fundraising
 b81 | y=6319 | 16px footer | Get Involved
-b82 | y=6368 | 14px footer ->l48 | Places to visit
-b83 | y=6415 | 14px footer ->l49 | Events
-b84 | y=6461 | 14px footer ->l50 | Outdoor Education
+b82 | y=6368 | 14px footer ->l46 | Places to visit
+b83 | y=6415 | 14px footer ->l47 | Events
+b84 | y=6461 | 14px footer ->l48 | Outdoor Education
 b85 | y=6758 | 16px footer | Copyright © 2026|All Rights Reserved|Terms & Conditions|Privacy Policy|
-b86 | y=6758 | 16px footer ->l53 | Site by Webreality
+b86 | y=6758 | 16px footer ->l51 | Site by Webreality
 
 ## Links and buttons
 
@@ -147,36 +148,34 @@ l23 | y=5220 | link | Learn more -> /stay-hire/properties-for-hire/le-catel-fort
 l24 | y=5220 | link | Learn more -> /stay-hire/properties-for-hire/morel-farm-the-farmhouse/
 l25 | y=5220 | link | Learn more -> /stay-hire/properties-for-hire/le-don-hilton/
 l26 | y=5338 | link | See all our properties for hire -> /stay-hire/properties-for-hire/
-l27 | y=5686 | link | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing -> /things-to-do/events/
-l28 | y=5686 | link | North Coast Headland -> /our-work/conservation-projects/
-l29 | y=6031 | link | Conservation Projects -> /our-work/conservation-projects/
-l30 | y=5686 | link | Ava 16 NST Srgb 2889 -> /support-us/volunteering/
-l31 | y=6031 | link | Volunteering -> /support-us/volunteering/
-l32 | y=5686 | link | Group of children and a teacher looking at a net while rockpooling -> /things-to-do/outdoor-education/
-l33 | y=6031 | link | Outdoor Education -> /things-to-do/outdoor-education/
-l34 | y=5686 | link | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing -> /things-to-do/events/
-l35 | y=6031 | link | Events -> /things-to-do/events/
-l36 | y=5686 | link | North Coast Headland -> /our-work/conservation-projects/
-l37 | y=6101 | button | Previous slide
-l38 | y=6101 | button | Next slide
+l27 | y=5686 | link | North Coast Headland -> /our-work/conservation-projects/
+l28 | y=6031 | link | Conservation Projects -> /our-work/conservation-projects/
+l29 | y=5686 | link | Ava 16 NST Srgb 2889 -> /support-us/volunteering/
+l30 | y=6031 | link | Volunteering -> /support-us/volunteering/
+l31 | y=5686 | link | Group of children and a teacher looking at a net while rockpooling -> /things-to-do/outdoor-education/
+l32 | y=6031 | link | Outdoor Education -> /things-to-do/outdoor-education/
+l33 | y=5686 | link | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing -> /things-to-do/events/
+l34 | y=6031 | link | Events -> /things-to-do/events/
+l35 | y=6101 | button | Previous slide
+l36 | y=6101 | button | Next slide
 
 ### footer
 
-l39 | y=6377 | link | 01534 483193 -> tel:
-l40 | y=6433 | link | enquiries@nationaltrust.je -> mailto:
-l41 | y=6368 | link | Donations -> /support-us/donations/
-l42 | y=6415 | link | Memberships -> /support-us/memberships/
-l43 | y=6461 | link | Corporate Memberships -> /support-us/corporate-memberships/
-l44 | y=6507 | link | Volunteering -> /support-us/volunteering/
-l45 | y=6554 | link | Join the Team -> /support-us/join-the-team/
-l46 | y=6600 | link | Gift in Your Will -> /support-us/gift-in-your-will/
-l47 | y=6647 | link | Fundraising -> /support-us/fundraising/
-l48 | y=6368 | link | Places to visit -> /things-to-do/places-to-visit/
-l49 | y=6415 | link | Events -> /things-to-do/events/
-l50 | y=6461 | link | Outdoor Education -> /things-to-do/outdoor-education/
-l51 | y=6758 | link | Terms & Conditions -> /terms-conditions/
-l52 | y=6758 | link | Privacy Policy -> /privacy-policy/
-l53 | y=6756 | link | Site by Webreality -> webreality.co.uk
+l37 | y=6377 | link | 01534 483193 -> tel:
+l38 | y=6433 | link | enquiries@nationaltrust.je -> mailto:
+l39 | y=6368 | link | Donations -> /support-us/donations/
+l40 | y=6415 | link | Memberships -> /support-us/memberships/
+l41 | y=6461 | link | Corporate Memberships -> /support-us/corporate-memberships/
+l42 | y=6507 | link | Volunteering -> /support-us/volunteering/
+l43 | y=6554 | link | Join the Team -> /support-us/join-the-team/
+l44 | y=6600 | link | Gift in Your Will -> /support-us/gift-in-your-will/
+l45 | y=6647 | link | Fundraising -> /support-us/fundraising/
+l46 | y=6368 | link | Places to visit -> /things-to-do/places-to-visit/
+l47 | y=6415 | link | Events -> /things-to-do/events/
+l48 | y=6461 | link | Outdoor Education -> /things-to-do/outdoor-education/
+l49 | y=6758 | link | Terms & Conditions -> /terms-conditions/
+l50 | y=6758 | link | Privacy Policy -> /privacy-policy/
+l51 | y=6756 | link | Site by Webreality -> webreality.co.uk
 
 ## Images
 
@@ -194,10 +193,8 @@ i9 | y=3639 | 555x555 | main img | Image (23) | image-23.jpg
 i10 | y=4595 | 436x436 | main img | Sponsorship Logo | alice-jonny.webp
 i11 | y=4595 | 436x436 | main img | Sponsorship Logo | morel-farm-main.webp
 i12 | y=4595 | 436x436 | main img | Sponsorship Logo | le-don-hilton.jpg
-i13 | y=5686 | 321x321 | main img ->l27 | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing | jersey-music-festival.webp
-i14 | y=5686 | 321x321 | main img ->l28 | North Coast Headland | north-coast-headland.jpg
-i15 | y=5686 | 321x321 | main img ->l30 | Ava 16 NST Srgb 2889 | ava_16_nst_srgb_2889.jpg
-i16 | y=5686 | 321x321 | main img ->l32 | Group of children and a teacher looking at a net while rockpooling | rockpool-ramble.jpg
-i17 | y=5686 | 321x321 | main img ->l34 | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing | jersey-music-festival.webp
-i18 | y=5686 | 321x321 | main img ->l36 | North Coast Headland | north-coast-headland.jpg
-i19 | y=557 | 1440x648 | main background | (no alt) | 1055.jpg
+i13 | y=5686 | 321x321 | main img ->l27 | North Coast Headland | north-coast-headland.jpg
+i14 | y=5686 | 321x321 | main img ->l29 | Ava 16 NST Srgb 2889 | ava_16_nst_srgb_2889.jpg
+i15 | y=5686 | 321x321 | main img ->l31 | Group of children and a teacher looking at a net while rockpooling | rockpool-ramble.jpg
+i16 | y=5686 | 321x321 | main img ->l33 | Sunset Concerts Jersey - sun sets over a crowd gathered in a woodland clearing | jersey-music-festival.webp
+i17 | y=557 | 1440x648 | main background | (no alt) | 1055.jpg

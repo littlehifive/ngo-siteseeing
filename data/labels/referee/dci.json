@@ -1,14 +1,26 @@
 {
  "site_id": "dci",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
-  "says_who": {
+  "headline": {
    "choice": "B",
-   "reason": "b62 names 'aspiring performer[s] ready to take your place on some of the world's largest stages' as people DCI works with, a group defined by its situation and backed by the Audition/Perform links l52-l53."
+   "reason": "b5 'Drum Corps International' at 32px is the largest first-screen text; b18 is a 22px carousel card and b22 'Upcoming Events' is a bare section label."
   },
   "says_what": {
    "choice": "B",
-   "reason": "The page states that DCI runs a competition tour and championship: b29 '2027 DCI Tour Schedule', b58 'DCI World Championship Prelims', the Upcoming Events listings and b62 'volunteer at one of our events'."
+   "reason": "b49 'DCI World Championship Prelims' and b50 'Watch Live' are event and link labels, not a statement of what the organisation does."
+  },
+  "lead_frame": {
+   "choice": "B",
+   "reason": "Headline b5 with b6 'Marching Music's Major League' is a name and slogan, so identity."
+  },
+  "hero_media": {
+   "choice": "B",
+   "reason": "s0 is dominated by the full-width aerial photo (i30); the news cards on it are a small strip, so photo."
+  },
+  "hero_subject": {
+   "choice": "A",
+   "reason": "s0 shows performers in formation on a field, people with no role as recipients of the organisation's work, so people_other."
   }
  }
 }

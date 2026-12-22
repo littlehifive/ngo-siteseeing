@@ -1,239 +1,50 @@
 {
- "site_id": "advocacyforum",
- "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
- "scope": {
-  "in_scope": true,
-  "reason": "Human rights advocacy and legal aid NGO in Nepal: b24 and b26 say it promotes rule of law and gives free legal aid to detainees and victims."
- },
- "codes": {
-  "headline": {
-   "value": "Transitional Justice Timeline 2006-2026",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Transitional Justice Timeline 2006-2026"
-    }
-   ]
+  "site_id": "advocacyforum",
+  "coder": "coder_a",
+  "model": "Claude Sonnet",
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Human rights advocacy and legal-aid NGO in Nepal: b24 says it promotes the rule of law and b26 says it provides free legal aid to detainees and victims."},
+  "codes": {
+    "headline": {"value": "Transitional Justice Timeline 2006-2026", "evidence": [{"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b26", "quote": "detainees and victims of human rights violations"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b26", "quote": "We provide free legal aid and counseling to detainees"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b24", "quote": "international human rights standards in Nepal"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [{"ref": "b12", "quote": "Transitional Justice Timeline 2006-2026"}, {"ref": "b10", "quote": "Tracing Nepal's Journey Towards Truth, Justice and Accountability"}]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "in 20 districts of Nepal", "evidence": [{"ref": "b94", "quote": "in 20 districts of Nepal"}]},
+    "claim_age": {"present": true, "value": "Since its establishment in 2001", "evidence": [{"ref": "b24", "quote": "Since its establishment in 2001"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": true, "evidence": [{"ref": "b73", "quote": "On 6 June 2004, Krishna Prasad Adhikari"}, {"ref": "b71", "quote": "Sunil Rajbanshi was a Maoist activist."}]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l9", "quote": "Donate"}, {"ref": "b32", "quote": "Please make a donation to help us defend human rights."}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "Read More", "evidence": [{"ref": "b14", "quote": "Read More"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b24", "quote": "Advocacy Forum (AF) is a leading non-profit"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "hero slider with left and right arrows and seven dots under the slide text"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "s0", "note": "watercolour illustration of mourners at a memorial, scales of justice and a winding path with a family"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "news photo of a group holding a banner"}, {"ref": "i7", "note": "portrait photo of Krishna Adhikari in the case carousel"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
-  "says_who": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "detainees and victims of human rights violations"
-    }
-   ]
-  },
-  "says_what": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b26",
-     "quote": "We provide free legal aid and counseling"
-    }
-   ]
-  },
-  "says_where": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b24",
-     "quote": "human rights standards in Nepal"
-    }
-   ]
-  },
-  "mission_statement": {
-   "present": false,
-   "evidence": []
-  },
-  "lead_frame": {
-   "value": "news",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Transitional Justice Timeline 2006-2026"
-    },
-    {
-     "ref": "b10",
-     "quote": "Tracing Nepal's Journey Towards Truth, Justice and Accountability"
-    }
-   ]
-  },
-  "claim_reach": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_places": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b96",
-     "quote": "20 districts of Nepal"
-    }
-   ],
-   "value": "20 districts of Nepal"
-  },
-  "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b24",
-     "quote": "Since its establishment in 2001"
-    }
-   ]
-  },
-  "claim_money": {
-   "present": false,
-   "evidence": []
-  },
-  "claim_org_people": {
-   "present": false,
-   "evidence": []
-  },
-  "outcome_claim": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_story": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b71",
-     "quote": "Sunil Rajbanshi"
-    },
-    {
-     "ref": "b73",
-     "quote": "Krishna Adhikari"
-    }
-   ]
-  },
-  "ev_activity_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_outcome_numbers": {
-   "present": false,
-   "evidence": []
-  },
-  "ev_external": {
-   "present": false,
-   "evidence": []
-  },
-  "partner_logos": {
-   "present": false,
-   "evidence": []
-  },
-  "ratings_awards": {
-   "present": false,
-   "evidence": []
-  },
-  "press": {
-   "present": false,
-   "evidence": []
-  },
-  "endorsement": {
-   "present": false,
-   "evidence": []
-  },
-  "donate_ask": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "l9",
-     "quote": "Donate"
-    }
-   ]
-  },
-  "ask_action": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_volunteer": {
-   "present": false,
-   "evidence": []
-  },
-  "ask_newsletter": {
-   "present": false,
-   "evidence": []
-  },
-  "primary_cta": {
-   "value": "learn",
-   "label": "Read More",
-   "evidence": [
-    {
-     "ref": "b14",
-     "quote": "Read More"
-    }
-   ]
-  },
-  "primary_audience": {
-   "value": "general",
-   "evidence": [
-    {
-     "ref": "b24",
-     "quote": "human rights advocacy"
-    }
-   ]
-  },
-  "financials": {
-   "present": false,
-   "evidence": []
-  },
-  "annual_report": {
-   "present": false,
-   "evidence": []
-  },
-  "leadership": {
-   "present": false,
-   "evidence": []
-  },
-  "hero_media": {
-   "value": "carousel",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "hero slide with left/right arrows and seven dots"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "graphic",
-   "evidence": [
-    {
-     "ref": "i2",
-     "note": "painted illustration of mourners at a memorial, scales of justice and a winding path"
-    }
-   ]
-  },
-  "people_pictured": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "i3",
-     "note": "group photo of people holding a banner"
-    },
-    {
-     "ref": "i4",
-     "note": "man lighting a lamp at a workshop"
-    }
-   ]
-  },
-  "children_pictured": {
-   "present": false,
-   "evidence": []
-  },
-  "beneficiary_voice": {
-   "present": false,
-   "evidence": []
-  }
- },
- "observations": [
-  "Hero is an illustrated slide for a transitional-justice timeline publication, not a photo.",
-  "Case Updates carousel shows named victims of killings and disappearances with short case narratives and portraits.",
-  "Statements section lists dated press statements and joint statements as a main content block.",
-  "Publications grid by theme (impunity, torture, UN submissions) shows the organisation presents itself through documentation.",
-  "A tabbed Initiatives block lists the international bodies and NGOs it reports cases to (Amnesty, HRW, UN rapporteurs), which could count as a credibility signal not in the codebook."
- ]
+  "observations": [
+    "The hero is a carousel led by a transitional-justice timeline, drawn as an illustration, and the site's identity is a rights-and-accountability archive.",
+    "A Case Updates carousel presents individual victims of killings and disappearances with photos; these are legal cases, not appeals.",
+    "Large share of the page is documents: statements, publications by theme, UN submissions. The audience is closer to rights bodies and practitioners than to donors.",
+    "Donation is offered but low-key: menu button and a full-width orange panel near the bottom.",
+    "The news teasers show juvenile-justice work with groups of young people whose ages are unclear; children_pictured coded false."
+  ]
 }

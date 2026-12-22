@@ -2,254 +2,48 @@
   "site_id": "ngosafety",
   "coder": "coder_a",
   "model": "Claude Sonnet",
-  "codebook_version": "0.2",
-  "scope": {
-    "in_scope": true,
-    "reason": "Humanitarian-support NGO: b6-b9 'An international NGO dedicated to humanitarian safety. We provide support to NGOs operating in insecure and conflict affected countries.'"
-  },
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Donor-funded international NGO providing safety data, analysis and training to other NGOs: b9 'We provide support to NGOs operating in insecure and conflict affected countries.'"},
   "codes": {
-    "headline": {
-      "value": "An international NGO dedicated to humanitarian safety.",
-      "evidence": [
-        {
-          "ref": "b6",
-          "quote": "An international"
-        }
-      ]
-    },
-    "says_who": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b9",
-          "quote": "NGOs operating in insecure and conflict affected countries"
-        }
-      ]
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b22",
-          "quote": "provides consolidated data on security incidents affecting the humanitarian sector"
-        }
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b46",
-          "quote": "How NGOs in Dadaab continue reaching refugee communities as funding falls"
-        }
-      ]
-    },
-    "mission_statement": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b11",
-          "quote": "our mission is simple: to save lives."
-        }
-      ]
-    },
-    "claim_reach": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_places": {
-      "present": true,
-      "value": "29 Countries we work in",
-      "evidence": [
-        {
-          "ref": "b14",
-          "quote": "29"
-        },
-        {
-          "ref": "b15",
-          "quote": "Countries we work in"
-        }
-      ]
-    },
-    "claim_age": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b57",
-          "quote": "registered 17 January 2019"
-        }
-      ]
-    },
-    "claim_money": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_org_people": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b18",
-          "quote": "1,307"
-        },
-        {
-          "ref": "b19",
-          "quote": "INSO staff in the field"
-        }
-      ]
-    },
-    "outcome_claim": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l9",
-          "quote": "Our impact"
-        },
-        {
-          "ref": "b43",
-          "quote": "How INSO Training Helped Recover Seized Medicines"
-        }
-      ]
-    },
-    "ev_story": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_activity_numbers": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_outcome_numbers": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_external": {
-      "present": false,
-      "evidence": []
-    },
-    "partner_logos": {
-      "present": false,
-      "evidence": []
-    },
-    "ratings_awards": {
-      "present": false,
-      "evidence": []
-    },
-    "press": {
-      "present": false,
-      "evidence": []
-    },
-    "endorsement": {
-      "present": false,
-      "evidence": []
-    },
-    "donate_ask": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_action": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_volunteer": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_newsletter": {
-      "present": false,
-      "evidence": []
-    },
-    "financials": {
-      "present": false,
-      "evidence": []
-    },
-    "annual_report": {
-      "present": false,
-      "evidence": []
-    },
-    "leadership": {
-      "present": false,
-      "evidence": []
-    },
-    "people_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "i8",
-          "note": "hero photo of villagers and a vehicle in the background"
-        },
-        {
-          "ref": "i4",
-          "note": "women smiling at a training session"
-        }
-      ]
-    },
-    "children_pictured": {
-      "present": false,
-      "evidence": []
-    },
-    "beneficiary_voice": {
-      "present": false,
-      "evidence": []
-    },
-    "lead_frame": {
-      "value": "identity",
-      "evidence": [
-        {
-          "ref": "b6",
-          "quote": "An international"
-        },
-        {
-          "ref": "b9",
-          "quote": "We provide support to NGOs operating in insecure and conflict affected countries."
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "learn",
-      "label": "Discover who we are",
-      "evidence": [
-        {
-          "ref": "b10",
-          "quote": "Discover who we are"
-        },
-        {
-          "ref": "s0",
-          "note": "text link with arrow under the hero paragraph, bottom left"
-        }
-      ]
-    },
-    "primary_audience": {
-      "value": "institutions",
-      "evidence": [
-        {
-          "ref": "b9",
-          "quote": "We provide support to NGOs operating in insecure and conflict affected countries."
-        }
-      ]
-    },
-    "hero_media": {
-      "value": "photo",
-      "evidence": [
-        {
-          "ref": "s0",
-          "note": "darkened black-and-white photo of a dirt road with a white 4x4 vehicle and passers-by"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "place",
-      "evidence": [
-        {
-          "ref": "i8",
-          "note": "road scene in a village with a vehicle, people small and incidental"
-        }
-      ]
-    }
+    "headline": {"value": "An international NGO dedicated to humanitarian safety.", "evidence": [{"ref": "b6", "quote": "An international NGO dedicated to humanitarian safety."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b9", "quote": "NGOs operating in insecure and conflict affected countries"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b22", "quote": "provides consolidated data on security incidents affecting the humanitarian sector"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b46", "quote": "How NGOs in Dadaab continue reaching refugee communities as funding falls"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b11", "quote": "Founded on humanitarian principles, our mission is simple: to save lives."}]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b6", "quote": "An international NGO dedicated to humanitarian safety."}]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": true, "value": "29 Countries we work in", "evidence": [{"ref": "b14", "quote": "29"}, {"ref": "b15", "quote": "Countries we work in"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b57", "quote": "registered 17 January 2019"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b16", "quote": "1,548"}, {"ref": "b18", "quote": "1,307"}]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b13", "quote": "Our impact"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": false, "evidence": []},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "Discover who we are", "evidence": [{"ref": "b10", "quote": "Discover who we are"}]},
+    "primary_audience": {"value": "institutions", "evidence": [{"ref": "b9", "quote": "We provide support to NGOs"}, {"ref": "b3", "quote": "Partner support"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "s0", "note": "full-bleed darkened photo of a village road with a white UN-style 4x4 and bystanders"}]},
+    "hero_subject": {"value": "place", "evidence": [{"ref": "s0", "note": "dirt road, trees and a vehicle; people small and incidental"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "a standing woman and bystanders in the hero photo"}]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "'1,548 NGOs we serve' is a headline scale number, but the codebook counts only people for claim_reach; here the clients are organisations.",
-    "Two data dashboards (humanitarian incidents and conflict trends) are promoted as products with screenshots; the offer is data and analysis for other NGOs.",
-    "No donation ask anywhere; the audience is NGOs and funders, with careers promoted instead.",
-    "Registration is stated as the Dutch ANBI non-profit foundation, with a link to an ANBI page and a separate 'Our funding' link."
+    "Service organisation whose clients are other NGOs: stats count 'NGOs we serve' and staff, not people reached.",
+    "Two product-like data dashboards (humanitarian, conflict) are promoted as full-width sections with screenshots, a pattern more typical of research or data bodies.",
+    "Footer has portal sign-in buttons for members (CHDC, partner portal) and a mobile app download.",
+    "No donation ask at all; careers is framed as 'more than a job, it's a mission'."
   ]
 }

@@ -1,26 +1,22 @@
 {
  "site_id": "bothends",
- "model": "Claude Opus",
+ "model": "Claude Sonnet",
  "decisions": {
   "says_who": {
    "choice": "B",
-   "reason": "b11 'We strengthen and connect civil society actors globally' names a group defined by its role that excludes most people, as the group the organisation works with."
+   "reason": "b11 'civil society actors' and 500 partner organisations name a kind of organisation served."
   },
-  "says_what": {
+  "hero_media": {
    "choice": "B",
-   "reason": "b11 'strengthen and connect civil society actors' is an abstract aim like 'empowering communities'; no concrete activity or intervention is stated on the page."
-  },
-  "ratings_awards": {
-   "choice": "B",
-   "reason": "i23 (ISO 9001) and i24 (Partos 9001) are assessed third-party quality certification seals in the footer, not regulator registrations like ANBI (i25)."
-  },
-  "primary_audience": {
-   "choice": "B",
-   "reason": "Below a mission paragraph the page is dossiers, a newsletter and a news/blog/publications feed (b22) with no ask aimed at funders or partners, so it is news and information for a general audience."
+   "reason": "s0: banner y90-340 is about a quarter of the first screen, so text."
   },
   "hero_subject": {
+   "choice": "A",
+   "reason": "i4: seated group at a meeting with no clear role, so other people."
+  },
+  "children_pictured": {
    "choice": "B",
-   "reason": "s0/i4 shows some thirty adults gathered in a meeting under a tree, with no individual focus or caption framing them as recipients, which fits 'groups gathering'."
+   "reason": "i7: two boys beside a solar panel are visible at the bottom of s0."
   }
  }
 }

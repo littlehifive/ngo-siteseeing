@@ -6,7 +6,7 @@
 - meta description: The Wildlife Conservation Society (WCS) protects wildlife and wild places worldwide. Discover our global conservation work and how you can get involved today.
 - html lang: en
 - page height: 4253 px (first screen is y < 900)
-- captured: 2026-12-22T00:09:55+00:00
+- captured: 2026-12-22T04:10:17+00:00
 - 17 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/wcs/seg/)

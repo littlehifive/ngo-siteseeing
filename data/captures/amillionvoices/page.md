@@ -5,7 +5,7 @@
 - title: It only takes one voice to disrupt silence
 - html lang: en-US
 - page height: 1901 px (first screen is y < 900)
-- captured: 2026-12-21T23:51:01+00:00
+- captured: 2026-12-22T03:54:56+00:00
 - 2 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/amillionvoices/seg/)
@@ -94,9 +94,9 @@ l26 | y=1844 | link | linkedin -> linkedin.com/company/3312709
 Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=0 | 1440x640 | main img | (no alt) | AMV-slider_v6_Fotor.jpg
-i2 | y=1043 | 360x240 | main img | (no alt) | 14-768x512.jpg
-i3 | y=1043 | 360x240 | main img | (no alt) | 11-768x512.jpg
-i4 | y=1043 | 360x240 | main img | (no alt) | livelihood_2-768x512.jpg
-i5 | y=1043 | 360x240 | main img | (no alt) | 15-768x512.jpg
+i2 | y=1043 | 360x240 | main img | (no alt) | 14-1024x683.jpg
+i3 | y=1043 | 360x240 | main img | (no alt) | 11-1024x683.jpg
+i4 | y=1043 | 360x240 | main img | (no alt) | livelihood_2.jpg
+i5 | y=1043 | 360x240 | main img | (no alt) | 15-1024x683.jpg
 i6 | y=0 | 1440x640 | main background | (no alt) | loading.gif
 i7 | y=1284 | 1440x617 | main background | (no alt) | 

@@ -1,14 +1,18 @@
 {
- "site_id": "spark",
- "model": "Claude Sonnet",
- "decisions": {
-  "primary_cta": {
-   "choice": "A",
-   "reason": "s0 hero has only a play button on the video, which is a watch action and so learn."
-  },
-  "beneficiary_voice": {
-   "choice": "A",
-   "reason": "b33 quoted headline in the featured story of Shahd Al Sharif (b31, b34), a course participant, reads as her own words."
+  "site_id": "spark",
+  "model": "Claude Haiku",
+  "decisions": {
+    "primary_audience": {
+      "choice": "A",
+      "reason": "The 990 'Local Partners Supported' stat (b18-b19) and the steering committee news (b25) are the institutional content on the first screen; the headline is about jobs, so this is a close call."
+    },
+    "leadership": {
+      "choice": "A",
+      "reason": "The label 'Organisation' (l33) is not a close variant of a leadership label, even though its target /management/ suggests leadership."
+    },
+    "hero_subject": {
+      "choice": "A",
+      "reason": "i11 shows a man in a suit and sunglasses with no role or activity visible, so he is a person with no clear role (people_other)."
+    }
   }
- }
 }

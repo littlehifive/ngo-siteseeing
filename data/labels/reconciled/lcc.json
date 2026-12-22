@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Advocacy NGO: b14 says it identifies dangerous places for cycling and b29 says it campaigns to push TfL and councils to expand cycle networks."
+   "reason": "Advocacy charity: b13 'Fix London's danger hotspots' and petition calls to improve cycling safety.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Advocacy charity: b13 'Fix London's danger hotspots' and petition cards (b29, b32), with b98 'Registered Charity No: 1115789'; it has members but is a campaign group, not a professional body or union."
+   "reason": "Advocacy charity: b29 and b32 show it campaigns to push TfL, councils and the police on safer cycling in London.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -99,6 +101,20 @@
        "h": 70
       },
       "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "fatal collisions involving people cycling and HGVs in London",
+      "valid": true,
+      "kind": "text",
+      "y": 4815,
+      "box": {
+       "x": 441,
+       "y": 4815,
+       "w": 261,
+       "h": 94
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -135,7 +151,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "We've identified the most dangerous places for cycling in London",
+      "quote": "We've identified the most dangerous places for cycling in London.",
       "valid": true,
       "kind": "text",
       "y": 544,
@@ -160,20 +176,6 @@
        "h": 70
       },
       "position": "lower"
-     },
-     {
-      "ref": "b23",
-      "quote": "get free legal advice, third party insurance",
-      "valid": true,
-      "kind": "text",
-      "y": 2573,
-      "box": {
-       "x": 567,
-       "y": 2573,
-       "w": 291,
-       "h": 70
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -189,7 +191,7 @@
     "evidence": [
      {
       "ref": "b13",
-      "quote": "Fix London's danger hotspots",
+      "quote": "London's danger hotspots",
       "valid": true,
       "kind": "text",
       "y": 374,
@@ -209,16 +211,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "London",
+      "ref": "b14",
+      "quote": "the most dangerous places for cycling in London",
       "valid": true,
       "kind": "text",
-      "y": 374,
+      "y": 544,
       "box": {
        "x": 250,
-       "y": 374,
-       "w": 461,
-       "h": 148
+       "y": 544,
+       "w": 505,
+       "h": 46
       },
       "position": "first_screen"
      }
@@ -252,35 +254,21 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "Fix London's danger hotspots",
+      "ref": "b14",
+      "quote": "Urgent action is needed to save lives.",
       "valid": true,
       "kind": "text",
-      "y": 374,
+      "y": 544,
       "box": {
        "x": 250,
-       "y": 374,
-       "w": 461,
-       "h": 148
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l14",
-      "quote": "ADD YOUR NAME",
-      "valid": true,
-      "kind": "link",
-      "y": 621,
-      "box": {
-       "x": 250,
-       "y": 621,
-       "w": 311,
-       "h": 66
+       "y": 544,
+       "w": 505,
+       "h": 46
       },
       "position": "first_screen"
      }
     ],
-    "value": "ask"
+    "value": "problem"
    },
    "coder_b": {
     "type": "category",
@@ -300,24 +288,23 @@
       "position": "first_screen"
      },
      {
-      "ref": "l14",
-      "quote": "ADD YOUR NAME",
+      "ref": "b15",
+      "quote": "Add your name",
       "valid": true,
-      "kind": "link",
-      "y": 621,
+      "kind": "text",
+      "y": 637,
       "box": {
-       "x": 250,
-       "y": 621,
-       "w": 311,
-       "h": 66
+       "x": 282,
+       "y": 637,
+       "w": 205,
+       "h": 33
       },
       "position": "first_screen"
      }
     ],
     "value": "ask"
    },
-   "status": "agreed",
-   "value": "ask"
+   "status": "dispute"
   },
   "claim_reach": {
    "coder_a": {
@@ -429,20 +416,6 @@
        "h": 70
       },
       "position": "lower"
-     },
-     {
-      "ref": "b38",
-      "quote": "the support of our 12,000 members",
-      "valid": true,
-      "kind": "text",
-      "y": 3932,
-      "box": {
-       "x": 673,
-       "y": 3932,
-       "w": 571,
-       "h": 78
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -457,6 +430,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b44",
+      "quote": "Our new standards for lorry design saw a 62% reduction in fatal collisions",
+      "valid": true,
+      "kind": "text",
+      "y": 4815,
+      "box": {
+       "x": 441,
+       "y": 4815,
+       "w": 261,
+       "h": 94
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b42",
       "quote": "Sadiq Khan pledged to our campaign",
       "valid": true,
@@ -466,20 +453,6 @@
        "x": 148,
        "y": 4815,
        "w": 250,
-       "h": 94
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b44",
-      "quote": "62% reduction in fatal collisions",
-      "valid": true,
-      "kind": "text",
-      "y": 4815,
-      "box": {
-       "x": 441,
-       "y": 4815,
-       "w": 261,
        "h": 94
       },
       "position": "lower"
@@ -515,20 +488,6 @@
        "x": 739,
        "y": 4815,
        "w": 260,
-       "h": 94
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b42",
-      "quote": "Sadiq Khan pledged to our campaign, putting £30million into London's first safe cycle lanes",
-      "valid": true,
-      "kind": "text",
-      "y": 4815,
-      "box": {
-       "x": 148,
-       "y": 4815,
-       "w": 250,
        "h": 94
       },
       "position": "lower"
@@ -581,7 +540,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "62% reduction in fatal collisions",
+      "quote": "62% reduction in fatal collisions involving people cycling and HGVs",
       "valid": true,
       "kind": "text",
       "y": 4815,
@@ -602,7 +561,7 @@
     "evidence": [
      {
       "ref": "b44",
-      "quote": "62% reduction in fatal collisions",
+      "quote": "62% reduction in fatal collisions involving people cycling and HGVs in London",
       "valid": true,
       "kind": "text",
       "y": 4815,
@@ -642,19 +601,63 @@
   "partner_logos": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "Osbornes Law logo, presented as LCC's legal partner",
+      "valid": true,
+      "kind": "image",
+      "y": 6011,
+      "box": {
+       "x": 545,
+       "y": 6011,
+       "w": 350,
+       "h": 87
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "i12",
+      "note": "Osbornes Law logo on a red band introduced as 'Our legal partner'",
+      "valid": true,
+      "kind": "image",
+      "y": 6011,
+      "box": {
+       "x": 545,
+       "y": 6011,
+       "w": 350,
+       "h": 87
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b52",
+      "quote": "Our legal partner Osbornes Law",
+      "valid": true,
+      "kind": "text",
+      "y": 6129,
+      "box": {
+       "x": 354,
+       "y": 6129,
+       "w": 733,
+       "h": 51
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "lower"
   },
   "ratings_awards": {
    "coder_a": {
@@ -771,27 +774,6 @@
        "h": 66
       },
       "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "l14",
-      "quote": "ADD YOUR NAME",
-      "valid": true,
-      "kind": "link",
-      "y": 621,
-      "box": {
-       "x": 250,
-       "y": 621,
-       "w": 311,
-       "h": 66
-      },
-      "position": "first_screen"
      },
      {
       "ref": "l21",
@@ -811,33 +793,47 @@
     "present": true,
     "position": "first_screen"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "first_screen"
-  },
-  "ask_volunteer": {
-   "coder_a": {
+   "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "BECOME A VOLUNTEER",
+      "ref": "b15",
+      "quote": "Add your name",
       "valid": true,
       "kind": "text",
-      "y": 2689,
+      "y": 637,
       "box": {
-       "x": 991,
-       "y": 2689,
-       "w": 204,
+       "x": 282,
+       "y": 637,
+       "w": 205,
+       "h": 33
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b33",
+      "quote": "SIGN THE PETITION",
+      "valid": true,
+      "kind": "text",
+      "y": 3232,
+      "box": {
+       "x": 595,
+       "y": 3232,
+       "w": 170,
        "h": 24
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
-   "coder_b": {
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_volunteer": {
+   "coder_a": {
     "type": "presence",
     "evidence": [
      {
@@ -867,18 +863,39 @@
        "h": 54
       },
       "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b25",
+      "quote": "Start volunteering",
+      "valid": true,
+      "kind": "text",
+      "y": 2518,
+      "box": {
+       "x": 963,
+       "y": 2518,
+       "w": 207,
+       "h": 35
+      },
+      "position": "lower"
      },
      {
-      "ref": "l34",
-      "quote": "Volunteer",
+      "ref": "b27",
+      "quote": "BECOME A VOLUNTEER",
       "valid": true,
-      "kind": "link",
-      "y": 8850,
+      "kind": "text",
+      "y": 2689,
       "box": {
-       "x": 438,
-       "y": 8850,
-       "w": 73,
-       "h": 22
+       "x": 991,
+       "y": 2689,
+       "w": 204,
+       "h": 24
       },
       "position": "lower"
      }
@@ -907,6 +924,20 @@
        "h": 35
       },
       "position": "lower"
+     },
+     {
+      "ref": "b76",
+      "quote": "Keep Up To Date",
+      "valid": true,
+      "kind": "text",
+      "y": 8069,
+      "box": {
+       "x": 140,
+       "y": 8069,
+       "w": 377,
+       "h": 84
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -930,16 +961,16 @@
       "position": "lower"
      },
      {
-      "ref": "b76",
-      "quote": "Keep Up To Date",
+      "ref": "b81",
+      "quote": "Sign up",
       "valid": true,
       "kind": "text",
-      "y": 8069,
+      "y": 8629,
       "box": {
-       "x": 140,
-       "y": 8069,
-       "w": 377,
-       "h": 84
+       "x": 172,
+       "y": 8629,
+       "w": 98,
+       "h": 33
       },
       "position": "lower"
      }
@@ -989,10 +1020,24 @@
        "h": 66
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "white filled 'ADD YOUR NAME' button in the red hero circle, above an outlined 'FIND OUT MORE'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
      }
     ],
     "value": "action",
-    "label": "Add your name"
+    "label": "ADD YOUR NAME"
    },
    "status": "agreed",
    "value": "action",
@@ -1003,16 +1048,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "Add your name",
+      "ref": "l14",
+      "quote": "ADD YOUR NAME",
+      "valid": true,
+      "kind": "link",
+      "y": 621,
+      "box": {
+       "x": 250,
+       "y": 621,
+       "w": 311,
+       "h": 66
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Fix London's danger hotspots",
       "valid": true,
       "kind": "text",
-      "y": 637,
+      "y": 374,
       "box": {
-       "x": 282,
-       "y": 637,
-       "w": 205,
-       "h": 33
+       "x": 250,
+       "y": 374,
+       "w": 461,
+       "h": 148
       },
       "position": "first_screen"
      }
@@ -1023,32 +1082,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b18",
-      "quote": "Get involved...",
+      "ref": "s0",
+      "note": "campaign hero asking visitors to add their name, with JOIN and DONATE buttons in the header",
       "valid": true,
-      "kind": "text",
-      "y": 2143,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 543,
-       "y": 2143,
-       "w": 353,
-       "h": 84
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
-      "position": "lower"
-     },
-     {
-      "ref": "b37",
-      "quote": "BECOME ONE OF OUR MEMBERS",
-      "valid": true,
-      "kind": "text",
-      "y": 3736,
-      "box": {
-       "x": 673,
-       "y": 3736,
-       "w": 454,
-       "h": 159
-      },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "supporters"
@@ -1093,9 +1138,24 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "l36",
+      "quote": "Staff Team",
+      "valid": true,
+      "kind": "link",
+      "y": 8918,
+      "box": {
+       "x": 438,
+       "y": 8918,
+       "w": 80,
+       "h": 22
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -1118,7 +1178,9 @@
     "present": true,
     "position": "one_click"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
@@ -1126,7 +1188,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-bleed street photo of a cycling junction with a red circle holding the headline",
+      "note": "full-bleed street photo of a danger-sign junction with cyclists, red circle with text on left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1145,14 +1207,14 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i21",
-      "note": "full-width background photo of a London street junction under a railway bridge, overlaid on the left by a large red circle holding the headline",
+      "ref": "s0",
+      "note": "full-bleed photo of a London junction with a danger sign, cyclists and traffic, under a red text circle",
       "valid": true,
-      "kind": "image",
-      "y": 105,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 105,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
@@ -1170,7 +1232,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "dangerous road junction under a railway bridge, cyclists and pedestrians incidental",
+      "note": "London street under a railway bridge with a hazard sign; cyclists and pedestrians incidental",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1189,14 +1251,14 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "busy street junction with a yellow 'danger hotspot' sign; a cyclist and pedestrians are blurred and incidental to the junction",
+      "ref": "i21",
+      "note": "street junction under a railway bridge with a yellow danger-hotspot sign; cyclist and pedestrians incidental at the edges",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 105,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 105,
        "w": 1440,
        "h": 900
       },
@@ -1214,7 +1276,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "cyclists and pedestrians in the hero photo, bottom of screen",
+      "note": "cyclists and pedestrians in the hero street photo, lower part",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1234,44 +1296,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i21",
-      "note": "hero photo includes a helmeted cyclist and pedestrians in the street",
+      "ref": "s0",
+      "note": "helmeted cyclist bottom right and pedestrians at left in the hero photo",
       "valid": true,
-      "kind": "image",
-      "y": 105,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 105,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
       "position": "first_screen"
      },
      {
-      "ref": "i3",
-      "note": "photo of adults cycling, one with children in a cargo bike",
+      "ref": "i4",
+      "note": "large group of volunteers holding a London Cycling Campaign banner",
       "valid": true,
       "kind": "image",
       "y": 2263,
       "box": {
-       "x": 537,
+       "x": 933,
        "y": 2263,
        "w": 367,
        "h": 227
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i8",
-      "note": "photo of Mayor Sadiq Khan",
-      "valid": true,
-      "kind": "image",
-      "y": 4625,
-      "box": {
-       "x": 140,
-       "y": 4625,
-       "w": 266,
-       "h": 165
       },
       "position": "lower"
      }
@@ -1289,7 +1337,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "family on cargo bike with a child, Get involved card",
+      "note": "family cycling photo with a child riding in a cargo bike (s1)",
       "valid": true,
       "kind": "image",
       "y": 2263,
@@ -1309,8 +1357,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i5",
+      "note": "two children on bikes with two adults, all in helmets, on a cycle path",
+      "valid": true,
+      "kind": "image",
+      "y": 2798,
+      "box": {
+       "x": 140,
+       "y": 2798,
+       "w": 367,
+       "h": 227
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i3",
-      "note": "two young children riding in the box of a cargo bike",
+      "note": "family cycling photo, a child in the box of a cargo bike",
       "valid": true,
       "kind": "image",
       "y": 2263,
@@ -1319,20 +1381,6 @@
        "y": 2263,
        "w": 367,
        "h": 227
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i11",
-      "note": "a young child on a small red bike among adult cyclists",
-      "valid": true,
-      "kind": "image",
-      "y": 4625,
-      "box": {
-       "x": 1034,
-       "y": 4625,
-       "w": 266,
-       "h": 165
       },
       "position": "lower"
      }
@@ -1364,18 +1412,19 @@
  },
  "observations": {
   "coder_a": [
-   "Campaign-led first screen: a single named problem (danger hotspots) with a petition button, rather than a general mission.",
-   "Membership is pushed repeatedly (cards, full-width banner, closing banner) as the main way to support; donate is only a nav button.",
-   "'Recent success' timeline by year is a distinctive way of presenting outcomes (policy wins and a collision figure).",
-   "Staff Team footer link did not match the leadership link labels, coded false; the 'Safe Everywhere' video area was blank in the screenshot."
+   "The whole page is a funnel of asks: petitions, join, volunteer, mailing list and donate repeat in every section, with Join and Donate both filled buttons in the header.",
+   "Membership is the dominant revenue message (12,000 members, benefits such as legal advice and insurance), appearing three times; this is a benefits-for-members framing, not only a cause framing.",
+   "A 'Recent success' timeline by year shows wins as a dated sequence, and the 2026 item is a city-wide trend (journeys), not an organisational result.",
+   "The video block under the first screen rendered blank in s1; coded from Blocks and Images (i20 video).",
+   "Legal partner (Osbornes Law) shown as a member benefit with a logo; partner_logos coded on that basis."
   ],
   "coder_b": [
-   "Membership is the main ask, repeated four times (Join button, 'Become a member' card, 'Become one of our members' banner, 'Join LCC today'), with member benefits (legal advice, insurance, shop discounts) sold like a product; no code separates membership from donating or volunteering.",
-   "A dated 'Recent success' timeline (2020-2026) presents campaign wins as a sequence of years; a policy-win timeline format may recur among advocacy groups.",
-   "The site doubles as a service for cyclists: winter cycling advice and a legal partner (Osbornes Law, single logo i12) offering advice to members. A single named partner does not meet partner_logos, which needs a group.",
-   "'Staff Team' footer link (l36) was coded as leadership one click away, as a variant of the listed 'Team' / 'Our team' labels; borderline under the strict label list.",
-   "£30million (b42) is the Mayor's spending won by the campaign, not money LCC raised or spent, so claim_money is false; campaign-leveraged public money has no code.",
-   "Scope edge: a membership-funded campaign charity, coded in scope as advocacy; it is not a professional body, trade association or union."
+   "s1 is blank between the 'Let's make cycling safe everywhere' heading and 'Get involved' where Images list an embedded YouTube video (i20); coded from Images.",
+   "A dated 'Recent success' timeline (2020-2026) presents campaign wins, one with a quantified safety outcome; this is a distinct homepage device for advocacy results.",
+   "Membership is sold with consumer benefits (free legal advice, third-party insurance, discounts at 160 bike shops) as well as campaign support, blurring member service and advocacy.",
+   "Three campaign cards each carry their own petition button, so the page holds four separate advocacy asks.",
+   "The latest-news cards cite city-wide cycling trends (1.66m daily journeys) that are context, not claims about the organisation's own work.",
+   "A practical winter cycling guide is a service-style element for the general cycling public alongside the campaign content."
   ]
  },
  "models": {

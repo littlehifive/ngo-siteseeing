@@ -1,0 +1,59 @@
+{
+ "site_id": "unsdsn",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "news",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Season's Greetings from the SDSN",
+      "valid": true,
+      "y": 213,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "other",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "Season's Greetings from the SDSN",
+      "valid": true,
+      "y": 213,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "SDSN–JICA Global Survey on the Post-2030 Indicator Framework",
+      "valid": true,
+      "y": 653,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "first screen has only menu items and text teasers for featured news and resources, no button",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

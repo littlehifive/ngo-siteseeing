@@ -1,0 +1,51 @@
+{
+ "site_id": "livelihoods",
+ "disputes": {
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no button in the hero; the three large 'Our purpose', 'Our work', 'Our team' tiles below the headline are images that repeat the menu and are not links in the capture",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "three large blue tiles 'Our purpose', 'Our work', 'Our team' under the hero; first in reading order is Our purpose",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "a woman holds a toddler on her hip at the left of the photo",
+      "valid": true,
+      "y": 894,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

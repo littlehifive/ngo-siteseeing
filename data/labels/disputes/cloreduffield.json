@@ -1,0 +1,85 @@
+{
+ "site_id": "cloreduffield",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "The Foundation has been distributing funds to charities since 1964.",
+      "valid": true,
+      "y": 44,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b2",
+      "quote": "The Foundation has been distributing funds to charities since 1964.",
+      "valid": true,
+      "y": 44,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "claim_money": {
+   "question": "Does the homepage give a money figure about the organisation's scale?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "Grants of £50,000 to £100,000 a year, for three years",
+      "valid": true,
+      "y": 425,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "l17",
+      "quote": "Watch the 60th Anniversary Film",
+      "valid": true,
+      "y": 743,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "blue circular play icon on the film thumbnail, bottom left of the first screen; no other button on the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "no hero button; only a site search box and grey Search button at right",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

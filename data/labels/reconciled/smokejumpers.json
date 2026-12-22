@@ -1,0 +1,1092 @@
+{
+ "site_id": "smokejumpers",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Alumni association: b20 says it is dedicated to preserving smokejumper history and responding to the needs of smokejumpers and their families; the site is built around members (Membership, Jumplist, obituaries, reunion).",
+   "excluded_as": "membership"
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Alumni association of smokejumpers whose main work serves its own members and their families (b20 'preserving the history and lore of smokejumping ... responding to special needs of smokejumpers and their families'; memberships, reunions, obituaries).",
+   "excluded_as": "membership"
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide text centred over the hero photo, drawn in the image",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "View Smokejumper Photo Galleries",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large white text drawn on the carousel slide, centre of the hero over a parachutist above forest",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "View Smokejumper Photo Galleries",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "View Smokejumper Photo Galleries"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "needs of smokejumpers and their families",
+      "valid": true,
+      "kind": "text",
+      "y": 821,
+      "box": {
+       "x": 955,
+       "y": 821,
+       "w": 320,
+       "h": 209
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "responding to special needs of smokejumpers and their families",
+      "valid": true,
+      "kind": "text",
+      "y": 821,
+      "box": {
+       "x": 955,
+       "y": 821,
+       "w": 320,
+       "h": 209
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b46",
+      "quote": "NSA Trails Restoration &Maintenance Project Specialists",
+      "valid": true,
+      "kind": "text",
+      "y": 3498,
+      "box": {
+       "x": 311,
+       "y": 3498,
+       "w": 382,
+       "h": 101
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "maintaining and restoring our nation’s forest and rangeland resources",
+      "valid": true,
+      "kind": "text",
+      "y": 821,
+      "box": {
+       "x": 955,
+       "y": 821,
+       "w": 320,
+       "h": 209
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b46",
+      "quote": "NSA Trails Restoration &Maintenance Project Specialists",
+      "valid": true,
+      "kind": "text",
+      "y": 3498,
+      "box": {
+       "x": 311,
+       "y": 3498,
+       "w": 382,
+       "h": 101
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "MISSION STATEMENT",
+      "valid": true,
+      "kind": "text",
+      "y": 772,
+      "box": {
+       "x": 955,
+       "y": 772,
+       "w": 229,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "is dedicated to preserving the history and lore of smokejumping",
+      "valid": true,
+      "kind": "text",
+      "y": 821,
+      "box": {
+       "x": 955,
+       "y": 821,
+       "w": 320,
+       "h": 209
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b19",
+      "quote": "MISSION STATEMENT",
+      "valid": true,
+      "kind": "text",
+      "y": 772,
+      "box": {
+       "x": 955,
+       "y": 772,
+       "w": 229,
+       "h": 24
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b20",
+      "quote": "The National Smokejumper Association, through a cadre of volunteers and partnerships, is dedicated to preserving the history and lore of smokejumping",
+      "valid": true,
+      "kind": "text",
+      "y": 821,
+      "box": {
+       "x": 955,
+       "y": 821,
+       "w": 320,
+       "h": 209
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide inviting visitors to view photo galleries; no problem, ask or claim",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "other"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "carousel slide headline 'View Smokejumper Photo Galleries' offers the association's own photo archive",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "To the Moon! Former Jumper Made History Aboard Apollo 14",
+      "valid": true,
+      "kind": "text",
+      "y": 1987,
+      "box": {
+       "x": 333,
+       "y": 1987,
+       "w": 316,
+       "h": 79
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b30",
+      "quote": "Stuart Roosa (CJ-53) never set foot on the moon, but he was instrumental in 1971’s Apollo 14 mission",
+      "valid": true,
+      "kind": "text",
+      "y": 2130,
+      "box": {
+       "x": 333,
+       "y": 2130,
+       "w": 303,
+       "h": 155
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 9,
+      "box": {
+       "x": 1155,
+       "y": 9,
+       "w": 60,
+       "h": 26
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 9,
+      "box": {
+       "x": 1155,
+       "y": 9,
+       "w": 60,
+       "h": 26
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b66",
+      "quote": "your gift is tax-deductible",
+      "valid": true,
+      "kind": "text",
+      "y": 4275,
+      "box": {
+       "x": 1043,
+       "y": 4275,
+       "w": 238,
+       "h": 67
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l59",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 4939,
+      "box": {
+       "x": 144,
+       "y": 4939,
+       "w": 57,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide has no button; only plain text menu links",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": ""
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero carousel has only arrows and dots, no button; menu Donate is plain italic text",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "none",
+    "label": null
+   },
+   "status": "agreed",
+   "value": "none",
+   "label": null
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "NSA & related wildland firefightingNEWS",
+      "valid": true,
+      "kind": "text",
+      "y": 770,
+      "box": {
+       "x": 144,
+       "y": 770,
+       "w": 310,
+       "h": 162
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Membership",
+      "valid": true,
+      "kind": "link",
+      "y": 9,
+      "box": {
+       "x": 1316,
+       "y": 9,
+       "w": 103,
+       "h": 26
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b39",
+      "quote": "Begin your search for Smokejumpers and Pilots in the National Smokejumper Association's database.",
+      "valid": true,
+      "kind": "text",
+      "y": 2913,
+      "box": {
+       "x": 155,
+       "y": 2913,
+       "w": 411,
+       "h": 122
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l60",
+      "quote": "Board of Directors",
+      "valid": true,
+      "kind": "link",
+      "y": 4962,
+      "box": {
+       "x": 144,
+       "y": 4962,
+       "w": 140,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l60",
+      "quote": "Board of Directors",
+      "valid": true,
+      "kind": "link",
+      "y": 4962,
+      "box": {
+       "x": 144,
+       "y": 4962,
+       "w": 140,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo slider with arrows and three dots",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width slider with left and right arrows and three dots",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a smokejumper under a red and blue parachute above spruce forest and mountains",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a smokejumper in gear descending under a red and blue parachute above a forest",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "parachuting smokejumper in the hero photo, upper right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "smokejumper descending by parachute in the hero slide",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "magazine cover photo of an astronaut-era smokejumper",
+      "valid": true,
+      "kind": "image",
+      "y": 1991,
+      "box": {
+       "x": 173,
+       "y": 1991,
+       "w": 116,
+       "h": 150
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Homepage serves an insider community: obituaries of jumpers, reunion, magazine, a searchable member database (Jumplist).",
+   "Fundraising and merchandise are mixed: the store block has Donate and Membership tiles beside apparel and books.",
+   "The mission statement is a visible block on the first-screen boundary; hero is a photo slider with no button.",
+   "Obituaries and in-memoriam news make remembrance a recurring content type."
+  ],
+  "coder_b": [
+   "Memorial content dominates: news items about deaths of members, a 'Recent Obituaries' list and a 'Killed In The Line Of Duty' footer link.",
+   "A searchable member database ('Jumplist') and a quarterly magazine with excerpts make the homepage a community archive.",
+   "Store, membership and the store-section Donate link all go to an external merchandise shop, mixing sales and giving.",
+   "The page links out to external wildfire information (NIFC status report, Wildfire Today) as a service to its community.",
+   "Scope call: the trails restoration project and Good Samaritan Fund are social, but the homepage is mostly built around members (reunion, obituaries, membership), so excluded as membership."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

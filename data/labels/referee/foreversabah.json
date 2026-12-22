@@ -1,8 +1,30 @@
 {
   "site_id": "foreversabah",
-  "model": "Claude Opus",
+  "model": "Claude Sonnet",
   "decisions": {
-    "primary_audience": {"choice": "A", "reason": "The page is informational (ecology b10, projects, focal areas, founding question, resources b38) with no partner or funder call to action; b44 is a news item celebrating a partner, not an appeal to institutions."},
-    "hero_media": {"choice": "A", "reason": "In s0 the hero is a designed emblem: a landscape photo masked into a globe (i2 'Logo Image Mask') with drawn silhouettes, orbit shapes and coloured dots, so graphic artwork dominates rather than a photograph."}
+    "says_what": {
+      "choice": "A",
+      "reason": "b18 and b16 are project names with no description of the activity."
+    },
+    "lead_frame": {
+      "choice": "B",
+      "reason": "b7 'Supporting Sabah's transition to a... economy' is an abstract aim, no concrete activity."
+    },
+    "claim_age": {
+      "choice": "B",
+      "reason": "b33 'came together in 2011' under 'The founding question' marks the start of the initiative."
+    },
+    "primary_audience": {
+      "choice": "B",
+      "reason": "s0 shows only a headline and Learn button with no ask aimed at a specific group."
+    },
+    "hero_media": {
+      "choice": "B",
+      "reason": "s0 masked globe graphic covers well under a third of the first screen."
+    },
+    "children_pictured": {
+      "choice": "A",
+      "reason": "s2 focal-areas photo (i28) shows a young child among the adults."
+    }
   }
 }

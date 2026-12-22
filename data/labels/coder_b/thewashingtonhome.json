@@ -2,8 +2,8 @@
   "site_id": "thewashingtonhome",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {"in_scope": false, "reason": "Grantmaking foundation: the logo reads 'A Charitable Foundation' and b9 states its mission is 'To provide funding to entities that create and deliver' programmes, with a 'Grants' menu item."},
+  "codebook_version": "1.0",
+  "scope": {"in_scope": false, "reason": "Grantmaking foundation: logo tagline 'A Charitable Foundation' and b9 mission 'To provide funding to entities that create and deliver' programmes.", "excluded_as": "foundation"},
   "codes": {
     "headline": {"value": "Since 1888, we have been supporting the most vulnerable in the Washington Community.", "evidence": [{"ref": "b7", "quote": "Since 1888, we have been supporting the most vulnerable in the Washington Community."}]},
     "says_who": {"present": true, "evidence": [{"ref": "b9", "quote": "elderly and/or terminally ill residents in the Washington, DC metropolitan area"}]},
@@ -11,8 +11,8 @@
     "says_where": {"present": true, "evidence": [{"ref": "b7", "quote": "in the Washington Community"}, {"ref": "b9", "quote": "Washington, DC metropolitan area"}]},
     "mission_statement": {"present": true, "evidence": [{"ref": "b8", "quote": "Our Mission"}, {"ref": "b9", "quote": "To provide funding to entities that create and deliver innovative, compassionate and well-managed programs"}]},
     "lead_frame": {"value": "identity", "evidence": [{"ref": "b7", "quote": "Since 1888, we have been supporting the most vulnerable in the Washington Community."}]},
-    "claim_reach": {"present": false, "value": null, "evidence": []},
-    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
     "claim_age": {"present": true, "evidence": [{"ref": "b7", "quote": "Since 1888"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
@@ -21,7 +21,7 @@
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
     "ev_external": {"present": false, "evidence": []},
-    "partner_logos": {"present": true, "evidence": [{"ref": "b22", "quote": "Organizations TWH Works With To Advance Our Mission"}, {"ref": "i8", "note": "Bread for the City logo in the Community Partners carousel"}, {"ref": "i11", "note": "Capital Area Food Bank logo in the Community Partners carousel"}]},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b22", "quote": "Organizations TWH Works With To Advance Our Mission"}, {"ref": "i7", "note": "first of a row of partner logos (senior services, Byte Back, Capital Area Food Bank, Capital Caring Health, Children's National Hospital)"}]},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
@@ -34,17 +34,17 @@
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a smiling older man hugging a young boy on grass, right half, with the headline on a green band at left"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "an older man, matching the elderly residents the foundation serves, with a young boy"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "older man and young boy on grass"}, {"ref": "i3", "note": "collage of older adults with carers, playing cards, and outdoors"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "a young boy of about six in the hero photo"}]},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width hero photo of an older man and a young boy laughing on grass, right half"}]},
+    "hero_subject": {"value": "people_other", "evidence": [{"ref": "i2", "note": "stock-style family scene: grandfather and grandson playing on grass"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "older man and young boy in the hero"}, {"ref": "i3", "note": "collage of older adults with carers and friends"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "young boy, about six, in the hero"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The only statistics are national problem figures (75% of Americans 65+, $103B spent on in-home care, 10K baby boomers turning 65 a day), framed as 'a changing health care landscape' rather than as the foundation's own results.",
-    "Imagery looks like stock photography (posed smiling older adults); nothing ties the people pictured to grantees or programmes.",
-    "Heritage plus conversion: 'Since 1888' and the name 'The Washington Home' suggest a former care institution now acting as a charitable foundation, a pattern the scope screen may meet again.",
-    "The only first-screen button ('ABOUT TWH', y=891) is cut off at the bottom edge of s0, so primary_cta 'learn' rests on a barely visible button.",
-    "No donate ask at all; the page speaks to grantee organisations and the local community."
+    "The founding year carries the headline ('Since 1888'), so longevity is the lead message for a foundation with no donation ask.",
+    "The stats band gives national problem figures on US ageing and care costs ('75% of Americans 65+', '103B Spent on In-Home Care') rather than local data or figures about the foundation's own grants.",
+    "Grantees appear as 'Community Partners' in a logo carousel that mixes a hospital, a food bank and a digital-skills charity.",
+    "The hero photo pairs an older man with a young child, although the mission names elderly and terminally ill residents.",
+    "The footer copyright reads 2027, a year ahead of the capture date."
   ]
 }

@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Programme-delivery medical humanitarian NGO: b20 says it provides medical assistance to people affected by conflict, epidemics and disasters."
+   "reason": "Programme-delivery humanitarian NGO: b18 says it provides medical assistance to people affected by conflict, epidemics and disasters.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Medical humanitarian NGO: b20 says it provides medical assistance to people affected by conflict, epidemics, disasters or exclusion from healthcare."
+   "reason": "Medical humanitarian NGO: b18 says it provides medical assistance to people affected by conflict, epidemics, disasters or exclusion from healthcare.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -66,28 +68,28 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "Sudanese refugees",
+      "ref": "b18",
+      "quote": "people affected by conflict, epidemics, disasters, or exclusion from healthcare",
       "valid": true,
       "kind": "text",
-      "y": 514,
+      "y": 992,
       "box": {
-       "x": 792,
-       "y": 514,
-       "w": 499,
-       "h": 71
+       "x": 360,
+       "y": 992,
+       "w": 566,
+       "h": 113
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
+      "ref": "b18",
       "quote": "people affected by conflict, epidemics, disasters, or exclusion from healthcare",
       "valid": true,
       "kind": "text",
@@ -106,15 +108,15 @@
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "says_what": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "We provide medical assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare",
+      "ref": "b18",
+      "quote": "We provide medical assistance",
       "valid": true,
       "kind": "text",
       "y": 992,
@@ -134,8 +136,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b20",
-      "quote": "We provide medical assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare",
+      "ref": "b18",
+      "quote": "We provide medical assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare.",
       "valid": true,
       "kind": "text",
       "y": 992,
@@ -148,20 +150,16 @@
       "position": "lower"
      },
      {
-      "ref": "b24",
-      "quote": "3.6M Malaria cases treated",
-      "span": [
-       "b24",
-       "b25"
-      ],
+      "ref": "b86",
+      "quote": "Your donations pay for millions of consultations, surgeries, treatments and vaccinations every year.",
       "valid": true,
       "kind": "text",
-      "y": 1201,
+      "y": 5915,
       "box": {
-       "x": 640,
-       "y": 1201,
-       "w": 175,
-       "h": 75
+       "x": 72,
+       "y": 5915,
+       "w": 345,
+       "h": 40
       },
       "position": "lower"
      }
@@ -190,30 +188,9 @@
        "h": 16
       },
       "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b11",
-      "quote": "Chad",
-      "valid": true,
-      "kind": "text",
-      "y": 420,
-      "box": {
-       "x": 171,
-       "y": 420,
-       "w": 31,
-       "h": 16
-      },
-      "position": "first_screen"
      },
      {
-      "ref": "b17",
+      "ref": "b15",
       "quote": "Metché camp in eastern Chad",
       "valid": true,
       "kind": "text",
@@ -225,6 +202,41 @@
        "h": 71
       },
       "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Metché camp in eastern Chad",
+      "valid": true,
+      "kind": "text",
+      "y": 514,
+      "box": {
+       "x": 792,
+       "y": 514,
+       "w": 499,
+       "h": 71
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b43",
+      "quote": "MSF hands over activities in Eastern Cape",
+      "valid": true,
+      "kind": "text",
+      "y": 2408,
+      "box": {
+       "x": 1084,
+       "y": 2408,
+       "w": 251,
+       "h": 69
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -257,7 +269,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "The relocation of refugees puts pressure on essential services in Metché camp",
+      "quote": "puts pressure on essential services",
       "valid": true,
       "kind": "text",
       "y": 435,
@@ -266,20 +278,6 @@
        "y": 435,
        "w": 574,
        "h": 280
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b17",
-      "quote": "access to water, healthcare, and dignified living conditions remain a major challenge",
-      "valid": true,
-      "kind": "text",
-      "y": 514,
-      "box": {
-       "x": 792,
-       "y": 514,
-       "w": 499,
-       "h": 71
       },
       "position": "first_screen"
      }
@@ -304,7 +302,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "b17",
+      "ref": "b15",
       "quote": "access to water, healthcare, and dignified living conditions remain a major challenge",
       "valid": true,
       "kind": "text",
@@ -328,7 +326,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b24",
       "quote": "1.8M",
       "valid": true,
       "kind": "text",
@@ -338,6 +336,20 @@
        "y": 1201,
        "w": 71,
        "h": 55
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b25",
+      "quote": "patients admitted",
+      "valid": true,
+      "kind": "text",
+      "y": 1261,
+      "box": {
+       "x": 900,
+       "y": 1261,
+       "w": 140,
+       "h": 15
       },
       "position": "lower"
      }
@@ -350,11 +362,11 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b26",
+      "ref": "b24",
       "quote": "1.8M patients admitted",
       "span": [
-       "b26",
-       "b27"
+       "b24",
+       "b25"
       ],
       "valid": true,
       "kind": "text",
@@ -382,7 +394,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
+      "ref": "b26",
       "quote": "72",
       "valid": true,
       "kind": "text",
@@ -392,6 +404,20 @@
        "y": 1201,
        "w": 36,
        "h": 55
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b27",
+      "quote": "countries",
+      "valid": true,
+      "kind": "text",
+      "y": 1261,
+      "box": {
+       "x": 1160,
+       "y": 1261,
+       "w": 78,
+       "h": 15
       },
       "position": "lower"
      }
@@ -404,11 +430,11 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
+      "ref": "b26",
       "quote": "72 countries",
       "span": [
-       "b28",
-       "b29"
+       "b26",
+       "b27"
       ],
       "valid": true,
       "kind": "text",
@@ -422,7 +448,7 @@
       "position": "lower"
      },
      {
-      "ref": "b49",
+      "ref": "b47",
       "quote": "In more than 70 countries",
       "valid": true,
       "kind": "text",
@@ -505,26 +531,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b45",
-      "quote": "MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care",
-      "valid": true,
-      "kind": "text",
-      "y": 2408,
-      "box": {
-       "x": 1084,
-       "y": 2408,
-       "w": 251,
-       "h": 69
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ev_story": {
    "coder_a": {
@@ -548,7 +561,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "b20",
       "quote": "17.1M",
       "valid": true,
       "kind": "text",
@@ -562,16 +575,30 @@
       "position": "lower"
      },
      {
-      "ref": "b24",
-      "quote": "3.6M",
+      "ref": "b21",
+      "quote": "outpatient consultations",
       "valid": true,
       "kind": "text",
-      "y": 1201,
+      "y": 1261,
+      "box": {
+       "x": 380,
+       "y": 1261,
+       "w": 199,
+       "h": 15
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b23",
+      "quote": "Malaria cases treated",
+      "valid": true,
+      "kind": "text",
+      "y": 1261,
       "box": {
        "x": 640,
-       "y": 1201,
-       "w": 75,
-       "h": 55
+       "y": 1261,
+       "w": 175,
+       "h": 15
       },
       "position": "lower"
      }
@@ -583,11 +610,11 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b22",
+      "ref": "b20",
       "quote": "17.1M outpatient consultations",
       "span": [
-       "b22",
-       "b23"
+       "b20",
+       "b21"
       ],
       "valid": true,
       "kind": "text",
@@ -601,11 +628,11 @@
       "position": "lower"
      },
      {
-      "ref": "b24",
+      "ref": "b22",
       "quote": "3.6M Malaria cases treated",
       "span": [
-       "b24",
-       "b25"
+       "b22",
+       "b23"
       ],
       "valid": true,
       "kind": "text",
@@ -768,7 +795,7 @@
       "position": "first_screen"
      },
      {
-      "ref": "l128",
+      "ref": "l126",
       "quote": "Donate",
       "valid": true,
       "kind": "link",
@@ -845,7 +872,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l16",
+      "ref": "l15",
       "quote": "READ MORE",
       "valid": true,
       "kind": "link",
@@ -866,7 +893,7 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l16",
+      "ref": "l15",
       "quote": "READ MORE",
       "valid": true,
       "kind": "link",
@@ -876,20 +903,6 @@
        "y": 622,
        "w": 216,
        "h": 42
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "large red 'READ MORE' button in the hero, right of the headline; the nav 'DONATE' button is smaller",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -906,8 +919,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "As thousands of Sudanese refugees continue to be transferred from Adré to Metché camp",
+      "ref": "b15",
+      "quote": "As thousands of Sudanese refugees continue to be transferred",
       "valid": true,
       "kind": "text",
       "y": 514,
@@ -926,32 +939,32 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b12",
-      "quote": "The relocation of refugees puts pressure on essential services in Metché camp",
+      "ref": "b13",
+      "quote": "Project Update",
       "valid": true,
       "kind": "text",
-      "y": 435,
+      "y": 473,
       "box": {
-       "x": 144,
-       "y": 435,
-       "w": 574,
-       "h": 280
+       "x": 792,
+       "y": 473,
+       "w": 82,
+       "h": 16
       },
       "position": "first_screen"
      },
      {
-      "ref": "b54",
-      "quote": "Latest",
+      "ref": "l9",
+      "quote": "LATEST",
       "valid": true,
-      "kind": "text",
-      "y": 3636,
+      "kind": "link",
+      "y": 88,
       "box": {
-       "x": 360,
-       "y": 3636,
-       "w": 58,
-       "h": 19
+       "x": 1145,
+       "y": 88,
+       "w": 46,
+       "h": 22
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "general"
@@ -964,21 +977,21 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
-      "quote": "How your donations are used",
+      "ref": "b88",
+      "quote": "79%",
       "valid": true,
       "kind": "text",
-      "y": 5867,
+      "y": 5859,
       "box": {
-       "x": 72,
-       "y": 5867,
-       "w": 287,
-       "h": 29
+       "x": 648,
+       "y": 5859,
+       "w": 99,
+       "h": 86
       },
       "position": "one_click"
      },
      {
-      "ref": "b93",
+      "ref": "b89",
       "quote": "Social mission",
       "valid": true,
       "kind": "text",
@@ -999,7 +1012,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b89",
+      "ref": "b85",
       "quote": "How your donations are used",
       "valid": true,
       "kind": "text",
@@ -1013,11 +1026,11 @@
       "position": "one_click"
      },
      {
-      "ref": "b92",
+      "ref": "b88",
       "quote": "79% Social mission",
       "span": [
-       "b92",
-       "b93"
+       "b88",
+       "b89"
       ],
       "valid": true,
       "kind": "text",
@@ -1031,7 +1044,7 @@
       "position": "one_click"
      },
      {
-      "ref": "l113",
+      "ref": "l111",
       "quote": "FIND OUT MORE",
       "valid": true,
       "kind": "link",
@@ -1057,16 +1070,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l18",
+      "ref": "b28",
       "quote": "International Activity Report 2025",
       "valid": true,
-      "kind": "link",
-      "y": 1319,
+      "kind": "text",
+      "y": 1339,
       "box": {
-       "x": 381,
-       "y": 1319,
-       "w": 987,
-       "h": 60
+       "x": 441,
+       "y": 1339,
+       "w": 233,
+       "h": 21
       },
       "position": "one_click"
      }
@@ -1078,7 +1091,7 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b30",
+      "ref": "b28",
       "quote": "International Activity Report 2025",
       "valid": true,
       "kind": "text",
@@ -1092,7 +1105,7 @@
       "position": "one_click"
      },
      {
-      "ref": "l122",
+      "ref": "l120",
       "quote": "International Activity Report",
       "valid": true,
       "kind": "link",
@@ -1135,16 +1148,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "Full-bleed photo of a refugee camp with white tents under a hazy sky",
+      "ref": "s0",
+      "note": "full-bleed photo of Metché refugee camp: dry ground, white tents, headline over left half",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 788
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1156,7 +1169,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-bleed photo of Metché camp: dry earth, white shelters, scattered trees",
+      "note": "full-width photo of Metché refugee camp: white shelters on dry earth under a hazy sky",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1180,7 +1193,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "camp of white shelters across dry earth, a few people walking in the distance",
+      "note": "camp landscape with white shelters; a few small figures walking",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1199,16 +1212,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "wide view of a refugee camp landscape; a few distant people are incidental",
+      "ref": "s0",
+      "note": "camp landscape of white shelters and dry ground; a woman and two boys walking are small and incidental",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 788
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1224,7 +1237,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "a few people walking in the camp",
+      "note": "a few small figures walking in the camp, centre right of s0",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1235,20 +1248,6 @@
        "h": 788
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i10",
-      "note": "MSF nurse in protective equipment",
-      "valid": true,
-      "kind": "image",
-      "y": 4371,
-      "box": {
-       "x": 360,
-       "y": 4371,
-       "w": 314,
-       "h": 320
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1258,16 +1257,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "a few small figures walking through the camp in the hero photo",
+      "ref": "s0",
+      "note": "a woman and two boys walking through the camp in the hero photo, centre left and centre right",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 788
+       "h": 900
       },
       "position": "first_screen"
      },
@@ -1286,7 +1285,7 @@
       "position": "lower"
      },
      {
-      "ref": "i14",
+      "ref": "i13",
       "note": "video thumbnail of a smiling MSF staff member in an MSF vest",
       "valid": true,
       "kind": "image",
@@ -1313,7 +1312,7 @@
     "evidence": [
      {
       "ref": "i11",
-      "note": "young boy carrying a water jerrycan in Khan Younis tents",
+      "note": "young boy carrying a water jerrycan through displacement tents in Khan Younis",
       "valid": true,
       "kind": "image",
       "y": 4371,
@@ -1333,8 +1332,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "s0",
+      "note": "two boys who look about 10 walking in the camp, just above the Read more button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "i11",
-      "note": "small figure of a young boy carrying a water jerrycan between displacement tents in Gaza (alt confirms a young boy)",
+      "note": "a young boy carrying a jerrycan through displacement tents in Gaza",
       "valid": true,
       "kind": "image",
       "y": 4371,
@@ -1348,11 +1361,11 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "first_screen"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1374,20 +1387,18 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a news-style project update (location tag, date, headline, standfirst) rather than an appeal; news feed, 'In focus' topic cards and a country map dominate the page.",
-   "Donate is a small nav button only; no donation form or appeal copy above the fold.",
-   "Strong political framing in teasers: 'condemns drone attack', 'genocide in Gaza', 'attacks on medical care' (advocacy and witnessing as content).",
-   "Interactive world map of 70+ countries listing every country as a button.",
-   "Expense split (79% social mission, 16% fundraising, 5% admin) shown on dark footer band under 'How your donations are used'.",
-   "Recruitment promo ('What's it like to work with MSF?') with a smiling staff member video thumbnail; people shown are staff."
+   "Homepage is organised like a news site: a rotating news hero, Featured, Latest and In Focus crisis sections, with the programme description only below the first screen.",
+   "Statements about attacks on health workers and condemnations (Sudan drone attack, Gaza) put advocacy and witnessing at the top of the page.",
+   "An interactive country map with a list view stands in for 'where we work' and names 70+ places.",
+   "Spending split (79% social mission, 16% fundraising, 5% admin) sits in a dark band above the footer."
   ],
   "coder_b": [
-   "The hero is a dated field 'Project Update' from Chad, not an appeal. With Featured, Latest and In focus carousels, the homepage reads like a newsroom.",
-   "Operating principles are foregrounded ('impartiality, independence and neutrality', 'most of them hired locally'); no code captures stated principles or local hiring.",
-   "Public denunciation without a petition ask: 'MSF condemns drone attack', 'Attacks on medical care', 'responding to the genocide in Gaza'. Advocacy shows as testimony rather than a call to act.",
-   "An interactive world map with clickable country buttons dominates 'Where we work', with a legal disclaimer on borders.",
-   "Staff recruitment gets a full section with a video ('What's it like to work with MSF?'), alongside project exit and handover news ('transitions activities', 'hands over activities').",
-   "I coded outcome_claim on the handover headline 'after strengthening diabetes and hypertension care' (a service-level change credited to MSF); this is borderline."
+   "The hero is a dated field project update (country tag, date, 'Project Update' label), so the homepage reads like a newsroom; the featured and latest rows repeat the same stories.",
+   "An interactive world map highlights every country of operation, with a disclaimer on boundaries and the projection used.",
+   "Recruitment ('Work with MSF') sits in the top utility bar and gets a full section with a staff video, given as much weight as the donation ask.",
+   "Principles (impartiality, independence, neutrality) are stated in bold in the intro, an identity signal no code captures.",
+   "The footer link 'How we're run' probably covers governance, but it is not one of the leadership labels, so leadership is coded false.",
+   "The 'In focus' carousel frames crises as topics (Ebola, the Gaza-Israel war, attacks on medical care), including advocacy language ('genocide in Gaza')."
   ]
  },
  "models": {

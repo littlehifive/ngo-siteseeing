@@ -1,14 +1,14 @@
 {
- "site_id": "smiletrain",
- "model": "Claude Sonnet",
- "decisions": {
-  "ask_action": {
-   "choice": "B",
-   "reason": "l9 'Take Action' is a nav link with no giving-only submenu shown, which the codebook counts as advocacy action."
-  },
-  "ask_volunteer": {
-   "choice": "A",
-   "reason": "l42 'Fundraising Resources' (with l41 'Order Materials' for fundraising) invites people to fundraise."
+  "site_id": "smiletrain",
+  "model": "Claude Haiku",
+  "decisions": {
+    "outcome_claim": {
+      "choice": "B",
+      "reason": "b16 'transformed the lives of more than 2 million children' is a reach claim, which the rules say is not an outcome."
+    },
+    "ev_story": {
+      "choice": "B",
+      "reason": "b48 'A Generational Change in Cleft Care in Brazil' is an article title with no named individual."
+    }
   }
- }
 }

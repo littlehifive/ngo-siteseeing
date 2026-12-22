@@ -4,14 +4,14 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b15 'evidence-based behaviour change campaigns that improve health and save lives', with a donate link (l10).",
-   "coder_b": "Programme-delivery NGO: b15 'We create evidence-based behaviour change campaigns that improve health and save lives', with a Donate link in the menu."
+   "coder_a": "Programme-delivery NGO: b15 and b17 say it makes radio, TV and mobile video campaigns to change health behaviours in low-income countries; it asks for donations.",
+   "coder_b": "Programme-delivery NGO: b17 'We create radio, TV and mobile video campaigns' to improve health, with a donate ask and charity-evaluator endorsements."
   }
  },
  "codes": {
   "headline": {
    "status": "agreed",
-   "value": "ChangingBehaviours. Saving Lives.",
+   "value": "Changing Behaviours. Saving Lives.",
    "evidence": [
     {
      "ref": "b13",
@@ -39,17 +39,13 @@
     },
     {
      "ref": "b13",
-     "span": [
-      "b13",
-      "b14"
-     ],
-     "quote": "ChangingBehaviours. Saving Lives.",
+     "quote": "ChangingBehaviours.",
      "kind": "text",
      "box": {
       "x": 90,
       "y": 256,
-      "w": 287,
-      "h": 243
+      "w": 268,
+      "h": 167
      },
      "position": "first_screen"
     }
@@ -68,7 +64,7 @@
    "evidence": [
     {
      "ref": "b15",
-     "quote": "We create evidence-based behaviour change campaigns",
+     "quote": "We create evidence-based behaviour change campaigns that improve health and save lives.",
      "kind": "text",
      "box": {
       "x": 90,
@@ -77,6 +73,18 @@
       "h": 51
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b17",
+     "quote": "We create radio, TV and mobile video campaigns.",
+     "kind": "text",
+     "box": {
+      "x": 165,
+      "y": 1264,
+      "w": 420,
+      "h": 22
+     },
+     "position": "lower"
     },
     {
      "ref": "b15",
@@ -111,7 +119,7 @@
    "evidence": [
     {
      "ref": "b23",
-     "quote": "in Burkina Faso",
+     "quote": "saved an estimated 3,000 lives in Burkina Faso",
      "kind": "text",
      "box": {
       "x": 165,
@@ -130,6 +138,18 @@
       "y": 2253,
       "w": 437,
       "h": 193
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b29",
+     "quote": "Burkina Faso",
+     "kind": "text",
+     "box": {
+      "x": 130,
+      "y": 3225,
+      "w": 99,
+      "h": 23
      },
      "position": "lower"
     },
@@ -158,8 +178,20 @@
    "value": "solution",
    "evidence": [
     {
+     "ref": "b13",
+     "quote": "ChangingBehaviours.",
+     "kind": "text",
+     "box": {
+      "x": 90,
+      "y": 256,
+      "w": 268,
+      "h": 167
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b15",
-     "quote": "We create evidence-based behaviour change campaigns that improve health and save lives.",
+     "quote": "We create evidence-based behaviour change campaigns",
      "kind": "text",
      "box": {
       "x": 90,
@@ -171,17 +203,13 @@
     },
     {
      "ref": "b13",
-     "span": [
-      "b13",
-      "b14"
-     ],
-     "quote": "ChangingBehaviours. Saving Lives.",
+     "quote": "ChangingBehaviours.",
      "kind": "text",
      "box": {
       "x": 90,
       "y": 256,
-      "w": 287,
-      "h": 243
+      "w": 268,
+      "h": 167
      },
      "position": "first_screen"
     },
@@ -210,7 +238,7 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "seven countries",
+   "value": "campaigns in seven countries",
    "evidence": [
     {
      "ref": "b24",
@@ -226,7 +254,7 @@
     },
     {
      "ref": "b24",
-     "quote": "delivered similar campaigns in seven countries",
+     "quote": "We have since delivered similar campaigns in seven countries",
      "kind": "text",
      "box": {
       "x": 165,
@@ -245,7 +273,7 @@
    "evidence": [
     {
      "ref": "b47",
-     "quote": "For over a decade",
+     "quote": "For over a decade, DMI has been committed to improving health outcomes",
      "kind": "text",
      "box": {
       "x": 656,
@@ -287,18 +315,6 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l7",
-     "quote": "IMPACT",
-     "kind": "link",
-     "box": {
-      "x": 792,
-      "y": 23,
-      "w": 55,
-      "h": 40
-     },
-     "position": "one_click"
-    },
-    {
      "ref": "b24",
      "quote": "saving an estimated 22,000 lives between 2020 and 2025",
      "kind": "text",
@@ -307,6 +323,18 @@
       "y": 2472,
       "w": 440,
       "h": 79
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b23",
+     "quote": "our radio campaign increased malaria diagnoses by 56%",
+     "kind": "text",
+     "box": {
+      "x": 165,
+      "y": 2253,
+      "w": 437,
+      "h": 193
      },
      "position": "lower"
     },
@@ -333,6 +361,18 @@
       "h": 193
      },
      "position": "lower"
+    },
+    {
+     "ref": "b24",
+     "quote": "saving an estimated 22,000 lives between 2020 and 2025",
+     "kind": "text",
+     "box": {
+      "x": 165,
+      "y": 2472,
+      "w": 440,
+      "h": 79
+     },
+     "position": "lower"
     }
    ]
   },
@@ -355,7 +395,7 @@
    "evidence": [
     {
      "ref": "b23",
-     "quote": "increased malaria diagnoses by 56%",
+     "quote": "our radio campaign increased malaria diagnoses by 56%",
      "kind": "text",
      "box": {
       "x": 165,
@@ -367,7 +407,7 @@
     },
     {
      "ref": "b24",
-     "quote": "saving an estimated 22,000 lives",
+     "quote": "saving an estimated 22,000 lives between 2020 and 2025",
      "kind": "text",
      "box": {
       "x": 165,
@@ -410,7 +450,7 @@
    "evidence": [
     {
      "ref": "b23",
-     "quote": "randomised controlled trials (RCTs)",
+     "quote": "We have conducted the first randomised controlled trials (RCTs)",
      "kind": "text",
      "box": {
       "x": 165,
@@ -421,8 +461,20 @@
      "position": "lower"
     },
     {
+     "ref": "b32",
+     "quote": "Child Survival Randomised Controlled Trial",
+     "kind": "text",
+     "box": {
+      "x": 225,
+      "y": 3966,
+      "w": 381,
+      "h": 171
+     },
+     "position": "lower"
+    },
+    {
      "ref": "b23",
-     "quote": "We have conducted the first randomised controlled trials (RCTs) to prove that mass media campaigns can change behaviours and improve health.",
+     "quote": "We have conducted the first randomised controlled trials (RCTs) to prove that mass media campaigns can change behaviours and improve health",
      "kind": "text",
      "box": {
       "x": 165,
@@ -459,7 +511,7 @@
    "evidence": [
     {
      "ref": "b54",
-     "quote": "endorsed and recommended by independent evaluators",
+     "quote": "We are endorsed and recommended by independent evaluators",
      "kind": "text",
      "box": {
       "x": 210,
@@ -471,7 +523,7 @@
     },
     {
      "ref": "i9",
-     "note": "The Life You Can Save logo in the endorsers row",
+     "note": "The Life You Can Save logo in the Our endorsers block",
      "kind": "image",
      "box": {
       "x": 735,
@@ -483,7 +535,7 @@
     },
     {
      "ref": "b54",
-     "quote": "We are endorsed and recommended by independent evaluators",
+     "quote": "We are endorsed and recommended by independent evaluators on the basis of our evidence of impact and cost-effectiveness.",
      "kind": "text",
      "box": {
       "x": 210,
@@ -599,7 +651,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "round black play button under the headline, left of the photo",
+     "note": "icon-only black round play button under the hero text, left side",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -610,14 +662,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "i13",
-     "note": "round black play button under the hero text, the only button in the hero",
-     "kind": "image",
+     "ref": "s0",
+     "note": "round black icon-only play button at lower left of the hero, under the headline; the only hero control",
+     "kind": "segment",
      "box": {
-      "x": 90,
-      "y": 646,
-      "w": 72,
-      "h": 78
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -625,37 +677,37 @@
   },
   "primary_audience": {
    "status": "refereed",
-   "reason": "The page is built around RCT evidence (b23), trial projects (b32-b39), partnerships (b46) and evaluator endorsements (b54), with no asks or stories for donors beyond the menu Donate link, so it reads as written for funders, partners and researchers.",
+   "reason": "b15, the RCT and evidence sections, 'Our endorsers' and 'Who we work with' address funders and partners; the DONATE item (l10) is only a menu link.",
    "referees": {
-    "referee": "A",
-    "check": "A"
+    "referee": "B",
+    "check": "B"
    },
-   "winner": "coder_b",
+   "winner": "coder_a",
    "value": "institutions",
    "evidence": [
     {
-     "ref": "b23",
-     "quote": "We have conducted the first randomised controlled trials (RCTs)",
+     "ref": "b15",
+     "quote": "We create evidence-based behaviour change campaigns",
      "kind": "text",
      "box": {
-      "x": 165,
-      "y": 2253,
-      "w": 437,
-      "h": 193
+      "x": 90,
+      "y": 504,
+      "w": 390,
+      "h": 51
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b54",
-     "quote": "on the basis of our evidence of impact and cost-effectiveness",
+     "ref": "b7",
+     "quote": "Impact",
      "kind": "text",
      "box": {
-      "x": 210,
-      "y": 7043,
-      "w": 450,
-      "h": 79
+      "x": 792,
+      "y": 26,
+      "w": 55,
+      "h": 33
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -720,7 +772,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-bleed photo of a mother and son with a play button (video)",
+     "note": "full-bleed photo of a mother and son with a round play button, left; showreel still",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -732,7 +784,7 @@
     },
     {
      "ref": "i1",
-     "note": "full-width photo of a mother holding her son with a play control (i13) at lower left: a still with a play control",
+     "note": "full-bleed still of a mother holding her son with a play button over it at lower left",
      "kind": "image",
      "box": {
       "x": 0,
@@ -750,7 +802,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "mother holding her young son outdoors",
+     "note": "mother in a pink headscarf holding her smiling son",
      "kind": "image",
      "box": {
       "x": 0,
@@ -762,7 +814,7 @@
     },
     {
      "ref": "i1",
-     "note": "smiling mother in a pink headscarf holding a young boy outdoors, right two-thirds of the hero",
+     "note": "smiling woman in a pink headscarf holding a young boy, rural setting",
      "kind": "image",
      "box": {
       "x": 0,
@@ -792,8 +844,20 @@
      "position": "first_screen"
     },
     {
+     "ref": "i2",
+     "note": "woman sitting with a radio",
+     "kind": "image",
+     "box": {
+      "x": 735,
+      "y": 990,
+      "w": 705,
+      "h": 705
+     },
+     "position": "lower"
+    },
+    {
      "ref": "i1",
-     "note": "mother holding her son, hero",
+     "note": "mother holding her young son, full-bleed hero",
      "kind": "image",
      "box": {
       "x": 0,
@@ -817,7 +881,7 @@
     },
     {
      "ref": "i4",
-     "note": "father sitting on a mat with a small girl in a village",
+     "note": "man and young girl seated on a mat in a village",
      "kind": "image",
      "box": {
       "x": 120,
@@ -836,19 +900,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "young boy in a sports shirt held by his mother",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 86,
-      "w": 1440,
-      "h": 814
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i1",
-     "note": "boy of about four or five held by his mother",
+     "note": "young boy held by his mother",
      "kind": "image",
      "box": {
       "x": 0,
@@ -860,7 +912,31 @@
     },
     {
      "ref": "i3",
-     "note": "boy holding a radio up beside his head",
+     "note": "boy holding a radio",
+     "kind": "image",
+     "box": {
+      "x": 720,
+      "y": 2030,
+      "w": 720,
+      "h": 843
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i1",
+     "note": "young boy of about four held by his mother",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 86,
+      "w": 1440,
+      "h": 814
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i3",
+     "note": "boy holding a radio",
      "kind": "image",
      "box": {
       "x": 720,
@@ -872,7 +948,7 @@
     },
     {
      "ref": "i4",
-     "note": "small girl sitting with her father",
+     "note": "small girl seated with a man",
      "kind": "image",
      "box": {
       "x": 120,
@@ -893,24 +969,25 @@
  },
  "observations": {
   "coder_a": [
-   "Evidence is the main selling point: RCTs, a 56% figure and 'estimated lives saved' appear above the projects, and the projects themselves are titled 'Randomised Controlled Trial'.",
-   "The 'Our endorsers' block shows The Life You Can Save, Founders Pledge and Impact Matters as recommending evaluators, which I coded as ratings_awards.",
-   "The page repeats a three-step model (Create, Test, Scale) as a framing of how the organisation works.",
-   "Lives saved are labelled 'estimated' and 'modelling suggests', a hedge in the claim itself.",
-   "Radios held by the people photographed are a recurring visual that signals the media-campaign method."
+   "The method is the pitch: 'Create, Test, Scale' and an RCT-based 'Impact at Scale' section lead the page, and projects are labelled as randomised controlled trials.",
+   "Radio sets recur as the visual motif (woman with radio, boy holding a radio), tying the images to the intervention.",
+   "Modelled lives saved ('an estimated 22,000') are presented as bold numbers, so outcome figures are estimates, not counts.",
+   "Independent evaluators (The Life You Can Save, Founders Pledge, Impact Matters) are shown as 'Our endorsers', coded as ratings; the wording blurs endorsement and rating.",
+   "The hero play button has no label, so the primary call to action is a bare icon."
   ],
   "coder_b": [
-   "Evidence is the main selling point: RCT results, modelled lives saved and cost-effectiveness run through the page, and the 'Our endorsers' block shows charity-evaluator logos (The Life You Can Save, Founders Pledge, Impact Matters) instead of partner logos.",
-   "Lives-saved figures are labelled 'estimated' and 'modelling suggests'. The codebook has no way to record whether a claim is hedged or qualified.",
-   "The 'Create, Test, Scale' block spells out an operating model (make campaigns, test them rigorously, scale the winners); a stated theory of change or delivery model is not captured by any code.",
-   "Photos show radios as props in several images (woman with radio, boy holding radio): the delivery channel itself is part of the imagery.",
-   "No population is named as served (only topics such as child survival and family planning), so says_who is false even though the photos show mothers and children in West Africa. Headline value keeps the block's missing space ('ChangingBehaviours.') so it matches the captured text."
+   "Radios recur as a visual motif: several portraits show people holding radios, tying the imagery to the delivery channel rather than to a need.",
+   "The homepage leads its impact case with method: RCTs, 'modelling suggests' estimates and 'most rigorous methodologies feasible', hedging the lives-saved figures openly.",
+   "Projects are named after their evaluations ('Child Survival Randomised Controlled Trial', 'Early Childhood Development RCT'), so the trial is the project label.",
+   "Charity-evaluator logos are framed as 'Our endorsers' with a button to 'Who we work with', blurring endorsement, ratings and partners; I coded them as ratings_awards.",
+   "The hero still carries a play control (Showreel is also a menu item), so I coded hero_media video though no player is open; the photo alone would code as photo.",
+   "No specific population is named in text (the meta description's 'low-income countries' is not visible), so says_who is false despite mother-and-child imagery."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

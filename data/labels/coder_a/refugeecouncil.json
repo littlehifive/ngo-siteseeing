@@ -1,0 +1,222 @@
+{
+ "site_id": "refugeecouncil",
+ "coder": "coder_a",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
+ "scope": {
+  "in_scope": true,
+  "reason": "Advocacy NGO for refugees and people seeking asylum in Australia: b20 'refugee communities', policy and campaign menu, news on visa measures (b56)."
+ },
+ "codes": {
+  "headline": {
+   "value": null,
+   "evidence": []
+  },
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b20",
+     "quote": "refugee communities"
+    }
+   ]
+  },
+  "says_what": {
+   "present": false,
+   "evidence": []
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "i1",
+     "note": "logo reads Refugee Council of Australia, a country in the organisation's own name"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "other",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "first screen is a photo of people at a communal dinner with a Donate now button and no headline text"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_places": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_age": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_money": {
+   "present": false,
+   "evidence": []
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_story": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_activity_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": false,
+   "evidence": []
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": false,
+   "evidence": []
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b11",
+     "quote": "Donate"
+    },
+    {
+     "ref": "b18",
+     "quote": "Donate now"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_newsletter": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b82",
+     "quote": "Add impact to your inbox"
+    },
+    {
+     "ref": "l81",
+     "quote": "SUBMIT"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "label": "Donate now",
+   "evidence": [
+    {
+     "ref": "b18",
+     "quote": "Donate now"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "institutions",
+   "evidence": [
+    {
+     "ref": "b6",
+     "quote": "Policy"
+    },
+    {
+     "ref": "b9",
+     "quote": "Media & publications"
+    }
+   ]
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": false,
+   "evidence": []
+  },
+  "leadership": {
+   "present": false,
+   "evidence": []
+  },
+  "hero_media": {
+   "value": "photo",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "full-width photo of people eating together at a long table, Donate now button centre"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_other",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "diners at a communal table, two smiling women in the foreground, no role stated"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "photo of people at a communal dinner, women smiling in the foreground"
+    },
+    {
+     "ref": "i18",
+     "note": "group of people at a park for Refugee Week"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": false,
+   "evidence": []
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  }
+ },
+ "observations": [
+  "First screen has no headline text: the name is in the logo and the hero is a photo with a Donate now button; I coded headline null and lead_frame other.",
+  "A newsletter pop-up covers the lower right of the first screen (less than half), so the page behind was coded.",
+  "Page is organised around four pillars (working with communities, connect, inform, advocate) shown as icon cards, then news, publications and programmes; policy submissions and letters make up most of the news.",
+  "Programmes such as Refugee Welcome Zones and Refugee Week are named with photos but no description of activities, so says_what is false.",
+  "Nav lists Members hub and Statistics in the utility bar, signalling a sector-facing resource role."
+ ]
+}

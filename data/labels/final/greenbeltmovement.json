@@ -4,67 +4,43 @@
   "in_scope": true,
   "status": "agreed",
   "reasons": {
-   "coder_a": "Programme-delivery NGO: b27 says it empowers communities to conserve the environment and b50 describes tree planting and land restoration.",
-   "coder_b": "Programme-delivery and advocacy NGO: b27 describes an environmental conservation organisation that empowers communities to conserve the environment, and b50 says it plants trees and restores degraded land."
+   "coder_a": "Environmental conservation NGO: b27 says it empowers communities to conserve the environment through tree growing.",
+   "coder_b": "Environmental conservation NGO running tree-growing and livelihood programmes: b27 'environmental conservation organization that empowers communities' and b30 'Reforestation'."
   }
  },
  "codes": {
   "headline": {
-   "status": "agreed",
-   "value": "What We Do",
-   "evidence": [
-    {
-     "ref": "b21",
-     "quote": "What We Do",
-     "kind": "text",
-     "box": {
-      "x": 598,
-      "y": 322,
-      "w": 244,
-      "h": 47
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b21",
-     "quote": "What We Do",
-     "kind": "text",
-     "box": {
-      "x": 598,
-      "y": 322,
-      "w": 244,
-      "h": 47
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "refereed",
+   "reason": "b22 is a 18px programme card label and the larger text is a stats card (b8-b20) and the bare label b21 'What We Do', so no headline.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_a",
+   "value": null,
+   "evidence": []
   },
   "says_who": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "says_what": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "b30",
-     "quote": "Reforestation",
-     "kind": "text",
-     "box": {
-      "x": 116,
-      "y": 1352,
-      "w": 85,
-      "h": 18
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b50",
-     "quote": "By planting trees, restoring degraded lands",
+     "quote": "By planting trees, restoring degraded lands, and empowering communities",
      "kind": "text",
      "box": {
       "x": 809,
@@ -75,32 +51,24 @@
      "position": "lower"
     },
     {
-     "ref": "b17",
-     "quote": "Trees Grown",
+     "ref": "b29",
+     "span": [
+      "b29",
+      "b30"
+     ],
+     "quote": "Our programmes focus on Reforestation",
      "kind": "text",
      "box": {
-      "x": 894,
-      "y": 184,
-      "w": 48,
-      "h": 42
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b42",
-     "quote": "using tree-planting as an entry point",
-     "kind": "text",
-     "box": {
-      "x": 553,
-      "y": 1867,
-      "w": 328,
-      "h": 74
+      "x": 100,
+      "y": 1310,
+      "w": 201,
+      "h": 60
      },
      "position": "lower"
     },
     {
      "ref": "b50",
-     "quote": "By planting trees, restoring degraded lands, and empowering communities",
+     "quote": "By planting trees, restoring degraded lands",
      "kind": "text",
      "box": {
       "x": 809,
@@ -137,13 +105,25 @@
     },
     {
      "ref": "b42",
-     "quote": "We strive for better environmental management",
+     "quote": "We strive for better environmental management, community empowerment, and livelihood improvement",
      "kind": "text",
      "box": {
       "x": 553,
       "y": 1867,
       "w": 328,
       "h": 74
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b39",
+     "quote": "Our Vision",
+     "kind": "text",
+     "box": {
+      "x": 133,
+      "y": 1823,
+      "w": 100,
+      "h": 28
      },
      "position": "lower"
     },
@@ -214,14 +194,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b17",
-     "quote": "Trees Grown",
+     "ref": "b22",
+     "quote": "Restoration of Ecosystems & Forest Conservation",
      "kind": "text",
      "box": {
-      "x": 894,
-      "y": 184,
-      "w": 48,
-      "h": 42
+      "x": 76,
+      "y": 725,
+      "w": 341,
+      "h": 22
      },
      "position": "first_screen"
     }
@@ -229,47 +209,10 @@
   },
   "claim_reach": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "value": "8M Community Engagement",
-   "evidence": [
-    {
-     "ref": "b13",
-     "quote": "Community Engagement",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 184,
-      "w": 84,
-      "h": 42
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b13",
-     "quote": "Community Engagement",
-     "kind": "text",
-     "box": {
-      "x": 565,
-      "y": 184,
-      "w": 84,
-      "h": 42
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b11",
-     "quote": "8",
-     "kind": "text",
-     "box": {
-      "x": 480,
-      "y": 174,
-      "w": 24,
-      "h": 59
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "value": null,
+   "evidence": []
   },
   "claim_places": {
    "status": "agreed",
@@ -296,32 +239,37 @@
      "position": "first_screen"
     },
     {
-     "ref": "b36",
-     "quote": "Founded under the National Council of Women of Kenya",
+     "ref": "b35",
+     "quote": "1977",
      "kind": "text",
      "box": {
-      "x": 903,
-      "y": 1305,
-      "w": 112,
-      "h": 58
+      "x": 824,
+      "y": 1314,
+      "w": 65,
+      "h": 39
      },
      "position": "lower"
     },
     {
-     "ref": "b10",
-     "quote": "YEARS OF FOUNDATION",
+     "ref": "b8",
+     "span": [
+      "b8",
+      "b9",
+      "b10"
+     ],
+     "quote": "48 + YEARS OF FOUNDATION",
      "kind": "text",
      "box": {
-      "x": 292,
-      "y": 184,
-      "w": 79,
-      "h": 42
+      "x": 200,
+      "y": 174,
+      "w": 171,
+      "h": 59
      },
      "position": "first_screen"
     },
     {
      "ref": "b27",
-     "quote": "founded by Nobel Laureate Wangari Maathai in 1977",
+     "quote": "in 1977",
      "kind": "text",
      "box": {
       "x": 100,
@@ -348,11 +296,23 @@
   "outcome_claim": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
+     "ref": "b20",
+     "quote": "Hectares Restored",
+     "kind": "text",
+     "box": {
+      "x": 1125,
+      "y": 184,
+      "w": 61,
+      "h": 42
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b50",
-     "quote": "we’re building resilience against the impacts of a changing climate",
+     "quote": "Our work directly contributes to carbon sequestration, watershed protection",
      "kind": "text",
      "box": {
       "x": 809,
@@ -363,8 +323,25 @@
      "position": "lower"
     },
     {
+     "ref": "b18",
+     "span": [
+      "b18",
+      "b19",
+      "b20"
+     ],
+     "quote": "4 M Hectares Restored",
+     "kind": "text",
+     "box": {
+      "x": 1040,
+      "y": 174,
+      "w": 146,
+      "h": 59
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "b50",
-     "quote": "Our work directly contributes to carbon sequestration, watershed protection, and the creation of sustainable livelihoods",
+     "quote": "Our work directly contributes to carbon sequestration, watershed protection",
      "kind": "text",
      "box": {
       "x": 809,
@@ -388,26 +365,14 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b17",
-     "quote": "Trees Grown",
+     "ref": "b15",
+     "quote": "51",
      "kind": "text",
      "box": {
-      "x": 894,
-      "y": 184,
-      "w": 48,
-      "h": 42
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b20",
-     "quote": "Hectares Restored",
-     "kind": "text",
-     "box": {
-      "x": 1125,
-      "y": 184,
-      "w": 61,
-      "h": 42
+      "x": 784,
+      "y": 174,
+      "w": 49,
+      "h": 59
      },
      "position": "first_screen"
     },
@@ -425,12 +390,36 @@
     },
     {
      "ref": "b15",
-     "quote": "51",
+     "span": [
+      "b15",
+      "b16",
+      "b17"
+     ],
+     "quote": "51 M Trees Grown",
      "kind": "text",
      "box": {
       "x": 784,
       "y": 174,
-      "w": 49,
+      "w": 158,
+      "h": 59
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "evidence": [
+    {
+     "ref": "b18",
+     "quote": "4",
+     "kind": "text",
+     "box": {
+      "x": 1040,
+      "y": 174,
+      "w": 24,
       "h": 59
      },
      "position": "first_screen"
@@ -446,14 +435,25 @@
       "h": 42
      },
      "position": "first_screen"
+    },
+    {
+     "ref": "b18",
+     "span": [
+      "b18",
+      "b19",
+      "b20"
+     ],
+     "quote": "4 M Hectares Restored",
+     "kind": "text",
+     "box": {
+      "x": 1040,
+      "y": 174,
+      "w": 146,
+      "h": 59
+     },
+     "position": "first_screen"
     }
    ]
-  },
-  "ev_outcome_numbers": {
-   "status": "agreed",
-   "present": false,
-   "position": "absent",
-   "evidence": []
   },
   "ev_external": {
    "status": "agreed",
@@ -480,10 +480,10 @@
     },
     {
      "ref": "i11",
-     "note": "Bezos Earth Fund logo in partners row",
+     "note": "logo row: Mujeres por Africa, World Resources Institute, Bezos Earth Fund, The Mainichi, Restore Africa",
      "kind": "image",
      "box": {
-      "x": 529,
+      "x": 507,
       "y": 4264,
       "w": 160,
       "h": 80
@@ -491,14 +491,14 @@
      "position": "lower"
     },
     {
-     "ref": "b65",
-     "quote": "Our Partners",
-     "kind": "text",
+     "ref": "i8",
+     "note": "Mujeres por Africa logo in the 'Our Partners' row",
+     "kind": "image",
      "box": {
-      "x": 635,
-      "y": 4183,
-      "w": 169,
-      "h": 39
+      "x": -41,
+      "y": 4264,
+      "w": 159,
+      "h": 80
      },
      "position": "lower"
     },
@@ -507,7 +507,7 @@
      "note": "World Resources Institute logo in the partner row",
      "kind": "image",
      "box": {
-      "x": 341,
+      "x": 319,
       "y": 4264,
       "w": 128,
       "h": 80
@@ -519,7 +519,7 @@
      "note": "Bezos Earth Fund logo in the partner row",
      "kind": "image",
      "box": {
-      "x": 529,
+      "x": 507,
       "y": 4264,
       "w": 160,
       "h": 80
@@ -542,18 +542,6 @@
       "y": 986,
       "w": 597,
       "h": 159
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b62",
-     "quote": "Nobel Peace Prize laureate, 2004",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 3421,
-      "w": 472,
-      "h": 19
      },
      "position": "lower"
     },
@@ -584,17 +572,10 @@
    ]
   },
   "press": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "A",
-    "check": "B"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "endorsement": {
    "status": "agreed",
@@ -607,6 +588,18 @@
    "present": true,
    "position": "first_screen",
    "evidence": [
+    {
+     "ref": "b7",
+     "quote": "donate now",
+     "kind": "text",
+     "box": {
+      "x": 1230,
+      "y": 41,
+      "w": 83,
+      "h": 17
+     },
+     "position": "first_screen"
+    },
     {
      "ref": "l8",
      "quote": "DONATE NOW",
@@ -632,26 +625,14 @@
      "position": "lower"
     },
     {
-     "ref": "l8",
-     "quote": "DONATE NOW",
-     "kind": "link",
+     "ref": "i20",
+     "note": "PayPal Donate button in the footer",
+     "kind": "image",
      "box": {
-      "x": 1203,
-      "y": 22,
-      "w": 137,
-      "h": 56
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l14",
-     "quote": "Support Our Work",
-     "kind": "link",
-     "box": {
-      "x": 615,
-      "y": 4378,
-      "w": 210,
-      "h": 51
+      "x": 971,
+      "y": 5249,
+      "w": 147,
+      "h": 47
      },
      "position": "lower"
     }
@@ -713,75 +694,57 @@
    ]
   },
   "primary_cta": {
-   "status": "agreed",
-   "value": "donate",
-   "label": "donate now",
-   "evidence": [
-    {
-     "ref": "l8",
-     "quote": "DONATE NOW",
-     "kind": "link",
-     "box": {
-      "x": 1203,
-      "y": 22,
-      "w": 137,
-      "h": 56
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l8",
-     "quote": "DONATE NOW",
-     "kind": "link",
-     "box": {
-      "x": 1203,
-      "y": 22,
-      "w": 137,
-      "h": 56
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "primary_audience": {
    "status": "agreed",
    "value": "general",
    "evidence": [
     {
-     "ref": "b27",
-     "quote": "is a globally renowned environmental conservation organization",
+     "ref": "b21",
+     "quote": "What We Do",
      "kind": "text",
      "box": {
-      "x": 100,
-      "y": 986,
-      "w": 597,
-      "h": 159
+      "x": 598,
+      "y": 322,
+      "w": 244,
+      "h": 47
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b52",
-     "quote": "Find answers to common questions about the Green Belt Movement.",
+     "ref": "b21",
+     "quote": "What We Do",
      "kind": "text",
      "box": {
-      "x": 110,
-      "y": 2720,
-      "w": 423,
-      "h": 143
+      "x": 598,
+      "y": 322,
+      "w": 244,
+      "h": 47
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b26",
-     "quote": "About the Green Belt Movement",
-     "kind": "text",
+     "ref": "s0",
+     "note": "first screen is a stats card and three programme cards; menu is informational (Who We Are, Resources, Media Center)",
+     "kind": "segment",
      "box": {
-      "x": 100,
-      "y": 912,
-      "w": 554,
-      "h": 51
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
      },
-     "position": "lower"
+     "position": "first_screen"
     }
    ]
   },
@@ -803,18 +766,6 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b61",
-     "quote": "Prof. Wangari Maathai",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 3375,
-      "w": 283,
-      "h": 37
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b60",
      "quote": "Founder, 1977",
      "kind": "text",
@@ -823,6 +774,18 @@
       "y": 3351,
       "w": 102,
       "h": 15
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b61",
+     "quote": "Prof. Wangari Maathai",
+     "kind": "text",
+     "box": {
+      "x": 835,
+      "y": 3375,
+      "w": 283,
+      "h": 37
      },
      "position": "lower"
     },
@@ -849,18 +812,6 @@
       "h": 15
      },
      "position": "lower"
-    },
-    {
-     "ref": "b61",
-     "quote": "Prof. Wangari Maathai",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 3375,
-      "w": 283,
-      "h": 37
-     },
-     "position": "lower"
     }
    ]
   },
@@ -870,37 +821,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "three photo cards under the What We Do banner (farmer, women planting, Nairobi skyline) fill the lower half; a stats card sits above",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "row of three photo cards under the 'What We Do' banner takes the largest share of the first screen; above it a white stats card",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "hero_subject": {
-   "status": "agreed",
-   "value": "people_served",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "farmer with pitchfork and women planting seedlings in two of the three photos",
+     "note": "three large photo cards under the stats card: a farmer with a fork, women planting seedlings, Nairobi skyline and park",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -912,7 +833,37 @@
     },
     {
      "ref": "i2",
-     "note": "man in a field raising a fist and holding a hoe, smiling",
+     "note": "row of three photo cards filling the lower half of s0 below a stats card and a 'What We Do' banner",
+     "kind": "image",
+     "box": {
+      "x": 25,
+      "y": 421,
+      "w": 443,
+      "h": 296
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "hero_subject": {
+   "status": "agreed",
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "farmers and women planting trees in the left and centre photos",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i2",
+     "note": "smiling farmer with a hoe in a field",
      "kind": "image",
      "box": {
       "x": 25,
@@ -924,7 +875,7 @@
     },
     {
      "ref": "i3",
-     "note": "three women kneeling and planting seedlings",
+     "note": "women planting seedlings",
      "kind": "image",
      "box": {
       "x": 498,
@@ -942,8 +893,20 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "s0",
+     "note": "farmer and three women planting seedlings in the first-screen photo cards",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "i2",
-     "note": "farmer in orange hat with pitchfork",
+     "note": "farmer with a hoe celebrating in a field",
      "kind": "image",
      "box": {
       "x": 25,
@@ -964,42 +927,6 @@
       "h": 296
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i2",
-     "note": "man celebrating in a field with a hoe",
-     "kind": "image",
-     "box": {
-      "x": 25,
-      "y": 421,
-      "w": 443,
-      "h": 296
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i3",
-     "note": "three women planting seedlings",
-     "kind": "image",
-     "box": {
-      "x": 498,
-      "y": 421,
-      "w": 443,
-      "h": 296
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i23",
-     "note": "portrait of Wangari Maathai holding a seedling",
-     "kind": "image",
-     "box": {
-      "x": 807,
-      "y": 2760,
-      "w": 533,
-      "h": 710
-     },
-     "position": "lower"
     }
    ]
   },
@@ -1018,25 +945,25 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen opens with a four-number stats card (48+ years, 8M community engagement, 51M trees, 4M hectares) before any message; there is no headline sentence.",
-   "The homepage never names where it works (Kenya appears only in the founding body's name and the footer address); an FAQ lists 'Where does the Green Belt Movement operate?' collapsed.",
-   "Founder Wangari Maathai is a large portrait feature with Nobel Peace Prize; the organisation's identity leans on her.",
-   "Vision, mission and values are laid out as three cards.",
-   "An Instagram feed is embedded near the foot; 'Community Engagement 8M' is ambiguous as a people-reached claim."
+   "First screen opens with a stats card and a 'What We Do' section label, so there is no true headline; headline is null.",
+   "Homepage leans on the founder, Wangari Maathai (Nobel 2004), with a portrait card and a Nobel line.",
+   "'8M Community Engagement' has an unclear unit and was not coded as reach; no country is named in the body text apart from the founding body and footer address.",
+   "FAQ accordion (collapsed) is used as a way to say who the organisation is and where it works.",
+   "Instagram feed is embedded near the bottom."
   ],
   "coder_b": [
-   "The first screen has no hero image or headline: it opens on a stats card (48+ years, 8M, 51M trees, 4M hectares) and a 'What We Do' banner over three programme photo cards.",
-   "The founder (Wangari Maathai, Nobel laureate) is central: named in the about text, given a large portrait card, and a footer link; founder legacy is a recurring identity device no code captures.",
-   "An FAQ accordion on the homepage ('Where does the Green Belt Movement operate?') hides answers behind clicks, so where it works is never stated in visible text; Kenya appears only in the founding body's name and the footer address, which I did not count for says_where.",
-   "'Our Partners' logo row mixes funders (Bezos Earth Fund, WRI) with a newspaper masthead (The Mainichi); I coded the masthead as press per the 'any heading' rule.",
-   "says_who coded false: the page only names 'communities, particularly women' and 'marginalized communities', which read as broad groups like 'rural communities'.",
-   "A live Instagram feed embed fills the lower page; social-media feeds as homepage content recur and no code captures them."
+   "The first screen has no hero message: it opens with a stats card and a 'What We Do' banner over programme cards, so the headline falls back to the first programme card label.",
+   "The founder's legacy is a central theme: a large portrait card of Wangari Maathai ('Everything we do grows from her vision') carries credibility that no single code captures.",
+   "The homepage never names Kenya as a place of work in visible text; Kenya appears only in the founding body's name and the Nairobi footer address, both excluded, so says_where is false despite an obviously Kenyan organisation.",
+   "An FAQ accordion takes a full section, with most answers collapsed, including 'Where does the Green Belt Movement operate?'.",
+   "An embedded Instagram feed fills the lower page, using social posts as the news section.",
+   "says_who rests on the habitat (forests, degraded lands); the human population is given only as 'communities, particularly women' and 'marginalized communities', which lack a specific qualifier."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": "Claude Opus",
- "referee_check_model": "Claude Sonnet"
+ "referee_model": "Claude Sonnet",
+ "referee_check_model": "Claude Haiku"
 }

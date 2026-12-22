@@ -5,11 +5,13 @@
  "scope": {
   "coder_a": {
    "in_scope": true,
-   "reason": "Disability equality charity running advice, a helpline and campaigns: b17 'We campaign to transform attitudes to disability' and b25 advice and support."
+   "reason": "Disability equality charity: b17 says it campaigns and provides information and support, and runs a helpline.",
+   "excluded_as": null
   },
   "coder_b": {
    "in_scope": true,
-   "reason": "Disability campaigning and support charity: b17 'We campaign to transform attitudes to disability... provide information and support', and it runs a free disability helpline (b55)."
+   "reason": "Disability equality charity running campaigns and support services: b17 'We campaign to transform attitudes to disability' and b55 'Free disability helpline'.",
+   "excluded_as": null
   },
   "status": "agreed",
   "in_scope": true
@@ -101,16 +103,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b21",
-      "quote": "supporting a disabled person and their family",
+      "ref": "b37",
+      "quote": "creating an equal future with disabled people",
       "valid": true,
       "kind": "text",
-      "y": 1274,
+      "y": 2620,
       "box": {
-       "x": 550,
-       "y": 1274,
-       "w": 331,
-       "h": 119
+       "x": 755,
+       "y": 2620,
+       "w": 484,
+       "h": 56
       },
       "position": "lower"
      }
@@ -127,41 +129,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "We create opportunities and provide information and support that empowers",
-      "valid": true,
-      "kind": "text",
-      "y": 894,
-      "box": {
-       "x": 185,
-       "y": 894,
-       "w": 1098,
-       "h": 69
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b17",
-      "quote": "We campaign to transform attitudes to disability, tackle injustice and inspire action. We create opportunities and provide information and support that empowers.",
-      "valid": true,
-      "kind": "text",
-      "y": 894,
-      "box": {
-       "x": 185,
-       "y": 894,
-       "w": 1098,
-       "h": 69
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b21",
       "quote": "help fund a call to Scope’s helpline",
       "valid": true,
@@ -177,6 +144,55 @@
      }
     ],
     "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "We campaign to transform attitudes to disability",
+      "valid": true,
+      "kind": "text",
+      "y": 894,
+      "box": {
+       "x": 185,
+       "y": 894,
+       "w": 1098,
+       "h": 69
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b55",
+      "quote": "Free disability helpline",
+      "valid": true,
+      "kind": "text",
+      "y": 4153,
+      "box": {
+       "x": 70,
+       "y": 4153,
+       "w": 188,
+       "h": 22
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b39",
+      "quote": "Our online forum is a vibrant and supportive space to get advice and information",
+      "valid": true,
+      "kind": "text",
+      "y": 2811,
+      "box": {
+       "x": 50,
+       "y": 2811,
+       "w": 551,
+       "h": 54
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
     "position": "first_screen"
    },
    "status": "agreed",
@@ -186,9 +202,24 @@
   "says_where": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b82",
+      "quote": "operates in Northern Ireland",
+      "valid": true,
+      "kind": "text",
+      "y": 4868,
+      "box": {
+       "x": 63,
+       "y": 4868,
+       "w": 1314,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
@@ -206,12 +237,28 @@
        "h": 37
       },
       "position": "lower"
+     },
+     {
+      "ref": "b82",
+      "quote": "operates in Northern Ireland",
+      "valid": true,
+      "kind": "text",
+      "y": 4868,
+      "box": {
+       "x": 63,
+       "y": 4868,
+       "w": 1314,
+       "h": 33
+      },
+      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "mission_statement": {
    "coder_a": {
@@ -245,20 +292,6 @@
        "y": 426,
        "w": 301,
        "h": 170
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l17",
-      "quote": "Donate now",
-      "valid": true,
-      "kind": "link",
-      "y": 612,
-      "box": {
-       "x": 141,
-       "y": 612,
-       "w": 138,
-       "h": 45
       },
       "position": "first_screen"
      }
@@ -579,20 +612,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l17",
-      "quote": "Donate now",
-      "valid": true,
-      "kind": "link",
-      "y": 612,
-      "box": {
-       "x": 141,
-       "y": 612,
-       "w": 138,
-       "h": 45
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l10",
       "quote": "Donate now",
       "valid": true,
@@ -603,6 +622,20 @@
        "y": 95,
        "w": 145,
        "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l17",
+      "quote": "Donate now",
+      "valid": true,
+      "kind": "link",
+      "y": 612,
+      "box": {
+       "x": 141,
+       "y": 612,
+       "w": 138,
+       "h": 45
       },
       "position": "first_screen"
      }
@@ -744,20 +777,6 @@
        "h": 34
       },
       "position": "lower"
-     },
-     {
-      "ref": "l48",
-      "quote": "Sign up",
-      "valid": true,
-      "kind": "link",
-      "y": 4434,
-      "box": {
-       "x": 1189,
-       "y": 4434,
-       "w": 133,
-       "h": 45
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -819,20 +838,6 @@
        "h": 45
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "yellow button in purple circle over the hero photo",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -880,20 +885,6 @@
        "h": 170
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b19",
-      "quote": "Come together with friends, family or colleagues to raise money",
-      "valid": true,
-      "kind": "text",
-      "y": 1305,
-      "box": {
-       "x": 140,
-       "y": 1305,
-       "w": 339,
-       "h": 182
-      },
-      "position": "lower"
      }
     ],
     "value": "donors"
@@ -916,18 +907,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "b18",
-      "quote": "Fundraise for Scope this Christmas",
+      "ref": "l17",
+      "quote": "Donate now",
       "valid": true,
-      "kind": "text",
-      "y": 1229,
+      "kind": "link",
+      "y": 612,
       "box": {
-       "x": 140,
-       "y": 1229,
-       "w": 277,
-       "h": 65
+       "x": 141,
+       "y": 612,
+       "w": 138,
+       "h": 45
       },
-      "position": "lower"
+      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -992,7 +983,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "wide photo of a grandmother and a baby with a wrapped present by a Christmas tree; purple circle with headline on the left",
+      "note": "wide photo of a grandmother and a baby with a wrapped gift by a Christmas tree",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1012,7 +1003,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "wide photo of an older woman and a baby opening a Christmas present by a tree fills the hero; headline and button sit in a purple circle at left",
+      "note": "full-width photo of an older woman and a toddler opening a present by a Christmas tree, under a purple circle with the headline",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1036,7 +1027,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "older woman and a baby opening a gift at home",
+      "note": "woman and baby at Christmas; no stated role",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1049,14 +1040,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "people_other"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "i2",
-      "note": "a grandmother and a baby with a wrapped present, presented as a family the Christmas appeal helps",
+      "note": "photo of a woman and a toddler with a wrapped gift, presented beside the appeal for disabled people at Christmas",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1071,8 +1062,7 @@
     ],
     "value": "people_served"
    },
-   "status": "agreed",
-   "value": "people_served"
+   "status": "dispute"
   },
   "people_pictured": {
    "coder_a": {
@@ -1080,7 +1070,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "older woman and baby with a gift",
+      "note": "woman and baby with a gift",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1101,7 +1091,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of an older woman and a baby opening a present",
+      "note": "hero photo of an older woman and a toddler",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1112,6 +1102,20 @@
        "h": 600
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i7",
+      "note": "photo of a man in a wheelchair wearing a headset at a computer desk",
+      "valid": true,
+      "kind": "image",
+      "y": 1542,
+      "box": {
+       "x": 20,
+       "y": 1542,
+       "w": 700,
+       "h": 336
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1127,7 +1131,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "baby on the woman's lap in the hero",
+      "note": "baby on the woman's lap",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1148,7 +1152,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a baby holding a wrapped present",
+      "note": "toddler holding a wrapped present in the hero photo",
       "valid": true,
       "kind": "image",
       "y": 241,
@@ -1188,18 +1192,19 @@
  },
  "observations": {
   "coder_a": [
-   "Heavy income-generation mix: charity shops, a prize jackpot draw, event fundraising and donations are all offered on the homepage, not just a donate button.",
-   "Helpline numbers, live chat and a service-user forum are prominent in the footer and mid-page, so the page serves people seeking help as well as donors.",
-   "Problem statistics about disability inequality (72% negative attitudes, extra 1,095 pounds a month) are used as a framing panel, not as results.",
-   "Campaign material is policy-facing (responses to the Timms and Milburn Reviews).",
-   "Fundraising Regulator badge appears in the footer; I did not count it as a rating."
+   "Several fundraising products sit side by side: Christmas fundraising, charity shop donations and a £10,000 jackpot draw (lottery).",
+   "A problem-statement block ('Disability inequality in the UK') gives three statistics about disabled people, framed as the problem rather than as results.",
+   "A helpline (phone, chat, email) is shown in the footer as a service; the 'Get support' button sits in the header beside Donate.",
+   "Charity shops are presented as a main channel, with a shop finder and a donate-goods link.",
+   "Photos show disabled adults in work settings (headset, warehouse, cafe), which frames disability around employment."
   ],
   "coder_b": [
-   "The page mixes two audiences in turn: donor and fundraiser blocks (Christmas donation, fundraising, shop donations, a £10,000 jackpot draw) and service blocks (advice and support, online forum, free helpline with phone, chat and email).",
-   "Fundraising products go beyond donation: a lottery-style jackpot draw, charity shops and the 'Shop with us' header button. Retail and lottery income are prominent and no code captures them.",
-   "A 'Disability inequality in the UK' panel gives three problem statistics with icons (72% negative attitudes, £1,095 extra a month, twice as likely to fall out of work). The page puts more weight on problem data than on results data.",
-   "A named 10-year strategy ('An Equal Future') is promoted as a card. Strategy documents are a transparency signal the codebook does not have.",
-   "Several photos show disabled people as confident subjects in studio portraits or at work (wheelchair user at a desk, a man with Down syndrome in an apron), in line with the 'with disabled people' framing."
+   "Retail and lottery are pushed high on the page: charity shop donations, a shop finder and a £10,000 New Year jackpot draw sit beside the donation appeal.",
+   "A 'Disability inequality in the UK' section gives three problem statistics (72% negative attitudes, £1,095 extra monthly cost, twice as likely to fall out of work) with icons; no code captures problem statistics below the fold.",
+   "Helpline access is a large footer element with phone, live chat and email, plus a separate Supporter Care line for donors.",
+   "News teasers are policy responses to government reviews (Timms, Milburn), signalling an advocacy role that the ask codes do not capture.",
+   "says_who coded from 'disabled people' (a group defined by condition); the page names no narrower population.",
+   "The 'Our impact' card links to an impact page but the homepage itself carries no figures."
   ]
  },
  "models": {

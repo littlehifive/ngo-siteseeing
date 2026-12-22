@@ -2,342 +2,49 @@
   "site_id": "noorahealth",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.2",
-  "scope": {
-    "in_scope": true,
-    "reason": "Programme-delivery NGO: b15 says it provides 'essential training and education' to family caregivers in healthcare facilities, and b65 shows it is a 501(c)(3)."
-  },
+  "codebook_version": "1.0",
+  "scope": {"in_scope": true, "reason": "Programme-delivery health NGO: b15 and b26 say it provides caregiver training and education to families inside partner hospitals in South and Southeast Asia."},
   "codes": {
-    "headline": {
-      "value": "The desire to help the people we love is universal.",
-      "evidence": [
-        {
-          "ref": "b9",
-          "quote": "The desire to help the people we love is universal."
-        }
-      ]
-    },
-    "says_who": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b13",
-          "quote": "Families and their patients"
-        },
-        {
-          "ref": "b29",
-          "quote": "train more than 58 million caregivers and patients"
-        }
-      ]
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b10",
-          "quote": "Access to caregiver training and support is not. For more than a decade, we've been building Noora Health to address this gap."
-        },
-        {
-          "ref": "b15",
-          "quote": "provide essential training and education"
-        }
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b22",
-          "quote": "India, Bangladesh, Indonesia, and Nepal"
-        },
-        {
-          "ref": "b29",
-          "quote": "expanded across India, Bangladesh, Indonesia, and Nepal"
-        }
-      ]
-    },
-    "mission_statement": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b11",
-          "quote": "At Noora Health, we believe no one should suffer because of a preventable medical condition."
-        }
-      ]
-    },
-    "lead_frame": {
-      "value": "problem",
-      "evidence": [
-        {
-          "ref": "b9",
-          "quote": "The desire to help the people we love is universal."
-        },
-        {
-          "ref": "b10",
-          "quote": "Access to caregiver training and support is not."
-        }
-      ]
-    },
-    "claim_reach": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_places": {
-      "present": true,
-      "value": "16,400+ Partner facilities",
-      "evidence": [
-        {
-          "ref": "b36",
-          "quote": "16,400+"
-        },
-        {
-          "ref": "b38",
-          "quote": "Partner facilities"
-        }
-      ]
-    },
-    "claim_age": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b10",
-          "quote": "For more than a decade"
-        },
-        {
-          "ref": "b29",
-          "quote": "Since our start in 2014"
-        }
-      ]
-    },
-    "claim_money": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_org_people": {
-      "present": false,
-      "evidence": []
-    },
-    "outcome_claim": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b39",
-          "quote": "71%"
-        },
-        {
-          "ref": "b41",
-          "quote": "Decrease in cardiac complications"
-        },
-        {
-          "ref": "b47",
-          "quote": "Reduction in newborn mortality"
-        }
-      ]
-    },
-    "ev_story": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_activity_numbers": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b29",
-          "quote": "train more than 58 million caregivers and patients"
-        },
-        {
-          "ref": "b30",
-          "quote": "47,500+"
-        },
-        {
-          "ref": "b32",
-          "quote": "Health workers trained"
-        }
-      ]
-    },
-    "ev_outcome_numbers": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b39",
-          "quote": "71%"
-        },
-        {
-          "ref": "b41",
-          "quote": "Decrease in cardiac complications"
-        },
-        {
-          "ref": "b47",
-          "quote": "Reduction in newborn mortality"
-        }
-      ]
-    },
-    "ev_external": {
-      "present": false,
-      "evidence": []
-    },
-    "partner_logos": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b17",
-          "quote": "We're partnering with the WHO"
-        },
-        {
-          "ref": "i4",
-          "note": "Audacious Project and TED logos side by side under 'Our big idea was named as an Audacious Project Grantee'"
-        }
-      ]
-    },
-    "ratings_awards": {
-      "present": false,
-      "evidence": []
-    },
-    "press": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b49",
-          "quote": "featured in"
-        },
-        {
-          "ref": "i17",
-          "note": "masthead row: The Hindu, The Lancet Global Health, Devex, The New York Times, Forbes"
-        }
-      ]
-    },
-    "endorsement": {
-      "present": false,
-      "evidence": []
-    },
-    "donate_ask": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "l8",
-          "quote": "DONATE"
-        },
-        {
-          "ref": "b50",
-          "quote": "Every contribution counts"
-        },
-        {
-          "ref": "l25",
-          "quote": "DONATE"
-        }
-      ]
-    },
-    "ask_action": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_volunteer": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_newsletter": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "b54",
-          "quote": "Subscribe to our mailing list to receive the latest news and updates from Noora Health."
-        },
-        {
-          "ref": "l26",
-          "quote": "SUBMIT"
-        }
-      ]
-    },
-    "primary_cta": {
-      "value": "donate",
-      "label": "DONATE",
-      "evidence": [
-        {
-          "ref": "l8",
-          "quote": "DONATE"
-        }
-      ]
-    },
-    "primary_audience": {
-      "value": "donors",
-      "evidence": [
-        {
-          "ref": "b51",
-          "quote": "Every donation entrusted to us goes directly towards building programs that equip and train caregivers."
-        },
-        {
-          "ref": "l8",
-          "quote": "DONATE"
-        }
-      ]
-    },
-    "financials": {
-      "present": false,
-      "evidence": []
-    },
-    "annual_report": {
-      "present": false,
-      "evidence": []
-    },
-    "leadership": {
-      "present": false,
-      "evidence": []
-    },
-    "hero_media": {
-      "value": "photo",
-      "evidence": [
-        {
-          "ref": "i1",
-          "note": "photo filling the right two-thirds: elderly women in headscarves seated in a clinic waiting area"
-        }
-      ]
-    },
-    "hero_subject": {
-      "value": "people_served",
-      "evidence": [
-        {
-          "ref": "i1",
-          "note": "older women patients and family members in a health facility, one looking at the camera"
-        }
-      ]
-    },
-    "people_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "i1",
-          "note": "elderly women seated in a clinic"
-        },
-        {
-          "ref": "i2",
-          "note": "families walking out of a hospital emergency entrance"
-        },
-        {
-          "ref": "i7",
-          "note": "a nurse addressing a crowd of family members in a hospital corridor"
-        }
-      ]
-    },
-    "children_pictured": {
-      "present": true,
-      "evidence": [
-        {
-          "ref": "i19",
-          "note": "a woman holding an infant wrapped in a striped cloth, beside another woman"
-        }
-      ]
-    },
-    "beneficiary_voice": {
-      "present": false,
-      "evidence": []
-    }
+    "headline": {"value": "The desire to help the people we love is universal.", "evidence": [{"ref": "b9", "quote": "The desire to help the people we love is universal."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b10", "quote": "Access to caregiver training and support is not."}, {"ref": "b22", "quote": "family caregivers"}, {"ref": "b29", "quote": "caregivers and patients"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b10", "quote": "Access to caregiver training and support is not. For more than a decade, we've been building Noora Health to address this gap."}, {"ref": "b15", "quote": "provide essential training and education as a fundamental right of healthcare"}, {"ref": "b26", "quote": "creating a scalable program for caregiving education and training within established healthcare systems"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b22", "quote": "India, Bangladesh, Indonesia, and Nepal"}, {"ref": "b29", "quote": "expanded across India, Bangladesh, Indonesia, and Nepal"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b11", "quote": "At Noora Health, we believe no one should suffer because of a preventable medical condition."}]},
+    "lead_frame": {"value": "problem", "evidence": [{"ref": "b9", "quote": "The desire to help the people we love is universal."}, {"ref": "b10", "quote": "Access to caregiver training and support is not."}]},
+    "claim_reach": {"present": true, "value": "train more than 58 million caregivers and patients; 65 million+ Caregivers and patients trained", "evidence": [{"ref": "b29", "quote": "train more than 58 million caregivers and patients"}, {"ref": "b33", "quote": "65"}, {"ref": "b35", "quote": "Caregivers and patients trained"}]},
+    "claim_places": {"present": true, "value": "16,400+ Partner facilities", "evidence": [{"ref": "b36", "quote": "16,400"}, {"ref": "b38", "quote": "Partner facilities"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b10", "quote": "For more than a decade"}, {"ref": "b29", "quote": "Since our start in 2014"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b41", "quote": "Decrease in cardiac complications"}, {"ref": "b47", "quote": "Reduction in newborn mortality"}, {"ref": "l5", "quote": "Impact"}]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b30", "quote": "47,500"}, {"ref": "b32", "quote": "Health workers trained"}]},
+    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b39", "quote": "71"}, {"ref": "b41", "quote": "Decrease in cardiac complications"}, {"ref": "b45", "quote": "18"}]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [{"ref": "b17", "quote": "We're partnering with the WHO"}, {"ref": "i4", "note": "The Audacious Project logo beside a TED logo under 'Our big idea was named as an Audacious Project Grantee'"}]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": true, "evidence": [{"ref": "b49", "quote": "featured in"}, {"ref": "i17", "note": "The New York Times masthead in the 'featured in' carousel"}, {"ref": "i18", "note": "Forbes logo in the 'featured in' carousel"}]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l8", "quote": "DONATE"}, {"ref": "b51", "quote": "Every donation entrusted to us goes directly towards building programs"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b54", "quote": "Subscribe to our mailing list to receive the latest news and updates from Noora Health."}]},
+    "primary_cta": {"value": "donate", "label": "DONATE", "evidence": [{"ref": "l8", "quote": "DONATE"}, {"ref": "s0", "note": "filled pink DONATE pill at top right is the only button on the first screen; the hero has no button"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "l8", "quote": "DONATE"}, {"ref": "b50", "quote": "Every contribution counts"}]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "large photo filling the right three-quarters of the first screen"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "elderly women in headscarves seated in a hospital ward, one holding a walking stick, presented as the families Noora serves"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "elderly women seated in a hospital ward"}, {"ref": "i2", "note": "family members walking out of a hospital emergency entrance"}, {"ref": "i7", "note": "a health worker in a white coat teaching a crowd of family caregivers"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i19", "note": "a young woman holding a swaddled baby beside an older woman"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The organisation's service is training caregivers and patients, but the codebook sends 'people trained' to ev_activity_numbers, so claim_reach is false even though '65 million+ Caregivers and patients trained' is its main reach figure.",
-    "Two large tiles put institutional affiliations right after the problem section: a WHO partnership and selection as an Audacious Project (TED) grantee. The Audacious selection sits between a funder logo and an award. I coded it as partner_logos, not ratings_awards.",
-    "The page gives two different reach totals: 'more than 58 million caregivers and patients' in the paragraph and '65 million+' in the counter directly below it.",
-    "The problem is framed as a systemic 'power imbalance' in healthcare that leaves families out of patient care, not as a deprived population.",
-    "A full-width autoplaying video ('We are all caregivers') and a tenth-anniversary microsite promo ('A decade of caring together') are major mid-page elements.",
-    "The 'featured in' press row includes The Lancet Global Health logo linking to a journal article. On the page it reads only as coverage, so I did not count it as external evidence."
+    "The hero sets up a contrast ('desire... is universal' / 'access... is not'): the problem sits in the second line, not the headline.",
+    "A rights-based framing recurs ('a power imbalance in our global healthcare system', training 'as a fundamental right of healthcare'), which the codebook does not record.",
+    "The Lancet Global Health appears in the 'featured in' press row linking to an article, with no study described on the page, so it does not count as ev_external.",
+    "Funder and partner prestige is carried by headline-sized tiles (WHO partnership, Audacious Project grantee with TED logo) rather than a logo wall; the Audacious selection could also be read as an award.",
+    "The impact section mixes reach (65 million+ trained) with outcome percentages that give no baseline or source, a pattern worth tracking."
   ]
 }

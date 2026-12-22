@@ -6,7 +6,7 @@
 - meta description: Save the Children believe in a world in which all children survive, have the chance to learn, and are protected from abuse, neglect and exploitation.
 - html lang: en
 - page height: 4590 px (first screen is y < 900)
-- captured: 2026-12-22T00:14:36+00:00
+- captured: 2026-12-22T04:15:08+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/savethechildren/seg/)
@@ -207,10 +207,9 @@ i12 | y=2030 | 376x211 | main img ->l5 | Majid*, one, is given ready to use ther
 i13 | y=2030 | 376x211 | main img ->l7 | Sacha Myers / Save the Children | y4f07nogg688d8y0p1518ln6063q4afl.jpg
 i14 | y=2030 | 376x211 | main img ->l9 | A health worker, Geremi* (42), disinfects an area around the Ebola treatment centre with chlorinated water solution | 33674d2faf2pxw150s1nm6u4k577tr60.JPG
 i15 | y=2654 | 575x345 | main img | Cousins Atika and Dwi, both 12, laughing together in drought-affected East Sumba, Indonesia. | 01224c507041y314324i63283f4c7c0g.JPG
-i16 | y=2999 | 345x345 | main img | default-image | default-image.png
-i17 | y=3137 | 358x201 | main img ->l12 | A child stands on a doorway as floodwaters cover the floor of a family home in Piura | 5pd5u0u1n26t4nw4x1p37675d181k25r.jpg
-i18 | y=3137 | 358x201 | main img ->l17 | default-image | petition-card-default.svg
-i19 | y=3137 | 358x201 | main img ->l20 | Milana* (5) plays with a scooter at home in Dnipro | tq5tbw0u11nx127d63j2c43goye4eb0p.jpg
-i20 | y=3720 | 393x293 | main img | Lucy, four, playing outside her home in Malaita Province, the Solomon Islands. | 161d41v5gdbm15e11rmvusl84b5fs616.jpg
-i21 | y=4096 | 227x59 | nav img ->l27 | CH1876625 | 3vpusv51ycd7wiqe5365d28lqc76w2lc.svg
-i22 | y=89 | 1440x635 | main background | (no alt) | 244xc2fl367676if4t102dhydk5y4l61.jpg
+i16 | y=3137 | 358x201 | main img ->l12 | A child stands on a doorway as floodwaters cover the floor of a family home in Piura | 5pd5u0u1n26t4nw4x1p37675d181k25r.jpg
+i17 | y=3137 | 358x201 | main img ->l17 | default-image | petition-card-default.svg
+i18 | y=3137 | 358x201 | main img ->l20 | Milana* (5) plays with a scooter at home in Dnipro | tq5tbw0u11nx127d63j2c43goye4eb0p.jpg
+i19 | y=3720 | 393x293 | main img | Lucy, four, playing outside her home in Malaita Province, the Solomon Islands. | 161d41v5gdbm15e11rmvusl84b5fs616.jpg
+i20 | y=4096 | 227x59 | nav img ->l27 | CH1876625 | 3vpusv51ycd7wiqe5365d28lqc76w2lc.svg
+i21 | y=89 | 1440x635 | main background | (no alt) | 244xc2fl367676if4t102dhydk5y4l61.jpg

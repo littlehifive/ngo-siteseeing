@@ -1,32 +1,28 @@
 {
  "site_id": "biglife",
  "coder": "coder_a",
- "model": "claude-sonnet-5-5",
- "codebook_version": "0.2",
+ "model": "Claude Sonnet",
+ "codebook_version": "1.0",
  "scope": {
   "in_scope": true,
-  "reason": "Conservation NGO: b42 says rangers patrol landscapes and stop poachers in East Africa."
+  "reason": "Wildlife conservation charity: b11 says it partners with local communities to protect iconic species and habitat in the Amboseli ecosystem."
  },
  "codes": {
-  "headline": {
-   "value": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD",
+  "says_who": {
+   "present": true,
    "evidence": [
     {
-     "ref": "b10",
-     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD"
+     "ref": "b41",
+     "quote": "elephants, lions, and other endangered species"
     }
    ]
-  },
-  "says_who": {
-   "present": false,
-   "evidence": []
   },
   "says_what": {
    "present": true,
    "evidence": [
     {
-     "ref": "b42",
-     "quote": "patrolling vast landscapes, stopping poachers"
+     "ref": "b11",
+     "quote": "protect iconic species and conserve habitat"
     }
    ]
   },
@@ -43,15 +39,6 @@
    "present": false,
    "evidence": []
   },
-  "lead_frame": {
-   "value": "identity",
-   "evidence": [
-    {
-     "ref": "b10",
-     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD"
-    }
-   ]
-  },
   "claim_reach": {
    "present": false,
    "evidence": []
@@ -61,13 +48,8 @@
    "evidence": []
   },
   "claim_age": {
-   "present": true,
-   "evidence": [
-    {
-     "ref": "b33",
-     "quote": "IMPACT SINCE 2011"
-    }
-   ]
+   "present": false,
+   "evidence": []
   },
   "claim_money": {
    "present": false,
@@ -81,8 +63,8 @@
    "present": true,
    "evidence": [
     {
-     "ref": "b37",
-     "quote": "0Elephants Poached Since 2019"
+     "ref": "b36",
+     "quote": "Elephants Poached Since 2019"
     }
    ]
   },
@@ -94,12 +76,12 @@
    "present": true,
    "evidence": [
     {
-     "ref": "b34",
-     "quote": "5,000,000+Kilometers Patrolled"
+     "ref": "b33",
+     "quote": "Kilometers Patrolled"
     },
     {
-     "ref": "b35",
-     "quote": "5,000+Suspects Arrested"
+     "ref": "b34",
+     "quote": "Suspects Arrested"
     }
    ]
   },
@@ -107,8 +89,8 @@
    "present": true,
    "evidence": [
     {
-     "ref": "b37",
-     "quote": "0Elephants Poached Since 2019"
+     "ref": "b36",
+     "quote": "Elephants Poached Since 2019"
     }
    ]
   },
@@ -125,7 +107,11 @@
    "evidence": [
     {
      "ref": "i28",
-     "note": "Charity Navigator four-star, Best in America and Candid Platinum Transparency seals in footer"
+     "note": "Charity Navigator Four Star badge"
+    },
+    {
+     "ref": "i30",
+     "note": "Candid Platinum Transparency 2026 seal"
     }
    ]
   },
@@ -163,29 +149,6 @@
     }
    ]
   },
-  "primary_cta": {
-   "value": "donate",
-   "evidence": [
-    {
-     "ref": "b2",
-     "quote": "DONATE"
-    }
-   ],
-   "label": "DONATE"
-  },
-  "primary_audience": {
-   "value": "donors",
-   "evidence": [
-    {
-     "ref": "b16",
-     "quote": "DOUBLE MY GIFT"
-    },
-    {
-     "ref": "b40",
-     "quote": "JOIN THE HERD"
-    }
-   ]
-  },
   "financials": {
    "present": false,
    "evidence": []
@@ -198,30 +161,12 @@
    "present": false,
    "evidence": []
   },
-  "hero_media": {
-   "value": "video",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "full-bleed autoplay video of elephants walking in file toward Kilimanjaro"
-    }
-   ]
-  },
-  "hero_subject": {
-   "value": "place",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "elephants and savanna landscape, no people"
-    }
-   ]
-  },
   "people_pictured": {
    "present": true,
    "evidence": [
     {
      "ref": "i8",
-     "note": "photo of Maasai community members including children"
+     "note": "Maasai children and a woman in red clothing, Supporting the Community card"
     }
    ]
   },
@@ -230,20 +175,79 @@
    "evidence": [
     {
      "ref": "i8",
-     "note": "children among the group in Supporting the Community tile"
+     "note": "several children in traditional dress"
     }
    ]
   },
   "beneficiary_voice": {
    "present": false,
    "evidence": []
+  },
+  "headline": {
+   "value": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD"
+    }
+   ]
+  },
+  "lead_frame": {
+   "value": "identity",
+   "evidence": [
+    {
+     "ref": "b10",
+     "quote": "CONSERVATION SUCCEEDS WHEN COMMUNITIES LEAD"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "video",
+   "evidence": [
+    {
+     "ref": "i31",
+     "note": "autoplaying background video of an elephant herd walking toward Kilimanjaro"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "place",
+   "evidence": [
+    {
+     "ref": "i31",
+     "note": "elephant herd on savanna with Kilimanjaro"
+    }
+   ]
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "l3",
+     "quote": "DONATE"
+    },
+    {
+     "ref": "b16",
+     "quote": "DOUBLE MY GIFT"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "evidence": [
+    {
+     "ref": "l3",
+     "quote": "DONATE"
+    }
+   ],
+   "label": "DONATE"
   }
  },
  "observations": [
-  "Year-end matching appeal banner ('Double my gift') with a named elephant (Perdita) as the emotional hook.",
-  "Impact block uses zero-poaching counts ('0 elephants poached since 2019') as headline outcome metrics next to enforcement counts.",
-  "Three-country donor entities (USA, Canada, UK) listed in the footer; includes a machine-readable 'Agentic Giving' link.",
-  "Animals, not people, carry the visuals and the appeal; community appears only in the headline and a small tile.",
-  "Monthly giving club (Ranger Club, Join the Herd) is a recurring-gift framing."
+  "Impact is expressed as anti-poaching enforcement statistics (kilometres patrolled, arrests, weapons confiscated, zero poached) rather than as people reached.",
+  "Named individual animal (Perdita) used as the emotional hook in a matched-gift banner with a deadline.",
+  "Giving is segmented into Ranger Club monthly giving, shop and legacy giving, with a branded Ranger Club identity.",
+  "Three national entities (USA, Canada, UK) are listed in the footer with addresses, a multi-country fundraising structure.",
+  "Footer carries three rating and transparency seals side by side."
  ]
 }

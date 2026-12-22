@@ -1,0 +1,70 @@
+{
+ "site_id": "hearingdogs",
+ "disputes": {
+  "partner_logos": {
+   "question": "Are funders, partners or institutional supporters shown as a group?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "We have been chosen for the Telegraph Christmas Charity Appeal",
+      "valid": true,
+      "y": 2573,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "press": {
+   "question": "Does the homepage show press coverage?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "We have been chosen for the Telegraph Christmas Charity Appeal",
+      "valid": true,
+      "y": 2573,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "photo of an older man with a hearing aid, left of the first screen",
+      "valid": true,
+      "y": 84,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "text",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a large pink colour field carries the headline; the photo of an older man is clipped to a curved shape at left, about a fifth of the first screen",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

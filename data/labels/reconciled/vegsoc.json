@@ -1,0 +1,1240 @@
+{
+ "site_id": "vegsoc",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Animal-welfare and food campaigning charity: b8 and b10 run a petition against male chick culling, and the page lists cookery classes and product certification.",
+   "excluded_as": null
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Animal-welfare and diet campaigning charity: the hero is its petition to end male chick culling (b8, b10) and b26 calls it the UK's leading voice for the vegetarian movement; membership is one supporter route, not its main work.",
+   "excluded_as": null
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Sign our petition to ban hatch and dispatch now",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Sign our petition to ban hatch and dispatch now",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Sign our petition to ban hatch and dispatch now"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Stop the killing of 45M male chicks per year",
+      "valid": true,
+      "kind": "text",
+      "y": 737,
+      "box": {
+       "x": 32,
+       "y": 737,
+       "w": 342,
+       "h": 69
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Stop the killing of 45M male chicks per year",
+      "valid": true,
+      "kind": "text",
+      "y": 737,
+      "box": {
+       "x": 32,
+       "y": 737,
+       "w": 342,
+       "h": 69
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Discover more about our cookery sessions",
+      "valid": true,
+      "kind": "text",
+      "y": 2329,
+      "box": {
+       "x": 64,
+       "y": 2329,
+       "w": 336,
+       "h": 22
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b17",
+      "quote": "Explore our trademarked products and services",
+      "valid": true,
+      "kind": "text",
+      "y": 2329,
+      "box": {
+       "x": 760,
+       "y": 2329,
+       "w": 380,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "our petition to ban hatch and dispatch",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "Discover more about our cookery sessions",
+      "valid": true,
+      "kind": "text",
+      "y": 2329,
+      "box": {
+       "x": 64,
+       "y": 2329,
+       "w": 336,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "45 million day old male chicks are culled in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 1523,
+      "box": {
+       "x": 64,
+       "y": 1523,
+       "w": 611,
+       "h": 182
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "hero image text 'Add your voice and help end male chick culling in the UK', legible in s0",
+      "valid": true,
+      "kind": "image",
+      "y": 198,
+      "box": {
+       "x": 512,
+       "y": 198,
+       "w": 928,
+       "h": 740
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b10",
+      "quote": "Every year, 45 million day old male chicks are culled in the UK.",
+      "valid": true,
+      "kind": "text",
+      "y": 1523,
+      "box": {
+       "x": 64,
+       "y": 1523,
+       "w": 611,
+       "h": 182
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b26",
+      "quote": "The Vegetarian Society is the UK’s original and leading voice for the vegetarian and vegan movement.",
+      "valid": true,
+      "kind": "text",
+      "y": 4026,
+      "box": {
+       "x": 32,
+       "y": 4026,
+       "w": 830,
+       "h": 69
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "status": "agreed",
+   "value": "ask"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "hero image headline 'WE'RE CLOSE TO 50,000 SIGNATURES!' for the petition, top of the image, legible in s0",
+      "valid": true,
+      "kind": "image",
+      "y": 198,
+      "box": {
+       "x": 512,
+       "y": 198,
+       "w": 928,
+       "h": 740
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i26",
+      "note": "'The Veggie Awards 2020 Winner' badge in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 11215,
+      "box": {
+       "x": 336,
+       "y": 11215,
+       "w": 87,
+       "h": 101
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 281,
+       "y": 0,
+       "w": 103,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l3",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 281,
+       "y": 0,
+       "w": 103,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l77",
+      "quote": "Support Us",
+      "valid": true,
+      "kind": "link",
+      "y": 8769,
+      "box": {
+       "x": 64,
+       "y": 8769,
+       "w": 616,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN OUR PETITION TO BAN HATCH AND DISPATCH NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "yellow button 'Sign the petition' on the chick photo, right of centre",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "Sign Petition",
+      "valid": true,
+      "kind": "link",
+      "y": 1719,
+      "box": {
+       "x": 64,
+       "y": 1719,
+       "w": 101,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b106",
+      "quote": "sign up to our newsletters",
+      "valid": true,
+      "kind": "text",
+      "y": 9407,
+      "box": {
+       "x": 554,
+       "y": 9407,
+       "w": 520,
+       "h": 144
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b106",
+      "quote": "sign up to our newsletters",
+      "valid": true,
+      "kind": "text",
+      "y": 9407,
+      "box": {
+       "x": 554,
+       "y": 9407,
+       "w": 520,
+       "h": 144
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large yellow 'Sign the petition' button in the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l8",
+      "quote": "SIGN OUR PETITION TO BAN HATCH AND DISPATCH NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "SIGN THE PETITION"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "yellow 'SIGN THE PETITION' pill in the centre of the hero image, beside the large headline link",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l8",
+      "quote": "SIGN OUR PETITION TO BAN HATCH AND DISPATCH NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "SIGN THE PETITION"
+   },
+   "status": "agreed",
+   "value": "action",
+   "label": "SIGN THE PETITION"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Sign our petition to ban hatch and dispatch now",
+      "valid": true,
+      "kind": "text",
+      "y": 279,
+      "box": {
+       "x": 32,
+       "y": 279,
+       "w": 424,
+       "h": 422
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "first screen is a petition appeal; top bar offers Join, Lotto for Life and Donate",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "status": "agreed",
+   "value": "supporters"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l84",
+      "quote": "Meet the Team",
+      "valid": true,
+      "kind": "link",
+      "y": 10603,
+      "box": {
+       "x": 728,
+       "y": 10603,
+       "w": 101,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l84",
+      "quote": "Meet the Team",
+      "valid": true,
+      "kind": "link",
+      "y": 10603,
+      "box": {
+       "x": 728,
+       "y": 10603,
+       "w": 101,
+       "h": 19
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two slide dots at the bottom left of the hero over a chick photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slide with two carousel dots at bottom left; large photo of chicks with campaign text on the right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "crowd of day-old chicks filling the right two-thirds of the hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i1",
+      "note": "photo of a mass of yellow day-old chicks behind campaign text",
+      "valid": true,
+      "kind": "image",
+      "y": 198,
+      "box": {
+       "x": 512,
+       "y": 198,
+       "w": 928,
+       "h": 740
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "'Become a member' card: a line of adults and one child standing arm in arm on grass",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "group photo of adults and a boy standing arm in arm in a park",
+      "valid": true,
+      "kind": "image",
+      "y": 1034,
+      "box": {
+       "x": 728,
+       "y": 1034,
+       "w": 680,
+       "h": 461
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "three people cooking at a COOK! class",
+      "valid": true,
+      "kind": "image",
+      "y": 1791,
+      "box": {
+       "x": 32,
+       "y": 1791,
+       "w": 680,
+       "h": 461
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "a boy at the left end of the group photo on the membership card",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "boy of about ten at the left end of the group photo",
+      "valid": true,
+      "kind": "image",
+      "y": 1034,
+      "box": {
+       "x": 728,
+       "y": 1034,
+       "w": 680,
+       "h": 461
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Hero is a single-issue petition with a live signature count ('close to 50,000') burned into the image.",
+   "Large share of the page is earned income: cookery school, trademark certification for products, lottery and gift vouchers.",
+   "Educational 'Did you know' facts about diet, water and emissions act as a persuasion block.",
+   "Newsletter sign-up is split into two lists (society and cookery).",
+   "Trademark licensing posts (Christmas gifts, approved products) are news items serving businesses."
+  ],
+  "coder_b": [
+   "Earned-income lines share the homepage with campaigning: product trademark certification, a cookery school, gift vouchers and a 'Lotto for Life' lottery in the top bar.",
+   "Much of the page persuades individuals to change diet: 'Did you know' carbon and water facts, 'Are you veggie-curious?', and a featured recipes block.",
+   "Petition progress ('close to 50,000 signatures') was coded as claim_org_people; it counts campaign signers rather than members or staff.",
+   "The newsletter text speaks of 'our shared belief in a better future'; without the exact 'we believe' wording it was not coded as a mission statement.",
+   "The meta description gives the founding year 1847, but no year or duration is visible on the page."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}
