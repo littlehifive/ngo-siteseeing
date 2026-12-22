@@ -188,6 +188,46 @@ def robots_check(url: str) -> dict:
     return {"allowed": allowed, "note": "allowed by robots.txt" if allowed else "disallowed by robots.txt"}
 
 
+# Freeze carousels on whatever slide is showing, so the first-screen shot and the text extracted later
+# show the same slide. Known slider APIs are paused first; then every timer pending at this moment is
+# cleared (timers created later, such as scroll-triggered counters, still run).
+PAUSE_JS = r"""
+() => {
+  const out = { apis: [], timers: 0 };
+  const tryIt = (name, fn) => { try { if (fn()) out.apis.push(name); } catch (e) {} };
+  document.querySelectorAll('.swiper, .swiper-container, [class*="swiper"]').forEach((el) =>
+    tryIt('swiper', () => { const s = el.swiper; if (s && s.autoplay) { s.autoplay.stop(); return true; } }));
+  const jq = window.jQuery;
+  if (jq) {
+    tryIt('slick', () => { const s = jq('.slick-initialized'); if (s.length) { s.slick('slickPause'); return true; } });
+    tryIt('owl', () => { const s = jq('.owl-carousel'); if (s.length) { s.trigger('stop.owl.autoplay'); return true; } });
+    tryIt('flexslider', () => { const s = jq('.flexslider'); if (s.length && s.flexslider) { s.flexslider('pause'); return true; } });
+  }
+  tryIt('bootstrap', () => {
+    const B = window.bootstrap && window.bootstrap.Carousel;
+    let hit = false;
+    document.querySelectorAll('.carousel').forEach((el) => { const c = B && B.getInstance(el); if (c) { c.pause(); hit = true; } });
+    return hit;
+  });
+  tryIt('flickity', () => {
+    let hit = false;
+    if (window.Flickity) document.querySelectorAll('.flickity-enabled').forEach((el) => { const f = window.Flickity.data(el); if (f) { f.stopPlayer(); hit = true; } });
+    return hit;
+  });
+  tryIt('splide', () => {
+    let hit = false;
+    document.querySelectorAll('.splide').forEach((el) => { const s = el.splide; if (s && s.Components && s.Components.Autoplay) { s.Components.Autoplay.pause(); hit = true; } });
+    return hit;
+  });
+  // Browsers share one id pool for timeouts and intervals, so this clears both.
+  const top = window.setTimeout(() => {}, 0);
+  for (let i = 1; i <= top; i++) { window.clearTimeout(i); }
+  out.timers = top;
+  return out;
+}
+"""
+
+
 async def settle(page: Page) -> None:
     for state, timeout in (("load", 20000), ("networkidle", 6000)):
         try:
@@ -249,6 +289,11 @@ async def capture_desktop(browser: Browser, url: str, ua: str, out_raw: Path) ->
         load_s = round(time.time() - t0, 2)
         cookie = await dismiss_cookies(page)
         await page.wait_for_timeout(1000)
+        try:
+            paused = await page.evaluate(PAUSE_JS)
+        except Exception as e:
+            paused = {"error": type(e).__name__}
+        await page.wait_for_timeout(200)
         await page.screenshot(path=out_raw / "desktop_first.png", animations="disabled", timeout=60000)
         await page.evaluate(SCROLL_JS, MAX_FULL_H)
         await page.wait_for_timeout(2500)  # let scroll-triggered counters finish
@@ -256,12 +301,13 @@ async def capture_desktop(browser: Browser, url: str, ua: str, out_raw: Path) ->
         await page.wait_for_timeout(300)
         data = await page.evaluate(EXTRACT_JS)
         data["revealed_on_scroll"] = revealed
+        data["carousel_pause"] = paused
         full_h = min(int(data["doc_height"]), MAX_FULL_H)
         shot_kwargs = dict(path=out_raw / "desktop_full.png", full_page=True, animations="disabled", timeout=90000)
         if data["doc_height"] > MAX_FULL_H:
             shot_kwargs["clip"] = {"x": 0, "y": 0, "width": DESKTOP["width"], "height": MAX_FULL_H}
         await page.screenshot(**shot_kwargs)
-        (out_raw / "page.html").write_text(await page.content(), encoding="utf-8")
+        (out_raw / "page.html").write_text(await page.content(), encoding="utf-8", errors="replace")
         data.update({"load_seconds": load_s, "cookie_banner": cookie, "full_shot_height": full_h})
         return data
     finally:
@@ -315,7 +361,7 @@ async def capture_one(browser: Browser, row: dict, force: bool) -> dict:
     record["robots"] = robots
     if not robots["allowed"]:
         record["status"] = "robots_disallowed"
-        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
         return {"id": site_id, "status": record["status"]}
 
     version = browser.version
@@ -331,13 +377,13 @@ async def capture_one(browser: Browser, row: dict, force: bool) -> dict:
     except Exception as e:
         record["status"] = "error"
         record["error"] = f"{type(e).__name__}: {str(e).splitlines()[0][:300]}"
-        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
         return {"id": site_id, "status": f"error: {record['error']}"}
     try:
         record["mobile"] = await capture_mobile(browser, record["final_url"], version, out_raw)
     except Exception as e:
         record["mobile"] = {"error": f"{type(e).__name__}: {str(e).splitlines()[0][:300]}"}
-    record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+    record_path.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8", errors="replace")
     d = record["desktop"]
     return {
         "id": site_id,

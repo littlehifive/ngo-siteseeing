@@ -1,101 +1,51 @@
 {
   "site_id": "brac",
   "coder": "coder_b",
-  "model": "Claude Opus",
-  "codebook_version": "0.1",
+  "model": "claude-opus-5-5",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery development NGO: b25 calls BRAC an international development organisation that has partnered with 145 million people living in poverty."},
   "codes": {
-    "headline": {"value": "There’s always a way", "evidence": [
-      {"ref": "b21", "quote": "There’s always a way"}
-    ]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b25", "quote": "over 145 million people living with inequality and poverty"},
-      {"ref": "b29", "quote": "households lifted themselves out of extreme poverty in Bangladesh"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b31", "quote": "people accessed microfinance services through BRAC"},
-      {"ref": "b33", "quote": "children have graduated from BRAC's schools and learning centres"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b25", "quote": "international development organisation founded in Bangladesh"},
-      {"ref": "b29", "quote": "extreme poverty in Bangladesh"},
-      {"ref": "b35", "quote": "working through Africa and Asia"}
-    ]},
+    "headline": {"value": "There’s always a way", "evidence": [{"ref": "b21", "quote": "There’s always a way"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b25", "quote": "people living with inequality and poverty"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b31", "quote": "people accessed microfinance services through BRAC"}, {"ref": "b33", "quote": "children have graduated from BRAC's schools and learning centres"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b29", "quote": "out of extreme poverty in Bangladesh"}, {"ref": "b35", "quote": "working through Africa and Asia"}]},
     "mission_statement": {"present": false, "evidence": []},
-    "lead_frame": {"value": "identity", "evidence": [
-      {"ref": "b21", "quote": "There’s always a way"},
-      {"ref": "b22", "quote": "when we move beyond aid, and focus on potential."}
-    ]},
-    "claim_reach": {"present": true, "value": "partnered with over 145 million people living with inequality and poverty", "evidence": [
-      {"ref": "b25", "quote": "partnered with over 145 million people living with inequality and poverty"},
-      {"ref": "b31", "quote": "people accessed microfinance services through BRAC"},
-      {"ref": "b38", "quote": "145 million+"}
-    ]},
-    "claim_places": {"present": false, "value": null, "evidence": []},
-    "claim_age": {"present": true, "evidence": [
-      {"ref": "b25", "quote": "founded in Bangladesh in 1972"}
-    ]},
+    "lead_frame": {"value": "identity", "evidence": [{"ref": "b21", "quote": "There’s always a way"}, {"ref": "b22", "quote": "when we move beyond aid, and focus on potential."}]},
+    "claim_reach": {"present": true, "value": "over 145 million people living with inequality and poverty", "evidence": [{"ref": "b25", "quote": "partnered with over 145 million people living with inequality and poverty"}, {"ref": "b30", "quote": "16M+ people accessed microfinance services"}, {"ref": "b38", "quote": "145 million+"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b25", "quote": "founded in Bangladesh in 1972"}]},
     "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b29", "quote": "households lifted themselves out of extreme poverty in Bangladesh"},
-      {"ref": "l32", "quote": "Our impact"}
-    ]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b29", "quote": "households lifted themselves out of extreme poverty in Bangladesh"}]},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": true, "evidence": [
-      {"ref": "b28", "quote": "2.3M+"},
-      {"ref": "b29", "quote": "households lifted themselves out of extreme poverty in Bangladesh"}
-    ]},
+    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b28", "quote": "2.3M+ households lifted themselves out of extreme poverty"}]},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
     "ratings_awards": {"present": false, "evidence": []},
     "press": {"present": false, "evidence": []},
     "endorsement": {"present": false, "evidence": []},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l11", "quote": "Donate"}
-    ]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l11", "quote": "Donate"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b53", "quote": "Sign up to receive updates that matter to you."},
-      {"ref": "l38", "quote": "Subscribe"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
-      {"ref": "l11", "quote": "Donate"},
-      {"ref": "s0", "note": "magenta filled 'Donate' button at the top right of the header; the hero itself has no button"}
-    ]},
-    "primary_audience": {"value": "general", "evidence": [
-      {"ref": "b25", "quote": "BRAC is an international development organisation founded in Bangladesh in 1972"},
-      {"ref": "b42", "quote": "Updates"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b53", "quote": "Sign up to receive updates that matter to you."}, {"ref": "l38", "quote": "Subscribe"}]},
+    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [{"ref": "l11", "quote": "Donate"}, {"ref": "s0", "note": "filled magenta Donate button top right of the header; the hero carousel has no button of its own"}]},
+    "primary_audience": {"value": "general", "evidence": [{"ref": "b24", "quote": "Who we are"}, {"ref": "b42", "quote": "Updates"}]},
     "financials": {"present": false, "evidence": []},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [
-      {"ref": "b44", "quote": "Sir Fazle Hasan Abed’s 7th Death Anniversary"},
-      {"ref": "i6", "note": "photo of founder Sir Fazle Hasan Abed standing in a field"}
-    ]},
-    "hero_media": {"value": "carousel", "evidence": [
-      {"ref": "s0", "note": "full-screen photo with pause, previous and next slide controls at the lower right"},
-      {"ref": "l26", "quote": "Next image"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i1", "note": "smiling woman carrying another woman piggyback in a rural field, surrounded by children"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i1", "note": "hero photo of women and children in a rural field"},
-      {"ref": "i2", "note": "woman leading a seated group of women"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i1", "note": "several children in the hero photo, including a girl at the bottom right and children at the left"}
-    ]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "full-width photo slide with pause, previous and next controls bottom right"}, {"ref": "l26", "quote": "Next image"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "smiling young woman carrying a girl on her back in a dry field, children around them"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "women and children in a field"}, {"ref": "i2", "note": "women seated in a group meeting, one speaking"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "several young children, including a small girl in the bottom right foreground"}, {"ref": "i5", "note": "young girl writing on a chalkboard"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The hero slogan ('move beyond aid, and focus on potential') positions the organisation against conventional aid: an ideological, strengths-based frame the codebook records only as identity.",
-    "Geographic reach is shown as an interactive world map with pins ('Born in the global south, working through Africa and Asia') rather than a country count.",
-    "The header carries a sister-entity switcher (BRAC Bangladesh, International, Europe, USA) and a Bangla language toggle: the homepage is one node of a federated web presence.",
-    "The Updates section consists entirely of press releases, two of them on studies by BRAC's own research arm (BIGD) about problems, not evaluations of BRAC's work, so ev_external was coded false.",
-    "The newsletter form lets visitors pick interest streams (careers, humanitarian, leadership updates, youth volunteering), segmenting audiences at sign-up.",
-    "Judgement calls: mission_statement false (the 'Who we are' sentence has a purpose clause but is not framed as a mission); leadership true only from a founder's death-anniversary news item; the floating Share widget was not counted as ask_action."
+    "A header site chooser lists sister entities (BRAC Bangladesh, BRAC International, BRAC Europe, BRAC USA): the homepage is one node of a federated brand.",
+    "The hero slogan positions the organisation against conventional aid ('move beyond aid'), a contrast frame the codebook has no code for.",
+    "An interactive world map marks country dots without stating a count, so the geographic spread is shown but never counted.",
+    "The Updates row is all press releases, including the founder's death anniversary; the founder appears only in a news teaser with no role stated, so leadership was coded absent.",
+    "The newsletter form asks visitors to choose interests, including career opportunities and 'Youth engagement (Volunteering/Training/Scholarship)'; I did not count that option as a volunteer ask.",
+    "The 'Our impact' button next to the map links back to the homepage itself ('/')."
   ]
 }

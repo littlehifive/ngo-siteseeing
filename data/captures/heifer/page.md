@@ -5,7 +5,7 @@
 - title: Home - Heifer International
 - html lang: en
 - page height: 5875 px (first screen is y < 900)
-- captured: 2026-12-21T20:11:47+00:00
+- captured: 2026-12-22T00:14:48+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 18 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -82,15 +82,15 @@ b56 | y=2667 | 34px h2 main | Recent News & Stories
 b57 | y=3044 | 22px h4 main | How El Niño Threatens Smallholder Farmers — and Why Preparing Now Matters
 b58 | y=3136 | 12px main | November 13, 2026
 b59 | y=3169 | 14px main ->l23 | Read The Story
-b60 | y=3044 | 22px h4 main | How to Give a Donation in Someone’s Honor with Heifer
-b61 | y=3108 | 12px main | December 16, 2026
-b62 | y=3141 | 14px main ->l24 | Read The Story
-b63 | y=3044 | 22px h4 main | 2026 Annual Report Highlights
-b64 | y=3080 | 12px main | December 15, 2026
-b65 | y=3113 | 14px main ->l25 | Read The Story
-b66 | y=3044 | 22px h4 main | Young Coffee Farmers Cultivate Entrepreneurship in Oaxaca, Mexico
-b67 | y=3108 | 12px main | November 24, 2026
-b68 | y=3141 | 14px main ->l26 | Read The Story
+b60 | y=3044 | 22px h4 main | Everything You Need to Know About Giving to Charity as A Christmas Gift This Holiday Season
+b61 | y=3136 | 12px main | December 21, 2026
+b62 | y=3169 | 14px main ->l24 | Read The Story
+b63 | y=3044 | 22px h4 main | How to Give a Donation in Someone’s Honor with Heifer
+b64 | y=3108 | 12px main | December 16, 2026
+b65 | y=3141 | 14px main ->l25 | Read The Story
+b66 | y=3044 | 22px h4 main | 2026 Annual Report Highlights
+b67 | y=3080 | 12px main | December 15, 2026
+b68 | y=3113 | 14px main ->l26 | Read The Story
 b69 | y=2877 | 18px main ->l27 | Next Slide
 b70 | y=3290 | 18px main ->l28 | See All Stories
 b71 | y=3537 | 34px h2 main | The Power of Partnerships
@@ -169,9 +169,9 @@ l20 | y=1626 | link | EXPLORE MORE -> /about-us/charity-ratings
 l21 | y=1598 | link | SEE OUR PICKS -> /holiday-gift-guide
 l22 | y=2404 | link | MORE ABOUT OUR WORK -> /our-work
 l23 | y=3160 | link | Read The Story -> /blog/how-el-nino-threatens-smallholder-farmers-preparing-matters
-l24 | y=3132 | link | Read The Story -> /blog/how-to-give-a-donation-in-someones-honor-with-heifer
-l25 | y=3104 | link | Read The Story -> /blog/2026-annual-report-highlights
-l26 | y=3132 | link | Read The Story -> /blog/young-coffee-farmers-oaxaca
+l24 | y=3160 | link | Read The Story -> /blog/everything-you-need-to-know-about-giving-to-charity-as-a-christmas-gift-th
+l25 | y=3132 | link | Read The Story -> /blog/how-to-give-a-donation-in-someones-honor-with-heifer
+l26 | y=3104 | link | Read The Story -> /blog/2026-annual-report-highlights
 l27 | y=2860 | button | Next Slide
 l28 | y=3264 | link | SEE ALL STORIES -> /blog
 l29 | y=3910 | link | PARTNER WITH HEIFER -> /take-action/partners
@@ -217,9 +217,9 @@ i4 | y=1198 | 367x244 | main img | Heifer staff member Leslie explains what the 
 i5 | y=1198 | 367x244 | main img | Heifer CEO Surita Sandosham receives a shawl during a Passing on the Gift ceremony. | Untitled-design-18.png
 i6 | y=1198 | 367x244 | main img | (no alt) | Untitled-design-24.png
 i7 | y=2752 | 407x271 | main img | Farmer Milexi Rodríguez in Olanchito, Honduras. | Honduras_Milexy-15-1.jpg
-i8 | y=2752 | 407x271 | main img | (no alt) | Homepage-cards-400x300-6.png
-i9 | y=2752 | 407x271 | main img | Two women examine a cacao seedling. | GT202404-019-scaled.jpg
-i10 | y=2752 | 407x271 | main img | A woman holds two iced coffee drinks with Café Niebla Solidaria logos. | IMG_7583-scaled.jpg
+i8 | y=2752 | 407x271 | main img | A mother gives her daughter a gift to Heifer International for Christmas. | Family-Tradition_4-scaled-e1797888215129.jpg
+i9 | y=2752 | 407x271 | main img | (no alt) | Homepage-cards-400x300-6.png
+i10 | y=2752 | 407x271 | main img | Two women examine a cacao seedling. | GT202404-019-scaled.jpg
 i11 | y=3498 | 604x427 | main img | (no alt) | HF-corn.png
 i12 | y=3684 | 320x480 | main img | Black woman standing in green dress smiling. | WomanParticipant_original.jpg
 i13 | y=4425 | 206x80 | main img | bbb accredited charity | accredited-charity-seal.jpg

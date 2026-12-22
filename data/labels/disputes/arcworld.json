@@ -1,0 +1,137 @@
+{
+ "site_id": "arcworld",
+ "disputes": {
+  "headline": {
+   "question": "What is the main headline on the first screen?",
+   "A": {
+    "value": "ARC Alliance of Religions and Conservation",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "name drawn in large white type on the mountain banner image, top left",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "What is ARC?",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "What is ARC?",
+      "valid": true,
+      "y": 73,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "banner carries the organisation name; beside it a 'What is ARC?' box",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "What is ARC?",
+      "valid": true,
+      "y": 73,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "What is ARC?",
+      "valid": true,
+      "y": 73,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "ARC is a secular body that helps the world's major faiths develop environmental programmes",
+      "valid": true,
+      "y": 101,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "Cambodian government last week created a new wildlife sanctuary",
+      "valid": true,
+      "y": 1632,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "endorsement": {
+   "question": "Does the homepage quote a notable person, partner or expert endorsing the organisation?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b34",
+      "quote": "You can - and do - inspire people to change",
+      "valid": true,
+      "y": 1344,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i21",
+      "note": "'The younger generation' thumbnail: young schoolchildren in red uniforms reading",
+      "valid": true,
+      "y": 977,
+      "position": "lower"
+     },
+     {
+      "ref": "i9",
+      "note": "news thumbnail: a child washing hands at a blue water tank",
+      "valid": true,
+      "y": 1004,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

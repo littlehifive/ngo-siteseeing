@@ -1,0 +1,930 @@
+{
+ "site_id": "raptoreducationgroup",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Wildlife rehabilitation NGO: b7 says it cares for and rehabilitates sick, injured or orphaned native birds."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery nonprofit (wildlife rehabilitation): b7 says it is dedicated to the care and rehabilitation of sick, injured or orphaned native birds, and b23 shows it takes donations."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues.",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues.",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "sick, injured, or orphaned native bird species",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "care and rehabilitation of sick, injured, or orphaned native bird species",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "care and rehabilitation of sick, injured, or orphaned native bird species and public education of wildlife issues",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "care and rehabilitation of sick, injured, or orphaned native bird species",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "Dedicated to the care and rehabilitation of sick, injured, or orphaned native bird species",
+      "valid": true,
+      "kind": "text",
+      "y": 273,
+      "box": {
+       "x": 72,
+       "y": 273,
+       "w": 1235,
+       "h": 191
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "proud to receive Platinum Transparency from Candid!",
+      "valid": true,
+      "kind": "text",
+      "y": 1458,
+      "box": {
+       "x": 780,
+       "y": 1458,
+       "w": 209,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "Candid Platinum Transparency 2026 seal in the footer",
+      "valid": true,
+      "kind": "image",
+      "y": 1258,
+      "box": {
+       "x": 792,
+       "y": 1258,
+       "w": 183,
+       "h": 183
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b23",
+      "quote": "proud to receive Platinum Transparency from Candid",
+      "valid": true,
+      "kind": "text",
+      "y": 1458,
+      "box": {
+       "x": 780,
+       "y": 1458,
+       "w": 209,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 1055,
+      "box": {
+       "x": 72,
+       "y": 1055,
+       "w": 316,
+       "h": 108
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l14",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 1055,
+      "box": {
+       "x": 72,
+       "y": 1055,
+       "w": 316,
+       "h": 108
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b23",
+      "quote": "Donate with confidence",
+      "valid": true,
+      "kind": "text",
+      "y": 1458,
+      "box": {
+       "x": 780,
+       "y": 1458,
+       "w": 209,
+       "h": 131
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Learn More",
+      "valid": true,
+      "kind": "link",
+      "y": 432,
+      "box": {
+       "x": 1013,
+       "y": 432,
+       "w": 176,
+       "h": 70
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Learn More"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Learn More",
+      "valid": true,
+      "kind": "link",
+      "y": 432,
+      "box": {
+       "x": 1013,
+       "y": 432,
+       "w": 176,
+       "h": 70
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "Learn More"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "Learn More"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "Wildlife Emergency? Check out our FAQ page",
+      "valid": true,
+      "kind": "text",
+      "y": 748,
+      "box": {
+       "x": 72,
+       "y": 748,
+       "w": 293,
+       "h": 141
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "I found an injured raptor! What do I do?",
+      "valid": true,
+      "kind": "text",
+      "y": 586,
+      "box": {
+       "x": 72,
+       "y": 586,
+       "w": 330,
+       "h": 152
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b9",
+      "quote": "Please call our clinic number listed below before bringing a bird in.",
+      "valid": true,
+      "kind": "text",
+      "y": 748,
+      "box": {
+       "x": 72,
+       "y": 748,
+       "w": 293,
+       "h": 141
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of a bald eagle in flight over a river and sky",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "full-width photo of a bald eagle flying over a river landscape, behind the headline",
+      "valid": true,
+      "kind": "image",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 541
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "eagle, river and trees, no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero photo shows a bald eagle in flight above a river and wooded shoreline; no people",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Beneficiaries are animals, not people: says_who, reach and people codes do not fit; a wildlife-rescue 'what to do if you find an injured bird' service prompt takes the main body slot.",
+   "Public-service block (injured raptor guide, call the clinic) is aimed at the public finding animals, a help-seeking audience the codebook only partly covers.",
+   "Candid Platinum Transparency seal in the footer is the only credibility signal."
+  ],
+  "coder_b": [
+   "The beneficiaries are birds, not people. I coded says_who true for 'sick, injured, or orphaned native bird species' because the group is narrowly qualified, but the codebook's definition only talks about people, so animal-welfare sites need a rule.",
+   "Most of the homepage body is practical help for members of the public who find an injured bird ('I found an injured raptor! What do I do?', call the clinic first, a link to Animal Help Now). The homepage works as an emergency triage page.",
+   "Very sparse page: hero, one help section, a single Donate button and a footer. There are no numbers, stories, news or partners.",
+   "The footer carries visitor logistics: opening hours, an embedded map, 'not open to the public' and Raptor Tour season. No code covers opening hours or visiting rules.",
+   "The Candid seal is paired with donation copy ('Donate with confidence'), so the transparency seal works as a reassurance for giving."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

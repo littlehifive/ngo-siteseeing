@@ -9,7 +9,7 @@ AGREEMENT_BAR = 0.8
 
 
 def _valid(res: dict) -> list[dict]:
-    keep = ("ref", "quote", "note", "kind", "box", "position")
+    keep = ("ref", "span", "quote", "note", "kind", "box", "position")
     return [{k: it[k] for k in keep if k in it} for it in res.get("evidence", []) if it.get("valid")]
 
 
@@ -27,6 +27,31 @@ def _kappa(pairs: list[tuple[bool, bool]]) -> float | None:
 
 
 SPLIT_REASON = "The coders disagreed, and so did the two referees."
+SCOPE_KEPT = "scope uncertain; counted as in scope"
+
+
+def finalize_scope(rec: dict, decisions: dict, check_decisions: dict | None) -> dict:
+    """Final in_scope for a site. Anything short of a settled "out of scope" counts as in scope."""
+    s = rec.get("scope")
+    if s is None or (s["status"] == "agreed" and all(s[c].get("assumed") for c in ("coder_a", "coder_b"))):
+        return {"in_scope": True, "status": "assumed", "note": "coded before the scope screen; counted as in scope"}
+    reasons = {c: s[c]["reason"] for c in ("coder_a", "coder_b") if s[c].get("reason")}
+    if s["status"] == "agreed":
+        return {"in_scope": s["in_scope"], "status": "agreed", "reasons": reasons}
+    d = decisions.get("in_scope")
+    c = check_decisions.get("in_scope") if check_decisions is not None else None
+    if d is None or (check_decisions is not None and c is None):
+        return {"in_scope": True, "status": "pending", "reasons": reasons, "note": "awaiting the referees; counted as in scope"}
+    choice = d.get("choice")
+    out: dict = {"reasons": reasons, "referees": {"referee": choice}}
+    if c is not None:
+        out["referees"]["check"] = c.get("choice")
+        if c.get("choice") != choice:
+            return {**out, "in_scope": True, "status": "uncertain", "split": True, "reason": SPLIT_REASON, "note": SCOPE_KEPT}
+    if choice not in ("A", "B"):
+        return {**out, "in_scope": True, "status": "uncertain", "reason": d.get("reason"), "note": SCOPE_KEPT}
+    winner = rec["a_is"] if choice == "A" else rec["b_is"]
+    return {**out, "in_scope": s[winner]["in_scope"], "status": "refereed", "winner": winner, "reason": d.get("reason")}
 
 
 def finalize_site(rec: dict, referee: dict | None, check: dict | None = None) -> dict:
@@ -35,7 +60,7 @@ def finalize_site(rec: dict, referee: dict | None, check: dict | None = None) ->
     cmap = code_map()
     decisions = (referee or {}).get("decisions", {})
     check_decisions = (check or {}).get("decisions", {}) if check else None
-    out: dict = {"site_id": rec["site_id"], "codes": {}}
+    out: dict = {"site_id": rec["site_id"], "scope": finalize_scope(rec, decisions, check_decisions), "codes": {}}
     for cid, e in rec["codes"].items():
         code = cmap[cid]
         r1, r2 = e["coder_a"], e["coder_b"]
@@ -109,6 +134,7 @@ def run() -> None:
     }
     models: dict = {}
     lean = {r: {"coder_a": 0, "coder_b": 0, "uncertain": 0} for r in ("referee", "check")}
+    scope = {"out_of_scope": 0, "agreed": 0, "refereed": 0, "uncertain": 0, "pending": 0, "assumed": 0}
     n_sites = 0
     for sid in captured_ids():
         rec = read_json(LABELS / "reconciled" / f"{sid}.json")
@@ -121,6 +147,8 @@ def run() -> None:
         final["referee_check_model"] = (check or {}).get("model")
         write_json(LABELS / "final" / f"{sid}.json", final)
         n_sites += 1
+        scope[final["scope"]["status"]] += 1
+        scope["out_of_scope"] += final["scope"]["in_scope"] is False
         models.update({k: v for k, v in rec.get("models", {}).items() if v})
         if referee and referee.get("model"):
             models["referee"] = referee["model"]
@@ -184,10 +212,13 @@ def run() -> None:
         "referee_lean": {"referee": lean["referee"], "referee_check": lean["check"]},
         "referees_agreed": sum(r["disputes"] for r in rows) - sum(r["referees_split"] for r in rows),
         "disputes": sum(r["disputes"] for r in rows),
+        # the scope screen: how the final in_scope was reached, and how many sites are out
+        "scope": scope,
         "codes": rows,
     }
     write_json(LABELS / "scorecard.json", scorecard)
     print(f"{n_sites} sites finalized; mean agreement {scorecard['mean_agreement']:.0%}")
+    print("scope: " + ", ".join(f"{k} {v}" for k, v in scope.items()))
     print(f"{'code':22} agree  kappa  disputes  ref a/b/unc  split  uncertain  pending")
     for r in rows:
         k = f"{r['kappa']:.2f}" if r["kappa"] is not None else "  -  "

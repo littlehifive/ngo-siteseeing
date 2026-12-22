@@ -1,18 +1,10 @@
 {
-  "site_id": "noorahealth",
-  "model": "Claude Opus",
-  "decisions": {
-    "claim_org_people": {
-      "choice": "B",
-      "reason": "b36/b38 '16,400+ Partner facilities' (s4) is a count of partners, which the definition names (cf. '500 partner organisations'); the 47,500 health workers trained (b30/b32) would not qualify alone, but the partner count suffices."
-    },
-    "ev_activity_numbers": {
-      "choice": "B",
-      "reason": "b30/b32 '47,500+ Health workers trained' counts people trained, which the exclude rule assigns to people reached (claim_reach), and the page has no other output count (its other figures are people trained, partner facilities and outcome percentages, b33-b47)."
-    },
-    "primary_audience": {
-      "choice": "B",
-      "reason": "The page builds an individual-facing case ('We are all caregivers', b24) with outcomes and press, a prominent header Donate button (b8) and a dedicated donation section (b50-b52), and makes no partner or institutional ask, so individual donors fit better than 'no clear audience' (A's own cite b51 is a donation appeal)."
-    }
+ "site_id": "noorahealth",
+ "model": "Claude Opus",
+ "decisions": {
+  "claim_reach": {
+   "choice": "B",
+   "reason": "b29 'train more than 58 million caregivers and patients' is a count of people trained, which claim_reach explicitly excludes and assigns to ev_activity_numbers; 'impacting millions of lives' is a vague magnitude."
   }
+ }
 }

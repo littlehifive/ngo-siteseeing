@@ -2,13 +2,6 @@
   "site_id": "livinggoods",
   "model": "Claude Opus",
   "decisions": {
-    "claim_org_people": {
-      "choice": "A",
-      "reason": "b15, b25 and b31 count community health workers that Living Goods supports ('we now support 13,000 community health workers', with b25 listed under 'Our Impact in 2025' beside people served), so they are presented as people the organisation supports, not as its own staff, volunteers, supporters or partners, and the only own-staff figure is a percentage (b62 '96% of our staff')."
-    },
-    "ask_action": {
-      "choice": "B",
-      "reason": "b74 'Help us spread the word... amplify our message to reach more people' under 'Follow & Share' (s3) is an explicit request to share, which the definition names, and the page frames it as one of the ways to act (b66 'every action counts')."
-    }
+    "ratings_awards": {"choice": "B", "reason": "i14 and i15 in the 'We Keep Good Company' row (b62-b63, 'partners and awards below') load as a Candid Platinum Transparency 2024 seal and a Charity Navigator Four-Star badge (checked from the image files p1/p5); the capture missed them only because they lazy-load."}
   }
 }

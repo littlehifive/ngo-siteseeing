@@ -1,0 +1,1238 @@
+{
+ "site_id": "amnesty3",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Advocacy NGO: b8 says it is a global movement that campaigns for human rights."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Advocacy NGO (national section of Amnesty International): b8 'a global movement ... who campaign for human rights'."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "We campaign for a world where human rights are enjoyed by all",
+      "valid": true,
+      "kind": "text",
+      "y": 708,
+      "box": {
+       "x": 253,
+       "y": 708,
+       "w": 934,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "We campaign for a world where human rights are enjoyed by all",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "We campaign for a world where human rights are enjoyed by all",
+      "valid": true,
+      "kind": "text",
+      "y": 708,
+      "box": {
+       "x": 253,
+       "y": 708,
+       "w": 934,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "We campaign for a world where human rights are enjoyed by all",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "We campaign for a world where human rights are enjoyed by all"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "We campaign for a world where human rights are enjoyed by all",
+      "valid": true,
+      "kind": "text",
+      "y": 708,
+      "box": {
+       "x": 253,
+       "y": 708,
+       "w": 934,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "who campaign for human rights",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "situation in Gaza",
+      "valid": true,
+      "kind": "text",
+      "y": 1993,
+      "box": {
+       "x": 42,
+       "y": 1993,
+       "w": 380,
+       "h": 73
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Amnesty International briefing to the UN Security Council on the situation in Gaza",
+      "valid": true,
+      "kind": "text",
+      "y": 1993,
+      "box": {
+       "x": 42,
+       "y": 1993,
+       "w": 380,
+       "h": 73
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b24",
+      "quote": "Run the Dublin City Marathon with Amnesty",
+      "valid": true,
+      "kind": "text",
+      "y": 2403,
+      "box": {
+       "x": 983,
+       "y": 2403,
+       "w": 397,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "text",
+      "y": 343,
+      "box": {
+       "x": 123,
+       "y": 343,
+       "w": 406,
+       "h": 22
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b7",
+      "quote": "We campaign for a world",
+      "valid": true,
+      "kind": "text",
+      "y": 708,
+      "box": {
+       "x": 253,
+       "y": 708,
+       "w": 934,
+       "h": 52
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "ask"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "We campaign for a world where human rights are enjoyed by all",
+      "valid": true,
+      "kind": "text",
+      "y": 708,
+      "box": {
+       "x": 253,
+       "y": 708,
+       "w": 934,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b8",
+      "quote": "Amnesty International is a global movement of more than 10 million people",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "in over 150 countries and territories",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "in over 150 countries and territories"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "in over 150 countries and territories",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "in over 150 countries and territories"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "value": "in over 150 countries and territories"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Since 1961",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 164,
+       "y": 1114,
+       "w": 265,
+       "h": 88
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Since 1961",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 164,
+       "y": 1114,
+       "w": 265,
+       "h": 88
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "more than 10 million people",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "a global movement of more than 10 million people",
+      "valid": true,
+      "kind": "text",
+      "y": 778,
+      "box": {
+       "x": 152,
+       "y": 778,
+       "w": 1136,
+       "h": 24
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1289,
+       "y": 0,
+       "w": 86,
+       "h": 74
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l7",
+      "quote": "DONATE",
+      "valid": true,
+      "kind": "link",
+      "y": 0,
+      "box": {
+       "x": 1289,
+       "y": 0,
+       "w": 86,
+       "h": 74
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l34",
+      "quote": "Other Ways To Give",
+      "valid": true,
+      "kind": "link",
+      "y": 3027,
+      "box": {
+       "x": 521,
+       "y": 3027,
+       "w": 187,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "link",
+      "y": 332,
+      "box": {
+       "x": 98,
+       "y": 332,
+       "w": 456,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "link",
+      "y": 332,
+      "box": {
+       "x": 98,
+       "y": 332,
+       "w": 456,
+       "h": 45
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b16",
+      "quote": "Sign a petition",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 997,
+       "y": 1114,
+       "w": 293,
+       "h": 152
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "volunteer with us",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 997,
+       "y": 1114,
+       "w": 293,
+       "h": 152
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l32",
+      "quote": "Fundraise With Us",
+      "valid": true,
+      "kind": "link",
+      "y": 2947,
+      "box": {
+       "x": 521,
+       "y": 2947,
+       "w": 187,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "volunteer with us",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 997,
+       "y": 1114,
+       "w": 293,
+       "h": 152
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l18",
+      "quote": "Run the Dublin City Marathon with Amnesty",
+      "valid": true,
+      "kind": "link",
+      "y": 1734,
+      "box": {
+       "x": 958,
+       "y": 1734,
+       "w": 466,
+       "h": 730
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l32",
+      "quote": "Fundraise With Us",
+      "valid": true,
+      "kind": "link",
+      "y": 2947,
+      "box": {
+       "x": 521,
+       "y": 2947,
+       "w": 187,
+       "h": 32
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "SIGN UP TO RECEIVE UPDATES ON OUR HUMAN RIGHTS WORK",
+      "valid": true,
+      "kind": "text",
+      "y": 1478,
+      "box": {
+       "x": 449,
+       "y": 1478,
+       "w": 543,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "SIGN UP TO RECEIVE UPDATES ON OUR HUMAN RIGHTS WORK",
+      "valid": true,
+      "kind": "text",
+      "y": 1478,
+      "box": {
+       "x": 449,
+       "y": 1478,
+       "w": 543,
+       "h": 33
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "link",
+      "y": 332,
+      "box": {
+       "x": 98,
+       "y": 332,
+       "w": 456,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "link",
+      "y": 332,
+      "box": {
+       "x": 98,
+       "y": 332,
+       "w": 456,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING"
+   },
+   "status": "agreed",
+   "value": "action",
+   "label": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Sign a petition, volunteer with us or become a member",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 997,
+       "y": 1114,
+       "w": 293,
+       "h": 152
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Sign a petition, volunteer with us or become a member",
+      "valid": true,
+      "kind": "text",
+      "y": 1114,
+      "box": {
+       "x": 997,
+       "y": 1114,
+       "w": 293,
+       "h": 152
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l8",
+      "quote": "SIGN TO HELP PROTECT THE ICC FROM US BULLYING",
+      "valid": true,
+      "kind": "link",
+      "y": 332,
+      "box": {
+       "x": 98,
+       "y": 332,
+       "w": 456,
+       "h": 45
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "status": "agreed",
+   "value": "supporters"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of protesters holding Duterte placards, yellow petition button on the left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "full-width background photo of a street protest filling the top of the first screen",
+      "valid": true,
+      "kind": "image",
+      "y": -46,
+      "box": {
+       "x": -6,
+       "y": -46,
+       "w": 1454,
+       "h": 786
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "crowd at a protest with signs and a speaker with a microphone",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "crowd_action"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "protesters holding 'Convict Duterte now' placards, a woman speaking into a microphone, phones filming",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "crowd_action"
+   },
+   "status": "agreed",
+   "value": "crowd_action"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "protesters in the hero photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "hero photo of protesters with placards and a woman with a microphone",
+      "valid": true,
+      "kind": "image",
+      "y": -46,
+      "box": {
+       "x": -6,
+       "y": -46,
+       "w": 1454,
+       "h": 786
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i7",
+      "note": "Dublin marathon tile: crowd of runners on a road",
+      "valid": true,
+      "kind": "image",
+      "y": 1734,
+      "box": {
+       "x": 958,
+       "y": 1734,
+       "w": 466,
+       "h": 730
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "Gaza news tile, top left of the grid: a woman carrying a baby walks through rubble with a small child in a hooded jacket beside her",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1800
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Hero is a single petition button over a protest photo; the slogan sits below the hero, so the headline (b7) and the hero ask pull in different directions for lead_frame.",
+   "Three-pillar block (Who We Are / What We Do / Get Involved) with icons repeats the site menu as the main content.",
+   "Marathon fundraising event shown as a news tile, mixed in with news items.",
+   "Irish national section of a global movement; the global 150-country and 10 million figures are used as the organisation's own scale."
+  ],
+  "coder_b": [
+   "The hero photo carries a petition button about a current campaign (ICC), while the large text below it is a standing vision-like slogan; the first screen mixes a time-bound ask with an evergreen identity line.",
+   "Three-column 'Who We Are / What We Do / Get Involved' explainer directly under the hero, mirroring the main menu, is a site-structure pattern rather than content.",
+   "Membership is a distinct ask ('become a member', 'Become a Member', 'Join a Local Group'); the codebook folds membership into ask_volunteer only via primary_cta 'join', with no presence code for it.",
+   "The news grid mixes Amnesty statements on other countries (Gaza, Maldives, Venezuela) with a fundraising event (Dublin marathon); news teasers name places but say little about the Irish section's own work.",
+   "Legal status line in the footer (approved body under section 209 of the Taxes Consolidation Act) is a regulatory signal not captured by any code.",
+   "says_what judged true on 'we campaign for human rights'; campaigning is named as the activity but its object is broad, a borderline case."
+  ]
+ },
+ "models": {
+  "coder_a": "claude-sonnet-5-5",
+  "coder_b": "claude-opus-5-5"
+ }
+}

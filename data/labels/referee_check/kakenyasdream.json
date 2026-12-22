@@ -1,22 +1,22 @@
 {
-  "site_id": "kakenyasdream",
-  "model": "Claude Sonnet",
-  "decisions": {
-    "ev_activity_numbers": {
-      "choice": "B",
-      "reason": "b36 states an output count: internet access brought to 34 rural schools."
-    },
-    "primary_cta": {
-      "choice": "A",
-      "reason": "The header Donate (l12) is a styled yellow button repeated as a floating button, so it is the main action; the orange pills are navigation to explanatory pages."
-    },
-    "leadership": {
-      "choice": "B",
-      "reason": "i22 shows a photo and signature of Kakenya Ntaiya, Founder and President, named with title."
-    },
-    "hero_subject": {
-      "choice": "A",
-      "reason": "s0 shows a mother and baby receiving a clinic examination, with the recipients filling most of the frame beside the clinician."
-    }
+ "site_id": "kakenyasdream",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "headline": {
+   "choice": "B",
+   "reason": "b16 is the largest text on the first screen (s0 hero has only buttons) so it is the headline."
+  },
+  "ev_story": {
+   "choice": "A",
+   "reason": "i22 is a stock phone mockup whose 'Student Spotlight' text is illegible in s3, and 'Read their stories' is generic."
+  },
+  "ev_activity_numbers": {
+   "choice": "B",
+   "reason": "b36 'Internet Access to 34 Rural Schools' is a count of facilities served."
+  },
+  "leadership": {
+   "choice": "A",
+   "reason": "The founder's name and title in i22 are tiny and illegible in the decorative mockup (s3), and no leadership link exists."
   }
+ }
 }

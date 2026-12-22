@@ -1,0 +1,54 @@
+{
+ "site_id": "gmfa",
+ "disputes": {
+  "in_scope": {
+   "question": "Is this site in the study population: the homepage of a donor-funded programme-delivery or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.",
+   "A": {
+    "in_scope": false,
+    "reason": "Not an active organisation's homepage: a legacy archive of the former charity GMFA run by LGBT HERO (s0 banner 'An archive celebrating the legacy of Gay Men Fighting AIDS since 1992', b15 'Who were GMFA?')."
+   },
+   "B": {
+    "in_scope": true,
+    "reason": "Borderline: legacy archive of an HIV advocacy and health charity (b14, b21), run by LGBT HERO; not a live programme homepage but still a charity's own site."
+   }
+  },
+  "says_what": {
+   "question": "Does the homepage say concretely what the organisation does?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "our archive, documentary or podcast series",
+      "valid": true,
+      "y": 1563,
+      "position": "lower"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  },
+  "outcome_claim": {
+   "question": "Does the homepage assert a change in people's lives as a result of the organisation's work?",
+   "A": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "put the autonomy and control back into the hands of the people and communities that HIV and AIDS were directly impacting",
+      "valid": true,
+      "y": 700,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "present": false,
+    "evidence": []
+   }
+  }
+ }
+}

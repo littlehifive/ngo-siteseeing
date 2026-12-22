@@ -1,0 +1,86 @@
+{
+  "site_id": "dskbangladesh",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO in Bangladesh: b22 says it facilitates development services to disadvantaged poor women, and 'What we do' lists health care, microfinance, WASH and relief programmes."},
+  "codes": {
+    "headline": {"value": "Health Care Program", "evidence": [{"ref": "b17", "quote": "Health Care Program"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "the most disadvantaged poor women in Bangladesh"},
+      {"ref": "b31", "quote": "Rohingya Refugee projects"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b16", "quote": "PHC, Health System Preparedness, NCDs, SRHR, DSK Hospital and Maternity"},
+      {"ref": "b26", "quote": "Micro Finance program"},
+      {"ref": "b28", "quote": "Non Formal Education"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "poor women in Bangladesh"},
+      {"ref": "b45", "quote": "WASH Project in Cox’s Bazar"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "with the goal of enhancing their quality of life and empowering them"},
+      {"ref": "l37", "quote": "VISION, MISSION, OBJECTIVES"}
+    ]},
+    "lead_frame": {"value": "solution", "evidence": [
+      {"ref": "b17", "quote": "Health Care Program"},
+      {"ref": "b16", "quote": "PHC, Health System Preparedness, NCDs, SRHR, DSK Hospital and Maternity"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": true, "value": "Working Area: 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages", "evidence": [{"ref": "i3", "note": "first-screen infographic: 'Working Area 7 City Corporations, 29 Districts, 223 Upazilas/Thanas, 2,806 Unions, 10,088 Villages'"}]},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b21", "quote": "Since August 1988"},
+      {"ref": "i4", "note": "'DSK turns 38' anniversary badge"}
+    ]},
+    "claim_money": {"present": true, "evidence": [
+      {"ref": "i3", "note": "first-screen infographic: 'Budget BDT: 50,199,067,372 USD: 409,052,678.10 (2026-2027)'"},
+      {"ref": "b52", "quote": "A cheque worth BDT 1.5 million was handed over"}
+    ]},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "i3", "note": "first-screen infographic: 'Total Staffs 3,868 Employees, Female 1,515 (39%) & Male 2,353 (61%) (September 2026)'"}]},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l14", "quote": "DONATE NOW"},
+      {"ref": "l44", "quote": "DONATE NOW"},
+      {"ref": "l49", "quote": "Donate Us"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": false, "evidence": []},
+    "primary_cta": {"value": "learn", "label": "SEE MORE", "evidence": [{"ref": "l15", "quote": "SEE MORE"}]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b40", "quote": "Our events"},
+      {"ref": "s1", "note": "Bangla notice from the executive council, condolence notices and obituary pages fill most of this segment"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "hero slider with left and right arrows behind a small 'DSK Themes' pop-up; slide shows a hospital photo and 'Health Care Program'"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "hospital bed with DSH linen, a patient under green sheets and a woman beside the bed"}]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "hero slide photo of a patient and a woman at a DSK hospital bed"},
+      {"ref": "i12", "note": "woman receiving a consultation at a DSK health centre"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i14", "note": "schoolchildren beside water filters at a school"},
+      {"ref": "i15", "note": "young children studying in a non-formal education class"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A 'DSK Themes' pop-up of sector icons (health, WASH, microfinance, humanitarian response, DRR, advocacy) opens on load; it covers well under half the first screen.",
+    "A first-screen infographic gives working area, staff numbers split by gender, and the annual budget in BDT and USD: operational statistics presented as a transparency panel.",
+    "Much of the upper page is institutional and community notices: a Bangla statement from the executive council on national political events, condolence notices and obituaries.",
+    "The nav has 'BUDGET' and 'DOCUMENTS' dropdowns and a utility bar with 'DSK Certificates' and 'Tender and Notice'; 'Budget' is not on the financials label list, so financials is false.",
+    "A 55px h1 ('Dushtha Shasthya Kendra (DSK) – NGO serving the poor in Bangladesh since 1988') is in the DOM but not visible in s0; the headline is taken from the visible carousel slide.",
+    "Founder, President and Executive Director are named with titles only in dated 'Recent photos' captions and event listings, so leadership is coded false; 'NEWSLETTER' in the nav appears to lead to the organisation's own newsletter archive, so ask_newsletter is false."
+  ]
+}

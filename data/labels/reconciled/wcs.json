@@ -1,0 +1,1325 @@
+{
+ "site_id": "wcs",
+ "a_is": "coder_b",
+ "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Conservation NGO (also runs zoos): b28 says it conserves habitat and b84 asks supporters to help safeguard ecosystems."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded conservation NGO that also runs zoos: b36 asks for tax-deductible gifts and b28 says it conserves habitat worldwide."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "2026 Favorites",
+      "valid": true,
+      "kind": "text",
+      "y": 762,
+      "box": {
+       "x": 645,
+       "y": 762,
+       "w": 390,
+       "h": 74
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "2026 Favorites",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "2026 Favorites",
+      "valid": true,
+      "kind": "text",
+      "y": 762,
+      "box": {
+       "x": 645,
+       "y": 762,
+       "w": 390,
+       "h": 74
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "2026 Favorites",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "2026 Favorites"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "including local communities, Indigenous Peoples, and national government agencies",
+      "valid": true,
+      "kind": "text",
+      "y": 2254,
+      "box": {
+       "x": 687,
+       "y": 2254,
+       "w": 307,
+       "h": 72
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "Conserves habitat for more than",
+      "valid": true,
+      "kind": "text",
+      "y": 2226,
+      "box": {
+       "x": 352,
+       "y": 2226,
+       "w": 247,
+       "h": 24
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "a box turtle rescue aided by our Bronx Zoo",
+      "valid": true,
+      "kind": "text",
+      "y": 869,
+      "box": {
+       "x": 489,
+       "y": 869,
+       "w": 703,
+       "h": 56
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b28",
+      "quote": "Conserves habitat for more than",
+      "valid": true,
+      "kind": "text",
+      "y": 2226,
+      "box": {
+       "x": 352,
+       "y": 2226,
+       "w": 247,
+       "h": 24
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "Starting about 100 miles southeast of New York City, the Hudson Canyon",
+      "valid": true,
+      "kind": "text",
+      "y": 1163,
+      "box": {
+       "x": 280,
+       "y": 1163,
+       "w": 511,
+       "h": 88
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "our Bronx Zoo",
+      "valid": true,
+      "kind": "text",
+      "y": 869,
+      "box": {
+       "x": 489,
+       "y": 869,
+       "w": 703,
+       "h": 56
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b21",
+      "quote": "the Hudson Canyon is vital habitat for hundreds of species",
+      "valid": true,
+      "kind": "text",
+      "y": 1163,
+      "box": {
+       "x": 280,
+       "y": 1163,
+       "w": 511,
+       "h": 88
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "2026 gave us plenty to celebrate.",
+      "valid": true,
+      "kind": "text",
+      "y": 869,
+      "box": {
+       "x": 489,
+       "y": 869,
+       "w": 703,
+       "h": 56
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "2026 Favorites",
+      "valid": true,
+      "kind": "text",
+      "y": 762,
+      "box": {
+       "x": 645,
+       "y": 762,
+       "w": 390,
+       "h": 74
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b17",
+      "quote": "2026 gave us plenty to celebrate",
+      "valid": true,
+      "kind": "text",
+      "y": 869,
+      "box": {
+       "x": 489,
+       "y": 869,
+       "w": 703,
+       "h": 56
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "news"
+   },
+   "status": "agreed",
+   "value": "news"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "3.5 million visitors",
+      "valid": true,
+      "kind": "text",
+      "y": 2249,
+      "box": {
+       "x": 1105,
+       "y": 2249,
+       "w": 198,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "3.5 million visitors"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "3.5 million visitors",
+      "valid": true,
+      "kind": "text",
+      "y": 2249,
+      "box": {
+       "x": 1105,
+       "y": 2249,
+       "w": 198,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "Welcomed in 2025 3.5 million visitors"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower",
+   "value": "3.5 million visitors"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "480+ local partners",
+      "valid": true,
+      "kind": "text",
+      "y": 2225,
+      "box": {
+       "x": 735,
+       "y": 2225,
+       "w": 210,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b30",
+      "quote": "480+ local partners",
+      "valid": true,
+      "kind": "text",
+      "y": 2225,
+      "box": {
+       "x": 735,
+       "y": 2225,
+       "w": 210,
+       "h": 29
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l19",
+      "quote": "VIEW IMPACT REPORT",
+      "valid": true,
+      "kind": "link",
+      "y": 2363,
+      "box": {
+       "x": 738,
+       "y": 2363,
+       "w": 205,
+       "h": 24
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "b29",
+      "quote": "40% of the world’s biodiversity",
+      "valid": true,
+      "kind": "text",
+      "y": 2249,
+      "box": {
+       "x": 375,
+       "y": 2249,
+       "w": 201,
+       "h": 57
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "Mongabay",
+      "valid": true,
+      "kind": "text",
+      "y": 2997,
+      "box": {
+       "x": 452,
+       "y": 2997,
+       "w": 208,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "The New York Times",
+      "valid": true,
+      "kind": "text",
+      "y": 2997,
+      "box": {
+       "x": 988,
+       "y": 2997,
+       "w": 265,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b45",
+      "quote": "Mongabay",
+      "valid": true,
+      "kind": "text",
+      "y": 2997,
+      "box": {
+       "x": 452,
+       "y": 2997,
+       "w": 208,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b49",
+      "quote": "The New York Times",
+      "valid": true,
+      "kind": "text",
+      "y": 2997,
+      "box": {
+       "x": 988,
+       "y": 2997,
+       "w": 265,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 235,
+      "box": {
+       "x": 315,
+       "y": 235,
+       "w": 160,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l50",
+      "quote": "3X YOUR SUPPORT!",
+      "valid": true,
+      "kind": "link",
+      "y": 643,
+      "box": {
+       "x": 618,
+       "y": 643,
+       "w": 204,
+       "h": 48
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 235,
+      "box": {
+       "x": 315,
+       "y": 235,
+       "w": 160,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l50",
+      "quote": "3X YOUR SUPPORT!",
+      "valid": true,
+      "kind": "link",
+      "y": 643,
+      "box": {
+       "x": 618,
+       "y": 643,
+       "w": 204,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b35",
+      "quote": "Please donate to help save wildlife",
+      "valid": true,
+      "kind": "text",
+      "y": 2540,
+      "box": {
+       "x": 512,
+       "y": 2540,
+       "w": 656,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "SPEAK OUT - HUDSON CANYON",
+      "valid": true,
+      "kind": "link",
+      "y": 1271,
+      "box": {
+       "x": 280,
+       "y": 1271,
+       "w": 137,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b21",
+      "quote": "Help us have it designated as a National Marine Sanctuary.",
+      "valid": true,
+      "kind": "text",
+      "y": 1163,
+      "box": {
+       "x": 280,
+       "y": 1163,
+       "w": 511,
+       "h": 88
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l16",
+      "quote": "SPEAK OUT - HUDSON CANYON",
+      "valid": true,
+      "kind": "link",
+      "y": 1271,
+      "box": {
+       "x": 280,
+       "y": 1271,
+       "w": 137,
+       "h": 40
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b54",
+      "quote": "Sign Up for Email Updates",
+      "valid": true,
+      "kind": "text",
+      "y": 3449,
+      "box": {
+       "x": 738,
+       "y": 3449,
+       "w": 205,
+       "h": 18
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b54",
+      "quote": "Sign Up for Email Updates",
+      "valid": true,
+      "kind": "text",
+      "y": 3449,
+      "box": {
+       "x": 738,
+       "y": 3449,
+       "w": 205,
+       "h": 18
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l30",
+      "quote": "SUBSCRIBE",
+      "valid": true,
+      "kind": "link",
+      "y": 3589,
+      "box": {
+       "x": 974,
+       "y": 3589,
+       "w": 134,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 235,
+      "box": {
+       "x": 315,
+       "y": 235,
+       "w": 160,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "DONATE NOW",
+      "valid": true,
+      "kind": "link",
+      "y": 235,
+      "box": {
+       "x": 315,
+       "y": 235,
+       "w": 160,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "donate",
+    "label": "DONATE NOW"
+   },
+   "status": "agreed",
+   "value": "donate",
+   "label": "DONATE NOW"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "Please donate to help save wildlife",
+      "valid": true,
+      "kind": "text",
+      "y": 2540,
+      "box": {
+       "x": 512,
+       "y": 2540,
+       "w": 656,
+       "h": 42
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "donors"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l50",
+      "quote": "3X YOUR SUPPORT!",
+      "valid": true,
+      "kind": "link",
+      "y": 643,
+      "box": {
+       "x": 618,
+       "y": 643,
+       "w": 204,
+       "h": 48
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b36",
+      "quote": "Make your tax-deductible gift today!",
+      "valid": true,
+      "kind": "text",
+      "y": 2601,
+      "box": {
+       "x": 498,
+       "y": 2601,
+       "w": 683,
+       "h": 56
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "donors"
+   },
+   "status": "agreed",
+   "value": "donors"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l19",
+      "quote": "VIEW IMPACT REPORT",
+      "valid": true,
+      "kind": "link",
+      "y": 2363,
+      "box": {
+       "x": 738,
+       "y": 2363,
+       "w": 205,
+       "h": 24
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "WCS Impact Report",
+      "valid": true,
+      "kind": "text",
+      "y": 1900,
+      "box": {
+       "x": 635,
+       "y": 1900,
+       "w": 411,
+       "h": 41
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l19",
+      "quote": "VIEW IMPACT REPORT",
+      "valid": true,
+      "kind": "link",
+      "y": 2363,
+      "box": {
+       "x": 738,
+       "y": 2363,
+       "w": 205,
+       "h": 24
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "behind the pop-up: dark video banner on top and a large box turtle photo filling the rest; pop-up covers under half",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "behind a donation pop-up (about a quarter of the screen): a box turtle photo fills the lower half of the hero under a shorter scenery video banner",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i11",
+      "note": "box turtle hero photo, 1200x630 background behind '2026 Favorites'",
+      "valid": true,
+      "kind": "image",
+      "y": 395,
+      "box": {
+       "x": 240,
+       "y": 395,
+       "w": 1200,
+       "h": 630
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "box turtle (animal) photo with no people",
+      "valid": true,
+      "kind": "image",
+      "y": 395,
+      "box": {
+       "x": 240,
+       "y": 395,
+       "w": 1200,
+       "h": 630
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "a box turtle on a scale, an animal with no people",
+      "valid": true,
+      "kind": "image",
+      "y": 395,
+      "box": {
+       "x": 240,
+       "y": 395,
+       "w": 1200,
+       "h": 630
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "place"
+   },
+   "status": "agreed",
+   "value": "place"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "man crouching in a green field, labelled Partners",
+      "valid": true,
+      "kind": "image",
+      "y": 1957,
+      "box": {
+       "x": 676,
+       "y": 1957,
+       "w": 328,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i4",
+      "note": "man crouching among plants, Partners figure in the impact report",
+      "valid": true,
+      "kind": "image",
+      "y": 1957,
+      "box": {
+       "x": 676,
+       "y": 1957,
+       "w": 328,
+       "h": 257
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i5",
+      "note": "crowd of visitors outside a zoo building",
+      "valid": true,
+      "kind": "image",
+      "y": 1957,
+      "box": {
+       "x": 1040,
+       "y": 1957,
+       "w": 328,
+       "h": 257
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "A 'Nature's Strongholds' donation pop-up with a '3X Your Support' match button sits over the first screen; it covers under half, so the page behind was coded for headline and hero.",
+   "Navigation is a dark left sidebar rather than a top bar; the page mixes conservation work with zoo and aquarium promotion (membership, branded products).",
+   "'In the news' shows outlet names with the organisation's staff quoted, a form of earned-media proof.",
+   "Impact report block uses three icon-style stats (biodiversity share, partners, zoo visitors). Visitor counts are an audience metric, so claim_reach was a judgement call."
+  ],
+  "coder_b": [
+   "A donation lightbox with a gorilla photo and a 3x match ('3X YOUR SUPPORT!') opens on load, over a page that already has a Donate Now button.",
+   "The organisation runs zoos and an aquarium: zoo membership, Bronx Zoo stories, visitor counts and a branded-merchandise shop sit next to conservation content.",
+   "'In the news' features outside press articles (Mongabay, NYT) linking off-site rather than the organisation's own posts.",
+   "Animals, not people, are the subjects of the stories and hero (box turtle rescue, snow leopards, tigers); the codebook has no code for animal or species stories.",
+   "claim_reach rests on zoo visitors ('3.5 million visitors'), a borderline reading of 'people reached'. I did not code claim_age for 'Twenty-five years of WCS camera trap data', a project duration inside a press item.",
+   "The impact report section shows only three headline figures (habitat for 40% of biodiversity, 480+ partners, 3.5 million visitors) and no outcome statement."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

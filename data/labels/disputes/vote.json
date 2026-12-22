@@ -1,0 +1,73 @@
+{
+ "site_id": "vote",
+ "disputes": {
+  "lead_frame": {
+   "question": "What does the first screen lead with?",
+   "A": {
+    "value": "solution",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "y": 425,
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Voting shouldn't be hard. We make sure it isn't.",
+      "valid": true,
+      "y": 615,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "identity",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "y": 425,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "action",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Register to vote",
+      "valid": true,
+      "y": 709,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "get_help",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Register to vote",
+      "valid": true,
+      "y": 709,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled red 'Register to vote' button under the hero headline on the left, beside an outlined 'Check your registration'; the donation banner above has a smaller 'Give now' button",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

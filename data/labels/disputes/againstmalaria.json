@@ -1,63 +1,21 @@
 {
  "site_id": "againstmalaria",
  "disputes": {
-  "headline": {
-   "question": "What is the main headline on the first screen?",
+  "partner_logos": {
+   "question": "Are funders, partners or institutional supporters shown as a group?",
    "A": {
-    "value": "Malaria",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "carousel slide heading 'Malaria' in largest type, right of photo, above bullet list",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
-     }
-    ]
+    "present": false,
+    "evidence": []
    },
    "B": {
-    "value": "Nets",
+    "present": true,
     "evidence": [
      {
-      "ref": "b18",
-      "quote": "Nets",
+      "ref": "i16",
+      "note": "footer logo strip under 'Principal partners': PwC, Citi, Sumitomo Chemical, Speedo, Allen & Overy, Microsoft, Vestergaard, Ensono",
       "valid": true,
-      "y": 197,
-      "position": "first_screen"
-     }
-    ]
-   }
-  },
-  "lead_frame": {
-   "question": "What does the first screen lead with?",
-   "A": {
-    "value": "problem",
-    "evidence": [
-     {
-      "ref": "b15",
-      "quote": "Around 625,000 people die each year and 240+ million fall ill",
-      "valid": true,
-      "y": 245,
-      "position": "first_screen"
-     }
-    ]
-   },
-   "B": {
-    "value": "solution",
-    "evidence": [
-     {
-      "ref": "b19",
-      "quote": "A net is the most effective means of prevention",
-      "valid": true,
-      "y": 245,
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "hero carousel; the slide shown in the screenshot is 'Malaria' with problem bullets, the captured h1 is 'Nets'",
-      "valid": true,
-      "y": 0,
-      "position": "first_screen"
+      "y": 903,
+      "position": "lower"
      }
     ]
    }

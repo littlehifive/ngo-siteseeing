@@ -13,6 +13,15 @@ def main() -> None:
     ap = argparse.ArgumentParser(prog="siteseeing")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
+    fr = sub.add_parser("frame", help="build the sampling frame from IATI and Wikidata (data/sources/frame.csv)")
+    fr.add_argument("--refresh", action="store_true", help="refetch instead of using cached API responses")
+
+    dr = sub.add_parser("draw", help="draw a seeded pilot sample from the frame (data/sources/pilot.csv)")
+    dr.add_argument("--n", type=int, default=240)
+    dr.add_argument("--seed", type=int, default=2026)
+    dr.add_argument("--frame", type=Path, default=SOURCES / "frame.csv")
+    dr.add_argument("--out", type=Path, default=SOURCES / "pilot.csv")
+
     c = sub.add_parser("capture", help="capture homepages listed in a source CSV")
     c.add_argument("--source", type=Path, default=SOURCES / "anchors.csv")
     c.add_argument("--only", nargs="*", help="site ids to capture")
@@ -34,7 +43,15 @@ def main() -> None:
     sub.add_parser("status", help="show progress per site")
 
     args = ap.parse_args()
-    if args.cmd == "capture":
+    if args.cmd == "frame":
+        from .sources import build_frame
+
+        build_frame(refresh=args.refresh)
+    elif args.cmd == "draw":
+        from .sources import draw
+
+        draw(args.n, args.seed, args.frame, args.out)
+    elif args.cmd == "capture":
         from .capture import run
 
         only = set(args.only) if args.only else None

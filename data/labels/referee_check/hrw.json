@@ -1,22 +1,14 @@
 {
-  "site_id": "hrw",
-  "model": "Claude Sonnet",
-  "decisions": {
-    "says_who": {
-      "choice": "B",
-      "reason": "b124 and b130 name specific groups (children in tobacco fields, people with disabilities and older persons) the organisation speaks for."
-    },
-    "claim_org_people": {
-      "choice": "A",
-      "reason": "b52-b53 count audience members, not staff, volunteers, members, supporters or partners."
-    },
-    "ev_outcome_numbers": {
-      "choice": "A",
-      "reason": "b128 reports a policy change involving ten provinces, not a number measuring change in people's lives."
-    },
-    "ask_volunteer": {
-      "choice": "A",
-      "reason": "l18 'Join Us' is a bare dropdown button with no visible invitation to volunteer or fundraise."
-    }
+ "site_id": "hrw",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "claim_reach": {
+   "choice": "B",
+   "reason": "b52/b53 '14+ million global audience members' is readership, not people served, helped or recipients."
+  },
+  "ev_outcome_numbers": {
+   "choice": "A",
+   "reason": "b128 is a news headline whose '10 Provinces' is a count of jurisdictions, not a measure of change in people's lives."
   }
+ }
 }

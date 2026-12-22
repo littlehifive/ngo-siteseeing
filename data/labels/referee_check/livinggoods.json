@@ -1,14 +1,10 @@
 {
-  "site_id": "livinggoods",
-  "model": "Claude Sonnet",
-  "decisions": {
-    "claim_org_people": {
-      "choice": "A",
-      "reason": "b15/b25/b31 count CHWs the org supports on government payrolls, not its own staff, volunteers or partners."
-    },
-    "ask_action": {
-      "choice": "B",
-      "reason": "b74 'Help us spread the word... amplify our message' under 'Follow & Share' is a request to share, which the definition includes."
-    }
+ "site_id": "livinggoods",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "ratings_awards": {
+   "choice": "B",
+   "reason": "i14 and i15 in the 'We Keep Good Company' row are the Candid Platinum seal and Charity Navigator four-star badge (page.html filenames), blank in the capture only because they are lazy-loaded."
   }
+ }
 }

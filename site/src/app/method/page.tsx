@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Footer, Nav } from "@/components/Chrome";
 import { getCodebook, getScorecard, getSummary } from "@/lib/data";
 import { AUTHOR, DISCLAIMER, REPO, issueUrl } from "@/lib/config";
-import { formatDate } from "@/lib/format";
+import { captureWhen } from "@/lib/format";
+import type { ScorecardRow, Summary } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Method" };
 
@@ -29,6 +30,65 @@ const STEPS = [
   },
 ];
 
+const LIST_NAME: Record<string, string> = {
+  iati: "the IATI registry of NGOs that publish aid data",
+  wikidata: "Wikidata",
+};
+
+function drawnCount(s: Summary): number {
+  return Object.entries(s.sample ?? {}).reduce((n, [k, v]) => (k === "hand_picked" ? n : n + v), 0);
+}
+
+function sampleSentence(s: Summary): string {
+  const hand = s.sample?.hand_picked ?? s.n_sites;
+  const drawn = drawnCount(s);
+  const handDesc = "some large international NGOs, some advocacy groups, and a set of organisations based in the Global South";
+  if (!drawn) return `These ${s.n_sites} homepages were picked by hand: ${handDesc}.`;
+  const lists = Object.keys(s.sample ?? {})
+    .filter((k) => k !== "hand_picked")
+    .map((k) => LIST_NAME[k] ?? k);
+  const listText = lists.length > 1 ? `${lists.slice(0, -1).join(", ")} and ${lists[lists.length - 1]}` : lists[0];
+  return `Of these ${s.n_sites} homepages, ${drawn} were drawn at random from ${listText}. The other ${hand} were picked by hand: ${handDesc}.`;
+}
+
+function setAsideSentence(s: Summary): string {
+  const a = s.set_aside ?? {};
+  const total = Object.values(a).reduce((n, v) => n + v, 0);
+  if (!total) return "";
+  // Lists with commas inside their items read better with a comma before the last "and".
+  const join = (xs: string[]) =>
+    xs.length > 1 ? `${xs.slice(0, -1).join(", ")}${xs.length > 2 ? "," : ""} and ${xs[xs.length - 1]}` : xs[0];
+  const notWanted = [
+    a.not_english ? `${a.not_english} weren\u2019t in English` : "",
+    a.out_of_scope ? `${a.out_of_scope} turned out not to be NGOs in scope (mostly membership bodies and funders)` : "",
+    a.duplicate ? `${a.duplicate === 1 ? "one" : a.duplicate} redirected to another organisation\u2019s homepage that was already in the set` : "",
+  ].filter(Boolean);
+  const noPage = [
+    a.capture_failed ? `${a.capture_failed} wouldn\u2019t load` : "",
+    a.unavailable ? `${a.unavailable} were error pages, placeholders or parked domains` : "",
+    a.robots ? `${a.robots} ask automated visitors to stay away in their robots.txt, so we left them alone` : "",
+  ].filter(Boolean);
+  const noPageN = (a.capture_failed ?? 0) + (a.unavailable ?? 0) + (a.robots ?? 0);
+  let out = `Another ${total} sites were on the lists but aren\u2019t shown here.`;
+  if (notWanted.length) out += ` Of those, ${join(notWanted)}.`;
+  if (noPage.length) out += ` We have no usable page for ${notWanted.length ? `the other ${noPageN}` : "any of them"}: ${join(noPage)}.`;
+  return out;
+}
+
+/** Names the two codes the coders agreed on least, from the scorecard. */
+function weakestSentence(version: string, rows: ScorecardRow[], labelOf: Record<string, string>): string {
+  const [a, b] = [...rows].sort((x, y) => x.agreement - y.agreement);
+  const pa = Math.round(a.agreement * 100);
+  const pb = Math.round(b.agreement * 100);
+  const agree = pa === pb ? `${pa}% agreement on each` : `${pa}% and ${pb}% agreement`;
+  const unc =
+    a.uncertain === b.uncertain
+      ? `${a.uncertain} homepages are still marked uncertain on each`
+      : `${a.uncertain} and ${b.uncertain} homepages are still marked uncertain`;
+  const next = version.startsWith("0.") ? " Version 1.0 of the codebook adds tie-breaks for both." : "";
+  return `The coders agreed least on \u201c${labelOf[a.code]}\u201d and \u201c${labelOf[b.code]}\u201d: ${agree}, and ${unc}.${next}`;
+}
+
 const ROLE: Record<string, string> = {
   coder_a: "Coder A",
   coder_b: "Coder B",
@@ -50,9 +110,8 @@ export default function MethodPage() {
       <main className="mx-auto max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
         <h1 className="max-w-[18ch] text-5xl font-semibold leading-[1.02] tracking-tighter md:text-6xl">How this was made</h1>
         <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-muted">
-          These {summary.n_sites} homepages were picked by hand: some large international NGOs, some advocacy groups, and a set of
-          organisations based in the Global South. All were captured on {summary.captured_to ? formatDate(summary.captured_to) : ""}. It&rsquo;s
-          a first slice before a bigger sample, and it doesn&rsquo;t stand for NGOs in general.
+          {sampleSentence(summary)} All were captured {captureWhen(summary.captured_from, summary.captured_to)}.{" "}
+          {setAsideSentence(summary)}
         </p>
 
         <ol className="mt-16 grid gap-px bg-line md:grid-cols-5">
@@ -138,21 +197,20 @@ export default function MethodPage() {
             </li>
             {sc?.referee_lean?.referee && sc.referee_lean.referee_check && (
               <li>
-                Referees can favour their own model. Out of {sc.disputes} disputes, Referee 1 ({sc.models.referee}) sided with the{" "}
-                {sc.models.coder_b} coder {sc.referee_lean.referee.coder_b} times, and Referee 2 ({sc.models.referee_check}) did{" "}
-                {sc.referee_lean.referee_check.coder_b} times. So a dispute only counts as settled when both referees agree. They did on{" "}
-                {sc.referees_agreed}.
+                Referees can favour their own model. Of {sc.disputes} disputes, Referee 1 ({sc.models.referee}) backed the{" "}
+                {sc.models.coder_b} coder in {sc.referee_lean.referee.coder_b}; Referee 2 ({sc.models.referee_check}) backed it in{" "}
+                {sc.referee_lean.referee_check.coder_b}. A dispute counts as settled only when both referees pick the same answer, which they
+                did in {sc.referees_agreed}.
               </li>
             )}
-            <li>
-              This is the first version of the codebook, and two codes are too loose. &ldquo;Leadership named&rdquo; counts any staff member
-              who is named or pictured. Menu links are taken at their word, so a &ldquo;Take action&rdquo; link counts as an advocacy ask
-              even when it goes to a donation page. Both get fixed in the next version.
-            </li>
+            {sc && rows.length >= 2 && <li>{weakestSentence(sc.codebook_version, rows, labelOf)}</li>}
             <li>Each homepage was captured once. Sites change, and plenty swap their hero image with every campaign.</li>
             <li>
-              Only English homepages are coded, and a hand-picked sample leans toward well-known organisations. The numbers describe these{" "}
-              {summary.n_sites} sites and nothing wider.
+              Only English homepages are coded.{" "}
+              {drawnCount(summary) > 0
+                ? "Both open lists lean toward larger organisations with the staff to publish data or a Wikipedia page, and the hand-picked ones lean that way even more."
+                : "A hand-picked sample leans toward well-known organisations."}{" "}
+              The numbers describe these {summary.n_sites} sites and nothing wider.
             </li>
           </ul>
         </section>

@@ -1,5 +1,13 @@
 {
  "site_id": "mercycorps",
+ "scope": {
+  "in_scope": true,
+  "status": "agreed",
+  "reasons": {
+   "coder_a": "Programme-delivery humanitarian NGO (formerly Mercy Corps): b38 says it works alongside communities to meet urgent needs; b60 describes emergency and long-term work.",
+   "coder_b": "Humanitarian and development NGO: b38 says it works alongside communities to meet urgent needs, and b39-b40 claim 40m people reached."
+  }
+ },
  "codes": {
   "headline": {
    "status": "agreed",
@@ -37,20 +45,8 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "b32",
-     "quote": "families facing hunger and crisis",
-     "kind": "text",
-     "box": {
-      "x": 366,
-      "y": 152,
-      "w": 595,
-      "h": 52
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "b36",
-     "quote": "a displaced family",
+     "quote": "displaced family",
      "kind": "text",
      "box": {
       "x": 120,
@@ -83,18 +79,6 @@
       "h": 76
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b52",
-     "quote": "communities in Gaza",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 2759,
-      "w": 482,
-      "h": 50
-     },
-     "position": "lower"
     }
    ]
   },
@@ -103,18 +87,6 @@
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b60",
-     "quote": "growing the businesses, food systems, and skills",
-     "kind": "text",
-     "box": {
-      "x": 160,
-      "y": 4195,
-      "w": 514,
-      "h": 105
-     },
-     "position": "lower"
-    },
     {
      "ref": "b60",
      "quote": "growing the businesses, food systems, and skills that turn a hard moment into lasting progress",
@@ -128,14 +100,26 @@
      "position": "lower"
     },
     {
-     "ref": "i3",
-     "note": "caption: a staff member and community member clearing debris from homes damaged by flash floods",
-     "kind": "image",
+     "ref": "b60",
+     "quote": "meet the emergency and build for the long term",
+     "kind": "text",
      "box": {
-      "x": 120,
-      "y": 2135,
-      "w": 691,
-      "h": 518
+      "x": 160,
+      "y": 4195,
+      "w": 514,
+      "h": 105
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b60",
+     "quote": "growing the businesses, food systems, and skills",
+     "kind": "text",
+     "box": {
+      "x": 160,
+      "y": 4195,
+      "w": 514,
+      "h": 105
      },
      "position": "lower"
     }
@@ -144,65 +128,65 @@
   "says_where": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "first_screen",
    "evidence": [
     {
-     "ref": "b51",
-     "quote": "Three years on: Gaza families need more than survival",
-     "kind": "text",
+     "ref": "l18",
+     "quote": "Africa",
+     "kind": "link",
      "box": {
-      "x": 835,
-      "y": 2665,
-      "w": 432,
-      "h": 81
+      "x": 722,
+      "y": -98,
+      "w": 154,
+      "h": 18
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
-     "ref": "b52",
-     "quote": "life for communities in Gaza",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 2759,
-      "w": 482,
-      "h": 50
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b51",
-     "quote": "Gaza families need more than survival",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 2665,
-      "w": 432,
-      "h": 81
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b52",
-     "quote": "life for communities in Gaza",
-     "kind": "text",
-     "box": {
-      "x": 835,
-      "y": 2759,
-      "w": 482,
-      "h": 50
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b68",
-     "quote": "Yemen to Syria to Gaza",
+     "ref": "b48",
+     "quote": "Ukraine",
      "kind": "text",
      "box": {
       "x": 120,
-      "y": 5420,
-      "w": 384,
-      "h": 122
+      "y": 2665,
+      "w": 667,
+      "h": 44
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "l22",
+     "quote": "Middle East",
+     "kind": "link",
+     "box": {
+      "x": 722,
+      "y": 29,
+      "w": 154,
+      "h": 18
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "b48",
+     "quote": "a new beginning in Ukraine",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 2665,
+      "w": 667,
+      "h": 44
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b49",
+     "quote": "In Mishkovo-Pohorilove",
+     "kind": "text",
+     "box": {
+      "x": 120,
+      "y": 2722,
+      "w": 658,
+      "h": 25
      },
      "position": "lower"
     }
@@ -210,46 +194,9 @@
   },
   "mission_statement": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b38",
-     "quote": "We work alongside communities to meet urgent needs and create the conditions for lasting progress",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 1114,
-      "w": 992,
-      "h": 295
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b38",
-     "quote": "We work alongside communities to meet urgent needs and create the conditions for lasting progress—so that people everywhere can pursue a full life.",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 1114,
-      "w": 992,
-      "h": 295
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b83",
-     "quote": "So that all of humanity can prosper.",
-     "kind": "text",
-     "box": {
-      "x": 100,
-      "y": 6774,
-      "w": 214,
-      "h": 137
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "lead_frame": {
    "status": "agreed",
@@ -269,7 +216,7 @@
     },
     {
      "ref": "b36",
-     "quote": "A special year-end match TRIPLES your gift.",
+     "quote": "A special year-end match TRIPLES your gift",
      "kind": "text",
      "box": {
       "x": 120,
@@ -309,65 +256,33 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "39m people reached across the world in the last year",
+   "value": "40m people reached across the world in the last year",
    "evidence": [
     {
-     "ref": "b40",
-     "quote": "people reached across the world in the last year",
-     "kind": "text",
-     "box": {
-      "x": 784,
-      "y": 1622,
-      "w": 259,
-      "h": 48
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b49",
-     "quote": "we reached over 40 million people",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 2759,
-      "w": 654,
-      "h": 50
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b39",
-     "quote": "39m",
+     "quote": "40m",
      "kind": "text",
      "box": {
       "x": 784,
       "y": 1502,
-      "w": 132,
+      "w": 134,
       "h": 109
      },
      "position": "lower"
     },
     {
-     "ref": "b40",
-     "quote": "people reached across the world in the last year",
+     "ref": "b39",
+     "span": [
+      "b39",
+      "b40"
+     ],
+     "quote": "40m people reached across the world in the last year",
      "kind": "text",
      "box": {
       "x": 784,
-      "y": 1622,
+      "y": 1502,
       "w": 259,
-      "h": 48
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b49",
-     "quote": "we reached over 40 million people",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 2759,
-      "w": 654,
-      "h": 50
+      "h": 168
      },
      "position": "lower"
     }
@@ -377,53 +292,33 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "37 countries that we're working in",
+   "value": "40 countries that we’re working in",
    "evidence": [
     {
-     "ref": "b42",
-     "quote": "countries that we’re working in",
-     "kind": "text",
-     "box": {
-      "x": 1104,
-      "y": 1622,
-      "w": 224,
-      "h": 25
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b60",
-     "quote": "In 30+ countries",
-     "kind": "text",
-     "box": {
-      "x": 160,
-      "y": 4195,
-      "w": 514,
-      "h": 105
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b41",
-     "quote": "37",
+     "quote": "40",
      "kind": "text",
      "box": {
       "x": 1104,
       "y": 1502,
-      "w": 71,
+      "w": 77,
       "h": 109
      },
      "position": "lower"
     },
     {
-     "ref": "b42",
-     "quote": "countries that we’re working in",
+     "ref": "b41",
+     "span": [
+      "b41",
+      "b42"
+     ],
+     "quote": "40 countries that we're working in",
      "kind": "text",
      "box": {
       "x": 1104,
-      "y": 1622,
+      "y": 1502,
       "w": 224,
-      "h": 25
+      "h": 145
      },
      "position": "lower"
     },
@@ -449,34 +344,9 @@
   },
   "claim_money": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b115",
-     "quote": "86% of our expenses funded program services over the last 5 years",
-     "kind": "text",
-     "box": {
-      "x": 1159,
-      "y": 7324,
-      "w": 157,
-      "h": 74
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b115",
-     "quote": "86% of our expenses funded program services over the last 5 years.",
-     "kind": "text",
-     "box": {
-      "x": 1159,
-      "y": 7324,
-      "w": 157,
-      "h": 74
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "claim_org_people": {
    "status": "agreed",
@@ -484,38 +354,30 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b44",
-     "quote": "team members working alongside communities",
-     "kind": "text",
-     "box": {
-      "x": 784,
-      "y": 1832,
-      "w": 253,
-      "h": 48
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b43",
-     "quote": "2,989",
+     "quote": "3,400",
      "kind": "text",
      "box": {
       "x": 784,
       "y": 1712,
-      "w": 166,
+      "w": 167,
       "h": 109
      },
      "position": "lower"
     },
     {
-     "ref": "b44",
-     "quote": "team members working alongside communities",
+     "ref": "b43",
+     "span": [
+      "b43",
+      "b44"
+     ],
+     "quote": "3,400 team members working alongside communities",
      "kind": "text",
      "box": {
       "x": 784,
-      "y": 1832,
+      "y": 1712,
       "w": 253,
-      "h": 48
+      "h": 168
      },
      "position": "lower"
     }
@@ -523,58 +385,52 @@
   },
   "outcome_claim": {
    "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
+  },
+  "ev_story": {
+   "status": "agreed",
    "present": true,
    "position": "lower",
    "evidence": [
     {
-     "ref": "b81",
-     "quote": "Annual Impact Report: Stories behind the stats",
-     "kind": "text",
-     "box": {
-      "x": 780,
-      "y": 6145,
-      "w": 300,
-      "h": 163
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b48",
-     "quote": "How we helped communities move forward, together",
+     "ref": "b49",
+     "quote": "Oleksandra is growing her flower business",
      "kind": "text",
      "box": {
       "x": 120,
-      "y": 2665,
-      "w": 624,
-      "h": 81
+      "y": 2722,
+      "w": 658,
+      "h": 25
      },
      "position": "lower"
     },
     {
-     "ref": "b81",
-     "quote": "Annual Impact Report: Stories behind the stats",
+     "ref": "b49",
+     "quote": "Oleksandra is growing her flower business",
      "kind": "text",
      "box": {
-      "x": 780,
-      "y": 6145,
-      "w": 300,
-      "h": 163
+      "x": 120,
+      "y": 2722,
+      "w": 658,
+      "h": 25
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "photo of Oleksandra holding a box of flowers in a greenhouse",
+     "kind": "image",
+     "box": {
+      "x": 120,
+      "y": 2135,
+      "w": 691,
+      "h": 518
      },
      "position": "lower"
     }
    ]
-  },
-  "ev_story": {
-   "status": "refereed",
-   "reason": "b63-b64 give an unattributed quote and a plural 'Meet the people behind Voices of Prosperity' with no named or individually presented person (s3), and no other block tells an individual's story.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": false,
-   "position": "absent",
-   "evidence": []
   },
   "ev_activity_numbers": {
    "status": "agreed",
@@ -589,29 +445,10 @@
    "evidence": []
   },
   "ev_external": {
-   "status": "refereed",
-   "reason": "Menu link l8 'Research and resources' carries a 'Research' label, which the include rule counts as a one-click reference to research.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "one_click",
-   "evidence": [
-    {
-     "ref": "l8",
-     "quote": "Research and resources",
-     "kind": "link",
-     "box": {
-      "x": 354,
-      "y": -16,
-      "w": 154,
-      "h": 35
-     },
-     "position": "one_click"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "partner_logos": {
    "status": "agreed",
@@ -631,14 +468,14 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "b70",
+     "ref": "l43",
      "quote": "Watch now at AMANPOUR & CO",
-     "kind": "text",
+     "kind": "link",
      "box": {
       "x": 120,
-      "y": 5683,
-      "w": 255,
-      "h": 25
+      "y": 5686,
+      "w": 295,
+      "h": 20
      },
      "position": "lower"
     },
@@ -668,6 +505,18 @@
    "position": "first_screen",
    "evidence": [
     {
+     "ref": "b33",
+     "quote": "3X my gift",
+     "kind": "text",
+     "box": {
+      "x": 1051,
+      "y": 163,
+      "w": 69,
+      "h": 25
+     },
+     "position": "first_screen"
+    },
+    {
      "ref": "l31",
      "quote": "Donate",
      "kind": "link",
@@ -676,30 +525,6 @@
       "y": 65,
       "w": 86,
       "h": 54
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l32",
-     "quote": "3X my gift",
-     "kind": "link",
-     "box": {
-      "x": 1034,
-      "y": 157,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b36",
-     "quote": "Your $50 becomes $150",
-     "kind": "text",
-     "box": {
-      "x": 120,
-      "y": 855,
-      "w": 517,
-      "h": 76
      },
      "position": "first_screen"
     },
@@ -747,16 +572,16 @@
    "position": "first_screen",
    "evidence": [
     {
-     "ref": "l63",
+     "ref": "l27",
      "quote": "Take a stand",
      "kind": "link",
      "box": {
-      "x": 738,
-      "y": 6932,
-      "w": 75,
-      "h": 19
+      "x": 906,
+      "y": -2,
+      "w": 154,
+      "h": 18
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "l27",
@@ -764,23 +589,11 @@
      "kind": "link",
      "box": {
       "x": 906,
-      "y": 16,
+      "y": -2,
       "w": 154,
       "h": 18
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "l63",
-     "quote": "Take a stand",
-     "kind": "link",
-     "box": {
-      "x": 738,
-      "y": 6932,
-      "w": 75,
-      "h": 19
-     },
-     "position": "lower"
     }
    ]
   },
@@ -795,18 +608,6 @@
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b102",
-     "quote": "STAY CONNECTED",
-     "kind": "text",
-     "box": {
-      "x": 1063,
-      "y": 6780,
-      "w": 116,
-      "h": 22
-     },
-     "position": "lower"
-    },
     {
      "ref": "l70",
      "quote": "SIGN UP",
@@ -828,18 +629,6 @@
       "y": 6780,
       "w": 116,
       "h": 22
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b104",
-     "quote": "Email required; you can unsubscribe at any time.",
-     "kind": "text",
-     "box": {
-      "x": 1063,
-      "y": 6880,
-      "w": 242,
-      "h": 17
      },
      "position": "lower"
     },
@@ -863,26 +652,14 @@
    "label": "3X my gift",
    "evidence": [
     {
-     "ref": "l32",
+     "ref": "b33",
      "quote": "3X my gift",
-     "kind": "link",
+     "kind": "text",
      "box": {
-      "x": 1034,
-      "y": 157,
-      "w": 103,
-      "h": 38
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l31",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1330,
-      "y": 65,
-      "w": 86,
-      "h": 54
+      "x": 1051,
+      "y": 163,
+      "w": 69,
+      "h": 25
      },
      "position": "first_screen"
     },
@@ -900,7 +677,7 @@
     },
     {
      "ref": "s0",
-     "note": "orange '3X my gift' button in the holiday match bar, plus dark 'Donate' button top right",
+     "note": "orange '3X my gift' button in the dark match banner under the nav; the hero's own button sits below the fold",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -929,26 +706,26 @@
      "position": "first_screen"
     },
     {
-     "ref": "b35",
-     "quote": "3X Your Impact for Families in Crisis",
+     "ref": "b32",
+     "quote": "your gift can go 3X as far",
      "kind": "text",
      "box": {
-      "x": 120,
-      "y": 719,
-      "w": 529,
-      "h": 118
+      "x": 366,
+      "y": 152,
+      "w": 595,
+      "h": 52
      },
      "position": "first_screen"
     },
     {
-     "ref": "b80",
-     "quote": "Explore monthly giving",
+     "ref": "b79",
+     "quote": "Fund solutions that last",
      "kind": "text",
      "box": {
-      "x": 283,
-      "y": 6294,
-      "w": 205,
-      "h": 32
+      "x": 270,
+      "y": 6145,
+      "w": 271,
+      "h": 115
      },
      "position": "lower"
     }
@@ -959,6 +736,18 @@
    "present": true,
    "position": "lower",
    "evidence": [
+    {
+     "ref": "l55",
+     "quote": "Financials and annual reports",
+     "kind": "link",
+     "box": {
+      "x": 446,
+      "y": 6932,
+      "w": 174,
+      "h": 19
+     },
+     "position": "one_click"
+    },
     {
      "ref": "b115",
      "quote": "86% of our expenses funded program services",
@@ -985,7 +774,7 @@
     },
     {
      "ref": "b115",
-     "quote": "86% of our expenses funded program services over the last 5 years.",
+     "quote": "86% of our expenses funded program services over the last 5 years",
      "kind": "text",
      "box": {
       "x": 1159,
@@ -994,18 +783,6 @@
       "h": 74
      },
      "position": "lower"
-    },
-    {
-     "ref": "l55",
-     "quote": "Financials and annual reports",
-     "kind": "link",
-     "box": {
-      "x": 446,
-      "y": 6932,
-      "w": 174,
-      "h": 19
-     },
-     "position": "one_click"
     }
    ]
   },
@@ -1015,18 +792,6 @@
    "position": "lower",
    "evidence": [
     {
-     "ref": "l50",
-     "quote": "Read the latest report",
-     "kind": "link",
-     "box": {
-      "x": 780,
-      "y": 6331,
-      "w": 220,
-      "h": 56
-     },
-     "position": "one_click"
-    },
-    {
      "ref": "l55",
      "quote": "Financials and annual reports",
      "kind": "link",
@@ -1037,6 +802,18 @@
       "h": 19
      },
      "position": "one_click"
+    },
+    {
+     "ref": "b81",
+     "quote": "Annual Impact Report: Stories behind the stats",
+     "kind": "text",
+     "box": {
+      "x": 780,
+      "y": 6145,
+      "w": 300,
+      "h": 163
+     },
+     "position": "lower"
     },
     {
      "ref": "b81",
@@ -1079,31 +856,19 @@
   "leadership": {
    "status": "agreed",
    "present": true,
-   "position": "lower",
+   "position": "one_click",
    "evidence": [
     {
-     "ref": "l52",
+     "ref": "l6",
      "quote": "Our leadership",
      "kind": "link",
      "box": {
-      "x": 446,
-      "y": 6831,
-      "w": 87,
-      "h": 19
+      "x": 354,
+      "y": -98,
+      "w": 154,
+      "h": 18
      },
      "position": "one_click"
-    },
-    {
-     "ref": "i5",
-     "note": "portrait of a member of the organisation's Guatemalan team in branded cap and vest, 'Local everywhere we work' section",
-     "kind": "image",
-     "box": {
-      "x": 120,
-      "y": 3129,
-      "w": 600,
-      "h": 600
-     },
-     "position": "lower"
     },
     {
      "ref": "l6",
@@ -1111,7 +876,7 @@
      "kind": "link",
      "box": {
       "x": 354,
-      "y": -80,
+      "y": -98,
       "w": 154,
       "h": 18
      },
@@ -1137,49 +902,25 @@
    "evidence": [
     {
      "ref": "i10",
-     "note": "full-bleed looping video of a crowd of displaced children and women, with pause control",
+     "note": "Autoplaying background video loop with pause control showing bombed buildings and tarpaulin in Gaza",
      "kind": "image",
      "box": {
       "x": 0,
       "y": 222,
       "w": 1440,
       "h": 810
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "video fills first screen under the banners",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "i10",
-     "note": "full-width looping hero video (Gaza) with a pause control",
+     "note": "full-width autoplaying background video (Gaza loop) behind the headline panel",
      "kind": "image",
      "box": {
       "x": 0,
       "y": 222,
       "w": 1440,
       "h": 810
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "video frame fills the first screen behind the headline box",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
      },
      "position": "first_screen"
     }
@@ -1187,11 +928,11 @@
   },
   "hero_subject": {
    "status": "agreed",
-   "value": "people_served",
+   "value": "place",
    "evidence": [
     {
      "ref": "s0",
-     "note": "close-up of crowded women and children in crisis (Gaza loop)",
+     "note": "Ruined buildings and shelters, no people in focus",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1203,7 +944,7 @@
     },
     {
      "ref": "s0",
-     "note": "close crowd of children and women in Gaza, pressing forward, framed as families in crisis",
+     "note": "video frame shows bombed-out buildings and tarpaulin shelters, no people in view",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1218,47 +959,11 @@
   "people_pictured": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "i10",
-     "note": "hero video showing a crowd of women and children",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 222,
-      "w": 1440,
-      "h": 810
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "faces fill the first screen",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "hero video of a crowd of children and women",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i3",
-     "note": "staff member and community member clearing flood debris",
+     "note": "Ukrainian woman holding a box of flowers",
      "kind": "image",
      "box": {
       "x": 120,
@@ -1269,12 +974,48 @@
      "position": "lower"
     },
     {
-     "ref": "i6",
-     "note": "Indonesian woman in a field with a hand tool",
+     "ref": "i5",
+     "note": "team member smiling indoors",
      "kind": "image",
      "box": {
-      "x": 720,
-      "y": 3809,
+      "x": 120,
+      "y": 3129,
+      "w": 600,
+      "h": 600
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "woman holding a box of flowers in a greenhouse",
+     "kind": "image",
+     "box": {
+      "x": 120,
+      "y": 2135,
+      "w": 691,
+      "h": 518
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i4",
+     "note": "woman walking between tents in Gaza City",
+     "kind": "image",
+     "box": {
+      "x": 835,
+      "y": 2290,
+      "w": 485,
+      "h": 364
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i5",
+     "note": "smiling staff member with arms crossed",
+     "kind": "image",
+     "box": {
+      "x": 120,
+      "y": 3129,
       "w": 600,
       "h": 600
      },
@@ -1284,83 +1025,40 @@
   },
   "children_pictured": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "s0",
-     "note": "several children's faces in the hero video, centre and right",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "several young children in the centre and right of the hero video frame",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "beneficiary_voice": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b63",
-     "quote": "Prosperity is abundance, and that we get to do what we dream of.",
-     "kind": "text",
-     "box": {
-      "x": 760,
-      "y": 4828,
-      "w": 499,
-      "h": 158
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b63",
-     "quote": "“Prosperity is abundance, and that we get to do what we dream of.”",
-     "kind": "text",
-     "box": {
-      "x": 760,
-      "y": 4828,
-      "w": 499,
-      "h": 158
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   }
  },
  "observations": {
   "coder_a": [
-   "Rebrand notice: a top banner announces 'Mercy Corps is now Prosper Global'; the page spends first-screen space on the name change.",
-   "Two stacked banners (rename notice and a 3X match alert) plus a hero match appeal make the first screen almost entirely time-bound fundraising.",
-   "Matching-gift framing (3X, deadline December 26) drives the headline; the organisation's work is only described from the second screen down.",
-   "A 'Voices of Prosperity' section foregrounds an unattributed quote and a printed report; the quote's speaker is not identified, so whether this is a beneficiary voice is unclear.",
-   "Counters animate, so the screenshot (38 countries, 3,103 team members) differs from page text (37, 2,989); I cited the page text.",
-   "Footer shows an efficiency donut (86% of expenses to programmes) as a transparency claim."
+   "Organisation renamed: banner 'Mercy Corps is now Prosper Global' on the first screen, with 'formerly Mercy Corps' beside the logo.",
+   "Time-limited year-end match (3X) appears three times on the first screen: top alert bar, hero headline and button, and 86% programme-spending badge in footer.",
+   "Hero is a crisis-footage video with a dark text panel, no beneficiaries shown.",
+   "Narrative of 'prosperity' with a Voices of Prosperity quote section; quote is unattributed so not coded as beneficiary voice.",
+   "Stats stress team makeup: 95% of team members are from where they work.",
+   "Press-room items include a TV interview link (Amanpour & Co), coded as press."
   ],
   "coder_b": [
-   "Rebrand messaging is prominent: a top banner 'Mercy Corps is now Prosper Global' plus 'formerly Mercy Corps' beside the logo.",
-   "Two stacked match appeals on the first screen (a dismissible alert bar with a deadline and the hero), both offering a 3X holiday match.",
-   "Staff localisation is used as a credibility signal: '% of team members are from where they work' and '95% of us are from the communities we serve'.",
-   "Stat counters animate: the screenshot shows 38 countries, 3,103 staff and 81% while the page text records 37, 2,989 and 77%; text values were coded.",
-   "A programme-efficiency badge (ring graphic) sits in the footer beside the tax ID; an SMS sign-up is offered alongside email.",
-   "Borderline calls: the unattributed 'Voices of Prosperity' quote coded as beneficiary_voice; the large 'We work alongside communities... so that' statement coded as a mission statement; an anonymous staff portrait counted toward leadership; the Amanpour & Co interview link counted as press."
+   "A rebrand is announced twice on the first screen: a top bar 'Mercy Corps is now Prosper Global' and 'formerly Mercy Corps' beside the logo.",
+   "Localisation is a headline stat: '95% of team members are from where they work', repeated in 'Local everywhere we work'. No code captures local staffing or locally led claims.",
+   "The year-end 3X match is stacked on the first screen: an alert bar with a deadline (December 26), the hero headline and a cost-per-family line ('Your $50 becomes $150...').",
+   "'Voices of Prosperity' is a participatory publication on how people define prosperity; I coded its pull-quote as beneficiary voice though no speaker is named.",
+   "The press room mixes the org's own releases with a TV appearance ('Watch now at AMANPOUR & CO'); I coded press on that link alone.",
+   "The Oleksandra story implies a livelihood change but does not attribute it to the organisation, so I left outcome_claim false."
   ]
  },
  "models": {

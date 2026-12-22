@@ -2,6 +2,18 @@
  "site_id": "educategirls",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b11 says it works with governments and village volunteers to advance girls' education in India."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO in India: b11 says it works with governments, communities and village volunteers to advance girl education, and b92 says it is a project of a non-profit Section 8 company."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -9,7 +21,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "carousel slide text baked into the hero image, largest bold text: A Historic Moment for Girls' Education!",
+      "note": "text drawn in the carousel slide image, left half: 'A Historic Moment for Girls' Education!' above '2025 Ramon Magsaysay Award' in the largest type",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -22,7 +34,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "A Historic Moment for Girls' Education!",
+    "value": "A Historic Moment for Girls' Education! Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award",
     "value_supported": true
    },
    "coder_b": {
@@ -30,7 +42,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "headline text drawn into the hero carousel slide, left side, above 'Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award'",
+      "note": "largest text in the hero image, lower left: 'A Historic Moment for Girls' Education! Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -43,11 +55,11 @@
       "position": "first_screen"
      }
     ],
-    "value": "A Historic Moment for Girls' Education!",
+    "value": "2025 Ramon Magsaysay Award",
     "value_supported": true
    },
    "status": "agreed",
-   "value": "A Historic Moment for Girls' Education!"
+   "value": "A Historic Moment for Girls' Education! Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award"
   },
   "says_who": {
    "coder_a": {
@@ -70,7 +82,6 @@
      {
       "ref": "b39",
       "quote": "Reaching Every Out-of-School Girl",
-      "reanchored_from": "b40",
       "valid": true,
       "kind": "text",
       "y": 3812,
@@ -89,20 +100,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "s0",
-      "note": "hero slide text 'A Historic Moment for Girls' Education!' with a girl in school uniform",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b11",
       "quote": "advance girl education in the remotest parts of India",
@@ -133,11 +130,11 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "says_what": {
    "coder_a": {
@@ -193,20 +190,6 @@
       "position": "lower"
      },
      {
-      "ref": "b40",
-      "quote": "Using technology for door-to-door survey and profiling",
-      "valid": true,
-      "kind": "text",
-      "y": 3916,
-      "box": {
-       "x": 915,
-       "y": 3916,
-       "w": 406,
-       "h": 52
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b44",
       "quote": "Counsel parents via home visits",
       "valid": true,
@@ -217,6 +200,20 @@
        "y": 4205,
        "w": 301,
        "h": 28
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b47",
+      "quote": "Using remedial teaching tools and techniques",
+      "valid": true,
+      "kind": "text",
+      "y": 4494,
+      "box": {
+       "x": 915,
+       "y": 4494,
+       "w": 327,
+       "h": 52
       },
       "position": "lower"
      }
@@ -234,7 +231,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "the remotest parts of India",
+      "quote": "remotest parts of India",
       "valid": true,
       "kind": "text",
       "y": 1024,
@@ -255,7 +252,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "in the remotest parts of India",
+      "quote": "the remotest parts of India",
       "valid": true,
       "kind": "text",
       "y": 1024,
@@ -295,7 +292,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "Its mission is to help every girl build a future with confidence, choices, and a strong voice.",
+      "quote": "Its mission is to help every girl build a future with confidence, choices, and a strong voice",
       "valid": true,
       "kind": "text",
       "y": 1024,
@@ -306,20 +303,6 @@
        "h": 176
       },
       "position": "lower"
-     },
-     {
-      "ref": "l28",
-      "quote": "Vision/Mission/Goal",
-      "valid": true,
-      "kind": "link",
-      "y": 6597,
-      "box": {
-       "x": 328,
-       "y": 6597,
-       "w": 141,
-       "h": 20
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -370,7 +353,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide announces 2025 Ramon Magsaysay Award, Educate Girls first Indian organisation to receive it",
+      "note": "slide announcing 'a historic moment' and the 2025 Ramon Magsaysay Award, with the medal",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -390,7 +373,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide announces 'Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award'",
+      "note": "hero slide announces 'A Historic Moment for Girls' Education! Educate Girls becomes the first Indian organisation to receive the 2025 Ramon Magsaysay Award'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -413,42 +396,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b25",
-      "quote": "Girls Mobilised for Enrolment",
-      "valid": true,
-      "kind": "text",
-      "y": 2616,
-      "box": {
-       "x": 262,
-       "y": 2616,
-       "w": 147,
-       "h": 56
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "Students Supported with Remedial Learning",
-      "valid": true,
-      "kind": "text",
-      "y": 2616,
-      "box": {
-       "x": 596,
-       "y": 2616,
-       "w": 248,
-       "h": 56
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "2.2M+ Girls Mobilised for Enrolment; 2.5M+ Students Supported with Remedial Learning"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b24",
       "quote": "2.2M+",
       "valid": true,
@@ -463,30 +410,60 @@
       "position": "lower"
      },
      {
-      "ref": "b25",
-      "quote": "Girls Mobilised for Enrolment",
+      "ref": "b26",
+      "quote": "2.5M+",
       "valid": true,
       "kind": "text",
-      "y": 2616,
+      "y": 2535,
+      "box": {
+       "x": 653,
+       "y": 2535,
+       "w": 144,
+       "h": 76
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "2.2M+ Girls Mobilised for Enrolment; 2.5M+ Students Supported with Remedial Learning"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b24",
+      "quote": "2.2M+ Girls Mobilised for Enrolment",
+      "span": [
+       "b24",
+       "b25"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2535,
       "box": {
        "x": 262,
-       "y": 2616,
-       "w": 147,
-       "h": 56
+       "y": 2535,
+       "w": 151,
+       "h": 137
       },
       "position": "lower"
      },
      {
-      "ref": "b27",
-      "quote": "Students Supported with Remedial Learning",
+      "ref": "b26",
+      "quote": "2.5M+ Students Supported with Remedial Learning",
+      "span": [
+       "b26",
+       "b27"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 2616,
+      "y": 2535,
       "box": {
        "x": 596,
-       "y": 2616,
+       "y": 2535,
        "w": 248,
-       "h": 56
+       "h": 137
       },
       "position": "lower"
      }
@@ -505,42 +482,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "Villages",
-      "valid": true,
-      "kind": "text",
-      "y": 2616,
-      "box": {
-       "x": 1064,
-       "y": 2616,
-       "w": 80,
-       "h": 30
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b31",
-      "quote": "States",
-      "valid": true,
-      "kind": "text",
-      "y": 2813,
-      "box": {
-       "x": 532,
-       "y": 2813,
-       "w": 64,
-       "h": 30
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "32K+ Villages; 12 States"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b28",
       "quote": "32K+",
       "valid": true,
@@ -555,30 +496,60 @@
       "position": "lower"
      },
      {
-      "ref": "b29",
-      "quote": "Villages",
+      "ref": "b30",
+      "quote": "12",
       "valid": true,
       "kind": "text",
-      "y": 2616,
+      "y": 2749,
       "box": {
-       "x": 1064,
-       "y": 2616,
-       "w": 80,
-       "h": 30
+       "x": 542,
+       "y": 2749,
+       "w": 44,
+       "h": 60
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
+    "value": "32K+ Villages; 12 States"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b28",
+      "quote": "32K+ Villages",
+      "span": [
+       "b28",
+       "b29"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2535,
+      "box": {
+       "x": 1049,
+       "y": 2535,
+       "w": 120,
+       "h": 111
       },
       "position": "lower"
      },
      {
-      "ref": "b31",
-      "quote": "States",
+      "ref": "b30",
+      "quote": "12 States",
+      "span": [
+       "b30",
+       "b31"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 2813,
+      "y": 2749,
       "box": {
        "x": 532,
-       "y": 2813,
+       "y": 2749,
        "w": 64,
-       "h": 30
+       "h": 94
       },
       "position": "lower"
      }
@@ -631,27 +602,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b33",
-      "quote": "Team Balika Volunteers",
-      "valid": true,
-      "kind": "text",
-      "y": 2813,
-      "box": {
-       "x": 814,
-       "y": 2813,
-       "w": 123,
-       "h": 56
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b32",
       "quote": "24K+",
       "valid": true,
@@ -683,6 +633,31 @@
     "present": true,
     "position": "lower"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b32",
+      "quote": "24K+ Team Balika Volunteers",
+      "span": [
+       "b32",
+       "b33"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2749,
+      "box": {
+       "x": 814,
+       "y": 2749,
+       "w": 123,
+       "h": 120
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
    "status": "agreed",
    "present": true,
    "position": "lower"
@@ -692,22 +667,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b17",
-      "quote": "LEARNING OUTCOMES",
-      "valid": true,
-      "kind": "text",
-      "y": 1780,
-      "box": {
-       "x": 558,
-       "y": 1780,
-       "w": 323,
-       "h": 39
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b21",
-      "quote": "the people-powered movement that is changing lives in India’s most rural communities",
+      "quote": "the people-powered movement that is changing lives",
       "valid": true,
       "kind": "text",
       "y": 2076,
@@ -716,6 +677,20 @@
        "y": 2076,
        "w": 855,
        "h": 85
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b15",
+      "quote": "ENROLMENT",
+      "valid": true,
+      "kind": "text",
+      "y": 1780,
+      "box": {
+       "x": 187,
+       "y": 1780,
+       "w": 186,
+       "h": 39
       },
       "position": "lower"
      }
@@ -727,30 +702,20 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "How We Empower Girls Through Education",
+      "ref": "b16",
+      "quote": "IMPROVED LEARNING OUTCOMES",
+      "span": [
+       "b16",
+       "b17"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1453,
-      "box": {
-       "x": 264,
-       "y": 1453,
-       "w": 912,
-       "h": 60
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b17",
-      "quote": "LEARNING OUTCOMES",
-      "valid": true,
-      "kind": "text",
-      "y": 1780,
+      "y": 1743,
       "box": {
        "x": 558,
-       "y": 1780,
+       "y": 1743,
        "w": 323,
-       "h": 39
+       "h": 76
       },
       "position": "lower"
      },
@@ -888,49 +853,19 @@
   "ev_external": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l44",
-      "quote": "Research",
-      "valid": true,
-      "kind": "link",
-      "y": 6645,
-      "box": {
-       "x": 622,
-       "y": 6645,
-       "w": 66,
-       "h": 20
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l44",
-      "quote": "Research",
-      "valid": true,
-      "kind": "link",
-      "y": 6645,
-      "box": {
-       "x": 622,
-       "y": 6645,
-       "w": 66,
-       "h": 20
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "present": false,
+   "position": "absent"
   },
   "partner_logos": {
    "coder_a": {
@@ -955,42 +890,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Ramon Magsaysay medal and text 'Asia's premier prize and highest honor' in hero slide",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b21",
-      "quote": "first Indian organisation to receive the 2025 Ramon Magsaysay Award",
-      "valid": true,
-      "kind": "text",
-      "y": 2076,
-      "box": {
-       "x": 512,
-       "y": 2076,
-       "w": 855,
-       "h": 85
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "Ramon Magsaysay medal and '2025 Ramon Magsaysay Award' text in the hero slide, left side",
+      "note": "Ramon Magsaysay medal and 'Asia's premier prize and highest honor' on the first slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1013,6 +913,41 @@
        "y": 1999,
        "w": 635,
        "h": 60
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i27",
+      "note": "hero image with the Ramon Magsaysay medal and 'first Indian organisation to receive the 2025 Ramon Magsaysay Award'",
+      "valid": true,
+      "kind": "image",
+      "y": 74,
+      "box": {
+       "x": 0,
+       "y": 74,
+       "w": 1440,
+       "h": 765
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b21",
+      "quote": "the first Indian organisation to receive the 2025 Ramon Magsaysay Award",
+      "valid": true,
+      "kind": "text",
+      "y": 2076,
+      "box": {
+       "x": 512,
+       "y": 2076,
+       "w": 855,
+       "h": 85
       },
       "position": "lower"
      },
@@ -1044,7 +979,7 @@
     "evidence": [
      {
       "ref": "i16",
-      "note": "Times of India logo in In The News",
+      "note": "The Times of India masthead in the In The News grid",
       "valid": true,
       "kind": "image",
       "y": 5107,
@@ -1058,7 +993,7 @@
      },
      {
       "ref": "i18",
-      "note": "Forbes logo",
+      "note": "Forbes logo in the In The News grid",
       "valid": true,
       "kind": "image",
       "y": 5270,
@@ -1079,7 +1014,7 @@
     "evidence": [
      {
       "ref": "i16",
-      "note": "The Times of India logo in the 'In The News' section",
+      "note": "The Times of India masthead under 'In The News'",
       "valid": true,
       "kind": "image",
       "y": 5107,
@@ -1093,7 +1028,7 @@
      },
      {
       "ref": "i17",
-      "note": "NDTV logo",
+      "note": "NDTV logo under 'In The News'",
       "valid": true,
       "kind": "image",
       "y": 5107,
@@ -1107,7 +1042,7 @@
      },
      {
       "ref": "i18",
-      "note": "Forbes logo",
+      "note": "Forbes masthead under 'In The News'",
       "valid": true,
       "kind": "image",
       "y": 5270,
@@ -1383,16 +1318,16 @@
       "position": "lower"
      },
      {
-      "ref": "l24",
+      "ref": "l11",
       "quote": "Yes! I want to help",
       "valid": true,
       "kind": "link",
-      "y": 6315,
+      "y": 1227,
       "box": {
-       "x": 1028,
-       "y": 6315,
-       "w": 340,
-       "h": 82
+       "x": 72,
+       "y": 1227,
+       "w": 195,
+       "h": 38
       },
       "position": "lower"
      }
@@ -1422,49 +1357,19 @@
   "annual_report": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l43",
-      "quote": "Reports",
-      "valid": true,
-      "kind": "link",
-      "y": 6621,
-      "box": {
-       "x": 622,
-       "y": 6621,
-       "w": 56,
-       "h": 20
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l43",
-      "quote": "Reports",
-      "valid": true,
-      "kind": "link",
-      "y": 6621,
-      "box": {
-       "x": 622,
-       "y": 6621,
-       "w": 56,
-       "h": 20
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "present": false,
+   "position": "absent"
   },
   "leadership": {
    "coder_a": {
@@ -1547,7 +1452,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "full-width slideshow with side arrows and ten slide bars at the bottom",
+      "note": "full-width slide with arrows at both edges and a row of slide indicators at the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1567,7 +1472,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide with left/right arrows and a row of slide dots at the bottom",
+      "note": "full-width hero slider with left and right arrows and ten slide dots at the bottom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1591,7 +1496,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo cut-out of a smiling woman and a schoolgirl in uniform, right side",
+      "note": "smiling woman in a patterned scarf and a girl in a blue school uniform, right side",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1611,7 +1516,7 @@
     "evidence": [
      {
       "ref": "i27",
-      "note": "hero background photo: a woman in a headscarf and a smiling schoolgirl in uniform, right side",
+      "note": "smiling woman in a headscarf with a schoolgirl in uniform, right side of the hero, beside the award medal and text",
       "valid": true,
       "kind": "image",
       "y": 74,
@@ -1635,7 +1540,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "woman and schoolgirl in hero slide",
+      "note": "woman and girl cut-out photo on the first slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1667,20 +1572,6 @@
        "h": 765
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i2",
-      "note": "photo of schoolchildren sitting together writing on slates",
-      "valid": true,
-      "kind": "image",
-      "y": 919,
-      "box": {
-       "x": 922,
-       "y": 919,
-       "w": 446,
-       "h": 378
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1696,7 +1587,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "schoolgirl in blue uniform in hero slide",
+      "note": "girl in a blue school polo, about 10 years old, on the first slide",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1717,7 +1608,7 @@
     "evidence": [
      {
       "ref": "i27",
-      "note": "hero photo includes a girl of about 10 in school uniform",
+      "note": "schoolgirl of about ten in a blue uniform in the hero",
       "valid": true,
       "kind": "image",
       "y": 74,
@@ -1731,7 +1622,7 @@
      },
      {
       "ref": "i2",
-      "note": "young schoolchildren writing on slates",
+      "note": "young schoolchildren sitting with slates",
       "valid": true,
       "kind": "image",
       "y": 919,
@@ -1771,19 +1662,20 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a rotating carousel whose text is baked into images, so the headline is not in the page text.",
-   "Award (Ramon Magsaysay) is given its own section and the lead slide, doubling as credibility and news.",
-   "The same donate button 'Yes! I want to help' repeats four times down the page, plus a full-width red donate band at the foot.",
-   "Impact counters are cumulative ('Since Inception') and mostly count girls and villages rather than outcomes.",
-   "Press is shown as logo tiles plus an embedded TEDx-style video."
+   "The first screen is a single award announcement drawn inside the slide image (no live text), not an overview of the work. The award medal is repeated in its own block lower down, and again in the footer links.",
+   "A second slide, 'Educate a Girl and She will educate her children', sits mid-page as a separate slider, so the page has two carousels.",
+   "An 'Impact Since Inception' counter block mixes people reached (girls mobilised), villages, states and its own volunteers (24K+ 'Team Balika').",
+   "Three icons headed 'Increased enrolment / Improved learning outcomes / Increased retention' state results as outcomes with no numbers.",
+   "A TEDx-style video ('A bold plan to empower 1.6 million out-of-school girls') sits next to four media logos under 'In The News'.",
+   "The nav item 'DIB' is unexplained. The newsletter form rendered as a raw shortcode, so no form is visible."
   ],
   "coder_b": [
-   "The whole first-screen message (headline, award claim, medal) is baked into a carousel image; the DOM has no hero text at all, so text-based capture misses the lead message.",
-   "Headline choice was unclear: '2025 Ramon Magsaysay Award' is set larger, but it ends a sentence; I coded the standalone title line 'A Historic Moment for Girls' Education!'.",
-   "A recognition/award is used as the lead frame of the homepage and repeated as its own section and two footer links (WISE Prize, Magsaysay), i.e. awards as identity, not just a credibility badge.",
-   "Outcome categories ('Increased enrolment', 'Improved learning outcomes', 'Increased retention') are presented as icon labels without numbers; the numeric 'Impact Since Inception' block mixes people reached, places and volunteers.",
-   "The footer newsletter area ('Keep helping. Stay Updated.') shows only an unrendered shortcode '[noptin-form id=491]', so no working sign-up is visible; coded ask_newsletter false.",
-   "Footer 'Reports' and 'Research' links both go to a generic /resources/ page; coded them as annual_report and ev_external one click away on the label alone."
+   "The hero, a mid-page section and footer links all feature awards (2025 Ramon Magsaysay Award, WISE Prize); the first screen is given entirely to award news.",
+   "Outcomes appear as icon labels with no figures ('Increased enrolment', 'Improved learning outcomes', 'Increased retention') under 'How We Empower Girls Through Education'.",
+   "An intergenerational slogan ('Educate a Girl and She will educate her children') frames girls' education as benefiting the next generation.",
+   "A 'DIB' (Development Impact Bond) nav item signals results-based financing; it is not on the ev_external label list and no code captures outcome-based funding.",
+   "The newsletter block 'Keep helping. Stay Updated.' shows an unrendered shortcode ('[noptin-form id=491]') and no form, so ask_newsletter is false.",
+   "The footer links to a Child Protection Policy and a CSR page (corporate partners under Indian CSR rules); safeguarding policies are not captured by any code."
   ]
  },
  "models": {

@@ -1,0 +1,1035 @@
+{
+ "site_id": "redcross33",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "National Red Cross society delivering first aid training and humanitarian services: b10 describes its First Aid training department."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Humanitarian NGO (national Red Cross society): b10 describes its first aid training, i3 states a mission to save and improve the lives of vulnerable communities in Zambia, and l8 asks for donations."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "First Aid",
+      "valid": true,
+      "kind": "text",
+      "y": 538,
+      "box": {
+       "x": 170,
+       "y": 538,
+       "w": 150,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "First Aid",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b9",
+      "quote": "First Aid",
+      "valid": true,
+      "kind": "text",
+      "y": 538,
+      "box": {
+       "x": 170,
+       "y": 538,
+       "w": 150,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "First Aid",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "First Aid"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "mission/vision graphic reads 'OUR MISSION: To save and improve the lives of vulnerable communities in Zambia'",
+      "valid": true,
+      "kind": "image",
+      "y": 1017,
+      "box": {
+       "x": 120,
+       "y": 1017,
+       "w": 383,
+       "h": 256
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "ZRCS offers comprehensive training that empowers individuals to handle everyday accidents and emergencies",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "ZRCS offers comprehensive training that empowers individuals to handle everyday accidents and emergencies with confidence",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l16",
+      "quote": "ZRCS presence",
+      "valid": true,
+      "kind": "link",
+      "y": 1017,
+      "box": {
+       "x": 528,
+       "y": 1017,
+       "w": 383,
+       "h": 389
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "s1",
+      "note": "vision card reads 'Resilient and empowered communities across Zambia'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "graphic text: 'Resilient and empowered communities across Zambia' and 'vulnerable communities in Zambia'",
+      "valid": true,
+      "kind": "image",
+      "y": 1017,
+      "box": {
+       "x": 120,
+       "y": 1017,
+       "w": 383,
+       "h": 256
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "map titled 'Zambia Red Cross Society Branches' showing branch locations across Zambia",
+      "valid": true,
+      "kind": "image",
+      "y": 1017,
+      "box": {
+       "x": 528,
+       "y": 1017,
+       "w": 383,
+       "h": 256
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "image card at left headed OUR VISION and OUR MISSION: 'To save and improve the lives of vulnerable communities in Zambia'",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i3",
+      "note": "graphic with headings 'OUR VISION' (Resilient and empowered communities across Zambia) and 'OUR MISSION' (To save and improve the lives of vulnerable communities in Zambia)",
+      "valid": true,
+      "kind": "image",
+      "y": 1017,
+      "box": {
+       "x": 120,
+       "y": 1017,
+       "w": 383,
+       "h": 256
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "ZRCS offers comprehensive training",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "ZRCS offers comprehensive training",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "status": "agreed",
+   "value": "solution"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s1",
+      "note": "Restoring Family Links infographic card with output counts (2,263 messages delivered, 16,787 phone calls, 25,426 phones charged, 17,403 Wi-Fi connections)",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "Restoring Family Links Program infographic: 2,383 messages successfully delivered, 18,787 successful phone calls, 25,426 phones charged, 17,403 free 30-minute Wi-Fi connections provided",
+      "valid": true,
+      "kind": "image",
+      "y": 1405,
+      "box": {
+       "x": 528,
+       "y": 1405,
+       "w": 383,
+       "h": 256
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 106,
+      "box": {
+       "x": 1283,
+       "y": 106,
+       "w": 127,
+       "h": 42
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 106,
+      "box": {
+       "x": 1283,
+       "y": 106,
+       "w": 127,
+       "h": 42
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "See more",
+      "valid": true,
+      "kind": "link",
+      "y": 788,
+      "box": {
+       "x": 607,
+       "y": 788,
+       "w": 153,
+       "h": 46
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "See more"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l9",
+      "quote": "See more",
+      "valid": true,
+      "kind": "link",
+      "y": 788,
+      "box": {
+       "x": 607,
+       "y": 788,
+       "w": 153,
+       "h": 46
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "See more"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "See more"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "promoting a culture of safety, prevention, and rapid response in workplaces and communities",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b10",
+      "quote": "Through the First Aid (FA) department",
+      "valid": true,
+      "kind": "text",
+      "y": 608,
+      "box": {
+       "x": 170,
+       "y": 608,
+       "w": 581,
+       "h": 144
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s1",
+      "note": "below the hero, only a mission/vision graphic, a branch map and a programme infographic",
+      "valid": true,
+      "kind": "segment",
+      "y": 900,
+      "box": {
+       "x": 0,
+       "y": 900,
+       "w": 1440,
+       "h": 1564
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "general"
+   },
+   "status": "agreed",
+   "value": "general"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "slide 2 of 4 with dots, arrows and a '2 / 4' counter below the photo",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slider with progress bars, '2 / 4' counter and previous/next arrows bottom right",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l11",
+      "quote": "Next slide",
+      "valid": true,
+      "kind": "link",
+      "y": 710,
+      "box": {
+       "x": 1273,
+       "y": 710,
+       "w": 40,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "carousel"
+   },
+   "status": "agreed",
+   "value": "carousel"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "volunteers in orange Red Cross shirts giving first aid to a person on the ground",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "people in orange shirts and Red Cross caps practising first aid on casualties at an outdoor event",
+      "valid": true,
+      "kind": "image",
+      "y": 207,
+      "box": {
+       "x": 0,
+       "y": 207,
+       "w": 1440,
+       "h": 430
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo of first aid volunteers treating a casualty at an outdoor event",
+      "valid": true,
+      "kind": "image",
+      "y": 207,
+      "box": {
+       "x": 0,
+       "y": 207,
+       "w": 1440,
+       "h": 430
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "hero photo of first aiders in orange shirts and white caps treating casualties on grass",
+      "valid": true,
+      "kind": "image",
+      "y": 207,
+      "box": {
+       "x": 0,
+       "y": 207,
+       "w": 1440,
+       "h": 430
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Hero is a four-slide carousel, one department per slide; the slide captured depends on timing.",
+   "Lower page is a grid of brochure-style image cards and four YouTube videos with no readable text, so most content is only in images.",
+   "Brand is the Red Cross emblem and a national-society identity, with no financial or leadership links."
+  ],
+  "coder_b": [
+   "Almost everything below the hero is drawn inside images: the mission and vision, a branch map and a programme infographic. Text-only extraction misses all of it, so coding depended on the screenshots.",
+   "Four embedded YouTube videos (for example one on the society's 61 years) appear in the image list but rendered blank in the screenshot. Their titles are not visible, so I did not code them, including for claim_age.",
+   "The infographic reports outputs of a family-tracing service (phone calls, messages, phones charged, Wi-Fi connections), a kind of service for displaced people that is unusual on a homepage.",
+   "A branch map of the whole country stands in for a places count: it shows national reach visually without giving a number.",
+   "says_who rests on 'vulnerable communities in Zambia'. I counted it because of the place qualifier, but it is close to the excluded generic 'those in need'."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

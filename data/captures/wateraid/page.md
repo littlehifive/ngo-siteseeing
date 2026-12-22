@@ -6,7 +6,7 @@
 - meta description: We are WaterAid
 - html lang: en
 - page height: 3762 px (first screen is y < 900)
-- captured: 2026-12-21T20:18:07+00:00
+- captured: 2026-12-22T00:14:38+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 41 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

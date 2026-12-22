@@ -6,7 +6,7 @@
 - meta description: Smile Train is the leading global charity supporting comprehensive cleft care. Over 2M surgeries supported, with a sustainable approach to care. Donate now.
 - html lang: en
 - page height: 5131 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:17+00:00
+- captured: 2026-12-22T00:15:05+00:00
 - 1 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/smiletrain/seg/)

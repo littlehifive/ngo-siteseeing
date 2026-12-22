@@ -2,13 +2,15 @@
 
 from __future__ import annotations
 
+import csv
+import shutil
 import statistics
 from urllib.parse import urlparse
 
 from PIL import Image
 
 from .common import POSITIONS, captured_ids, code_map, codebook, read_json, write_json
-from .paths import LABELS, SITE_DATA, SITE_SHOTS, capture_dir, raw_dir
+from .paths import CAPTURES, LABELS, SITE_DATA, SITE_SHOTS, SOURCES, capture_dir, raw_dir
 
 Image.MAX_IMAGE_PIXELS = None
 FULL_W = 960
@@ -45,14 +47,100 @@ def _evidence(items: list[dict]) -> list[dict]:
     return out
 
 
+MIN_WORDS = 60  # below this a "homepage" is an error page, placeholder, parked domain or blank render
+
+
+def set_aside_reason(final: dict | None, comp: dict) -> str | None:
+    """Why a captured site is left out of the site data, or None to keep it. Computed reasons
+    (no real content, language) are checked before the coded scope decision."""
+    if (comp.get("words") or 0) < MIN_WORDS:
+        return "unavailable"
+    if comp.get("likely_english") is False:
+        return "not_english"
+    if ((final or {}).get("scope") or {}).get("in_scope") is False:
+        return "out_of_scope"
+    return None
+
+
+def _page_key(url: str) -> tuple[str, str]:
+    p = urlparse(url or "")
+    return (p.hostname or "").removeprefix("www."), p.path.rstrip("/")
+
+
+def duplicates(recs: dict[str, dict]) -> dict[str, str]:
+    """Sites whose capture landed on the same page as another site's (a site that redirects some
+    visitors to a sister organisation, say). Maps each dropped id to the id that is kept: the one
+    whose own address is on the domain it landed on, else the first by id."""
+    groups: dict[tuple[str, str], list[str]] = {}
+    for sid, rec in recs.items():
+        groups.setdefault(_page_key(rec.get("final_url", "")), []).append(sid)
+    out: dict[str, str] = {}
+    for (host, _), ids in groups.items():
+        if len(ids) < 2:
+            continue
+        home = [s for s in sorted(ids) if _page_key(recs[s].get("source_url", ""))[0] == host]
+        keep = (home or sorted(ids))[0]
+        out.update({s: keep for s in ids if s != keep})
+    return out
+
+
+def _origin(rec: dict, notes: dict[str, dict[str, str]]) -> str:
+    """Where a site came from: hand_picked (the anchor list) or the open list it was drawn from."""
+    src = rec.get("source") or ""
+    if src == "anchors":
+        return "hand_picked"
+    if src not in notes:
+        path = SOURCES / f"{src}.csv"
+        notes[src] = {}
+        if path.exists():
+            with path.open(newline="", encoding="utf-8") as fh:
+                notes[src] = {r["id"]: r.get("group_note", "") for r in csv.DictReader(fh)}
+    note = notes[src].get(rec["site_id"], "")
+    return note.split(":")[0] or src or "other"
+
+
 def run() -> None:
     cmap = code_map()
+    notes: dict[str, dict[str, str]] = {}
+    sample: dict[str, int] = {}
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     sites = []
-    for sid in captured_ids():
+    set_aside = {"robots": 0, "capture_failed": 0, "unavailable": 0, "duplicate": 0,
+                 "not_english": 0, "out_of_scope": 0}
+    # Every site listed in a source that was captured from counts, including ones whose capture
+    # timed out and left no record.
+    statuses: dict[str, str] = {}
+    sources_used: set[str] = set()
+    for d in sorted(CAPTURES.iterdir()) if CAPTURES.exists() else []:
+        rec = read_json(d / "capture.json")
+        if rec:
+            statuses[d.name] = rec.get("status", "error")
+            sources_used.add(rec.get("source") or "")
+    for src in sorted(sources_used):
+        path = SOURCES / f"{src}.csv"
+        if not path.exists():
+            continue
+        with path.open(newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                st = statuses.get(row["id"], "missing")
+                if st == "robots_disallowed":
+                    set_aside["robots"] += 1
+                elif st != "ok":
+                    set_aside["capture_failed"] += 1
+    recs = {sid: read_json(capture_dir(sid) / "capture.json") for sid in captured_ids()}
+    dupes = duplicates(recs)
+    for sid, rec in recs.items():
         final = read_json(LABELS / "final" / f"{sid}.json")
-        rec = read_json(capture_dir(sid) / "capture.json")
         comp = read_json(capture_dir(sid) / "computed.json") or {}
+        reason = set_aside_reason(final, comp)
+        if not reason and sid in dupes:
+            reason = "duplicate"
+            print(f"  {sid} landed on the same page as {dupes[sid]}")
+        if reason:
+            set_aside[reason] += 1
+            shutil.rmtree(SITE_SHOTS / sid, ignore_errors=True)  # shots from an earlier export
+            print(f"set aside {sid}: {reason}")
+            continue
         codes_out = {}
         for cid, f in (final or {"codes": {}})["codes"].items():
             c = {"status": f["status"]}
@@ -61,6 +149,8 @@ def run() -> None:
                     c[k] = f[k]
             c["evidence"] = _evidence(f.get("evidence", []))
             codes_out[cid] = c
+        origin = _origin(rec, notes)
+        sample[origin] = sample.get(origin, 0) + 1
         url = rec["final_url"]
         sites.append({
             "id": sid,
@@ -68,6 +158,7 @@ def run() -> None:
             "url": url,
             "domain": (urlparse(url).hostname or "").removeprefix("www."),
             "coded": final is not None,
+            "origin": origin,
             "captured_at": rec["captured_at"],
             "page_height": rec["desktop"]["doc_height"],
             "shot_height": rec["desktop"].get("full_shot_height", rec["desktop"]["doc_height"]),
@@ -92,7 +183,7 @@ def run() -> None:
     })
 
     coded = [s for s in sites if s["coded"]]
-    summary: dict = {"n_sites": len(sites), "n_coded": len(coded), "codes": {}}
+    summary: dict = {"n_sites": len(sites), "n_coded": len(coded), "set_aside": set_aside, "sample": sample, "codes": {}}
     if sites:
         dates = sorted(s["captured_at"][:10] for s in sites)
         summary["captured_from"], summary["captured_to"] = dates[0], dates[-1]
@@ -125,4 +216,5 @@ def run() -> None:
     sc = read_json(LABELS / "scorecard.json")
     if sc:
         write_json(SITE_DATA / "scorecard.json", sc)
-    print(f"\n{len(sites)} sites written to {SITE_DATA}")
+    print(f"\n{len(sites)} sites written to {SITE_DATA}; set aside: "
+          + ", ".join(f"{k} {v}" for k, v in set_aside.items()))

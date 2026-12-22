@@ -1,0 +1,108 @@
+{
+  "site_id": "opportunity2",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery charity: b25 describes its project giving refugees in Uganda financial services and support, and b77 shows it is a registered charity."},
+  "codes": {
+    "headline": {"value": "Seeds of Self-Reliance", "evidence": [{"ref": "b8", "quote": "Seeds of Self-Reliance"}]},
+    "says_who": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "farmers supported by our work"},
+      {"ref": "b25", "quote": "Our latest project working with refugees in Uganda"}
+    ]},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "With your support and our financial services, people build more than incomes."},
+      {"ref": "b25", "quote": "Through financial services and support, we are helping refugees build businesses"},
+      {"ref": "b28", "quote": "We provide the financial tools that help people take control of their future."}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "two of Uganda's refugee settlements"},
+      {"ref": "b25", "quote": "refugees in Uganda"},
+      {"ref": "b34", "quote": "living in Malawi"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b31", "quote": "We believe everyone deserves a fair chance."},
+      {"ref": "l26", "quote": "Our vision, mission and values"}
+    ]},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "b8", "quote": "Seeds of Self-Reliance"},
+      {"ref": "b9", "quote": "Explore our online exhibition"}
+    ]},
+    "claim_reach": {"present": true, "value": "16 Million global clients working their way out of poverty", "evidence": [
+      {"ref": "b16", "quote": "16 Million"},
+      {"ref": "b18", "quote": "global clients working their way out of poverty"},
+      {"ref": "b21", "quote": "580k farmers supported by our work"}
+    ]},
+    "claim_places": {"present": true, "value": "two of Uganda's refugee settlements", "evidence": [
+      {"ref": "b9", "quote": "two of Uganda's refugee settlements"}
+    ]},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "With your support and our financial services, people build more than incomes. They build futures."},
+      {"ref": "b34", "quote": "With support from Opportunity International, Mary is building a brighter future for herself, her family and her community."},
+      {"ref": "l14", "quote": "See our impact in 2025"}
+    ]},
+    "ev_story": {"present": true, "evidence": [
+      {"ref": "b33", "quote": "Meet Mary"},
+      {"ref": "b34", "quote": "Mary is a businesswoman and farmer living in Malawi"},
+      {"ref": "l17", "quote": "See her story"}
+    ]},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l1", "quote": "Give to our Christmas Appeal today - click here"},
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l12", "quote": "Donate"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l13", "quote": "Keep in touch"},
+      {"ref": "b46", "quote": "Sign up to receive a monthly email with all the latest updates, news and inspiring stories"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Explore now", "evidence": [
+      {"ref": "l9", "quote": "Explore now"},
+      {"ref": "s0", "note": "large pink 'Explore now' button in the hero slide panel; the magenta Christmas Appeal banner above the menu is a top strip, coded as a banner"}
+    ]},
+    "primary_audience": {"value": "donors", "evidence": [
+      {"ref": "l1", "quote": "Give to our Christmas Appeal today - click here"},
+      {"ref": "b12", "quote": "With your support and our financial services"}
+    ]},
+    "financials": {"present": true, "evidence": [
+      {"ref": "l31", "quote": "Our financials"}
+    ]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "carousel", "evidence": [
+      {"ref": "s0", "note": "hero photo slide with left and right arrows and four slide dots below"},
+      {"ref": "l10", "quote": "Next slide"}
+    ]},
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i11", "note": "smiling woman in a patterned dress in front of rolls of printed fabric, presented as a client in the refugee-settlement exhibition slide"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i11", "note": "smiling woman in front of printed fabrics in the hero"},
+      {"ref": "i2", "note": "two farmers tending crops in a field"},
+      {"ref": "i14", "note": "Mary, a woman in an orange polo shirt, behind the Meet Mary panel"}
+    ]},
+    "children_pictured": {"present": true, "evidence": [
+      {"ref": "i5", "note": "two young children in school dresses sitting with their grandmother in a doorway"}
+    ]},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "A full-width magenta 'Christmas Appeal' strip sits above the menu: a seasonal appeal shown as a persistent banner, separate from the hero.",
+    "The hero promotes an online exhibition about clients in refugee settlements; an exhibition or storytelling microsite as the lead item is a format no code names. I did not count b9's refugee mention for says_who because it is an exhibition teaser, but did count its place for says_where.",
+    "Big stat strip mixes reach with a client demographic ('75% of our clients are women'); a gender-composition figure fits no current code.",
+    "Footer links 'Our 2025 Impact' and 'Our people' are close to annual_report and leadership but are not in those codes' label lists, so I left both false.",
+    "A celebrity ambassador announcement (Heather Small MBE) appears only as a news headline with no quote, so it does not meet endorsement.",
+    "'Two of Uganda's refugee settlements' was counted for claim_places on a literal reading, although it is a small count describing one project rather than a scale claim."
+  ]
+}

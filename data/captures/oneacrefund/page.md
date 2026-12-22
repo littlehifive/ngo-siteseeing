@@ -6,7 +6,7 @@
 - meta description: We supply 1 million smallholder farmers with everything they need to grow more food and earn more money. One Acre Fund envisions a world where all farmers have big harvests, healthy families, and rich soil.
 - html lang: en
 - page height: 7359 px (first screen is y < 900)
-- captured: 2026-12-21T20:10:45+00:00
+- captured: 2026-12-22T00:13:50+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/oneacrefund/seg/)

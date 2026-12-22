@@ -2,6 +2,18 @@
  "site_id": "smiletrain",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b45 says it trains and funds local medical professionals to provide free cleft surgery."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Fundraising cleft-care charity: b45 says it provides training, funding and resources so local medical professionals give 100%-free cleft surgery; it raises from individual donors rather than granting an endowment."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -89,15 +101,15 @@
       "position": "first_screen"
      },
      {
-      "ref": "b35",
-      "quote": "Smile Train patients",
+      "ref": "b43",
+      "quote": "help children in need receive treatment they could otherwise never afford",
       "valid": true,
       "kind": "text",
-      "y": 2409,
+      "y": 3062,
       "box": {
        "x": 945,
-       "y": 2409,
-       "w": 324,
+       "y": 3062,
+       "w": 326,
        "h": 94
       },
       "position": "lower"
@@ -115,22 +127,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "pop-up text: every $1 helps a child in need with FREE cleft treatment",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b45",
-      "quote": "100%-free cleft surgery and other forms of essential cleft care",
+      "quote": "providing training, funding, and resources to empower local medical professionals in 75+ countries to provide 100%-free cleft surgery",
       "valid": true,
       "kind": "text",
       "y": 3403,
@@ -144,14 +142,14 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
       "ref": "s0",
-      "note": "matching-gift pop-up in the centre of the first screen: 'help a child in need with FREE cleft treatment'",
+      "note": "centre pop-up: 'Every $1 you give today becomes $2 to help a child in need with FREE cleft treatment'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -174,20 +172,6 @@
        "y": 3403,
        "w": 387,
        "h": 142
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b35",
-      "quote": "Cleft treatment is 100% free for Smile Train patients",
-      "valid": true,
-      "kind": "text",
-      "y": 2409,
-      "box": {
-       "x": 945,
-       "y": 2409,
-       "w": 324,
-       "h": 94
       },
       "position": "lower"
      }
@@ -237,20 +221,6 @@
        "h": 58
       },
       "position": "lower"
-     },
-     {
-      "ref": "b48",
-      "quote": "Brazil",
-      "valid": true,
-      "kind": "text",
-      "y": 4184,
-      "box": {
-       "x": 157,
-       "y": 4184,
-       "w": 42,
-       "h": 16
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -283,7 +253,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "Need Your Support",
+      "quote": "Babies with Clefts Need Your Support",
       "valid": true,
       "kind": "text",
       "y": 274,
@@ -296,16 +266,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "s0",
-      "note": "pop-up '2x Matching All Gifts' with Donate Now button covers the hero",
+      "ref": "l13",
+      "quote": "Donate Monthly",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "link",
+      "y": 546,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 130,
+       "y": 546,
+       "w": 157,
+       "h": 42
       },
       "position": "first_screen"
      }
@@ -317,7 +287,7 @@
     "evidence": [
      {
       "ref": "b11",
-      "quote": "Need Your Support",
+      "quote": "Babies with Clefts Need Your Support",
       "valid": true,
       "kind": "text",
       "y": 274,
@@ -330,16 +300,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "s0",
-      "note": "'2x Matching All Gifts' donation pop-up with 'Donate Now' button over the hero",
+      "ref": "l13",
+      "quote": "Donate Monthly",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "link",
+      "y": 546,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 130,
+       "y": 546,
+       "w": 157,
+       "h": 42
       },
       "position": "first_screen"
      }
@@ -405,7 +375,7 @@
     "evidence": [
      {
       "ref": "b27",
-      "quote": "programs in 75+ countries",
+      "quote": "75+ countries",
       "valid": true,
       "kind": "text",
       "y": 1784,
@@ -536,26 +506,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b43",
-      "quote": "Smile Train funds hundreds of partners and programs throughout the world",
-      "valid": true,
-      "kind": "text",
-      "y": 3062,
-      "box": {
-       "x": 945,
-       "y": 3062,
-       "w": 326,
-       "h": 94
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "outcome_claim": {
    "coder_a": {
@@ -597,13 +554,27 @@
       "position": "lower"
      },
      {
-      "ref": "i3",
-      "note": "before/after gallery: child holds a photo of herself before cleft lip surgery",
+      "ref": "b18",
+      "quote": "Smile Train Before and After Images",
+      "valid": true,
+      "kind": "text",
+      "y": 1085,
+      "box": {
+       "x": -1,
+       "y": 1085,
+       "w": 131,
+       "h": 241
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i4",
+      "note": "boy smiling after surgery, holding a photo of himself with an unrepaired cleft before surgery",
       "valid": true,
       "kind": "image",
       "y": 1087,
       "box": {
-       "x": -139,
+       "x": 437,
        "y": 1087,
        "w": 566,
        "h": 453
@@ -621,91 +592,19 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i4",
-      "note": "named patient Sel holding his before-surgery photo in before and after gallery",
-      "valid": true,
-      "kind": "image",
-      "y": 1087,
-      "box": {
-       "x": 437,
-       "y": 1087,
-       "w": 566,
-       "h": 453
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l28",
-      "quote": "A Generational Change in Cleft Care in Brazil",
-      "valid": true,
-      "kind": "link",
-      "y": 3908,
-      "box": {
-       "x": 135,
-       "y": 3908,
-       "w": 370,
-       "h": 462
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i3",
-      "note": "before/after gallery: individual child holding a photo of herself before cleft surgery",
-      "valid": true,
-      "kind": "image",
-      "y": 1087,
-      "box": {
-       "x": -139,
-       "y": 1087,
-       "w": 566,
-       "h": 453
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i4",
-      "note": "Sel holds his before-surgery photo (named in alt text, no visible caption)",
-      "valid": true,
-      "kind": "image",
-      "y": 1087,
-      "box": {
-       "x": 437,
-       "y": 1087,
-       "w": 566,
-       "h": 453
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l28",
-      "quote": "A Generational Change in Cleft Care in Brazil",
-      "valid": true,
-      "kind": "link",
-      "y": 3908,
-      "box": {
-       "x": 135,
-       "y": 3908,
-       "w": 370,
-       "h": 462
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -794,10 +693,10 @@
       "position": "lower"
      },
      {
-      "ref": "l47",
-      "quote": "2026 Candid Platinum Seal of Transparency",
+      "ref": "i19",
+      "note": "Candid Platinum Seal of Transparency in footer",
       "valid": true,
-      "kind": "link",
+      "kind": "image",
       "y": 4850,
       "box": {
        "x": 1161,
@@ -844,7 +743,7 @@
      },
      {
       "ref": "i19",
-      "note": "Candid Platinum Seal of Transparency 2026 in footer",
+      "note": "Candid 2026 Platinum Seal of Transparency in footer",
       "valid": true,
       "kind": "image",
       "y": 4850,
@@ -932,7 +831,7 @@
      },
      {
       "ref": "s0",
-      "note": "pop-up: 2x Matching All Gifts, Donate Now button",
+      "note": "pop-up '2x Matching All Gifts' with Donate Now button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -981,7 +880,7 @@
      },
      {
       "ref": "s0",
-      "note": "'2x Matching All Gifts' pop-up with red 'Donate Now' button, centre of first screen",
+      "note": "centre pop-up '2x Matching All Gifts' with red 'Donate Now' button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1036,20 +935,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l19",
-      "quote": "Get Involved",
-      "valid": true,
-      "kind": "link",
-      "y": 1743,
-      "box": {
-       "x": 555,
-       "y": 1743,
-       "w": 138,
-       "h": 30
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l42",
       "quote": "Fundraising Resources",
       "valid": true,
@@ -1069,56 +954,11 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l19",
-      "quote": "Get Involved",
-      "valid": true,
-      "kind": "link",
-      "y": 1743,
-      "box": {
-       "x": 555,
-       "y": 1743,
-       "w": 138,
-       "h": 30
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l42",
-      "quote": "Fundraising Resources",
-      "valid": true,
-      "kind": "link",
-      "y": 4907,
-      "box": {
-       "x": 640,
-       "y": 4907,
-       "w": 169,
-       "h": 16
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l41",
-      "quote": "Order Materials",
-      "valid": true,
-      "kind": "link",
-      "y": 4865,
-      "box": {
-       "x": 640,
-       "y": 4865,
-       "w": 116,
-       "h": 16
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "ask_newsletter": {
    "coder_a": {
@@ -1163,20 +1003,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "bright red 'Donate Now' button in the matching-gift pop-up, centre of the first screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l13",
       "quote": "Donate Monthly",
       "valid": true,
@@ -1192,7 +1018,7 @@
      }
     ],
     "value": "donate",
-    "label": "Donate Now"
+    "label": "Donate Monthly"
    },
    "status": "agreed",
    "value": "donate",
@@ -1204,7 +1030,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "Your monthly gift helps guarantee lifesaving care",
+      "quote": "Your monthly gift helps guarantee lifesaving care for children",
       "valid": true,
       "kind": "text",
       "y": 397,
@@ -1233,20 +1059,6 @@
        "y": 397,
        "w": 438,
        "h": 82
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "matching-gift donation pop-up covers the hero",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1313,7 +1125,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "modal pop-up with child photo covers the middle of the first screen over a hero photo",
+      "note": "right half photo of a smiling girl with cleft lip held by an adult; pop-up covers less than half the screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1326,30 +1138,30 @@
       "position": "first_screen"
      }
     ],
-    "value": "other"
+    "value": "photo"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "modal donation pop-up (photo of a toddler with a cleft lip) covers the centre of the dimmed page; hero photo of a smiling child visible behind it on the right",
+      "ref": "i2",
+      "note": "large photo of a smiling girl with an unrepaired cleft lip filling the right half of the hero",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 159,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 720,
+       "y": 159,
+       "w": 720,
+       "h": 588
       },
       "position": "first_screen"
      }
     ],
-    "value": "other"
+    "value": "photo"
    },
    "status": "agreed",
-   "value": "other"
+   "value": "photo"
   },
   "hero_subject": {
    "coder_a": {
@@ -1357,7 +1169,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "smiling girl with untreated cleft lip held in an adult's arms",
+      "note": "child with cleft pre-surgery",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1377,7 +1189,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a smiling child with an untreated cleft",
+      "note": "child with a cleft lip before surgery (alt 'Child Smiling Pre Surgery')",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1386,20 +1198,6 @@
        "y": 159,
        "w": 720,
        "h": 588
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "pop-up photo of a toddler with a cleft lip",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1415,7 +1213,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "photo of a smiling girl with a cleft lip held by an adult",
+      "note": "child smiling pre surgery",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1436,7 +1234,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a smiling child with a cleft, held by an adult",
+      "note": "photo of a smiling girl with a cleft lip",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1445,20 +1243,6 @@
        "y": 159,
        "w": 720,
        "h": 588
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "pop-up photo of a toddler with a cleft lip",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1476,7 +1260,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "young child with cleft lip in hero photo",
+      "note": "young child with cleft",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1497,7 +1281,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of a young child with a cleft",
+      "note": "young girl, about 5, with a cleft lip",
       "valid": true,
       "kind": "image",
       "y": 159,
@@ -1510,18 +1294,18 @@
       "position": "first_screen"
      },
      {
-      "ref": "s0",
-      "note": "pop-up photo of a toddler with a cleft lip",
+      "ref": "i4",
+      "note": "boy of about 8 holding his before-surgery photo",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 1087,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 437,
+       "y": 1087,
+       "w": 566,
+       "h": 453
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1551,18 +1335,18 @@
  },
  "observations": {
   "coder_a": [
-   "A matching-gift pop-up (2x Matching All Gifts) covers the first screen; the hero headline is partly hidden.",
-   "Before-and-after patient photo carousel is the main proof device, with no testimonial text.",
-   "Three charity-rating/transparency seals sit in the footer, with no financial figures on the page.",
-   "Site is organised by audience pathways (patients and families, medical professionals), not only donors."
+   "A 2x matching-gift pop-up opens over the hero; the matching appeal is also a fundraising device.",
+   "Before-and-after patient photos in a carousel (children holding their pre-surgery photo) is a recurring visual device.",
+   "Homepage is organised by audience: patients and families, medical professionals, donors.",
+   "Take Action nav submenu not visible in capture, so ask_action coded false; Fundraising Resources footer link coded as fundraise invitation."
   ],
   "coder_b": [
-   "A modal '2x Matching All Gifts' pop-up covers the first screen; matching-gift urgency is a distinct device not separated from a plain donate ask.",
-   "Before/after photo carousel of children holding pictures of themselves pre-surgery works as visual outcome evidence; coded as ev_story (individual cases, names only in alt text) and supporting outcome_claim.",
-   "The homepage is organised into audience lanes (Patients and Families, Medical Professionals, Find Help) even though the first screen addresses donors.",
-   "Efficiency and model framing recur: monthly gifts let the charity 'spend less time and fewer resources on fundraising'; 'model of true sustainability' via local surgeons.",
-   "'hundreds of partners and programs' was coded as claim_org_people although it is a vague magnitude, not a number.",
-   "Menu item 'Take Action' was coded as ask_action from its label alone; it may lead mainly to giving or fundraising."
+   "A '2x Matching All Gifts' pop-up opens on load over a hero that is already a donation appeal, so the first screen carries two separate gift asks plus a menu Donate button.",
+   "A before-and-after gallery shows children holding photos of themselves before cleft surgery: a visual outcome device with no visible captions (names only in alt text), so it was not coded as ev_story.",
+   "Overhead framing in the hero: monthly gifts let the charity 'spend less time and fewer resources on fundraising', an efficiency argument aimed at donors.",
+   "The homepage is split into audience sections (Patients and Families, Medical Professionals with partner, training and grant programmes), and it tells patients that treatment is 100% free.",
+   "It funds partner hospitals ('funds hundreds of partners') as well as training them; coded in scope as a fundraising charity, but the grantmaker line could be read the other way.",
+   "'Take Action' in the menu was coded as ask_action on its label because the submenu was not captured; the footer 'Fundraising Resources' link was not counted for ask_volunteer because that label is not on the code's list."
   ]
  },
  "models": {

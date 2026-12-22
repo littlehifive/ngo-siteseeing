@@ -1,14 +1,14 @@
 {
-  "site_id": "amnesty",
-  "model": "Claude Sonnet",
-  "decisions": {
-    "ev_external": {
-      "choice": "A",
-      "reason": "Footer link 'Research' (l55) is a menu/footer link labelled Research, which the codebook counts as one-click external evidence."
-    },
-    "children_pictured": {
-      "choice": "A",
-      "reason": "The Gaza news card in s1 shows a small child walking beside a woman carrying a baby."
-    }
+ "site_id": "amnesty",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "says_who": {
+   "choice": "A",
+   "reason": "b11 names Shia-Hazara residents only in the hero news teaser, which the exclude rule rules out."
+  },
+  "children_pictured": {
+   "choice": "A",
+   "reason": "The s1 Gaza tile shows a woman carrying a baby with a small child beside her."
   }
+ }
 }

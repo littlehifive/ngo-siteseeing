@@ -2,119 +2,50 @@
   "site_id": "oxfam",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.1",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery and advocacy NGO (oxfam.org redirected to Oxfam America's homepage): b110 'We offer lifesaving support in times of crisis and advocate for economic justice'."},
   "codes": {
     "headline": {"value": "TRIPLE your support for a fairer world", "evidence": [{"ref": "b12", "quote": "TRIPLE your support for a fairer world"}]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b13", "quote": "families from Gaza to Bangladesh"},
-      {"ref": "b64", "quote": "Rohingya refugees in Bangladesh"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b18", "quote": "Immediate life-saving aid"},
-      {"ref": "b110", "quote": "We offer lifesaving support in times of crisis and advocate for economic justice, gender equality, and climate action."}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b13", "quote": "from Gaza to Bangladesh"},
-      {"ref": "b51", "quote": "In Indonesia"},
-      {"ref": "b64", "quote": "Rohingya refugees in Bangladesh"}
-    ]},
-    "mission_statement": {"present": true, "evidence": [
-      {"ref": "b17", "quote": "Oxfam is a global organization that fights inequality to end poverty and injustice."},
-      {"ref": "b110", "quote": "We demand equal rights and equal treatment so that everyone can thrive, not just survive."}
-    ]},
-    "lead_frame": {"value": "ask", "evidence": [
-      {"ref": "b12", "quote": "TRIPLE your support for a fairer world"},
-      {"ref": "b114", "quote": "Donate now to TRIPLE your support to save lives and fight inequality."}
-    ]},
-    "claim_reach": {"present": true, "value": "11.88M people around the world benefitted directly from our programs", "evidence": [
-      {"ref": "b37", "quote": "11.88M"},
-      {"ref": "b36", "quote": "people around the world benefitted directly from our programs"}
-    ]},
-    "claim_places": {"present": false, "evidence": []},
+    "says_who": {"present": true, "evidence": [{"ref": "b13", "quote": "families from Gaza to Bangladesh"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b110", "quote": "We offer lifesaving support in times of crisis and advocate for economic justice, gender equality, and climate action"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b13", "quote": "from Gaza to Bangladesh"}, {"ref": "b72", "quote": "Get lifesaving aid into Gaza"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "ask", "evidence": [{"ref": "b12", "quote": "TRIPLE your support for a fairer world"}, {"ref": "b13", "quote": "Donate now to go 3X further"}]},
+    "claim_reach": {"present": true, "value": "11.88M people around the world benefitted directly from our programs", "evidence": [{"ref": "b37", "quote": "11.88M"}, {"ref": "b36", "quote": "people around the world benefitted directly from our programs"}]},
+    "claim_places": {"present": false, "value": null, "evidence": []},
     "claim_age": {"present": false, "evidence": []},
     "claim_money": {"present": false, "evidence": []},
-    "claim_org_people": {"present": true, "evidence": [
-      {"ref": "b39", "quote": "2.70M"},
-      {"ref": "b38", "quote": "global citizens like you joined Oxfam to take action last year"},
-      {"ref": "b40", "quote": "organizations and international allies partnered with Oxfam"}
-    ]},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b49", "quote": "Better prepared for disasters and more financially secure"},
-      {"ref": "b64", "quote": "From survival to self-reliance"}
-    ]},
-    "ev_story": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "A medium close-up portrait of Senora Begum."},
-      {"ref": "i3", "note": "portrait of farmer Ondi Tanaem near a water level gauge, lead image of the Indonesia story"},
-      {"ref": "b51", "quote": "In Indonesia, volunteers are preparing for the next flood while farmers find a new source of income in rice."}
-    ]},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b39", "quote": "2.70M"}, {"ref": "b38", "quote": "global citizens like you joined Oxfam to take action last year"}, {"ref": "b40", "quote": "organizations and international allies partnered with Oxfam"}]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b51", "quote": "How your support helped people around the world survive and rebuild their lives."}]},
+    "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
     "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": true, "evidence": [{"ref": "l42", "quote": "Research & publications"}]},
+    "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [
-      {"ref": "s3", "note": "row of seals in the green footer band: Charity Navigator four-star, Candid Platinum Transparency 2026, BBB accredited charity, InterAction"},
-      {"ref": "l57", "quote": "Our charity ratings"}
-    ]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "s3", "note": "row of seals in the green footer under the donate box: Charity Navigator four-star, Candid Platinum Transparency 2026, BBB accredited charity"}]},
     "press": {"present": false, "evidence": []},
-    "endorsement": {"present": true, "evidence": [
-      {"ref": "b30", "quote": "What inspires me about Oxfam is the organization’s commitment to local empowerment to drive sustainable solutions."},
-      {"ref": "b31", "quote": "Tom Kane"}
-    ]},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l10", "quote": "Donate now >"},
-      {"ref": "l7", "quote": "DONATE"},
-      {"ref": "l65", "quote": "Triple MY GIFT"}
-    ]},
-    "ask_action": {"present": true, "evidence": [
-      {"ref": "b67", "quote": "Make a more equal future. Take action now."},
-      {"ref": "l33", "quote": "Sign the petition"},
-      {"ref": "l32", "quote": "Send a message"}
-    ]},
-    "ask_volunteer": {"present": true, "evidence": [
-      {"ref": "l46", "quote": "Volunteer"},
-      {"ref": "l47", "quote": "Host a Hunger Banquet"},
-      {"ref": "b88", "quote": "fundraise for Oxfam"}
-    ]},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b42", "quote": "Get email updates"},
-      {"ref": "b43", "quote": "sign up for our emails today"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "TRIPLE MY GIFT", "evidence": [
-      {"ref": "l65", "quote": "Triple MY GIFT"},
-      {"ref": "s0", "note": "pink 'TRIPLE MY GIFT' button in the lightbox pop-up covering the centre of the first screen"}
-    ]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b113", "quote": "The Final Push: End 2026 Strong!"},
-      {"ref": "b19", "quote": "Donate now to put your belief in humanity and justice into action!"}
-    ]},
-    "financials": {"present": true, "evidence": [
-      {"ref": "l40", "quote": "Financial information"},
-      {"ref": "l62", "quote": "How we spend your donations"}
-    ]},
+    "endorsement": {"present": true, "evidence": [{"ref": "b30", "quote": "What inspires me about Oxfam is the organization’s commitment to local empowerment to drive sustainable solutions."}, {"ref": "b31", "quote": "Tom Kane"}]},
+    "donate_ask": {"present": true, "evidence": [{"ref": "b10", "quote": "3X GIVING SEASON MATCH CHALLENGE."}, {"ref": "l7", "quote": "DONATE"}, {"ref": "b114", "quote": "Donate now to TRIPLE your support"}]},
+    "ask_action": {"present": true, "evidence": [{"ref": "b67", "quote": "Take action now."}, {"ref": "l33", "quote": "Sign the petition"}, {"ref": "l32", "quote": "Send a message"}]},
+    "ask_volunteer": {"present": true, "evidence": [{"ref": "l46", "quote": "Volunteer"}, {"ref": "b88", "quote": "fundraise for Oxfam"}]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b42", "quote": "Get email updates"}, {"ref": "b43", "quote": "sign up for our emails today"}]},
+    "primary_cta": {"value": "donate", "label": "Donate now", "evidence": [{"ref": "b15", "quote": "Donate now"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b13", "quote": "Donate now to go 3X further"}, {"ref": "b35", "quote": "The impact of your support"}]},
+    "financials": {"present": true, "evidence": [{"ref": "l40", "quote": "Financial information"}, {"ref": "l62", "quote": "How we spend your donations"}]},
     "annual_report": {"present": false, "evidence": []},
-    "leadership": {"present": true, "evidence": [{"ref": "b62", "quote": "Laurel Pegorsch, Oxfam America's Senior Advisor for Climate Justice"}]},
-    "hero_media": {"value": "other", "evidence": [
-      {"ref": "s0", "note": "a donation lightbox pop-up covers the centre of the first screen, over a full-bleed portrait photo and the hero headline"},
-      {"ref": "i7", "note": "pop-up photo of a man pushing a waste collection cart"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i1", "note": "full-bleed portrait of a woman in a red headscarf (captioned Senora Begum) behind the pop-up"},
-      {"ref": "i7", "note": "pop-up photo of a man in a hi-vis vest pushing a waste cart along a littered path"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i1", "note": "portrait of a woman in a red headscarf, hero background"},
-      {"ref": "i7", "note": "man pushing a waste collection cart, in the pop-up"},
-      {"ref": "i2", "note": "smiling mother with two laughing young children in a doorway"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "two laughing young children beside their mother in a stone doorway"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i1", "note": "full-width photo of a woman in a red headscarf filling the hero behind the green headline panel; donation pop-up covers about a quarter of the screen"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i1", "note": "close portrait of a woman in a red headscarf (caption behind the (i) icon names her as Senora Begum)"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i1", "note": "portrait of a woman in a red headscarf in the hero"}, {"ref": "i7", "note": "pop-up photo of a masked man pushing a waste cart"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "mother with two laughing young children in a stone doorway"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The capture is Oxfam America's homepage (oxfam.org forwarded via a lightbox link), so content is US-affiliate specific (501(c)(3) notes, US politics).",
-    "Three stacked donation asks on the first screen (top match banner, lightbox pop-up, hero amount form), all built on a 3X match, with pre-filled gift amounts.",
-    "A 'Voices from our supporters' carousel gives donor testimonials the space other sites give to people served.",
-    "'The impact of your support' counts supporters who took action and partner organisations alongside people benefitted, treating mobilisation as impact.",
-    "Advocacy asks are overtly political (opposing a war, taxing the super-rich) and labelled by action type (email, petition); SMS alerts are offered alongside email.",
-    "Borderline calls: the photo credit caption naming Senora Begum counted as ev_story; hero_media coded other because of the covering pop-up; hero_subject judged from the full-bleed portrait and pop-up photo; a named senior advisor quoted in a story counted toward leadership."
+    "The oxfam.org capture redirected (via a lightbox link) to Oxfam America's homepage, so this record is identical to oxfamamerica; the international confederation's own homepage was not coded.",
+    "Seasonal matching drive runs through three layers on the first screen: a top banner, a 'Final Push' lightbox and the hero, each with a donation amount field pre-filled with $160.",
+    "Quotes come only from donors ('Voices from our supporters', a Leadership Council member); no voice of the people served appears anywhere on the page.",
+    "Four specific advocacy actions (email Congress about war funding, Gaza aid petition, aid-system petition, tax the super-rich) sit as cards near the bottom, and an SMS alert sign-up appears alongside the email sign-up.",
+    "A large blank band below the identity statement in s1 suggests a lazy-loaded section that did not render in the capture.",
+    "Tom Kane's title 'Leadership Council member' names a donor council, not organisational leadership, so it was not coded as leadership."
   ]
 }

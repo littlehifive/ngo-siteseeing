@@ -6,7 +6,7 @@
 - meta description: We are a global movement of more than 10 million people in over 150 countries who campaign campaign for a world where human rights are enjoyed by all.
 - html lang: en
 - page height: 3578 px (first screen is y < 900)
-- captured: 2026-12-21T20:14:46+00:00
+- captured: 2026-12-22T00:14:51+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/amnesty/seg/)

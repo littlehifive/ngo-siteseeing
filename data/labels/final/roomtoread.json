@@ -1,5 +1,13 @@
 {
  "site_id": "roomtoread",
+ "scope": {
+  "in_scope": true,
+  "status": "agreed",
+  "reasons": {
+   "coder_a": "Programme-delivery NGO: b16 and b70 describe literacy and girls' education programmes across Asia and Africa.",
+   "coder_b": "Programme-delivery NGO: b16 'Supporting adolescents through life skills education and mentoring' and b70 describes a nonprofit for children's literacy and girls' education across Asia and Africa."
+  }
+ },
  "codes": {
   "headline": {
    "status": "agreed",
@@ -7,67 +15,25 @@
    "evidence": []
   },
   "says_who": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b70 names 'children's literacy and girls' education across Asia and Africa', so the children and girls served carry a place qualifier, which the codebook accepts ('girls in rural Rajasthan').",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "b12",
-     "quote": "Real stories of girls creating lasting change",
+     "ref": "b70",
+     "quote": "children's literacy and girls' education across Asia and Africa",
      "kind": "text",
      "box": {
-      "x": 105,
-      "y": 2382,
-      "w": 322,
-      "h": 141
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b16",
-     "quote": "Supporting adolescents through life skills education and mentoring",
-     "kind": "text",
-     "box": {
-      "x": 972,
-      "y": 3307,
-      "w": 341,
-      "h": 92
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "s0",
-     "note": "donation pop-up text: '$25 becomes $50 and is enough to fund a full year of foundational learning support for one child'",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b12",
-     "quote": "Real stories of girls creating lasting change",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 2382,
-      "w": 322,
-      "h": 141
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b16",
-     "quote": "Supporting adolescents through life skills education and mentoring",
-     "kind": "text",
-     "box": {
-      "x": 972,
-      "y": 3307,
-      "w": 341,
-      "h": 92
+      "x": 947,
+      "y": 6377,
+      "w": 413,
+      "h": 71
      },
      "position": "lower"
     }
@@ -86,18 +52,6 @@
       "x": 972,
       "y": 3307,
       "w": 341,
-      "h": 92
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b19",
-     "quote": "Thousands of children’s books and read aloud videos in 40+ languages",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 4007,
-      "w": 321,
       "h": 92
      },
      "position": "lower"
@@ -125,18 +79,6 @@
       "h": 141
      },
      "position": "lower"
-    },
-    {
-     "ref": "b19",
-     "quote": "Thousands of children’s books and read aloud videos in 40+ languages",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 4007,
-      "w": 321,
-      "h": 92
-     },
-     "position": "lower"
     }
    ]
   },
@@ -147,7 +89,7 @@
    "evidence": [
     {
      "ref": "b25",
-     "quote": "the rise of reading corners in Lebanon",
+     "quote": "reading corners in Lebanon",
      "kind": "text",
      "box": {
       "x": -243,
@@ -170,20 +112,8 @@
      "position": "lower"
     },
     {
-     "ref": "b25",
-     "quote": "the rise of reading corners in Lebanon",
-     "kind": "text",
-     "box": {
-      "x": -243,
-      "y": 5379,
-      "w": 325,
-      "h": 74
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b37",
-     "quote": "Country Director, Room to Read in India",
+     "quote": "Room to Read in India",
      "kind": "text",
      "box": {
       "x": 948,
@@ -195,7 +125,7 @@
     },
     {
      "ref": "b70",
-     "quote": "children's literacy and girls' education across Asia and Africa",
+     "quote": "across Asia and Africa",
      "kind": "text",
      "box": {
       "x": 947,
@@ -208,29 +138,10 @@
    ]
   },
   "mission_statement": {
-   "status": "refereed",
-   "reason": "b7 'Creating a world free from illiteracy and gender inequality' states the organisation's purpose as a vision ('a world free from...'), which sets it apart from the slogan headline b6.",
-   "referees": {
-    "referee": "A",
-    "check": "A"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b7",
-     "quote": "Creating a world free from illiteracy and gender inequality",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 1230,
-      "w": 336,
-      "h": 61
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "agreed",
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "lead_frame": {
    "status": "agreed",
@@ -238,7 +149,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "full-screen pop-up: 'Fund Education Like the Future Depends On It', '2X Your Impact, all gifts matched through Dec 31', Donate Now button",
+     "note": "pop-up covering most of the first screen: 'Fund Education Like the Future Depends On It', '2X Your Impact', Donate Now button",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -250,25 +161,13 @@
     },
     {
      "ref": "s0",
-     "note": "pop-up covering the hero: 'Fund Education Like the Future Depends On It', '2X Your Impact', 'All gifts matched through Dec 31', DONATE NOW button",
+     "note": "pop-up covering most of the first screen: 'Fund Education Like the Future Depends On It', '2X Your Impact. All gifts matched through Dec 31', DONATE NOW button",
      "kind": "segment",
      "box": {
       "x": 0,
       "y": 0,
       "w": 1440,
       "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i11",
-     "note": "hero background behind the pop-up is a year-end 2x match donation panel (file 2026-eoy-2x-match-fup-donation-panel.png)",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 140,
-      "w": 1440,
-      "h": 742
      },
      "position": "first_screen"
     }
@@ -289,18 +188,6 @@
       "y": 4617,
       "w": 582,
       "h": 86
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b22",
-     "quote": "and their communities benefited in 2025 alone",
-     "kind": "text",
-     "box": {
-      "x": 522,
-      "y": 4699,
-      "w": 396,
-      "h": 25
      },
      "position": "lower"
     },
@@ -357,76 +244,21 @@
   },
   "outcome_claim": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b12",
-     "quote": "Real stories of girls creating lasting change",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 2382,
-      "w": 322,
-      "h": 141
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b22",
-     "quote": "benefited in 2025 alone",
-     "kind": "text",
-     "box": {
-      "x": 522,
-      "y": 4699,
-      "w": 396,
-      "h": 25
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
-     "quote": "A journey from loss to literacy: Hafiz’s story and the rise of reading corners in Lebanon",
-     "kind": "text",
-     "box": {
-      "x": -243,
-      "y": 5379,
-      "w": 325,
-      "h": 74
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_story": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "The news card b25 'A journey from loss to literacy: Hafiz's story...' with its Read More link (l16) names one individual's story.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_a",
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b25",
-     "quote": "A journey from loss to literacy: Hafiz’s story",
-     "kind": "text",
-     "box": {
-      "x": -243,
-      "y": 5379,
-      "w": 325,
-      "h": 74
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b12",
-     "quote": "Real stories of girls creating lasting change",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 2382,
-      "w": 322,
-      "h": 141
-     },
-     "position": "lower"
-    },
     {
      "ref": "b25",
      "quote": "Hafiz’s story",
@@ -443,34 +275,9 @@
   },
   "ev_activity_numbers": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b19",
-     "quote": "Thousands of children’s books and read aloud videos in 40+ languages",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 4007,
-      "w": 321,
-      "h": 92
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b19",
-     "quote": "Thousands of children’s books and read aloud videos in 40+ languages",
-     "kind": "text",
-     "box": {
-      "x": 105,
-      "y": 4007,
-      "w": 321,
-      "h": 92
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_outcome_numbers": {
    "status": "agreed",
@@ -508,32 +315,32 @@
      "position": "lower"
     },
     {
-     "ref": "b63",
-     "quote": "Literacy Award, Rubenstein Prize",
-     "kind": "text",
+     "ref": "i8",
+     "note": "Charity Navigator four-star badge in the footer awards row",
+     "kind": "image",
      "box": {
-      "x": 1094,
-      "y": 6289,
-      "w": 113,
-      "h": 63
+      "x": 957,
+      "y": 6195,
+      "w": 84,
+      "h": 84
      },
      "position": "lower"
     },
     {
-     "ref": "b61",
-     "quote": "Awards & Recognition",
+     "ref": "b62",
+     "quote": "Four-Star Charity",
      "kind": "text",
      "box": {
-      "x": 947,
-      "y": 6152,
-      "w": 213,
-      "h": 28
+      "x": 957,
+      "y": 6289,
+      "w": 66,
+      "h": 42
      },
      "position": "lower"
     },
     {
      "ref": "i8",
-     "note": "Charity Navigator four-star badge in the footer",
+     "note": "Charity Navigator four-star badge under 'Awards & Recognition' in the footer",
      "kind": "image",
      "box": {
       "x": 957,
@@ -576,7 +383,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "pop-up with yellow 'Donate Now' button and 2X match message",
+     "note": "pop-up with DONATE NOW button and a gift-matching appeal",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -587,14 +394,14 @@
      "position": "first_screen"
     },
     {
-     "ref": "b5",
-     "quote": "Donate",
-     "kind": "text",
+     "ref": "l6",
+     "quote": "DONATE",
+     "kind": "link",
      "box": {
-      "x": 1197,
-      "y": 60,
-      "w": 92,
-      "h": 28
+      "x": 1142,
+      "y": 45,
+      "w": 202,
+      "h": 56
      },
      "position": "first_screen"
     },
@@ -612,7 +419,7 @@
     },
     {
      "ref": "s0",
-     "note": "matching-gift pop-up with a yellow DONATE NOW button, left panel",
+     "note": "matching-gift pop-up with a yellow DONATE NOW button and '$25 becomes $50'",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -621,63 +428,14 @@
       "h": 900
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "l48",
-     "quote": "Give Monthly >",
-     "kind": "link",
-     "box": {
-      "x": 297,
-      "y": 6278,
-      "w": 106,
-      "h": 21
-     },
-     "position": "lower"
     }
    ]
   },
   "ask_action": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b3",
-     "quote": "Take Action",
-     "kind": "text",
-     "box": {
-      "x": 928,
-      "y": 55,
-      "w": 120,
-      "h": 30
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l4",
-     "quote": "Take Action",
-     "kind": "link",
-     "box": {
-      "x": 928,
-      "y": 45,
-      "w": 139,
-      "h": 51
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l46",
-     "quote": "Take Action >",
-     "kind": "link",
-     "box": {
-      "x": 297,
-      "y": 6224,
-      "w": 95,
-      "h": 21
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ask_volunteer": {
    "status": "agreed",
@@ -744,11 +502,11 @@
   "primary_cta": {
    "status": "agreed",
    "value": "donate",
-   "label": "Donate Now",
+   "label": "DONATE NOW",
    "evidence": [
     {
      "ref": "s0",
-     "note": "yellow 'Donate Now' button in the pop-up, next to a white 'Learn More' button",
+     "note": "yellow DONATE NOW button in the pop-up, larger and higher contrast than the white Learn More beside it",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -760,7 +518,7 @@
     },
     {
      "ref": "s0",
-     "note": "yellow 'DONATE NOW' button in the pop-up, beside a white 'LEARN MORE' button, lower left of the pop-up",
+     "note": "yellow DONATE NOW button, the largest filled button in the pop-up that covers more than half the first screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -777,40 +535,52 @@
    "value": "donors",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "pop-up asking for gifts with 2X match and '$25 becomes $50'",
-     "kind": "segment",
+     "ref": "b43",
+     "quote": "World Change Starts with Educated Children.®",
+     "kind": "text",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "first screen is a matching-gift appeal: '2X Your Impact', '$25 becomes $50'",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l48",
-     "quote": "Give Monthly >",
-     "kind": "link",
-     "box": {
-      "x": 297,
-      "y": 6278,
-      "w": 106,
-      "h": 21
+      "x": 195,
+      "y": 5664,
+      "w": 771,
+      "h": 46
      },
      "position": "lower"
+    },
+    {
+     "ref": "l6",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 1142,
+      "y": 45,
+      "w": 202,
+      "h": 56
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "matching-gift pop-up addressed to givers ('2X Your Impact', '$25 becomes $50')",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l6",
+     "quote": "DONATE",
+     "kind": "link",
+     "box": {
+      "x": 1142,
+      "y": 45,
+      "w": 202,
+      "h": 56
+     },
+     "position": "first_screen"
     }
    ]
   },
@@ -853,58 +623,9 @@
   },
   "leadership": {
    "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "b33",
-     "quote": "Sitting down with Room to Read’s new Chief People & Culture Officer, Matt Culhane",
-     "kind": "text",
-     "box": {
-      "x": 551,
-      "y": 5379,
-      "w": 322,
-      "h": 74
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b33",
-     "quote": "Sitting down with Room to Read’s new Chief People & Culture Officer, Matt Culhane",
-     "kind": "text",
-     "box": {
-      "x": 551,
-      "y": 5379,
-      "w": 322,
-      "h": 74
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b37",
-     "quote": "Poornima Garg, Country Director, Room to Read in India",
-     "kind": "text",
-     "box": {
-      "x": 948,
-      "y": 5469,
-      "w": 304,
-      "h": 39
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b41",
-     "quote": "Netra Dahal, Director of Literacy, Room to Read in Nepal",
-     "kind": "text",
-     "box": {
-      "x": 1345,
-      "y": 5469,
-      "w": 338,
-      "h": 39
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "hero_media": {
    "status": "agreed",
@@ -912,7 +633,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "a donation pop-up covers the whole first screen",
+     "note": "pop-up covers about 80% of the first screen",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -924,7 +645,7 @@
     },
     {
      "ref": "s0",
-     "note": "a donation pop-up covers almost the whole first screen; the hero behind it is blurred",
+     "note": "a donation pop-up (text panel left, photo right) covers well over half the first screen; the page behind is blurred",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -942,7 +663,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "pop-up photo of a young girl lying on the floor with a picture book",
+     "note": "photo of a young girl lying on the floor with a picture book, inside the pop-up",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -954,7 +675,7 @@
     },
     {
      "ref": "s0",
-     "note": "right half of the pop-up: photo of a small girl lying on the floor, chin on hands, with an open picture book",
+     "note": "right half of the pop-up: a small girl lying on the floor, chin in hands, over an open picture book",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -973,7 +694,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "pop-up photo of a young girl with a book",
+     "note": "girl with a book in the pop-up photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -985,7 +706,7 @@
     },
     {
      "ref": "s0",
-     "note": "photo of a young girl with a picture book in the pop-up; blurred smiling woman in the hero behind",
+     "note": "small girl with a picture book in the pop-up",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -997,7 +718,7 @@
     },
     {
      "ref": "i12",
-     "note": "children in school uniforms at desks, a girl in the foreground speaking animatedly",
+     "note": "classroom of young children in blue uniforms, one girl speaking animatedly",
      "kind": "image",
      "box": {
       "x": 0,
@@ -1009,7 +730,7 @@
     },
     {
      "ref": "i17",
-     "note": "mosaic of dozens of portrait photos of children and young women",
+     "note": "mosaic of dozens of children's portraits behind the '17 million children' figure",
      "kind": "image",
      "box": {
       "x": 0,
@@ -1028,7 +749,7 @@
    "evidence": [
     {
      "ref": "s0",
-     "note": "pop-up photo of a young girl with a book",
+     "note": "small girl with a book in the pop-up photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1040,7 +761,7 @@
     },
     {
      "ref": "s0",
-     "note": "girl of about 4 or 5 in the pop-up photo",
+     "note": "girl of about 3 to 5 years in the pop-up photo",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -1061,18 +782,6 @@
       "h": 700
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "i13",
-     "note": "three young boys in purple school uniforms reading",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 1582,
-      "w": 1440,
-      "h": 700
-     },
-     "position": "lower"
     }
    ]
   },
@@ -1085,18 +794,19 @@
  },
  "observations": {
   "coder_a": [
-   "A year-end 2X matching-gift pop-up covers the first screen. It is not in page.md text blocks, so the headline is null and first-screen signals are cited from the screenshot.",
-   "Below the pop-up the page is a stack of full-width programme panels (literacy, gender equality, She Creates Change, Literacy Cloud), each with a heading, one line and one button; the organisation is presented as a portfolio of programmes.",
-   "Slogan 'World Change Starts with Educated Children' and 'a world free from illiteracy and gender inequality' act as mission statements but are not framed as one; mission_statement coded false.",
-   "Pop-up frames education as 'infrastructure, not charity', which is an unusual framing against typical aid appeals.",
-   "Photo mosaic of many children's faces sits behind the 17 million figure."
+   "A year-end matching-gift pop-up ('2X Your Impact', '$25 becomes $50') covers most of the first screen and hides the real hero, so headline is null.",
+   "Page is a stack of full-width alternating panels, each a portfolio (literacy, girls' education, digital library, a campaign site) with one button.",
+   "Photo mosaic of hundreds of children's faces behind the 17 million figure.",
+   "Distinctive sub-brands (She Creates Change, Literacy Cloud) hosted on external domains get homepage panels.",
+   "Latest-news cards tagged 'Core competency' and bylined by staff with titles, which positions it as a knowledge organisation."
   ],
   "coder_b": [
-   "The first screen is fully covered by a year-end matching pop-up whose text is baked into an image, so none of it is in the text blocks; the hero behind it is also a match donation panel (file name), so the visible hero message cannot be recovered. Headline coded null because pop-up text is excluded.",
-   "The page is a stack of full-width 'portfolio' panels, each with slogan, one-line description and a button (Literacy Portfolio, Gender Equality Portfolio, She Creates Change, Literacy Cloud): programmes presented as branded products.",
-   "The homepage offers free resources to the public (Literacy Cloud digital library, downloadable films and teaching resources). It also addresses readers and teachers as users, an audience the primary_audience options do not separate.",
-   "A trademarked slogan ('World Change Starts with Educated Children®') is repeated in the footer. Blog cards carry staff bylines and 'Core competency' tags (Research and insights, Curriculum and content), presenting the organisation as a technical expert.",
-   "Judgement calls: mission_statement coded from the unframed vision line 'Creating a world free from illiteracy and gender inequality'; ask_action from a 'Take Action' menu that groups giving and volunteering rather than advocacy; outcome_claim from the 'loss to literacy' story headline only."
+   "An end-of-year matching pop-up covers the first screen. The page behind starts with a background image (its file name says it is also a match donation panel) and has no headline text in Blocks, so under the pop-up rule I coded headline null. The codebook does not say what to do when the pop-up hides the only headline.",
+   "The homepage promotes free public products: a spin-off film and teaching-resource site ('She Creates Change') and a free digital library ('Literacy Cloud', books in 40+ languages). No code captures free resources offered to the public.",
+   "A trademarked slogan ('World Change Starts with Educated Children®') appears twice, and the pop-up reframes giving ('Education is not charity. It is infrastructure').",
+   "Blog teasers carry bylines from country directors and 'Core competency' tags (curriculum, delivery structures, research), presenting the organisation as a technical expert to sector peers.",
+   "The news carousel also holds 'Hafiz's story' (Lebanon) and a Nepal item, but neither is visible in the screenshot, so I did not use them for ev_story or says_where.",
+   "The footer 'Take Action' column lists only Donate, Volunteer, Give Monthly and Legacy Giving, so I treated the header 'Take Action' as a giving menu and left ask_action false."
   ]
  },
  "models": {

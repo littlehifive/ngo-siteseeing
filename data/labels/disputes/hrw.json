@@ -1,40 +1,11 @@
 {
  "site_id": "hrw",
  "disputes": {
-  "says_who": {
-   "question": "Does the homepage say who the organisation serves or works with?",
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
    "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
     "present": true,
-    "evidence": [
-     {
-      "ref": "b124",
-      "quote": "Protected children laboring in tobacco fields",
-      "valid": true,
-      "y": 5873,
-      "position": "lower"
-     },
-     {
-      "ref": "b130",
-      "quote": "Victory for People with Disabilities and Older Persons in Mexico",
-      "valid": true,
-      "y": 6286,
-      "position": "lower"
-     }
-    ]
-   }
-  },
-  "claim_org_people": {
-   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
+    "value": "14+ million global audience members",
     "evidence": [
      {
       "ref": "b52",
@@ -51,6 +22,11 @@
       "position": "lower"
      }
     ]
+   },
+   "B": {
+    "present": false,
+    "value": null,
+    "evidence": []
    }
   },
   "ev_outcome_numbers": {
@@ -68,25 +44,6 @@
       "valid": true,
       "y": 5946,
       "position": "lower"
-     }
-    ]
-   }
-  },
-  "ask_volunteer": {
-   "question": "Does the homepage invite people to volunteer or fundraise?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "l18",
-      "quote": "Join Us",
-      "valid": true,
-      "y": 72,
-      "position": "first_screen"
      }
     ]
    }

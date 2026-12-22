@@ -5,7 +5,7 @@
 - title: Pratham – Every Child In School and Learning Well
 - html lang: en-US
 - page height: 5848 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:43+00:00
+- captured: 2026-12-22T00:15:27+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 63 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -193,19 +193,20 @@ i7 | y=3057 | 1440x599 | main img | (no alt) | pratham-01-1536x639.png
 i8 | y=3706 | 244x183 | main img | (no alt) | sanjana.jpg
 i9 | y=3706 | 244x183 | main img | (no alt) | Lata-profile2.jpg
 i10 | y=3706 | 244x183 | main img | (no alt) | case-story-website-profile-photos-2.jpg.jpeg
-i11 | y=5012 | 199x100 | main img | schmidt | schmidt-160x100.jpg
-i12 | y=5012 | 199x100 | main img | sulzer | sulzer-160x100.jpg
-i13 | y=5012 | 199x100 | main img | 34 | 34-160x100.jpg
-i14 | y=5012 | 199x100 | main img | 33 | 33-160x100.jpg
-i15 | y=5012 | 199x100 | main img | 32 | 32-160x100.jpg
-i16 | y=5012 | 199x100 | main img | 31 | 31-160x100.jpg
-i17 | y=5012 | 199x100 | main img | 30 | 30-160x100.jpg
-i18 | y=5012 | 199x100 | main img | 29 | 29-160x100.jpg
-i19 | y=5269 | 73x70 | main img ->l32 | aser | aser.jpg
-i20 | y=5269 | 227x70 | main img ->l33 | Pratham Infotech Foundation | info-foundation.png
-i21 | y=5269 | 160x70 | main img | (no alt) | pratham-shah-centre2.png
-i22 | y=5269 | 176x70 | main img ->l34 | Pratham-International | Pratham-International.png
-i23 | y=802 | 553x400 | main video | Pratham&apos;s Mission & Vision – Strong Foundations Begin Here. Strong Futures Begin Now. | PjkunMJyXos
-i24 | y=1268 | 1440x533 | main background | (no alt) | Yellow-bg.webp
-i25 | y=2348 | 1440x1308 | main background | (no alt) | Progresso-o-meter-photo-05-05-05.jpg
-i26 | y=4328 | 1440x552 | main background | (no alt) | Whats-New.jpg
+i11 | y=5012 | 199x100 | main img | sulzer | sulzer-160x100.jpg
+i12 | y=5012 | 199x100 | main img | 34 | 34-160x100.jpg
+i13 | y=5012 | 199x100 | main img | 33 | 33-160x100.jpg
+i14 | y=5012 | 199x100 | main img | 32 | 32-160x100.jpg
+i15 | y=5012 | 199x100 | main img | 31 | 31-160x100.jpg
+i16 | y=5012 | 199x100 | main img | 30 | 30-160x100.jpg
+i17 | y=5012 | 199x100 | main img | 29 | 29-160x100.jpg
+i18 | y=5012 | 199x100 | main img | 28 | 28-160x100.jpg
+i19 | y=5012 | 199x100 | main img | 27 | 27-160x100.jpg
+i20 | y=5269 | 73x70 | main img ->l32 | aser | aser.jpg
+i21 | y=5269 | 227x70 | main img ->l33 | Pratham Infotech Foundation | info-foundation.png
+i22 | y=5269 | 160x70 | main img | (no alt) | pratham-shah-centre2.png
+i23 | y=5269 | 176x70 | main img ->l34 | Pratham-International | Pratham-International.png
+i24 | y=802 | 553x400 | main video | Pratham&apos;s Mission & Vision – Strong Foundations Begin Here. Strong Futures Begin Now. | PjkunMJyXos
+i25 | y=1268 | 1440x533 | main background | (no alt) | Yellow-bg.webp
+i26 | y=2348 | 1440x1308 | main background | (no alt) | Progresso-o-meter-photo-05-05-05.jpg
+i27 | y=4328 | 1440x552 | main background | (no alt) | Whats-New.jpg

@@ -6,7 +6,7 @@
 - meta description: Goonj, Climate Emergency, Dignified Giving, Rahat Responding to Disasters, Humanity and Circularity for Climate Action
 - html lang: en-US
 - page height: 9285 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:55+00:00
+- captured: 2026-12-22T00:15:43+00:00
 
 ## Segments (screenshots in data/raw/goonj/seg/)
 

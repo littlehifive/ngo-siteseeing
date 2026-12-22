@@ -1,8 +1,14 @@
 {
-  "site_id": "smiletrain",
-  "model": "Claude Opus",
-  "decisions": {
-    "claim_org_people": {"choice": "A", "reason": "b43 'hundreds of partners and programs' is a vague magnitude that lumps partners in with programmes, so it is not a count of the organisation's people or allies."},
-    "ask_action": {"choice": "B", "reason": "Nav link l9 'Take Action' on the first screen matches the include example 'Take action', and for this code the link itself is the signal on the page."}
+ "site_id": "smiletrain",
+ "model": "Claude Opus",
+ "decisions": {
+  "ask_action": {
+   "choice": "B",
+   "reason": "Nav l9 'Take Action' counts under the include rule; its target /take-action and the page show no submenu proving it is all about giving."
+  },
+  "ask_volunteer": {
+   "choice": "B",
+   "reason": "Footer l42 'Fundraising Resources' is not one of the listed labels ('Fundraise', 'Start a fundraiser', etc.); it links to a resources page rather than inviting people to fundraise."
   }
+ }
 }

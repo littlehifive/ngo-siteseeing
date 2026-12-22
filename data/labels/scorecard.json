@@ -1,6 +1,6 @@
 {
- "codebook_version": "0.1",
- "sites": 34,
+ "codebook_version": "0.2",
+ "sites": 199,
  "agreement_bar": 0.8,
  "models": {
   "coder_a": "Claude Sonnet",
@@ -8,37 +8,45 @@
   "referee": "Claude Opus",
   "referee_check": "Claude Sonnet"
  },
- "mean_agreement": 0.956,
+ "mean_agreement": 0.957,
  "referee_lean": {
   "referee": {
-   "coder_a": 11,
-   "coder_b": 38,
-   "uncertain": 2
+   "coder_a": 51,
+   "coder_b": 236,
+   "uncertain": 4
   },
   "referee_check": {
-   "coder_a": 22,
-   "coder_b": 27,
-   "uncertain": 2
+   "coder_a": 123,
+   "coder_b": 164,
+   "uncertain": 4
   }
  },
- "referees_agreed": 32,
- "disputes": 51,
+ "referees_agreed": 187,
+ "disputes": 291,
+ "scope": {
+  "out_of_scope": 24,
+  "agreed": 191,
+  "refereed": 5,
+  "uncertain": 3,
+  "pending": 0,
+  "assumed": 0
+ },
  "codes": [
   {
    "code": "headline",
    "type": "text",
-   "n": 34,
-   "agreement": 0.941,
+   "n": 199,
+   "agreement": 0.955,
    "kappa": null,
-   "disputes": 2,
+   "disputes": 9,
    "referee_sided_with": {
     "coder_a": 1,
-    "coder_b": 1,
-    "uncertain": 0
+    "coder_b": 7,
+    "uncertain": 1
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -46,18 +54,18 @@
   {
    "code": "says_who",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.941,
-   "kappa": 0.719,
-   "disputes": 2,
+   "n": 199,
+   "agreement": 0.874,
+   "kappa": 0.707,
+   "disputes": 25,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 2,
-    "uncertain": 0
+    "coder_a": 1,
+    "coder_b": 17,
+    "uncertain": 7
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 6,
+   "uncertain": 7,
+   "uncertain_share": 0.035,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -65,18 +73,18 @@
   {
    "code": "says_what",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.935,
+   "kappa": 0.632,
+   "disputes": 13,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 1,
+    "coder_b": 6,
+    "uncertain": 6
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 6,
+   "uncertain": 6,
+   "uncertain_share": 0.03,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -84,18 +92,18 @@
   {
    "code": "says_where",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.95,
+   "kappa": 0.78,
+   "disputes": 10,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 1,
+    "coder_b": 6,
+    "uncertain": 3
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 3,
+   "uncertain": 3,
+   "uncertain_share": 0.015,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -103,18 +111,18 @@
   {
    "code": "mission_statement",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.912,
-   "kappa": 0.817,
-   "disputes": 3,
+   "n": 199,
+   "agreement": 0.96,
+   "kappa": 0.911,
+   "disputes": 8,
    "referee_sided_with": {
-    "coder_a": 1,
-    "coder_b": 1,
+    "coder_a": 0,
+    "coder_b": 7,
     "uncertain": 1
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -122,18 +130,18 @@
   {
    "code": "lead_frame",
    "type": "category",
-   "n": 34,
-   "agreement": 0.912,
+   "n": 199,
+   "agreement": 0.844,
    "kappa": null,
-   "disputes": 3,
+   "disputes": 31,
    "referee_sided_with": {
-    "coder_a": 1,
-    "coder_b": 1,
-    "uncertain": 1
+    "coder_a": 5,
+    "coder_b": 12,
+    "uncertain": 14
    },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
+   "referees_split": 14,
+   "uncertain": 14,
+   "uncertain_share": 0.07,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -141,18 +149,18 @@
   {
    "code": "claim_reach",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.905,
-   "disputes": 1,
+   "n": 199,
+   "agreement": 0.985,
+   "kappa": 0.967,
+   "disputes": 3,
    "referee_sided_with": {
-    "coder_a": 1,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 0,
+    "coder_b": 2,
+    "uncertain": 1
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -160,18 +168,18 @@
   {
    "code": "claim_places",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.985,
+   "kappa": 0.964,
+   "disputes": 3,
    "referee_sided_with": {
     "coder_a": 0,
     "coder_b": 0,
-    "uncertain": 0
+    "uncertain": 3
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 3,
+   "uncertain": 3,
+   "uncertain_share": 0.015,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -179,7 +187,7 @@
   {
    "code": "claim_age",
    "type": "presence",
-   "n": 34,
+   "n": 199,
    "agreement": 1.0,
    "kappa": 1.0,
    "disputes": 0,
@@ -198,18 +206,18 @@
   {
    "code": "claim_money",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.931,
-   "disputes": 1,
+   "n": 199,
+   "agreement": 0.985,
+   "kappa": 0.93,
+   "disputes": 3,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
+    "coder_b": 2,
     "uncertain": 1
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -217,18 +225,18 @@
   {
    "code": "claim_org_people",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.853,
-   "kappa": 0.644,
-   "disputes": 5,
+   "n": 199,
+   "agreement": 0.98,
+   "kappa": 0.94,
+   "disputes": 4,
    "referee_sided_with": {
-    "coder_a": 3,
+    "coder_a": 2,
     "coder_b": 1,
     "uncertain": 1
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -236,18 +244,18 @@
   {
    "code": "outcome_claim",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.941,
-   "kappa": 0.799,
-   "disputes": 2,
+   "n": 199,
+   "agreement": 0.925,
+   "kappa": 0.849,
+   "disputes": 15,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 2
+    "coder_a": 3,
+    "coder_b": 6,
+    "uncertain": 6
    },
-   "referees_split": 2,
-   "uncertain": 2,
-   "uncertain_share": 0.059,
+   "referees_split": 6,
+   "uncertain": 6,
+   "uncertain_share": 0.03,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -255,13 +263,70 @@
   {
    "code": "ev_story",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.941,
-   "disputes": 1,
+   "n": 199,
+   "agreement": 0.935,
+   "kappa": 0.846,
+   "disputes": 13,
+   "referee_sided_with": {
+    "coder_a": 2,
+    "coder_b": 9,
+    "uncertain": 2
+   },
+   "referees_split": 2,
+   "uncertain": 2,
+   "uncertain_share": 0.01,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "ev_activity_numbers",
+   "type": "presence",
+   "n": 199,
+   "agreement": 0.965,
+   "kappa": 0.913,
+   "disputes": 7,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 1,
+    "coder_b": 5,
+    "uncertain": 2
+   },
+   "referees_split": 2,
+   "uncertain": 2,
+   "uncertain_share": 0.01,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "ev_outcome_numbers",
+   "type": "presence",
+   "n": 199,
+   "agreement": 0.99,
+   "kappa": 0.96,
+   "disputes": 2,
+   "referee_sided_with": {
+    "coder_a": 1,
+    "coder_b": 0,
+    "uncertain": 1
+   },
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "ev_external",
+   "type": "presence",
+   "n": 199,
+   "agreement": 0.995,
+   "kappa": 0.95,
+   "disputes": 1,
+   "referee_sided_with": {
+    "coder_a": 1,
+    "coder_b": 0,
     "uncertain": 0
    },
    "referees_split": 0,
@@ -272,11 +337,11 @@
    "weak": false
   },
   {
-   "code": "ev_activity_numbers",
+   "code": "partner_logos",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.941,
-   "kappa": 0.871,
+   "n": 199,
+   "agreement": 0.99,
+   "kappa": 0.975,
    "disputes": 2,
    "referee_sided_with": {
     "coder_a": 0,
@@ -285,64 +350,7 @@
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "ev_outcome_numbers",
-   "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.937,
-   "disputes": 1,
-   "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 1
-   },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "ev_external",
-   "type": "presence",
-   "n": 34,
-   "agreement": 0.912,
-   "kappa": 0.795,
-   "disputes": 3,
-   "referee_sided_with": {
-    "coder_a": 1,
-    "coder_b": 1,
-    "uncertain": 1
-   },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "partner_logos",
-   "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.915,
-   "disputes": 1,
-   "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 1,
-    "uncertain": 0
-   },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -350,18 +358,18 @@
   {
    "code": "ratings_awards",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.945,
+   "kappa": 0.858,
+   "disputes": 11,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 2,
+    "coder_b": 5,
+    "uncertain": 4
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 4,
+   "uncertain": 4,
+   "uncertain_share": 0.02,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -369,18 +377,18 @@
   {
    "code": "press",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.99,
+   "kappa": 0.928,
+   "disputes": 2,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_b": 1,
+    "uncertain": 1
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -388,18 +396,18 @@
   {
    "code": "endorsement",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.98,
+   "kappa": 0.846,
+   "disputes": 4,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 1,
+    "coder_b": 2,
+    "uncertain": 1
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -407,13 +415,13 @@
   {
    "code": "donate_ask",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": null,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.995,
+   "kappa": 0.986,
+   "disputes": 1,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
+    "coder_b": 1,
     "uncertain": 0
    },
    "referees_split": 0,
@@ -426,9 +434,9 @@
   {
    "code": "ask_action",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.882,
-   "kappa": 0.679,
+   "n": 199,
+   "agreement": 0.98,
+   "kappa": 0.922,
    "disputes": 4,
    "referee_sided_with": {
     "coder_a": 0,
@@ -437,7 +445,7 @@
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -445,18 +453,18 @@
   {
    "code": "ask_volunteer",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.94,
-   "disputes": 1,
+   "n": 199,
+   "agreement": 0.98,
+   "kappa": 0.953,
+   "disputes": 4,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 1
+    "coder_b": 2,
+    "uncertain": 2
    },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
+   "referees_split": 2,
+   "uncertain": 2,
+   "uncertain_share": 0.01,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -464,70 +472,13 @@
   {
    "code": "ask_newsletter",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.927,
+   "n": 199,
+   "agreement": 0.995,
+   "kappa": 0.989,
    "disputes": 1,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 1
-   },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "primary_cta",
-   "type": "category",
-   "n": 34,
-   "agreement": 0.941,
-   "kappa": null,
-   "disputes": 2,
-   "referee_sided_with": {
-    "coder_a": 0,
     "coder_b": 1,
-    "uncertain": 1
-   },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "primary_audience",
-   "type": "category",
-   "n": 34,
-   "agreement": 0.912,
-   "kappa": null,
-   "disputes": 3,
-   "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 2,
-    "uncertain": 1
-   },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
-   "pending": 0,
-   "invalid_evidence_items": 0,
-   "weak": false
-  },
-  {
-   "code": "financials",
-   "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
-   "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
     "uncertain": 0
    },
    "referees_split": 0,
@@ -538,20 +489,77 @@
    "weak": false
   },
   {
-   "code": "annual_report",
-   "type": "presence",
-   "n": 34,
-   "agreement": 0.971,
-   "kappa": 0.941,
-   "disputes": 1,
+   "code": "primary_cta",
+   "type": "category",
+   "n": 199,
+   "agreement": 0.905,
+   "kappa": null,
+   "disputes": 19,
    "referee_sided_with": {
-    "coder_a": 0,
+    "coder_a": 1,
+    "coder_b": 9,
+    "uncertain": 9
+   },
+   "referees_split": 9,
+   "uncertain": 9,
+   "uncertain_share": 0.045,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "primary_audience",
+   "type": "category",
+   "n": 199,
+   "agreement": 0.839,
+   "kappa": null,
+   "disputes": 32,
+   "referee_sided_with": {
+    "coder_a": 4,
+    "coder_b": 14,
+    "uncertain": 14
+   },
+   "referees_split": 14,
+   "uncertain": 14,
+   "uncertain_share": 0.07,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "financials",
+   "type": "presence",
+   "n": 199,
+   "agreement": 0.99,
+   "kappa": 0.967,
+   "disputes": 2,
+   "referee_sided_with": {
+    "coder_a": 1,
     "coder_b": 0,
     "uncertain": 1
    },
    "referees_split": 1,
    "uncertain": 1,
-   "uncertain_share": 0.029,
+   "uncertain_share": 0.005,
+   "pending": 0,
+   "invalid_evidence_items": 0,
+   "weak": false
+  },
+  {
+   "code": "annual_report",
+   "type": "presence",
+   "n": 199,
+   "agreement": 0.985,
+   "kappa": 0.958,
+   "disputes": 3,
+   "referee_sided_with": {
+    "coder_a": 1,
+    "coder_b": 1,
+    "uncertain": 1
+   },
+   "referees_split": 1,
+   "uncertain": 1,
+   "uncertain_share": 0.005,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -559,18 +567,18 @@
   {
    "code": "leadership",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.824,
-   "kappa": 0.658,
+   "n": 199,
+   "agreement": 0.97,
+   "kappa": 0.921,
    "disputes": 6,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 5,
-    "uncertain": 1
+    "coder_a": 1,
+    "coder_b": 3,
+    "uncertain": 2
    },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
+   "referees_split": 2,
+   "uncertain": 2,
+   "uncertain_share": 0.01,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -578,18 +586,18 @@
   {
    "code": "hero_media",
    "type": "category",
-   "n": 34,
-   "agreement": 0.941,
+   "n": 199,
+   "agreement": 0.945,
    "kappa": null,
-   "disputes": 2,
+   "disputes": 11,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 1,
-    "uncertain": 1
+    "coder_a": 3,
+    "coder_b": 5,
+    "uncertain": 3
    },
-   "referees_split": 1,
-   "uncertain": 1,
-   "uncertain_share": 0.029,
+   "referees_split": 3,
+   "uncertain": 3,
+   "uncertain_share": 0.015,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -597,18 +605,18 @@
   {
    "code": "hero_subject",
    "type": "category",
-   "n": 34,
-   "agreement": 0.941,
+   "n": 199,
+   "agreement": 0.905,
    "kappa": null,
-   "disputes": 2,
+   "disputes": 19,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 2
+    "coder_a": 3,
+    "coder_b": 7,
+    "uncertain": 9
    },
-   "referees_split": 2,
-   "uncertain": 2,
-   "uncertain_share": 0.059,
+   "referees_split": 9,
+   "uncertain": 9,
+   "uncertain_share": 0.045,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -616,13 +624,13 @@
   {
    "code": "people_pictured",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": null,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.995,
+   "kappa": 0.957,
+   "disputes": 1,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 0,
+    "coder_b": 1,
     "uncertain": 0
    },
    "referees_split": 0,
@@ -635,18 +643,18 @@
   {
    "code": "children_pictured",
    "type": "presence",
-   "n": 34,
-   "agreement": 0.941,
-   "kappa": 0.638,
-   "disputes": 2,
+   "n": 199,
+   "agreement": 0.925,
+   "kappa": 0.849,
+   "disputes": 15,
    "referee_sided_with": {
     "coder_a": 0,
-    "coder_b": 2,
-    "uncertain": 0
+    "coder_b": 12,
+    "uncertain": 3
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 3,
+   "uncertain": 3,
+   "uncertain_share": 0.015,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false
@@ -654,18 +662,18 @@
   {
    "code": "beneficiary_voice",
    "type": "presence",
-   "n": 34,
-   "agreement": 1.0,
-   "kappa": 1.0,
-   "disputes": 0,
+   "n": 199,
+   "agreement": 0.965,
+   "kappa": 0.853,
+   "disputes": 7,
    "referee_sided_with": {
-    "coder_a": 0,
-    "coder_b": 0,
-    "uncertain": 0
+    "coder_a": 1,
+    "coder_b": 2,
+    "uncertain": 4
    },
-   "referees_split": 0,
-   "uncertain": 0,
-   "uncertain_share": 0.0,
+   "referees_split": 4,
+   "uncertain": 4,
+   "uncertain_share": 0.02,
    "pending": 0,
    "invalid_evidence_items": 0,
    "weak": false

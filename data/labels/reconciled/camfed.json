@@ -2,6 +2,18 @@
  "site_id": "camfed",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b34 says it supported 9.3 million children to go to school in six African countries."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b34 says it has supported 9.3 million children to go to school in six African countries, and the footer lists registered charities."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -75,20 +87,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b15",
-      "quote": "Supporting girls to learn",
-      "valid": true,
-      "kind": "text",
-      "y": 387,
-      "box": {
-       "x": 136,
-       "y": 387,
-       "w": 429,
-       "h": 96
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b16",
       "quote": "the most vulnerable girls and young women",
       "valid": true,
@@ -143,16 +141,16 @@
       "position": "lower"
      },
      {
-      "ref": "b42",
-      "quote": "supports another 3 girls to go to school",
+      "ref": "b24",
+      "quote": "access to skills training, resources and opportunities to grow rural enterprises",
       "valid": true,
       "kind": "text",
-      "y": 4054,
+      "y": 1590,
       "box": {
-       "x": 707,
-       "y": 4054,
-       "w": 570,
-       "h": 116
+       "x": 756,
+       "y": 1590,
+       "w": 239,
+       "h": 188
       },
       "position": "lower"
      }
@@ -178,16 +176,16 @@
       "position": "lower"
      },
      {
-      "ref": "b50",
-      "quote": "grassroots-led model supporting girls in rural communities in Africa to go to school",
+      "ref": "b24",
+      "quote": "When women gain access to skills training, resources and opportunities to grow rural enterprises",
       "valid": true,
       "kind": "text",
-      "y": 4989,
+      "y": 1590,
       "box": {
-       "x": 528,
-       "y": 4989,
-       "w": 373,
-       "h": 116
+       "x": 756,
+       "y": 1590,
+       "w": 239,
+       "h": 188
       },
       "position": "lower"
      }
@@ -205,7 +203,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "and for Africa",
+      "quote": "for Africa",
       "valid": true,
       "kind": "text",
       "y": 532,
@@ -240,7 +238,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "for their communities, and for Africa",
+      "quote": "for Africa",
       "valid": true,
       "kind": "text",
       "y": 532,
@@ -254,7 +252,7 @@
      },
      {
       "ref": "b34",
-      "quote": "in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe",
+      "quote": "Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe",
       "valid": true,
       "kind": "text",
       "y": 3098,
@@ -277,16 +275,10 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
-   },
-   "coder_b": {
-    "type": "presence",
     "evidence": [
      {
       "ref": "b59",
-      "quote": "accelerated progress toward our goal of supporting 8 million girls this decade",
+      "quote": "our goal of supporting 8 million girls this decade",
       "valid": true,
       "kind": "text",
       "y": 5561,
@@ -302,7 +294,30 @@
     "present": true,
     "position": "lower"
    },
-   "status": "dispute"
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b59",
+      "quote": "our goal of supporting 8 million girls this decade",
+      "valid": true,
+      "kind": "text",
+      "y": 5561,
+      "box": {
+       "x": 528,
+       "y": 5561,
+       "w": 370,
+       "h": 140
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
   },
   "lead_frame": {
    "coder_a": {
@@ -324,7 +339,7 @@
      },
      {
       "ref": "b16",
-      "quote": "CAMFED catalyzes the power of the most vulnerable girls",
+      "quote": "CAMFED catalyzes the power of the most vulnerable girls and young women",
       "valid": true,
       "kind": "text",
       "y": 532,
@@ -397,7 +412,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "supported 9.3 million children to go to school"
+    "value": "supported 9.3 million children to go to school in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe, including 2.9 million girls at secondary school"
    },
    "coder_b": {
     "type": "presence",
@@ -433,12 +448,12 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "supported 9.3 million children to go to school in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe, including 2.9 million girls at secondary school"
+    "value": "supported 9.3 million children to go to school"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "supported 9.3 million children to go to school"
+   "value": "supported 9.3 million children to go to school in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe, including 2.9 million girls at secondary school"
   },
   "claim_places": {
    "coder_a": {
@@ -509,73 +524,22 @@
   "claim_money": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b115",
-      "quote": "Over 90% of every dollar CAMFED spends goes to our programs.",
-      "valid": true,
-      "kind": "text",
-      "y": 7093,
-      "box": {
-       "x": 248,
-       "y": 7093,
-       "w": 241,
-       "h": 44
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b115",
-      "quote": "Over 90% of every dollar CAMFED spends goes to our programs.",
-      "valid": true,
-      "kind": "text",
-      "y": 7093,
-      "box": {
-       "x": 248,
-       "y": 7093,
-       "w": 241,
-       "h": 44
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b36",
-      "quote": "355,303 strong and counting",
-      "valid": true,
-      "kind": "text",
-      "y": 3270,
-      "box": {
-       "x": 713,
-       "y": 3270,
-       "w": 361,
-       "h": 68
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
     "type": "presence",
     "evidence": [
      {
@@ -591,18 +555,25 @@
        "h": 68
       },
       "position": "lower"
-     },
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
-      "ref": "b35",
-      "quote": "355K",
+      "ref": "b36",
+      "quote": "our powerful network of women leaders educated with CAMFED support - is 355,303 strong",
       "valid": true,
       "kind": "text",
-      "y": 3275,
+      "y": 3270,
       "box": {
-       "x": 1184,
-       "y": 3275,
-       "w": 117,
-       "h": 58
+       "x": 713,
+       "y": 3270,
+       "w": 361,
+       "h": 68
       },
       "position": "lower"
      }
@@ -807,26 +778,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b38",
-      "quote": "Evidence shows that girls supported by CAMFED are three times less likely to drop out of school",
-      "valid": true,
-      "kind": "text",
-      "y": 3442,
-      "box": {
-       "x": 861,
-       "y": 3442,
-       "w": 411,
-       "h": 44
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "partner_logos": {
    "coder_a": {
@@ -851,7 +809,7 @@
     "evidence": [
      {
       "ref": "b46",
-      "quote": "awarded 2026 Seoul Peace Prize",
+      "quote": "CAMFED and CEO Angeline Murimirwa awarded 2026 Seoul Peace Prize",
       "valid": true,
       "kind": "text",
       "y": 4905,
@@ -865,7 +823,7 @@
      },
      {
       "ref": "i20",
-      "note": "Charity Navigator Four-Star Rating badge in footer",
+      "note": "Charity Navigator four-star rating badge in footer",
       "valid": true,
       "kind": "image",
       "y": 7101,
@@ -899,30 +857,30 @@
       "position": "lower"
      },
      {
-      "ref": "l61",
-      "quote": "Charity Navigator Four-Star Rating",
+      "ref": "i20",
+      "note": "Charity Navigator Four-Star Rating badge in the footer",
       "valid": true,
-      "kind": "link",
-      "y": 7115,
+      "kind": "image",
+      "y": 7101,
       "box": {
-       "x": 992,
-       "y": 7115,
-       "w": 84,
-       "h": 20
+       "x": 1024,
+       "y": 7101,
+       "w": 52,
+       "h": 52
       },
       "position": "lower"
      },
      {
-      "ref": "l62",
-      "quote": "GuideStar Profile",
+      "ref": "i21",
+      "note": "Candid/GuideStar Platinum transparency seal in the footer",
       "valid": true,
-      "kind": "link",
-      "y": 7115,
+      "kind": "image",
+      "y": 7101,
       "box": {
-       "x": 1076,
-       "y": 7115,
-       "w": 84,
-       "h": 20
+       "x": 1108,
+       "y": 7101,
+       "w": 52,
+       "h": 52
       },
       "position": "lower"
      }
@@ -940,7 +898,7 @@
     "evidence": [
      {
       "ref": "b43",
-      "quote": "Nicholas Kristof of The New York Times calls a “perpetual motion machine”",
+      "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”",
       "valid": true,
       "kind": "text",
       "y": 4190,
@@ -949,20 +907,6 @@
        "y": 4190,
        "w": 568,
        "h": 68
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b49",
-      "quote": "The New York Times: Educate a girl, change the world",
-      "valid": true,
-      "kind": "text",
-      "y": 4905,
-      "box": {
-       "x": 528,
-       "y": 4905,
-       "w": 346,
-       "h": 61
       },
       "position": "lower"
      }
@@ -984,20 +928,6 @@
        "y": 4190,
        "w": 568,
        "h": 68
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l20",
-      "quote": "Nicholas Kristof of The New York Times calls a “perpetual motion machine”",
-      "valid": true,
-      "kind": "link",
-      "y": 4190,
-      "box": {
-       "x": 707,
-       "y": 4190,
-       "w": 558,
-       "h": 44
       },
       "position": "lower"
      }
@@ -1012,49 +942,19 @@
   "endorsement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b43",
-      "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”",
-      "valid": true,
-      "kind": "text",
-      "y": 4190,
-      "box": {
-       "x": 707,
-       "y": 4190,
-       "w": 568,
-       "h": 68
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b43",
-      "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”",
-      "valid": true,
-      "kind": "text",
-      "y": 4190,
-      "box": {
-       "x": 707,
-       "y": 4190,
-       "w": 568,
-       "h": 68
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "donate_ask": {
    "coder_a": {
@@ -1075,16 +975,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l66",
+      "ref": "b121",
       "quote": "Yes, I’ll spark change today!",
       "valid": true,
-      "kind": "link",
-      "y": 812,
+      "kind": "text",
+      "y": 824,
       "box": {
-       "x": 1132,
-       "y": 812,
-       "w": 268,
-       "h": 48
+       "x": 1153,
+       "y": 824,
+       "w": 225,
+       "h": 22
       },
       "position": "first_screen"
      }
@@ -1196,20 +1096,6 @@
        "h": 31
       },
       "position": "lower"
-     },
-     {
-      "ref": "l46",
-      "quote": "Sign up now",
-      "valid": true,
-      "kind": "link",
-      "y": 6531,
-      "box": {
-       "x": 752,
-       "y": 6531,
-       "w": 139,
-       "h": 48
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1259,57 +1145,43 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
-      "quote": "Donate",
+      "ref": "b17",
+      "quote": "What we do",
       "valid": true,
-      "kind": "link",
-      "y": 78,
+      "kind": "text",
+      "y": 663,
       "box": {
-       "x": 1171,
-       "y": 78,
-       "w": 157,
-       "h": 63
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "large red Donate button top right; hero has smaller 'What we do' button; donation pop-up bottom right",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 155,
+       "y": 663,
+       "w": 97,
+       "h": 22
       },
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate"
+    "value": "learn",
+    "label": "What we do"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
-      "ref": "l13",
-      "quote": "Donate",
+      "ref": "l14",
+      "quote": "What we do",
       "valid": true,
       "kind": "link",
-      "y": 78,
+      "y": 651,
       "box": {
-       "x": 1171,
-       "y": 78,
-       "w": 157,
-       "h": 63
+       "x": 136,
+       "y": 651,
+       "w": 135,
+       "h": 48
       },
       "position": "first_screen"
      },
      {
       "ref": "s0",
-      "note": "large dark-orange 'Donate' button at the top right of the header; an end-of-year appeal pop-up with 'Yes, I'll spark change today!' sits at the lower right",
+      "note": "red 'What we do' button in the hero text panel, left; the donation pop-up bottom right covers well under half the screen",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1322,12 +1194,12 @@
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate"
+    "value": "learn",
+    "label": "What we do"
    },
    "status": "agreed",
-   "value": "donate",
-   "label": "Donate"
+   "value": "learn",
+   "label": "What we do"
   },
   "primary_audience": {
    "coder_a": {
@@ -1354,16 +1226,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b29",
-      "quote": "Your support can help keep girls learning and leading.",
+      "ref": "b27",
+      "quote": "End of Year Appeal 2026",
       "valid": true,
       "kind": "text",
-      "y": 2317,
+      "y": 2200,
       "box": {
        "x": 866,
-       "y": 2317,
-       "w": 385,
-       "h": 68
+       "y": 2200,
+       "w": 181,
+       "h": 20
       },
       "position": "lower"
      },
@@ -1512,79 +1384,35 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b46",
-      "quote": "CEO Angeline Murimirwa",
-      "valid": true,
-      "kind": "text",
-      "y": 4905,
-      "box": {
-       "x": 112,
-       "y": 4905,
-       "w": 351,
-       "h": 91
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b46",
-      "quote": "CEO Angeline Murimirwa",
-      "valid": true,
-      "kind": "text",
-      "y": 4905,
-      "box": {
-       "x": 112,
-       "y": 4905,
-       "w": 351,
-       "h": 91
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i10",
-      "note": "photo of CEO Angeline Murimirwa at the Seoul Peace Prize award ceremony",
-      "valid": true,
-      "kind": "image",
-      "y": 4632,
-      "box": {
-       "x": 112,
-       "y": 4632,
-       "w": 384,
-       "h": 250
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero photo of four smiling schoolgirls hugging, right half, with colour-block text card at left",
+      "ref": "s0",
+      "note": "large photo of smiling schoolgirls hugging, right two-thirds, text panel on left",
       "valid": true,
-      "kind": "image",
-      "y": 165,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 360,
-       "y": 165,
-       "w": 1080,
-       "h": 765
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1596,7 +1424,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "large hero photo of smiling schoolgirls, centre and right; an appeal pop-up overlaps the lower right corner",
+      "note": "large photo of smiling schoolgirls in uniform hugging, filling the centre and right of the hero",
       "valid": true,
       "kind": "image",
       "y": 165,
@@ -1619,16 +1447,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "schoolgirls in uniform with exercise books",
+      "ref": "s0",
+      "note": "four African schoolgirls in uniform, one holding a book",
       "valid": true,
-      "kind": "image",
-      "y": 165,
+      "kind": "segment",
+      "y": 0,
       "box": {
-       "x": 360,
-       "y": 165,
-       "w": 1080,
-       "h": 765
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1640,7 +1468,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "group of schoolgirls in uniform hugging and laughing, one holding books",
+      "note": "four schoolgirls in uniform, one holding schoolbooks, presented as girls CAMFED supports",
       "valid": true,
       "kind": "image",
       "y": 165,
@@ -1664,7 +1492,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of schoolgirls",
+      "note": "hero photo of smiling schoolgirls",
       "valid": true,
       "kind": "image",
       "y": 165,
@@ -1685,7 +1513,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of schoolgirls in uniform",
+      "note": "schoolgirls in uniform",
       "valid": true,
       "kind": "image",
       "y": 165,
@@ -1710,20 +1538,6 @@
        "h": 230
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i8",
-      "note": "students in a classroom",
-      "valid": true,
-      "kind": "image",
-      "y": 3024,
-      "box": {
-       "x": 80,
-       "y": 3024,
-       "w": 669,
-       "h": 720
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1739,7 +1553,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "hero photo of smiling schoolgirls in uniform",
+      "note": "schoolgirls in uniform",
       "valid": true,
       "kind": "image",
       "y": 165,
@@ -1748,20 +1562,6 @@
        "y": 165,
        "w": 1080,
        "h": 765
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "girl in school uniform in pop-up photo",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1773,36 +1573,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i24",
-      "note": "pop-up photo: a girl in school uniform who appears to be a young teenager",
-      "valid": true,
-      "kind": "image",
-      "y": 444,
-      "box": {
-       "x": 1116,
-       "y": 444,
-       "w": 300,
-       "h": 230
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i2",
-      "note": "hero schoolgirls who appear to be young adolescents",
-      "valid": true,
-      "kind": "image",
-      "y": 165,
-      "box": {
-       "x": 360,
-       "y": 165,
-       "w": 1080,
-       "h": 765
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "i8",
-      "note": "young boy in a blue sweater smiling at his desk, clearly a child",
+      "note": "young boy in a blue sweater smiling at a classroom desk, appears under 13",
       "valid": true,
       "kind": "image",
       "y": 3024,
@@ -1813,10 +1585,24 @@
        "h": 720
       },
       "position": "lower"
+     },
+     {
+      "ref": "i9",
+      "note": "multiplier-effect graphic of circular portraits, including young children",
+      "valid": true,
+      "kind": "image",
+      "y": 3872,
+      "box": {
+       "x": 112,
+       "y": 3872,
+       "w": 547,
+       "h": 529
+      },
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
@@ -1842,23 +1628,24 @@
  },
  "observations": {
   "coder_a": [
-   "A donation pop-up ('Spark Change Today', end-of-year appeal) overlays the first screen bottom right and recurs as a full-width appeal banner mid-page.",
-   "Four infographic stat tiles (9.3M, 355K, 3X, 95%) mix reach, network size and outcomes; the 3X and 95% claims point to 'evidence' without naming a study.",
-   "Recent-donor ticker lists named donors with gift amounts: social proof from supporters.",
-   "Footer lists a dozen national CAMFED entities with registration numbers plus accreditation badges (Charity Navigator, GuideStar, CAF, regulator) and a '90% to programs' graphic.",
-   "News Spotlight leans on prestige items (Seoul Peace Prize, NYT, TIME100, TED) centred on the CEO."
+   "A year-end appeal pop-up (photo of a girl, 'Spark Change Today', button) sits bottom right on the first screen but covers less than half, so the page behind was coded.",
+   "A running list of 'recent donors' with names and gift amounts appears above the footer, a donor-recognition device.",
+   "Footer lists registered charity numbers for 13 country entities, and a '90% of every dollar goes to programs' badge beside four rating/accreditation badges.",
+   "CEO Angeline Murimirwa is named repeatedly but only inside news teasers, so leadership is false under the codebook.",
+   "The 'multiplier effect' graphic (each member supports another 3 girls) is a branded impact concept not captured by a code.",
+   "Footer contains an 'Agentic Giving' link (a donation route for AI agents), unusual."
   ],
   "coder_b": [
-   "An end-of-year appeal pop-up ('Spark Change Today') covers the lower right of the first screen and repeats as a full section lower down: a time-bound seasonal appeal layered over an otherwise solution-led hero.",
-   "A recent-donors wall lists named individual donors with gift amounts ('Thank you to our generous recent donors'), using social proof among donors.",
-   "The CEO, a former programme participant, is foregrounded repeatedly (Seoul Peace Prize, TIME100 Gala, TED Talk): the leader as the face of the organisation.",
-   "The footer lists registered charity numbers in about 13 jurisdictions alongside rating and regulator badges and an 'Agentic Giving' link aimed at AI agents: compliance and registration as trust signals, plus a new giving channel.",
-   "The 'Multiplier Effect' (alumnae each supporting 3 more girls) is a named theory-of-change device that the codebook has no slot for.",
-   "Judgement calls: ev_external rests on an unattributed 'Evidence shows'; the Kristof NYT quote is coded as both press and endorsement; children_pictured cites first-screen schoolgirls who look about 13 to 15; the CEO's TED Talk was not counted as an individual story."
+   "A 'Thank you to our generous recent donors' wall lists named individual donors with gift amounts, social proof aimed at donors that no code captures.",
+   "CEO Angeline Murimirwa features in three of six news items (Seoul Peace Prize, TIME100 Gala toast, TED Talk), but the codebook excludes leaders named in news teasers, so leadership was coded absent.",
+   "The page is built around a branded model, the 'CAMFED Multiplier Effect' (alumnae each support about 3 more girls), a theory-of-change device with no code of its own.",
+   "'Evidence shows that girls supported by CAMFED are three times less likely to drop out' cites no study or evaluator, so I did not count it as ev_external.",
+   "The footer lists registration numbers for 13 national entities and has a currency selector and an 'Agentic Giving' link to a markdown file meant for AI agents.",
+   "The hero girls and the pop-up girl look like secondary-school teenagers; I coded children_pictured on younger children lower on the page."
   ]
  },
  "models": {
-  "coder_a": "Claude Sonnet",
-  "coder_b": "Claude Opus"
+  "coder_a": "claude-sonnet-5-5",
+  "coder_b": "claude-opus-5-5"
  }
 }

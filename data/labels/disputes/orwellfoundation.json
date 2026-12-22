@@ -1,0 +1,58 @@
+{
+ "site_id": "orwellfoundation",
+ "disputes": {
+  "says_where": {
+   "question": "Does the homepage name a specific place where the organisation works?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b27",
+      "quote": "Orwell Prize winners announced at ceremony at University College London",
+      "valid": true,
+      "y": 2245,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "donate",
+    "evidence": [
+     {
+      "ref": "b6",
+      "quote": "Donate today",
+      "valid": true,
+      "y": 150,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "subscribe",
+    "evidence": [
+     {
+      "ref": "l8",
+      "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS",
+      "valid": true,
+      "y": 769,
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "black bar with white caps text across the bottom of the hero image is the only call to action in the hero; 'DONATE TODAY' is an outlined box in the header band",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

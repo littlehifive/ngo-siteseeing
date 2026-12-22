@@ -6,7 +6,7 @@
 - meta description: Save the Children believe in a world in which all children survive, have the chance to learn, and are protected from abuse, neglect and exploitation.
 - html lang: en
 - page height: 4590 px (first screen is y < 900)
-- captured: 2026-12-21T20:16:34+00:00
+- captured: 2026-12-22T00:14:36+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/savethechildren/seg/)

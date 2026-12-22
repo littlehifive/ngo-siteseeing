@@ -8,7 +8,7 @@ import Ladder, { type LadderRow } from "@/components/Ladder";
 import WallStory from "@/components/wall/WallStory";
 import type { CodeInfo } from "@/components/wall/layout";
 import { getCodebook, getSites, getSummary, toTiles } from "@/lib/data";
-import { formatDate } from "@/lib/format";
+import { captureWhen } from "@/lib/format";
 import { buildSteps } from "@/lib/story";
 
 export default function Home() {
@@ -37,7 +37,7 @@ export default function Home() {
     })
     .sort((a, b) => b.counts.first_screen * 2 + b.counts.lower - (a.counts.first_screen * 2 + a.counts.lower));
 
-  const date = summary.captured_to ? formatDate(summary.captured_to) : "";
+  const when = captureWhen(summary.captured_from, summary.captured_to);
 
   return (
     <>
@@ -48,7 +48,7 @@ export default function Home() {
           <div className="relative z-10 max-w-[560px]">
             <h1 className="text-5xl font-semibold leading-[1.02] tracking-tighter text-ink md:text-[72px]">What NGOs put on the first screen</h1>
             <p className="mt-6 max-w-[44ch] text-lg leading-relaxed text-muted">
-              {summary.n_sites} NGO homepages, captured on {date}. Two AI models noted what each one shows, and where.
+              {summary.n_sites} NGO homepages, captured {when}. Two AI models noted what each one shows, and where.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <a

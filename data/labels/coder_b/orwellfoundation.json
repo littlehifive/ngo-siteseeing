@@ -1,0 +1,84 @@
+{
+  "site_id": "orwellfoundation",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Donor-funded charity running its own programmes (prizes, events, a youth prize): b13 says it raises all its funding through grants, sponsorship and donations, so despite the name it is not a grantmaking foundation; a borderline cultural charity rather than a development NGO."},
+  "codes": {
+    "headline": {"value": "THE ORWELL PRIZES ENTRIES OPEN 2nd Dec", "evidence": [{"ref": "s0", "note": "large white and red type drawn inside the hero image i1, upper left of the image panel: 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec'"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b15", "quote": "Whether through the prestigious Orwell Prizes, our stimulating events programme, or our innovative Youth Prize"},
+      {"ref": "b36", "quote": "we publish a wide range of resources by and about George Orwell"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b27", "quote": "Orwell Prize winners announced at ceremony at University College London"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b13", "quote": "The Orwell Foundation exists to promote George Orwell's values of bravery, integrity, decency and fidelity to truth."}
+    ]},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "s0", "note": "hero image announces 'THE ORWELL PRIZES ENTRIES OPEN 2nd Dec'"},
+      {"ref": "b12", "quote": "Sign up to our newsletter for announcements"}
+    ]},
+    "claim_reach": {"present": false, "evidence": []},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": true, "evidence": [
+      {"ref": "b49", "quote": "Sponsors & Partners"},
+      {"ref": "i11", "note": "Political Quarterly logo in the sponsors and partners row"},
+      {"ref": "i12", "note": "UCL logo; row continues with A.M. Heath, Argus and Centre for Homelessness Impact logos"}
+    ]},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l4", "quote": "DONATE TODAY"},
+      {"ref": "l6", "quote": "DONATE"}
+    ]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l8", "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS"},
+      {"ref": "b17", "quote": "Sign up to our newsletter"}
+    ]},
+    "primary_cta": {"value": "subscribe", "label": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS", "evidence": [
+      {"ref": "l8", "quote": "SIGN UP TO OUR NEWSLETTER FOR ANNOUNCEMENTS"},
+      {"ref": "s0", "note": "black bar with white caps text across the bottom of the hero image is the only call to action in the hero; 'DONATE TODAY' is an outlined box in the header band"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b36", "quote": "we publish a wide range of resources by and about George Orwell"},
+      {"ref": "b21", "quote": "News and events"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i1", "note": "725x448 black-and-white photo of two men at a microphone with large promotional type overlaid; larger than the dark text panel beside it"}
+    ]},
+    "hero_subject": {"value": "officials", "evidence": [
+      {"ref": "i1", "note": "a man speaking at a microphone at what looks like a prize ceremony, another man behind; speakers' roles not stated"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i1", "note": "two men at a microphone in the hero image"},
+      {"ref": "i2", "note": "archive photo of George Orwell at a BBC microphone"},
+      {"ref": "i4", "note": "collage of portrait photos of the prize judges"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "The page is built around a namesake founder figure (George Orwell): a tagline quote from him, his photos, his books and essays. Heritage or namesake branding is not captured by any code.",
+    "Paid supporter tiers ('Friend or Patron') are the main ask after donating: a membership-style giving scheme that is neither donate_ask's one-off gift nor volunteering.",
+    "Much of the homepage is free content for readers (Orwell resources, essays, a book shelf, a Substack 'Orwell Daily'), so the site works as a content library more than a programme showcase.",
+    "Hero subject was a judgement call: a speaker at a prize ceremony could be a winner, a judge or a leader; I coded officials for 'a speech', but the codebook has no option for prize winners or cultural participants.",
+    "Scope is borderline: a literary prize and education charity fits none of the exclusions, but it is a cultural charity rather than a programme-delivery or advocacy NGO in the development sense."
+  ]
+}

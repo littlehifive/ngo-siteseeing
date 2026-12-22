@@ -5,7 +5,7 @@
 - title: SHOFCO - Community Power Through Collective Action
 - html lang: en-US
 - page height: 4869 px (first screen is y < 900)
-- captured: 2026-12-21T20:13:16+00:00
+- captured: 2026-12-22T00:15:51+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/shofco/seg/)
@@ -48,8 +48,8 @@ b23 | y=2063 | 24px main ->l12 | Economic Opportunity
 b24 | y=2128 | 24px main ->l13 | Community Resilience
 b25 | y=2855 | 24px h3 main ->l14 | 2025 Impact Report — People Power
 b26 | y=2924 | 12px main ->l14 | Read More
-b27 | y=3583 | 24px h3 main ->l15 | The Work You Don’t See: Growing Change in Rural Kenya
-b28 | y=3626 | 16px main ->l15 | Most people know SHOFCO for our work in places like Kibera, but you notice we…
+b27 | y=3583 | 24px h3 main ->l15 | International Youth Day 2025: Nothing for Us Without Us
+b28 | y=3626 | 16px main ->l15 | Youth Voice. Youth Power. Youth Policy.
 b29 | y=3689 | 12px main ->l15 | Read More
 b30 | y=3913 | 20px h2 main | Recent Recognition
 b31 | y=3954 | 72px h2 main | Kennedy Odede
@@ -99,7 +99,7 @@ l11 | y=1981 | link | Health and Wellbeing -> /
 l12 | y=2046 | link | Economic Opportunity -> /
 l13 | y=2111 | link | Community Resilience -> /
 l14 | y=2249 | link | 2025 Impact Report — People Power Read More -> /2025-impact-report/
-l15 | y=3014 | link | The Work You Don’t See: Growing Change in Rural Kenya Most people know SHOFCO for our work in places -> /the-work-you-dont-see-growing-change-in-rural-kenya/
+l15 | y=3014 | link | International Youth Day 2025: Nothing for Us Without Us Youth Voice. Youth Power. Youth Policy. Read -> /international-youth-day-2025/
 l16 | y=4058 | link | UN Nelson Mandela Prize Laureate 2025 -> press.un.org/en/2025/pi2330.doc.htm
 l17 | y=4087 | link | TIME100: Most Influential People of 2024 -> time.com/6964975/kennedy-odede/
 l51 | y=852 | link | Scroll to top -> /
@@ -148,4 +148,4 @@ i1 | y=23 | 128x40 | main img | (no alt) | SHOFCO-Blue-Logo-01.png
 i2 | y=3815 | 382x472 | main img | (no alt) | Kennedy-Odede-TIME100-Portrait-uai-516x638.png
 i3 | y=441 | 1440x990 | main background | (no alt) | KSG-Girls-on-slide-2401x1596-44f7fef-1-uai-1440x958.jpg
 i4 | y=2249 | 1440x729 | main background | (no alt) | DSC_9112-2-uai-1440x960.jpg
-i5 | y=3014 | 1440x729 | main background | (no alt) | Dr.-Odede-Water-Pans-Visit-uai-1440x958.jpg
+i5 | y=3014 | 1440x729 | main background | (no alt) | IMG-20250813-WA0007-uai-1440x1127.jpg

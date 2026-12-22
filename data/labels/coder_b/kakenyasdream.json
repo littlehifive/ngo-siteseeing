@@ -2,215 +2,50 @@
   "site_id": "kakenyasdream",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.1",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b16 'We support girls and young women through holistic education, health, and economic empowerment programs' in rural Kenya, with a donate button and charity ratings."},
   "codes": {
-    "headline": {
-      "value": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya.",
-      "evidence": [
-        {"ref": "b16", "quote": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya."}
-      ]
-    },
-    "says_who": {
-      "present": true,
-      "evidence": [
-        {"ref": "b16", "quote": "We support girls and young women"}
-      ]
-    },
-    "says_what": {
-      "present": true,
-      "evidence": [
-        {"ref": "b16", "quote": "We support girls and young women through holistic education, health, and economic empowerment programs"},
-        {"ref": "b22", "quote": "patients served at our health clinic"},
-        {"ref": "b25", "quote": "girls and boys educated on their health and human rights in 168 public schools"}
-      ]
-    },
-    "says_where": {
-      "present": true,
-      "evidence": [
-        {"ref": "b16", "quote": "in rural southwestern Kenya"}
-      ]
-    },
-    "mission_statement": {
-      "present": false,
-      "evidence": []
-    },
-    "lead_frame": {
-      "value": "solution",
-      "evidence": [
-        {"ref": "i19", "note": "hero video frame of a clinician with a stethoscope examining a baby held by its mother"},
-        {"ref": "b16", "quote": "We support girls and young women through holistic education, health, and economic empowerment programs"}
-      ]
-    },
-    "claim_reach": {
-      "present": true,
-      "value": "1,441 girls supported to receive a quality education since 2009",
-      "evidence": [
-        {"ref": "b20", "quote": "1,441"},
-        {"ref": "b19", "quote": "girls supported to receive a quality education since 2009"},
-        {"ref": "b22", "quote": "patients served at our health clinic"}
-      ]
-    },
-    "claim_places": {
-      "present": true,
-      "value": "168 public schools across southwestern Kenya",
-      "evidence": [
-        {"ref": "b25", "quote": "168 public schools across southwestern Kenya"}
-      ]
-    },
-    "claim_age": {
-      "present": true,
-      "evidence": [
-        {"ref": "b19", "quote": "since 2009"}
-      ]
-    },
-    "claim_money": {
-      "present": false,
-      "evidence": []
-    },
-    "claim_org_people": {
-      "present": false,
-      "evidence": []
-    },
-    "outcome_claim": {
-      "present": true,
-      "evidence": [
-        {"ref": "b22", "quote": "bringing life-saving services to a community that previously had little to no access to healthcare"},
-        {"ref": "b42", "quote": "How Maasai Communities are Rewriting the Rules for Girls"},
-        {"ref": "l20", "quote": "Learn more about our impact"}
-      ]
-    },
-    "ev_story": {
-      "present": true,
-      "evidence": [
-        {"ref": "l21", "quote": "Read their stories"},
-        {"ref": "i22", "note": "phone mockup behind the subscribe form shows a newsletter item 'Student Spotlight: Jackline Kanini' with her photo"}
-      ]
-    },
-    "ev_activity_numbers": {
-      "present": true,
-      "evidence": [
-        {"ref": "b36", "quote": "Kakenya’s Dream Brings Internet Access to 34 Rural Schools"}
-      ]
-    },
-    "ev_outcome_numbers": {
-      "present": false,
-      "evidence": []
-    },
-    "ev_external": {
-      "present": false,
-      "evidence": []
-    },
-    "partner_logos": {
-      "present": false,
-      "evidence": []
-    },
-    "ratings_awards": {
-      "present": true,
-      "evidence": [
-        {"ref": "i8", "note": "GlobalGiving Vetted Organization 2026 badge"},
-        {"ref": "i10", "note": "Charity Navigator four-star badge"},
-        {"ref": "i7", "note": "Candid Platinum Transparency 2026 seal"}
-      ]
-    },
-    "press": {
-      "present": false,
-      "evidence": []
-    },
-    "endorsement": {
-      "present": false,
-      "evidence": []
-    },
-    "donate_ask": {
-      "present": true,
-      "evidence": [
-        {"ref": "l4", "quote": "Donate"},
-        {"ref": "l12", "quote": "Donate"},
-        {"ref": "b45", "quote": "Join us in empowering the next generation. Change a life today."}
-      ]
-    },
-    "ask_action": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_volunteer": {
-      "present": false,
-      "evidence": []
-    },
-    "ask_newsletter": {
-      "present": true,
-      "evidence": [
-        {"ref": "b46", "quote": "Subscribe"},
-        {"ref": "b68", "quote": "Sign up here to get involved!"}
-      ]
-    },
-    "primary_cta": {
-      "value": "learn",
-      "label": "The Dream",
-      "evidence": [
-        {"ref": "l13", "quote": "The Dream"},
-        {"ref": "s0", "note": "three orange pill buttons 'The Dream', 'The Plan', 'The Opportunity' across the lower hero; a yellow Donate button sits in the header bar"}
-      ]
-    },
-    "primary_audience": {
-      "value": "donors",
-      "evidence": [
-        {"ref": "b45", "quote": "Join us in empowering the next generation. Change a life today."},
-        {"ref": "b17", "quote": "Our Impact"}
-      ]
-    },
-    "financials": {
-      "present": true,
-      "evidence": [
-        {"ref": "l38", "quote": "Financials"}
-      ]
-    },
-    "annual_report": {
-      "present": false,
-      "evidence": []
-    },
-    "leadership": {
-      "present": true,
-      "evidence": [
-        {"ref": "i22", "note": "phone mockup shows a photo and signature of 'Kakenya Ntaiya, PhD, Founder and President'"}
-      ]
-    },
-    "hero_media": {
-      "value": "video",
-      "evidence": [
-        {"ref": "i19", "note": "full-width autoplaying hero video (no visible play control) filling the first screen"}
-      ]
-    },
-    "hero_subject": {
-      "value": "workers",
-      "evidence": [
-        {"ref": "s0", "note": "a clinician with a stethoscope (right) bends over a baby held by a woman seen from behind (left)"}
-      ]
-    },
-    "people_pictured": {
-      "present": true,
-      "evidence": [
-        {"ref": "i19", "note": "hero video shows a clinician, a mother and a baby"},
-        {"ref": "i3", "note": "two schoolgirls in uniform holding hands beside 'The Girls'"}
-      ]
-    },
-    "children_pictured": {
-      "present": true,
-      "evidence": [
-        {"ref": "s0", "note": "baby visible at the bottom left of the hero video frame"},
-        {"ref": "i3", "note": "two girls of about 11 to 13 in school uniforms"}
-      ]
-    },
-    "beneficiary_voice": {
-      "present": false,
-      "evidence": []
-    }
+    "headline": {"value": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya.", "evidence": [{"ref": "b16", "quote": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya."}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "community-led organization in rural southwestern Kenya. We support girls and young women"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b16", "quote": "We support girls and young women through holistic education, health, and economic empowerment programs"}, {"ref": "b22", "quote": "patients served at our health clinic"}, {"ref": "b25", "quote": "girls and boys educated on their health and human rights in 168 public schools"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "rural southwestern Kenya"}]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "s0", "note": "background video of a clinician in a white coat with a stethoscope consulting a patient, with three orange buttons"}, {"ref": "b16", "quote": "community-led organization in rural southwestern Kenya"}]},
+    "claim_reach": {"present": true, "value": "1,441 girls supported to receive a quality education since 2009; 48,590 patients served at our health clinic; 47,963 girls and boys educated on their health and human rights; 34,268 community members engaged in dialogues", "evidence": [{"ref": "b19", "quote": "girls supported to receive a quality education since 2009"}, {"ref": "b22", "quote": "patients served at our health clinic"}, {"ref": "b25", "quote": "girls and boys educated on their health and human rights"}]},
+    "claim_places": {"present": true, "value": "168 public schools across southwestern Kenya; Internet Access to 34 Rural Schools", "evidence": [{"ref": "b25", "quote": "in 168 public schools across southwestern Kenya"}, {"ref": "b36", "quote": "Internet Access to 34 Rural Schools"}]},
+    "claim_age": {"present": true, "evidence": [{"ref": "b19", "quote": "since 2009"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b22", "quote": "bringing life-saving services to a community that previously had little to no access to healthcare"}, {"ref": "l20", "quote": "Learn more about our impact"}, {"ref": "l36", "quote": "Impact"}]},
+    "ev_story": {"present": true, "evidence": [{"ref": "i22", "note": "phone mockup of the newsletter showing 'Student Spotlight: Jackline Kantai' with her photo"}]},
+    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b36", "quote": "Kakenya’s Dream Brings Internet Access to 34 Rural Schools"}]},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "s3", "note": "row of four badges above the footer: Candid Platinum Transparency 2026, GlobalGiving Vetted, GlobalGiving Site Visit Verified, Charity Navigator Four-Star"}, {"ref": "i10", "note": "Charity Navigator Four-Star rating badge"}, {"ref": "i8", "note": "GlobalGiving 'Vetted Organization 2026' badge"}]},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l4", "quote": "Donate"}, {"ref": "l12", "quote": "Donate"}]},
+    "ask_action": {"present": false, "evidence": []},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b46", "quote": "Subscribe"}, {"ref": "l30", "quote": "Subscribe"}]},
+    "primary_cta": {"value": "learn", "label": "The Dream", "evidence": [{"ref": "l13", "quote": "The Dream"}, {"ref": "s0", "note": "three equal orange buttons across the lower hero: 'The Dream', 'The Plan', 'The Opportunity'"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b45", "quote": "Join us in empowering the next generation. Change a life today."}, {"ref": "i10", "note": "Charity Navigator Four-Star badge among donor-facing ratings"}]},
+    "financials": {"present": true, "evidence": [{"ref": "l38", "quote": "Financials"}]},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": true, "evidence": [{"ref": "i22", "note": "phone mockup of the newsletter showing a photo and signature of 'Kakenya Ntaiya, PhD, Founder and President, Kakenya's Dream'"}]},
+    "hero_media": {"value": "video", "evidence": [{"ref": "i19", "note": "full-width autoplaying background video ('Homepage Hero_sm'); s0 frame shows a clinician talking with a patient"}]},
+    "hero_subject": {"value": "workers", "evidence": [{"ref": "s0", "note": "a clinician in a white coat with a stethoscope, right side, speaking to a man seen from behind on the left"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i19", "note": "hero video of a clinician and patient"}, {"ref": "i3", "note": "two smiling schoolgirls in uniform"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i3", "note": "two primary-school-age girls in uniform holding hands, 'The Girls' section"}, {"ref": "i5", "note": "schoolchildren in uniform at a table with an adult"}]},
+    "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "The first screen has no hero headline: an autoplaying video carries three navigation pills ('The Dream', 'The Plan', 'The Opportunity'); the only sizable text is the first line of an identity statement at the fold, coded as the headline. Codebook could say whether text cut off at the fold counts.",
-    "The organisation is named after its founder, and the founder appears only inside a phone mockup image (signature and title), not in text or a team link.",
-    "Four of the stats are framed with icons as 'Our Impact' but are reach and output counts (girls supported, patients served, students educated, community members engaged), not outcomes.",
-    "A dedicated 'The Girls: The next generation of women leaders' band frames beneficiaries aspirationally as future leaders rather than as recipients.",
-    "The subscribe form also collects SMS phone numbers with explicit consent to donation solicitations, a channel the codebook does not distinguish from email.",
-    "Hero CTA choice was ambiguous: three equal 'learn' pills in the hero vs one yellow Donate button in the header; coded learn."
+    "The first screen has no headline in the hero, only three navigation buttons ('The Dream', 'The Plan', 'The Opportunity') over a video; I took the 26px intro sentence at the bottom edge of s0 as the headline.",
+    "The founder's name is the brand, and her signature and role appear only inside a phone mockup of the newsletter; I coded leadership and ev_story from that mockup, which is an edge case for 'visible text'.",
+    "Four rating and verification badges (Candid, two GlobalGiving, Charity Navigator) sit together as a trust band just above the footer.",
+    "The impact stats sit right under the intro and mix reach, a place count and the founding year in one row ('since 2009').",
+    "The hero video changes scenes (a clinic consultation in s0, a women's group meeting in the full-page capture), so hero_subject depends on capture timing.",
+    "The sign-up form asks for an SMS phone number with consent to 'donation solicitations', so text-message fundraising is part of the sign-up."
   ]
 }

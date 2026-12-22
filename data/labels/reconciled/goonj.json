@@ -2,6 +2,18 @@
  "site_id": "goonj",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO in India: b62 says it reduces, reuses and recycles surplus material for disaster relief and development, with donation appeals."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO in India: disaster relief, cloth-for-work and material-based development (b16 mission, b18-b32 'Problems We Solve')."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -55,7 +67,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "communities facing severe drought in many states of India",
+      "quote": "communities facing severe drought",
       "valid": true,
       "kind": "text",
       "y": 428,
@@ -87,20 +99,6 @@
        "h": 52
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "common people across the villages and cities of India",
-      "valid": true,
-      "kind": "text",
-      "y": 1024,
-      "box": {
-       "x": 65,
-       "y": 1024,
-       "w": 382,
-       "h": 182
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -127,20 +125,6 @@
        "h": 114
       },
       "position": "lower"
-     },
-     {
-      "ref": "b27",
-      "quote": "Cloth for Work",
-      "valid": true,
-      "kind": "text",
-      "y": 2551,
-      "box": {
-       "x": 790,
-       "y": 2551,
-       "w": 131,
-       "h": 20
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -149,20 +133,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b19",
-      "quote": "Disaster Response and Mitigation",
-      "valid": true,
-      "kind": "text",
-      "y": 1816,
-      "box": {
-       "x": 455,
-       "y": 1816,
-       "w": 303,
-       "h": 20
-      },
-      "position": "lower"
-     },
      {
       "ref": "b62",
       "quote": "we reduce, reuse, and recycle surplus/ waste material mostly textile",
@@ -212,7 +182,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "in many states of India",
+      "quote": "many states of India",
       "valid": true,
       "kind": "text",
       "y": 428,
@@ -301,7 +271,7 @@
      },
      {
       "ref": "b16",
-      "quote": "We ignite the self-worth and dignity of common people across the villages and cities of India and mobilize them as equal stakeholders",
+      "quote": "We ignite the self-worth and dignity of common people across the villages and cities of India",
       "valid": true,
       "kind": "text",
       "y": 1024,
@@ -326,20 +296,6 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b13",
-      "quote": "RAHAT DROUGHT",
-      "valid": true,
-      "kind": "text",
-      "y": 264,
-      "box": {
-       "x": 35,
-       "y": 264,
-       "w": 304,
-       "h": 130
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b12",
       "quote": "Stand with communities facing severe drought in many states of India.",
       "valid": true,
@@ -354,7 +310,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "problem"
+    "value": "ask"
    },
    "coder_b": {
     "type": "category",
@@ -374,23 +330,24 @@
       "position": "first_screen"
      },
      {
-      "ref": "b9",
-      "quote": "Rahat Drought – Contribute Today",
+      "ref": "b14",
+      "quote": "Contribute Now",
       "valid": true,
       "kind": "text",
-      "y": 126,
+      "y": 513,
       "box": {
-       "x": -72,
-       "y": 126,
-       "w": 645,
-       "h": 22
+       "x": 59,
+       "y": 513,
+       "w": 94,
+       "h": 14
       },
       "position": "first_screen"
      }
     ],
     "value": "ask"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "ask"
   },
   "claim_reach": {
    "coder_a": {
@@ -418,20 +375,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b39",
-      "quote": "20",
-      "valid": true,
-      "kind": "text",
-      "y": 3749,
-      "box": {
-       "x": 744,
-       "y": 3749,
-       "w": 63,
-       "h": 55
-      },
-      "position": "lower"
-     },
      {
       "ref": "b41",
       "quote": "Approx Lives touched through Goonj work",
@@ -483,20 +426,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b37",
-      "quote": "31",
-      "valid": true,
-      "kind": "text",
-      "y": 3749,
-      "box": {
-       "x": 392,
-       "y": 3749,
-       "w": 50,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b38",
       "quote": "Presence in States / UT",
       "valid": true,
@@ -525,16 +454,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s3",
-      "note": "Chaupal card badge: 25 years of People, Purpose & Possibilities, 25th Anniversary Special",
+      "ref": "i19",
+      "note": "Chaupal card graphic with a '25 years' anniversary badge in Latest Updates",
       "valid": true,
-      "kind": "segment",
-      "y": 4500,
+      "kind": "image",
+      "y": 5882,
       "box": {
-       "x": 0,
-       "y": 4500,
-       "w": 1440,
-       "h": 1800
+       "x": 733,
+       "y": 5882,
+       "w": 682,
+       "h": 379
       },
       "position": "lower"
      }
@@ -547,7 +476,7 @@
     "evidence": [
      {
       "ref": "i19",
-      "note": "Chaupal banner with a badge '25 years of People, Purpose & Possibilities' and '25th Anniversary Special'",
+      "note": "Chaupal card graphic reads '25th Anniversary Special' and '25 years of People, Purpose & Possibilities'",
       "valid": true,
       "kind": "image",
       "y": 5882,
@@ -724,20 +653,6 @@
        "h": 46
       },
       "position": "lower"
-     },
-     {
-      "ref": "b53",
-      "quote": "Total Units of Goonj MY Pad",
-      "valid": true,
-      "kind": "text",
-      "y": 3974,
-      "box": {
-       "x": 744,
-       "y": 3974,
-       "w": 244,
-       "h": 20
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -819,7 +734,7 @@
     "evidence": [
      {
       "ref": "i20",
-      "note": "Harvard Business School card: HBS Case: Goonj - Growing in the Face of a Pandemic",
+      "note": "Harvard Business School card reading 'HBS Case: Goonj - Growing in the Face of a Pandemic'",
       "valid": true,
       "kind": "image",
       "y": 6288,
@@ -840,7 +755,7 @@
     "evidence": [
      {
       "ref": "i20",
-      "note": "Harvard Business School logo with 'HBS Case: Goonj- Growing in the Face of a Pandemic' in Latest Updates",
+      "note": "Harvard Business School logo with 'HBS Case: Goonj- Growing in the Face of a Pandemic.'",
       "valid": true,
       "kind": "image",
       "y": 6288,
@@ -897,7 +812,7 @@
      },
      {
       "ref": "i22",
-      "note": "Asia's Premier Prize and highest honor medal, first logo in Recognition row",
+      "note": "Asia's Premier Prize and Highest Honor badge in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7917,
@@ -917,22 +832,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b68",
-      "quote": "Recognition",
-      "valid": true,
-      "kind": "text",
-      "y": 7750,
-      "box": {
-       "x": 580,
-       "y": 7750,
-       "w": 281,
-       "h": 58
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i22",
-      "note": "Ramon Magsaysay 'Asia's Premier Prize and Highest Honor' logo in the Recognition row",
+      "note": "'Asia's Premier Prize and Highest Honor' (Ramon Magsaysay Award) medal in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7917,
@@ -957,6 +858,20 @@
        "h": 60
       },
       "position": "lower"
+     },
+     {
+      "ref": "i28",
+      "note": "GDN (Global Development Network) award logo in the Recognition row",
+      "valid": true,
+      "kind": "image",
+      "y": 7914,
+      "box": {
+       "x": 1131,
+       "y": 7914,
+       "w": 122,
+       "h": 62
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -972,7 +887,7 @@
     "evidence": [
      {
       "ref": "i24",
-      "note": "Forbes logo in Recognition row",
+      "note": "Forbes masthead in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7930,
@@ -986,7 +901,7 @@
      },
      {
       "ref": "i26",
-      "note": "Fast Company logo in Recognition row",
+      "note": "Fast Company masthead in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7936,
@@ -1007,7 +922,7 @@
     "evidence": [
      {
       "ref": "i24",
-      "note": "Forbes logo in the Recognition row",
+      "note": "Forbes masthead in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7930,
@@ -1021,7 +936,7 @@
      },
      {
       "ref": "i26",
-      "note": "Fast Company logo in the Recognition row",
+      "note": "Fast Company masthead in the Recognition row",
       "valid": true,
       "kind": "image",
       "y": 7936,
@@ -1077,16 +992,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l9",
+      "ref": "b14",
       "quote": "Contribute Now",
       "valid": true,
-      "kind": "link",
-      "y": 126,
+      "kind": "text",
+      "y": 513,
       "box": {
-       "x": 455,
-       "y": 126,
-       "w": 118,
-       "h": 22
+       "x": 59,
+       "y": 513,
+       "w": 94,
+       "h": 14
       },
       "position": "first_screen"
      }
@@ -1108,20 +1023,6 @@
        "y": 42,
        "w": 135,
        "h": 36
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l9",
-      "quote": "Contribute Now",
-      "valid": true,
-      "kind": "link",
-      "y": 126,
-      "box": {
-       "x": 455,
-       "y": 126,
-       "w": 118,
-       "h": 22
       },
       "position": "first_screen"
      },
@@ -1167,77 +1068,19 @@
   "ask_volunteer": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l5",
-      "quote": "Get Involved",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 649,
-       "y": 0,
-       "w": 139,
-       "h": 119
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l51",
-      "quote": "Individual",
-      "valid": true,
-      "kind": "link",
-      "y": 8808,
-      "box": {
-       "x": 684,
-       "y": 8808,
-       "w": 67,
-       "h": 16
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l5",
-      "quote": "Get Involved",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 649,
-       "y": 0,
-       "w": 139,
-       "h": 119
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l51",
-      "quote": "Individual",
-      "valid": true,
-      "kind": "link",
-      "y": 8808,
-      "box": {
-       "x": 684,
-       "y": 8808,
-       "w": 67,
-       "h": 16
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "ask_newsletter": {
    "coder_a": {
@@ -1261,16 +1104,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l9",
+      "ref": "b14",
       "quote": "Contribute Now",
       "valid": true,
-      "kind": "link",
-      "y": 126,
+      "kind": "text",
+      "y": 513,
       "box": {
-       "x": 455,
-       "y": 126,
-       "w": 118,
-       "h": 22
+       "x": 59,
+       "y": 513,
+       "w": 94,
+       "h": 14
       },
       "position": "first_screen"
      }
@@ -1308,16 +1151,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "Contribute Today",
+      "ref": "b12",
+      "quote": "Stand with communities facing severe drought",
       "valid": true,
       "kind": "text",
-      "y": 126,
+      "y": 428,
       "box": {
-       "x": -72,
-       "y": 126,
-       "w": 645,
-       "h": 22
+       "x": 32,
+       "y": 428,
+       "w": 393,
+       "h": 52
       },
       "position": "first_screen"
      }
@@ -1327,6 +1170,20 @@
    "coder_b": {
     "type": "category",
     "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Stand with communities facing severe drought in many states of India.",
+      "valid": true,
+      "kind": "text",
+      "y": 428,
+      "box": {
+       "x": 32,
+       "y": 428,
+       "w": 393,
+       "h": 52
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b54",
       "quote": "Contribute",
@@ -1340,20 +1197,6 @@
        "h": 58
       },
       "position": "lower"
-     },
-     {
-      "ref": "b9",
-      "quote": "With Material, Money Matters",
-      "valid": true,
-      "kind": "text",
-      "y": 126,
-      "box": {
-       "x": -72,
-       "y": 126,
-       "w": 645,
-       "h": 22
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donors"
@@ -1460,15 +1303,15 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l39",
-      "quote": "Our Founder",
+      "ref": "l46",
+      "quote": "Team",
       "valid": true,
       "kind": "link",
-      "y": 8891,
+      "y": 8849,
       "box": {
-       "x": 21,
-       "y": 8891,
-       "w": 90,
+       "x": 356,
+       "y": 8849,
+       "w": 38,
        "h": 16
       },
       "position": "one_click"
@@ -1495,34 +1338,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l39",
-      "quote": "Our Founder",
-      "valid": true,
-      "kind": "link",
-      "y": 8891,
-      "box": {
-       "x": 21,
-       "y": 8891,
-       "w": 90,
-       "h": 16
-      },
-      "position": "one_click"
-     },
-     {
-      "ref": "l45",
-      "quote": "Governance Team",
-      "valid": true,
-      "kind": "link",
-      "y": 8808,
-      "box": {
-       "x": 356,
-       "y": 8808,
-       "w": 128,
-       "h": 16
-      },
-      "position": "one_click"
-     },
-     {
       "ref": "l46",
       "quote": "Team",
       "valid": true,
@@ -1532,6 +1347,20 @@
        "x": 356,
        "y": 8849,
        "w": 38,
+       "h": 16
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l39",
+      "quote": "Our Founder",
+      "valid": true,
+      "kind": "link",
+      "y": 8891,
+      "box": {
+       "x": 21,
+       "y": 8891,
+       "w": 90,
        "h": 16
       },
       "position": "one_click"
@@ -1550,7 +1379,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "five slide dots under the hero; large photo of cracked dry earth on the right",
+      "note": "five slide dots below the hero; visible slide is a cracked-soil photo with text beside it",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1570,7 +1399,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide with a row of five slide dots under the text, bottom left",
+      "note": "hero slide with five slide dots under the text; photo of cracked dry earth on the right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1594,7 +1423,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up of cracked drought-hit soil, no people",
+      "note": "aerial close-up of cracked dry earth, no people",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1614,7 +1443,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "close-up of cracked, dry earth (drought), right two-thirds of the hero",
+      "note": "close-up of cracked, dried-out earth, no people",
       "valid": true,
       "kind": "image",
       "y": 205,
@@ -1638,7 +1467,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "photo of a man, a boy and a woman carrying tools beside Our Mission block",
+      "note": "photo of a man, boy and woman carrying farm tools and a pot",
       "valid": true,
       "kind": "image",
       "y": 876,
@@ -1659,7 +1488,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "Our Mission photo at top right: a man carrying a plough, a boy and a woman carrying a basin",
+      "note": "Our Mission photo at the top: a man, a boy and a woman carrying tools and a basin",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1673,7 +1502,7 @@
      },
      {
       "ref": "i17",
-      "note": "Our Journey photo of a man speaking to a large group of women",
+      "note": "founder talking with a large group of women (Our Journey)",
       "valid": true,
       "kind": "image",
       "y": 5327,
@@ -1682,6 +1511,20 @@
        "y": 5327,
        "w": 1380,
        "h": 526
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i21",
+      "note": "group of smiling women seated on a floor (Knowing Goonj)",
+      "valid": true,
+      "kind": "image",
+      "y": 7005,
+      "box": {
+       "x": 25,
+       "y": 7005,
+       "w": 805,
+       "h": 497
       },
       "position": "lower"
      }
@@ -1699,7 +1542,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "a boy standing between the adults",
+      "note": "boy standing between two adults",
       "valid": true,
       "kind": "image",
       "y": 876,
@@ -1720,7 +1563,7 @@
     "evidence": [
      {
       "ref": "s1",
-      "note": "boy of about 12 between two adults in the Our Mission photo; children planting a sapling in the Environment card",
+      "note": "Our Mission photo at the top: a boy of about 11 between two adults",
       "valid": true,
       "kind": "segment",
       "y": 900,
@@ -1734,7 +1577,7 @@
      },
      {
       "ref": "i5",
-      "note": "Environment card: two young children planting a sapling",
+      "note": "small children planting a sapling (Environment card)",
       "valid": true,
       "kind": "image",
       "y": 1540,
@@ -1774,19 +1617,20 @@
  },
  "observations": {
   "coder_a": [
-   "A full-width scrolling ticker banner under the menu repeats 'Rahat Drought - Contribute Today' with a Contribute Now link, plus a floating 'Odha Do Zindagi campaign is live' badge: campaign-driven appeals dominate the first screen.",
-   "Giving is framed as contributing material (clothes, goods) as well as money ('With Material, Money Matters'), which the donate code does not distinguish.",
-   "Impact figures are quantities of material handled (kgs, units of quilts, pads), a goods-based activity metric rather than people served.",
-   "Recognition row mixes awards (Magsaysay, Skoll) with media brands (Forbes, Fast Company), blurring awards vs press.",
-   "Identity language of dignity and 'surplus' is heavier than service description; no first-person beneficiary voices."
+   "Page leads with a disaster campaign (Rahat Drought) in a rotating carousel and a scrolling top banner 'With Material, Money Matters'; asks for both goods and money.",
+   "Material donation is a distinct ask ('Dropping Centers', 'Sharing Camps', Goonj It); the codebook only has money, time and signing.",
+   "Impact figures are in the unusual form of kilograms of material, units of quilts and pads, and person-days of work.",
+   "Recognition row mixes awards (Ashoka, Asia's Premier Prize) with press mastheads (Forbes, Fast Company); I coded both signals.",
+   "Menu item 'Individual' under Get Involved goes to /volunteer/ but is not labelled volunteer, so ask_volunteer is false.",
+   "Seasonal campaign tag (Odha Do Zindagi, winter blanket drive) appears as a nav item and a floating badge."
   ],
   "coder_b": [
-   "Two concurrent campaigns (Rahat Drought in the hero and ticker, Odha Do Zindagi as a floating 'LIVE' badge) compete on the first screen; the scrolling ticker banner is an ask device the codebook does not distinguish from the hero.",
-   "The ask is for material as well as money ('With Material, Money Matters', Sharing Camps, Dropping Centers); donate_ask cannot express in-kind giving.",
-   "Impact numbers are framed with a dated reporting window ('April 2014 to March 2025') and dominated by material throughput (kg handled, quilts, pads), which fits the circular-economy identity.",
-   "A 'Recognition' row mixes award seals (Magsaysay, Schwab-style social entrepreneurship) with media mastheads (Forbes, Fast Company); I coded the mastheads as press, though the page presents them as recognition.",
-   "A Harvard Business School teaching case is shown as a credential; I coded it as ev_external (academic study of the organisation), but it is not an impact evaluation.",
-   "'Persondays of work created' (1.3 million) sits between an activity count and an outcome; I treated it as neither ev_outcome_numbers nor a reach claim."
+   "In-kind giving runs through the page: a scrolling ticker reads 'With Material, Money Matters', and the footer offers 'Sharing Camps' and 'Dropping Centers' for donated goods. No code separates material donations from money.",
+   "The impact tally has an explicit reporting window ('April 2014 to March 2025') and mostly counts outputs: kg of material, quilts, pads, person-days of work.",
+   "The Recognition strip mixes awards (Magsaysay, Schwab, Ashoka, GDN) with media mastheads (Forbes, Fast Company) under one heading, so it splits across ratings_awards and press.",
+   "The founder is central (an 'Our Founder' footer link, a founder photo under 'Our Journey', a photo exhibition on his personal site) but is never named on the page.",
+   "ev_external was coded from a Harvard Business School teaching case about the organisation; that is an academic case study of management, not an impact evaluation, and the codebook does not say whether it counts.",
+   "The volunteer page is linked only as 'Individual' under Get Involved (target /volunteer/), which is not a listed label, so ask_volunteer is false."
   ]
  },
  "models": {

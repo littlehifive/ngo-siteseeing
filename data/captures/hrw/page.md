@@ -6,7 +6,7 @@
 - meta description: Human Rights Watch defends the rights of people in 100 countries worldwide, spotlighting abuses and bringing perpetrators to justice
 - html lang: en
 - page height: 9114 px (first screen is y < 900)
-- captured: 2026-12-21T20:11:55+00:00
+- captured: 2026-12-22T00:15:02+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 105 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
@@ -211,20 +211,20 @@ b182 | y=7768 | 16px h3 main ->l143 | “At the ICC, All of Us Are Equal”
 b183 | y=7806 | 12px main | December 10, 2026
 b184 | y=7860 | 16px h3 main ->l144 | The Trump Administration Wants a Get-Out-of-Jail Free Card. Canada Must Make Sure It’s Not Available
 b185 | y=7938 | 12px main | December 2, 2026
-b186 | y=7449 | 16px h3 main ->l145 | Sport and Human Rights
+b186 | y=7449 | 16px h3 main ->l145 | Refugees and Migrants
 b187 | y=7676 | 16px h3 main ->l146 | FIFA Lacks Rights Safeguards for 2034 Saudi World Cup
 b188 | y=7734 | 12px main | December 17, 2026
-b189 | y=7788 | 16px h3 main ->l147 | African Athletes Should Be Free to Be Themselves
-b190 | y=7846 | 12px main | October 30, 2026
-b191 | y=7900 | 16px h3 main ->l148 | Mbappé, Mao, and La Liga
-b192 | y=7938 | 12px main | October 29, 2026
-b193 | y=7449 | 16px h3 main ->l149 | Refugees and Migrants
+b189 | y=7788 | 16px h3 main ->l147 | France Should Not Deport Afghans to Taliban-Ruled Afghanistan
+b190 | y=7846 | 12px main | December 16, 2026
+b191 | y=7900 | 16px h3 main ->l148 | Ethiopian Migrants Abused at Every Border
+b192 | y=7938 | 12px main | December 16, 2026
+b193 | y=7449 | 16px h3 main ->l149 | Sport and Human Rights
 b194 | y=7676 | 16px h3 main ->l150 | FIFA Lacks Rights Safeguards for 2034 Saudi World Cup
 b195 | y=7734 | 12px main | December 17, 2026
-b196 | y=7788 | 16px h3 main ->l151 | France Should Not Deport Afghans to Taliban-Ruled Afghanistan
-b197 | y=7846 | 12px main | December 16, 2026
-b198 | y=7900 | 16px h3 main ->l152 | Ethiopian Migrants Abused at Every Border
-b199 | y=7938 | 12px main | December 16, 2026
+b196 | y=7788 | 16px h3 main ->l151 | African Athletes Should Be Free to Be Themselves
+b197 | y=7846 | 12px main | October 30, 2026
+b198 | y=7900 | 16px h3 main ->l152 | Mbappé, Mao, and La Liga
+b199 | y=7938 | 12px main | October 29, 2026
 b200 | y=7449 | 16px h3 main ->l153 | Crisis and Conflict
 b201 | y=7676 | 16px h3 main ->l154 | Disability at the Heart of Humanitarian Response
 b202 | y=7734 | 12px main | December 17, 2026
@@ -416,14 +416,14 @@ l141 | y=7449 | link | INTERNATIONAL JUSTICE -> /topic/international-justice
 l142 | y=7497 | link | ICC Unseals Venezuela Arrest Warrants -> /news/2026/12/18/icc-unseals-venezuela-arrest-warrants
 l143 | y=7762 | link | “At the ICC, All of Us Are Equal” -> /news/2026/12/10/at-the-icc-all-of-us-are-equal
 l144 | y=7854 | link | The Trump Administration Wants a Get-Out-of-Jail Free Card. Canada Must Make Sure It’s Not Available -> /news/2026/12/02/the-trump-administration-wants-a-get-out-of-jail-free-card-cana
-l145 | y=7449 | link | SPORT AND HUMAN RIGHTS -> /topic/sport-and-human-rights
+l145 | y=7449 | link | REFUGEES AND MIGRANTS -> /topic/refugees-and-migrants
 l146 | y=7497 | link | FIFA Lacks Rights Safeguards for 2034 Saudi World Cup -> /news/2026/12/17/fifa-lacks-rights-safeguards-for-2034-saudi-world-cup
-l147 | y=7782 | link | African Athletes Should Be Free to Be Themselves -> /news/2026/10/30/african-athletes-should-be-free-to-be-themselves
-l148 | y=7894 | link | Mbappé, Mao, and La Liga -> /news/2026/10/29/mbappe-mao-and-la-liga
-l149 | y=7449 | link | REFUGEES AND MIGRANTS -> /topic/refugees-and-migrants
+l147 | y=7782 | link | France Should Not Deport Afghans to Taliban-Ruled Afghanistan -> /news/2026/12/16/france-should-not-deport-afghans-to-taliban-ruled-afghanistan
+l148 | y=7894 | link | Ethiopian Migrants Abused at Every Border -> /news/2026/12/16/ethiopian-migrants-abused-at-every-border
+l149 | y=7449 | link | SPORT AND HUMAN RIGHTS -> /topic/sport-and-human-rights
 l150 | y=7497 | link | FIFA Lacks Rights Safeguards for 2034 Saudi World Cup -> /news/2026/12/17/fifa-lacks-rights-safeguards-for-2034-saudi-world-cup
-l151 | y=7782 | link | France Should Not Deport Afghans to Taliban-Ruled Afghanistan -> /news/2026/12/16/france-should-not-deport-afghans-to-taliban-ruled-afghanistan
-l152 | y=7894 | link | Ethiopian Migrants Abused at Every Border -> /news/2026/12/16/ethiopian-migrants-abused-at-every-border
+l151 | y=7782 | link | African Athletes Should Be Free to Be Themselves -> /news/2026/10/30/african-athletes-should-be-free-to-be-themselves
+l152 | y=7894 | link | Mbappé, Mao, and La Liga -> /news/2026/10/29/mbappe-mao-and-la-liga
 l153 | y=7449 | link | CRISIS AND CONFLICT -> /topic/crisis-and-conflict
 l154 | y=7497 | link | Disability at the Heart of Humanitarian Response -> /news/2026/12/17/disability-at-the-heart-of-humanitarian-response
 l155 | y=7782 | link | Gaza: Israeli Forces Kill, Wound Children -> /news/2026/12/17/gaza-israeli-forces-kill-wound-children

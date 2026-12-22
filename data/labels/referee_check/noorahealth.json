@@ -1,18 +1,10 @@
 {
-  "site_id": "noorahealth",
-  "model": "Claude Sonnet",
-  "decisions": {
-    "claim_org_people": {
-      "choice": "B",
-      "reason": "b38 '16,400+ Partner facilities' is a count of partners, which the definition includes."
-    },
-    "ev_activity_numbers": {
-      "choice": "A",
-      "reason": "b30/b32 '47,500+ Health workers trained' counts training outputs delivered."
-    },
-    "primary_audience": {
-      "choice": "A",
-      "reason": "The page (b9-b15, b24) mixes mission, programme and WHO partnership content, and the donate ask in b50/b51 is only one late block, so there is no clear single audience."
-    }
+ "site_id": "noorahealth",
+ "model": "Claude Sonnet",
+ "decisions": {
+  "claim_reach": {
+   "choice": "A",
+   "reason": "b29 'train more than 58 million caregivers and patients' counts caregivers and patients, not health workers or teachers, as people reached."
   }
+ }
 }
