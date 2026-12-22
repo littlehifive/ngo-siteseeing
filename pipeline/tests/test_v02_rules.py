@@ -119,7 +119,7 @@ def test_headline() -> None:
 def test_scope_validator() -> None:
     hl = {"value": None, "evidence": []}
     res = check_labels(labels(hl), "t", IDX)
-    assert not res["errors"] and res["scope"] == {"in_scope": True, "reason": "A programme-delivery NGO."}
+    assert not res["errors"] and res["scope"] == {"in_scope": True, "reason": "A programme-delivery NGO.", "excluded_as": None}
 
     new = labels(hl)
     del new["scope"]

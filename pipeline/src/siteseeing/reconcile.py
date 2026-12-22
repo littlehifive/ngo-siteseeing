@@ -46,6 +46,8 @@ def _answer_for_referee(code: dict, res: dict) -> dict:
 
 def _scope_for_referee(scope: dict) -> dict:
     out = {"in_scope": scope["in_scope"], "reason": scope.get("reason")}
+    if scope.get("excluded_as"):
+        out["excluded_as"] = scope["excluded_as"]
     if scope.get("assumed"):
         out["note"] = "coded before the scope screen existed; counted as in scope"
     return out

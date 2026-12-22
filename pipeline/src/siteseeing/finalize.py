@@ -30,6 +30,13 @@ SPLIT_REASON = "The coders disagreed, and so did the two referees."
 SCOPE_KEPT = "scope uncertain; counted as in scope"
 
 
+def _excluded_as(s: dict, coders: tuple[str, ...]) -> dict:
+    """The kind of out-of-scope site, when the coders whose answer stands name the same one."""
+    kinds = {s[c].get("excluded_as") for c in coders}
+    kind = kinds.pop() if len(kinds) == 1 else None
+    return {"excluded_as": kind} if kind else {}
+
+
 def finalize_scope(rec: dict, decisions: dict, check_decisions: dict | None) -> dict:
     """Final in_scope for a site. Anything short of a settled "out of scope" counts as in scope."""
     s = rec.get("scope")
@@ -37,7 +44,8 @@ def finalize_scope(rec: dict, decisions: dict, check_decisions: dict | None) -> 
         return {"in_scope": True, "status": "assumed", "note": "coded before the scope screen; counted as in scope"}
     reasons = {c: s[c]["reason"] for c in ("coder_a", "coder_b") if s[c].get("reason")}
     if s["status"] == "agreed":
-        return {"in_scope": s["in_scope"], "status": "agreed", "reasons": reasons}
+        kind = {} if s["in_scope"] else _excluded_as(s, ("coder_a", "coder_b"))
+        return {"in_scope": s["in_scope"], "status": "agreed", "reasons": reasons, **kind}
     d = decisions.get("in_scope")
     c = check_decisions.get("in_scope") if check_decisions is not None else None
     if d is None or (check_decisions is not None and c is None):
@@ -51,7 +59,8 @@ def finalize_scope(rec: dict, decisions: dict, check_decisions: dict | None) -> 
     if choice not in ("A", "B"):
         return {**out, "in_scope": True, "status": "uncertain", "reason": d.get("reason"), "note": SCOPE_KEPT}
     winner = rec["a_is"] if choice == "A" else rec["b_is"]
-    return {**out, "in_scope": s[winner]["in_scope"], "status": "refereed", "winner": winner, "reason": d.get("reason")}
+    kind = {} if s[winner]["in_scope"] else _excluded_as(s, (winner,))
+    return {**out, "in_scope": s[winner]["in_scope"], "status": "refereed", "winner": winner, "reason": d.get("reason"), **kind}
 
 
 def finalize_site(rec: dict, referee: dict | None, check: dict | None = None) -> dict:

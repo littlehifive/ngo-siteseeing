@@ -3,7 +3,7 @@ import { Footer, Nav } from "@/components/Chrome";
 import { getCodebook, getScorecard, getSummary } from "@/lib/data";
 import { AUTHOR, DISCLAIMER, REPO, issueUrl } from "@/lib/config";
 import { captureWhen } from "@/lib/format";
-import type { ScorecardRow, Summary } from "@/lib/types";
+import type { Codebook, ScorecardRow, Summary } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Method" };
 
@@ -51,7 +51,19 @@ function sampleSentence(s: Summary): string {
   return `Of these ${s.n_sites} homepages, ${drawn} were drawn at random from ${listText}. The other ${hand} were picked by hand: ${handDesc}.`;
 }
 
-function setAsideSentence(s: Summary): string {
+/** "(mostly membership bodies and funders)", from the kinds the coders gave out-of-scope sites. */
+function outOfScopeKinds(s: Summary, cb: Codebook): string {
+  const labelOf = Object.fromEntries((cb.excluded_as ?? []).map((o) => [o.value, o.label]));
+  const kinds = Object.entries(s.out_of_scope_kinds ?? {})
+    .filter(([k, n]) => n > 0 && labelOf[k])
+    .sort((a, b) => b[1] - a[1]);
+  if (!kinds.length) return "membership bodies, funders and the like";
+  const total = s.set_aside?.out_of_scope ?? 0;
+  if (kinds.length === 1 || kinds[0][1] * 2 >= total) return `mostly ${labelOf[kinds[0][0]]}`;
+  return `mostly ${labelOf[kinds[0][0]]} and ${labelOf[kinds[1][0]]}`;
+}
+
+function setAsideSentence(s: Summary, cb: Codebook): string {
   const a = s.set_aside ?? {};
   const total = Object.values(a).reduce((n, v) => n + v, 0);
   if (!total) return "";
@@ -60,15 +72,21 @@ function setAsideSentence(s: Summary): string {
     xs.length > 1 ? `${xs.slice(0, -1).join(", ")}${xs.length > 2 ? "," : ""} and ${xs[xs.length - 1]}` : xs[0];
   const notWanted = [
     a.not_english ? `${a.not_english} weren\u2019t in English` : "",
-    a.out_of_scope ? `${a.out_of_scope} turned out not to be NGOs in scope (mostly membership bodies and funders)` : "",
+    a.out_of_scope ? `${a.out_of_scope} turned out not to be NGOs in scope (${outOfScopeKinds(s, cb)})` : "",
+    a.inactive
+      ? a.inactive === 1
+        ? "one was the archive site of an organisation or project that has closed"
+        : `${a.inactive} were archive sites of organisations or projects that have closed`
+      : "",
     a.duplicate ? `${a.duplicate === 1 ? "one" : a.duplicate} redirected to another organisation\u2019s homepage that was already in the set` : "",
   ].filter(Boolean);
   const noPage = [
     a.capture_failed ? `${a.capture_failed} wouldn\u2019t load` : "",
     a.unavailable ? `${a.unavailable} were error pages, placeholders or parked domains` : "",
+    a.not_org_site ? `${a.not_org_site === 1 ? "one address now belongs" : `${a.not_org_site} addresses now belong`} to someone else` : "",
     a.robots ? `${a.robots} ask automated visitors to stay away in their robots.txt, so we left them alone` : "",
   ].filter(Boolean);
-  const noPageN = (a.capture_failed ?? 0) + (a.unavailable ?? 0) + (a.robots ?? 0);
+  const noPageN = (a.capture_failed ?? 0) + (a.unavailable ?? 0) + (a.not_org_site ?? 0) + (a.robots ?? 0);
   let out = `Another ${total} sites were on the lists but aren\u2019t shown here.`;
   if (notWanted.length) out += ` Of those, ${join(notWanted)}.`;
   if (noPage.length) out += ` We have no usable page for ${notWanted.length ? `the other ${noPageN}` : "any of them"}: ${join(noPage)}.`;
@@ -111,7 +129,7 @@ export default function MethodPage() {
         <h1 className="max-w-[18ch] text-5xl font-semibold leading-[1.02] tracking-tighter md:text-6xl">How this was made</h1>
         <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-muted">
           {sampleSentence(summary)} All were captured {captureWhen(summary.captured_from, summary.captured_to)}.{" "}
-          {setAsideSentence(summary)}
+          {setAsideSentence(summary, cb)}
         </p>
 
         <ol className="mt-16 grid gap-px bg-line md:grid-cols-5">

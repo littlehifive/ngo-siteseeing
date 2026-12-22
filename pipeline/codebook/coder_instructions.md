@@ -25,19 +25,37 @@ site is in scope, code every item in the codebook, write one JSON file, and vali
 ## Scope
 
 The study covers donor-funded social-impact organisations anywhere in the world: programme-delivery
-NGOs and advocacy organisations. Record your decision as a top-level `scope` object,
-`{"in_scope": true or false, "reason": "<one sentence>"}`. Set `in_scope` to false when the homepage
-belongs to one of these, or is not an organisation's homepage at all:
+NGOs and advocacy organisations. Record your decision as a top-level `scope` object:
+`{"in_scope": true, "reason": "<one sentence>"}`, or when the site is out of scope,
+`{"in_scope": false, "reason": "<one sentence>", "excluded_as": "<kind>"}`. The kinds, with a
+definition of each, are under `scope.excluded_as` at the top of the codebook:
 
-- a grantmaking foundation (its main work is funding other organisations)
-- a university or school
-- a hospital
-- a religious congregation (faith-based NGOs that run programmes are in scope)
-- a research-only think tank
-- a membership association (professional bodies, trade associations, unions)
-- a government or multilateral body (ministries, UN agencies, development banks)
-- a for-profit company, including for-profit social enterprises
-- a parked domain, an error page or a login wall
+- `foundation`: a grantmaking foundation, a fiscal sponsor or intermediary that administers money
+  for others, or a group whose main work is raising money for other charities
+- `university_school`: a university, college, school or group of schools
+- `hospital`: a hospital or clinic run as a health provider
+- `congregation`: a religious congregation, or a ministry whose main work is evangelism
+- `think_tank`: a research-only think tank, research publisher or standards body
+- `membership`: a body whose main work serves its own members (professional bodies, trade and sector
+  associations, unions, national umbrella bodies, clubs)
+- `government`: a government, multilateral or intergovernmental body, or a body attached to one
+- `company`: a for-profit company, including a for-profit social enterprise
+- `not_org_site`: not the organisation's homepage: a lapsed domain now serving a blog, shop or
+  spam, or a parked domain, error page or login wall. A lapsed domain may still show the brand
+  name, so judge by the content.
+- `inactive`: the archive site of an organisation that has closed, or of a finished project
+- `other`: anything else out of scope
+
+Where the line falls:
+
+- Faith-based NGOs that run programmes are in scope; ministries whose main work is religious are not.
+- Networks are in scope when their main work is programmes or advocacy for people outside the
+  membership (a women's rights network, a humanitarian network that runs a pooled fund for
+  members' responses). They are out when their main work serves the members themselves.
+- Environmental, animal-welfare and heritage charities are in scope. Arts, sports, events and
+  literary-prize bodies are in only when their main stated purpose is social (inclusion, poverty,
+  rights); otherwise `other`.
+- Funders that also run their own programmes are in scope.
 
 The reason names the kind of organisation and what on the page shows it ("Grantmaking foundation:
 b12 'we fund 200 partners'"). If unsure, decide and say why. Code every code as usual either way.
@@ -51,7 +69,7 @@ Write `data/labels/<coder>/<id>.json`, where `<coder>` is the coder id given in 
   "site_id": "<id>",
   "coder": "<coder>",
   "model": "<model name given in your task>",
-  "codebook_version": "0.2",
+  "codebook_version": "1.0",
   "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b10 says it sends cash to families in poverty."},
   "codes": {
     "headline": {"value": "Send money directly to the extreme poor", "evidence": [{"ref": "b9", "quote": "Send money directly to the extreme poor"}]},
@@ -83,7 +101,7 @@ Each evidence item is one of:
 
 | ref | Required fields | Use for |
 |---|---|---|
-| `b12` | `quote`: a verbatim substring of that block's text, copied exactly | Anything said in text. A quote may run on into the next block (`b12` then `b13`): cite the first. |
+| `b12` | `quote`: a verbatim substring of that block's text, copied exactly | Anything said in text. A quote may run across up to three adjacent blocks (`b12`, `b13`, `b14`): cite the first. |
 | `l7` | `quote`: the link label (optional but preferred) | Menu, footer and button links |
 | `i3` | `note`: what the image shows | Photos, logos, seals, videos in the image list |
 | `s2` | `note`: what you see and where in the segment | Visual things not in the image list (background photos, logo walls drawn as one image). A `headline` drawn inside an image and missing from Blocks: cite `s0` and copy the text into `value`. |
@@ -112,10 +130,10 @@ Each evidence item is one of:
 ## Observations
 
 Add 3 to 6 short notes per site about what this homepage emphasises or does that the codebook does
-not capture (a recurring element, an unusual framing, a pattern you expect elsewhere). These are used
-to revise the codebook. Do not repeat what the codes already record. Note especially anything the
-homepage presents that no code captures: the pilot's observations decide which codes are added
-before the codebook is frozen.
+not capture (a recurring element, an unusual framing, a pattern you expect elsewhere). The codebook is
+frozen at v1.0, so these do not change the codes for this round; they feed the write-up and the next
+version. Do not repeat what the codes already record. Note especially anything the homepage presents
+that no code captures.
 
 ## Independence
 

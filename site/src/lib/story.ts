@@ -25,6 +25,7 @@ const PHRASE: Record<string, Record<string, string>> = {
     subscribe: "a newsletter sign-up",
     partner: "a pitch to partners",
     get_help: "a way to get help",
+    buy: "a way to buy or book",
     none: "nothing in particular",
   },
   hero_subject: {
@@ -33,7 +34,8 @@ const PHRASE: Record<string, Record<string, string>> = {
     crowd_action: "a crowd or protest",
     officials: "officials or leaders",
     supporters: "donors, supporters or celebrities",
-    place: "a place or landscape",
+    people_other: "other people",
+    place: "a place, landscape or animals",
     objects: "objects",
     graphic: "graphics or text",
     none: "no image",

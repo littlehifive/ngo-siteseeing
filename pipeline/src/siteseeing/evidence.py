@@ -14,6 +14,10 @@ from .paths import LABELS, capture_dir
 REF_RE = re.compile(r"^([blis])(\d+)$")
 # label files written before the scope screen existed: a missing `scope` means in scope
 LEGACY_VERSIONS = {"0.1"}
+# label files written before scope.excluded_as existed (the pilot coded under v0.2)
+NO_EXCLUDED_AS = {"0.1", "0.2"}
+# a quote may run across at most this many adjacent blocks
+MAX_QUOTE_BLOCKS = 3
 
 
 def load_index(site_id: str) -> dict:
@@ -27,26 +31,49 @@ def prepare_index(idx: dict) -> dict:
     """Add normalised block texts and the reading order (b1, b2, ...) used by the checks."""
     idx["_norm_blocks"] = {k: norm(v["text"]) for k, v in idx["blocks"].items()}
     order = sorted(idx["blocks"], key=lambda k: int(k[1:]))
+    idx["_order"] = order
     idx["_next"] = dict(zip(order, order[1:]))
     idx["_prev"] = {b: a for a, b in idx["_next"].items()}
     return idx
 
 
-def _spans(q: str, idx: dict, a: str, b: str) -> bool:
-    """True if quote q runs from block a into the next block b (and is not wholly inside either)."""
-    ta, tb = idx["_norm_blocks"][a], idx["_norm_blocks"][b]
-    if q in ta or q in tb:
+def _spans(q: str, idx: dict, run: list[str]) -> bool:
+    """True if quote q runs across the consecutive blocks in `run` (joined with or without a space)
+    and is not wholly inside one of them. Callers try shorter runs first."""
+    texts = [idx["_norm_blocks"][k] for k in run]
+    if any(q in t for t in texts):
         return False
-    return q in f"{ta} {tb}" or q in ta + tb
+    return q in " ".join(texts) or q in "".join(texts)
 
 
-def _span_at(q: str, idx: dict, ref: str) -> tuple[str, str] | None:
-    nxt, prv = idx["_next"].get(ref), idx["_prev"].get(ref)
-    if nxt and _spans(q, idx, ref, nxt):
-        return ref, nxt
-    if prv and _spans(q, idx, prv, ref):
-        return prv, ref
+def _runs_with(idx: dict, ref: str, n: int) -> list[list[str]]:
+    """Every run of n consecutive blocks (reading order) that includes ref."""
+    seq = [ref]
+    while len(seq) < n and idx["_prev"].get(seq[0]):
+        seq.insert(0, idx["_prev"][seq[0]])
+    i_ref = len(seq) - 1
+    while len(seq) < i_ref + n and idx["_next"].get(seq[-1]):
+        seq.append(idx["_next"][seq[-1]])
+    return [seq[i:i + n] for i in range(len(seq) - n + 1) if i <= i_ref < i + n]
+
+
+def _span_at(q: str, idx: dict, ref: str) -> list[str] | None:
+    """The shortest run of 2 to MAX_QUOTE_BLOCKS blocks, including ref, that the quote runs across."""
+    for n in range(2, MAX_QUOTE_BLOCKS + 1):
+        for run in _runs_with(idx, ref, n):
+            if _spans(q, idx, run):
+                return run
     return None
+
+
+def _spans_anywhere(q: str, idx: dict) -> list[list[str]]:
+    """Every shortest run, anywhere on the page, that the quote runs across."""
+    order = idx["_order"]
+    for n in range(2, MAX_QUOTE_BLOCKS + 1):
+        runs = [order[i:i + n] for i in range(len(order) - n + 1) if _spans(q, idx, order[i:i + n])]
+        if runs:
+            return runs
+    return []
 
 
 def _texts_around(idx: dict, ref: str) -> list[str]:
@@ -106,8 +133,8 @@ def check_item(item: dict, idx: dict, code: dict) -> dict:
             return {**out, "valid": False, "problem": f"{ref} needs a quote"}
         span = None
         if q not in idx["_norm_blocks"][ref]:
-            # the quote may sit in a different block (re-anchor to the highest one), or run from one
-            # block into the next (b_i then b_i+1 in reading order)
+            # the quote may sit in a different block (re-anchor to the highest one), or run across
+            # up to MAX_QUOTE_BLOCKS adjacent blocks (b_i, b_i+1, ... in reading order)
             hits = sorted((k for k, t in idx["_norm_blocks"].items() if q in t),
                           key=lambda k: idx["blocks"][k]["box"]["y"])
             if hits:
@@ -116,19 +143,19 @@ def check_item(item: dict, idx: dict, code: dict) -> dict:
             else:
                 span = _span_at(q, idx, ref)
                 if span is None:
-                    pairs = [(a, b) for a, b in idx["_next"].items() if _spans(q, idx, a, b)]
-                    if not pairs:
+                    runs = _spans_anywhere(q, idx)
+                    if not runs:
                         return {**out, "valid": False, "problem": f"quote not found in {ref} or anywhere on the page"}
-                    pairs.sort(key=lambda p: min(idx["blocks"][k]["box"]["y"] for k in p))
+                    runs.sort(key=lambda p: min(idx["blocks"][k]["box"]["y"] for k in p))
                     out["reanchored_from"] = ref
-                    span = pairs[0]
+                    span = runs[0]
                 ref = span[0]
                 out["span"] = list(span)
             out["ref"] = ref
         blk = idx["blocks"][ref]
         box, nav = blk["box"], blk.get("nav_label")
-        if span:
-            nxt = idx["blocks"][span[1]]
+        for k in (span or [])[1:]:
+            nxt = idx["blocks"][k]
             box, nav = _union(box, nxt["box"]), nav and nxt.get("nav_label")
         if links_one_click and nav:
             pos = "one_click"
@@ -167,8 +194,13 @@ def check_item(item: dict, idx: dict, code: dict) -> dict:
             "position": "first_screen" if seg["y0"] < fs else "lower"}
 
 
+def excluded_as_values() -> list[str]:
+    return [o["value"] for o in (codebook().get("scope") or {}).get("excluded_as", [])]
+
+
 def check_scope(labels: dict, errors: list[str]) -> dict | None:
-    """The coder's scope screen: {'in_scope': bool, 'reason': str}, plus 'assumed' for old files."""
+    """The coder's scope screen: {'in_scope': bool, 'reason': str, 'excluded_as': str | None}, plus
+    'assumed' for old files."""
     scope = labels.get("scope")
     if scope is None:
         if labels.get("codebook_version") in LEGACY_VERSIONS:
@@ -182,7 +214,19 @@ def check_scope(labels: dict, errors: list[str]) -> dict | None:
     if not isinstance(reason, str) or not reason.strip():
         errors.append("scope: reason must be a sentence saying what kind of organisation this is")
         return None
-    return {"in_scope": scope["in_scope"], "reason": reason.strip()}
+    out = {"in_scope": scope["in_scope"], "reason": reason.strip(), "excluded_as": None}
+    kind = scope.get("excluded_as")
+    if scope["in_scope"]:
+        if kind is not None:
+            errors.append("scope: excluded_as is only for sites out of scope; remove it")
+            return None
+    elif kind is not None or labels.get("codebook_version") not in NO_EXCLUDED_AS:
+        allowed = excluded_as_values()
+        if kind not in allowed:
+            errors.append(f"scope: excluded_as must be one of {', '.join(allowed)}")
+            return None
+        out["excluded_as"] = kind
+    return out
 
 
 def check_labels(labels: dict, site_id: str, idx: dict | None = None) -> dict:

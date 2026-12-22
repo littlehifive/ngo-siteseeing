@@ -29,14 +29,16 @@ Your question for each dispute is narrow: **does the cited evidence meet the cod
   the ref.
 - Choose `uncertain` only when the page genuinely supports both readings, or the definition does not
   cover the case. Do not use it to avoid a hard but decidable call.
-- A text quote may run from one block into the next; the check then marks it with `span` (for
+- A text quote may run across up to three adjacent blocks; the check then marks it with `span` (for
   example `["b14", "b15"]`). A `headline` may cite `s0` when its text is drawn inside an image:
   check the value against the screenshot.
 
 ### Scope disputes
 
 A dispute with id `in_scope` asks whether the site belongs in the study at all. Each answer gives
-`in_scope` (true or false) and the coder's one-sentence reason, with no evidence list. Decide from the
+`in_scope` (true or false), the coder's one-sentence reason and, for an answer of false, the kind of
+organisation (`excluded_as`), with no evidence list. You decide only in or out; the kind follows the
+answer you choose. Decide from the
 page, using the "Scope" section of `pipeline/codebook/coder_instructions.md` (read only that
 section). A site you mark `uncertain` stays in the study.
 

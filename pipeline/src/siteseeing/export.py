@@ -48,6 +48,8 @@ def _evidence(items: list[dict]) -> list[dict]:
 
 
 MIN_WORDS = 60  # below this a "homepage" is an error page, placeholder, parked domain or blank render
+# out-of-scope kinds that the method page counts apart, because they are not organisations in the frame
+OWN_REASON = ("not_org_site", "inactive")
 
 
 def set_aside_reason(final: dict | None, comp: dict) -> str | None:
@@ -57,8 +59,9 @@ def set_aside_reason(final: dict | None, comp: dict) -> str | None:
         return "unavailable"
     if comp.get("likely_english") is False:
         return "not_english"
-    if ((final or {}).get("scope") or {}).get("in_scope") is False:
-        return "out_of_scope"
+    scope = (final or {}).get("scope") or {}
+    if scope.get("in_scope") is False:
+        return scope["excluded_as"] if scope.get("excluded_as") in OWN_REASON else "out_of_scope"
     return None
 
 
@@ -106,7 +109,8 @@ def run() -> None:
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     sites = []
     set_aside = {"robots": 0, "capture_failed": 0, "unavailable": 0, "duplicate": 0,
-                 "not_english": 0, "out_of_scope": 0}
+                 "not_english": 0, "out_of_scope": 0, "not_org_site": 0, "inactive": 0}
+    out_of_scope_kinds: dict[str, int] = {}
     # Every site listed in a source that was captured from counts, including ones whose capture
     # timed out and left no record.
     statuses: dict[str, str] = {}
@@ -136,6 +140,9 @@ def run() -> None:
         if not reason and sid in dupes:
             reason = "duplicate"
             print(f"  {sid} landed on the same page as {dupes[sid]}")
+        if reason == "out_of_scope":
+            kind = final["scope"].get("excluded_as") or "unknown"
+            out_of_scope_kinds[kind] = out_of_scope_kinds.get(kind, 0) + 1
         if reason:
             set_aside[reason] += 1
             shutil.rmtree(SITE_SHOTS / sid, ignore_errors=True)  # shots from an earlier export
@@ -178,12 +185,14 @@ def run() -> None:
         "version": cb["version"],
         "first_screen_px": cb["first_screen_px"],
         "dimensions": cb["dimensions"],
+        "excluded_as": [{k: o[k] for k in ("value", "label")} for o in (cb.get("scope") or {}).get("excluded_as", [])],
         "codes": [{k: c[k] for k in ("id", "dimension", "label", "type", "question", "definition", "options", "links") if k in c}
                   for c in cb["codes"]],
     })
 
     coded = [s for s in sites if s["coded"]]
-    summary: dict = {"n_sites": len(sites), "n_coded": len(coded), "set_aside": set_aside, "sample": sample, "codes": {}}
+    summary: dict = {"n_sites": len(sites), "n_coded": len(coded), "set_aside": set_aside,
+                     "out_of_scope_kinds": out_of_scope_kinds, "sample": sample, "codes": {}}
     if sites:
         dates = sorted(s["captured_at"][:10] for s in sites)
         summary["captured_from"], summary["captured_to"] = dates[0], dates[-1]
