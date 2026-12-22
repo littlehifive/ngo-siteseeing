@@ -1,5 +1,4 @@
 // Builds the wall's scroll story from the exported summary. Every number is computed, none typed.
-import { formatDate } from "./format";
 import type { Codebook, StoryStep, Summary } from "./types";
 
 const agree = (n: number, one: string, many: string) => (n === 1 ? one : many);
@@ -26,13 +25,17 @@ const PHRASE: Record<string, Record<string, string>> = {
     subscribe: "a newsletter sign-up",
     partner: "a pitch to partners",
     get_help: "a way to get help",
+    buy: "a way to buy or book",
     none: "nothing in particular",
   },
   hero_subject: {
     people_served: "the people they serve",
     workers: "staff or volunteers at work",
     crowd_action: "a crowd or protest",
-    place: "a place or landscape",
+    officials: "officials or leaders",
+    supporters: "donors, supporters or celebrities",
+    people_other: "other people",
+    place: "a place, landscape or animals",
     objects: "objects",
     graphic: "graphics or text",
     none: "no image",
@@ -62,13 +65,12 @@ function categoryRanking(summary: Summary, codebook: Codebook, code: string) {
 export function buildSteps(summary: Summary, codebook: Codebook): StoryStep[] {
   const N = summary.n_sites;
   const C = summary.n_coded;
-  const date = summary.captured_to ? formatDate(summary.captured_to) : "";
   const steps: StoryStep[] = [
     {
       id: "intro",
       mode: { kind: "grid", sort: "hue" },
       title: `${N} homepages, cut off where the screen ends.`,
-      body: `Each tile is what a desktop browser showed on ${date} before anyone scrolled. For now they're sorted by colour.`,
+      body: `Each tile is what a desktop browser showed before anyone scrolled. For now they're sorted by colour.`,
     },
   ];
 

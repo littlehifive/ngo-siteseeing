@@ -2,6 +2,18 @@
  "site_id": "oneacrefund",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b12 says it supplies farmers with farm supplies and training."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b12 says One Acre Fund supplies farmers with farm supplies and training, and the page asks for donations."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -66,20 +78,6 @@
        "h": 119
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b16",
-      "quote": "families who earn a living from small, rain-fed farms in rural areas",
-      "valid": true,
-      "kind": "text",
-      "y": 1329,
-      "box": {
-       "x": 85,
-       "y": 1329,
-       "w": 213,
-       "h": 77
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -90,7 +88,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "In sub-Saharan Africa, most people living on $1 a day are farmers.",
+      "quote": "In sub-Saharan Africa, most people living on $1 a day are farmers. One Acre Fund supplies farmers",
       "valid": true,
       "kind": "text",
       "y": 348,
@@ -202,20 +200,6 @@
        "h": 119
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b30",
-      "quote": "South Kilolo - Tanzania",
-      "valid": true,
-      "kind": "text",
-      "y": 2659,
-      "box": {
-       "x": 619,
-       "y": 2659,
-       "w": 430,
-       "h": 23
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -297,7 +281,7 @@
      },
      {
       "ref": "b12",
-      "quote": "One Acre Fund supplies farmers with the farm supplies and training",
+      "quote": "supplies farmers with the farm supplies and training",
       "valid": true,
       "kind": "text",
       "y": 348,
@@ -331,7 +315,7 @@
      },
      {
       "ref": "b12",
-      "quote": "One Acre Fund supplies farmers with the farm supplies and training they need to grow more food and earn more money.",
+      "quote": "One Acre Fund supplies farmers with the farm supplies and training they need",
       "valid": true,
       "kind": "text",
       "y": 348,
@@ -354,22 +338,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b14",
-      "quote": "Millions of farmers choose to work with One Acre Fund",
-      "valid": true,
-      "kind": "text",
-      "y": 1010,
-      "box": {
-       "x": 32,
-       "y": 1010,
-       "w": 638,
-       "h": 55
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b63",
-      "quote": "One Acre Fund served 5.9 million farming households",
+      "quote": "served 5.9 million farming households",
       "valid": true,
       "kind": "text",
       "y": 5911,
@@ -384,25 +354,11 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "In 2025, One Acre Fund served 5.9 million farming households across 10 countries"
+    "value": "One Acre Fund served 5.9 million farming households across 10 countries"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b14",
-      "quote": "Millions of farmers choose to work with One Acre Fund",
-      "valid": true,
-      "kind": "text",
-      "y": 1010,
-      "box": {
-       "x": 32,
-       "y": 1010,
-       "w": 638,
-       "h": 55
-      },
-      "position": "lower"
-     },
      {
       "ref": "b63",
       "quote": "In 2025, One Acre Fund served 5.9 million farming households",
@@ -420,12 +376,12 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "Millions of farmers; In 2025, One Acre Fund served 5.9 million farming households"
+    "value": "In 2025, One Acre Fund served 5.9 million farming households"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "In 2025, One Acre Fund served 5.9 million farming households across 10 countries"
+   "value": "One Acre Fund served 5.9 million farming households across 10 countries"
   },
   "claim_places": {
    "coder_a": {
@@ -444,25 +400,11 @@
        "h": 77
       },
       "position": "lower"
-     },
-     {
-      "ref": "b63",
-      "quote": "across 10 countries",
-      "valid": true,
-      "kind": "text",
-      "y": 5911,
-      "box": {
-       "x": 736,
-       "y": 5911,
-       "w": 281,
-       "h": 90
-      },
-      "position": "lower"
      }
     ],
     "present": true,
     "position": "lower",
-    "value": "the 9 countries in Sub-Saharan Africa that produce 80% of the continent's food"
+    "value": "in the 9 countries in Sub-Saharan Africa"
    },
    "coder_b": {
     "type": "presence",
@@ -498,12 +440,12 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "in the 9 countries in Sub-Saharan Africa; across 10 countries"
+    "value": "in the 9 countries in Sub-Saharan Africa"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "the 9 countries in Sub-Saharan Africa that produce 80% of the continent's food"
+   "value": "in the 9 countries in Sub-Saharan Africa"
   },
   "claim_age": {
    "coder_a": {
@@ -555,49 +497,19 @@
   "claim_money": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b63",
-      "quote": "delivering approximately $600 million in impact",
-      "valid": true,
-      "kind": "text",
-      "y": 5911,
-      "box": {
-       "x": 736,
-       "y": 5911,
-       "w": 281,
-       "h": 90
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b63",
-      "quote": "delivering approximately $600 million in impact",
-      "valid": true,
-      "kind": "text",
-      "y": 5911,
-      "box": {
-       "x": 736,
-       "y": 5911,
-       "w": 281,
-       "h": 90
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
@@ -621,8 +533,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "l7",
+      "quote": "Our impact",
+      "valid": true,
+      "kind": "link",
+      "y": 95,
+      "box": {
+       "x": 1166,
+       "y": 95,
+       "w": 115,
+       "h": 38
+      },
+      "position": "one_click"
+     },
+     {
       "ref": "b22",
-      "quote": "larger harvests and 45% more farm income on the same plot of land",
+      "quote": "larger harvests and 45% more farm income",
       "valid": true,
       "kind": "text",
       "y": 1329,
@@ -631,20 +557,6 @@
        "y": 1329,
        "w": 190,
        "h": 77
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her.",
-      "valid": true,
-      "kind": "text",
-      "y": 2534,
-      "box": {
-       "x": 619,
-       "y": 2534,
-       "w": 713,
-       "h": 84
       },
       "position": "lower"
      }
@@ -670,16 +582,16 @@
       "position": "lower"
      },
      {
-      "ref": "b39",
-      "quote": "better harvests have helped him provide for his seven dependants",
+      "ref": "b63",
+      "quote": "delivering approximately $600 million in impact",
       "valid": true,
       "kind": "text",
-      "y": 4787,
+      "y": 5911,
       "box": {
-       "x": 56,
-       "y": 4787,
-       "w": 899,
-       "h": 50
+       "x": 736,
+       "y": 5911,
+       "w": 281,
+       "h": 90
       },
       "position": "lower"
      }
@@ -711,7 +623,7 @@
      },
      {
       "ref": "b38",
-      "quote": "How Tryson built an enterprise from the ground up",
+      "quote": "A taxi, motorbike, cattle, and shops: How Tryson built an enterprise from the ground up",
       "valid": true,
       "kind": "text",
       "y": 4651,
@@ -731,6 +643,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b28",
+      "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her.",
+      "valid": true,
+      "kind": "text",
+      "y": 2534,
+      "box": {
+       "x": 619,
+       "y": 2534,
+       "w": 713,
+       "h": 84
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b29",
       "quote": "Tulalumba (Tula) Luvinga",
       "valid": true,
@@ -745,30 +671,16 @@
       "position": "lower"
      },
      {
-      "ref": "b42",
-      "quote": "How Jacqueline went from growing food for subsistence to growing businesses",
+      "ref": "l16",
+      "quote": "From The Ground Up: How Jacqueline went from growing food for subsistence to growing businesses",
       "valid": true,
-      "kind": "text",
+      "kind": "link",
       "y": 4182,
       "box": {
        "x": 1072,
        "y": 4182,
        "w": 323,
        "h": 124
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b38",
-      "quote": "How Tryson built an enterprise from the ground up",
-      "valid": true,
-      "kind": "text",
-      "y": 4651,
-      "box": {
-       "x": 56,
-       "y": 4651,
-       "w": 969,
-       "h": 105
       },
       "position": "lower"
      }
@@ -803,7 +715,7 @@
     "evidence": [
      {
       "ref": "b22",
-      "quote": "45% more farm income on the same plot of land",
+      "quote": "45% more farm income",
       "valid": true,
       "kind": "text",
       "y": 1329,
@@ -824,7 +736,7 @@
     "evidence": [
      {
       "ref": "b22",
-      "quote": "45% more farm income on the same plot of land",
+      "quote": "45% more farm income",
       "valid": true,
       "kind": "text",
       "y": 1329,
@@ -833,6 +745,20 @@
        "y": 1329,
        "w": 190,
        "h": 77
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b63",
+      "quote": "approximately $600 million in impact",
+      "valid": true,
+      "kind": "text",
+      "y": 5911,
+      "box": {
+       "x": 736,
+       "y": 5911,
+       "w": 281,
+       "h": 90
       },
       "position": "lower"
      }
@@ -934,44 +860,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b10",
+      "ref": "l8",
       "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 95,
+      "kind": "link",
+      "y": 87,
       "box": {
-       "x": 1327,
-       "y": 95,
-       "w": 75,
-       "h": 28
+       "x": 1314,
+       "y": 87,
+       "w": 94,
+       "h": 45
       },
       "position": "first_screen"
      },
      {
-      "ref": "b23",
-      "quote": "Invest in small-scale farms in Sub-Saharan Africa.",
-      "valid": true,
-      "kind": "text",
-      "y": 1679,
-      "box": {
-       "x": 56,
-       "y": 1679,
-       "w": 585,
-       "h": 105
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l12",
+      "ref": "b27",
       "quote": "Donate once",
       "valid": true,
-      "kind": "link",
-      "y": 1949,
+      "kind": "text",
+      "y": 1968,
       "box": {
-       "x": 460,
-       "y": 1949,
-       "w": 196,
-       "h": 60
+       "x": 512,
+       "y": 1968,
+       "w": 97,
+       "h": 21
       },
       "position": "lower"
      }
@@ -997,16 +909,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b24",
-      "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year.",
+      "ref": "l12",
+      "quote": "Donate once",
       "valid": true,
-      "kind": "text",
-      "y": 1825,
+      "kind": "link",
+      "y": 1949,
       "box": {
-       "x": 56,
-       "y": 1825,
-       "w": 598,
-       "h": 87
+       "x": 460,
+       "y": 1949,
+       "w": 196,
+       "h": 60
       },
       "position": "lower"
      },
@@ -1132,22 +1044,22 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l8",
-      "quote": "Donate",
+      "ref": "b12",
+      "quote": "What we do",
       "valid": true,
-      "kind": "link",
-      "y": 87,
+      "kind": "text",
+      "y": 348,
       "box": {
-       "x": 1314,
-       "y": 87,
-       "w": 94,
-       "h": 45
+       "x": 48,
+       "y": 348,
+       "w": 545,
+       "h": 119
       },
       "position": "first_screen"
      }
     ],
-    "value": "donate",
-    "label": "Donate"
+    "value": "learn",
+    "label": "What we do"
    },
    "coder_b": {
     "type": "category",
@@ -1168,7 +1080,7 @@
      },
      {
       "ref": "s0",
-      "note": "orange arrow-shaped 'Donate' button at the right end of the main menu; hero only has a small 'What we do' text link",
+      "note": "filled red arrow-shaped Donate button top right is the only styled button; the hero text panel has only a plain 'What we do' text link",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1184,9 +1096,7 @@
     "value": "donate",
     "label": "Donate"
    },
-   "status": "agreed",
-   "value": "donate",
-   "label": "Donate"
+   "status": "dispute"
   },
   "primary_audience": {
    "coder_a": {
@@ -1213,16 +1123,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b23",
-      "quote": "Invest in small-scale farms in Sub-Saharan Africa.",
+      "ref": "b24",
+      "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year.",
       "valid": true,
       "kind": "text",
-      "y": 1679,
+      "y": 1825,
       "box": {
        "x": 56,
-       "y": 1679,
-       "w": 585,
-       "h": 105
+       "y": 1825,
+       "w": 598,
+       "h": 87
       },
       "position": "lower"
      },
@@ -1272,26 +1182,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b62",
-      "quote": "2025: Targeted Support Yields Bigger Harvests",
-      "valid": true,
-      "kind": "text",
-      "y": 5830,
-      "box": {
-       "x": 736,
-       "y": 5830,
-       "w": 316,
-       "h": 60
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "leadership": {
    "coder_a": {
@@ -1315,22 +1212,8 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "full-width photo of a smiling woman farmer standing in her field, text panel on the left",
-      "valid": true,
-      "kind": "image",
-      "y": 270,
-      "box": {
-       "x": 0,
-       "y": 270,
-       "w": 1440,
-       "h": 600
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "s0",
-      "note": "photo fills the first screen below the nav",
+      "note": "full-width photo of a smiling woman farmer in her field, text panel top left",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1350,7 +1233,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "full-width photo of a smiling woman farmer standing in her field",
+      "note": "1440x600 photo of a woman farmer standing in her field fills the first screen below the headline",
       "valid": true,
       "kind": "image",
       "y": 270,
@@ -1373,16 +1256,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "female smallholder farmer with a hoe among crops",
+      "ref": "i2",
+      "note": "Female small farmer standing in her crops",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 270,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 270,
        "w": 1440,
-       "h": 900
+       "h": 600
       },
       "position": "first_screen"
      }
@@ -1394,7 +1277,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "female smallholder farmer and her crops, centre-right of hero",
+      "note": "smiling woman farmer in a field of young crops; alt 'Female small farmer and her crops'",
       "valid": true,
       "kind": "image",
       "y": 270,
@@ -1418,7 +1301,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "smiling woman farmer in her field",
+      "note": "photo of a woman farmer in her field",
       "valid": true,
       "kind": "image",
       "y": 270,
@@ -1427,20 +1310,6 @@
        "y": 270,
        "w": 1440,
        "h": 600
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "woman in blue headwrap at centre right",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1453,7 +1322,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "female farmer standing in her field",
+      "note": "woman farmer standing in her field",
       "valid": true,
       "kind": "image",
       "y": 270,
@@ -1466,8 +1335,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "i7",
+      "note": "smiling farmer with a hoe over her shoulder",
+      "valid": true,
+      "kind": "image",
+      "y": 1481,
+      "box": {
+       "x": 720,
+       "y": 1481,
+       "w": 720,
+       "h": 720
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i8",
-      "note": "Tulalumba Luvinga inspecting her maize",
+      "note": "Tulalumba Luvinga reaching into maize plants",
       "valid": true,
       "kind": "image",
       "y": 2273,
@@ -1476,20 +1359,6 @@
        "y": 2273,
        "w": 672,
        "h": 672
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i10",
-      "note": "Tryson giving thumbs up in a maize field",
-      "valid": true,
-      "kind": "image",
-      "y": 4105,
-      "box": {
-       "x": 32,
-       "y": 4105,
-       "w": 1008,
-       "h": 600
       },
       "position": "lower"
      }
@@ -1504,49 +1373,19 @@
   "children_pictured": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i7",
-      "note": "farmer in foreground; a young boy in an orange shirt stands in the field behind her (s1, 'Invest in small-scale farms' panel)",
-      "valid": true,
-      "kind": "image",
-      "y": 1481,
-      "box": {
-       "x": 720,
-       "y": 1481,
-       "w": 720,
-       "h": 720
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i7",
-      "note": "a boy in an orange shirt in the background, right of the smiling farmer with a hoe",
-      "valid": true,
-      "kind": "image",
-      "y": 1481,
-      "box": {
-       "x": 720,
-       "y": 1481,
-       "w": 720,
-       "h": 720
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "beneficiary_voice": {
    "coder_a": {
@@ -1575,7 +1414,7 @@
     "evidence": [
      {
       "ref": "b28",
-      "quote": "\"Farming and the salon business have given me the means to provide for my daughter and educate her.\"",
+      "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her.",
       "valid": true,
       "kind": "text",
       "y": 2534,
@@ -1598,18 +1437,17 @@
  },
  "observations": {
   "coder_a": [
-   "Smiling, named individual farmers are repeated throughout (hero, quote, three story cards): the page is built around individual farmer portraits and stories.",
-   "The donation ask is a live amount-and-currency widget (USD, Donate once) embedded mid-page, plus a second banner 'With your support, farmers are building pathways to prosperity'.",
-   "A 'We serve / We work / We supply / We deliver' four-icon strip gives a compact who-what-where-result summary in parallel phrasing.",
-   "A section 'Insights and data: Measuring our progress' promotes the organisation's own data library as transparency, but names no external evaluator.",
-   "The first-screen text opens with a poverty statistic about farmers ('$1 a day') as context for the solution."
+   "A donation form (amount box, currency, Donate once) is embedded mid-page, not only a button.",
+   "Four-column 'We serve / We work / We supply / We deliver' summary with illustrations states who, where, what and result in one place.",
+   "Every banner image carries a heading panel with a call to action; photos are almost all of smiling individual farmers.",
+   "'Features & stories' and 'In focus' article cards give many individual farmer stories; one background boy in the s1 field photo looks about 10-14, not counted as children pictured."
   ],
   "coder_b": [
-   "A four-part 'We serve / We work / We supply / We deliver' strip with illustrations summarises population, geography, activity and result in one row, like a compressed theory of change.",
-   "Farmer stories are framed around entrepreneurship and assets (taxi, motorbike, cattle, salon business) rather than need, under a 'From The Ground Up' campaign theme repeated across the page.",
-   "An 'Insights and data: Measuring our progress' section promotes the organisation's own measurement and data library as transparency, separate from external evaluation.",
-   "An embedded donation widget appears early, framed as investment ('Invest in small-scale farms') and costed as services for a farm family for a year; a Dutch-language switch suggests a European donor audience.",
-   "Borderline calls: 'Millions of farmers' cited as the first claim_reach instance; the '2025: Targeted Support Yields Bigger Harvests' results article counted as a yearly review for annual_report; a blurred background boy in one photo counted for children_pictured."
+   "Four-icon 'We serve / We work / We supply / We deliver' strip states population, place, activity and outcome in one row; a compact theory-of-change device no code captures as a unit.",
+   "Repeated 'From The Ground Up' campaign line ties the donation banner to the named farmer stories; a branded campaign theme running through the page.",
+   "A section titled 'Insights and data: Measuring our progress' presents the organisation's own measurement and data library as a transparency signal, separate from external evaluation and from financials.",
+   "Primary CTA was a judgement call: the hero has only a plain 'What we do' text link while the menu has a filled red Donate button; I coded donate because the hero has no button, but the codebook does not say whether a hero text link counts as a hero button.",
+   "Children: a blurred background figure in i7 and a young-looking woman in i14 could be adolescents; none clearly under 13, so coded false."
   ]
  },
  "models": {

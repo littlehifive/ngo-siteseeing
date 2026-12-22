@@ -6,7 +6,7 @@
 - meta description: MSF is an international, independent organisation. We provide medical assistance to people affected by conflict, epidemics, disasters, or exclusion from healthcare
 - html lang: en
 - page height: 6525 px (first screen is y < 900)
-- captured: 2026-12-21T20:11:14+00:00
+- captured: 2026-12-22T00:14:25+00:00
 - 24 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/msf/seg/)
@@ -115,11 +115,11 @@ b88 | y=5631 | 10px main ->l112 | Learn more
 b89 | y=5867 | 23px footer | How your donations are used
 b90 | y=5915 | 14px footer | Your donations pay for millions of consultations, surgeries, treatments and vaccinations every year.
 b91 | y=5991 | 12px footer ->l113 | Find out more
-b92 | y=5859 | 68px footer | 70%
+b92 | y=5859 | 68px footer | 79%
 b93 | y=5945 | 12px footer | Social mission
-b94 | y=5859 | 68px footer | 14%
+b94 | y=5859 | 68px footer | 16%
 b95 | y=5945 | 12px footer | Fundraising
-b96 | y=5859 | 68px footer | 4%
+b96 | y=5859 | 68px footer | 5%
 b97 | y=5945 | 12px footer | Management & general admin
 b98 | y=6130 | 12px footer | Explore
 b99 | y=6178 | 14px footer ->l115 | What we do

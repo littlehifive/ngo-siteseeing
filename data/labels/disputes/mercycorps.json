@@ -1,40 +1,21 @@
 {
  "site_id": "mercycorps",
  "disputes": {
-  "ev_story": {
-   "question": "Does the homepage tell or link to an individual's story?",
+  "beneficiary_voice": {
+   "question": "Is a person served by the organisation quoted in their own words?",
    "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
     "present": true,
     "evidence": [
      {
-      "ref": "b64",
-      "quote": "Meet the people behind Voices of Prosperity",
+      "ref": "b63",
+      "quote": "Prosperity is abundance, and that we get to do what we dream of.",
       "valid": true,
-      "y": 5006,
+      "y": 4828,
       "position": "lower"
-     }
-    ]
-   },
-   "B": {
-    "present": false,
-    "evidence": []
-   }
-  },
-  "ev_external": {
-   "question": "Does the homepage refer to external research or evaluation of its work?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "l8",
-      "quote": "Research and resources",
-      "valid": true,
-      "y": -16,
-      "position": "one_click"
      }
     ]
    }

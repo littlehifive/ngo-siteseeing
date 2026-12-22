@@ -2,11 +2,12 @@
   "site_id": "oneacrefund",
   "coder": "coder_b",
   "model": "Claude Opus",
-  "codebook_version": "0.1",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b12 says One Acre Fund supplies farmers with farm supplies and training, and the page asks for donations."},
   "codes": {
     "headline": {"value": "Farmers are the key to achieving food security and prosperity.", "evidence": [{"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."}]},
     "says_who": {"present": true, "evidence": [
-      {"ref": "b12", "quote": "In sub-Saharan Africa, most people living on $1 a day are farmers."},
+      {"ref": "b12", "quote": "In sub-Saharan Africa, most people living on $1 a day are farmers. One Acre Fund supplies farmers"},
       {"ref": "b16", "quote": "families who earn a living from small, rain-fed farms in rural areas"}
     ]},
     "says_what": {"present": true, "evidence": [
@@ -20,30 +21,34 @@
     "mission_statement": {"present": false, "evidence": []},
     "lead_frame": {"value": "solution", "evidence": [
       {"ref": "b11", "quote": "Farmers are the key to achieving food security and prosperity."},
-      {"ref": "b12", "quote": "One Acre Fund supplies farmers with the farm supplies and training they need to grow more food and earn more money."}
+      {"ref": "b12", "quote": "One Acre Fund supplies farmers with the farm supplies and training they need"}
     ]},
-    "claim_reach": {"present": true, "value": "Millions of farmers; In 2025, One Acre Fund served 5.9 million farming households", "evidence": [
-      {"ref": "b14", "quote": "Millions of farmers choose to work with One Acre Fund"},
+    "claim_reach": {"present": true, "value": "In 2025, One Acre Fund served 5.9 million farming households", "evidence": [
       {"ref": "b63", "quote": "In 2025, One Acre Fund served 5.9 million farming households"}
     ]},
-    "claim_places": {"present": true, "value": "in the 9 countries in Sub-Saharan Africa; across 10 countries", "evidence": [
+    "claim_places": {"present": true, "value": "in the 9 countries in Sub-Saharan Africa", "evidence": [
       {"ref": "b18", "quote": "in the 9 countries in Sub-Saharan Africa"},
       {"ref": "b63", "quote": "across 10 countries"}
     ]},
-    "claim_age": {"present": true, "evidence": [{"ref": "b67", "quote": "since we began 20 years ago"}]},
-    "claim_money": {"present": true, "evidence": [{"ref": "b63", "quote": "delivering approximately $600 million in impact"}]},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "b67", "quote": "since we began 20 years ago"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
     "claim_org_people": {"present": false, "evidence": []},
     "outcome_claim": {"present": true, "evidence": [
       {"ref": "b22", "quote": "larger harvests and 45% more farm income on the same plot of land"},
-      {"ref": "b39", "quote": "better harvests have helped him provide for his seven dependants"}
+      {"ref": "b63", "quote": "delivering approximately $600 million in impact"}
     ]},
     "ev_story": {"present": true, "evidence": [
+      {"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."},
       {"ref": "b29", "quote": "Tulalumba (Tula) Luvinga"},
-      {"ref": "b42", "quote": "How Jacqueline went from growing food for subsistence to growing businesses"},
-      {"ref": "b38", "quote": "How Tryson built an enterprise from the ground up"}
+      {"ref": "l16", "quote": "From The Ground Up: How Jacqueline went from growing food for subsistence to growing businesses"}
     ]},
     "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b22", "quote": "45% more farm income on the same plot of land"}]},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b22", "quote": "45% more farm income"},
+      {"ref": "b63", "quote": "approximately $600 million in impact"}
+    ]},
     "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
     "ratings_awards": {"present": false, "evidence": []},
@@ -51,7 +56,7 @@
     "endorsement": {"present": false, "evidence": []},
     "donate_ask": {"present": true, "evidence": [
       {"ref": "l8", "quote": "Donate"},
-      {"ref": "b24", "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."},
+      {"ref": "l12", "quote": "Donate once"},
       {"ref": "l14", "quote": "Donate now"}
     ]},
     "ask_action": {"present": false, "evidence": []},
@@ -62,30 +67,36 @@
     ]},
     "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
       {"ref": "l8", "quote": "Donate"},
-      {"ref": "s0", "note": "orange arrow-shaped 'Donate' button at the right end of the main menu; hero only has a small 'What we do' text link"}
+      {"ref": "s0", "note": "filled red arrow-shaped Donate button top right is the only styled button; the hero text panel has only a plain 'What we do' text link"}
     ]},
     "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b23", "quote": "Invest in small-scale farms in Sub-Saharan Africa."},
+      {"ref": "b24", "quote": "Your donation helps One Acre Fund deliver services to a farm family for a full year."},
       {"ref": "b36", "quote": "Donate now and give farmers the tools and training"}
     ]},
     "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "b62", "quote": "2025: Targeted Support Yields Bigger Harvests"}]},
+    "annual_report": {"present": false, "evidence": []},
     "leadership": {"present": false, "evidence": []},
-    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "full-width photo of a smiling woman farmer standing in her field"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "female smallholder farmer and her crops, centre-right of hero"}]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "female farmer standing in her field"},
-      {"ref": "i8", "note": "Tulalumba Luvinga inspecting her maize"},
-      {"ref": "i10", "note": "Tryson giving thumbs up in a maize field"}
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "i2", "note": "1440x600 photo of a woman farmer standing in her field fills the first screen below the headline"}
     ]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i7", "note": "a boy in an orange shirt in the background, right of the smiling farmer with a hoe"}]},
-    "beneficiary_voice": {"present": true, "evidence": [{"ref": "b28", "quote": "\"Farming and the salon business have given me the means to provide for my daughter and educate her.\""}]}
+    "hero_subject": {"value": "people_served", "evidence": [
+      {"ref": "i2", "note": "smiling woman farmer in a field of young crops; alt 'Female small farmer and her crops'"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i2", "note": "woman farmer standing in her field"},
+      {"ref": "i7", "note": "smiling farmer with a hoe over her shoulder"},
+      {"ref": "i8", "note": "Tulalumba Luvinga reaching into maize plants"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": true, "evidence": [
+      {"ref": "b28", "quote": "Farming and the salon business have given me the means to provide for my daughter and educate her."}
+    ]}
   },
   "observations": [
-    "A four-part 'We serve / We work / We supply / We deliver' strip with illustrations summarises population, geography, activity and result in one row, like a compressed theory of change.",
-    "Farmer stories are framed around entrepreneurship and assets (taxi, motorbike, cattle, salon business) rather than need, under a 'From The Ground Up' campaign theme repeated across the page.",
-    "An 'Insights and data: Measuring our progress' section promotes the organisation's own measurement and data library as transparency, separate from external evaluation.",
-    "An embedded donation widget appears early, framed as investment ('Invest in small-scale farms') and costed as services for a farm family for a year; a Dutch-language switch suggests a European donor audience.",
-    "Borderline calls: 'Millions of farmers' cited as the first claim_reach instance; the '2025: Targeted Support Yields Bigger Harvests' results article counted as a yearly review for annual_report; a blurred background boy in one photo counted for children_pictured."
+    "Four-icon 'We serve / We work / We supply / We deliver' strip states population, place, activity and outcome in one row; a compact theory-of-change device no code captures as a unit.",
+    "Repeated 'From The Ground Up' campaign line ties the donation banner to the named farmer stories; a branded campaign theme running through the page.",
+    "A section titled 'Insights and data: Measuring our progress' presents the organisation's own measurement and data library as a transparency signal, separate from external evaluation and from financials.",
+    "Primary CTA was a judgement call: the hero has only a plain 'What we do' text link while the menu has a filled red Donate button; I coded donate because the hero has no button, but the codebook does not say whether a hero text link counts as a hero button.",
+    "Children: a blurred background figure in i7 and a young-looking woman in i14 could be adolescents; none clearly under 13, so coded false."
   ]
 }

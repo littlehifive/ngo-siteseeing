@@ -6,7 +6,7 @@
 - meta description: Guided by the optimism of Helen Keller, our co-founder, we deliver life-changing health care to vulnerable families in places where the need is great, but access is limited.
 - html lang: en-US
 - page height: 5227 px (first screen is y < 900)
-- captured: 2026-12-21T20:10:41+00:00
+- captured: 2026-12-22T00:13:50+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/helenkeller/seg/)

@@ -70,6 +70,36 @@ function alphaFor(tile: Tile, highlight?: { code: string; values: string[] } | n
   return highlight.values.includes(tile.v[highlight.code] ?? "") ? 1 : -1; // -1 = dimmed
 }
 
+function wrappedLines(text: string, width: number): number {
+  const per = Math.max(6, Math.floor(width / 7));
+  let lines = 1;
+  let cur = 0;
+  for (const w of text.split(" ")) {
+    const add = cur ? w.length + 1 : w.length;
+    if (cur && cur + add > per) {
+      lines++;
+      cur = w.length;
+    } else cur += add;
+  }
+  return lines;
+}
+
+/** More groups than this and the columns get too narrow for their labels, and phone bands too short for tiles. */
+const MAX_GROUPS = 7;
+
+/** Keep the largest groups and fold the rest into one; each tile's hover card still names its own value. */
+function foldSmallGroups(groups: Group[], byHue: Tile[]): Group[] {
+  if (groups.length <= MAX_GROUPS) return groups;
+  const unc = groups.find((g) => g.key === "uncertain");
+  const rest = groups.filter((g) => g.key !== "uncertain");
+  // A kept "Other" option would read like the folded group, so it folds too.
+  const kept = rest.slice(0, MAX_GROUPS - (unc ? 2 : 1)).filter((g) => g.key !== "other");
+  const folded = rest.filter((g) => !kept.includes(g));
+  const order = new Map(byHue.map((t, i) => [t.id, i]));
+  const ids = folded.flatMap((g) => g.ids).sort((a, b) => (order.get(a) ?? 0) - (order.get(b) ?? 0));
+  return [...kept, { key: "_rest", label: "Everything else", ids, accent: false }, ...(unc ? [unc] : [])];
+}
+
 export function groupsFor(mode: WallMode, tiles: Tile[], info: Record<string, CodeInfo>): Group[] {
   const byHue = sortTiles(tiles, "hue");
   if (mode.kind === "position") {
@@ -90,8 +120,9 @@ export function groupsFor(mode: WallMode, tiles: Tile[], info: Record<string, Co
     const unc = byHue.filter((t) => t.v[mode.code] === "uncertain").map((t) => t.id);
     if (unc.length) groups.push({ key: "uncertain", label: "Uncertain", ids: unc, accent: false });
     groups.sort((a, b) => (a.key === "uncertain" ? 1 : b.key === "uncertain" ? -1 : b.ids.length - a.ids.length));
-    if (groups[0]) groups[0].accent = true;
-    return groups;
+    const shown = foldSmallGroups(groups, byHue);
+    if (shown[0]) shown[0].accent = true;
+    return shown;
   }
   return [];
 }
@@ -132,9 +163,11 @@ export function computeLayout(
 
   if (!narrow) {
     // Columns side by side; tiles stack upward from a shared baseline (a unit chart).
-    const labelH = 64;
     const colGap = groups.length > 5 ? 16 : 28;
     const colW = (W - pad * 2 - (groups.length - 1) * colGap) / Math.max(groups.length, 1);
+    // Room under the baseline for the count and the longest label as it wraps (13px text, ~7px a character).
+    const lines = Math.max(1, ...groups.map((g) => wrappedLines(g.label, colW)));
+    const labelH = Math.max(64, 54 + 18 * lines - pad);
     const availH = H - pad * 2 - labelH;
     const { cols: k, tw, th } = fit(maxN, colW, availH, gap);
     const baseline = pad + availH;

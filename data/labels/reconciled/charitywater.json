@@ -2,6 +2,18 @@
  "site_id": "charitywater",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b20 and b22 say donations fund clean water projects."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded water charity: b22 says every dollar given funds clean water projects, and b53 says it is a 501(c)(3) nonprofit."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -71,8 +83,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b18",
+      "quote": "$40 can bring it to one person",
+      "valid": true,
+      "kind": "text",
+      "y": 2488,
+      "box": {
+       "x": 417,
+       "y": 2488,
+       "w": 606,
+       "h": 47
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b22",
-      "quote": "Every dollar you give funds clean water around the world",
+      "quote": "funds clean water around the world",
       "valid": true,
       "kind": "text",
       "y": 3376,
@@ -83,7 +109,14 @@
        "h": 71
       },
       "position": "lower"
-     },
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
       "ref": "b20",
       "quote": "100% of your donation directly funds clean water projects",
@@ -97,45 +130,10 @@
        "h": 93
       },
       "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b18",
-      "quote": "$40 can bring it to one person, $240 to a family, and $10,000 to an entire community.",
-      "valid": true,
-      "kind": "text",
-      "y": 2488,
-      "box": {
-       "x": 417,
-       "y": 2488,
-       "w": 606,
-       "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b20",
-      "quote": "100% of your donation directly funds clean water projects.",
-      "valid": true,
-      "kind": "text",
-      "y": 2692,
-      "box": {
-       "x": 619,
-       "y": 2692,
-       "w": 247,
-       "h": 93
-      },
-      "position": "lower"
      },
      {
       "ref": "b22",
-      "quote": "every project you fund comes with proof: GPS coordinates and photos you can see for yourself.",
+      "quote": "Every dollar you give funds clean water around the world, and every project you fund comes with proof: GPS coordinates and photos you can see for yourself.",
       "valid": true,
       "kind": "text",
       "y": 3376,
@@ -194,30 +192,30 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b1",
-      "quote": "Give the perfect gift today.",
+      "ref": "b7",
+      "quote": "The perfect gift",
       "valid": true,
       "kind": "text",
-      "y": 31,
+      "y": 481,
       "box": {
-       "x": 398,
-       "y": 31,
-       "w": 649,
-       "h": 26
+       "x": 270,
+       "y": 481,
+       "w": 900,
+       "h": 106
       },
       "position": "first_screen"
      },
      {
-      "ref": "b8",
+      "ref": "l7",
       "quote": "GIVE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 848,
+      "kind": "link",
+      "y": 834,
       "box": {
-       "x": 645,
-       "y": 848,
-       "w": 149,
-       "h": 21
+       "x": 621,
+       "y": 834,
+       "w": 197,
+       "h": 50
       },
       "position": "first_screen"
      }
@@ -242,16 +240,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b1",
-      "quote": "Give the perfect gift today.",
+      "ref": "l7",
+      "quote": "GIVE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 31,
+      "kind": "link",
+      "y": 834,
       "box": {
-       "x": 398,
-       "y": 31,
-       "w": 649,
-       "h": 26
+       "x": 621,
+       "y": 834,
+       "w": 197,
+       "h": 50
       },
       "position": "first_screen"
      }
@@ -319,77 +317,19 @@
   "claim_money": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b20",
-      "quote": "100% of your donation directly funds clean water projects",
-      "valid": true,
-      "kind": "text",
-      "y": 2692,
-      "box": {
-       "x": 619,
-       "y": 2692,
-       "w": 247,
-       "h": 93
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b54",
-      "quote": "100% of public donations go directly to fund clean water projects.",
-      "valid": true,
-      "kind": "text",
-      "y": 4253,
-      "box": {
-       "x": 120,
-       "y": 4253,
-       "w": 420,
-       "h": 20
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b20",
-      "quote": "100% of your donation directly funds clean water projects.",
-      "valid": true,
-      "kind": "text",
-      "y": 2692,
-      "box": {
-       "x": 619,
-       "y": 2692,
-       "w": 247,
-       "h": 93
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b54",
-      "quote": "100% of public donations go directly to fund clean water projects.",
-      "valid": true,
-      "kind": "text",
-      "y": 4253,
-      "box": {
-       "x": 120,
-       "y": 4253,
-       "w": 420,
-       "h": 20
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
@@ -515,8 +455,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i2",
+      "note": "Candid Platinum Seal of Transparency in footer",
+      "valid": true,
+      "kind": "image",
+      "y": 4225,
+      "box": {
+       "x": 1029,
+       "y": 4225,
+       "w": 48,
+       "h": 48
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i3",
-      "note": "Charity Navigator Four-Star badge in footer",
+      "note": "Charity Navigator Four-Star Rating seal in footer",
       "valid": true,
       "kind": "image",
       "y": 4225,
@@ -529,13 +483,13 @@
       "position": "lower"
      },
      {
-      "ref": "i2",
-      "note": "Candid Platinum Seal of Transparency in footer",
+      "ref": "i4",
+      "note": "Charity Watch Top-Rated seal in footer",
       "valid": true,
       "kind": "image",
       "y": 4225,
       "box": {
-       "x": 1029,
+       "x": 1205,
        "y": 4225,
        "w": 48,
        "h": 48
@@ -550,10 +504,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l41",
-      "quote": "Candid Platinum Seal of Transparency",
+      "ref": "i2",
+      "note": "Candid Platinum Seal of Transparency badge in the footer",
       "valid": true,
-      "kind": "link",
+      "kind": "image",
       "y": 4225,
       "box": {
        "x": 1029,
@@ -564,10 +518,10 @@
       "position": "lower"
      },
      {
-      "ref": "l42",
-      "quote": "Charity Navigator Four-Star Rating",
+      "ref": "i3",
+      "note": "Charity Navigator Four-Star Rating badge in the footer",
       "valid": true,
-      "kind": "link",
+      "kind": "image",
       "y": 4225,
       "box": {
        "x": 1117,
@@ -578,10 +532,10 @@
       "position": "lower"
      },
      {
-      "ref": "l43",
-      "quote": "Charity Watch Top-Rated list",
+      "ref": "i4",
+      "note": "Charity Watch Top-Rated badge in the footer",
       "valid": true,
-      "kind": "link",
+      "kind": "image",
       "y": 4225,
       "box": {
        "x": 1205,
@@ -638,16 +592,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b8",
-      "quote": "GIVE NOW",
+      "ref": "b1",
+      "quote": "Give the perfect gift today.",
       "valid": true,
       "kind": "text",
-      "y": 848,
+      "y": 31,
       "box": {
-       "x": 645,
-       "y": 848,
-       "w": 149,
-       "h": 21
+       "x": 398,
+       "y": 31,
+       "w": 649,
+       "h": 26
       },
       "position": "first_screen"
      },
@@ -666,16 +620,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b1",
-      "quote": "Give the perfect gift today.",
+      "ref": "l7",
+      "quote": "GIVE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 31,
+      "kind": "link",
+      "y": 834,
       "box": {
-       "x": 398,
-       "y": 31,
-       "w": 649,
-       "h": 26
+       "x": 621,
+       "y": 834,
+       "w": 197,
+       "h": 50
       },
       "position": "first_screen"
      }
@@ -745,26 +699,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l2",
-      "quote": "TAKE ACTION",
-      "valid": true,
-      "kind": "link",
-      "y": 124,
-      "box": {
-       "x": 337,
-       "y": 124,
-       "w": 110,
-       "h": 16
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "ask_volunteer": {
    "coder_a": {
@@ -780,6 +721,20 @@
        "x": 420,
        "y": 3902,
        "w": 63,
+       "h": 21
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l11",
+      "quote": "give to a fundraiser",
+      "valid": true,
+      "kind": "link",
+      "y": 3932,
+      "box": {
+       "x": 120,
+       "y": 3932,
+       "w": 130,
        "h": 21
       },
       "position": "lower"
@@ -835,30 +790,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b8",
+      "ref": "l7",
       "quote": "GIVE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 848,
+      "kind": "link",
+      "y": 834,
       "box": {
-       "x": 645,
-       "y": 848,
-       "w": 149,
-       "h": 21
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "GIVE NOW button bottom centre of hero video; yellow Give button in menu; yellow banner above",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 621,
+       "y": 834,
+       "w": 197,
+       "h": 50
       },
       "position": "first_screen"
      }
@@ -885,7 +826,7 @@
      },
      {
       "ref": "s0",
-      "note": "'GIVE NOW' button centred at the bottom of the full-screen hero video; a yellow 'GIVE' button also sits at the top right of the menu",
+      "note": "dark 'GIVE NOW' button centred at the bottom of the hero video",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -911,7 +852,7 @@
     "evidence": [
      {
       "ref": "b10",
-      "quote": "This season, give the gift that can change everything for a whole community.",
+      "quote": "give the gift that can change everything for a whole community",
       "valid": true,
       "kind": "text",
       "y": 1228,
@@ -930,18 +871,18 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b1",
-      "quote": "Give the perfect gift today.",
+      "ref": "b10",
+      "quote": "This season, give the gift that can change everything for a whole community.",
       "valid": true,
       "kind": "text",
-      "y": 31,
+      "y": 1228,
       "box": {
-       "x": 398,
-       "y": 31,
-       "w": 649,
-       "h": 26
+       "x": 415,
+       "y": 1228,
+       "w": 611,
+       "h": 47
       },
-      "position": "first_screen"
+      "position": "lower"
      },
      {
       "ref": "b18",
@@ -1004,7 +945,7 @@
     "evidence": [
      {
       "ref": "b20",
-      "quote": "100% of your donation directly funds clean water projects.",
+      "quote": "100% of your donation directly funds clean water projects",
       "valid": true,
       "kind": "text",
       "y": 2692,
@@ -1095,20 +1036,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l24",
-      "quote": "meet the founder",
-      "valid": true,
-      "kind": "link",
-      "y": 3962,
-      "box": {
-       "x": 720,
-       "y": 3962,
-       "w": 117,
-       "h": 21
-      },
-      "position": "one_click"
-     },
-     {
       "ref": "l25",
       "quote": "meet the executive team",
       "valid": true,
@@ -1118,6 +1045,20 @@
        "x": 720,
        "y": 3992,
        "w": 166,
+       "h": 21
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l24",
+      "quote": "meet the founder",
+      "valid": true,
+      "kind": "link",
+      "y": 3962,
+      "box": {
+       "x": 720,
+       "y": 3962,
+       "w": 117,
        "h": 21
       },
       "position": "one_click"
@@ -1136,7 +1077,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "full-bleed background video of a couple in a jewellery shop, no visible play control",
+      "note": "full-bleed background video of a couple at a jewellery counter",
       "valid": true,
       "kind": "image",
       "y": 92,
@@ -1156,7 +1097,7 @@
     "evidence": [
      {
       "ref": "i6",
-      "note": "full-screen background video behind the headline: a couple in an upscale boutique",
+      "note": "full-screen autoplaying video behind the headline",
       "valid": true,
       "kind": "image",
       "y": 92,
@@ -1180,7 +1121,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "couple in a jewellery store, woman holding a small gift; people are donor-gift actors, not recipients; closest fit is objects (gift)",
+      "note": "well-dressed shoppers at a jewellery counter, a luxury gift scene",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1193,14 +1134,14 @@
       "position": "first_screen"
      }
     ],
-    "value": "objects"
+    "value": "supporters"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
       "ref": "s0",
-      "note": "well-dressed couple in a jewellery-shop setting; the woman holds a small wrapped water vessel as 'the perfect gift'. People are models or donor stand-ins, not people served",
+      "note": "video frame of a stylish couple choosing jewellery at a luxury store counter, presented as gift-givers",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1213,53 +1154,18 @@
       "position": "first_screen"
      }
     ],
-    "value": "objects"
+    "value": "supporters"
    },
    "status": "agreed",
-   "value": "objects"
+   "value": "supporters"
   },
   "people_pictured": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "hero video shows a smiling woman and a man",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i1",
-      "note": "woman carrying water on her head inside a map pin graphic",
-      "valid": true,
-      "kind": "image",
-      "y": 3060,
-      "box": {
-       "x": 750,
-       "y": 3060,
-       "w": 570,
-       "h": 600
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "i6",
-      "note": "hero video: smiling woman and man in a luxury store",
+      "note": "video of a couple and a salesman in a jewellery shop",
       "valid": true,
       "kind": "image",
       "y": 92,
@@ -1272,16 +1178,51 @@
       "position": "first_screen"
      },
      {
-      "ref": "s1",
-      "note": "middle of segment: woman walking across a dry landscape carrying a water container",
+      "ref": "i7",
+      "note": "background image of a woman carrying a water container across a field",
       "valid": true,
-      "kind": "segment",
-      "y": 900,
+      "kind": "image",
+      "y": 1400,
       "box": {
        "x": 0,
-       "y": 900,
+       "y": 1400,
        "w": 1440,
-       "h": 1800
+       "h": 900
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "hero video of a couple and a salesman in a jewellery store",
+      "valid": true,
+      "kind": "image",
+      "y": 92,
+      "box": {
+       "x": 0,
+       "y": 92,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i7",
+      "note": "background image of a woman carrying a water container across a field",
+      "valid": true,
+      "kind": "image",
+      "y": 1400,
+      "box": {
+       "x": 0,
+       "y": 1400,
+       "w": 1440,
+       "h": 900
       },
       "position": "lower"
      },
@@ -1344,23 +1285,23 @@
  },
  "observations": {
   "coder_a": [
-   "The whole first screen is a seasonal gift campaign ('The perfect gift', holiday banner); the water crisis is introduced only below the fold, via the 696 million figure.",
-   "Hero video stars well-off donors in a luxury setting, not the people served, which inverts the usual NGO hero convention.",
-   "Heavy emphasis on the '100% model' (100% of donations to projects, funded by private donors for overhead) repeated in the body and footer.",
-   "Proof-of-delivery pitch: every project comes with GPS coordinates and photos, framed as transparency to donors.",
-   "Giving tiers are stated ($40 one person, $240 a family, $10,000 a community) as unit costs rather than suggested donation amounts."
+   "The whole first screen is a luxury-gift campaign (jewellery store video, 'The perfect gift'); the first screen never says water or what the charity does, only the yellow top banner does.",
+   "Seasonal gift framing: the homepage is a holiday campaign page, not a standing homepage.",
+   "Price points as impact ($40 one person, $240 a family, $10,000 a community) used as the main product description.",
+   "Proof framing: GPS coordinates and photos of each project offered as evidence in place of numbers.",
+   "Giving-model claim '100% of your donation' repeated in body and footer; I coded it as financials (expense split) only."
   ],
   "coder_b": [
-   "The whole homepage is a holiday campaign styled as a luxury-goods advert ('The perfect gift', 'Irreplaceable / Lasting / Iconic / Timeless', 'Fine gifts come with a certificate'): consumer-gift framing the codebook has no code for.",
-   "A proof-of-impact promise is central: every funded project 'comes with proof: GPS coordinates and photos', i.e. donor-facing traceability rather than outcome evidence.",
-   "The '100% model' (private donors cover overhead) is repeated in the body, the footer and a menu link; it is coded under claim_money and financials, but it is really an overhead-separation promise.",
-   "A price ladder ($40 one person, $240 a family, $10,000 a community) translates gifts into units of reach.",
-   "The hero video shows affluent models (donor stand-ins), not people served or workers; hero_subject has no category for donors or models, so I coded objects (the gift). Water carriers appear only lower down, unnamed.",
-   "Judgement calls: ask_action rests on the 'TAKE ACTION' menu label (include rule), though that menu leads to giving options; says_where is false, though one image's alt text says 'African woman'."
+   "The whole homepage is one seasonal campaign that parodies luxury gift advertising (a jewellery-store video, 'Irreplaceable / Lasting / Iconic / Timeless' tabs), with almost no standing description of the organisation.",
+   "Proof of delivery is a core promise ('Give clean water. Get proof.'): GPS coordinates and photos for every funded project. That is project-level accountability, which no code captures.",
+   "The 100% model (private donors cover overhead) appears both in the body and in the footer, framed as a trust signal more than as financial disclosure.",
+   "A unit-price ladder ($40 one person, $240 a family, $10,000 a community) makes the ask concrete.",
+   "The 'Take Action' menu and footer column hold only giving options, so it was not coded as an advocacy ask.",
+   "The problem figure '696 million people' is framed as a wish list rather than as a crisis statistic."
   ]
  },
  "models": {
-  "coder_a": "Claude Sonnet",
+  "coder_a": "claude-sonnet-5-5",
   "coder_b": "Claude Opus"
  }
 }

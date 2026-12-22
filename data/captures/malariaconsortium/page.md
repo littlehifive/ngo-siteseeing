@@ -6,7 +6,7 @@
 - meta description: With 20 years of experience, Malaria Consortium is creating a world where equitable access to healthcare empowers people and enables communities to thrive.
 - html lang: en
 - page height: 6710 px (first screen is y < 900)
-- captured: 2026-12-21T20:10:21+00:00
+- captured: 2026-12-22T00:13:50+00:00
 - 19 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/malariaconsortium/seg/)

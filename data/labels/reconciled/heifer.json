@@ -2,30 +2,21 @@
  "site_id": "heifer",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b35 says it works alongside farmers to build sustainable businesses."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b45-b46 say it partners with smallholder farmers and offers tools, training and resources to build sustainable businesses."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
-    "type": "text",
-    "evidence": [
-     {
-      "ref": "b14",
-      "quote": "THE PERFECT GIFT",
-      "valid": true,
-      "kind": "text",
-      "y": 402,
-      "box": {
-       "x": 80,
-       "y": 402,
-       "w": 575,
-       "h": 61
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "THE PERFECT GIFT",
-    "value_supported": true
-   },
-   "coder_b": {
     "type": "text",
     "evidence": [
      {
@@ -60,8 +51,33 @@
     "value": "THE PERFECT GIFT FOR SOMEONE WHO HAS EVERYTHING",
     "value_supported": true
    },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "THE PERFECT GIFT FOR SOMEONE WHO HAS EVERYTHING",
+      "span": [
+       "b14",
+       "b15"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 402,
+      "box": {
+       "x": 80,
+       "y": 402,
+       "w": 618,
+       "h": 181
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "THE PERFECT GIFT FOR SOMEONE WHO HAS EVERYTHING",
+    "value_supported": true
+   },
    "status": "agreed",
-   "value": "THE PERFECT GIFT"
+   "value": "THE PERFECT GIFT FOR SOMEONE WHO HAS EVERYTHING"
   },
   "says_who": {
    "coder_a": {
@@ -69,7 +85,7 @@
     "evidence": [
      {
       "ref": "b45",
-      "quote": "smallholder farmers",
+      "quote": "smallholder farmers – especially women farmers",
       "valid": true,
       "kind": "text",
       "y": 2161,
@@ -104,7 +120,7 @@
      },
      {
       "ref": "b45",
-      "quote": "We partner with smallholder farmers – especially women farmers",
+      "quote": "smallholder farmers – especially women farmers",
       "valid": true,
       "kind": "text",
       "y": 2161,
@@ -165,7 +181,7 @@
     "evidence": [
      {
       "ref": "b16",
-      "quote": "Give a flock of chicks, a goat, or honeybees in their honor.",
+      "quote": "Give a flock of chicks, a goat, or honeybees in their honor. It does not take up space, and it helps a family build a lasting livelihood.",
       "valid": true,
       "kind": "text",
       "y": 645,
@@ -202,53 +218,24 @@
   "says_where": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b66",
-      "quote": "Oaxaca, Mexico",
-      "valid": true,
-      "kind": "text",
-      "y": 3044,
-      "box": {
-       "x": 1390,
-       "y": 3044,
-       "w": 380,
-       "h": 55
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i7",
-      "note": "news card photo, alt text 'Farmer Milexi Rodríguez in Olanchito, Honduras.'",
+      "ref": "l41",
+      "quote": "Heifer USA",
       "valid": true,
-      "kind": "image",
-      "y": 2752,
+      "kind": "link",
+      "y": 5204,
       "box": {
-       "x": 80,
-       "y": 2752,
-       "w": 407,
-       "h": 271
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b66",
-      "quote": "Young Coffee Farmers Cultivate Entrepreneurship in Oaxaca, Mexico",
-      "valid": true,
-      "kind": "text",
-      "y": 3044,
-      "box": {
-       "x": 1390,
-       "y": 3044,
-       "w": 380,
-       "h": 55
+       "x": 736,
+       "y": 5204,
+       "w": 76,
+       "h": 18
       },
       "position": "lower"
      }
@@ -256,9 +243,7 @@
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "mission_statement": {
    "coder_a": {
@@ -312,6 +297,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b14",
+      "quote": "THE PERFECT GIFT",
+      "valid": true,
+      "kind": "text",
+      "y": 402,
+      "box": {
+       "x": 80,
+       "y": 402,
+       "w": 575,
+       "h": 61
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b18",
       "quote": "EVERY DONATION MATCHED 5X FOR A LIMITED TIME",
       "valid": true,
@@ -324,20 +323,6 @@
        "h": 19
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "donation widget with amounts and Donate button on right of hero",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "ask"
@@ -347,15 +332,19 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "THE PERFECT GIFT",
+      "quote": "THE PERFECT GIFT FOR SOMEONE WHO HAS EVERYTHING",
+      "span": [
+       "b14",
+       "b15"
+      ],
       "valid": true,
       "kind": "text",
       "y": 402,
       "box": {
        "x": 80,
        "y": 402,
-       "w": 575,
-       "h": 61
+       "w": 618,
+       "h": 181
       },
       "position": "first_screen"
      },
@@ -396,42 +385,6 @@
        "h": 38
       },
       "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower",
-    "value": "59.8 million Households assisted since Heifer began in 1944"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b48",
-      "quote": "59.8 million",
-      "valid": true,
-      "kind": "text",
-      "y": 2099,
-      "box": {
-       "x": 804,
-       "y": 2099,
-       "w": 195,
-       "h": 42
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b49",
-      "quote": "Households assisted since Heifer began in 1944",
-      "valid": true,
-      "kind": "text",
-      "y": 2157,
-      "box": {
-       "x": 788,
-       "y": 2157,
-       "w": 229,
-       "h": 38
-      },
-      "position": "lower"
      },
      {
       "ref": "b53",
@@ -450,12 +403,56 @@
     ],
     "present": true,
     "position": "lower",
+    "value": "59.8 million households assisted since Heifer began in 1944"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b48",
+      "quote": "59.8 million Households assisted",
+      "span": [
+       "b48",
+       "b49"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2099,
+      "box": {
+       "x": 788,
+       "y": 2099,
+       "w": 229,
+       "h": 96
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b52",
+      "quote": "2.9 million Active participants in Heifer programs",
+      "span": [
+       "b52",
+       "b53"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2131,
+      "box": {
+       "x": 1121,
+       "y": 2131,
+       "w": 194,
+       "h": 96
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower",
     "value": "59.8 million Households assisted since Heifer began in 1944"
    },
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "59.8 million Households assisted since Heifer began in 1944"
+   "value": "59.8 million households assisted since Heifer began in 1944"
   },
   "claim_places": {
    "coder_a": {
@@ -494,20 +491,6 @@
        "y": 2351,
        "w": 197,
        "h": 42
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b51",
-      "quote": "with projects across four continents",
-      "valid": true,
-      "kind": "text",
-      "y": 2409,
-      "box": {
-       "x": 780,
-       "y": 2409,
-       "w": 244,
-       "h": 38
       },
       "position": "lower"
      }
@@ -577,26 +560,13 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b75",
-      "quote": "All gifts given will be 5X matched until the match limit of $1,700,000 is met.",
-      "valid": true,
-      "kind": "text",
-      "y": 4676,
-      "box": {
-       "x": 270,
-       "y": 4676,
-       "w": 895,
-       "h": 90
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
@@ -665,19 +635,53 @@
   "ev_activity_numbers": {
    "coder_a": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b55",
+      "quote": "People trained by Heifer since 2012, 64% women",
+      "valid": true,
+      "kind": "text",
+      "y": 2361,
+      "box": {
+       "x": 1113,
+       "y": 2361,
+       "w": 210,
+       "h": 38
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [],
-    "present": false,
-    "position": "absent"
+    "evidence": [
+     {
+      "ref": "b54",
+      "quote": "10+ million People trained by Heifer since 2012",
+      "span": [
+       "b54",
+       "b55"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 2303,
+      "box": {
+       "x": 1113,
+       "y": 2303,
+       "w": 210,
+       "h": 96
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
    },
    "status": "agreed",
-   "present": false,
-   "position": "absent"
+   "present": true,
+   "position": "lower"
   },
   "ev_outcome_numbers": {
    "coder_a": {
@@ -736,7 +740,7 @@
     "evidence": [
      {
       "ref": "b38",
-      "quote": "Heifer International has earned a top rating from Charity Navigator",
+      "quote": "top rating from Charity Navigator",
       "valid": true,
       "kind": "text",
       "y": 1533,
@@ -750,7 +754,7 @@
      },
      {
       "ref": "i15",
-      "note": "Charity Navigator four star badge in lower page row with BBB, Hilton Prize, Candid seals",
+      "note": "Charity Navigator four star badge",
       "valid": true,
       "kind": "image",
       "y": 4425,
@@ -758,6 +762,20 @@
        "x": 942,
        "y": 4425,
        "w": 80,
+       "h": 80
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i14",
+      "note": "Conrad N. Hilton Humanitarian Prize logo",
+      "valid": true,
+      "kind": "image",
+      "y": 4425,
+      "box": {
+       "x": 544,
+       "y": 4425,
+       "w": 341,
        "h": 80
       },
       "position": "lower"
@@ -769,20 +787,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "i5",
-      "note": "card image with BBB Accredited Charity and Charity Navigator four-star badges overlaid",
-      "valid": true,
-      "kind": "image",
-      "y": 1198,
-      "box": {
-       "x": 537,
-       "y": 1198,
-       "w": 367,
-       "h": 244
-      },
-      "position": "lower"
-     },
      {
       "ref": "b38",
       "quote": "Heifer International has earned a top rating from Charity Navigator",
@@ -799,7 +803,7 @@
      },
      {
       "ref": "i14",
-      "note": "Conrad N. Hilton Humanitarian Prize logo in a row of seals with BBB, Charity Navigator and Candid",
+      "note": "Conrad N. Hilton Humanitarian Prize lockup in the seal row",
       "valid": true,
       "kind": "image",
       "y": 4425,
@@ -807,6 +811,20 @@
        "x": 544,
        "y": 4425,
        "w": 341,
+       "h": 80
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i15",
+      "note": "Charity Navigator four-star rating badge",
+      "valid": true,
+      "kind": "image",
+      "y": 4425,
+      "box": {
+       "x": 942,
+       "y": 4425,
+       "w": 80,
        "h": 80
       },
       "position": "lower"
@@ -858,30 +876,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l11",
-      "quote": "DONATE",
+      "ref": "b32",
+      "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 118,
+      "kind": "text",
+      "y": 810,
       "box": {
-       "x": 1042,
-       "y": 118,
-       "w": 124,
-       "h": 42
+       "x": 1019,
+       "y": 810,
+       "w": 82,
+       "h": 19
       },
       "position": "first_screen"
      },
      {
-      "ref": "l18",
-      "quote": "DONATE",
+      "ref": "b11",
+      "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 789,
+      "kind": "text",
+      "y": 130,
       "box": {
-       "x": 881,
-       "y": 789,
-       "w": 382,
-       "h": 62
+       "x": 1069,
+       "y": 130,
+       "w": 70,
+       "h": 18
       },
       "position": "first_screen"
      }
@@ -893,20 +911,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b1",
-      "quote": "5X Your Impact",
-      "valid": true,
-      "kind": "text",
-      "y": 13,
-      "box": {
-       "x": 656,
-       "y": 13,
-       "w": 128,
-       "h": 15
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l11",
       "quote": "DONATE",
       "valid": true,
@@ -931,6 +935,20 @@
        "y": 789,
        "w": 382,
        "h": 62
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "EVERY DONATION MATCHED 5X FOR A LIMITED TIME",
+      "valid": true,
+      "kind": "text",
+      "y": 833,
+      "box": {
+       "x": 80,
+       "y": 833,
+       "w": 506,
+       "h": 19
       },
       "position": "first_screen"
      }
@@ -945,49 +963,19 @@
   "ask_action": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l9",
-      "quote": "Take Action",
-      "valid": true,
-      "kind": "link",
-      "y": 126,
-      "box": {
-       "x": 729,
-       "y": 126,
-       "w": 109,
-       "h": 24
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l9",
-      "quote": "Take Action",
-      "valid": true,
-      "kind": "link",
-      "y": 126,
-      "box": {
-       "x": 729,
-       "y": 126,
-       "w": 109,
-       "h": 24
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "ask_volunteer": {
    "coder_a": {
@@ -1044,6 +1032,20 @@
        "h": 37
       },
       "position": "lower"
+     },
+     {
+      "ref": "l30",
+      "quote": "JOIN",
+      "valid": true,
+      "kind": "link",
+      "y": 4974,
+      "box": {
+       "x": 1237,
+       "y": 4974,
+       "w": 123,
+       "h": 74
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1072,16 +1074,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "s0",
-      "note": "large Donate button in gift widget on the right of the hero",
+      "ref": "l13",
+      "quote": "SHOP THE GIFT CATALOG",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "link",
+      "y": 758,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
+       "x": 80,
+       "y": 758,
+       "w": 297,
+       "h": 48
       },
       "position": "first_screen"
      }
@@ -1103,20 +1105,6 @@
        "y": 789,
        "w": 382,
        "h": 62
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "large dark-teal DONATE button at the bottom of the donation form on the right; lighter 'SHOP THE GIFT CATALOG' button under the headline",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1153,6 +1141,20 @@
     "type": "category",
     "evidence": [
      {
+      "ref": "b16",
+      "quote": "Give a flock of chicks, a goat, or honeybees in their honor.",
+      "valid": true,
+      "kind": "text",
+      "y": 645,
+      "box": {
+       "x": 80,
+       "y": 645,
+       "w": 614,
+       "h": 78
+      },
+      "position": "first_screen"
+     },
+     {
       "ref": "b20",
       "quote": "Your Gift Matched 5X",
       "valid": true,
@@ -1163,20 +1165,6 @@
        "y": 300,
        "w": 184,
        "h": 15
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b17",
-      "quote": "SHOP THE GIFT CATALOG",
-      "valid": true,
-      "kind": "text",
-      "y": 772,
-      "box": {
-       "x": 107,
-       "y": 772,
-       "w": 243,
-       "h": 19
       },
       "position": "first_screen"
      }
@@ -1238,13 +1226,13 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b63",
+      "ref": "b66",
       "quote": "2026 Annual Report Highlights",
       "valid": true,
       "kind": "text",
       "y": 3044,
       "box": {
-       "x": 953,
+       "x": 1390,
        "y": 3044,
        "w": 323,
        "h": 27
@@ -1257,28 +1245,11 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b63",
-      "quote": "2026 Annual Report Highlights",
-      "valid": true,
-      "kind": "text",
-      "y": 3044,
-      "box": {
-       "x": 953,
-       "y": 3044,
-       "w": 323,
-       "h": 27
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "leadership": {
    "coder_a": {
@@ -1289,54 +1260,27 @@
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i4",
-      "note": "video thumbnail of a Heifer staff member (alt: 'Heifer staff member Leslie explains what the organization does')",
-      "valid": true,
-      "kind": "image",
-      "y": 1198,
-      "box": {
-       "x": 100,
-       "y": 1198,
-       "w": 367,
-       "h": 244
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "alt text names 'Heifer CEO Surita Sandosham' receiving a shawl",
-      "valid": true,
-      "kind": "image",
-      "y": 1198,
-      "box": {
-       "x": 537,
-       "y": 1198,
-       "w": 367,
-       "h": 244
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
   },
   "hero_media": {
    "coder_a": {
     "type": "category",
     "evidence": [
      {
-      "ref": "i3",
-      "note": "full-bleed photo of a smiling woman holding a chicken, behind the text and donation widget",
+      "ref": "s0",
+      "note": "full-bleed photo of a smiling woman holding a chicken, with a donation form panel over the right 40%",
       "valid": true,
-      "kind": "image",
-      "y": 200,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 200,
+       "y": 0,
        "w": 1440,
        "h": 900
       },
@@ -1350,7 +1294,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "full-width photo of a young woman holding a chicken, behind the headline and donation form",
+      "note": "full-bleed photo of a young woman in a pink headscarf holding a chicken, behind the headline on the left and the donation form on the right",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1374,7 +1318,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "A woman stands with her chicken on her farm",
+      "note": "woman stands with her chicken on her farm",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1394,7 +1338,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "alt 'A woman stands with her chicken on her farm.'",
+      "note": "smiling young woman holding a white chicken outside a thatched building",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1418,7 +1362,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "woman with a chicken in hero photo",
+      "note": "woman holding a chicken",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1439,7 +1383,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "hero photo of a young woman holding a chicken",
+      "note": "young woman holding a chicken in the hero",
       "valid": true,
       "kind": "image",
       "y": 200,
@@ -1450,6 +1394,34 @@
        "h": 900
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i7",
+      "note": "man with a motorbike and a dog in a yard",
+      "valid": true,
+      "kind": "image",
+      "y": 2752,
+      "box": {
+       "x": 80,
+       "y": 2752,
+       "w": 407,
+       "h": 271
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i12",
+      "note": "woman in a green dress smiling",
+      "valid": true,
+      "kind": "image",
+      "y": 3684,
+      "box": {
+       "x": 560,
+       "y": 3684,
+       "w": 320,
+       "h": 480
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -1470,13 +1442,13 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i8",
-      "note": "news card shows a greeting card with a family photo including a small child",
+      "ref": "i9",
+      "note": "greeting card held open; the card's photo shows a family with a young child on the left",
       "valid": true,
       "kind": "image",
       "y": 2752,
       "box": {
-       "x": 517,
+       "x": 953,
        "y": 2752,
        "w": 407,
        "h": 271
@@ -1509,19 +1481,19 @@
  },
  "observations": {
   "coder_a": [
-   "First screen is a holiday gift-giving campaign (gift catalog, free card, 5X match) with an embedded donation form; the organisation's actual work is described only below the fold. Headline is split across two blocks (b14 'THE PERFECT GIFT' / b15 'FOR SOMEONE WHO HAS EVERYTHING'); only b14 recorded.",
-   "An embedded donation widget (amounts, one-time/monthly toggle, DAF Pay) sits in the hero rather than a plain button.",
-   "Gifts are framed as presents for third parties (gift catalog of chicks, goats, bees) which is a transactional giving frame not in the codebook.",
-   "A row of accreditation seals (BBB, Hilton Prize, Charity Navigator, Candid) appears twice, above the footer and in the footer.",
-   "Match offer (5X, $1,700,000 limit) is a time-limited urgency device; I did not count it as claim_money."
+   "The hero is a holiday gift-giving campaign: a live donation form (amount buttons, one-time/monthly toggle, DAF pay) sits embedded over the photo, with a top banner '5X Your Impact'.",
+   "Gift Catalog (donating a goat, chicks, honeybees in someone's honour) is a main nav item and a first-screen button; gift-as-donation is the framing.",
+   "A match offer with fine print (5X match until $1.7M) is repeated near the foot.",
+   "A row of trust seals (BBB, Charity Navigator, Candid silver, Hilton Prize) sits mid-page and again in the footer.",
+   "A teenager reading a card appears in a blog thumbnail; not counted as a child."
   ],
   "coder_b": [
-   "The first screen is dominated by a seasonal gift-catalog campaign plus an embedded multi-step donation form with suggested amounts and a 5X match; the hero headline is commercial gift language ('perfect gift for someone who has everything') rather than mission language.",
-   "Matching appeals recur at four levels (top banner, form header, hero tagline, fine-print match terms with a $1.7M cap); claim_money was coded true on the match cap, which is a fundraising figure rather than budget or spending.",
-   "A three-card row near the top (explainer video, charity ratings, holiday gift guide) puts a ratings pitch second only to the hero; seals are repeated in a mid-page row and again in the footer.",
-   "'Take Action' is a main-menu label but on this site leads to giving and partnering rather than advocacy; coded ask_action true on the label alone.",
-   "outcome_claim rests on 'it helps a family build a lasting livelihood', a soft 'helps X do Y' phrasing that sits between activity description and outcome.",
-   "Leadership is only visible through image alt text (CEO and a staff spokesperson are pictured but not captioned on the page); there is no team or leadership link."
+   "Holiday gift-catalogue framing dominates: the hero sells symbolic gifts of livestock 'in their honor' with a free card, plus a monthly-donor free gift (a hat); tribute and gift-in-honour giving is not captured by any code.",
+   "A full donation form with preset amounts ($625, $280, $175, $75) and a 5X match is built into the first screen, and a match-terms note sits low on the page ($1,700,000 limit).",
+   "A wall of trust seals (BBB Accredited Charity, Hilton Prize, Charity Navigator, Candid Silver, InterAction member standards) appears twice, mid-page and in the footer.",
+   "'Take Action' (nav) has a footer submenu of only Get Involved, Give and Partner with Heifer, so I did not count it as ask_action; the codebook's 'all about giving' test is hard to apply when a partnership item is included.",
+   "The news carousel's fourth card ('2026 Annual Report Highlights') is cut off at the right edge with only '2026' visible, so I did not count it for annual_report.",
+   "children_pictured rests on a small photo printed on a greeting card (i9); the 'daughter' in i8 looks like a teenager."
   ]
  },
  "models": {

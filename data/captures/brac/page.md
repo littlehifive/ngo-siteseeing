@@ -6,7 +6,7 @@
 - meta description: BRAC is a global development organisation from Bangladesh, reaching 145M+ people to fight poverty, support education, health and social equality.
 - html lang: en
 - page height: 5687 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:37+00:00
+- captured: 2026-12-22T00:15:27+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/brac/seg/)

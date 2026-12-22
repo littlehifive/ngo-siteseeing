@@ -1,127 +1,51 @@
 {
   "site_id": "camfed",
   "coder": "coder_b",
-  "model": "Claude Opus",
-  "codebook_version": "0.1",
+  "model": "claude-opus-5-5",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Programme-delivery NGO: b34 says it has supported 9.3 million children to go to school in six African countries, and the footer lists registered charities."},
   "codes": {
-    "headline": {"value": "Supporting girls to learn, thrive and lead change", "evidence": [
-      {"ref": "b15", "quote": "Supporting girls to learn, thrive and lead change"}
-    ]},
-    "says_who": {"present": true, "evidence": [
-      {"ref": "b15", "quote": "Supporting girls to learn"},
-      {"ref": "b16", "quote": "the most vulnerable girls and young women"},
-      {"ref": "b50", "quote": "supporting girls in rural communities in Africa"}
-    ]},
-    "says_what": {"present": true, "evidence": [
-      {"ref": "b34", "quote": "we had already supported 9.3 million children to go to school"},
-      {"ref": "b50", "quote": "grassroots-led model supporting girls in rural communities in Africa to go to school"}
-    ]},
-    "says_where": {"present": true, "evidence": [
-      {"ref": "b16", "quote": "for their communities, and for Africa"},
-      {"ref": "b34", "quote": "in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe"}
-    ]},
-    "mission_statement": {"present": true, "evidence": [
-      {"ref": "b59", "quote": "accelerated progress toward our goal of supporting 8 million girls this decade"}
-    ]},
-    "lead_frame": {"value": "solution", "evidence": [
-      {"ref": "b15", "quote": "Supporting girls to learn, thrive and lead change"},
-      {"ref": "b16", "quote": "CAMFED catalyzes the power of the most vulnerable girls and young women"}
-    ]},
-    "claim_reach": {"present": true, "value": "supported 9.3 million children to go to school in Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe, including 2.9 million girls at secondary school", "evidence": [
-      {"ref": "b34", "quote": "we had already supported 9.3 million children to go to school"},
-      {"ref": "b33", "quote": "9.3M"}
-    ]},
-    "claim_places": {"present": false, "value": null, "evidence": []},
-    "claim_age": {"present": true, "evidence": [
-      {"ref": "b34", "quote": "Between 1993 and 2025"}
-    ]},
-    "claim_money": {"present": true, "evidence": [
-      {"ref": "b115", "quote": "Over 90% of every dollar CAMFED spends goes to our programs."}
-    ]},
-    "claim_org_people": {"present": true, "evidence": [
-      {"ref": "b36", "quote": "is 355,303 strong and counting"},
-      {"ref": "b35", "quote": "355K"}
-    ]},
-    "outcome_claim": {"present": true, "evidence": [
-      {"ref": "b38", "quote": "girls supported by CAMFED are three times less likely to drop out of school"},
-      {"ref": "b40", "quote": "Learning outcomes among girls supported by CAMFED have significantly improved"}
-    ]},
+    "headline": {"value": "Supporting girls to learn, thrive and lead change", "evidence": [{"ref": "b15", "quote": "Supporting girls to learn, thrive and lead change"}]},
+    "says_who": {"present": true, "evidence": [{"ref": "b16", "quote": "the most vulnerable girls and young women"}, {"ref": "b50", "quote": "supporting girls in rural communities in Africa"}]},
+    "says_what": {"present": true, "evidence": [{"ref": "b34", "quote": "we had already supported 9.3 million children to go to school"}, {"ref": "b24", "quote": "When women gain access to skills training, resources and opportunities to grow rural enterprises"}]},
+    "says_where": {"present": true, "evidence": [{"ref": "b16", "quote": "for Africa"}, {"ref": "b34", "quote": "Ghana, Kenya, Tanzania, Malawi, Zambia and Zimbabwe"}]},
+    "mission_statement": {"present": true, "evidence": [{"ref": "b59", "quote": "our goal of supporting 8 million girls this decade"}]},
+    "lead_frame": {"value": "solution", "evidence": [{"ref": "b15", "quote": "Supporting girls to learn, thrive and lead change"}, {"ref": "b16", "quote": "CAMFED catalyzes the power of the most vulnerable girls and young women"}]},
+    "claim_reach": {"present": true, "value": "supported 9.3 million children to go to school", "evidence": [{"ref": "b34", "quote": "we had already supported 9.3 million children to go to school"}, {"ref": "b33", "quote": "9.3M"}]},
+    "claim_places": {"present": false, "evidence": []},
+    "claim_age": {"present": true, "evidence": [{"ref": "b34", "quote": "Between 1993 and 2025"}]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": true, "evidence": [{"ref": "b36", "quote": "our powerful network of women leaders educated with CAMFED support - is 355,303 strong"}]},
+    "outcome_claim": {"present": true, "evidence": [{"ref": "b38", "quote": "girls supported by CAMFED are three times less likely to drop out of school"}, {"ref": "b40", "quote": "Learning outcomes among girls supported by CAMFED have significantly improved"}]},
     "ev_story": {"present": false, "evidence": []},
     "ev_activity_numbers": {"present": false, "evidence": []},
-    "ev_outcome_numbers": {"present": true, "evidence": [
-      {"ref": "b38", "quote": "three times less likely to drop out of school"},
-      {"ref": "b40", "quote": "95% say they are better able to shape their life goals"}
-    ]},
-    "ev_external": {"present": true, "evidence": [
-      {"ref": "b38", "quote": "Evidence shows that girls supported by CAMFED are three times less likely to drop out of school"}
-    ]},
+    "ev_outcome_numbers": {"present": true, "evidence": [{"ref": "b38", "quote": "three times less likely to drop out of school"}, {"ref": "b40", "quote": "95% say they are better able to shape their life goals"}]},
+    "ev_external": {"present": false, "evidence": []},
     "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [
-      {"ref": "b46", "quote": "CAMFED and CEO Angeline Murimirwa awarded 2026 Seoul Peace Prize"},
-      {"ref": "l61", "quote": "Charity Navigator Four-Star Rating"},
-      {"ref": "l62", "quote": "GuideStar Profile"}
-    ]},
-    "press": {"present": true, "evidence": [
-      {"ref": "b43", "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”"},
-      {"ref": "l20", "quote": "Nicholas Kristof of The New York Times calls a “perpetual motion machine”"}
-    ]},
-    "endorsement": {"present": true, "evidence": [
-      {"ref": "b43", "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”"}
-    ]},
-    "donate_ask": {"present": true, "evidence": [
-      {"ref": "l13", "quote": "Donate"},
-      {"ref": "l66", "quote": "Yes, I’ll spark change today!"},
-      {"ref": "l19", "quote": "Spark change by donating today"}
-    ]},
+    "ratings_awards": {"present": true, "evidence": [{"ref": "b46", "quote": "CAMFED and CEO Angeline Murimirwa awarded 2026 Seoul Peace Prize"}, {"ref": "i20", "note": "Charity Navigator Four-Star Rating badge in the footer"}, {"ref": "i21", "note": "Candid/GuideStar Platinum transparency seal in the footer"}]},
+    "press": {"present": true, "evidence": [{"ref": "b43", "quote": "what Nicholas Kristof of The New York Times calls a “perpetual motion machine”"}]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [{"ref": "l13", "quote": "Donate"}, {"ref": "l66", "quote": "Yes, I’ll spark change today!"}, {"ref": "l19", "quote": "Spark change by donating today"}]},
     "ask_action": {"present": false, "evidence": []},
     "ask_volunteer": {"present": false, "evidence": []},
-    "ask_newsletter": {"present": true, "evidence": [
-      {"ref": "b98", "quote": "Subscribe to our newsletter"},
-      {"ref": "l46", "quote": "Sign up now"}
-    ]},
-    "primary_cta": {"value": "donate", "label": "Donate", "evidence": [
-      {"ref": "l13", "quote": "Donate"},
-      {"ref": "s0", "note": "large dark-orange 'Donate' button at the top right of the header; an end-of-year appeal pop-up with 'Yes, I'll spark change today!' sits at the lower right"}
-    ]},
-    "primary_audience": {"value": "donors", "evidence": [
-      {"ref": "b29", "quote": "Your support can help keep girls learning and leading."},
-      {"ref": "b64", "quote": "Thank you to our generous recent donors"}
-    ]},
-    "financials": {"present": true, "evidence": [
-      {"ref": "b115", "quote": "Over 90% of every dollar CAMFED spends goes to our programs."},
-      {"ref": "l60", "quote": "See how we do this."}
-    ]},
-    "annual_report": {"present": true, "evidence": [
-      {"ref": "b58", "quote": "CAMFED Annual Review 2025"}
-    ]},
-    "leadership": {"present": true, "evidence": [
-      {"ref": "b46", "quote": "CEO Angeline Murimirwa"},
-      {"ref": "i10", "note": "photo of CEO Angeline Murimirwa at the Seoul Peace Prize award ceremony"}
-    ]},
-    "hero_media": {"value": "photo", "evidence": [
-      {"ref": "i2", "note": "large hero photo of smiling schoolgirls, centre and right; an appeal pop-up overlaps the lower right corner"}
-    ]},
-    "hero_subject": {"value": "people_served", "evidence": [
-      {"ref": "i2", "note": "group of schoolgirls in uniform hugging and laughing, one holding books"}
-    ]},
-    "people_pictured": {"present": true, "evidence": [
-      {"ref": "i2", "note": "hero photo of schoolgirls in uniform"},
-      {"ref": "i24", "note": "pop-up photo of a girl in school uniform with arms outstretched"},
-      {"ref": "i8", "note": "students in a classroom"}
-    ]},
-    "children_pictured": {"present": true, "evidence": [
-      {"ref": "i24", "note": "pop-up photo: a girl in school uniform who appears to be a young teenager"},
-      {"ref": "i2", "note": "hero schoolgirls who appear to be young adolescents"},
-      {"ref": "i8", "note": "young boy in a blue sweater smiling at his desk, clearly a child"}
-    ]},
+    "ask_newsletter": {"present": true, "evidence": [{"ref": "b98", "quote": "Subscribe to our newsletter"}, {"ref": "l46", "quote": "Sign up now"}]},
+    "primary_cta": {"value": "learn", "label": "What we do", "evidence": [{"ref": "l14", "quote": "What we do"}, {"ref": "s0", "note": "red 'What we do' button in the hero text panel, left; the donation pop-up bottom right covers well under half the screen"}]},
+    "primary_audience": {"value": "donors", "evidence": [{"ref": "b27", "quote": "End of Year Appeal 2026"}, {"ref": "b64", "quote": "Thank you to our generous recent donors"}]},
+    "financials": {"present": true, "evidence": [{"ref": "b115", "quote": "Over 90% of every dollar CAMFED spends goes to our programs."}, {"ref": "l60", "quote": "See how we do this."}]},
+    "annual_report": {"present": true, "evidence": [{"ref": "b58", "quote": "CAMFED Annual Review 2025"}]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [{"ref": "i2", "note": "large photo of smiling schoolgirls in uniform hugging, filling the centre and right of the hero"}]},
+    "hero_subject": {"value": "people_served", "evidence": [{"ref": "i2", "note": "four schoolgirls in uniform, one holding schoolbooks, presented as girls CAMFED supports"}]},
+    "people_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "schoolgirls in uniform"}, {"ref": "i24", "note": "pop-up photo of a girl in school uniform with arms outstretched"}]},
+    "children_pictured": {"present": true, "evidence": [{"ref": "i8", "note": "young boy in a blue sweater smiling at a classroom desk, appears under 13"}, {"ref": "i9", "note": "multiplier-effect graphic of circular portraits, including young children"}]},
     "beneficiary_voice": {"present": false, "evidence": []}
   },
   "observations": [
-    "An end-of-year appeal pop-up ('Spark Change Today') covers the lower right of the first screen and repeats as a full section lower down: a time-bound seasonal appeal layered over an otherwise solution-led hero.",
-    "A recent-donors wall lists named individual donors with gift amounts ('Thank you to our generous recent donors'), using social proof among donors.",
-    "The CEO, a former programme participant, is foregrounded repeatedly (Seoul Peace Prize, TIME100 Gala, TED Talk): the leader as the face of the organisation.",
-    "The footer lists registered charity numbers in about 13 jurisdictions alongside rating and regulator badges and an 'Agentic Giving' link aimed at AI agents: compliance and registration as trust signals, plus a new giving channel.",
-    "The 'Multiplier Effect' (alumnae each supporting 3 more girls) is a named theory-of-change device that the codebook has no slot for.",
-    "Judgement calls: ev_external rests on an unattributed 'Evidence shows'; the Kristof NYT quote is coded as both press and endorsement; children_pictured cites first-screen schoolgirls who look about 13 to 15; the CEO's TED Talk was not counted as an individual story."
+    "A 'Thank you to our generous recent donors' wall lists named individual donors with gift amounts, social proof aimed at donors that no code captures.",
+    "CEO Angeline Murimirwa features in three of six news items (Seoul Peace Prize, TIME100 Gala toast, TED Talk), but the codebook excludes leaders named in news teasers, so leadership was coded absent.",
+    "The page is built around a branded model, the 'CAMFED Multiplier Effect' (alumnae each support about 3 more girls), a theory-of-change device with no code of its own.",
+    "'Evidence shows that girls supported by CAMFED are three times less likely to drop out' cites no study or evaluator, so I did not count it as ev_external.",
+    "The footer lists registration numbers for 13 national entities and has a currency selector and an 'Agentic Giving' link to a markdown file meant for AI agents.",
+    "The hero girls and the pop-up girl look like secondary-school teenagers; I coded children_pictured on younger children lower on the page."
   ]
 }

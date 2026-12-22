@@ -5,7 +5,7 @@
 - title: Home | Tostan International
 - html lang: en-US
 - page height: 6231 px (first screen is y < 900)
-- captured: 2026-12-21T20:13:21+00:00
+- captured: 2026-12-22T00:16:03+00:00
 - 79 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/tostan/seg/)

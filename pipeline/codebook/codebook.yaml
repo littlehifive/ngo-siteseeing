@@ -1,4 +1,5 @@
-# Seed codebook for coding NGO homepages.
+# Codebook for coding NGO homepages. Frozen at v1.0 after the 199-site pilot
+# (changes from v0.2: notes/v1.0-changes.md).
 #
 # Code types
 #   presence  present: true/false. Position is computed by the pipeline from the cited evidence.
@@ -7,11 +8,15 @@
 #
 # `links` says what a cited menu or footer link means for a presence code:
 #   one_click  a link labelled with this topic means the signal is one click away, not on the homepage
-#   on_page    the link itself is the signal (for example, a "Donate" button is the ask)
+#   on_page    the link itself is the signal (for example, a "Donate" button is the ask). A link to a
+#              page about the topic ("Our partners") is not the signal itself.
 #
 # `value: true` on a presence code asks the coder to also copy the claim text into `value`.
+# On primary_cta it asks for the button text in `label`.
+#
+# `rules` apply to every code. Where a code lists the link labels that count, other labels do not.
 
-version: "0.1"
+version: "1.0"
 first_screen_px: 900
 
 dimensions:
@@ -24,6 +29,100 @@ dimensions:
   design: The hero image
   people: Who is pictured and quoted
 
+# The scope screen. Every label file has scope.in_scope and a one-sentence reason; when in_scope is
+# false it also has scope.excluded_as, one of the values below. Who is in scope is set out in the
+# Scope section of coder_instructions.md. `label` is the plural used on the site.
+scope:
+  excluded_as:
+    - value: foundation
+      label: funders
+      definition: >
+        A grantmaking foundation, a fiscal sponsor or intermediary that administers money for others,
+        or a group whose main work is raising money for other charities.
+    - value: university_school
+      label: universities and schools
+      definition: A university, college, school or group of schools.
+    - value: hospital
+      label: hospitals
+      definition: A hospital or clinic run as a health provider.
+    - value: congregation
+      label: congregations and ministries
+      definition: A religious congregation, or a ministry whose main work is evangelism.
+    - value: think_tank
+      label: think tanks and research bodies
+      definition: A research-only think tank, research publisher or standards body.
+    - value: membership
+      label: membership bodies
+      definition: >
+        A body whose main work serves its own members: professional bodies, trade and sector
+        associations, unions, heads' associations, national umbrella bodies, clubs.
+    - value: government
+      label: government bodies
+      definition: >
+        A government, multilateral or intergovernmental body, or a body attached to one (ministries,
+        UN agencies, development banks, INTOSAI).
+    - value: company
+      label: companies
+      definition: A for-profit company, including a for-profit social enterprise.
+    - value: not_org_site
+      label: addresses that no longer belong to the organisation
+      definition: >
+        Not the organisation's homepage: a lapsed domain now serving a blog, shop or spam, or a parked
+        domain, error page or login wall. A lapsed domain may still show the brand name, so judge by
+        the content.
+    - value: inactive
+      label: archives of closed organisations
+      definition: The archive site of an organisation that has closed, or of a finished project.
+    - value: other
+      label: other kinds of organisation
+      definition: >
+        Anything else out of scope, such as an arts, sports or events body whose main purpose is not
+        social.
+
+rules:
+  - >
+    Code what a visitor sees without interacting. Names, quotes, captions and claims found only in
+    alt text, behind an (i) icon or in a hover caption do not count. Alt text may still help you tell
+    what an image shows. Menu and submenu link labels count as links.
+  - >
+    One figure may count for every code whose definition it meets. "1,540 facilities equipped" is
+    both claim_places and ev_activity_numbers.
+  - >
+    Vague magnitudes with no figure ("millions of farmers", "thousands of families") do not count for
+    any number code.
+  - >
+    Generic menu labels do not count for any code: "Get involved", "How to help", "Join us", "About
+    us", "Who we are", "Learn more", and "Take action" when its target or submenu is all about giving.
+    Check each link's target in the Links list. If a generic menu has a submenu item that names the
+    topic ("Volunteer" under "Get involved"), cite that item.
+  - >
+    Pop-ups and overlays. For presence codes, what a pop-up or banner shows counts and sits on the
+    first screen (a donation pop-up is a donation ask). For headline, take the text from the page
+    behind the pop-up; if no block holds that text, headline is null. For hero_media, hero_subject, lead_frame and primary_cta, code the page behind
+    the pop-up unless the pop-up covers more than half the first screen; then code the pop-up.
+    Cookie banners are never signals.
+  - >
+    Site-wide alert bars and notices above the header ("Winter shutdown", closure or holiday hours)
+    are never the headline, the hero or the lead. They count for presence codes like any banner.
+  - >
+    Text set across several blocks (one word or letter per element, or words run together): copy the
+    whole text into value. A quote may cover up to three adjacent blocks; for longer text, quote the
+    first three.
+  - >
+    Link labels. Where a code lists link labels, a close variant also counts when the link's target
+    confirms the topic ("People" going to /our-team/ for leadership, "Reports & Financials" going to
+    /annual-reports/ for annual_report, "Vision & Values" going to /vision/ for mission_statement). A
+    label that only shares a word with the list does not count.
+  - >
+    Code a button or link by what it does, not only by its label: read its target in Links. "Get
+    involved" going to /donate is a donation ask, and primary_cta donate.
+  - >
+    Text and figures drawn inside an image count when they are legible in a segment (a stats graphic,
+    text burned into a video). Cite the segment and say where the text sits.
+  - >
+    If a segment is blank where Blocks or Images show content, code from Blocks and Images and say so
+    in observations.
+
 codes:
   # ---------------------------------------------------------------- core message
   - id: headline
@@ -33,8 +132,15 @@ codes:
     question: What is the main headline on the first screen?
     definition: >
       The single most prominent piece of text on the first screen, usually the largest type in the
-      hero. Copy it verbatim. Ignore the logo, menu items and cookie or pop-up text. If the first
-      screen has no headline text, use null.
+      hero. Copy it verbatim and cite the block. If it runs over several blocks, copy it whole (see
+      the rule on text across blocks). If it is drawn inside an image and no block holds it, copy the text you read in s0
+      and cite s0 with a note on where it sits. With a carousel, use the slide visible in s0, even
+      if Blocks list another slide first. With a pop-up, use the headline of the page behind it.
+      Ignore the logo, menu items and cookie or pop-up text. A bare section label ("Our mission",
+      "About us", "Latest news") or a stats card is not a headline: take the next most prominent
+      message on the first screen. The organisation's name set as the largest text is the headline
+      when nothing else on the first screen is larger. If the most prominent text is a paragraph,
+      copy its first sentence. If the first screen has no headline text, use null.
 
   - id: says_who
     dimension: core_message
@@ -44,13 +150,22 @@ codes:
     question: Does the homepage say who the organisation serves or works with?
     definition: >
       A specific population is named as the people the organisation serves, works with or
-      speaks for.
+      speaks for. The group must be specific enough to exclude most people: a group with a qualifier
+      (place, condition, situation or livelihood), or a group defined by its situation. For animal and
+      environmental charities, a specific animal group, species or habitat counts. For organisations
+      that serve other organisations, a specific kind of organisation counts.
     include:
-      - '"girls in rural Kenya", "refugees", "smallholder farmers", "children with cleft lips"'
+      - '"girls in rural Rajasthan", "refugees", "smallholder farmers", "children with cleft lips"'
       - '"families living in extreme poverty"'
+      - '"black rhinos", "chalk grassland" (animal and environmental charities)'
+      - '"local civic groups", "grassroots women''s groups" (organisations that serve organisations)'
     exclude:
       - Generic words with no qualifier, such as "people", "communities", "the world", "those in need"
+      - Broad groups with no qualifier, such as "children", "girls", "women", "families", "rural communities"
+      - Age groups alone ("youth", "young people", "older people")
+      - Audiences the organisation addresses or tries to influence (policymakers, investors, an industry)
       - Donors or supporters ("people like you")
+      - People or groups named only in a news teaser, article headline or event listing
 
   - id: says_what
     dimension: core_message
@@ -65,6 +180,7 @@ codes:
       - '"we distribute bed nets", "we investigate and expose human rights abuses"'
     exclude:
       - Abstract aims only ("we fight poverty", "building a better world", "empowering communities")
+      - 'Verbs with abstract objects ("amplifying voices", "strengthening systems", "coordinating frameworks"), unless the means are named'
       - Programme names with no description of the activity
 
   - id: says_where
@@ -77,10 +193,13 @@ codes:
       At least one specific country, region, city or community where the organisation works is named.
     include:
       - '"in Kenya and Uganda", "across South Asia", "Kibera"'
-      - A news item or story about the organisation's work that names a place
+      - A news item or story about the organisation's own work in a place
+      - 'A country in the organisation''s own name or in its programme or office names ("PHASE Nepal", "Oxfam India", "Heifer Kenya")'
     exclude:
       - '"worldwide", "globally" or a country count alone ("in 40 countries"): that is claim_places'
       - Office addresses in the footer
+      - A place that is only an advocacy target, or the venue of an event, conference or ceremony
+      - A country in another body's name
 
   - id: mission_statement
     dimension: core_message
@@ -89,13 +208,19 @@ codes:
     links: one_click
     question: Is there an explicit mission, vision or purpose statement?
     definition: >
-      A sentence framed as the organisation's mission, vision, purpose or belief.
+      A sentence framed as the organisation's mission, vision, purpose, goal or belief by an explicit
+      framing word: mission, vision, purpose, goal, aim, "we exist to", "we believe", "we envision" or
+      "we envisage". A sentence without
+      one of these does not count, however much it reads like a mission.
     include:
-      - '"Our mission is to...", "We exist to...", "Our vision is a world where...", "We believe..."'
-      - A menu or footer link whose label names the mission, vision, values or purpose ("Our mission") (one click away)
+      - '"Our mission is to...", "Our vision is a world where...", "Our goal is to...", "We exist to...", "We believe..."'
+      - A purpose sentence directly under a heading "Our mission", "Our vision", "Our purpose" or "Our aims" (cite both)
+      - 'A menu or footer link labelled "Mission", "Our mission", "Mission and vision", "Mission and values", "Vision", "Our vision", "Vision and values", "Our purpose" or "Our aims" (one click away)'
     exclude:
+      - 'Purpose sentences with no framing word ("We help people survive, recover and rebuild", "To create opportunities to realise human potential")'
+      - 'A bare identity line ("X is a global organisation that...")'
       - A headline or slogan that is not framed as a mission or purpose
-      - Generic "About" or "About us" links: every site has one, so they do not count
+      - '"About", "About us", "Who we are" or "Values" links: they do not name the mission'
 
   - id: lead_frame
     dimension: core_message
@@ -103,23 +228,35 @@ codes:
     type: category
     question: What does the first screen lead with?
     definition: >
-      The dominant framing of the headline and hero together. Pick the single best fit.
+      The dominant framing of the headline and hero together: what the headline asks the reader to
+      take away. Pick the single best fit. The headline decides, not the buttons: a donate button under
+      a name or slogan headline is still identity, and an appeal headline with no button is still ask.
+      An operational notice (closure, holiday hours) is never the lead; code the first message after
+      it. Code the page behind a pop-up unless the pop-up covers more than half the first screen.
     options:
       - value: problem
         label: A problem
-        definition: Describes a need, crisis or injustice ("1 in 3 girls...", "Conflict in Sudan").
+        definition: >
+          The headline states a need, crisis or injustice as its main message ("1 in 3 girls...",
+          "Conflict in Sudan"). Still problem inside a campaign or story, or with a donate button beside it.
       - value: solution
         label: What it does
-        definition: Describes what the organisation does or achieves ("We train...", "Cash works").
+        definition: >
+          Describes what the organisation does or achieves ("We train...", "Cash works"), or offers its
+          own service ("Book a stay", "Find a course").
       - value: ask
         label: An appeal to give or act
-        definition: Leads with a request (donate, sign, join, match your gift).
+        definition: >
+          The headline is an appeal to give or act (donate, sign, join, match your gift), with or
+          without a button. A relief appeal that names a crisis ("Help families in Gaza now") is ask.
       - value: identity
         label: Name or slogan
-        definition: Who the organisation is, its values or a brand slogan, without a concrete problem or activity.
+        definition: >
+          Who the organisation is, its values or a brand slogan, without a concrete problem or activity.
+          A single value word or slogan slide ("Hope") is identity.
       - value: news
         label: News or a campaign
-        definition: A news item, report launch, event or time-bound campaign that is not mainly an ask.
+        definition: A news item, report launch, event or time-bound campaign whose main message is neither a problem nor an ask.
       - value: other
         label: Other
         definition: None of the above, or the first screen has no message.
@@ -134,12 +271,22 @@ codes:
     question: Does the homepage give a number of people reached, served or helped?
     definition: >
       A number of people (or households) the organisation says it has reached, served, helped or
-      supported. Copy the claim text into value.
+      supported: participants, patients, students, recipients. Copy the claim text into value.
     include:
       - '"2.5 million children", "over 1 million farmers", "we have supported 300,000 families"'
+      - '"150,000 patients admitted", "1.2 million women with access to toilets"'
+      - '"5 million lives changed", "improved" or "transformed": a number of lives counts as reach, not as an outcome'
+      - People trained when training them is the main service to them (students, young leaders, course participants)
+      - Visitors to the organisation's own sites (reserves, centres, museums)
     exclude:
       - Numbers about a problem ("700 million people live in extreme poverty")
-      - Counts of things, not people (nets, meals): that is ev_activity_numbers
+      - 'Counts of things, not people (nets, meals): that is ev_activity_numbers'
+      - 'Counts of services ("cases treated", "consultations"): that is ev_activity_numbers'
+      - 'Health workers, teachers or volunteers trained or supported to serve others ("47,500 health workers trained"): that is ev_activity_numbers'
+      - 'Animals rescued, treated or rehomed: that is ev_activity_numbers (claim_reach is about people)'
+      - Media audiences, followers, readers and website visitors
+      - 'A figure whose unit is unclear ("8M community engagement")'
+      - Vague magnitudes with no figure ("millions of farmers")
 
   - id: claim_places
     dimension: scale
@@ -153,6 +300,7 @@ codes:
       the organisation works. Copy the claim text into value.
     include:
       - '"in 70 countries", "1,200 villages", "across 15 states"'
+      - '"1,540 health facilities equipped" (also ev_activity_numbers)'
 
   - id: claim_age
     dimension: scale
@@ -166,6 +314,7 @@ codes:
       - '"since 1972", "for 50 years", "founded in 2009"'
     exclude:
       - Copyright years in the footer
+      - 'A reporting period ("since 2020 we have...") unless it marks the start of the organisation'
 
   - id: claim_money
     dimension: scale
@@ -174,10 +323,15 @@ codes:
     links: on_page
     question: Does the homepage give a money figure about the organisation's scale?
     definition: >
-      A figure for budget, funds raised, money delivered or programme spending.
+      A figure for money the organisation has raised, granted, delivered or spent, or for its budget.
     include:
-      - '"$800 million delivered", "raised $534,249 of $2M goal", "90% of funds go to programmes"'
+      - '"$800 million delivered", "raised $534,249 of $2M goal", "an annual budget of $40 million", "$12M granted"'
     exclude:
+      - 'Expense splits ("86% to programmes", "85 cents of every dollar"): that is financials'
+      - 'Unit costs, returns and benefit totals ("$1 returns $4", "$23B in productivity gains"): ev_outcome_numbers if framed as a result of the work, otherwise nothing'
+      - Match caps ("gifts matched up to $100,000")
+      - 'An appeal target alone ("Help us raise £85,000"); raised-of-target ("£12,400 of £85,000") counts'
+      - A single grant or partnership figure in a news teaser
       - Suggested donation amounts ("Give $50")
       - Prices of items ("$10 buys a net")
 
@@ -188,9 +342,14 @@ codes:
     links: on_page
     question: Does the homepage give a count of staff, volunteers, members, supporters or partners?
     definition: >
-      A count of the organisation's own people or allies.
+      A count of the organisation's own people or allies, including the organisations it serves or
+      supports and an umbrella body's member organisations or communities. claim_places is only for
+      geographic places.
     include:
       - '"10 million supporters", "7,000 staff", "500 partner organisations", "160,000+ donors"'
+      - '"1,548 NGOs we serve", "200 partnerships supported", "the representative body of 100+ communities"'
+    exclude:
+      - 'Health workers or teachers the organisation trains or supports ("12,000 community health workers supported"): that is ev_activity_numbers only'
 
   # ---------------------------------------------------------------- impact
   - id: outcome_claim
@@ -200,11 +359,12 @@ codes:
     links: one_click
     question: Does the homepage assert a change in people's lives as a result of the organisation's work?
     definition: >
-      An outcome (a change in people's lives, conditions or rights) is attributed to the
-      organisation's work, in words or numbers.
+      An outcome (a change in people's lives, conditions or rights, or in the environment or animals
+      the organisation protects) is attributed to the organisation's work, in words or numbers.
     include:
       - '"children are now reading", "incomes rose", "lives saved", "the law was changed after our campaign"'
-      - A menu or footer link labelled "Impact", "Results" or "Our impact" (one click away)
+      - '"210,058 ha protected", "zero rhino poaching" (environmental and animal charities)'
+      - 'A menu or footer link labelled "Impact", "Results", "Our impact", "Our achievements" or "What we''ve achieved" (one click away)'
     exclude:
       - Activity counts alone ("we distributed 1 million nets")
       - Aspirations ("we aim to", "together we can")
@@ -216,11 +376,19 @@ codes:
     links: on_page
     question: Does the homepage tell or link to an individual's story?
     definition: >
-      A named or individually presented person's story or case is shown (text, video or a captioned photo).
+      A named or individually presented person's story or case is shown (text, video or a captioned
+      photo), or a link names one.
     include:
       - '"Meet Amina, who...", "Sabine and her child in Rwanda" with a story or caption'
+      - A link whose label names a person or their story ("Read Grace's story", "Watch Juma's journey")
+      - A named individual's case in an appeal, petition or legal case card ("Free Ahmed")
+      - An unnamed first-person quote that tells what happened to the speaker (a before and after, an event)
+      - For animal charities, a named animal's story
     exclude:
       - Anonymous crowd photos with no individual framing
+      - A short opinion quote from an unnamed person (beneficiary_voice only)
+      - 'Stories about supporters, fundraisers, staff or volunteers: the person must be someone the organisation serves'
+      - 'Generic links: "Stories", "Our stories", "News & stories", "Blog"'
 
   - id: ev_activity_numbers
     dimension: impact
@@ -229,11 +397,16 @@ codes:
     links: on_page
     question: Does the homepage give numbers for activities or outputs?
     definition: >
-      Counts of outputs delivered: things distributed, services given, sessions run.
+      Counts of outputs delivered: things distributed, services given, sessions run, facilities built
+      or equipped, health workers, teachers or volunteers trained or supported to serve others, and
+      animals rescued, treated or rehomed.
     include:
-      - '"1.2 million nets distributed", "4 million meals a day", "30,000 surgeries"'
+      - '"1.2 million nets distributed", "4 million meals a day", "30,000 surgeries", "12,000 cases treated"'
+      - '"2,300 animals rehomed"'
+      - '"47,500 health workers trained", "12,000 community health workers supported", "5,000 teachers trained"'
     exclude:
-      - People reached (claim_reach) and outcomes (ev_outcome_numbers)
+      - People reached or served (claim_reach) and outcomes (ev_outcome_numbers)
+      - Vague magnitudes with no figure
 
   - id: ev_outcome_numbers
     dimension: impact
@@ -242,11 +415,16 @@ codes:
     links: on_page
     question: Does the homepage give a quantified outcome?
     definition: >
-      A number measuring a change in people's lives or conditions.
+      A number measuring a change in people's lives or conditions, or in the environment or animals
+      the organisation protects.
     include:
       - '"reading levels doubled", "28% increase in income", "child deaths fell by 25%", "X lives saved"'
+      - '"210,058 ha protected", "zero rhino poaching"'
+      - 'Returns and benefit totals framed as results of the work ("every $1 returns $4", "$23B in productivity gains")'
     exclude:
       - Activity counts and people reached
+      - 'A number of lives "changed", "improved" or "transformed": that is claim_reach'
+      - Unit costs not framed as a result ("$2 per net")
 
   - id: ev_external
     dimension: impact
@@ -259,10 +437,14 @@ codes:
       research partner assessing the organisation's work.
     include:
       - '"proven in 6 randomized controlled trials", "independent evaluation by IPA", a link to studies'
-      - A menu or footer link labelled "Research", "Evidence" or "Evaluations" (one click away)
+      - A journal named together with a study of the work ("our trial, published in The Lancet")
+      - 'A menu or footer link labelled "Evidence", "Our evidence", "Evaluations", "Independent evaluations", "Research and evaluation" or "Studies" (one click away)'
     exclude:
       - Charity-rating seals and awards (ratings_awards)
       - The organisation's own monitoring numbers without reference to research
+      - 'Links labelled only "Research", "Publications", "Reports", "Resources" or "Learning": they lead to the organisation''s own work'
+      - A journal logo with no study cited (press if shown as coverage)
+      - Teaching case studies, media profiles, and calls for proposals for a future evaluation
 
   # ---------------------------------------------------------------- credibility
   - id: partner_logos
@@ -272,11 +454,15 @@ codes:
     links: on_page
     question: Are funders, partners or institutional supporters shown as a group?
     definition: >
-      A set of logos or names of funders, partners or institutional supporters.
+      A set of logos or names of funders, partners or institutional supporters, shown on the homepage.
     include:
       - A logo wall, a "Our partners" row, a list of funders
+      - One funder logo presented as a supporter ("Funded by" with one logo)
+      - A media outlet shown as a partner or sponsor ("Media partner")
     exclude:
-      - Media logos (press), rating seals (ratings_awards), the organisation's own sub-brands
+      - 'A link to a partners page ("Partners", "Our partners", "Our supporters"): the logos or names must be on the homepage'
+      - Media logos shown as coverage (press), rating seals (ratings_awards), the organisation's own sub-brands
+      - Logos of portfolio or incubated ventures
 
   - id: ratings_awards
     dimension: credibility
@@ -285,10 +471,20 @@ codes:
     links: on_page
     question: Does the homepage show a charity rating, seal or award?
     definition: >
-      A charity-rating seal or score, a transparency seal, or an award won by the organisation.
+      A charity-rating seal or score, a transparency seal, or an award won by the organisation or by
+      its founder or leader.
     include:
       - Charity Navigator, Candid/GuideStar seal, GiveWell top charity, "Skoll Award", "Top-rated"
       - Recommendations by charity evaluators (GiveWell, The Life You Can Save, Founders Pledge, Giving What We Can), even when shown as a quote
+      - Awards won by the founder or CEO
+      - Independent quality certifications and accreditations (PIF TICK, ISO 9001, Partos 9001, CARF, Joint Commission)
+      - A regulator's graded quality rating or inspection grade (CQC "Outstanding", Ofsted "Good")
+      - A media outlet's ranking or award ("Forbes top charities")
+    exclude:
+      - Finalist, shortlisted or nominee places
+      - Regulator registration or badges (charity registration numbers, "registered with the Charity Commission", Fundraising Regulator)
+      - Membership badges (Cobseo, a sector network) and tax status (ANBI)
+      - Media mastheads shown as coverage, even under a heading such as "Recognition" or "Awards" (press)
 
   - id: press
     dimension: credibility
@@ -297,9 +493,16 @@ codes:
     links: on_page
     question: Does the homepage show press coverage?
     definition: >
-      Media outlet logos or quotes presented as coverage of the organisation ("As featured in").
+      Media outlet logos or quotes presented as coverage of the organisation ("As featured in"). The
+      outlet must be presented as having covered the organisation.
+    include:
+      - Media mastheads under any heading, including "Recognition" or "Awards"
+      - A quote from a journalist or a media outlet about the organisation
+      - A journal logo in a "featured in" row with no study cited
     exclude:
       - The organisation's own news posts or press releases
+      - '"Press", "Media" or "Newsroom" links: they lead to the organisation''s own releases'
+      - 'A media outlet shown as a partner or sponsor ("Media partner"): that is partner_logos'
 
   - id: endorsement
     dimension: credibility
@@ -308,12 +511,15 @@ codes:
     links: on_page
     question: Does the homepage quote a notable person, partner or expert endorsing the organisation?
     definition: >
-      A quote or endorsement from someone other than the people the organisation serves.
+      A quote or endorsement from someone outside the organisation who is not served by it.
     include:
       - A celebrity, expert, partner CEO or donor quote praising the organisation
     exclude:
       - Quotes from people served (beneficiary_voice)
+      - Quotes from the organisation's own staff or leaders
       - Recommendations by charity evaluators (ratings_awards)
+      - A journalist's or media outlet's quote (press)
+      - A celebrity or notable person pictured without a quote
 
   # ---------------------------------------------------------------- the ask
   - id: donate_ask
@@ -338,7 +544,12 @@ codes:
     definition: >
       A request to sign, petition, write to officials, share or otherwise act on an issue.
     include:
-      - '"Sign the petition", "Take action", "Write to your MP"'
+      - '"Sign the petition", "Add your name", "Write to your MP", "Contact your representative"'
+      - '"Take action" or "Act now", unless its target or submenu is all about giving, fundraising or volunteering'
+    exclude:
+      - 'Generic labels: "Get involved", "How to help", "Join us"'
+      - '"Take action" whose target is a giving page, or whose submenu is all giving'
+      - Social media follow or share icons
 
   - id: ask_volunteer
     dimension: ask
@@ -347,9 +558,14 @@ codes:
     links: on_page
     question: Does the homepage invite people to volunteer or fundraise?
     definition: >
-      An invitation to volunteer, join a team, or fundraise on the organisation's behalf.
+      An invitation to give time as a volunteer, or to raise money from others on the organisation's
+      behalf (fundraise, take part in a challenge event or team, host a fundraiser).
+    include:
+      - '"Volunteer", "Volunteer with us", "Become a volunteer", "Fundraise", "Fundraise for us", "Start a fundraiser", "Host a fundraiser"'
+      - '"Join a local group", or registering for a fundraising event'
     exclude:
-      - Job openings ("Careers")
+      - Job openings ("Careers", "Jobs", "Join our team" leading to jobs)
+      - 'Generic labels: "Get involved", "How to help", "Join us", "Join the movement"'
 
   - id: ask_newsletter
     dimension: ask
@@ -367,8 +583,13 @@ codes:
     value: true
     question: What is the most prominent call to action on the first screen?
     definition: >
-      The visually most prominent button or link on the first screen, excluding ordinary menu
-      items unless a menu button is styled as the main action. Copy its label into value.
+      The visually most prominent button or link on the first screen: the largest or highest-contrast
+      button wins. A menu button, even a filled "Donate", wins only if it is styled as the main action
+      and the hero has no button. Code the page behind a pop-up unless the pop-up covers more than
+      half the first screen. A hero text link counts as a hero call to action. When hero buttons are
+      equally prominent, take the first in reading order. Code a button by what it does (read its
+      target); an icon-only play button is learn. A button cut off at the fold counts if its label is
+      readable in Blocks or the full-page segment; otherwise skip it. Copy the button text into label.
     options:
       - value: donate
         label: Donate
@@ -391,6 +612,9 @@ codes:
       - value: get_help
         label: Get help
         definition: Find services, apply, get support (for people seeking help).
+      - value: buy
+        label: Buy or book
+        definition: Book, buy or register for a paid product, course, stay or event.
       - value: none
         label: None
         definition: No call to action on the first screen apart from the menu.
@@ -401,20 +625,27 @@ codes:
     type: category
     question: Who does the homepage mainly address?
     definition: >
-      The audience the homepage as a whole seems written for. Pick the single best fit.
+      The audience the homepage as a whole seems written for: decide by what most of the first screen
+      and the menu address. When donors and service users tie, the first-screen button decides. Pick
+      the single best fit.
     options:
       - value: donors
         label: Individual donors
         definition: Asks and stories aimed at people giving money.
       - value: institutions
         label: Funders and partners
-        definition: Governments, foundations, companies, researchers, partner organisations.
+        definition: >
+          Governments, foundations, companies, researchers, partner organisations, professionals and
+          practitioners in the field, grant applicants, and organisations that use the organisation's
+          support services.
       - value: supporters
         label: Activists and volunteers
         definition: People asked to act, campaign or volunteer.
       - value: service_users
         label: People seeking help
-        definition: People who might use the organisation's services.
+        definition: >
+          People who might use the organisation's services, including people recruited into a
+          programme as trainees, participants or members.
       - value: general
         label: General public
         definition: News and information with no clear target audience.
@@ -429,8 +660,12 @@ codes:
     definition: >
       Financial statements, audited accounts, expense breakdowns, "how we spend your money" or tax filings.
     include:
-      - A footer link "Financials", "Accountability", "Audited accounts", "Form 990" (one click away)
-      - '"85 cents of every dollar goes to programmes" on the homepage'
+      - 'A menu or footer link labelled "Financials", "Financial statements", "Financial information", "Finances", "Audited accounts", "Audited financial statements", "Audit reports", "Annual accounts", "Accounts", "Form 990", "Tax returns", "How we spend your money" or "Where your money goes" (one click away)'
+      - '"Accountability" or "Transparency" links only when the target is a financial page (for example /financials)'
+      - 'Expense splits on the homepage ("85 cents of every dollar goes to programmes", "86% to programmes")'
+      - A visible footer heading "Financials" over report links
+    exclude:
+      - 'Annual or impact report links (annual_report), unless the label also names accounts or financials ("Annual report and accounts" counts for both)'
 
   - id: annual_report
     dimension: transparency
@@ -440,18 +675,32 @@ codes:
     question: Does the homepage show or link to an annual or impact report?
     definition: >
       An annual report, impact report or yearly review.
+    include:
+      - A report cover or download on the homepage ("Read our 2024 annual report")
+      - 'A menu or footer link labelled "Annual report", "Annual reports", "Impact report", "Annual review", "Year in review" or "Annual report and accounts" (one click away)'
+    exclude:
+      - 'Generic links: "Reports", "Publications", "Resources", "Library"'
+      - Research reports and policy briefs
 
   - id: leadership
     dimension: transparency
     label: Leadership named
     type: presence
     links: one_click
-    question: Does the homepage name or picture the organisation's leadership, team or board?
+    question: Does the homepage name the organisation's leaders, or link to a page about them?
     definition: >
-      Names or photos of leaders, staff or board members presented as the organisation's people.
+      A named person presented as a leader of the organisation: founder, CEO, president, director,
+      board member or trustee, or a member of the leadership team. The name and the leadership role
+      (or a heading such as "Our leadership") must both be visible somewhere on the homepage, though
+      they may sit in different places.
     include:
-      - A link "Our team", "Leadership", "Board" (one click away)
-      - A quote attributed to the CEO by name
+      - A quote, message or letter attributed to the CEO or founder by name
+      - 'A menu or footer link labelled "Leadership", "Our leadership", "Leadership team", "Our team", "Team", "Meet the team", "Our people", "Staff", "Staff team", "Governance", "Board", "Board of directors", "Trustees" or "Our founders" (one click away)'
+    exclude:
+      - Leaders named only in news or blog teasers (with or without their role) or event listings
+      - A named person with no role
+      - Unnamed staff portraits or team photos
+      - Named staff not presented as leaders (a programme officer quoted in a story)
 
   # ---------------------------------------------------------------- design (coarse)
   - id: hero_media
@@ -460,26 +709,31 @@ codes:
     type: category
     question: What is the dominant visual on the first screen?
     definition: >
-      Judge from screenshot s0. Pick the single best fit.
+      Judge from screenshot s0. Pick the single best fit. A photo or video that fills at least a third
+      of the first screen sets hero_media, even beside a larger text panel; text only when imagery is
+      smaller. Code the hero behind a pop-up unless the pop-up
+      covers more than half the first screen.
     options:
       - value: photo
         label: Photo
         definition: A photograph dominates.
       - value: video
         label: Video
-        definition: A video or video still with play control dominates.
+        definition: >
+          A video dominates: a player, a still with a play control, or an autoplaying background video
+          with or without controls (listed as kind video in Images).
       - value: illustration
         label: Illustration
         definition: Drawn, animated or graphic artwork dominates.
       - value: carousel
         label: Carousel
-        definition: A rotating set of slides (visible arrows, dots or slide controls).
+        definition: A rotating set of slides, with arrows, dots or slide controls visible, even just below the first screen.
       - value: text
         label: Text only
         definition: Type and colour fields with no dominant image.
       - value: other
         label: Other
-        definition: Anything else, including a pop-up covering the page.
+        definition: A pop-up covering more than half the first screen, or anything else.
 
   - id: hero_subject
     dimension: design
@@ -487,7 +741,10 @@ codes:
     type: category
     question: What does the dominant first-screen visual show?
     definition: >
-      Judge from screenshot s0 and image alt text. Pick the single best fit.
+      Judge from screenshot s0 and image alt text. Pick the single best fit. Judge the largest image on
+      the first screen, even when hero_media is text (the pop-up, if it covers more than half the
+      first screen). An illustration is coded by what it depicts (drawn people as people, a drawn
+      landscape as place); abstract artwork is graphic.
     options:
       - value: people_served
         label: People served
@@ -495,21 +752,30 @@ codes:
       - value: workers
         label: Staff or volunteers at work
         definition: People presented as delivering the work (health workers, teachers, aid workers).
+      - value: officials
+        label: Officials or leaders
+        definition: Politicians, government officials or the organisation's own leaders (a signing, a meeting, a speech).
+      - value: supporters
+        label: Donors, supporters or celebrities
+        definition: Donors, fundraisers or celebrities presented as supporters rather than as people served.
+      - value: people_other
+        label: Other people
+        definition: People with no clear role (families, the public, models).
       - value: crowd_action
         label: Crowds or protest
-        definition: Groups campaigning, marching or gathering.
+        definition: People campaigning, marching or gathering, alone or in groups.
       - value: place
-        label: Place or nature
+        label: Place, nature or animals
         definition: Landscapes, settlements, animals, environment, with people absent or incidental.
       - value: objects
         label: Objects
         definition: Products, supplies, documents, devices.
       - value: graphic
         label: Graphic or text
-        definition: Abstract graphics, logos, data or type.
+        definition: Type and colour fields, abstract graphics, logos or data, with no photo or illustration.
       - value: none
         label: Nothing
-        definition: No dominant visual.
+        definition: Neither an image nor type and colour fields.
 
   # ---------------------------------------------------------------- people (coarse)
   - id: people_pictured
@@ -528,8 +794,9 @@ codes:
     links: on_page
     question: Do images on the homepage show people who appear to be children?
     definition: >
-      A photograph or video shows one or more people who appear to be under about 15.
-      Cite the image or segment.
+      A photograph or video shows one or more people who appear to be under about 13.
+      Cite the image or segment. Teenagers who look 13 or older do not count; mention them in
+      observations.
 
   - id: beneficiary_voice
     dimension: people
@@ -542,3 +809,4 @@ codes:
     exclude:
       - Quotes from staff, donors, celebrities or experts (endorsement)
       - Third-person stories without a direct quote
+      - Unattributed quotes, unless the page presents them as the words of a person served (a photo and first name on a story card)

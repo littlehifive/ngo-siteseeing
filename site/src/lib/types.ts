@@ -38,6 +38,8 @@ export interface Site {
   url: string;
   domain: string;
   coded: boolean;
+  /** hand_picked, or the open list the site was drawn from (iati, wikidata) */
+  origin?: string;
   captured_at: string;
   page_height: number;
   shot_height: number;
@@ -81,12 +83,20 @@ export interface Codebook {
   version: string;
   first_screen_px: number;
   dimensions: Record<string, string>;
+  /** kinds of out-of-scope site (codebook 1.0 on), with the plural label used in sentences */
+  excluded_as?: { value: string; label: string }[];
   codes: CodeDef[];
 }
 
 export interface Summary {
   n_sites: number;
   n_coded: number;
+  /** captured sites left out of the site data, by reason */
+  set_aside?: Record<string, number>;
+  /** out-of-scope sites by kind (codebook 1.0 on); "unknown" when the coders named different kinds */
+  out_of_scope_kinds?: Record<string, number>;
+  /** exported sites by where they came from */
+  sample?: Record<string, number>;
   captured_from?: string;
   captured_to?: string;
   median_screens?: number;

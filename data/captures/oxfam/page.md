@@ -6,7 +6,7 @@
 - meta description: Oxfam is a global organization that fights inequality to end poverty and injustice. Join us and let’s build a more equal future—together.
 - html lang: en-US
 - page height: 6051 px (first screen is y < 900)
-- captured: 2026-12-21T20:11:13+00:00
+- captured: 2026-12-22T00:14:16+00:00
 - 8 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/oxfam/seg/)
@@ -71,23 +71,23 @@ b45 | y=3326 | 20px main ->l17 | Sign up
 b46 | y=3430 | 32px main | FOLLOW US FOR THE LATEST:
 b47 | y=3520 | 54px h2 main | Featured stories & updates
 b48 | y=4011 | 14px main | Story
-b49 | y=4032 | 20px h3 main ->l24 | Better prepared for disasters and more financially secure
+b49 | y=4032 | 20px h3 main ->l24 | Oxfam’s emergency response work in 2026
 b50 | y=4067 | 12px main | Dec. 21, 2026
-b51 | y=4094 | 16px main | In Indonesia, volunteers are preparing for the next flood while farmers find a new source of income in rice.
+b51 | y=4094 | 16px main | How your support helped people around the world survive and rebuild their lives.
 b52 | y=3824 | 14px main | Story
-b53 | y=3844 | 20px h3 main ->l26 | Who gets a seat at the table to discuss economic inequality?
-b54 | y=3935 | 12px main | Dec. 11, 2026
+b53 | y=3844 | 20px h3 main ->l26 | Better prepared for disasters and more financially secure
+b54 | y=3935 | 12px main | Dec. 21, 2026
 b55 | y=4020 | 14px main | Story
-b56 | y=4041 | 20px h3 main ->l27 | What USAID did, and the effects of Trump's cuts on lifesaving aid
-b57 | y=4132 | 12px main | Dec. 7, 2026
-b58 | y=4159 | 16px main | Almost two years since massive foreign aid cuts and the eventual closure of the U.S. Agency for International Development, Oxfam outlines what USAID did and the ripple effects of losing it.
+b56 | y=4041 | 20px h3 main ->l27 | Who gets a seat at the table to discuss economic inequality?
+b57 | y=4132 | 12px main | Dec. 11, 2026
+b58 | y=4159 | 16px main | World leaders gather for the G20 summit with an agenda anticipated to benefit billionaires, not everyday people.
 b59 | y=3649 | 14px main | Story
-b60 | y=3670 | 20px h3 main ->l28 | What COP31's failure means for climate-driven humanitarian crises
-b61 | y=3761 | 12px main | Nov. 25, 2026
-b62 | y=3788 | 16px main | As a "super" El Niño threatens millions, climate inaction is worsening humanitarian crises, says Laurel Pegorsch, Oxfam America's Senior Advisor for Climate Justice.
+b60 | y=3670 | 20px h3 main ->l28 | What USAID did, and the effects of Trump's cuts on lifesaving aid
+b61 | y=3761 | 12px main | Dec. 7, 2026
+b62 | y=3788 | 16px main | Almost two years since massive foreign aid cuts and the eventual closure of the U.S. Agency for International Development, Oxfam outlines what USAID did and the ripple effects of losing it.
 b63 | y=4174 | 14px main | Story
-b64 | y=4194 | 20px h3 main ->l30 | Rohingya refugees in Bangladesh: From survival to self-reliance
-b65 | y=4285 | 12px main | Nov. 19, 2026
+b64 | y=4194 | 20px h3 main ->l30 | What COP31's failure means for climate-driven humanitarian crises
+b65 | y=4285 | 12px main | Nov. 25, 2026
 b66 | y=4364 | 20px main ->l31 | See more stories & updates
 b67 | y=4485 | 54px h2 main | Make a more equal future. Take action now.
 b68 | y=4637 | 14px main | email
@@ -176,14 +176,14 @@ l19 | y=3428 | link | Follow us on Linkedin -> linkedin.com/company/oxfam-americ
 l20 | y=3428 | link | Follow us on Instagram -> instagram.com/oxfamamerica
 l21 | y=3428 | link | Follow us on TikTok -> tiktok.com/@oxfamamerica
 l22 | y=3428 | link | Like us on Facebook -> facebook.com/oxfamamerica
-l23 | y=3799 | link | Portrait of farmer Ondi Tanaem near water level guage -> /explore/issues/future-of-us-foreign-aid-development-assistance/better-prepared-
-l24 | y=4032 | link | Better prepared for disasters and more financially secure -> /explore/issues/future-of-us-foreign-aid-development-assistance/better-prepared-
-l25 | y=3705 | link | AP25248809564937-2440x1526 -> /explore/issues/economic-justice/who-gets-a-seat-at-the-table-to-discuss-economi
-l26 | y=3844 | link | Who gets a seat at the table to discuss economic inequality? -> /explore/issues/economic-justice/who-gets-a-seat-at-the-table-to-discuss-economi
-l27 | y=4041 | link | What USAID did, and the effects of Trump's cuts on lifesaving aid -> /explore/issues/future-of-us-foreign-aid-development-assistance/what-do-trumps-p
-l28 | y=3670 | link | What COP31's failure means for climate-driven humanitarian crises -> /explore/issues/climate-action/climate-change-and-inequality/what-cop31s-failure
-l29 | y=4055 | link | future-of-us-foreign-aid-development-assistance -> /explore/stories/rohingya-refugees-in-bangladesh-from-survival-to-self-reliance/
-l30 | y=4194 | link | Rohingya refugees in Bangladesh: From survival to self-reliance -> /explore/stories/rohingya-refugees-in-bangladesh-from-survival-to-self-reliance/
+l23 | y=3799 | link | An Oxfam staffer turns on the tap on a handwashing station. -> /explore/issues/humanitarian-response-and-leaders/oxfams-emergency-response-work
+l24 | y=4032 | link | Oxfam’s emergency response work in 2026 -> /explore/issues/humanitarian-response-and-leaders/oxfams-emergency-response-work
+l25 | y=3705 | link | Portrait of farmer Ondi Tanaem near water level guage -> /explore/issues/future-of-us-foreign-aid-development-assistance/better-prepared-
+l26 | y=3844 | link | Better prepared for disasters and more financially secure -> /explore/issues/future-of-us-foreign-aid-development-assistance/better-prepared-
+l27 | y=4041 | link | Who gets a seat at the table to discuss economic inequality? -> /explore/issues/economic-justice/who-gets-a-seat-at-the-table-to-discuss-economi
+l28 | y=3670 | link | What USAID did, and the effects of Trump's cuts on lifesaving aid -> /explore/issues/future-of-us-foreign-aid-development-assistance/what-do-trumps-p
+l29 | y=4055 | link | Somalia_livestock_drought_1B0A2920.JPG -> /explore/issues/climate-action/climate-change-and-inequality/what-cop31s-failure
+l30 | y=4194 | link | What COP31's failure means for climate-driven humanitarian crises -> /explore/issues/climate-action/climate-change-and-inequality/what-cop31s-failure
 l31 | y=4351 | link | See more stories & updates -> /explore/stories/
 l32 | y=4718 | link | Send a message -> act.oxfamamerica.org/page/103014/action/1
 l33 | y=4718 | link | Sign the petition -> act.oxfamamerica.org/page/106070/petition/1
@@ -230,9 +230,9 @@ Format: id | y | size | region, kind | alt text | file name
 
 i1 | y=124 | 1440x675 | main img | Portrait of woman. | 399590_transform.2e16d0ba.fill-1200x675.jpegquality-60.jpg
 i2 | y=1763 | 599x397 | main img | A smiling mother in a pink headscarf with two laughing young children in a stone doorway | Oxfam-InuruID-38692.2e16d0ba.fill-800x500.jpegquality-60.jpg
-i3 | y=3630 | 579x362 | main img ->l23 | Portrait of farmer Ondi Tanaem near water level guage | Ondi_at_gauge.2e16d0ba.fill-800x500.jpg
-i4 | y=3630 | 280x174 | main img ->l25 | AP25248809564937-2440x1526 | AP25248809564937-2440x1526.2e16d0ba.fill-420x262.jpg
-i5 | y=3980 | 280x174 | main img ->l29 | future-of-us-foreign-aid-development-assistance | future-of-us-foreign-aid-developme.2e16d0ba.fill-420x262.jpg
+i3 | y=3630 | 579x362 | main img ->l23 | An Oxfam staffer turns on the tap on a handwashing station. | Oxfam-emergency-response-2026-Cong.2e16d0ba.fill-800x500.jpg
+i4 | y=3630 | 280x174 | main img ->l25 | Portrait of farmer Ondi Tanaem near water level guage | Ondi_at_gauge.2e16d0ba.fill-420x262.jpg
+i5 | y=3980 | 280x174 | main img ->l29 | Somalia_livestock_drought_1B0A2920.JPG | 1B0A2920-1.2e16d0ba.fill-420x262.jpg
 i6 | y=5497 | 70x50 | footer img | InterAction | action.png
 i7 | y=145 | 480x400 | main img | Man manually pushing a waste collection cart along a littered pathway. | 399578_transform.2e16d0ba.fill-480x400.jpg
 i8 | y=50 | 149x57 | header svg ->l2 | Oxfam | 

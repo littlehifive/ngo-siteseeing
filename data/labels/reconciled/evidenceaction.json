@@ -2,6 +2,18 @@
  "site_id": "evidenceaction",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b37 says it scales low-cost health interventions in Africa and Asia; 501(c)(3) donor-funded (b98)."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery global health NGO: b37 'Evidence Action scales low-cost health interventions' (deworming, safe water, syphilis screening), US 501(c)(3) per b98."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -54,40 +66,26 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "lives of children under five saved",
+      "ref": "b41",
+      "quote": "people around the world who are living in poverty and suffering from preventable or treatable health issues",
       "valid": true,
       "kind": "text",
-      "y": 841,
+      "y": 2942,
       "box": {
-       "x": 956,
-       "y": 841,
-       "w": 235,
-       "h": 17
+       "x": 60,
+       "y": 2942,
+       "w": 534,
+       "h": 79
       },
-      "position": "first_screen"
+      "position": "lower"
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b27",
-      "quote": "lives of children under five saved",
-      "valid": true,
-      "kind": "text",
-      "y": 841,
-      "box": {
-       "x": 956,
-       "y": 841,
-       "w": 235,
-       "h": 17
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b41",
       "quote": "people around the world who are living in poverty and suffering from preventable or treatable health issues",
@@ -104,11 +102,11 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "says_what": {
    "coder_a": {
@@ -129,16 +127,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b37",
-      "quote": "scales low-cost health interventions",
+      "ref": "b56",
+      "quote": "takes syphilis screening and treatment from the training room to the clinic",
       "valid": true,
       "kind": "text",
-      "y": 2131,
+      "y": 6306,
       "box": {
-       "x": 60,
-       "y": 2131,
-       "w": 1174,
-       "h": 146
+       "x": 84,
+       "y": 6306,
+       "w": 591,
+       "h": 112
       },
       "position": "lower"
      }
@@ -164,16 +162,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b56",
-      "quote": "Côte d'Ivoire takes syphilis screening and treatment from the training room to the clinic",
+      "ref": "b37",
+      "quote": "Evidence Action scales low-cost health interventions",
       "valid": true,
       "kind": "text",
-      "y": 6306,
+      "y": 2131,
       "box": {
-       "x": 84,
-       "y": 6306,
-       "w": 591,
-       "h": 112
+       "x": 60,
+       "y": 2131,
+       "w": 1174,
+       "h": 146
       },
       "position": "lower"
      },
@@ -205,7 +203,7 @@
     "evidence": [
      {
       "ref": "b37",
-      "quote": "hundreds of millions of people in Africa and Asia",
+      "quote": "in Africa and Asia",
       "valid": true,
       "kind": "text",
       "y": 2131,
@@ -240,7 +238,7 @@
      },
      {
       "ref": "b37",
-      "quote": "in Africa and Asia",
+      "quote": "hundreds of millions of people in Africa and Asia",
       "valid": true,
       "kind": "text",
       "y": 2131,
@@ -253,16 +251,16 @@
       "position": "lower"
      },
      {
-      "ref": "b66",
-      "quote": "Our first year in Tanzania",
+      "ref": "b56",
+      "quote": "Côte d'Ivoire takes syphilis screening and treatment",
       "valid": true,
       "kind": "text",
-      "y": 6771,
+      "y": 6306,
       "box": {
        "x": 84,
-       "y": 6771,
-       "w": 319,
-       "h": 117
+       "y": 6306,
+       "w": 591,
+       "h": 112
       },
       "position": "lower"
      }
@@ -340,16 +338,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b20",
-      "quote": "Donate Now",
+      "ref": "l20",
+      "quote": "DONATE NOW",
       "valid": true,
-      "kind": "text",
-      "y": 582,
+      "kind": "link",
+      "y": 571,
       "box": {
-       "x": 93,
-       "y": 582,
-       "w": 106,
-       "h": 24
+       "x": 60,
+       "y": 571,
+       "w": 172,
+       "h": 47
       },
       "position": "first_screen"
      }
@@ -375,7 +373,7 @@
      },
      {
       "ref": "b19",
-      "quote": "Your gift helps governments",
+      "quote": "Your gift helps governments take on proven, low-cost health programs",
       "valid": true,
       "kind": "text",
       "y": 465,
@@ -395,28 +393,6 @@
   },
   "claim_reach": {
    "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b23",
-      "quote": "people reached globally with our interventions",
-      "valid": true,
-      "kind": "text",
-      "y": 841,
-      "box": {
-       "x": 60,
-       "y": 841,
-       "w": 332,
-       "h": 17
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen",
-    "value": "550M people reached globally with our interventions"
-   },
-   "coder_b": {
     "type": "presence",
     "evidence": [
      {
@@ -444,6 +420,32 @@
        "y": 841,
        "w": 332,
        "h": 17
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen",
+    "value": "550M people reached globally with our interventions"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b22",
+      "quote": "550M people reached globally with our interventions",
+      "span": [
+       "b22",
+       "b23"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 758,
+      "box": {
+       "x": 60,
+       "y": 758,
+       "w": 332,
+       "h": 100
       },
       "position": "first_screen"
      }
@@ -553,44 +555,52 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "lives of children under five saved",
+      "ref": "b26",
+      "quote": "16K+ lives of children under five saved",
+      "span": [
+       "b26",
+       "b27"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 841,
+      "y": 758,
       "box": {
        "x": 956,
-       "y": 841,
+       "y": 758,
        "w": 235,
-       "h": 17
+       "h": 100
       },
       "position": "first_screen"
      },
      {
-      "ref": "b25",
-      "quote": "generated in productivity gains from deworming",
+      "ref": "b24",
+      "quote": "$23B generated in productivity gains from deworming",
+      "span": [
+       "b24",
+       "b25"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 841,
+      "y": 758,
       "box": {
        "x": 508,
-       "y": 841,
+       "y": 758,
        "w": 341,
-       "h": 17
+       "h": 100
       },
       "position": "first_screen"
      },
      {
-      "ref": "b41",
-      "quote": "Our work changes the lives of millions of people around the world",
+      "ref": "b37",
+      "quote": "improve the wellbeing of hundreds of millions of people",
       "valid": true,
       "kind": "text",
-      "y": 2942,
+      "y": 2131,
       "box": {
        "x": 60,
-       "y": 2942,
-       "w": 534,
-       "h": 79
+       "y": 2131,
+       "w": 1174,
+       "h": 146
       },
       "position": "lower"
      }
@@ -641,40 +651,19 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
-      "quote": "lives of children under five saved",
+      "ref": "b24",
+      "quote": "$23B",
       "valid": true,
       "kind": "text",
-      "y": 841,
+      "y": 758,
       "box": {
-       "x": 956,
-       "y": 841,
-       "w": 235,
-       "h": 17
+       "x": 508,
+       "y": 758,
+       "w": 125,
+       "h": 60
       },
       "position": "first_screen"
      },
-     {
-      "ref": "b25",
-      "quote": "generated in productivity gains from deworming",
-      "valid": true,
-      "kind": "text",
-      "y": 841,
-      "box": {
-       "x": 508,
-       "y": 841,
-       "w": 341,
-       "h": 17
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
      {
       "ref": "b26",
       "quote": "16K+",
@@ -688,32 +677,47 @@
        "h": 60
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b27",
-      "quote": "lives of children under five saved",
-      "valid": true,
-      "kind": "text",
-      "y": 841,
-      "box": {
-       "x": 956,
-       "y": 841,
-       "w": 235,
-       "h": 17
-      },
-      "position": "first_screen"
-     },
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
       "ref": "b24",
-      "quote": "$23B",
+      "quote": "$23B generated in productivity gains from deworming",
+      "span": [
+       "b24",
+       "b25"
+      ],
       "valid": true,
       "kind": "text",
       "y": 758,
       "box": {
        "x": 508,
        "y": 758,
-       "w": 125,
-       "h": 60
+       "w": 341,
+       "h": 100
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b26",
+      "quote": "16K+ lives of children under five saved",
+      "span": [
+       "b26",
+       "b27"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 758,
+      "box": {
+       "x": 956,
+       "y": 758,
+       "w": 235,
+       "h": 100
       },
       "position": "first_screen"
      }
@@ -765,7 +769,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "Charity Navigator four-star badge in trust logo row",
+      "note": "Charity Navigator four-star badge",
       "valid": true,
       "kind": "image",
       "y": 1077,
@@ -779,7 +783,7 @@
      },
      {
       "ref": "i3",
-      "note": "GiveWell logo",
+      "note": "GiveWell logo in a row of evaluator seals",
       "valid": true,
       "kind": "image",
       "y": 1077,
@@ -793,7 +797,7 @@
      },
      {
       "ref": "i6",
-      "note": "Candid platinum seal 2025",
+      "note": "Candid platinum seal",
       "valid": true,
       "kind": "image",
       "y": 1077,
@@ -828,7 +832,7 @@
      },
      {
       "ref": "i2",
-      "note": "Charity Navigator four-star rating badge in a row of evaluator logos",
+      "note": "Charity Navigator four-star rating badge",
       "valid": true,
       "kind": "image",
       "y": 1077,
@@ -842,7 +846,7 @@
      },
      {
       "ref": "i3",
-      "note": "GiveWell logo in the same row, with Candid Platinum seal, The Life You Can Save, Founders Pledge, Giving What We Can",
+      "note": "GiveWell logo in the row of charity-evaluator seals",
       "valid": true,
       "kind": "image",
       "y": 1077,
@@ -866,20 +870,6 @@
    "coder_a": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b61",
-      "quote": "Media Mention",
-      "valid": true,
-      "kind": "text",
-      "y": 6228,
-      "box": {
-       "x": 732,
-       "y": 6228,
-       "w": 91,
-       "h": 12
-      },
-      "position": "lower"
-     },
      {
       "ref": "b62",
       "quote": "The New York Times: New AI wealth brings promise and risk to global health",
@@ -973,44 +963,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l20",
-      "quote": "DONATE NOW",
+      "ref": "b20",
+      "quote": "Donate Now",
       "valid": true,
-      "kind": "link",
-      "y": 571,
+      "kind": "text",
+      "y": 582,
       "box": {
-       "x": 60,
-       "y": 571,
-       "w": 172,
-       "h": 47
+       "x": 93,
+       "y": 582,
+       "w": 106,
+       "h": 24
       },
       "position": "first_screen"
      },
      {
-      "ref": "l21",
-      "quote": "DOUBLE YOUR DONATION",
+      "ref": "b21",
+      "quote": "Double Your Donation",
       "valid": true,
-      "kind": "link",
-      "y": 571,
+      "kind": "text",
+      "y": 582,
       "box": {
-       "x": 248,
-       "y": 571,
-       "w": 276,
-       "h": 47
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l18",
-      "quote": "DONATE",
-      "valid": true,
-      "kind": "link",
-      "y": 40,
-      "box": {
-       "x": 1210,
-       "y": 40,
-       "w": 88,
-       "h": 36
+       "x": 281,
+       "y": 582,
+       "w": 210,
+       "h": 24
       },
       "position": "first_screen"
      }
@@ -1036,30 +1012,30 @@
       "position": "first_screen"
      },
      {
-      "ref": "l20",
-      "quote": "DONATE NOW",
+      "ref": "b20",
+      "quote": "Donate Now",
       "valid": true,
-      "kind": "link",
-      "y": 571,
+      "kind": "text",
+      "y": 582,
       "box": {
-       "x": 60,
-       "y": 571,
-       "w": 172,
-       "h": 47
+       "x": 93,
+       "y": 582,
+       "w": 106,
+       "h": 24
       },
       "position": "first_screen"
      },
      {
-      "ref": "l21",
-      "quote": "DOUBLE YOUR DONATION",
+      "ref": "b21",
+      "quote": "Double Your Donation",
       "valid": true,
-      "kind": "link",
-      "y": 571,
+      "kind": "text",
+      "y": 582,
       "box": {
-       "x": 248,
-       "y": 571,
-       "w": 276,
-       "h": 47
+       "x": 281,
+       "y": 582,
+       "w": 210,
+       "h": 24
       },
       "position": "first_screen"
      }
@@ -1154,20 +1130,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b51",
-      "quote": "Subscribe",
-      "valid": true,
-      "kind": "text",
-      "y": 4897,
-      "box": {
-       "x": 1250,
-       "y": 4897,
-       "w": 97,
-       "h": 24
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b49",
       "quote": "Stay informed with impact updates",
       "valid": true,
@@ -1178,6 +1140,20 @@
        "y": 4833,
        "w": 796,
        "h": 58
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l39",
+      "quote": "SUBSCRIBE",
+      "valid": true,
+      "kind": "link",
+      "y": 4886,
+      "box": {
+       "x": 1217,
+       "y": 4886,
+       "w": 163,
+       "h": 47
       },
       "position": "lower"
      }
@@ -1229,16 +1205,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l20",
-      "quote": "DONATE NOW",
+      "ref": "b20",
+      "quote": "Donate Now",
       "valid": true,
-      "kind": "link",
-      "y": 571,
+      "kind": "text",
+      "y": 582,
       "box": {
-       "x": 60,
-       "y": 571,
-       "w": 172,
-       "h": 47
+       "x": 93,
+       "y": 582,
+       "w": 106,
+       "h": 24
       },
       "position": "first_screen"
      }
@@ -1260,6 +1236,20 @@
        "y": 571,
        "w": 172,
        "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled magenta 'DONATE NOW' button under the hero text, beside an outlined 'DOUBLE YOUR DONATION'",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1297,7 +1287,7 @@
     "evidence": [
      {
       "ref": "b19",
-      "quote": "Your gift helps governments take on proven, low-cost health programs",
+      "quote": "Your gift helps governments",
       "valid": true,
       "kind": "text",
       "y": 465,
@@ -1396,39 +1386,24 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l59",
-      "quote": "Our People",
-      "valid": true,
-      "kind": "link",
-      "y": 7677,
-      "box": {
-       "x": 772,
-       "y": 7677,
-       "w": 248,
-       "h": 49
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i9",
-      "note": "podcast screenshot showing CEO Danielle Bayer and the host",
+      "ref": "b30",
+      "quote": "Danielle Bayer on building programs governments own",
       "valid": true,
-      "kind": "image",
-      "y": 1270,
+      "kind": "text",
+      "y": 1722,
       "box": {
-       "x": 61,
-       "y": 1270,
-       "w": 646,
-       "h": 363
+       "x": 85,
+       "y": 1722,
+       "w": 494,
+       "h": 66
       },
       "position": "lower"
      },
@@ -1445,28 +1420,12 @@
        "h": 79
       },
       "position": "lower"
-     },
-     {
-      "ref": "l59",
-      "quote": "Our People",
-      "valid": true,
-      "kind": "link",
-      "y": 7677,
-      "box": {
-       "x": 772,
-       "y": 7677,
-       "w": 248,
-       "h": 49
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
     "position": "lower"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "status": "dispute"
   },
   "hero_media": {
    "coder_a": {
@@ -1474,7 +1433,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-bleed photo of a smiling schoolgirl in uniform at a desk, right half, teal gradient on left",
+      "note": "full-width photo of a smiling schoolgirl in a maroon uniform, right half",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1494,7 +1453,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-width hero photo of a smiling schoolgirl at a desk, right half, under the headline",
+      "note": "hero photo of a smiling schoolgirl in a maroon uniform at a classroom desk, right half of the hero",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1503,6 +1462,20 @@
        "y": 0,
        "w": 1440,
        "h": 704
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "photo fills the hero behind the headline, with a dark teal gradient on the left",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1518,7 +1491,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "schoolgirl in maroon uniform at a classroom desk",
+      "note": "schoolgirl resting chin on hand in classroom",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1537,16 +1510,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "student in school uniform in a classroom, presented as a programme participant",
+      "ref": "s0",
+      "note": "schoolgirl in uniform smiling in a classroom, presented as a programme participant",
       "valid": true,
-      "kind": "image",
+      "kind": "segment",
       "y": 0,
       "box": {
        "x": 0,
        "y": 0,
        "w": 1440,
-       "h": 704
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1583,7 +1556,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "hero photo of a schoolgirl in a classroom",
+      "note": "schoolgirl in uniform in a classroom",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1596,8 +1569,22 @@
       "position": "first_screen"
      },
      {
+      "ref": "i9",
+      "note": "screenshot of two people on a video podcast call",
+      "valid": true,
+      "kind": "image",
+      "y": 1270,
+      "box": {
+       "x": 61,
+       "y": 1270,
+       "w": 646,
+       "h": 363
+      },
+      "position": "lower"
+     },
+     {
       "ref": "i10",
-      "note": "group photo of health workers holding certificates",
+      "note": "group of health workers holding certificates outside a health team building",
       "valid": true,
       "kind": "image",
       "y": 1270,
@@ -1623,7 +1610,7 @@
     "evidence": [
      {
       "ref": "i12",
-      "note": "two smiling boys in school uniform beside a chlorine dispenser",
+      "note": "young schoolchildren beside a chlorine dispenser",
       "valid": true,
       "kind": "image",
       "y": 2672,
@@ -1632,20 +1619,6 @@
        "y": 2672,
        "w": 648,
        "h": 487
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i13",
-      "note": "group of schoolchildren posing",
-      "valid": true,
-      "kind": "image",
-      "y": 3182,
-      "box": {
-       "x": 732,
-       "y": 3182,
-       "w": 648,
-       "h": 486
       },
       "position": "lower"
      }
@@ -1658,7 +1631,7 @@
     "evidence": [
      {
       "ref": "i12",
-      "note": "two schoolboys beside a chlorine dispenser",
+      "note": "two young boys in school uniforms beside a chlorine dispenser, one giving a thumbs up",
       "valid": true,
       "kind": "image",
       "y": 2672,
@@ -1672,7 +1645,7 @@
      },
      {
       "ref": "i13",
-      "note": "group of young schoolchildren in uniform (Deworm the World)",
+      "note": "group of primary-school children in blue uniforms smiling and raising fists",
       "valid": true,
       "kind": "image",
       "y": 3182,
@@ -1685,16 +1658,16 @@
       "position": "lower"
      },
      {
-      "ref": "i15",
-      "note": "schoolgirls running in a schoolyard",
+      "ref": "i17",
+      "note": "woman holding a toddler beside water equipment",
       "valid": true,
       "kind": "image",
-      "y": 4202,
+      "y": 5106,
       "box": {
-       "x": 732,
-       "y": 4202,
+       "x": 60,
+       "y": 5106,
        "w": 648,
-       "h": 486
+       "h": 432
       },
       "position": "lower"
      }
@@ -1726,19 +1699,19 @@
  },
  "observations": {
   "coder_a": [
-   "A single row of seven charity-evaluator seals (Charity Navigator, GiveWell, Life You Can Save, Giving Multiplier, Candid, Founders Pledge, Giving What We Can) sits directly under the first screen with the line 'one of the most transparent, high-impact charities'.",
-   "Matching-gift offer ('Double your donation') is a second hero button beside Donate Now.",
-   "Three headline stats in a band on the first screen mix reach, an economic benefit ($23B productivity) and lives saved.",
-   "Peer-to-peer fundraising invitation has its own section and footer link.",
-   "Content is framed around government hand-over ('programs that outlast us'), which targets donors but also institutional partners."
+   "Hero headline is explicitly about sustainability and government handover ('programs that outlast us'), an unusual framing for a donor ask.",
+   "Trust badges row (Charity Navigator, GiveWell, Life You Can Save, Candid, Founders Pledge, GWWC) sits directly under the stats band with the line 'one of the most transparent, high-impact charities'.",
+   "'$23B productivity gains from deworming' is a return figure used as a headline stat.",
+   "Podcast with the named CEO is promoted as a news card; I did not count it as leadership because it is a news item.",
+   "A match campaign ('Double Your Donation') sits beside the donate button."
   ],
   "coder_b": [
-   "The first screen pairs a donor ask with a three-number stats bar (reach, money, lives saved), so scale and impact claims sit on the first screen directly under the ask.",
-   "'$23B generated in productivity gains from deworming' is a money figure that measures an outcome, not the organisation's budget or spending; coded as ev_outcome_numbers, not claim_money.",
-   "The organisation frames itself around evidence ('Everything we do is based on evidence and data', 'proven to work') without naming a specific study or evaluator; coded ev_external false because no research is referenced.",
-   "A distinctive government-handover framing recurs ('programs that outlast us', 'governments are making these programs their own'): the organisation presents its exit as the selling point.",
-   "The hero schoolgirl looks about 15 or older, so children_pictured cites lower images; the age judgement for adolescents is borderline.",
-   "The CEO appears as a media/podcast feature high on the page, mixing leadership, press and news in one card."
+   "The core message is exit and government ownership ('programs that outlast us', 'keep them reaching families long after we step back', 'Built to outlast us'); a sustainability/handover framing no code captures.",
+   "A three-figure KPI strip sits at the bottom of the first screen (550M reached, $23B productivity gains, 16K+ lives saved), mixing reach, benefit totals and lives saved.",
+   "A full row of charity-evaluator seals (Charity Navigator, GiveWell, The Life You Can Save, Giving Multiplier, Candid, Founders Pledge, Giving What We Can) comes immediately after the first screen under a 'most transparent, high-impact' heading.",
+   "A time-bound matching campaign ('Double Your Donation' -> /2026-match) shares the hero with the donate button.",
+   "The hero girl appears to be a teenager in secondary-school uniform; children under 13 appear lower in programme cards. An insights teaser counts 'four chlorine dispenser pilots'; not coded as activity numbers.",
+   "Press coded from newsroom items presented as media coverage (Devex podcast with the CEO, a 'Media Mention' of The New York Times) rather than from mastheads; borderline against the 'own news posts' exclusion."
   ]
  },
  "models": {

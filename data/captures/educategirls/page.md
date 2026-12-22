@@ -6,7 +6,7 @@
 - meta description: Educate Girls is an NGO improving girls' education in India by enrolling out-of-school girls, strengthening learning, and empowering communities.
 - html lang: en-US
 - page height: 7189 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:48+00:00
+- captured: 2026-12-22T00:15:29+00:00
 
 ## Segments (screenshots in data/raw/educategirls/seg/)
 
@@ -57,7 +57,7 @@ b31 | y=2813 | 24px h4 main | States
 b32 | y=2749 | 48px main | 24K+
 b33 | y=2813 | 24px h4 main | Team Balika Volunteers
 b34 | y=3066 | 48px h2 main | Educate a Girl and
-b35 | y=3124 | 48px h2 main | She will break the cycle of poverty & patriarchy
+b35 | y=3124 | 48px h2 main | She will educate her children
 b36 | y=3636 | 50px h2 main | How We Work
 b37 | y=3812 | 32px h3 main | Building Community Women Leaders
 b38 | y=3916 | 22px main | Cadre of village-based volunteers
@@ -215,7 +215,7 @@ i23 | y=6947 | 28x28 | main img ->l51 | YouTube | icon-youtube.png
 i24 | y=6947 | 28x28 | main img ->l52 | Instagram | icon-instagram.png
 i25 | y=6947 | 28x28 | main img ->l53 | LinkedIn | icon-linkedin.png
 i26 | y=5213 | 68x48 | main svg | (no alt) | 
-i27 | y=74 | 1440x765 | main background | (no alt) | img-41-1-1.jpg
+i27 | y=74 | 1440x765 | main background | (no alt) | ramon-magsaysay-award-2025.jpg
 i28 | y=2971 | 600x540 | main background | (no alt) | img-2.jpg
 i29 | y=5639 | 397x542 | main background | (no alt) | card-1.jpg
 i30 | y=5639 | 397x542 | main background | (no alt) | card-2.jpg

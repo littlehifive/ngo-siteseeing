@@ -1,0 +1,78 @@
+{
+ "site_id": "iyafp",
+ "disputes": {
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "photo",
+    "evidence": [
+     {
+      "ref": "i16",
+      "note": "full-width photo of two smiling young women in IYAFP T-shirts, one holding a handwritten 'Safe abortion' sign",
+      "valid": true,
+      "y": 92,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-bleed photo of two smiling young women with a column of slide dots on the right edge",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_subject": {
+   "question": "What does the dominant first-screen visual show?",
+   "A": {
+    "value": "crowd_action",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two young activists in IYAFP T-shirts holding a hand-lettered 'SAFE ABORTION' campaign sign, filling the hero",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "people_served",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "two young women in IYAFP shirts holding a 'Safe abortion' sign",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "children_pictured": {
+   "question": "Do images on the homepage show people who appear to be children?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "group photo of children in bright shirts holding an IYAFP banner, Madagascar post",
+      "valid": true,
+      "y": 3146,
+      "position": "lower"
+     }
+    ]
+   }
+  }
+ }
+}

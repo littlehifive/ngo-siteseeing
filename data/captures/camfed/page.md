@@ -6,7 +6,7 @@
 - meta description: CAMFED is a pan-African movement supporting girls to go to school, thrive and become influential leaders and changemakers in their communities.
 - html lang: en
 - page height: 7287 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:33+00:00
+- captured: 2026-12-22T00:15:26+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/camfed/seg/)
@@ -90,21 +90,21 @@ b63 | y=5770 | 18px main ->l27 | Read more
 b64 | y=5931 | 25px main | Thank you to our generous recent donors
 b65 | y=6010 | 16px main | Together we are breaking the cycle of poverty
 b66 | y=6061 | 18px main ->l28 | Donate
-b67 | y=5934 | 16px main | Ariel Ilarslan $42.40
-b68 | y=5971 | 16px main | Karen DeMarco $116
-b69 | y=6008 | 16px main | Emily Smith $60
-b70 | y=6045 | 16px main | Connie and Jim Camner $106
-b71 | y=6082 | 16px main | andrew balder $169
-b72 | y=5934 | 16px main | Somalee Datta $1052
-b73 | y=5971 | 16px main | Jan Coplick $232
-b74 | y=6008 | 16px main | Jeanne Rowan $63.40
-b75 | y=6045 | 16px main | Andrea Swenson $106
-b76 | y=6082 | 16px main | Natalie Warren $106
-b77 | y=5934 | 16px main | Susan Kim $169
-b78 | y=5971 | 16px main | Lisa Mink $60
-b79 | y=6008 | 16px main | Esther Lindbloom $369
-b80 | y=6045 | 16px main | Constance Young $1000
-b81 | y=6082 | 16px main | George Kuehn $106
+b67 | y=5934 | 16px main | Joy Perlow $250
+b68 | y=5971 | 16px main | Donna Brewer $26.60
+b69 | y=6008 | 16px main | Scott Lohr $50
+b70 | y=6045 | 16px main | Jonathan Kobey $52.90
+b71 | y=6082 | 16px main | Chris Field $250
+b72 | y=5934 | 16px main | Ken Walker $106
+b73 | y=5971 | 16px main | Andrew Riedl $500
+b74 | y=6008 | 16px main | Nikki Levin $100
+b75 | y=6045 | 16px main | Ajay Maindiratta $232
+b76 | y=6082 | 16px main | Karter Maria $63.40
+b77 | y=5934 | 16px main | Bill Fite $116
+b78 | y=5971 | 16px main | Louise Freeman £30
+b79 | y=6008 | 16px main | Roger Chesser $600
+b80 | y=6045 | 16px main | Peter Sayeau $106
+b81 | y=6082 | 16px main | Angela Mwanza $5000
 b82 | y=6218 | 16px footer ->l30 | linkedin
 b83 | y=6218 | 16px footer ->l31 | instagram
 b84 | y=6218 | 16px footer ->l32 | tiktok

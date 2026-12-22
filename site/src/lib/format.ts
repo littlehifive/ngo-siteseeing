@@ -23,6 +23,20 @@ export function formatDate(iso: string): string {
   return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }
 
+/** "on 22 Dec 2026", "on 21 and 22 Dec 2026" or "between 3 and 9 Dec 2026", for a capture date range. */
+export function captureWhen(from?: string, to?: string): string {
+  if (!to) return "";
+  if (!from || from === to) return `on ${formatDate(to)}`;
+  const a = new Date(from);
+  const b = new Date(to);
+  const sameMonth = a.getUTCMonth() === b.getUTCMonth() && a.getUTCFullYear() === b.getUTCFullYear();
+  const first = sameMonth
+    ? String(a.getUTCDate())
+    : a.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  const days = Math.round((b.getTime() - a.getTime()) / 86400000);
+  return days === 1 ? `on ${first} and ${formatDate(to)}` : `between ${first} and ${formatDate(to)}`;
+}
+
 export function plural(n: number, one: string, many?: string): string {
   return `${n} ${n === 1 ? one : (many ?? `${one}s`)}`;
 }

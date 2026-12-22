@@ -6,7 +6,7 @@
 - meta description: Ranked among the most effective charities in the world, Evidence Action makes the most of each dollar of your donation. Make a difference today.
 - html lang: en-US
 - page height: 8272 px (first screen is y < 900)
-- captured: 2026-12-21T20:10:21+00:00
+- captured: 2026-12-22T00:13:50+00:00
 
 ## Segments (screenshots in data/raw/evidenceaction/seg/)
 

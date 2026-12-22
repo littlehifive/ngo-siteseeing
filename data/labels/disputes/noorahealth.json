@@ -1,104 +1,25 @@
 {
  "site_id": "noorahealth",
  "disputes": {
-  "claim_org_people": {
-   "question": "Does the homepage give a count of staff, volunteers, members, supporters or partners?",
-   "A": {
-    "present": false,
-    "evidence": []
-   },
-   "B": {
-    "present": true,
-    "evidence": [
-     {
-      "ref": "b30",
-      "quote": "47,500",
-      "valid": true,
-      "y": 6540,
-      "position": "lower"
-     },
-     {
-      "ref": "b32",
-      "quote": "Health workers trained",
-      "valid": true,
-      "y": 6622,
-      "position": "lower"
-     },
-     {
-      "ref": "b38",
-      "quote": "Partner facilities",
-      "valid": true,
-      "y": 6622,
-      "position": "lower"
-     }
-    ]
-   }
-  },
-  "ev_activity_numbers": {
-   "question": "Does the homepage give numbers for activities or outputs?",
+  "claim_reach": {
+   "question": "Does the homepage give a number of people reached, served or helped?",
    "A": {
     "present": true,
+    "value": "train more than 58 million caregivers and patients",
     "evidence": [
      {
-      "ref": "b30",
-      "quote": "47,500",
+      "ref": "b29",
+      "quote": "train more than 58 million caregivers and patients",
       "valid": true,
-      "y": 6540,
-      "position": "lower"
-     },
-     {
-      "ref": "b32",
-      "quote": "Health workers trained",
-      "valid": true,
-      "y": 6622,
+      "y": 6271,
       "position": "lower"
      }
     ]
    },
    "B": {
     "present": false,
+    "value": null,
     "evidence": []
-   }
-  },
-  "primary_audience": {
-   "question": "Who does the homepage mainly address?",
-   "A": {
-    "value": "general",
-    "evidence": [
-     {
-      "ref": "b13",
-      "quote": "There is a power imbalance in our global healthcare system",
-      "valid": true,
-      "y": 1916,
-      "position": "lower"
-     },
-     {
-      "ref": "b51",
-      "quote": "Every donation entrusted to us goes directly towards building programs",
-      "valid": true,
-      "y": 7842,
-      "position": "lower"
-     }
-    ]
-   },
-   "B": {
-    "value": "donors",
-    "evidence": [
-     {
-      "ref": "b50",
-      "quote": "Every contribution counts",
-      "valid": true,
-      "y": 7634,
-      "position": "lower"
-     },
-     {
-      "ref": "b51",
-      "quote": "Every donation entrusted to us goes directly towards building programs that equip and train caregivers.",
-      "valid": true,
-      "y": 7842,
-      "position": "lower"
-     }
-    ]
    }
   }
  }

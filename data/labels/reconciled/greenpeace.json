@@ -2,6 +2,18 @@
  "site_id": "greenpeace",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Advocacy organisation: b14 campaigns against data centre expansion and b45 describes confronting planet-wrecking emissions."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Advocacy organisation: b45 says Greenpeace exists to amplify people building something better and to confront those locking us into planet-wrecking emissions."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -9,7 +21,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion to protect what they love",
+      "quote": "Big Tech's greed is insatiable.",
       "valid": true,
       "kind": "text",
       "y": 174,
@@ -30,7 +42,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion",
+      "quote": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion to protect what they love",
       "valid": true,
       "kind": "text",
       "y": 174,
@@ -43,7 +55,7 @@
       "position": "first_screen"
      }
     ],
-    "value": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion",
+    "value": "Big Tech's greed is insatiable. Here's how people are resisting reckless data centre expansion to protect what they love",
     "value_supported": true
    },
    "status": "agreed",
@@ -88,28 +100,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "hero image alt text names a Google data centre site in Finland",
-      "valid": true,
-      "kind": "image",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 620
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b28",
+      "ref": "b34",
       "quote": "Indigenous leaders in Brazil",
       "valid": true,
       "kind": "text",
-      "y": 1534,
+      "y": 1779,
       "box": {
        "x": 511,
-       "y": 1534,
+       "y": 1779,
        "w": 750,
        "h": 48
       },
@@ -117,50 +115,36 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "l27",
+      "ref": "b26",
       "quote": "Amazon",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 1463,
       "box": {
-       "x": 651,
+       "x": 593,
        "y": 1463,
-       "w": 66,
+       "w": 370,
        "h": 24
       },
       "position": "lower"
      },
      {
-      "ref": "b28",
-      "quote": "one of the greatest Indigenous leaders in Brazil’s history",
+      "ref": "b34",
+      "quote": "Indigenous leaders in Brazil’s history",
       "valid": true,
       "kind": "text",
-      "y": 1534,
+      "y": 1779,
       "box": {
        "x": 511,
-       "y": 1534,
+       "y": 1779,
        "w": 750,
        "h": 48
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i9",
-      "note": "activists with an 'Oil & Gas are not green' banner on the Rainbow Warrior; alt text 'Bearing Witness to the Seismic Testing in the Ionian Sea, in Greece'",
-      "valid": true,
-      "kind": "image",
-      "y": 2315,
-      "box": {
-       "x": 720,
-       "y": 2315,
-       "w": 720,
-       "h": 477
       },
       "position": "lower"
      }
@@ -170,54 +154,24 @@
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b18",
-      "quote": "Imagine a world where forests flourish and oceans are full of life.",
-      "valid": true,
-      "kind": "text",
-      "y": 821,
-      "box": {
-       "x": 172,
-       "y": 821,
-       "w": 1097,
-       "h": 60
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b18",
-      "quote": "Imagine a world where forests flourish and oceans are full of life.",
-      "valid": true,
-      "kind": "text",
-      "y": 821,
-      "box": {
-       "x": 172,
-       "y": 821,
-       "w": 1097,
-       "h": 60
-      },
-      "position": "first_screen"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "first_screen"
+   "present": false,
+   "position": "absent"
   },
   "lead_frame": {
    "coder_a": {
@@ -226,6 +180,40 @@
      {
       "ref": "b14",
       "quote": "Big Tech's greed is insatiable.",
+      "valid": true,
+      "kind": "text",
+      "y": 174,
+      "box": {
+       "x": 162,
+       "y": 174,
+       "w": 578,
+       "h": 204
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b15",
+      "quote": "unchecked corporate greed",
+      "valid": true,
+      "kind": "text",
+      "y": 358,
+      "box": {
+       "x": 162,
+       "y": 358,
+       "w": 499,
+       "h": 92
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "problem"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "Big Tech's greed is insatiable",
       "valid": true,
       "kind": "text",
       "y": 174,
@@ -254,41 +242,8 @@
     ],
     "value": "problem"
    },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b14",
-      "quote": "Here's how people are resisting reckless data centre expansion",
-      "valid": true,
-      "kind": "text",
-      "y": 174,
-      "box": {
-       "x": 162,
-       "y": 174,
-       "w": 578,
-       "h": 204
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l19",
-      "quote": "Read more",
-      "valid": true,
-      "kind": "link",
-      "y": 484,
-      "box": {
-       "x": 162,
-       "y": 484,
-       "w": 240,
-       "h": 58
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "news"
-   },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "problem"
   },
   "claim_reach": {
    "coder_a": {
@@ -401,14 +356,14 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
+      "ref": "b33",
       "quote": "Chief Raoni: the guardian of the forest whose legacy will live forever",
       "valid": true,
       "kind": "text",
-      "y": 1497,
+      "y": 1742,
       "box": {
        "x": 511,
-       "y": 1497,
+       "y": 1742,
        "w": 584,
        "h": 31
       },
@@ -422,28 +377,28 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b27",
+      "ref": "b33",
       "quote": "Chief Raoni: the guardian of the forest whose legacy will live forever",
       "valid": true,
       "kind": "text",
-      "y": 1497,
+      "y": 1742,
       "box": {
        "x": 511,
-       "y": 1497,
+       "y": 1742,
        "w": 584,
        "h": 31
       },
       "position": "lower"
      },
      {
-      "ref": "i6",
-      "note": "portrait of Chief Raoni in a feather headdress",
+      "ref": "i7",
+      "note": "portrait of Chief Raoni in a feather headdress beside his story teaser",
       "valid": true,
       "kind": "image",
-      "y": 1462,
+      "y": 1707,
       "box": {
        "x": 162,
-       "y": 1462,
+       "y": 1707,
        "w": 329,
        "h": 210
       },
@@ -645,20 +600,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l6",
-      "quote": "Get involved",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 580,
-       "y": 0,
-       "w": 85,
-       "h": 68
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "b52",
       "quote": "Volunteer Opportunities",
       "valid": true,
@@ -669,30 +610,30 @@
        "y": 3303,
        "w": 205,
        "h": 31
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b54",
+      "quote": "Join us",
+      "valid": true,
+      "kind": "text",
+      "y": 3493,
+      "box": {
+       "x": 806,
+       "y": 3493,
+       "w": 41,
+       "h": 21
       },
       "position": "lower"
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "l6",
-      "quote": "Get involved",
-      "valid": true,
-      "kind": "link",
-      "y": 0,
-      "box": {
-       "x": 580,
-       "y": 0,
-       "w": 85,
-       "h": 68
-      },
-      "position": "first_screen"
-     },
      {
       "ref": "b52",
       "quote": "Volunteer Opportunities",
@@ -708,7 +649,7 @@
       "position": "lower"
      },
      {
-      "ref": "l45",
+      "ref": "l48",
       "quote": "Join us",
       "valid": true,
       "kind": "link",
@@ -723,11 +664,11 @@
      }
     ],
     "present": true,
-    "position": "first_screen"
+    "position": "lower"
    },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "ask_newsletter": {
    "coder_a": {
@@ -769,7 +710,7 @@
       "position": "lower"
      },
      {
-      "ref": "l48",
+      "ref": "l51",
       "quote": "Subscribe",
       "valid": true,
       "kind": "link",
@@ -807,20 +748,6 @@
        "h": 58
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "l9",
-      "quote": "Donate today",
-      "valid": true,
-      "kind": "link",
-      "y": 12,
-      "box": {
-       "x": 920,
-       "y": 12,
-       "w": 144,
-       "h": 44
-      },
-      "position": "first_screen"
      }
     ],
     "value": "learn",
@@ -856,58 +783,58 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b61",
-      "quote": "Together we are part of a growing, global movement determined to bring about the changes our planet desperately needs.",
+      "ref": "b24",
+      "quote": "Millions of people are working towards a more green and peaceful future",
       "valid": true,
       "kind": "text",
-      "y": 3820,
+      "y": 1364,
       "box": {
        "x": 162,
-       "y": 3820,
-       "w": 1108,
-       "h": 28
-      },
-      "position": "lower"
-     }
-    ],
-    "value": "supporters"
-   },
-   "coder_b": {
-    "type": "category",
-    "evidence": [
-     {
-      "ref": "b61",
-      "quote": "Together we are part of a growing, global movement",
-      "valid": true,
-      "kind": "text",
-      "y": 3820,
-      "box": {
-       "x": 162,
-       "y": 3820,
-       "w": 1108,
-       "h": 28
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b47",
-      "quote": "Join Us",
-      "valid": true,
-      "kind": "text",
-      "y": 2921,
-      "box": {
-       "x": 162,
-       "y": 2921,
-       "w": 118,
+       "y": 1364,
+       "w": 1086,
        "h": 60
       },
       "position": "lower"
      }
     ],
-    "value": "supporters"
+    "value": "general"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "Stories from around the world",
+      "valid": true,
+      "kind": "text",
+      "y": 1279,
+      "box": {
+       "x": 162,
+       "y": 1279,
+       "w": 514,
+       "h": 60
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b44",
+      "quote": "Get to know us",
+      "valid": true,
+      "kind": "text",
+      "y": 2414,
+      "box": {
+       "x": 58,
+       "y": 2414,
+       "w": 251,
+       "h": 60
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "general"
    },
    "status": "agreed",
-   "value": "supporters"
+   "value": "general"
   },
   "financials": {
    "coder_a": {
@@ -966,7 +893,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "previous/next arrows at the sides, pause button and four slide bars under the hero",
+      "note": "full-width slide with prev/next arrows and pause plus four progress dots; aerial photo of cleared forest",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -986,7 +913,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero slide with left/right arrows at the edges and a pause button plus four slide bars under the Read more button",
+      "note": "full-width slide with previous/next arrows at the sides and slide indicator bars with a pause control under the Read more button",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1030,7 +957,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "aerial photo of forest beside a large gash of bare, churned earth where trees were felled for a data centre",
+      "note": "aerial view of a clear-felled forest strip of bare mud beside standing trees, no people",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1053,8 +980,43 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "i7",
+      "note": "portrait of Chief Raoni in feather headdress",
+      "valid": true,
+      "kind": "image",
+      "y": 1707,
+      "box": {
+       "x": 162,
+       "y": 1707,
+       "w": 329,
+       "h": 210
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i11",
+      "note": "volunteers collecting plastic on a beach",
+      "valid": true,
+      "kind": "image",
+      "y": 3063,
+      "box": {
+       "x": 545,
+       "y": 3063,
+       "w": 351,
+       "h": 220
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
       "ref": "i5",
-      "note": "circle thumbnail of a climate march crowd with banner, under The issues we work on",
+      "note": "circular photo of marchers holding a gender justice banner",
       "valid": true,
       "kind": "image",
       "y": 899,
@@ -1067,49 +1029,14 @@
       "position": "first_screen"
      },
      {
-      "ref": "i6",
-      "note": "portrait of Chief Raoni in feather headdress",
+      "ref": "i7",
+      "note": "portrait of Chief Raoni in a feather headdress",
       "valid": true,
       "kind": "image",
-      "y": 1462,
+      "y": 1707,
       "box": {
        "x": 162,
-       "y": 1462,
-       "w": 329,
-       "h": 210
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "s1",
-      "note": "'Social & Economic' circle thumbnail at top right shows marchers holding a 'Gender Justice' banner",
-      "valid": true,
-      "kind": "segment",
-      "y": 900,
-      "box": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 1800
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i6",
-      "note": "portrait of Chief Raoni",
-      "valid": true,
-      "kind": "image",
-      "y": 1462,
-      "box": {
-       "x": 162,
-       "y": 1462,
+       "y": 1707,
        "w": 329,
        "h": 210
       },
@@ -1117,7 +1044,7 @@
      },
      {
       "ref": "i9",
-      "note": "activist holding an 'Oil & Gas are not green' sign on a ship",
+      "note": "activist on the Rainbow Warrior holding an 'Oil & gas are not green' sign",
       "valid": true,
       "kind": "image",
       "y": 2315,
@@ -1131,7 +1058,7 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "status": "agreed",
    "present": true,
@@ -1174,19 +1101,19 @@
  },
  "observations": {
   "coder_a": [
-   "Hero is a news-style carousel of campaign stories (data centres, ocean treaty, Gaza, photo round-up) with no statement of what Greenpeace does and a Donate button only in the menu.",
-   "Language is oppositional and names adversaries (Big Tech, corporate greed, emissions lock-in), a campaigning frame not captured by the codebook.",
-   "No numbers anywhere: no reach, impact, financial or supporter figures, and no ratings or partners.",
-   "Heavy use of journalism-like stories with authors and dates, plus a photo round-up, rather than beneficiary stories.",
-   "The Join Us section lists jobs, volunteering and creative partnership, with no petition or donation form in the body of the page."
+   "The homepage is almost entirely editorial: a news-style hero carousel and a Stories feed with bylines and dates, with no first-screen ask other than a Donate dropdown in the menu.",
+   "The hero criticises a named corporate target (Big Tech, JBS in the story list): corporate villain framing.",
+   "Says nothing concrete about what Greenpeace itself does on the page; it speaks about 'the people' working for change.",
+   "The 'Imagine a world where...' vision paragraph has no mission framing word, so mission_statement is false.",
+   "A worldwide site selector sits in the footer; the page is the International hub, not a national office."
   ],
   "coder_b": [
-   "The homepage works like a news front page: a story carousel, a dated, bylined story list and 'News and Stories' in the menu. Bylines (author names and dates) are a recurring element the codebook does not capture.",
-   "No specific population served is named; Greenpeace speaks for the planet ('forests flourish and oceans are full of life'), and the people mentioned ('communities', 'people resisting') are generic. says_who may need an option for causes without a served population.",
-   "Concrete methods (direct action, bearing witness, brand audits) appear only in photos and image alt text, never in visible copy, so says_what is false though the work is visually implied.",
-   "Place names live mostly in image alt text (Finland, Indonesia, Poland, Greece, Chonburi) rather than visible text; I cited visible text first and one alt-text image.",
-   "A celebrity (Javier Bardem) is pictured in the 'Become a Creative Partner' card without a quote; I did not code it as an endorsement.",
-   "Hiring ('Jobs and Internships') is placed first in the 'Join Us' carousel, alongside volunteering; the footer renders as a blank green band in the screenshot though its links exist in the page text."
+   "The homepage is built around editorial stories with named staff authors and dates (Amanda Larsson, Camila Garcez, Chris Greenberg): a magazine format with bylines that no code captures.",
+   "The hero carousel leads with an adversary ('Big Tech's greed'): naming a corporate villain (also JBS in the stories) is a recurring advocacy framing not captured by lead_frame.",
+   "Photo captions with locations and photographer credits (Finland, Indonesia, Greece) exist only in alt text; visible place names are limited to story tags (#Amazon) and the Raoni teaser, so says_where rests on news items.",
+   "No concrete activity is stated anywhere: the page describes Greenpeace's role only as a 'voice' amplifying people and confronting polluters, so says_what is false.",
+   "'Join Us' carousel bundles jobs, volunteering and a 'Creative Partner' programme for artists; the volunteer card shows a beach clean-up with teenagers or young adults.",
+   "Footer renders as an empty dark-green band in the screenshot, although its labels exist in the page text."
   ]
  },
  "models": {

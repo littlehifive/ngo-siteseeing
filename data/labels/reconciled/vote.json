@@ -1,0 +1,1438 @@
+{
+ "site_id": "vote",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Nonpartisan civic-engagement nonprofit: b155 says it is a 501(c)(3) and b97 says it helps eligible Americans register and plan to vote, funded by donations (b95)."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Nonpartisan civic-participation non-profit funded by donations: b97 'Vote.org helps eligible Americans register to vote' and b95 'Funded by the people, for the people.'"
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "kind": "text",
+      "y": 425,
+      "box": {
+       "x": 86,
+       "y": 425,
+       "w": 489,
+       "h": 161
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The power is in our hands.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "kind": "text",
+      "y": 425,
+      "box": {
+       "x": 86,
+       "y": 425,
+       "w": 489,
+       "h": 161
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "The power is in our hands.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "The power is in our hands."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b33",
+      "quote": "Too young to vote?",
+      "valid": true,
+      "kind": "text",
+      "y": 1972,
+      "box": {
+       "x": 630,
+       "y": 1972,
+       "w": 249,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "Vote.org helped millions of Americans get ready to vote",
+      "valid": true,
+      "kind": "text",
+      "y": 175,
+      "box": {
+       "x": 230,
+       "y": 175,
+       "w": 632,
+       "h": 43
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b97",
+      "quote": "Vote.org helps eligible Americans register to vote",
+      "valid": true,
+      "kind": "text",
+      "y": 4547,
+      "box": {
+       "x": 199,
+       "y": 4547,
+       "w": 490,
+       "h": 136
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "In just two minutes, you can be registered to vote in the next election.",
+      "valid": true,
+      "kind": "text",
+      "y": 615,
+      "box": {
+       "x": 86,
+       "y": 615,
+       "w": 499,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "Voting shouldn't be hard. We make sure it isn't. In just two minutes, you can be registered to vote in the next election.",
+      "valid": true,
+      "kind": "text",
+      "y": 615,
+      "box": {
+       "x": 86,
+       "y": 615,
+       "w": 499,
+       "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b97",
+      "quote": "helps eligible Americans register to vote, verify their registration, understand election requirements, and make a plan to cast a ballot",
+      "valid": true,
+      "kind": "text",
+      "y": 4547,
+      "box": {
+       "x": 199,
+       "y": 4547,
+       "w": 490,
+       "h": 136
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b38",
+      "quote": "Alabama",
+      "valid": true,
+      "kind": "text",
+      "y": 2521,
+      "box": {
+       "x": 240,
+       "y": 2521,
+       "w": 69,
+       "h": 20
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b36",
+      "quote": "state election centers",
+      "valid": true,
+      "kind": "text",
+      "y": 2286,
+      "box": {
+       "x": 199,
+       "y": 2286,
+       "w": 1043,
+       "h": 56
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b8",
+      "quote": "millions of Americans",
+      "valid": true,
+      "kind": "text",
+      "y": 175,
+      "box": {
+       "x": 230,
+       "y": 175,
+       "w": 632,
+       "h": 43
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b36",
+      "quote": "Find everything you need to vote in our state election centers",
+      "valid": true,
+      "kind": "text",
+      "y": 2286,
+      "box": {
+       "x": 199,
+       "y": 2286,
+       "w": 1043,
+       "h": 56
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b38",
+      "quote": "Alabama",
+      "valid": true,
+      "kind": "text",
+      "y": 2521,
+      "box": {
+       "x": 240,
+       "y": 2521,
+       "w": 69,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "kind": "text",
+      "y": 425,
+      "box": {
+       "x": 86,
+       "y": 425,
+       "w": 489,
+       "h": 161
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b12",
+      "quote": "Voting shouldn't be hard. We make sure it isn't.",
+      "valid": true,
+      "kind": "text",
+      "y": 615,
+      "box": {
+       "x": 86,
+       "y": 615,
+       "w": 499,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "solution"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b11",
+      "quote": "The power is in our hands.",
+      "valid": true,
+      "kind": "text",
+      "y": 425,
+      "box": {
+       "x": 86,
+       "y": 425,
+       "w": 489,
+       "h": 161
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "dispute"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Check out our impact",
+      "valid": true,
+      "kind": "link",
+      "y": 182,
+      "box": {
+       "x": 930,
+       "y": 182,
+       "w": 300,
+       "h": 40
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l100",
+      "quote": "Vote.org Impact Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 5758,
+      "box": {
+       "x": 541,
+       "y": 5758,
+       "w": 184,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Check out our impact",
+      "valid": true,
+      "kind": "link",
+      "y": 182,
+      "box": {
+       "x": 930,
+       "y": 182,
+       "w": 300,
+       "h": 40
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l100",
+      "quote": "Vote.org Impact Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 5758,
+      "box": {
+       "x": 541,
+       "y": 5758,
+       "w": 184,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b7",
+      "quote": "DOUBLE your donation today with our matching grant up to $50,000!",
+      "valid": true,
+      "kind": "text",
+      "y": 136,
+      "box": {
+       "x": 215,
+       "y": 136,
+       "w": 662,
+       "h": 31
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "Give now",
+      "valid": true,
+      "kind": "link",
+      "y": 134,
+      "box": {
+       "x": 930,
+       "y": 134,
+       "w": 300,
+       "h": 40
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 1124,
+       "y": 18,
+       "w": 127,
+       "h": 49
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l6",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 1124,
+       "y": 18,
+       "w": 127,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b7",
+      "quote": "DOUBLE your donation today with our matching grant up to $50,000!",
+      "valid": true,
+      "kind": "text",
+      "y": 136,
+      "box": {
+       "x": 215,
+       "y": 136,
+       "w": 662,
+       "h": 31
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "l9",
+      "quote": "Give now",
+      "valid": true,
+      "kind": "link",
+      "y": 134,
+      "box": {
+       "x": 930,
+       "y": 134,
+       "w": 300,
+       "h": 40
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "Join our #ThePowerIsInOurHands social media campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 1972,
+      "box": {
+       "x": 1070,
+       "y": 1972,
+       "w": 231,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "Your voice matters, make it heard! Join our #ThePowerIsInOurHands social media campaign",
+      "valid": true,
+      "kind": "text",
+      "y": 1972,
+      "box": {
+       "x": 1070,
+       "y": 1972,
+       "w": 231,
+       "h": 107
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "Newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 829,
+       "y": 18,
+       "w": 158,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b111",
+      "quote": "Join our newsletter!",
+      "valid": true,
+      "kind": "text",
+      "y": 5482,
+      "box": {
+       "x": 120,
+       "y": 5482,
+       "w": 596,
+       "h": 20
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l4",
+      "quote": "Newsletter",
+      "valid": true,
+      "kind": "link",
+      "y": 18,
+      "box": {
+       "x": 829,
+       "y": 18,
+       "w": 158,
+       "h": 49
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b111",
+      "quote": "Join our newsletter!",
+      "valid": true,
+      "kind": "text",
+      "y": 5482,
+      "box": {
+       "x": 120,
+       "y": 5482,
+       "w": 596,
+       "h": 20
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l85",
+      "quote": "Sign Up",
+      "valid": true,
+      "kind": "link",
+      "y": 5533,
+      "box": {
+       "x": 120,
+       "y": 5533,
+       "w": 132,
+       "h": 49
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Register to vote",
+      "valid": true,
+      "kind": "link",
+      "y": 709,
+      "box": {
+       "x": 86,
+       "y": 709,
+       "w": 207,
+       "h": 47
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "action",
+    "label": "Register to vote"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "Register to vote",
+      "valid": true,
+      "kind": "link",
+      "y": 709,
+      "box": {
+       "x": 86,
+       "y": 709,
+       "w": 207,
+       "h": 47
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "s0",
+      "note": "filled red 'Register to vote' button under the hero headline on the left, beside an outlined 'Check your registration'; the donation banner above has a smaller 'Give now' button",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "get_help",
+    "label": "Register to vote"
+   },
+   "status": "dispute"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "you can be registered to vote in the next election",
+      "valid": true,
+      "kind": "text",
+      "y": 615,
+      "box": {
+       "x": 86,
+       "y": 615,
+       "w": 499,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b15",
+      "quote": "Everything you need to vote now.",
+      "valid": true,
+      "kind": "text",
+      "y": 1013,
+      "box": {
+       "x": 396,
+       "y": 1013,
+       "w": 648,
+       "h": 49
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b21",
+      "quote": "Locate Your Polling Place",
+      "valid": true,
+      "kind": "text",
+      "y": 1248,
+      "box": {
+       "x": 1080,
+       "y": 1248,
+       "w": 219,
+       "h": 21
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "donut graphic: 72 cents of every dollar spent supports mission-driven programming",
+      "valid": true,
+      "kind": "image",
+      "y": 4386,
+      "box": {
+       "x": 871,
+       "y": 4386,
+       "w": 340,
+       "h": 340
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l94",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 6030,
+      "box": {
+       "x": 120,
+       "y": 6030,
+       "w": 75,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i5",
+      "note": "ring chart graphic reading '72 cents' of every dollar spent supports mission-driven programming",
+      "valid": true,
+      "kind": "image",
+      "y": 4386,
+      "box": {
+       "x": 871,
+       "y": 4386,
+       "w": 340,
+       "h": 340
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b99",
+      "quote": "of every dollar spent supports our mission-driven programming",
+      "valid": true,
+      "kind": "text",
+      "y": 4759,
+      "box": {
+       "x": 858,
+       "y": 4759,
+       "w": 366,
+       "h": 50
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l94",
+      "quote": "Financials",
+      "valid": true,
+      "kind": "link",
+      "y": 6030,
+      "box": {
+       "x": 120,
+       "y": 6030,
+       "w": 75,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l10",
+      "quote": "Check out our impact",
+      "valid": true,
+      "kind": "link",
+      "y": 182,
+      "box": {
+       "x": 930,
+       "y": 182,
+       "w": 300,
+       "h": 40
+      },
+      "position": "one_click"
+     },
+     {
+      "ref": "l100",
+      "quote": "Vote.org Impact Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 5758,
+      "box": {
+       "x": 541,
+       "y": 5758,
+       "w": 184,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l100",
+      "quote": "Vote.org Impact Reports",
+      "valid": true,
+      "kind": "link",
+      "y": 5758,
+      "box": {
+       "x": 541,
+       "y": 5758,
+       "w": 184,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l87",
+      "quote": "Board",
+      "valid": true,
+      "kind": "link",
+      "y": 5792,
+      "box": {
+       "x": 120,
+       "y": 5792,
+       "w": 45,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l87",
+      "quote": "Board",
+      "valid": true,
+      "kind": "link",
+      "y": 5792,
+      "box": {
+       "x": 120,
+       "y": 5792,
+       "w": 45,
+       "h": 20
+      },
+      "position": "one_click"
+     }
+    ],
+    "present": true,
+    "position": "one_click"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "one_click"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "autoplaying hero video on the right half showing a person holding up a phone with the registration form",
+      "valid": true,
+      "kind": "image",
+      "y": 238,
+      "box": {
+       "x": 734,
+       "y": 238,
+       "w": 706,
+       "h": 720
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "autoplaying hero video filling the right half of the first screen: a blurred young woman holding up a phone showing a voter registration form",
+      "valid": true,
+      "kind": "image",
+      "y": 238,
+      "box": {
+       "x": 734,
+       "y": 238,
+       "w": 706,
+       "h": 720
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "video"
+   },
+   "status": "agreed",
+   "value": "video"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "phone screen showing an 'Are You Registered to Vote?' form held up; person behind is blurred",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "objects"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "a smartphone showing an 'Are You Registered to Vote?' form is in sharp focus at the centre of the right half; the woman holding it is blurred",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "objects"
+   },
+   "status": "agreed",
+   "value": "objects"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "blurred young woman holding a phone in the hero video",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i6",
+      "note": "hero video of a young woman holding up a phone",
+      "valid": true,
+      "kind": "image",
+      "y": 238,
+      "box": {
+       "x": 734,
+       "y": 238,
+       "w": 706,
+       "h": 720
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "two young women wrapped in American flags",
+      "valid": true,
+      "kind": "image",
+      "y": 3052,
+      "box": {
+       "x": 198,
+       "y": 3052,
+       "w": 418,
+       "h": 427
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i3",
+      "note": "hands holding a tablet with a registration form",
+      "valid": true,
+      "kind": "image",
+      "y": 3576,
+      "box": {
+       "x": 833,
+       "y": 3576,
+       "w": 400,
+       "h": 447
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Two competing asks on the first screen: a blue matching-grant banner (Give now) above a hero whose main button is the service action (Register to vote).",
+   "The organisation is a tool provider: most of the page is a menu of tasks (register, check, track ballot, polling place) plus a state selector, so the audience is users of the tool rather than donors.",
+   "Half of the page speaks to partners (Vote.org+ tools, add free tools to your website), a B2B-style audience not captured by one code.",
+   "Emergency strip at the top with an Election Protection hotline number; nonpartisan disclaimer in the footer.",
+   "Primary_cta 'Register to vote' fits action or get_help poorly; I used action."
+  ],
+  "coder_b": [
+   "The page works mainly as a self-service tool hub: six voter tools, reminder sign-ups, and a 51-entry directory of state election centres. Most of the homepage is the service itself rather than a description of the organisation.",
+   "Two stacked banners open the page: an Election Protection Hotline number (rights information) and a donation match banner with 'Check out our impact'. A rights hotline or emergency number has no code.",
+   "Funding independence is a selling point ('No government funding. No agenda. Just access.'), paired with an expense-split graphic (72 cents per dollar). Claims about funding sources have no code.",
+   "A separate B2B offer targets organisations and influencers (Vote.org+ tools, 'Request a demo', free embeddable tools) alongside individual voters and donors. Selling or licensing tools to partners has no code.",
+   "'Award-winning technology' is claimed in text without naming an award; I left ratings_awards false.",
+   "The hero is split about evenly between a dark text panel and a video. I coded video as the only image, but under the 'larger area decides' rule text would also be defensible."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

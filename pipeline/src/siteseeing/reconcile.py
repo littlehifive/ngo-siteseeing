@@ -14,6 +14,8 @@ from .evidence import check_labels
 from .paths import LABELS
 
 CODERS = ("coder_a", "coder_b")
+SCOPE_QUESTION = ("Is this site in the study population: the homepage of a donor-funded programme-delivery "
+                  "or advocacy organisation? See the Scope section of pipeline/codebook/coder_instructions.md.")
 
 
 def _similar(a: str | None, b: str | None) -> bool:
@@ -36,10 +38,29 @@ def _answer_for_referee(code: dict, res: dict) -> dict:
     else:
         out["value"] = res.get("value")
     out["evidence"] = [
-        {k: v for k, v in it.items() if k in ("ref", "quote", "note", "valid", "problem", "y", "position")}
+        {k: v for k, v in it.items() if k in ("ref", "span", "quote", "note", "valid", "problem", "y", "position")}
         for it in res.get("evidence", [])
     ]
     return out
+
+
+def _scope_for_referee(scope: dict) -> dict:
+    out = {"in_scope": scope["in_scope"], "reason": scope.get("reason")}
+    if scope.get("excluded_as"):
+        out["excluded_as"] = scope["excluded_as"]
+    if scope.get("assumed"):
+        out["note"] = "coded before the scope screen existed; counted as in scope"
+    return out
+
+
+def _scope_entry(checked: dict) -> dict:
+    s1, s2 = checked["coder_a"]["scope"], checked["coder_b"]["scope"]
+    entry: dict = {"coder_a": s1, "coder_b": s2}
+    if s1["in_scope"] == s2["in_scope"]:
+        entry.update(status="agreed", in_scope=s1["in_scope"])
+    else:
+        entry["status"] = "dispute"
+    return entry
 
 
 def _flip(site_id: str) -> bool:
@@ -58,8 +79,15 @@ def reconcile_site(site_id: str) -> dict | None:
     a_is, b_is = ("coder_b", "coder_a") if _flip(site_id) else ("coder_a", "coder_b")
 
     cmap = code_map()
-    rec: dict = {"site_id": site_id, "a_is": a_is, "b_is": b_is, "codes": {}}
+    scope = _scope_entry(checked)
+    rec: dict = {"site_id": site_id, "a_is": a_is, "b_is": b_is, "scope": scope, "codes": {}}
     disputes: dict = {}
+    if scope["status"] == "dispute":
+        disputes["in_scope"] = {
+            "question": SCOPE_QUESTION,
+            "A": _scope_for_referee(checked[a_is]["scope"]),
+            "B": _scope_for_referee(checked[b_is]["scope"]),
+        }
     for cid, code in cmap.items():
         r1, r2 = checked["coder_a"]["codes"].get(cid), checked["coder_b"]["codes"].get(cid)
         entry: dict = {"coder_a": r1, "coder_b": r2}
@@ -113,19 +141,28 @@ def reconcile_site(site_id: str) -> dict | None:
 def run() -> None:
     cmap = code_map()
     stats = {cid: {"n": 0, "agreed": 0, "dispute": 0, "uncertain": 0} for cid in cmap}
+    scope_stats = {"agreed_in": 0, "agreed_out": 0, "dispute": 0, "assumed": 0}
     n_sites = 0
     for sid in captured_ids():
         rec = reconcile_site(sid)
         if rec is None:
             continue
         n_sites += 1
-        nd = 0
+        sc = rec["scope"]
+        nd = sc["status"] == "dispute"
+        if nd:
+            scope_stats["dispute"] += 1
+        else:
+            scope_stats["agreed_in" if sc["in_scope"] else "agreed_out"] += 1
+        scope_stats["assumed"] += all(sc[c].get("assumed") for c in CODERS)
         for cid, e in rec["codes"].items():
             stats[cid]["n"] += 1
             stats[cid][e["status"]] += 1
             nd += e["status"] == "dispute"
-        print(f"{sid}: {nd} disputes")
-    print(f"\n{n_sites} sites reconciled\n")
+        print(f"{sid}: {nd} disputes{' (including scope)' if sc['status'] == 'dispute' else ''}")
+    print(f"\n{n_sites} sites reconciled")
+    print(f"scope: {scope_stats['agreed_in']} agreed in scope ({scope_stats['assumed']} assumed from old files), "
+          f"{scope_stats['agreed_out']} agreed out of scope, {scope_stats['dispute']} disputes\n")
     print(f"{'code':22} agree  disputes  uncertain")
     for cid, s in stats.items():
         if s["n"]:

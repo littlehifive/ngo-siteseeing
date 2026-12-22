@@ -2,6 +2,18 @@
  "site_id": "givedirectly",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b27 says donations go directly to people in need via mobile money, and b10 refers to its cash programs."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO that sends cash to people in poverty: b27 'your donation goes directly to someone in need, efficiently delivered via mobile money'."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -54,41 +66,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b59",
-      "quote": "People in poverty deserve to choose how best to improve their lives.",
-      "valid": true,
-      "kind": "text",
-      "y": 2840,
-      "box": {
-       "x": 174,
-       "y": 2840,
-       "w": 565,
-       "h": 79
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b89",
-      "quote": "expectant mothers",
-      "valid": true,
-      "kind": "text",
-      "y": 5746,
-      "box": {
-       "x": 175,
-       "y": 5746,
-       "w": 522,
-       "h": 124
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
       "ref": "b36",
       "quote": "Refugees preferred cash over in-kind aid",
       "valid": true,
@@ -102,6 +79,27 @@
       },
       "position": "lower"
      },
+     {
+      "ref": "b59",
+      "quote": "People in poverty deserve to choose how best to improve their lives.",
+      "valid": true,
+      "kind": "text",
+      "y": 2840,
+      "box": {
+       "x": 174,
+       "y": 2840,
+       "w": 565,
+       "h": 79
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
      {
       "ref": "b42",
       "quote": "Giving $1,000 to poor families",
@@ -129,6 +127,20 @@
        "h": 79
       },
       "position": "lower"
+     },
+     {
+      "ref": "b61",
+      "quote": "When I arrived in Kenya from Congo as a refugee in 2008",
+      "valid": true,
+      "kind": "text",
+      "y": 3402,
+      "box": {
+       "x": 206,
+       "y": 3402,
+       "w": 374,
+       "h": 140
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -142,6 +154,20 @@
    "coder_a": {
     "type": "presence",
     "evidence": [
+     {
+      "ref": "b10",
+      "quote": "highest-impact cash programs",
+      "valid": true,
+      "kind": "text",
+      "y": 264,
+      "box": {
+       "x": 85,
+       "y": 264,
+       "w": 558,
+       "h": 47
+      },
+      "position": "first_screen"
+     },
      {
       "ref": "b27",
       "quote": "your donation goes directly to someone in need, efficiently delivered via mobile money",
@@ -158,7 +184,7 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
@@ -188,20 +214,6 @@
        "y": 1144,
        "w": 136,
        "h": 143
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b89",
-      "quote": "giving families a $1,000 GiveDirectly cash transfer",
-      "valid": true,
-      "kind": "text",
-      "y": 5746,
-      "box": {
-       "x": 175,
-       "y": 5746,
-       "w": 522,
-       "h": 124
       },
       "position": "lower"
      }
@@ -267,16 +279,16 @@
       "position": "lower"
      },
      {
-      "ref": "b68",
-      "quote": "Mirriam in Malawi",
+      "ref": "b89",
+      "quote": "A randomized study in Kenya",
       "valid": true,
       "kind": "text",
-      "y": 3592,
+      "y": 5746,
       "box": {
-       "x": 1126,
-       "y": 3592,
-       "w": 105,
-       "h": 16
+       "x": 175,
+       "y": 5746,
+       "w": 522,
+       "h": 124
       },
       "position": "lower"
      }
@@ -291,49 +303,19 @@
   "mission_statement": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l63",
-      "quote": "Values",
-      "valid": true,
-      "kind": "link",
-      "y": 6422,
-      "box": {
-       "x": 596,
-       "y": 6422,
-       "w": 248,
-       "h": 40
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l63",
-      "quote": "Values",
-      "valid": true,
-      "kind": "link",
-      "y": 6422,
-      "box": {
-       "x": 596,
-       "y": 6422,
-       "w": 248,
-       "h": 40
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "present": false,
+   "position": "absent"
   },
   "lead_frame": {
    "coder_a": {
@@ -341,7 +323,7 @@
     "evidence": [
      {
       "ref": "b9",
-      "quote": "1.5x your gift",
+      "quote": "1.5x your gift to reach more families like Sabine’s.",
       "valid": true,
       "kind": "text",
       "y": 137,
@@ -354,15 +336,15 @@
       "position": "first_screen"
      },
      {
-      "ref": "b11",
-      "quote": "1.5x match on all donations",
+      "ref": "b20",
+      "quote": "Give $100 now, deliver $150 with match",
       "valid": true,
       "kind": "text",
-      "y": 345,
+      "y": 580,
       "box": {
-       "x": 172,
-       "y": 345,
-       "w": 207,
+       "x": 126,
+       "y": 580,
+       "w": 298,
        "h": 20
       },
       "position": "first_screen"
@@ -500,7 +482,7 @@
     ],
     "present": true,
     "position": "lower",
-    "value": "across three continents"
+    "value": "delivered to people across three continents"
    },
    "status": "agreed",
    "present": true,
@@ -530,7 +512,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "$535,064 raised of $2M goal",
+      "quote": "$545,489 raised of $2M goal",
       "valid": true,
       "kind": "text",
       "y": 396,
@@ -565,7 +547,7 @@
     "evidence": [
      {
       "ref": "b12",
-      "quote": "$535,064 raised of $2M goal",
+      "quote": "$545,489 raised of $2M goal",
       "valid": true,
       "kind": "text",
       "y": 396,
@@ -756,16 +738,16 @@
       "position": "lower"
      },
      {
-      "ref": "b88",
-      "quote": "Study: Giving cash to mothers cut infant deaths in half",
+      "ref": "b89",
+      "quote": "cut infant deaths by 48%",
       "valid": true,
       "kind": "text",
-      "y": 5679,
+      "y": 5746,
       "box": {
        "x": 175,
-       "y": 5679,
-       "w": 495,
-       "h": 51
+       "y": 5746,
+       "w": 522,
+       "h": 124
       },
       "position": "lower"
      }
@@ -902,16 +884,16 @@
       "position": "lower"
      },
      {
-      "ref": "b33",
-      "quote": "Lower infant mortality",
+      "ref": "b38",
+      "quote": "2.5x",
       "valid": true,
       "kind": "text",
-      "y": 1478,
+      "y": 1117,
       "box": {
-       "x": 854,
-       "y": 1478,
-       "w": 76,
-       "h": 32
+       "x": 1150,
+       "y": 1117,
+       "w": 75,
+       "h": 49
       },
       "position": "lower"
      }
@@ -937,15 +919,15 @@
       "position": "lower"
      },
      {
-      "ref": "b33",
-      "quote": "Lower infant mortality",
+      "ref": "b39",
+      "quote": "Local economic multiplier",
       "valid": true,
       "kind": "text",
       "y": 1478,
       "box": {
-       "x": 854,
+       "x": 1150,
        "y": 1478,
-       "w": 76,
+       "w": 96,
        "h": 32
       },
       "position": "lower"
@@ -977,20 +959,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b41",
-      "quote": "Read independent reviews and real-world coverage of our work",
-      "valid": true,
-      "kind": "text",
-      "y": 1662,
-      "box": {
-       "x": 166,
-       "y": 1662,
-       "w": 872,
-       "h": 39
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b80",
       "quote": "academic studies on our programs",
       "valid": true,
@@ -1003,6 +971,20 @@
        "h": 44
       },
       "position": "lower"
+     },
+     {
+      "ref": "l31",
+      "quote": "Read the research",
+      "valid": true,
+      "kind": "link",
+      "y": 4713,
+      "box": {
+       "x": 1015,
+       "y": 4713,
+       "w": 205,
+       "h": 22
+      },
+      "position": "one_click"
      }
     ],
     "present": true,
@@ -1027,7 +1009,7 @@
      },
      {
       "ref": "b89",
-      "quote": "A randomized study in Kenya found",
+      "quote": "A randomized study in Kenya found that giving families a $1,000 GiveDirectly cash transfer cut infant deaths by 48%",
       "valid": true,
       "kind": "text",
       "y": 5746,
@@ -1038,20 +1020,6 @@
        "h": 124
       },
       "position": "lower"
-     },
-     {
-      "ref": "l31",
-      "quote": "Read the research",
-      "valid": true,
-      "kind": "link",
-      "y": 4713,
-      "box": {
-       "x": 1015,
-       "y": 4713,
-       "w": 205,
-       "h": 22
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -1080,16 +1048,16 @@
       "position": "lower"
      },
      {
-      "ref": "i11",
-      "note": "University of Oxford logo in funder/researcher logo row, with Global Innovation Fund, IKEA Foundation, Princeton, Google.org, USAID",
+      "ref": "i14",
+      "note": "Google.org logo in row with Oxford, Global Innovation Fund, Princeton, USAID",
       "valid": true,
       "kind": "image",
-      "y": 2665,
+      "y": 2669,
       "box": {
-       "x": 259,
-       "y": 2665,
-       "w": 108,
-       "h": 32
+       "x": 907,
+       "y": 2669,
+       "w": 115,
+       "h": 25
       },
       "position": "lower"
      }
@@ -1116,7 +1084,7 @@
      },
      {
       "ref": "i11",
-      "note": "University of Oxford logo in a row with Global Innovation Fund, IKEA Foundation, Princeton, Google.org and USAID",
+      "note": "logo row: University of Oxford, Global Innovation Fund, IKEA Foundation, Princeton, Google.org, USAID",
       "valid": true,
       "kind": "image",
       "y": 2665,
@@ -1125,20 +1093,6 @@
        "y": 2665,
        "w": 108,
        "h": 32
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i15",
-      "note": "USAID logo in the funders row",
-      "valid": true,
-      "kind": "image",
-      "y": 2667,
-      "box": {
-       "x": 1082,
-       "y": 2667,
-       "w": 91,
-       "h": 28
       },
       "position": "lower"
      }
@@ -1155,44 +1109,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i8",
-      "note": "Charity Navigator logo with 99% four-star rating tile",
+      "ref": "b53",
+      "quote": "Four-star charity rating",
       "valid": true,
-      "kind": "image",
-      "y": 2331,
+      "kind": "text",
+      "y": 2364,
       "box": {
-       "x": 414,
-       "y": 2331,
-       "w": 83,
-       "h": 40
+       "x": 199,
+       "y": 2364,
+       "w": 159,
+       "h": 17
       },
       "position": "lower"
      },
      {
-      "ref": "i9",
-      "note": "CharityWatch Top Rated seal, A rating",
+      "ref": "b55",
+      "quote": "CharityWatch rating",
       "valid": true,
-      "kind": "image",
-      "y": 2464,
+      "kind": "text",
+      "y": 2502,
       "box": {
-       "x": 432,
-       "y": 2464,
-       "w": 65,
-       "h": 50
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i10",
-      "note": "The Life You Can Save logo",
-      "valid": true,
-      "kind": "image",
-      "y": 2319,
-      "box": {
-       "x": 571,
-       "y": 2319,
-       "w": 90,
-       "h": 38
+       "x": 199,
+       "y": 2502,
+       "w": 137,
+       "h": 17
       },
       "position": "lower"
      }
@@ -1258,22 +1198,8 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i4",
-      "note": "New York Times logo and quote",
-      "valid": true,
-      "kind": "image",
-      "y": 2059,
-      "box": {
-       "x": 199,
-       "y": 2059,
-       "w": 180,
-       "h": 24
-      },
-      "position": "lower"
-     },
-     {
       "ref": "i5",
-      "note": "The Economist logo and quote",
+      "note": "The Economist logo with quote",
       "valid": true,
       "kind": "image",
       "y": 1767,
@@ -1286,16 +1212,16 @@
       "position": "lower"
      },
      {
-      "ref": "i7",
-      "note": "Forbes logo",
+      "ref": "i4",
+      "note": "New York Times logo on feature card",
       "valid": true,
       "kind": "image",
-      "y": 2043,
+      "y": 2059,
       "box": {
-       "x": 571,
-       "y": 2043,
-       "w": 74,
-       "h": 20
+       "x": 199,
+       "y": 2059,
+       "w": 180,
+       "h": 24
       },
       "position": "lower"
      }
@@ -1307,36 +1233,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b41",
-      "quote": "Read independent reviews and real-world coverage of our work",
+      "ref": "b44",
+      "quote": "This simple model is disrupting the traditional charity sector by cutting out the NGO middle man.",
       "valid": true,
       "kind": "text",
-      "y": 1662,
-      "box": {
-       "x": 166,
-       "y": 1662,
-       "w": 872,
-       "h": 39
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "The Economist logo with a quote about GiveDirectly",
-      "valid": true,
-      "kind": "image",
-      "y": 1767,
+      "y": 1865,
       "box": {
        "x": 571,
-       "y": 1767,
-       "w": 156,
-       "h": 18
+       "y": 1865,
+       "w": 289,
+       "h": 68
       },
       "position": "lower"
      },
      {
       "ref": "i4",
-      "note": "The New York Times logo with a quote about the infant mortality result",
+      "note": "The New York Times masthead on a coverage card",
       "valid": true,
       "kind": "image",
       "y": 2059,
@@ -1345,6 +1257,20 @@
        "y": 2059,
        "w": 180,
        "h": 24
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i7",
+      "note": "Forbes masthead on a coverage card",
+      "valid": true,
+      "kind": "image",
+      "y": 2043,
+      "box": {
+       "x": 571,
+       "y": 2043,
+       "w": 74,
+       "h": 20
       },
       "position": "lower"
      }
@@ -1378,30 +1304,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l9",
-      "quote": "Give $100 now, deliver $150 with match",
+      "ref": "b8",
+      "quote": "Donate",
       "valid": true,
-      "kind": "link",
-      "y": 565,
+      "kind": "text",
+      "y": 26,
       "box": {
-       "x": 105,
-       "y": 565,
-       "w": 340,
-       "h": 50
+       "x": 1318,
+       "y": 26,
+       "w": 54,
+       "h": 20
       },
       "position": "first_screen"
      },
      {
-      "ref": "l3",
-      "quote": "Donate",
+      "ref": "b20",
+      "quote": "Give $100 now, deliver $150 with match",
       "valid": true,
-      "kind": "link",
-      "y": 16,
+      "kind": "text",
+      "y": 580,
       "box": {
-       "x": 1286,
-       "y": 16,
-       "w": 118,
-       "h": 40
+       "x": 126,
+       "y": 580,
+       "w": 298,
+       "h": 20
       },
       "position": "first_screen"
      }
@@ -1427,20 +1353,6 @@
       "position": "first_screen"
      },
      {
-      "ref": "b12",
-      "quote": "$535,064 raised of $2M goal",
-      "valid": true,
-      "kind": "text",
-      "y": 396,
-      "box": {
-       "x": 105,
-       "y": 396,
-       "w": 243,
-       "h": 30
-      },
-      "position": "first_screen"
-     },
-     {
       "ref": "l9",
       "quote": "Give $100 now, deliver $150 with match",
       "valid": true,
@@ -1451,6 +1363,20 @@
        "y": 565,
        "w": 340,
        "h": 50
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b11",
+      "quote": "1.5x match on all donations",
+      "valid": true,
+      "kind": "text",
+      "y": 345,
+      "box": {
+       "x": 172,
+       "y": 345,
+       "w": 207,
+       "h": 20
       },
       "position": "first_screen"
      }
@@ -1484,30 +1410,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l49",
+      "ref": "b106",
       "quote": "Fundraise",
       "valid": true,
-      "kind": "link",
-      "y": 6642,
+      "kind": "text",
+      "y": 6652,
       "box": {
        "x": 36,
-       "y": 6642,
-       "w": 248,
-       "h": 40
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l52",
-      "quote": "Organize a workplace talk",
-      "valid": true,
-      "kind": "link",
-      "y": 6774,
-      "box": {
-       "x": 36,
-       "y": 6774,
-       "w": 248,
-       "h": 40
+       "y": 6652,
+       "w": 75,
+       "h": 20
       },
       "position": "lower"
      }
@@ -1527,20 +1439,6 @@
       "box": {
        "x": 36,
        "y": 6642,
-       "w": 248,
-       "h": 40
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l52",
-      "quote": "Organize a workplace talk",
-      "valid": true,
-      "kind": "link",
-      "y": 6774,
-      "box": {
-       "x": 36,
-       "y": 6774,
        "w": 248,
        "h": 40
       },
@@ -1573,16 +1471,16 @@
       "position": "lower"
      },
      {
-      "ref": "l32",
+      "ref": "b84",
       "quote": "Sign up",
       "valid": true,
-      "kind": "link",
-      "y": 5087,
+      "kind": "text",
+      "y": 5099,
       "box": {
-       "x": 903,
-       "y": 5087,
-       "w": 82,
-       "h": 40
+       "x": 919,
+       "y": 5099,
+       "w": 50,
+       "h": 17
       },
       "position": "lower"
      }
@@ -1681,16 +1579,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "1.5x your gift",
+      "ref": "b11",
+      "quote": "1.5x match on all donations",
       "valid": true,
       "kind": "text",
-      "y": 137,
+      "y": 345,
       "box": {
-       "x": 85,
-       "y": 137,
-       "w": 523,
-       "h": 98
+       "x": 172,
+       "y": 345,
+       "w": 207,
+       "h": 20
       },
       "position": "first_screen"
      }
@@ -1843,49 +1741,19 @@
   "leadership": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l64",
-      "quote": "People",
-      "valid": true,
-      "kind": "link",
-      "y": 6466,
-      "box": {
-       "x": 596,
-       "y": 6466,
-       "w": 248,
-       "h": 40
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l64",
-      "quote": "People",
-      "valid": true,
-      "kind": "link",
-      "y": 6466,
-      "box": {
-       "x": 596,
-       "y": 6466,
-       "w": 248,
-       "h": 40
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "present": false,
+   "position": "absent"
   },
   "hero_media": {
    "coder_a": {
@@ -1893,7 +1761,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "full-bleed photo of a woman with a toddler in a field, donation widget overlaid on the left",
+      "note": "full-bleed photo of a woman and child in a field, right two-thirds",
       "valid": true,
       "kind": "image",
       "y": 73,
@@ -1912,16 +1780,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i1",
-      "note": "full-bleed photo of a woman with a hoe holding a small child in a field, right two-thirds, donation form overlaid on left",
+      "ref": "s0",
+      "note": "full-bleed photo of a woman holding a hoe with a toddler on her lap in a field, donation card on the left",
       "valid": true,
-      "kind": "image",
-      "y": 73,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 73,
+       "y": 0,
        "w": 1440,
-       "h": 843
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1937,7 +1805,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "Sabine and her child in Rwanda, per caption",
+      "note": "woman seated with a child on her lap, captioned Sabine and her child in Rwanda",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1957,7 +1825,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "recipient Sabine and her child",
+      "note": "Sabine, a recipient, with her child in Rwanda (caption b23)",
       "valid": true,
       "kind": "image",
       "y": 73,
@@ -1966,20 +1834,6 @@
        "y": 73,
        "w": 1440,
        "h": 843
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b23",
-      "quote": "Sabine and her child in Rwanda",
-      "valid": true,
-      "kind": "text",
-      "y": 853,
-      "box": {
-       "x": 1160,
-       "y": 853,
-       "w": 180,
-       "h": 16
       },
       "position": "first_screen"
      }
@@ -1995,7 +1849,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "woman and child in hero photo",
+      "note": "woman and child in a field",
       "valid": true,
       "kind": "image",
       "y": 73,
@@ -2006,6 +1860,20 @@
        "h": 843
       },
       "position": "first_screen"
+     },
+     {
+      "ref": "i16",
+      "note": "portrait of Didier in Kenya",
+      "valid": true,
+      "kind": "image",
+      "y": 2968,
+      "box": {
+       "x": 174,
+       "y": 2968,
+       "w": 440,
+       "h": 400
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -2016,7 +1884,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "hero photo of a woman holding her child",
+      "note": "woman and toddler in a field, hero",
       "valid": true,
       "kind": "image",
       "y": 73,
@@ -2030,7 +1898,7 @@
      },
      {
       "ref": "i2",
-      "note": "Esther in Rwanda holding a mobile phone",
+      "note": "Esther in Rwanda smiling at a mobile phone",
       "valid": true,
       "kind": "image",
       "y": 1102,
@@ -2069,16 +1937,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "toddler on the mother's lap in hero photo",
+      "ref": "i1",
+      "note": "toddler on the woman's lap",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 73,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 73,
        "w": 1440,
-       "h": 900
+       "h": 843
       },
       "position": "first_screen"
      }
@@ -2091,7 +1959,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "toddler on Sabine's lap in the hero photo",
+      "note": "toddler sitting on Sabine's lap",
       "valid": true,
       "kind": "image",
       "y": 73,
@@ -2105,7 +1973,7 @@
      },
      {
       "ref": "i17",
-      "note": "Francoise with a small child",
+      "note": "small child beside Francoise",
       "valid": true,
       "kind": "image",
       "y": 2968,
@@ -2114,6 +1982,20 @@
        "y": 2968,
        "w": 440,
        "h": 400
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i19",
+      "note": "newborn baby held by Monica",
+      "valid": true,
+      "kind": "image",
+      "y": 5358,
+      "box": {
+       "x": 175,
+       "y": 5358,
+       "w": 525,
+       "h": 300
       },
       "position": "lower"
      }
@@ -2139,6 +2021,20 @@
        "x": 206,
        "y": 3402,
        "w": 374,
+       "h": 140
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b64",
+      "quote": "I got pregnant when I was seventeen years old and dropped out of school.",
+      "valid": true,
+      "kind": "text",
+      "y": 3402,
+      "box": {
+       "x": 654,
+       "y": 3402,
+       "w": 372,
        "h": 140
       },
       "position": "lower"
@@ -2177,20 +2073,6 @@
        "h": 140
       },
       "position": "lower"
-     },
-     {
-      "ref": "b67",
-      "quote": "My greatest achievement so far has been paying school fees for my daughter.",
-      "valid": true,
-      "kind": "text",
-      "y": 3402,
-      "box": {
-       "x": 1102,
-       "y": 3402,
-       "w": 372,
-       "h": 140
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -2203,19 +2085,20 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen is a live donation widget (progress bar, days left, donation count, amount buttons, monthly option) on top of the hero photo; it is both ask and fundraising-thermometer.",
-   "Matching campaign (1.5x) is the dominant message and carries a deadline ('14 days left').",
-   "Four stat 'bars' (87%, 48%, 90%, 2.5x) pair a number with a 'Giving cash is ...' claim, so evidence and argument for the model are combined.",
-   "Press, charity ratings and an independent-review framing are grouped in one dense 'trust' mosaic.",
-   "Recipient stories are presented as carousel cards with first-person quotes, a photo and a country flag."
+   "The hero is a live matching-gift widget: progress bar, days left, donation count and preset amounts, with the headline built around a named recipient (Sabine).",
+   "Trust is stacked in layers: press cards, rating seals (Charity Navigator, CharityWatch, Life You Can Save), funder/university logos and a four-number evidence strip.",
+   "Four headline stats in a carousel (87%, 48%, 90%, 2.5x) are framed as the case for cash: simple, proven, respectful, transformative.",
+   "Recipient testimonials include named first-person quotes with specific dollar amounts and a place flag.",
+   "Footer link 'People' goes to /team/ but the label is not in the leadership list, so leadership was coded false.",
+   "Footer lists many giving routes (legacy gifts, employer match, workplace talks, Sadaqah)."
   ],
   "coder_b": [
-   "The first screen is effectively a live fundraising widget: matching multiplier, progress bar toward a goal, countdown ('14 days left'), donation count and preset amounts. Urgency and social-proof devices are not captured by the codebook.",
-   "Who is served is never stated as a population on the first screen; it is personalised instead ('families like Sabine’s' plus a captioned photo). I did not count 'families like Sabine’s' as a named population.",
-   "Press, ratings and evaluator quotes are merged into one 'independent reviews and real-world coverage' block, so the press/ratings/endorsement split is drawn by the site, not the page.",
-   "Recipient testimonials put specific money amounts in recipients' mouths ('$400 per month', 'sewing machine for $150'), turning the stories into evidence of how cash is used.",
-   "'Values' in the footer was taken as the mission/values link; 'People in poverty deserve to choose how best to improve their lives' reads as a belief statement but is not framed as a mission, so I did not cite it.",
-   "Donor-service links (Donor sign in, edit monthly donation, download receipts) sit in the header and footer, showing an existing-donor audience as well as new donors."
+   "The hero is a live matching-campaign module: progress bar ($545,489 of $2M), deadline ('14 days left'), donation count and preset amounts. No code records urgency devices, deadlines or social-proof counters.",
+   "Efficiency framing ('no middlemen', 'directly', mobile money) recurs, and the 87% figure appears twice (stat card and impact strip).",
+   "Credibility is stacked in one block headed 'independent reviews and real-world coverage': press mastheads, Charity Navigator, CharityWatch and an evaluator quote side by side, then a funder logo row.",
+   "Story cards pair a named recipient, a country, an outcome headline ('doubled his income') and a first-person quote. One element meets ev_story, outcome_claim and beneficiary_voice together.",
+   "A world map shades the countries reached under the reach figure. Faith-specific giving (a 'Sadaqah' focus area) and donor-chosen 'Giving funds' sit in the nav and footer.",
+   "The footer link 'People' goes to /team/, but 'People' is not a listed leadership label, so I coded leadership false."
   ]
  },
  "models": {

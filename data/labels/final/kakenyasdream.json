@@ -1,22 +1,24 @@
 {
  "site_id": "kakenyasdream",
+ "scope": {
+  "in_scope": true,
+  "status": "agreed",
+  "reasons": {
+   "coder_a": "Programme-delivery NGO: b16 says it supports girls through education, health and economic empowerment programs in rural Kenya.",
+   "coder_b": "Programme-delivery NGO: b16 'We support girls and young women through holistic education, health, and economic empowerment programs' in rural Kenya, with a donate button and charity ratings."
+  }
+ },
  "codes": {
   "headline": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "The hero has only buttons, and b16 (26px h3, y=862) is the largest text on the first screen; its first line is visible at the bottom of s0.",
+   "referees": {
+    "referee": "B",
+    "check": "B"
+   },
+   "winner": "coder_b",
    "value": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya.",
    "evidence": [
-    {
-     "ref": "b16",
-     "quote": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya.",
-     "kind": "text",
-     "box": {
-      "x": 181,
-      "y": 862,
-      "w": 1078,
-      "h": 133
-     },
-     "position": "first_screen"
-    },
     {
      "ref": "b16",
      "quote": "Kakenya’s Dream is a community-led organization in rural southwestern Kenya.",
@@ -38,7 +40,7 @@
    "evidence": [
     {
      "ref": "b16",
-     "quote": "We support girls and young women",
+     "quote": "We support girls and young women through holistic education",
      "kind": "text",
      "box": {
       "x": 181,
@@ -50,7 +52,7 @@
     },
     {
      "ref": "b16",
-     "quote": "We support girls and young women",
+     "quote": "community-led organization in rural southwestern Kenya. We support girls and young women",
      "kind": "text",
      "box": {
       "x": 181,
@@ -136,7 +138,7 @@
     },
     {
      "ref": "b16",
-     "quote": "in rural southwestern Kenya",
+     "quote": "rural southwestern Kenya",
      "kind": "text",
      "box": {
       "x": 181,
@@ -160,7 +162,7 @@
    "evidence": [
     {
      "ref": "b16",
-     "quote": "We support girls and young women through holistic education, health, and economic empowerment programs",
+     "quote": "We support girls and young women through holistic education",
      "kind": "text",
      "box": {
       "x": 181,
@@ -171,20 +173,20 @@
      "position": "first_screen"
     },
     {
-     "ref": "i19",
-     "note": "hero video frame of a clinician with a stethoscope examining a baby held by its mother",
-     "kind": "image",
+     "ref": "s0",
+     "note": "background video of a clinician in a white coat with a stethoscope consulting a patient, with three orange buttons",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 81,
+      "y": 0,
       "w": 1440,
-      "h": 811
+      "h": 900
      },
      "position": "first_screen"
     },
     {
      "ref": "b16",
-     "quote": "We support girls and young women through holistic education, health, and economic empowerment programs",
+     "quote": "community-led organization in rural southwestern Kenya",
      "kind": "text",
      "box": {
       "x": 181,
@@ -200,7 +202,7 @@
    "status": "agreed",
    "present": true,
    "position": "lower",
-   "value": "1,441 girls supported to receive a quality education since 2009; 48,590 patients served at our health clinic",
+   "value": "1,441 girls supported to receive a quality education since 2009",
    "evidence": [
     {
      "ref": "b19",
@@ -227,18 +229,6 @@
      "position": "lower"
     },
     {
-     "ref": "b20",
-     "quote": "1,441",
-     "kind": "text",
-     "box": {
-      "x": 158,
-      "y": 1340,
-      "w": 120,
-      "h": 61
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b19",
      "quote": "girls supported to receive a quality education since 2009",
      "kind": "text",
@@ -259,6 +249,18 @@
       "y": 1397,
       "w": 216,
       "h": 109
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b25",
+     "quote": "girls and boys educated on their health and human rights",
+     "kind": "text",
+     "box": {
+      "x": 771,
+      "y": 1402,
+      "w": 224,
+      "h": 87
      },
      "position": "lower"
     }
@@ -284,13 +286,25 @@
     },
     {
      "ref": "b25",
-     "quote": "168 public schools across southwestern Kenya",
+     "quote": "in 168 public schools across southwestern Kenya",
      "kind": "text",
      "box": {
       "x": 771,
       "y": 1402,
       "w": 224,
       "h": 87
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "b36",
+     "quote": "Internet Access to 34 Rural Schools",
+     "kind": "text",
+     "box": {
+      "x": 219,
+      "y": 4042,
+      "w": 254,
+      "h": 62
      },
      "position": "lower"
     }
@@ -346,7 +360,7 @@
    "evidence": [
     {
      "ref": "b22",
-     "quote": "bringing life-saving services to a community that previously had little to no access to healthcare",
+     "quote": "bringing life-saving services to a community",
      "kind": "text",
      "box": {
       "x": 436,
@@ -357,16 +371,16 @@
      "position": "lower"
     },
     {
-     "ref": "l36",
-     "quote": "Impact",
-     "kind": "link",
+     "ref": "b17",
+     "quote": "Our Impact",
+     "kind": "text",
      "box": {
-      "x": 546,
-      "y": 6108,
-      "w": 106,
-      "h": 25
+      "x": 576,
+      "y": 1096,
+      "w": 288,
+      "h": 61
      },
-     "position": "one_click"
+     "position": "lower"
     },
     {
      "ref": "b22",
@@ -381,18 +395,6 @@
      "position": "lower"
     },
     {
-     "ref": "b42",
-     "quote": "How Maasai Communities are Rewriting the Rules for Girls",
-     "kind": "text",
-     "box": {
-      "x": 951,
-      "y": 4042,
-      "w": 260,
-      "h": 81
-     },
-     "position": "lower"
-    },
-    {
      "ref": "l20",
      "quote": "Learn more about our impact",
      "kind": "link",
@@ -403,55 +405,37 @@
       "h": 57
      },
      "position": "one_click"
+    },
+    {
+     "ref": "l36",
+     "quote": "Impact",
+     "kind": "link",
+     "box": {
+      "x": 546,
+      "y": 6108,
+      "w": 106,
+      "h": 25
+     },
+     "position": "one_click"
     }
    ]
   },
   "ev_story": {
-   "status": "agreed",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "l21",
-     "quote": "Read their stories",
-     "kind": "link",
-     "box": {
-      "x": 300,
-      "y": 3294,
-      "w": 199,
-      "h": 57
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "l21",
-     "quote": "Read their stories",
-     "kind": "link",
-     "box": {
-      "x": 300,
-      "y": 3294,
-      "w": 199,
-      "h": 57
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i22",
-     "note": "phone mockup behind the subscribe form shows a newsletter item 'Student Spotlight: Jackline Kanini' with her photo",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 4375,
-      "w": 1440,
-      "h": 893
-     },
-     "position": "lower"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "B",
+    "check": "A"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "ev_activity_numbers": {
    "status": "refereed",
-   "reason": "b36 'Brings Internet Access to 34 Rural Schools' counts an output delivered (internet connections installed at 34 schools), which is neither people reached nor an outcome.",
+   "reason": "b36 'Brings Internet Access to 34 Rural Schools' counts facilities equipped, an output.",
    "referees": {
     "referee": "B",
     "check": "B"
@@ -499,42 +483,6 @@
    "evidence": [
     {
      "ref": "i10",
-     "note": "Charity Navigator four-star badge in a row of four seals (Candid Platinum, two GlobalGiving badges)",
-     "kind": "image",
-     "box": {
-      "x": 1055,
-      "y": 5468,
-      "w": 215,
-      "h": 215
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i7",
-     "note": "Candid Platinum Transparency 2026 seal",
-     "kind": "image",
-     "box": {
-      "x": 174,
-      "y": 5472,
-      "w": 206,
-      "h": 206
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i8",
-     "note": "GlobalGiving Vetted Organization 2026 badge",
-     "kind": "image",
-     "box": {
-      "x": 445,
-      "y": 5457,
-      "w": 255,
-      "h": 236
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "i10",
      "note": "Charity Navigator four-star badge",
      "kind": "image",
      "box": {
@@ -546,14 +494,50 @@
      "position": "lower"
     },
     {
-     "ref": "i7",
-     "note": "Candid Platinum Transparency 2026 seal",
+     "ref": "i9",
+     "note": "GlobalGiving Site Visit Verified badge; Candid Platinum Transparency 2026 seal also shown",
      "kind": "image",
      "box": {
-      "x": 174,
-      "y": 5472,
-      "w": 206,
-      "h": 206
+      "x": 740,
+      "y": 5457,
+      "w": 255,
+      "h": 236
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "s3",
+     "note": "row of four badges above the footer: Candid Platinum Transparency 2026, GlobalGiving Vetted, GlobalGiving Site Visit Verified, Charity Navigator Four-Star",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 4500,
+      "w": 1440,
+      "h": 1800
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i10",
+     "note": "Charity Navigator Four-Star rating badge",
+     "kind": "image",
+     "box": {
+      "x": 1055,
+      "y": 5468,
+      "w": 215,
+      "h": 215
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i8",
+     "note": "GlobalGiving 'Vetted Organization 2026' badge",
+     "kind": "image",
+     "box": {
+      "x": 445,
+      "y": 5457,
+      "w": 255,
+      "h": 236
      },
      "position": "lower"
     }
@@ -589,16 +573,16 @@
      "position": "first_screen"
     },
     {
-     "ref": "b45",
-     "quote": "Join us in empowering the next generation. Change a life today.",
-     "kind": "text",
+     "ref": "l4",
+     "quote": "Donate",
+     "kind": "link",
      "box": {
-      "x": 130,
-      "y": 4494,
-      "w": 574,
-      "h": 63
+      "x": 1059,
+      "y": 12,
+      "w": 84,
+      "h": 27
      },
-     "position": "lower"
+     "position": "first_screen"
     },
     {
      "ref": "l4",
@@ -623,18 +607,6 @@
       "h": 57
      },
      "position": "first_screen"
-    },
-    {
-     "ref": "b45",
-     "quote": "Join us in empowering the next generation. Change a life today.",
-     "kind": "text",
-     "box": {
-      "x": 130,
-      "y": 4494,
-      "w": 574,
-      "h": 63
-     },
-     "position": "lower"
     }
    ]
   },
@@ -692,31 +664,61 @@
      "position": "lower"
     },
     {
-     "ref": "b68",
-     "quote": "Sign up here to get involved!",
-     "kind": "text",
+     "ref": "l30",
+     "quote": "Subscribe",
+     "kind": "link",
      "box": {
-      "x": 860,
-      "y": 6013,
-      "w": 404,
-      "h": 24
+      "x": 150,
+      "y": 5066,
+      "w": 127,
+      "h": 32
      },
      "position": "lower"
     }
    ]
   },
   "primary_cta": {
-   "status": "uncertain",
-   "reason": "The coders disagreed, and so did the two referees.",
-   "referees": {
-    "referee": "uncertain",
-    "check": "A"
-   },
-   "present": null,
-   "position": null,
-   "evidence": [],
-   "value": null,
-   "split": true
+   "status": "agreed",
+   "value": "learn",
+   "label": "The Dream",
+   "evidence": [
+    {
+     "ref": "l13",
+     "quote": "The Dream",
+     "kind": "link",
+     "box": {
+      "x": 293,
+      "y": 665,
+      "w": 148,
+      "h": 57
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "l13",
+     "quote": "The Dream",
+     "kind": "link",
+     "box": {
+      "x": 293,
+      "y": 665,
+      "w": 148,
+      "h": 57
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "s0",
+     "note": "three equal orange buttons across the lower hero: 'The Dream', 'The Plan', 'The Opportunity'",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
   },
   "primary_audience": {
    "status": "agreed",
@@ -724,7 +726,7 @@
    "evidence": [
     {
      "ref": "b45",
-     "quote": "Change a life today.",
+     "quote": "Join us in empowering the next generation. Change a life today.",
      "kind": "text",
      "box": {
       "x": 130,
@@ -747,14 +749,14 @@
      "position": "lower"
     },
     {
-     "ref": "b17",
-     "quote": "Our Impact",
-     "kind": "text",
+     "ref": "i10",
+     "note": "Charity Navigator Four-Star badge among donor-facing ratings",
+     "kind": "image",
      "box": {
-      "x": 576,
-      "y": 1096,
-      "w": 288,
-      "h": 61
+      "x": 1055,
+      "y": 5468,
+      "w": 215,
+      "h": 215
      },
      "position": "lower"
     }
@@ -798,61 +800,6 @@
    "evidence": []
   },
   "leadership": {
-   "status": "refereed",
-   "reason": "The phone mockup in i22 (s3) legibly shows the photo, signature and title of 'Kakenya Ntaiya, PhD, Founder and President', which names and pictures the organisation's leader.",
-   "referees": {
-    "referee": "B",
-    "check": "B"
-   },
-   "winner": "coder_b",
-   "present": true,
-   "position": "lower",
-   "evidence": [
-    {
-     "ref": "i22",
-     "note": "phone mockup shows a photo and signature of 'Kakenya Ntaiya, PhD, Founder and President'",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 4375,
-      "w": 1440,
-      "h": 893
-     },
-     "position": "lower"
-    }
-   ]
-  },
-  "hero_media": {
-   "status": "agreed",
-   "value": "video",
-   "evidence": [
-    {
-     "ref": "i19",
-     "note": "full-width background video (Homepage Hero), still shows a clinician examining a baby with a child in the foreground; no visible play control",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 81,
-      "w": 1440,
-      "h": 811
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "i19",
-     "note": "full-width autoplaying hero video (no visible play control) filling the first screen",
-     "kind": "image",
-     "box": {
-      "x": 0,
-      "y": 81,
-      "w": 1440,
-      "h": 811
-     },
-     "position": "first_screen"
-    }
-   ]
-  },
-  "hero_subject": {
    "status": "uncertain",
    "reason": "The coders disagreed, and so did the two referees.",
    "referees": {
@@ -865,14 +812,43 @@
    "value": null,
    "split": true
   },
-  "people_pictured": {
+  "hero_media": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
+   "value": "video",
+   "evidence": [
+    {
+     "ref": "i19",
+     "note": "full-width autoplay background video; still shows a woman doctor speaking with a male patient",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 81,
+      "w": 1440,
+      "h": 811
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i19",
+     "note": "full-width autoplaying background video ('Homepage Hero_sm'); s0 frame shows a clinician talking with a patient",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 81,
+      "w": 1440,
+      "h": 811
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "hero_subject": {
+   "status": "agreed",
+   "value": "workers",
    "evidence": [
     {
      "ref": "s0",
-     "note": "hero video shows a health worker, a child and an infant",
+     "note": "doctor with stethoscope consulting a patient in a clinic",
      "kind": "segment",
      "box": {
       "x": 0,
@@ -883,8 +859,39 @@
      "position": "first_screen"
     },
     {
+     "ref": "s0",
+     "note": "a clinician in a white coat with a stethoscope, right side, speaking to a man seen from behind on the left",
+     "kind": "segment",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+     },
+     "position": "first_screen"
+    }
+   ]
+  },
+  "people_pictured": {
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen",
+   "evidence": [
+    {
      "ref": "i19",
-     "note": "hero video shows a clinician, a mother and a baby",
+     "note": "hero video of a clinician and a patient",
+     "kind": "image",
+     "box": {
+      "x": 0,
+      "y": 81,
+      "w": 1440,
+      "h": 811
+     },
+     "position": "first_screen"
+    },
+    {
+     "ref": "i19",
+     "note": "hero video of a clinician and patient",
      "kind": "image",
      "box": {
       "x": 0,
@@ -896,7 +903,7 @@
     },
     {
      "ref": "i3",
-     "note": "two schoolgirls in uniform holding hands beside 'The Girls'",
+     "note": "two smiling schoolgirls in uniform",
      "kind": "image",
      "box": {
       "x": 720,
@@ -911,53 +918,53 @@
   "children_pictured": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
-     "ref": "s0",
-     "note": "child and baby in hero",
-     "kind": "segment",
+     "ref": "i5",
+     "note": "school pupils in uniform at a table in a school",
+     "kind": "image",
      "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s2",
-     "note": "two smiling schoolgirls in uniform in The Girls section",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 2700,
-      "w": 1440,
-      "h": 1800
+      "x": 560,
+      "y": 3806,
+      "w": 320,
+      "h": 213
      },
      "position": "lower"
     },
     {
-     "ref": "s0",
-     "note": "baby visible at the bottom left of the hero video frame",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
      "ref": "i3",
-     "note": "two girls of about 11 to 13 in school uniforms",
+     "note": "two smiling girls in school uniform",
      "kind": "image",
      "box": {
       "x": 720,
       "y": 3016,
       "w": 640,
       "h": 619
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i3",
+     "note": "two primary-school-age girls in uniform holding hands, 'The Girls' section",
+     "kind": "image",
+     "box": {
+      "x": 720,
+      "y": 3016,
+      "w": 640,
+      "h": 619
+     },
+     "position": "lower"
+    },
+    {
+     "ref": "i5",
+     "note": "schoolchildren in uniform at a table with an adult",
+     "kind": "image",
+     "box": {
+      "x": 560,
+      "y": 3806,
+      "w": 320,
+      "h": 213
      },
      "position": "lower"
     }
@@ -972,19 +979,19 @@
  },
  "observations": {
   "coder_a": [
-   "First screen has no headline text: the hero is a video with three orange buttons (The Dream, The Plan, The Opportunity) and the mission-like paragraph just below the fold line at y=862; I used that paragraph as headline.",
-   "The Dream / The Plan / The Opportunity buttons frame the organisation as a narrative sequence rather than a topic menu; unclear whether 'The Dream' is a vision statement.",
-   "Impact is shown as four icon counters (girls educated, patients, students taught, community members engaged) all counting people, so reach claims are plural and unfocused on one number.",
-   "A floating Donate button follows the visitor and the header has two Donate links.",
-   "Four third-party seals (Candid, two GlobalGiving badges, Charity Navigator) stand alone in a row near the footer, below a subscribe form over a photo."
+   "No headline: the first screen holds only three orange buttons (The Dream, The Plan, The Opportunity) over video, and a 26px description paragraph at the fold. I coded headline null.",
+   "Hero video shows a health clinic although the organisation is known for girls' education; the health programme leads visually.",
+   "A 'Platinum Transparency', 'Vetted' and 'Site Visit Verified' (GlobalGiving), and Charity Navigator badge row is placed right above the footer: a cluster of four third-party trust seals.",
+   "Impact tiles (1,441 girls, 48,590 patients, 47,963 learners, 34,268 community members) mix several audiences in one stat row.",
+   "The page contains a large full-width embedded story video 'Our Story' that did not render in the screenshot (black box)."
   ],
   "coder_b": [
-   "The first screen has no hero headline: an autoplaying video carries three navigation pills ('The Dream', 'The Plan', 'The Opportunity'); the only sizable text is the first line of an identity statement at the fold, coded as the headline. Codebook could say whether text cut off at the fold counts.",
-   "The organisation is named after its founder, and the founder appears only inside a phone mockup image (signature and title), not in text or a team link.",
-   "Four of the stats are framed with icons as 'Our Impact' but are reach and output counts (girls supported, patients served, students educated, community members engaged), not outcomes.",
-   "A dedicated 'The Girls: The next generation of women leaders' band frames beneficiaries aspirationally as future leaders rather than as recipients.",
-   "The subscribe form also collects SMS phone numbers with explicit consent to donation solicitations, a channel the codebook does not distinguish from email.",
-   "Hero CTA choice was ambiguous: three equal 'learn' pills in the hero vs one yellow Donate button in the header; coded learn."
+   "The first screen has no headline in the hero, only three navigation buttons ('The Dream', 'The Plan', 'The Opportunity') over a video; I took the 26px intro sentence at the bottom edge of s0 as the headline.",
+   "The founder's name is the brand, and her signature and role appear only inside a phone mockup of the newsletter; I coded leadership and ev_story from that mockup, which is an edge case for 'visible text'.",
+   "Four rating and verification badges (Candid, two GlobalGiving, Charity Navigator) sit together as a trust band just above the footer.",
+   "The impact stats sit right under the intro and mix reach, a place count and the founding year in one row ('since 2009').",
+   "The hero video changes scenes (a clinic consultation in s0, a women's group meeting in the full-page capture), so hero_subject depends on capture timing.",
+   "The sign-up form asks for an SMS phone number with consent to 'donation solicitations', so text-message fundraising is part of the sign-up."
   ]
  },
  "models": {

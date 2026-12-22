@@ -6,7 +6,7 @@
 - meta description: charity: water is a global nonprofit organization on a mission to end the water crisis by bringing clean and safe water to communities in need.
 - html lang: en
 - page height: 4410 px (first screen is y < 900)
-- captured: 2026-12-21T20:14:46+00:00
+- captured: 2026-12-22T00:15:03+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 6 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

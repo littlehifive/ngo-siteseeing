@@ -1,5 +1,13 @@
 {
  "site_id": "wateraid",
+ "scope": {
+  "in_scope": true,
+  "status": "agreed",
+  "reasons": {
+   "coder_a": "Programme-delivery NGO: b15 says it works with partners to install toilets and train local people.",
+   "coder_b": "Programme-delivery NGO: b15 says it works with partners to install toilets and train local people to maintain them."
+  }
+ },
  "codes": {
   "headline": {
    "status": "agreed",
@@ -32,22 +40,16 @@
    ]
   },
   "says_who": {
-   "status": "agreed",
+   "status": "refereed",
+   "reason": "b22 names 'people [who] still live without clean water, decent toilets and good hygiene' as the reason WaterAid exists and b18 says it helps 'people break free from poverty', groups defined by their situation.",
+   "referees": {
+    "referee": "A",
+    "check": "A"
+   },
+   "winner": "coder_b",
    "present": true,
    "position": "lower",
    "evidence": [
-    {
-     "ref": "b22",
-     "quote": "millions of people still live without clean water, decent toilets and good hygiene",
-     "kind": "text",
-     "box": {
-      "x": 96,
-      "y": 2064,
-      "w": 398,
-      "h": 117
-     },
-     "position": "lower"
-    },
     {
      "ref": "b18",
      "quote": "helping people break free from poverty",
@@ -92,30 +94,6 @@
      "position": "lower"
     },
     {
-     "ref": "b15",
-     "quote": "We work with partners to install toilets and train local people to maintain them.",
-     "kind": "text",
-     "box": {
-      "x": 566,
-      "y": 1237,
-      "w": 307,
-      "h": 259
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b16",
-     "quote": "We support hygiene education programmes across all our projects",
-     "kind": "text",
-     "box": {
-      "x": 968,
-      "y": 1237,
-      "w": 264,
-      "h": 345
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b14",
      "quote": "We collaborate with local partners to find the best solution for getting clean water to every community.",
      "kind": "text",
@@ -126,63 +104,26 @@
       "h": 302
      },
      "position": "lower"
+    },
+    {
+     "ref": "b15",
+     "quote": "We work with partners to install toilets and train local people to maintain them.",
+     "kind": "text",
+     "box": {
+      "x": 566,
+      "y": 1237,
+      "w": 307,
+      "h": 259
+     },
+     "position": "lower"
     }
    ]
   },
   "says_where": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "at their school in Chinganji, Malawi",
-     "kind": "text",
-     "box": {
-      "x": 1428,
-      "y": 656,
-      "w": 75,
-      "h": 526
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b9",
-     "quote": "at a clean water tap at their school in Chinganji, Malawi",
-     "kind": "text",
-     "box": {
-      "x": 1428,
-      "y": 656,
-      "w": 75,
-      "h": 526
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b19",
-     "quote": "Guaymaral, La Guajira, Colombia",
-     "kind": "text",
-     "box": {
-      "x": 84,
-      "y": 2446,
-      "w": 86,
-      "h": 334
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
-     "quote": "Mutukula village, Buyende District, Uganda",
-     "kind": "text",
-     "box": {
-      "x": 1332,
-      "y": 2446,
-      "w": 72,
-      "h": 550
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "mission_statement": {
    "status": "agreed",
@@ -257,7 +198,7 @@
     },
     {
      "ref": "b12",
-     "quote": "Our vision is of a world where everyone has clean water, decent toilets, and good hygiene. For health. For life. Forever.",
+     "quote": "Our vision is of a world where everyone has clean water",
      "kind": "text",
      "box": {
       "x": 48,
@@ -334,70 +275,9 @@
   },
   "ev_story": {
    "status": "agreed",
-   "present": true,
-   "position": "first_screen",
-   "evidence": [
-    {
-     "ref": "b9",
-     "quote": "Rachel, 12, Merifa, 15, Praise, 13 and Chisomo, 13, at a clean water tap at their school",
-     "kind": "text",
-     "box": {
-      "x": 1428,
-      "y": 656,
-      "w": 75,
-      "h": 526
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b19",
-     "quote": "Edgar collects water with friends from a newly installed tap",
-     "kind": "text",
-     "box": {
-      "x": 84,
-      "y": 2446,
-      "w": 86,
-      "h": 334
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b9",
-     "quote": "(L-R) Rachel, 12, Merifa, 15, Praise, 13 and Chisomo, 13, at a clean water tap at their school in Chinganji, Malawi",
-     "kind": "text",
-     "box": {
-      "x": 1428,
-      "y": 656,
-      "w": 75,
-      "h": 526
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "b19",
-     "quote": "Edgar collects water with friends from a newly installed tap",
-     "kind": "text",
-     "box": {
-      "x": 84,
-      "y": 2446,
-      "w": 86,
-      "h": 334
-     },
-     "position": "lower"
-    },
-    {
-     "ref": "b25",
-     "quote": "Martha Mbirire, 27, and Sawumu, 13, collecting unclean water from a valley dam shared with animals",
-     "kind": "text",
-     "box": {
-      "x": 1332,
-      "y": 2446,
-      "w": 72,
-      "h": 550
-     },
-     "position": "lower"
-    }
-   ]
+   "present": false,
+   "position": "absent",
+   "evidence": []
   },
   "ev_activity_numbers": {
    "status": "agreed",
@@ -483,18 +363,6 @@
      "position": "first_screen"
     },
     {
-     "ref": "l19",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 968,
-      "y": 2828,
-      "w": 86,
-      "h": 29
-     },
-     "position": "lower"
-    },
-    {
      "ref": "b39",
      "quote": "You can help change this.",
      "kind": "text",
@@ -517,7 +385,7 @@
   "ask_volunteer": {
    "status": "agreed",
    "present": true,
-   "position": "first_screen",
+   "position": "lower",
    "evidence": [
     {
      "ref": "l25",
@@ -530,18 +398,6 @@
       "h": 27
      },
      "position": "lower"
-    },
-    {
-     "ref": "l4",
-     "quote": "Get involved",
-     "kind": "link",
-     "box": {
-      "x": 903,
-      "y": 111,
-      "w": 198,
-      "h": 56
-     },
-     "position": "first_screen"
     },
     {
      "ref": "l25",
@@ -564,67 +420,25 @@
    "evidence": []
   },
   "primary_cta": {
-   "status": "agreed",
-   "value": "donate",
-   "label": "Donate",
-   "evidence": [
-    {
-     "ref": "l6",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1285,
-      "y": 111,
-      "w": 118,
-      "h": 53
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "dark button with yellow-green text in the top-right of the header",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "l6",
-     "quote": "Donate",
-     "kind": "link",
-     "box": {
-      "x": 1285,
-      "y": 111,
-      "w": 118,
-      "h": 53
-     },
-     "position": "first_screen"
-    },
-    {
-     "ref": "s0",
-     "note": "header 'Donate' button styled black with neon-yellow text, top right; the only distinct action button on the first screen",
-     "kind": "segment",
-     "box": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 900
-     },
-     "position": "first_screen"
-    }
-   ]
+   "status": "uncertain",
+   "reason": "The coders disagreed, and so did the two referees.",
+   "referees": {
+    "referee": "A",
+    "check": "B"
+   },
+   "present": null,
+   "position": null,
+   "evidence": [],
+   "value": null,
+   "split": true
   },
   "primary_audience": {
    "status": "agreed",
-   "value": "general",
+   "value": "donors",
    "evidence": [
     {
      "ref": "b18",
-     "quote": "we're focused on helping people break free from poverty",
+     "quote": "With your support, we'll reach everyone, everywhere within a generation.",
      "kind": "text",
      "box": {
       "x": 162,
@@ -635,26 +449,26 @@
      "position": "lower"
     },
     {
-     "ref": "b28",
-     "quote": "We work with our partners – from local communities to global allies – to reach everyone with clean water, decent toilets and good hygiene.",
+     "ref": "b18",
+     "quote": "With your support, we'll reach everyone, everywhere within a generation.",
      "kind": "text",
      "box": {
-      "x": 1344,
-      "y": 2064,
-      "w": 380,
+      "x": 162,
+      "y": 1771,
+      "w": 640,
       "h": 117
      },
      "position": "lower"
     },
     {
-     "ref": "b22",
-     "quote": "Ever wondered why millions of people still live without clean water, decent toilets and good hygiene?",
+     "ref": "b39",
+     "quote": "You can help change this.",
      "kind": "text",
      "box": {
-      "x": 96,
-      "y": 2064,
-      "w": 398,
-      "h": 117
+      "x": 968,
+      "y": 2867,
+      "w": 328,
+      "h": 94
      },
      "position": "lower"
     }
@@ -708,26 +522,26 @@
    "value": "photo",
    "evidence": [
     {
-     "ref": "i1",
-     "note": "full-width photo of smiling schoolgirls in blue and yellow uniforms",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-width photo of smiling schoolchildren in uniforms",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 191,
+      "y": 0,
       "w": 1440,
-      "h": 480
+      "h": 900
      },
      "position": "first_screen"
     },
     {
-     "ref": "i1",
-     "note": "full-width photo of schoolgirls in uniform at a clean water tap, Malawi",
-     "kind": "image",
+     "ref": "s0",
+     "note": "full-width photo of schoolgirls in uniform laughing at a school tap, upper two-thirds of the screen above a blue text panel",
+     "kind": "segment",
      "box": {
       "x": 0,
-      "y": 191,
+      "y": 0,
       "w": 1440,
-      "h": 480
+      "h": 900
      },
      "position": "first_screen"
     }
@@ -739,7 +553,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "schoolgirls at their school in Malawi, one smiling at camera",
+     "note": "schoolchildren at a clean water tap",
      "kind": "image",
      "box": {
       "x": 0,
@@ -751,7 +565,7 @@
     },
     {
      "ref": "i1",
-     "note": "schoolgirls Rachel, Merifa, Praise and Chisomo at a clean water tap at their school",
+     "note": "schoolgirls at a clean water tap at their school in Malawi",
      "kind": "image",
      "box": {
       "x": 0,
@@ -770,7 +584,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "photo of Malawian schoolgirls",
+     "note": "schoolchildren in uniform",
      "kind": "image",
      "box": {
       "x": 0,
@@ -782,7 +596,7 @@
     },
     {
      "ref": "i1",
-     "note": "hero photo of four schoolgirls laughing at a water tap",
+     "note": "hero photo of four schoolgirls at a water tap",
      "kind": "image",
      "box": {
       "x": 0,
@@ -793,11 +607,11 @@
      "position": "first_screen"
     },
     {
-     "ref": "i6",
-     "note": "woman and girl collecting water from a dam",
+     "ref": "i5",
+     "note": "woman collecting water from a river",
      "kind": "image",
      "box": {
-      "x": 634,
+      "x": -614,
       "y": 2034,
       "w": 710,
       "h": 427
@@ -813,7 +627,7 @@
    "evidence": [
     {
      "ref": "i1",
-     "note": "schoolchildren aged 12 to 15 in hero photo",
+     "note": "children aged 12 to 15 at school",
      "kind": "image",
      "box": {
       "x": 0,
@@ -825,7 +639,7 @@
     },
     {
      "ref": "i1",
-     "note": "hero photo of girls aged 12 to 15 in school uniform",
+     "note": "schoolgirls aged about 12 to 15 in uniform at a tap",
      "kind": "image",
      "box": {
       "x": 0,
@@ -837,7 +651,7 @@
     },
     {
      "ref": "i9",
-     "note": "mother with newborn twins",
+     "note": "newborn twins lying on a cloth",
      "kind": "image",
      "box": {
       "x": 944,
@@ -858,25 +672,24 @@
  },
  "observations": {
   "coder_a": [
-   "The first screen is an about-us style statement (We are WaterAid plus a vision) with no stat, no problem and no ask beyond the header Donate button.",
-   "Every photo carries a full caption with name, age and place and a photographer credit; this is a recurring pattern with a documentary tone.",
-   "Three cards state the three pillars (water, toilets, hygiene) in a way that doubles as the activity description.",
-   "A separate WASH Matters site for policy and practice is linked from the top bar, splitting the professional audience out of the main page.",
-   "The Donate card uses a problem statistic (2,700 women and newborn babies die daily) as its hook."
+   "Place names (Malawi, Colombia, Uganda) appear only in photo captions behind 'Open caption' buttons, so says_where is false.",
+   "A 'Why we're here' carousel and a three-card block (facts, research, donate) sit below the vision text; the donate card quotes a maternal-death figure as a problem.",
+   "Footer lists charity registration numbers for seven countries, a regulator signal rather than a rating.",
+   "Short hand-drawn icons and a wavy blue style carry the brand; the three-pillar structure (water, toilets, hygiene) repeats the mission."
   ],
   "coder_b": [
-   "The global homepage leads with identity and vision ('We are WaterAid') and carries almost no numbers: no reach, places, money or outcome figures; the only statistic is a problem statistic in the donate card.",
-   "Photo captions with names, ages, places and dates sit behind an (i) 'Open caption' toggle and are credited to photographers; they were counted for says_where and ev_story even though they are not visible without a click.",
-   "A top-bar link to a separate professional site (WASH Matters, policy and practice) and a research card signal a second audience of practitioners, kept off the main page.",
-   "Every activity statement is framed through partners ('with local partners', 'with our partners'), and an obsolescence line ('We'll stop when no charity like us is needed') stands in for a mission.",
-   "says_who was coded true on 'people break free from poverty' and 'people without clean water'; the page otherwise insists on universal framing ('everyone, everywhere'), which sits close to the generic-word exclusion.",
-   "'Get involved' (nav dropdown) was counted for ask_volunteer alongside the explicit footer 'Jobs and volunteering'."
+   "Every photo caption with names and places (hero, Edgar in Colombia, Martha in Uganda) sits behind an (i) 'Open caption' button, so the page names no place or person a visitor can see without clicking.",
+   "The hero button 'Explore our global strategy' starts at y=893, so only a blank white sliver shows on the first screen; I coded the filled menu Donate as primary_cta.",
+   "Three icon cards (tap, toilet, hand-washing) split the work into water, toilets and hygiene; the page repeats this triad as its organising idea throughout.",
+   "An exit-condition line frames the mission over time: 'We'll stop when no charity like us is needed.'",
+   "A top-bar link sends practitioners to a separate policy site (WASH Matters), so the homepage splits audiences between donors and sector professionals.",
+   "ask_volunteer rests only on the footer link 'Jobs and volunteering', which mixes careers with volunteering."
   ]
  },
  "models": {
   "coder_a": "Claude Sonnet",
   "coder_b": "Claude Opus"
  },
- "referee_model": null,
- "referee_check_model": null
+ "referee_model": "Claude Opus",
+ "referee_check_model": "Claude Sonnet"
 }

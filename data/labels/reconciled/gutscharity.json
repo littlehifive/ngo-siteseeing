@@ -1,0 +1,1279 @@
+{
+ "site_id": "gutscharity",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Patient charity: b13 and b48 say it is the national charity for the digestive system, running patient information and funding research."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Donor-funded health charity: b13 calls it the national charity for the digestive system, and it runs a patient helpline (b27-b28) and patient information (b16) as well as funding research (b18)."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "It's time to get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 287,
+      "box": {
+       "x": 896,
+       "y": 287,
+       "w": 432,
+       "h": 113
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "It's time to get to grips with guts",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "It's time to get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 287,
+      "box": {
+       "x": 896,
+       "y": 287,
+       "w": 432,
+       "h": 113
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "It's time to get to grips with guts",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "It's time to get to grips with guts"
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Expert information for patients",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 185,
+       "y": 1136,
+       "w": 271,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Expert information for patients",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 185,
+       "y": 1136,
+       "w": 271,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b18",
+      "quote": "The research we fund to fight digestive conditions",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 565,
+       "y": 1136,
+       "w": 310,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b18",
+      "quote": "The research we fund to fight digestive conditions",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 565,
+       "y": 1136,
+       "w": 310,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "Information, support and guidance when you need it most.",
+      "valid": true,
+      "kind": "text",
+      "y": 1694,
+      "box": {
+       "x": 156,
+       "y": 1694,
+       "w": 222,
+       "h": 64
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b48",
+      "quote": "Guts UK funds life-changing medical research into the whole digestive system.",
+      "valid": true,
+      "kind": "text",
+      "y": 2994,
+      "box": {
+       "x": 135,
+       "y": 2994,
+       "w": 520,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "help the UK get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 1373,
+      "box": {
+       "x": 150,
+       "y": 1373,
+       "w": 473,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b23",
+      "quote": "help the UK get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 1373,
+      "box": {
+       "x": 150,
+       "y": 1373,
+       "w": 473,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b48",
+      "quote": "1 in 8 deaths in the UK",
+      "valid": true,
+      "kind": "text",
+      "y": 2994,
+      "box": {
+       "x": 135,
+       "y": 2994,
+       "w": 520,
+       "h": 109
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "We exist to change that.",
+      "valid": true,
+      "kind": "text",
+      "y": 441,
+      "box": {
+       "x": 865,
+       "y": 441,
+       "w": 495,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "Our guts have been misunderstood, undervalued and underfunded for too long. We exist to change that.",
+      "valid": true,
+      "kind": "text",
+      "y": 441,
+      "box": {
+       "x": 865,
+       "y": 441,
+       "w": 495,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "It's time to get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 287,
+      "box": {
+       "x": 896,
+       "y": 287,
+       "w": 432,
+       "h": 113
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Guts UK is the national charity for the digestive system.",
+      "valid": true,
+      "kind": "text",
+      "y": 441,
+      "box": {
+       "x": 865,
+       "y": 441,
+       "w": 495,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "It's time to get to grips with guts",
+      "valid": true,
+      "kind": "text",
+      "y": 287,
+      "box": {
+       "x": 896,
+       "y": 287,
+       "w": 432,
+       "h": 113
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "Guts UK is the national charity for the digestive system.",
+      "valid": true,
+      "kind": "text",
+      "y": 441,
+      "box": {
+       "x": 865,
+       "y": 441,
+       "w": 495,
+       "h": 178
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b36",
+      "quote": "New £250,000 funding builds on Guts UK supported pancreatitis research",
+      "valid": true,
+      "kind": "text",
+      "y": 2162,
+      "box": {
+       "x": 291,
+       "y": 2162,
+       "w": 363,
+       "h": 79
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "dispute"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i23",
+      "note": "PIF TICK Trusted Information Creator seal in footer",
+      "valid": true,
+      "kind": "image",
+      "y": 3424,
+      "box": {
+       "x": 1035,
+       "y": 3424,
+       "w": 270,
+       "h": 167
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i23",
+      "note": "PIF TICK 'Trusted Information Creator' seal from the Patient Information Forum, footer",
+      "valid": true,
+      "kind": "image",
+      "y": 3424,
+      "box": {
+       "x": 1035,
+       "y": 3424,
+       "w": 270,
+       "h": 167
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b4",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "text",
+      "y": 33,
+      "box": {
+       "x": 1186,
+       "y": 33,
+       "w": 96,
+       "h": 30
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b24",
+      "quote": "Give a regular donation",
+      "valid": true,
+      "kind": "text",
+      "y": 1425,
+      "box": {
+       "x": 183,
+       "y": 1425,
+       "w": 196,
+       "h": 19
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "l5",
+      "quote": "Donate",
+      "valid": true,
+      "kind": "link",
+      "y": 15,
+      "box": {
+       "x": 1144,
+       "y": 15,
+       "w": 161,
+       "h": 66
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b23",
+      "quote": "Donate to us today and help the UK get to grips with guts.",
+      "valid": true,
+      "kind": "text",
+      "y": 1373,
+      "box": {
+       "x": 150,
+       "y": 1373,
+       "w": 473,
+       "h": 19
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l18",
+      "quote": "Give a single donation",
+      "valid": true,
+      "kind": "link",
+      "y": 1410,
+      "box": {
+       "x": 432,
+       "y": 1410,
+       "w": 263,
+       "h": 50
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Raise awareness and funds for Guts UK",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 955,
+       "y": 1136,
+       "w": 330,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "Raise awareness and funds for Guts UK",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 955,
+       "y": 1136,
+       "w": 330,
+       "h": 63
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "lower"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "SIGN UP FOR MORE FASCINATING FACTS",
+      "valid": true,
+      "kind": "text",
+      "y": 260,
+      "box": {
+       "x": 340,
+       "y": 260,
+       "w": 717,
+       "h": 67
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b44",
+      "quote": "sign up for more fascinating facts",
+      "valid": true,
+      "kind": "text",
+      "y": 2556,
+      "box": {
+       "x": 158,
+       "y": 2556,
+       "w": 276,
+       "h": 184
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b66",
+      "quote": "SIGN UP FOR MORE FASCINATING FACTS, THE LATEST RESEARCH DEVELOPMENTS",
+      "valid": true,
+      "kind": "text",
+      "y": 260,
+      "box": {
+       "x": 340,
+       "y": 260,
+       "w": 717,
+       "h": 67
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b44",
+      "quote": "sign up for more fascinating facts",
+      "valid": true,
+      "kind": "text",
+      "y": 2556,
+      "box": {
+       "x": 158,
+       "y": 2556,
+       "w": 276,
+       "h": 184
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l37",
+      "quote": "Keep updated",
+      "valid": true,
+      "kind": "link",
+      "y": 2978,
+      "box": {
+       "x": 835,
+       "y": 2978,
+       "w": 115,
+       "h": 22
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "What we do",
+      "valid": true,
+      "kind": "link",
+      "y": 667,
+      "box": {
+       "x": 1020,
+       "y": 667,
+       "w": 184,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "What we do"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l13",
+      "quote": "What we do",
+      "valid": true,
+      "kind": "link",
+      "y": 667,
+      "box": {
+       "x": 1020,
+       "y": 667,
+       "w": 184,
+       "h": 50
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "learn",
+    "label": "What we do"
+   },
+   "status": "agreed",
+   "value": "learn",
+   "label": "What we do"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Expert information for patients",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 185,
+       "y": 1136,
+       "w": 271,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "Information, support and guidance when you need it most.",
+      "valid": true,
+      "kind": "text",
+      "y": 1694,
+      "box": {
+       "x": 156,
+       "y": 1694,
+       "w": 222,
+       "h": 64
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b16",
+      "quote": "Expert information for patients",
+      "valid": true,
+      "kind": "text",
+      "y": 1136,
+      "box": {
+       "x": 185,
+       "y": 1136,
+       "w": 271,
+       "h": 63
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b28",
+      "quote": "Information, support and guidance when you need it most.",
+      "valid": true,
+      "kind": "text",
+      "y": 1694,
+      "box": {
+       "x": 156,
+       "y": 1694,
+       "w": 222,
+       "h": 64
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "agreed",
+   "value": "service_users"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "large photo of two women in branded t-shirts handing out leaflets in front of an inflatable colon, left 60% of hero",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "photo in the left 60% of the hero: two women in Guts UK t-shirts holding leaflets in front of an inflatable colon, a man in the foreground",
+      "valid": true,
+      "kind": "image",
+      "y": 199,
+      "box": {
+       "x": 0,
+       "y": 199,
+       "w": 864,
+       "h": 568
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "two Guts UK team members with patient leaflets",
+      "valid": true,
+      "kind": "image",
+      "y": 199,
+      "box": {
+       "x": 0,
+       "y": 199,
+       "w": 864,
+       "h": 568
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "two Guts UK team members in branded t-shirts handing out patient information leaflets",
+      "valid": true,
+      "kind": "image",
+      "y": 199,
+      "box": {
+       "x": 0,
+       "y": 199,
+       "w": 864,
+       "h": 568
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "workers"
+   },
+   "status": "agreed",
+   "value": "workers"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "two team members and a visitor in front of an inflatable colon",
+      "valid": true,
+      "kind": "image",
+      "y": 199,
+      "box": {
+       "x": 0,
+       "y": 199,
+       "w": 864,
+       "h": 568
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i2",
+      "note": "two women in Guts UK t-shirts and a man, in front of an inflatable colon",
+      "valid": true,
+      "kind": "image",
+      "y": 199,
+      "box": {
+       "x": 0,
+       "y": 199,
+       "w": 864,
+       "h": 568
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i4",
+      "note": "female scientist in a lab coat handling samples",
+      "valid": true,
+      "kind": "image",
+      "y": 896,
+      "box": {
+       "x": 535,
+       "y": 896,
+       "w": 370,
+       "h": 218
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i5",
+      "note": "runner with arms raised in a crowd of runners",
+      "valid": true,
+      "kind": "image",
+      "y": 896,
+      "box": {
+       "x": 935,
+       "y": 896,
+       "w": 370,
+       "h": 218
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Playful, humorous tone and branding (inflatable colon, 'Poo-Torial' tool, 'get to grips with guts'); a footer card repeats the Poo-Torial.",
+   "Self-service health tools and a helpline are promoted as products on the homepage: a patient-service charity, with a weekly lottery as a fundraising product.",
+   "A newsletter pop-up appears (b66) and the s0 view is dimmed behind it.",
+   "Footer carries a Fundraising Regulator badge and a PIF Tick seal; I counted only the PIF Tick as a seal.",
+   "The 'national charity' claim stands in for a place; no country count or reach number is given."
+  ],
+  "coder_b": [
+   "A newsletter sign-up pop-up (b65-b75) is in the page text on the first screen; the screenshot shows only the dimmed page behind it, so I coded the category codes from the page behind and counted the pop-up only for ask_newsletter.",
+   "Scope borderline: much of its work is funding medical research (a grantmaking element), but it also runs a helpline and patient information, so I kept it in scope.",
+   "Self-help tools for service users sit on the homepage (the 'Poo-Torial' stool checker, a helpline, symptom guides): the page doubles as a patient information portal.",
+   "A weekly lottery ('Win up to £25,000 every Friday') is promoted as a fundraising product alongside donations; no code captures lotteries or raffles.",
+   "Footer shows a Fundraising Regulator registration badge (not counted) and a PIF TICK health-information quality seal, which I counted as a rating seal; the codebook does not say whether information-quality marks count.",
+   "News item 'New £250,000 funding builds on Guts UK supported pancreatitis research' reads as funding from elsewhere, so I did not count it as claim_money."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

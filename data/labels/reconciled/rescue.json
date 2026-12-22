@@ -2,6 +2,18 @@
  "site_id": "rescue",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Humanitarian programme-delivery NGO: b17 says it provides emergency relief and helps communities rebuild."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Humanitarian NGO: b17 says the IRC provides emergency relief and helps communities rebuild, and b80 calls it a 501(c)(3) not-for-profit funded by donations (l18 Donate)."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -103,15 +115,15 @@
       "position": "first_screen"
      },
      {
-      "ref": "b48",
-      "quote": "helping refugees and immigrants thrive in the United States",
+      "ref": "b46",
+      "quote": "helping refugees and displaced families rebuild their lives after crisis",
       "valid": true,
       "kind": "text",
       "y": 4015,
       "box": {
-       "x": 980,
+       "x": 572,
        "y": 4015,
-       "w": 267,
+       "w": 295,
        "h": 80
       },
       "position": "lower"
@@ -130,7 +142,7 @@
     "evidence": [
      {
       "ref": "b17",
-      "quote": "we provide emergency relief wherever it's urgently needed, and help communities rebuild",
+      "quote": "we provide emergency relief wherever it's urgently needed",
       "valid": true,
       "kind": "text",
       "y": 874,
@@ -162,20 +174,6 @@
        "h": 129
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b21",
-      "quote": "people supported with improved water supply services",
-      "valid": true,
-      "kind": "text",
-      "y": 1250,
-      "box": {
-       "x": 426,
-       "y": 1250,
-       "w": 233,
-       "h": 47
-      },
-      "position": "lower"
      },
      {
       "ref": "b25",
@@ -239,30 +237,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "i1",
-      "note": "hero photo, alt text: a Palestinian mother carries her child past a destroyed building in Gaza",
+      "ref": "b48",
+      "quote": "helping refugees and immigrants thrive in the United States",
       "valid": true,
-      "kind": "image",
-      "y": 0,
+      "kind": "text",
+      "y": 4015,
       "box": {
-       "x": 720,
-       "y": 0,
-       "w": 720,
-       "h": 731
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "i4",
-      "note": "news card photo, alt text: women wait for the distribution of IRC dignity kits in Cameroon",
-      "valid": true,
-      "kind": "image",
-      "y": 2970,
-      "box": {
-       "x": 116,
-       "y": 2970,
-       "w": 592,
-       "h": 333
+       "x": 980,
+       "y": 4015,
+       "w": 267,
+       "h": 80
       },
       "position": "lower"
      }
@@ -310,16 +294,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b14",
-      "quote": "your tax-deductible gift will be matched 5X",
+      "ref": "l19",
+      "quote": "Match your gift",
       "valid": true,
-      "kind": "text",
-      "y": 410,
+      "kind": "link",
+      "y": 507,
       "box": {
        "x": 120,
-       "y": 410,
-       "w": 515,
-       "h": 59
+       "y": 507,
+       "w": 177,
+       "h": 48
       },
       "position": "first_screen"
      }
@@ -344,16 +328,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b14",
-      "quote": "your tax-deductible gift will be matched 5X",
+      "ref": "l19",
+      "quote": "Match your gift",
       "valid": true,
-      "kind": "text",
-      "y": 410,
+      "kind": "link",
+      "y": 507,
       "box": {
        "x": 120,
-       "y": 410,
-       "w": 515,
-       "h": 59
+       "y": 507,
+       "w": 177,
+       "h": 48
       },
       "position": "first_screen"
      }
@@ -368,30 +352,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b21",
-      "quote": "people supported with improved water supply services",
+      "ref": "b20",
+      "quote": "2.5 million",
       "valid": true,
       "kind": "text",
-      "y": 1250,
+      "y": 1204,
       "box": {
        "x": 426,
-       "y": 1250,
-       "w": 233,
-       "h": 47
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b25",
-      "quote": "people served by resettlement, asylum and integration programs globally",
-      "valid": true,
-      "kind": "text",
-      "y": 1250,
-      "box": {
-       "x": 1046,
-       "y": 1250,
-       "w": 278,
-       "h": 47
+       "y": 1204,
+       "w": 167,
+       "h": 44
       },
       "position": "lower"
      }
@@ -405,43 +375,55 @@
     "evidence": [
      {
       "ref": "b18",
-      "quote": "602,500+",
+      "quote": "602,500+ children and youth supported in learning programs",
+      "span": [
+       "b18",
+       "b19"
+      ],
       "valid": true,
       "kind": "text",
       "y": 1204,
       "box": {
        "x": 116,
        "y": 1204,
-       "w": 149,
-       "h": 44
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b19",
-      "quote": "children and youth supported in learning programs",
-      "valid": true,
-      "kind": "text",
-      "y": 1250,
-      "box": {
-       "x": 116,
-       "y": 1250,
        "w": 229,
-       "h": 47
+       "h": 93
       },
       "position": "lower"
      },
      {
-      "ref": "b25",
-      "quote": "people served by resettlement, asylum and integration programs globally",
+      "ref": "b20",
+      "quote": "2.5 million people supported with improved water supply services",
+      "span": [
+       "b20",
+       "b21"
+      ],
       "valid": true,
       "kind": "text",
-      "y": 1250,
+      "y": 1204,
       "box": {
-       "x": 1046,
-       "y": 1250,
-       "w": 278,
-       "h": 47
+       "x": 426,
+       "y": 1204,
+       "w": 233,
+       "h": 93
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "b22",
+      "quote": "723,300+ people admitted to nutrition programs",
+      "span": [
+       "b22",
+       "b23"
+      ],
+      "valid": true,
+      "kind": "text",
+      "y": 1204,
+      "box": {
+       "x": 736,
+       "y": 1204,
+       "w": 274,
+       "h": 68
       },
       "position": "lower"
      }
@@ -524,63 +506,19 @@
   "claim_money": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b61",
-      "quote": "86% Program services",
-      "valid": true,
-      "kind": "text",
-      "y": 4261,
-      "box": {
-       "x": 716,
-       "y": 4261,
-       "w": 152,
-       "h": 22
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "donut chart of FY25 spending: 86% program services, 8% management and general, 6% fundraising",
-      "valid": true,
-      "kind": "image",
-      "y": 1619,
-      "box": {
-       "x": 116,
-       "y": 1619,
-       "w": 696,
-       "h": 522
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b61",
-      "quote": "86% Program services",
-      "valid": true,
-      "kind": "text",
-      "y": 4261,
-      "box": {
-       "x": 716,
-       "y": 4261,
-       "w": 152,
-       "h": 22
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "claim_org_people": {
    "coder_a": {
@@ -604,61 +542,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b28",
-      "quote": "Our impact",
+      "ref": "b16",
+      "quote": "We help people survive, recover and rebuild their lives",
       "valid": true,
       "kind": "text",
-      "y": 1682,
+      "y": 790,
       "box": {
-       "x": 892,
-       "y": 1682,
-       "w": 221,
-       "h": 53
+       "x": 146,
+       "y": 790,
+       "w": 877,
+       "h": 44
       },
-      "position": "one_click"
+      "position": "first_screen"
      }
     ],
     "present": true,
-    "position": "one_click"
+    "position": "first_screen"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "b28",
-      "quote": "Our impact",
-      "valid": true,
-      "kind": "text",
-      "y": 1682,
-      "box": {
-       "x": 892,
-       "y": 1682,
-       "w": 221,
-       "h": 53
-      },
-      "position": "one_click"
-     },
-     {
-      "ref": "l20",
-      "quote": "Our impact",
-      "valid": true,
-      "kind": "link",
-      "y": 1619,
-      "box": {
-       "x": 116,
-       "y": 1619,
-       "w": 1208,
-       "h": 522
-      },
-      "position": "one_click"
-     }
-    ],
-    "present": true,
-    "position": "one_click"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
-   "status": "agreed",
-   "present": true,
-   "position": "one_click"
+   "status": "dispute"
   },
   "ev_story": {
    "coder_a": {
@@ -751,7 +658,7 @@
     "evidence": [
      {
       "ref": "b29",
-      "quote": "4-star rating and a 96% score from Charity Navigator",
+      "quote": "With a 4-star rating and a 96% score from Charity Navigator",
       "valid": true,
       "kind": "text",
       "y": 1772,
@@ -765,7 +672,7 @@
      },
      {
       "ref": "i12",
-      "note": "Charity Navigator four-star seal in footer, alongside BBB, Candid and CHS seals",
+      "note": "Charity Navigator four-star seal in footer",
       "valid": true,
       "kind": "image",
       "y": 4517,
@@ -873,30 +780,30 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b15",
+      "ref": "l19",
       "quote": "Match your gift",
       "valid": true,
-      "kind": "text",
-      "y": 521,
+      "kind": "link",
+      "y": 507,
       "box": {
-       "x": 152,
-       "y": 521,
-       "w": 113,
-       "h": 19
+       "x": 120,
+       "y": 507,
+       "w": 177,
+       "h": 48
       },
       "position": "first_screen"
      },
      {
-      "ref": "b12",
+      "ref": "l18",
       "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 89,
+      "kind": "link",
+      "y": 69,
       "box": {
-       "x": 1275,
-       "y": 89,
-       "w": 54,
-       "h": 19
+       "x": 1228,
+       "y": 69,
+       "w": 176,
+       "h": 59
       },
       "position": "first_screen"
      }
@@ -979,16 +886,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b5",
+      "ref": "l5",
       "quote": "Volunteer",
       "valid": true,
-      "kind": "text",
-      "y": 35,
+      "kind": "link",
+      "y": 16,
       "box": {
-       "x": 931,
-       "y": 35,
-       "w": 46,
-       "h": 15
+       "x": 897,
+       "y": 16,
+       "w": 96,
+       "h": 53
       },
       "position": "first_screen"
      }
@@ -1014,30 +921,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "b47",
+      "ref": "l28",
       "quote": "Volunteer",
       "valid": true,
-      "kind": "text",
-      "y": 3971,
+      "kind": "link",
+      "y": 3715,
       "box": {
-       "x": 980,
-       "y": 3971,
-       "w": 88,
-       "h": 24
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b45",
-      "quote": "Join Rescue Collective",
-      "valid": true,
-      "kind": "text",
-      "y": 3971,
-      "box": {
-       "x": 572,
-       "y": 3971,
-       "w": 203,
-       "h": 24
+       "x": 932,
+       "y": 3715,
+       "w": 392,
+       "h": 412
       },
       "position": "lower"
      }
@@ -1054,16 +947,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b65",
-      "quote": "Join our mailing list",
+      "ref": "b66",
+      "quote": "Subscribe",
       "valid": true,
       "kind": "text",
-      "y": 4211,
+      "y": 4259,
       "box": {
        "x": 932,
-       "y": 4211,
-       "w": 140,
-       "h": 22
+       "y": 4259,
+       "w": 381,
+       "h": 75
       },
       "position": "lower"
      }
@@ -1115,30 +1008,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b15",
+      "ref": "l19",
       "quote": "Match your gift",
       "valid": true,
-      "kind": "text",
-      "y": 521,
+      "kind": "link",
+      "y": 507,
       "box": {
-       "x": 152,
-       "y": 521,
-       "w": 113,
-       "h": 19
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b84",
-      "quote": "Donate now",
-      "valid": true,
-      "kind": "text",
-      "y": 850,
-      "box": {
-       "x": 933,
-       "y": 850,
-       "w": 91,
-       "h": 19
+       "x": 120,
+       "y": 507,
+       "w": 177,
+       "h": 48
       },
       "position": "first_screen"
      }
@@ -1160,20 +1039,6 @@
        "y": 507,
        "w": 177,
        "h": 48
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "yellow filled 'Match your gift' button under the hero headline, left half",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1284,7 +1149,7 @@
     "evidence": [
      {
       "ref": "i2",
-      "note": "FY25 efficiency donut chart: 86% program services, 8% management and general, 6% fundraising",
+      "note": "donut chart of FY25 spending: 86% program services, 8% management and general, 6% fundraising",
       "valid": true,
       "kind": "image",
       "y": 1619,
@@ -1306,20 +1171,6 @@
        "x": 716,
        "y": 4261,
        "w": 152,
-       "h": 22
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b63",
-      "quote": "6% Fundraising",
-      "valid": true,
-      "kind": "text",
-      "y": 4324,
-      "box": {
-       "x": 716,
-       "y": 4324,
-       "w": 105,
        "h": 22
       },
       "position": "lower"
@@ -1372,7 +1223,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "right half of hero is a photograph of a woman carrying a child among ruins",
+      "note": "photo filling the right half: woman holding a child among rubble",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1391,16 +1242,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "photo fills the right half of the hero, text on a grey panel on the left",
+      "ref": "i1",
+      "note": "photo filling the right half of the first screen: a mother carrying her child past destroyed buildings",
       "valid": true,
-      "kind": "segment",
+      "kind": "image",
       "y": 0,
       "box": {
-       "x": 0,
+       "x": 720,
        "y": 0,
-       "w": 1440,
-       "h": 900
+       "w": 720,
+       "h": 731
       },
       "position": "first_screen"
      }
@@ -1416,7 +1267,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "woman carrying a child past a destroyed building in Gaza",
+      "note": "a Palestinian mother carries her child past a destroyed building in Gaza",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1436,7 +1287,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "a mother carrying a small child past rubble of destroyed buildings (alt: Gaza)",
+      "note": "a Palestinian mother carrying a young child through rubble in Gaza",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1460,7 +1311,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "woman carrying a child in rubble",
+      "note": "photo of a mother carrying a child among rubble",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1481,7 +1332,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "mother carrying her child through rubble",
+      "note": "hero photo of a mother carrying her child through rubble",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1492,34 +1343,6 @@
        "h": 731
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i4",
-      "note": "group of women waiting for a distribution",
-      "valid": true,
-      "kind": "image",
-      "y": 2970,
-      "box": {
-       "x": 116,
-       "y": 2970,
-       "w": 592,
-       "h": 333
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i6",
-      "note": "portrait of an older woman in her kitchen",
-      "valid": true,
-      "kind": "image",
-      "y": 3715,
-      "box": {
-       "x": 116,
-       "y": 3715,
-       "w": 392,
-       "h": 294
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1535,7 +1358,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "toddler held by a woman",
+      "note": "toddler held by his mother",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1556,7 +1379,7 @@
     "evidence": [
      {
       "ref": "i1",
-      "note": "toddler carried by his mother in the hero photo",
+      "note": "a toddler held in the mother's arms in the hero photo",
       "valid": true,
       "kind": "image",
       "y": 0,
@@ -1567,34 +1390,6 @@
        "h": 731
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "i3",
-      "note": "young child walking hand in hand with a woman, and a barefoot boy on rubble",
-      "valid": true,
-      "kind": "image",
-      "y": 2376,
-      "box": {
-       "x": 116,
-       "y": 2376,
-       "w": 972,
-       "h": 547
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "father sitting with his young daughter",
-      "valid": true,
-      "kind": "image",
-      "y": 2970,
-      "box": {
-       "x": 732,
-       "y": 2970,
-       "w": 592,
-       "h": 333
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1624,19 +1419,19 @@
  },
  "observations": {
   "coder_a": [
-   "First screen is a time-limited matching-gift appeal (5X, by 12/31) with a repeated black donate banner at the bottom; the matching campaign dominates over any description of the organisation.",
-   "Efficiency is a recurring theme: a donut chart of 86/8/6 spending appears mid-page and again in the footer, next to rating seals.",
-   "Crisis Watch / Emergency Watchlist is promoted in the top bar and as the lead news feature, framing the site around global crises.",
-   "Photo captions in alt text name places (Gaza, Cameroon, Haiti, Ukraine) but visible copy rarely does.",
-   "Outcome claim coded from the 'Our impact' block title (which actually presents ratings and efficiency); no actual outcome statements appear."
+   "Time-limited 5X matching appeal dominates the first screen: hero button plus a sticky bottom banner with a 12/31 deadline.",
+   "Efficiency is argued with a spending donut chart ('86% Program services') presented twice, and charity-rating seals appear both in text and in the footer logo row.",
+   "A 'Crisis watch / Emergency Watchlist' of at-risk countries is a recurring top bar item and a featured story, a research-style product used for attention and as a news hook.",
+   "Several figures read as reach (people supported, admitted, served) with no outcomes behind them; I put them all in claim_reach.",
+   "outcome_claim is borderline: 'We help people survive, recover and rebuild their lives' is a general claim, not a measured result."
   ],
   "coder_b": [
-   "Two donation asks on the first screen: the hero match appeal and a sticky bottom banner with a deadline ('Make your tax-deductible gift by 12/31'); year-end deadline urgency and US tax-deductibility are recurring framings the codebook does not record.",
-   "Cost efficiency is a section of its own, written to donors ('you're investing in an organization that prioritizes efficiency'), and it returns in the footer as 'Our efficiency'. Expense ratio plus rating seals work as one credibility package.",
-   "The organisation's own flagship report, the 'Emergency Watchlist' crisis ranking, appears in the top utility bar and leads the news section. Problem framing sits below the fold, through the organisation's own research, while the hero leads with the ask.",
-   "Rating seals are marked up as 'Partner Logos' in the link labels; I coded them under ratings_awards only, and partner_logos as false.",
-   "A named person ('Nina') appears only in image alt text on the Donate card, with no visible caption or story, so ev_story was coded false.",
-   "Country-site switcher (U.S./Global, UK, Germany, Sweden, EU, Korea) signals a federated multinational structure."
+   "A time-bound 5X year-end match drives both the hero and a sticky bottom banner with a deadline ('ALL GIFTS MATCHED 5X: Make your tax-deductible gift by 12/31'). Deadline urgency has no code of its own.",
+   "Cost efficiency gets its own section ('Our commitment to cost efficiency'), and the 86/8/6 spending chart is repeated in the footer. The card headed 'Our impact' links to an efficiency article and talks only about ratings, so I did not count it as outcome_claim. The page treats 'impact' as efficiency.",
+   "The organisation's own crisis analysis is a flagship product: the Emergency Watchlist is promoted in the top utility bar and leads the news section.",
+   "Reach figures are framed by programme area and by year ('In 2025 alone…'), with an icon for each.",
+   "Named subjects (for example 'Nina' in Ukraine) and the place of the hero photo (Gaza) appear only in alt text, so the visible page has no individual stories and no place for the hero.",
+   "There are separate country sites (UK, Germany, Sweden, EU, Korea), and US domestic refugee work is presented alongside global relief."
   ]
  },
  "models": {

@@ -6,7 +6,7 @@
 - meta description: Gram Vikas is a development organisation enabling sustainable and equitable processes for a dignified quality of life of the rural communities.
 - html lang: None
 - page height: 5184 px (first screen is y < 900)
-- captured: 2026-12-21T20:13:33+00:00
+- captured: 2026-12-22T00:16:04+00:00
 - a cookie notice or site chooser was dismissed before capture
 
 ## Segments (screenshots in data/raw/gramvikas/seg/)
@@ -48,11 +48,11 @@ b22 | y=991 | 16px main | families with renewable energy sources for cooking
 b23 | y=1089 | 18px main ->l13 | VIEW MORE
 b24 | y=1226 | 48px h2 main | STORIES OF CHANGE
 b25 | y=1806 | 18px main ->l14 | COME VISIT US
-b26 | y=1551 | 14px main | Keonjhar
-b27 | y=1590 | 24px h5 main ->l15 | Bal Sabha boosts confidence in children and reinforce positive behaviour
-b28 | y=1674 | 16px main | Children’s Clubs encourage children to learn new activities that enhance their value system and interpersonal skills. READ MORE
-b29 | y=1809 | 16px main ->l17 | Education & Youth
-b30 | y=1809 | 16px main ->l18 | Village Institutions
+b26 | y=1551 | 14px main | Nayagarh
+b27 | y=1590 | 24px h5 main ->l15 | Alleviating Biridihi’s water and sanitation crisis via community participation
+b28 | y=1674 | 16px main | Residents participate in building an overhead water tank to solve Biridihi’s water crisis. READ MORE
+b29 | y=1809 | 16px main ->l17 | Sanitation & Health
+b30 | y=1809 | 16px main ->l18 | Water
 b31 | y=1971 | 48px h2 main | What We're Hearing
 b32 | y=2430 | 24px h3 main | Where Water Flows
 b33 | y=2461 | 14px main | Celebrating the people, places, and possibilities of a water-secure rural Odisha.
@@ -115,10 +115,10 @@ l11 | y=542 | link | Education & Youth -> /focus_area/education/
 l12 | y=542 | link | Disaster Response -> /focus_area/disaster-response/
 l13 | y=1073 | link | VIEW MORE -> /impact-page/
 l14 | y=1790 | link | COME VISIT US -> /visit-us/
-l15 | y=1590 | link | Bal Sabha boosts confidence in children and reinforce positive behaviour -> /blg/bal-sabha-boost-confidence-in-children-and-reinforce-positive-life-long-beh
-l16 | y=1699 | link | READ MORE -> /blg/bal-sabha-boost-confidence-in-children-and-reinforce-positive-life-long-beh
-l17 | y=1752 | link | Education & Youth -> /focus_area/education/
-l18 | y=1752 | link | Village Institutions -> /focus_area/village-institutions/
+l15 | y=1590 | link | Alleviating Biridihi’s water and sanitation crisis via community participation -> /blg/alleviating-biridihis-water-and-sanitation-crisis-via-community-participati
+l16 | y=1699 | link | READ MORE -> /blg/alleviating-biridihis-water-and-sanitation-crisis-via-community-participati
+l17 | y=1752 | link | Sanitation & Health -> /focus_area/sanitation-hygiene/
+l18 | y=1752 | link | Water -> /focus_area/water/
 l19 | y=2878 | link | KNOW OUR STORY -> /history-page/
 l20 | y=3460 | link | DONATE -> /donation-form-1/
 l21 | y=3601 | link | VOLUNTEER -> /volunteer/
@@ -160,9 +160,9 @@ i9 | y=542 | 75x47 | main img ->l12 | (no alt) | Disaster_respon_active.svg
 i10 | y=924 | 62x62 | main img | (no alt) | Group.png
 i11 | y=924 | 62x86 | main img | (no alt) | Group-4.png
 i12 | y=924 | 62x61 | main img | (no alt) | Group-6.png
-i13 | y=1315 | 460x384 | main img | Second slide | Keonjhar.png
-i14 | y=1752 | 50x50 | main img ->l17 | (no alt) | EDUCATION_active.svg
-i15 | y=1765 | 46x35 | main img ->l18 | (no alt) | Village_Institutions_active.svg
+i13 | y=1315 | 460x384 | main img | Second slide | Nayagarh.png
+i14 | y=1752 | 50x50 | main img ->l17 | (no alt) | SANITATION_HYGIENE_active.svg
+i15 | y=1752 | 50x50 | main img ->l18 | (no alt) | water_active.svg
 i16 | y=2080 | 604x340 | main img | video | Where-Water-Flows.png
 i17 | y=2596 | 191x597 | main img | (no alt) | TIMELINE_FULL.gif
 i18 | y=3370 | 252x378 | main img | (no alt) | 1.png

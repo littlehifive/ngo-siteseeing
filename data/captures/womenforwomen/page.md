@@ -6,7 +6,7 @@
 - meta description: Helping women survivors of war and conflict rebuild their lives
 - html lang: en
 - page height: 7502 px (first screen is y < 900)
-- captured: 2026-12-21T20:12:17+00:00
+- captured: 2026-12-22T00:15:14+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 6 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

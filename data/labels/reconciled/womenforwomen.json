@@ -2,6 +2,18 @@
  "site_id": "womenforwomen",
  "a_is": "coder_a",
  "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b39 says it provides skills, knowledge and resources to women in conflict-affected countries."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b18 says it has supported marginalized women in conflict-affected countries for over 30 years, and b109 says it is a 501(c)(3) nonprofit."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -66,20 +78,6 @@
        "h": 183
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b15",
-      "quote": "women and girls face growing uncertainty in conflict zones",
-      "valid": true,
-      "kind": "text",
-      "y": 513,
-      "box": {
-       "x": 80,
-       "y": 513,
-       "w": 473,
-       "h": 119
-      },
-      "position": "first_screen"
      }
     ],
     "present": true,
@@ -90,7 +88,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "Help Survivors of War",
+      "quote": "Survivors of War",
       "valid": true,
       "kind": "text",
       "y": 311,
@@ -99,20 +97,6 @@
        "y": 311,
        "w": 418,
        "h": 183
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b15",
-      "quote": "women and girls face growing uncertainty in conflict zones",
-      "valid": true,
-      "kind": "text",
-      "y": 513,
-      "box": {
-       "x": 80,
-       "y": 513,
-       "w": 473,
-       "h": 119
       },
       "position": "first_screen"
      },
@@ -155,20 +139,6 @@
        "h": 50
       },
       "position": "lower"
-     },
-     {
-      "ref": "b39",
-      "quote": "providing skills, knowledge, and resources",
-      "valid": true,
-      "kind": "text",
-      "y": 2320,
-      "box": {
-       "x": 346,
-       "y": 2320,
-       "w": 748,
-       "h": 55
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -207,7 +177,7 @@
      },
      {
       "ref": "b57",
-      "quote": "Help provide reliable period products and health education they can count on.",
+      "quote": "Help provide reliable period products and health education",
       "valid": true,
       "kind": "text",
       "y": 3757,
@@ -233,7 +203,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "top banner 'Gaza Flood Response [2X MATCH]' names Gaza",
+      "note": "red banner at top: Gaza Flood Response [2X MATCH]",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -268,7 +238,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "top banner headline 'Gaza Flood Response [2X MATCH]' across the first screen",
+      "note": "top banner headline 'Gaza Flood Response [2X MATCH]'",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -321,8 +291,22 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b17",
+      "quote": "Our Mission",
+      "valid": true,
+      "kind": "text",
+      "y": 986,
+      "box": {
+       "x": 622,
+       "y": 986,
+       "w": 195,
+       "h": 43
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b18",
-      "quote": "Our vision is to create a world in which all women determine the course of their lives and reach their full potential.",
+      "quote": "Our vision is to create a world in which all women determine the course of their lives",
       "valid": true,
       "kind": "text",
       "y": 1042,
@@ -383,7 +367,7 @@
     "evidence": [
      {
       "ref": "b14",
-      "quote": "Year End Match",
+      "quote": "Year End Match: Help Survivors of War",
       "valid": true,
       "kind": "text",
       "y": 311,
@@ -454,6 +438,20 @@
     "type": "presence",
     "evidence": [
      {
+      "ref": "b21",
+      "quote": "675,544",
+      "valid": true,
+      "kind": "text",
+      "y": 1262,
+      "box": {
+       "x": 156,
+       "y": 1262,
+       "w": 270,
+       "h": 87
+      },
+      "position": "lower"
+     },
+     {
       "ref": "b23",
       "quote": "cumulative women and girls served and reached",
       "valid": true,
@@ -463,20 +461,6 @@
        "x": 161,
        "y": 1361,
        "w": 259,
-       "h": 50
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "new women and girls served and reached in 2025",
-      "valid": true,
-      "kind": "text",
-      "y": 1361,
-      "box": {
-       "x": 566,
-       "y": 1361,
-       "w": 307,
        "h": 50
       },
       "position": "lower"
@@ -569,7 +553,7 @@
     "evidence": [
      {
       "ref": "b48",
-      "quote": "for women in 17 countries around the world",
+      "quote": "women in 17 countries around the world",
       "valid": true,
       "kind": "text",
       "y": 2977,
@@ -689,24 +673,10 @@
        "h": 23
       },
       "position": "one_click"
-     },
-     {
-      "ref": "b82",
-      "quote": "creates sustainable change",
-      "valid": true,
-      "kind": "text",
-      "y": 5867,
-      "box": {
-       "x": 94,
-       "y": 5867,
-       "w": 545,
-       "h": 61
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
@@ -724,28 +694,14 @@
        "h": 23
       },
       "position": "one_click"
-     },
-     {
-      "ref": "b39",
-      "quote": "providing skills, knowledge, and resources that create sustainable change for women, their families, and their communities",
-      "valid": true,
-      "kind": "text",
-      "y": 2320,
-      "box": {
-       "x": 346,
-       "y": 2320,
-       "w": 748,
-       "h": 55
-      },
-      "position": "lower"
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "one_click"
   },
   "ev_story": {
    "coder_a": {
@@ -753,7 +709,7 @@
     "evidence": [
      {
       "ref": "b63",
-      "quote": "My name is Arika: I survived sexual violence, but it doesn’t define the rest of my life.",
+      "quote": "My name is Arika: I survived sexual violence",
       "valid": true,
       "kind": "text",
       "y": 4793,
@@ -767,7 +723,7 @@
      },
      {
       "ref": "b67",
-      "quote": "My name is Sabah: I'm still waiting for justice since the Assad regime fell",
+      "quote": "My name is Sabah",
       "valid": true,
       "kind": "text",
       "y": 4793,
@@ -811,20 +767,6 @@
        "y": 4793,
        "w": 571,
        "h": 64
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i3",
-      "note": "photo of Arika at a small shop front, illustrating her story",
-      "valid": true,
-      "kind": "image",
-      "y": 4382,
-      "box": {
-       "x": 90,
-       "y": 4382,
-       "w": 612,
-       "h": 460
       },
       "position": "lower"
      }
@@ -961,7 +903,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "red top banner 'Gaza Flood Response [2X MATCH]' with DONATE button",
+      "note": "red banner with DONATE button at top; teal DONATE NOW button in hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -974,30 +916,16 @@
       "position": "first_screen"
      },
      {
-      "ref": "l11",
+      "ref": "b16",
       "quote": "DONATE NOW",
       "valid": true,
-      "kind": "link",
-      "y": 656,
+      "kind": "text",
+      "y": 675,
       "box": {
-       "x": 80,
-       "y": 656,
-       "w": 184,
-       "h": 56
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "l3",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "link",
-      "y": 32,
-      "box": {
-       "x": 1018,
-       "y": 32,
-       "w": 114,
-       "h": 49
+       "x": 122,
+       "y": 675,
+       "w": 100,
+       "h": 18
       },
       "position": "first_screen"
      }
@@ -1010,7 +938,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "red top banner 'Gaza Flood Response [2X MATCH]' with a red DONATE button, top right",
+      "note": "red top banner 'Gaza Flood Response [2X MATCH]' with a DONATE button, top right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1109,20 +1037,6 @@
        "h": 60
       },
       "position": "lower"
-     },
-     {
-      "ref": "l40",
-      "quote": "Subscribe",
-      "valid": true,
-      "kind": "link",
-      "y": 6910,
-      "box": {
-       "x": 663,
-       "y": 6910,
-       "w": 114,
-       "h": 49
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -1172,16 +1086,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "l11",
+      "ref": "b16",
       "quote": "DONATE NOW",
       "valid": true,
-      "kind": "link",
-      "y": 656,
+      "kind": "text",
+      "y": 675,
       "box": {
-       "x": 80,
-       "y": 656,
-       "w": 184,
-       "h": 56
+       "x": 122,
+       "y": 675,
+       "w": 100,
+       "h": 18
       },
       "position": "first_screen"
      }
@@ -1205,20 +1119,6 @@
        "h": 56
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "s0",
-      "note": "teal pill 'DONATE NOW' button under the hero text, left; a red DONATE button also sits in the top banner",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
-      },
-      "position": "first_screen"
      }
     ],
     "value": "donate",
@@ -1234,7 +1134,7 @@
     "evidence": [
      {
       "ref": "b15",
-      "quote": "your support is giving them hope and strength",
+      "quote": "Make a year end gift and it will be matched for more impact!",
       "valid": true,
       "kind": "text",
       "y": 513,
@@ -1308,10 +1208,10 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "l17",
+      "ref": "b41",
       "quote": "2025 Annual Report",
       "valid": true,
-      "kind": "link",
+      "kind": "text",
       "y": 2700,
       "box": {
        "x": 110,
@@ -1328,20 +1228,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b41",
-      "quote": "2025 Annual Report",
-      "valid": true,
-      "kind": "text",
-      "y": 2700,
-      "box": {
-       "x": 110,
-       "y": 2700,
-       "w": 327,
-       "h": 43
-      },
-      "position": "one_click"
-     },
      {
       "ref": "l17",
       "quote": "2025 Annual Report",
@@ -1387,7 +1273,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "large photo of a smiling woman in a leopard-print headscarf on the right, with sparkle overlay",
+      "note": "full-bleed photo of a smiling woman in a leopard-print headscarf, right half, brick wall behind",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1406,16 +1292,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "i10",
-      "note": "full-width hero photo of a smiling woman in a leopard-print headscarf, with holiday sparkle overlay",
+      "ref": "s0",
+      "note": "full-width photo of a smiling woman in a leopard-print headscarf against a brick wall, right half; headline text over the left",
       "valid": true,
-      "kind": "image",
-      "y": 154,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 154,
+       "y": 0,
        "w": 1440,
-       "h": 750
+       "h": 900
       },
       "position": "first_screen"
      }
@@ -1431,7 +1317,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "close-up portrait of a woman looking upward and smiling",
+      "note": "portrait of a smiling woman looking upward, presented as a survivor the appeal helps",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1451,7 +1337,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "smiling woman in a headscarf looking upward, right half, presented as a survivor of war helped by the programme",
+      "note": "a woman presented as one of the survivors of war the appeal is for",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1475,7 +1361,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "hero portrait of a smiling woman in headscarf",
+      "note": "photo of a smiling woman in a headscarf in the hero",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1495,22 +1381,22 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "i10",
+      "ref": "s0",
       "note": "hero photo of a smiling woman in a headscarf",
       "valid": true,
-      "kind": "image",
-      "y": 154,
+      "kind": "segment",
+      "y": 0,
       "box": {
        "x": 0,
-       "y": 154,
+       "y": 0,
        "w": 1440,
-       "h": 750
+       "h": 900
       },
       "position": "first_screen"
      },
      {
       "ref": "i3",
-      "note": "Arika at her shop",
+      "note": "photo of Arika in her shop",
       "valid": true,
       "kind": "image",
       "y": 4382,
@@ -1519,6 +1405,20 @@
        "y": 4382,
        "w": 612,
        "h": 460
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "i9",
+      "note": "large photo of a woman in a red headscarf",
+      "valid": true,
+      "kind": "image",
+      "y": 5583,
+      "box": {
+       "x": 0,
+       "y": 5583,
+       "w": 1440,
+       "h": 950
       },
       "position": "lower"
      }
@@ -1533,93 +1433,35 @@
   "children_pictured": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i5",
-      "note": "blog thumbnail of a teen girl in bright pink shirt",
-      "valid": true,
-      "kind": "image",
-      "y": 5172,
-      "box": {
-       "x": 90,
-       "y": 5172,
-       "w": 288,
-       "h": 172
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "i2",
-      "note": "End Period Poverty graphic: young adolescent girl in a red hijab, appears about 12 to 15",
-      "valid": true,
-      "kind": "image",
-      "y": 3608,
-      "box": {
-       "x": 652,
-       "y": 3608,
-       "w": 568,
-       "h": 394
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "i5",
-      "note": "International Day of the Girl blog image: teenage girl in a pink shirt",
-      "valid": true,
-      "kind": "image",
-      "y": 5172,
-      "box": {
-       "x": 90,
-       "y": 5172,
-       "w": 288,
-       "h": 172
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "beneficiary_voice": {
    "coder_a": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "b64",
-      "quote": "My name is Arika. I'm 50 years old",
+      "ref": "b63",
+      "quote": "I survived sexual violence, but it doesn’t define the rest of my life.",
       "valid": true,
       "kind": "text",
-      "y": 4867,
+      "y": 4793,
       "box": {
        "x": 110,
-       "y": 4867,
-       "w": 532,
-       "h": 44
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b68",
-      "quote": "My name is Sabah Harmoush. I live with my three children",
-      "valid": true,
-      "kind": "text",
-      "y": 4867,
-      "box": {
-       "x": 758,
-       "y": 4867,
-       "w": 541,
-       "h": 44
+       "y": 4793,
+       "w": 558,
+       "h": 64
       },
       "position": "lower"
      }
@@ -1669,19 +1511,20 @@
  },
  "observations": {
   "coder_a": [
-   "A time-bound matching appeal (Year End Match) is the hero message and a second red banner promotes a separate Gaza flood emergency with a 2X match; matching appeals stack on the first screen.",
-   "Giving is presented in several product forms: a $35 monthly sponsorship ('Support a Sister'), a holiday gift catalog of symbolic gifts, and a period-poverty appeal.",
-   "Stats tiles mix reach numbers with a $35 price point as the third tile, so cost-per-woman sits beside impact numbers.",
-   "Stories are first-person and carry trigger warnings; the section is framed as the voice of the women served.",
-   "The footer carries an 'Agentic Giving' link, a machine-readable giving page, which is unusual."
+   "A red top banner on the first screen (Gaza Flood Response, 2X MATCH, Donate button) is drawn in the screenshot but missing from the Blocks list; a second, unrelated appeal sits above the hero's own year-end match.",
+   "Matching-gift framing dominates: year-end match in the hero, 2X match banner, and a holiday gift catalog (symbolic gifts with e-cards) as a mid-page product-style section.",
+   "Dated seasonal appeals (holiday catalog, menstrual hygiene day campaign) change the homepage into a rotating campaign shelf.",
+   "Stories are first-person ('My name is Arika...') with trigger warnings, written as survivor testimony; coded as beneficiary_voice because the headline is the woman's own words.",
+   "Monthly-sponsorship ($35 'Support a Sister') is a recurring distinct ask separate from one-off donation; no code separates sponsorship from donate.",
+   "Blog teaser thumbnails include a teen girl (i5); judged 13 or older, so children_pictured is false."
   ],
   "coder_b": [
-   "Two matching appeals stack on the first screen: a red emergency banner ('Gaza Flood Response [2X MATCH]') above a 'Year End Match' hero. Crisis-specific emergency appeals sit apart from the core programme.",
-   "Seasonal and symbolic giving recurs: a Holiday Gift Catalog of symbolic gifts with e-cards, plus a menstrual-hygiene campaign. Product-style giving is not captured by donate_ask.",
-   "Unit-cost framing ('$35 supports training and stipend', 'Your monthly gift of $35 provides a woman with skills') appears twice and is tied to a sponsorship model ('Support a Sister') that runs alongside Donate in the header and footer.",
-   "Stories are written in the first person ('My name is Arika...'), with a trigger warning on sexual-violence content; partner organisations author blog posts.",
-   "A footer link 'Agentic Giving' points to a markdown file aimed at AI agents: an unusual new channel.",
-   "children_pictured rests on adolescent girls (period-poverty graphic, International Day of the Girl image) whose apparent age is near the 15 threshold."
+   "Two separate matching appeals share the first screen: a dismissible red 'Gaza Flood Response [2X MATCH]' banner over the header (not in Blocks) and a 'Year End Match' hero.",
+   "A monthly sponsorship product ('Support a Sister', $35 a month) recurs in the header, a stats tile, a closing banner and the footer, apart from the one-off Donate button.",
+   "Seasonal commerce: a holiday catalogue of symbolic gifts (hygiene kits, seeds, sewing machines) sent with an e-card to an honoree.",
+   "The stats row puts a unit cost ('$35 supports training and stipend') beside the reach figures as if it were a third statistic.",
+   "Stories are titled in the first person ('My name is Arika: ...') and one carries a trigger warning about sexual violence.",
+   "A footer link 'Agentic Giving' points to a markdown file, apparently giving instructions for AI agents. Blog thumbnail i5 shows a teenager (alt 'teen in bright pink shirt'), not coded as a child."
   ]
  },
  "models": {

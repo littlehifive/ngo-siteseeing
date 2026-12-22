@@ -6,7 +6,7 @@
 - meta description: Noora Health collaborates with local hospitals, healthcare experts, and families to improve health outcomes and save lives. Discover family caregiving!
 - html lang: en-US
 - page height: 8583 px (first screen is y < 900)
-- captured: 2026-12-21T20:26:35+00:00
+- captured: 2026-12-22T00:14:14+00:00
 
 ## Segments (screenshots in data/raw/noorahealth/seg/)
 
@@ -122,11 +122,11 @@ l16 | y=4280 | link | JOIN US -> /ten-year-anniversary/
 l17 | y=5217 | button | Pause video
 l18 | y=5817 | link | WHERE WE WORK -> /where-we-work/
 l19 | y=6973 | link | SEE OUR IMPACT -> /impact/
-l20 | y=7289 | link | featured in -> youtube.com/live/SLb7aL1shIo
-l21 | y=7289 | link | featured in -> nytimes.com/2024/04/12/opinion/india-health-care-recovery.html
-l22 | y=7289 | link | featured in -> forbes.com/sites/fastforward/2020/12/16/these-8-social-entrepreneurs-used-tech-t
-l23 | y=7289 | link | featured in -> whyy.org/segments/at-hospitals-in-india-waiting-family-become-care-companions/
-l24 | y=7289 | link | featured in -> indianexpress.com/article/cities/ludhiana/punjab-govt-launches-care-companion-pr
+l20 | y=7289 | link | featured in -> thehindu.com/business/survey-finds-shift-from-covid-19-fears-to-income-concerns/
+l21 | y=7289 | link | featured in -> thelancet.com/journals/langlo/article/PIIS2214-109X(24)00466-2/fulltext
+l22 | y=7289 | link | featured in -> youtube.com/live/SLb7aL1shIo
+l23 | y=7289 | link | featured in -> nytimes.com/2024/04/12/opinion/india-health-care-recovery.html
+l24 | y=7289 | link | featured in -> forbes.com/sites/fastforward/2020/12/16/these-8-social-entrepreneurs-used-tech-t
 l25 | y=7957 | link | DONATE -> /donate/
 
 ### footer
@@ -166,11 +166,11 @@ i10 | y=6416 | 135x135 | main img | Partner facilities | partner-facilities_1-1.
 i11 | y=6684 | 135x135 | main img | Decrease in cardiac complications | decrease-in-cardiac-complications-1.svg
 i12 | y=6684 | 135x135 | main img | Increase in skin-to-skin care among new parents | decrease-in-skin-to-skin-care-1.svg
 i13 | y=6684 | 135x135 | main img | Reduction in newborn mortality | G_baby.svg
-i14 | y=7231 | 300x194 | main img ->l20 | Devex in white text on a transparent background with Do Good. Do It Well. in smaller font below. | Devex-Logo-white-transparent.webp
-i15 | y=7308 | 300x41 | main img ->l21 | featured in | ny-times.svg
-i16 | y=7278 | 256x100 | main img ->l22 | featured in | noora-health-forbes.png
-i17 | y=7286 | 251x85 | main img ->l23 | featured in | noora-health-npr.png
-i18 | y=7314 | 300x30 | main img ->l24 | featured in | noora-health-indian-express.png
+i14 | y=7278 | 237x100 | main img ->l20 | featured in | noora-health-the-hindu.png
+i15 | y=7287 | 300x83 | main img ->l21 | The Lancet Global Health logo | LancetLogo_reverse_hires.png
+i16 | y=7231 | 300x194 | main img ->l22 | Devex in white text on a transparent background with Do Good. Do It Well. in smaller font below. | Devex-Logo-white-transparent.webp
+i17 | y=7308 | 300x41 | main img ->l23 | featured in | ny-times.svg
+i18 | y=7278 | 256x100 | main img ->l24 | featured in | noora-health-forbes.png
 i19 | y=7508 | 720x630 | main img | Every contribution counts | feature-family-noora-health-768x672.webp
 i20 | y=26 | 145x41 | header svg ->l1 | (no alt) | 
 i21 | y=4475 | 1440x810 | main video | (no alt) | 1080p

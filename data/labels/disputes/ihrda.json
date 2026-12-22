@@ -1,0 +1,97 @@
+{
+ "site_id": "ihrda",
+ "disputes": {
+  "mission_statement": {
+   "question": "Is there an explicit mission, vision or purpose statement?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b39",
+      "quote": "IHRDA believes that the African Human Rights System is better utilised when critical actors and the people of Africa know and understand the system.",
+      "valid": true,
+      "y": 3444,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "ratings_awards": {
+   "question": "Does the homepage show a charity rating, seal or award?",
+   "A": {
+    "present": false,
+    "evidence": []
+   },
+   "B": {
+    "present": true,
+    "evidence": [
+     {
+      "ref": "b31",
+      "quote": "an award-winning pan-African non-profit organisation",
+      "valid": true,
+      "y": 2936,
+      "position": "lower"
+     }
+    ]
+   }
+  },
+  "primary_cta": {
+   "question": "What is the most prominent call to action on the first screen?",
+   "A": {
+    "value": "none",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slider has no button; only a YouTube play control on the video below it",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "learn",
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "embedded YouTube video 'Who We Are! | The People Behind IHRDA's Mission' with a large red play button, lower half of s0; the hero slider above has only arrows",
+      "valid": true,
+      "y": 527,
+      "position": "first_screen"
+     }
+    ]
+   }
+  },
+  "hero_media": {
+   "question": "What is the dominant visual on the first screen?",
+   "A": {
+    "value": "video",
+    "evidence": [
+     {
+      "ref": "i13",
+      "note": "large embedded YouTube video 'Who We Are' filling lower first screen, larger than the slider above it",
+      "valid": true,
+      "y": 527,
+      "position": "first_screen"
+     }
+    ]
+   },
+   "B": {
+    "value": "carousel",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "hero slider under the menu with previous/next arrows, slide 'Defend' over a photo of a woman in a courtroom",
+      "valid": true,
+      "y": 0,
+      "position": "first_screen"
+     }
+    ]
+   }
+  }
+ }
+}

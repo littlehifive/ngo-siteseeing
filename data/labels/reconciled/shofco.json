@@ -2,6 +2,18 @@
  "site_id": "shofco",
  "a_is": "coder_b",
  "b_is": "coder_a",
+ "scope": {
+  "coder_a": {
+   "in_scope": true,
+   "reason": "Programme-delivery NGO: b35 says SHOFCO is a community-led nonprofit providing services in urban slums."
+  },
+  "coder_b": {
+   "in_scope": true,
+   "reason": "Community-based programme-delivery NGO: b7 says it mobilizes social groups in Kenya to provide services, and b35 calls it a nonprofit providing services in urban slums."
+  },
+  "status": "agreed",
+  "in_scope": true
+ },
  "codes": {
   "headline": {
    "coder_a": {
@@ -54,55 +66,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b7",
-      "quote": "the largest network of social groups in Kenya",
-      "valid": true,
-      "kind": "text",
-      "y": 305,
-      "box": {
-       "x": 932,
-       "y": 305,
-       "w": 346,
-       "h": 103
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b35",
-      "quote": "education and leadership development for women and girls",
-      "valid": true,
-      "kind": "text",
-      "y": 4399,
-      "box": {
-       "x": 156,
-       "y": 4399,
-       "w": 344,
-       "h": 62
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "first_screen"
-   },
-   "coder_b": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "b35",
-      "quote": "education and leadership development for women and girls",
-      "valid": true,
-      "kind": "text",
-      "y": 4399,
-      "box": {
-       "x": 156,
-       "y": 4399,
-       "w": 344,
-       "h": 62
-      },
-      "position": "lower"
-     },
-     {
       "ref": "b35",
       "quote": "large-scale transformation in urban slums",
       "valid": true,
@@ -120,9 +83,30 @@
     "present": true,
     "position": "lower"
    },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b35",
+      "quote": "catalyzes large-scale transformation in urban slums",
+      "valid": true,
+      "kind": "text",
+      "y": 4399,
+      "box": {
+       "x": 156,
+       "y": 4399,
+       "w": 344,
+       "h": 62
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "lower"
+   },
    "status": "agreed",
    "present": true,
-   "position": "first_screen"
+   "position": "lower"
   },
   "says_what": {
    "coder_a": {
@@ -151,7 +135,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "mobilizing the largest network of social groups in Kenya",
+      "quote": "mobilizing the largest network of social groups in Kenya to provide holistic, needs-driven services",
       "valid": true,
       "kind": "text",
       "y": 305,
@@ -165,7 +149,7 @@
      },
      {
       "ref": "b35",
-      "quote": "providing critical services for all, community advocacy platforms, and education and leadership development for women and girls",
+      "quote": "education and leadership development for women and girls",
       "valid": true,
       "kind": "text",
       "y": 4399,
@@ -191,7 +175,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "social groups in Kenya",
+      "quote": "the largest network of social groups in Kenya",
       "valid": true,
       "kind": "text",
       "y": 305,
@@ -212,7 +196,7 @@
     "evidence": [
      {
       "ref": "b7",
-      "quote": "the largest network of social groups in Kenya",
+      "quote": "social groups in Kenya",
       "valid": true,
       "kind": "text",
       "y": 305,
@@ -223,34 +207,6 @@
        "h": 103
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b27",
-      "quote": "Growing Change in Rural Kenya",
-      "valid": true,
-      "kind": "text",
-      "y": 3583,
-      "box": {
-       "x": 156,
-       "y": 3583,
-       "w": 587,
-       "h": 29
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b28",
-      "quote": "our work in places like Kibera",
-      "valid": true,
-      "kind": "text",
-      "y": 3626,
-      "box": {
-       "x": 156,
-       "y": 3626,
-       "w": 558,
-       "h": 19
-      },
-      "position": "lower"
      }
     ],
     "present": true,
@@ -294,20 +250,6 @@
        "h": 231
       },
       "position": "first_screen"
-     },
-     {
-      "ref": "b7",
-      "quote": "SHOFCO is a leading community-based movement",
-      "valid": true,
-      "kind": "text",
-      "y": 305,
-      "box": {
-       "x": 932,
-       "y": 305,
-       "w": 346,
-       "h": 103
-      },
-      "position": "first_screen"
      }
     ],
     "value": "identity"
@@ -326,20 +268,6 @@
        "y": 293,
        "w": 738,
        "h": 231
-      },
-      "position": "first_screen"
-     },
-     {
-      "ref": "b7",
-      "quote": "SHOFCO is a leading community-based movement",
-      "valid": true,
-      "kind": "text",
-      "y": 305,
-      "box": {
-       "x": 932,
-       "y": 305,
-       "w": 346,
-       "h": 103
       },
       "position": "first_screen"
      }
@@ -443,16 +371,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b3",
+      "ref": "l3",
       "quote": "Our Impact",
       "valid": true,
-      "kind": "text",
-      "y": 35,
+      "kind": "link",
+      "y": 31,
       "box": {
        "x": 936,
-       "y": 35,
+       "y": 31,
        "w": 67,
-       "h": 17
+       "h": 25
       },
       "position": "one_click"
      }
@@ -476,20 +404,6 @@
        "h": 25
       },
       "position": "one_click"
-     },
-     {
-      "ref": "l26",
-      "quote": "Impact Stories",
-      "valid": true,
-      "kind": "link",
-      "y": 4513,
-      "box": {
-       "x": 641,
-       "y": 4513,
-       "w": 75,
-       "h": 15
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -502,49 +416,19 @@
   "ev_story": {
    "coder_a": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l26",
-      "quote": "Impact Stories",
-      "valid": true,
-      "kind": "link",
-      "y": 4513,
-      "box": {
-       "x": 641,
-       "y": 4513,
-       "w": 75,
-       "h": 15
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "coder_b": {
     "type": "presence",
-    "evidence": [
-     {
-      "ref": "l26",
-      "quote": "Impact Stories",
-      "valid": true,
-      "kind": "link",
-      "y": 4513,
-      "box": {
-       "x": 641,
-       "y": 4513,
-       "w": 75,
-       "h": 15
-      },
-      "position": "lower"
-     }
-    ],
-    "present": true,
-    "position": "lower"
+    "evidence": [],
+    "present": false,
+    "position": "absent"
    },
    "status": "agreed",
-   "present": true,
-   "position": "lower"
+   "present": false,
+   "position": "absent"
   },
   "ev_activity_numbers": {
    "coder_a": {
@@ -631,6 +515,20 @@
        "h": 29
       },
       "position": "lower"
+     },
+     {
+      "ref": "b33",
+      "quote": "TIME100: Most Influential People of 2024",
+      "valid": true,
+      "kind": "text",
+      "y": 4087,
+      "box": {
+       "x": 156,
+       "y": 4087,
+       "w": 428,
+       "h": 29
+      },
+      "position": "lower"
      }
     ],
     "present": true,
@@ -639,20 +537,6 @@
    "coder_b": {
     "type": "presence",
     "evidence": [
-     {
-      "ref": "b30",
-      "quote": "Recent Recognition",
-      "valid": true,
-      "kind": "text",
-      "y": 3913,
-      "box": {
-       "x": 156,
-       "y": 3913,
-       "w": 273,
-       "h": 24
-      },
-      "position": "lower"
-     },
      {
       "ref": "b32",
       "quote": "UN Nelson Mandela Prize Laureate 2025",
@@ -728,16 +612,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b5",
+      "ref": "l5",
       "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 36,
+      "kind": "link",
+      "y": 21,
       "box": {
-       "x": 1159,
-       "y": 36,
-       "w": 45,
-       "h": 17
+       "x": 1138,
+       "y": 21,
+       "w": 87,
+       "h": 45
       },
       "position": "first_screen"
      }
@@ -764,7 +648,7 @@
      },
      {
       "ref": "b9",
-      "quote": "Whether you’re here to give, learn, or spread the word",
+      "quote": "Whether you’re here to give",
       "valid": true,
       "kind": "text",
       "y": 1458,
@@ -773,20 +657,6 @@
        "y": 1458,
        "w": 406,
        "h": 113
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "l28",
-      "quote": "Donate",
-      "valid": true,
-      "kind": "link",
-      "y": 4564,
-      "box": {
-       "x": 641,
-       "y": 4564,
-       "w": 38,
-       "h": 15
       },
       "position": "lower"
      }
@@ -884,16 +754,16 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b5",
+      "ref": "l5",
       "quote": "Donate",
       "valid": true,
-      "kind": "text",
-      "y": 36,
+      "kind": "link",
+      "y": 21,
       "box": {
-       "x": 1159,
-       "y": 36,
-       "w": 45,
-       "h": 17
+       "x": 1138,
+       "y": 21,
+       "w": 87,
+       "h": 45
       },
       "position": "first_screen"
      }
@@ -920,7 +790,7 @@
      },
      {
       "ref": "s0",
-      "note": "blue filled pill 'Donate' button at the right of the nav bar; the hero has no button of its own",
+      "note": "hero has no button; blue filled pill 'Donate' button in the header, top right",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -965,38 +835,37 @@
     "type": "category",
     "evidence": [
      {
-      "ref": "b9",
-      "quote": "Whether you’re here to give, learn, or spread the word, jump to the resources you need.",
+      "ref": "b10",
+      "quote": "Donor Hub",
       "valid": true,
       "kind": "text",
-      "y": 1458,
+      "y": 1482,
       "box": {
-       "x": 156,
-       "y": 1458,
-       "w": 406,
-       "h": 113
+       "x": 738,
+       "y": 1482,
+       "w": 80,
+       "h": 21
       },
       "position": "lower"
      },
      {
-      "ref": "s2",
-      "note": "lower page is an impact report teaser, a blog story and the founder's recognition, with no in-page appeal",
+      "ref": "b11",
+      "quote": "Everything you need to see your impact and stay involved.",
       "valid": true,
-      "kind": "segment",
-      "y": 2700,
+      "kind": "text",
+      "y": 1519,
       "box": {
-       "x": 0,
-       "y": 2700,
-       "w": 1440,
-       "h": 1800
+       "x": 738,
+       "y": 1519,
+       "w": 222,
+       "h": 47
       },
       "position": "lower"
      }
     ],
-    "value": "general"
+    "value": "donors"
    },
-   "status": "agreed",
-   "value": "general"
+   "status": "dispute"
   },
   "financials": {
    "coder_a": {
@@ -1053,20 +922,6 @@
        "h": 29
       },
       "position": "one_click"
-     },
-     {
-      "ref": "l25",
-      "quote": "Reports",
-      "valid": true,
-      "kind": "link",
-      "y": 4497,
-      "box": {
-       "x": 641,
-       "y": 4497,
-       "w": 41,
-       "h": 15
-      },
-      "position": "one_click"
      }
     ],
     "present": true,
@@ -1081,20 +936,6 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "b31",
-      "quote": "Kennedy Odede",
-      "valid": true,
-      "kind": "text",
-      "y": 3954,
-      "box": {
-       "x": 156,
-       "y": 3954,
-       "w": 491,
-       "h": 87
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l21",
       "quote": "Leadership Team",
       "valid": true,
@@ -1110,40 +951,12 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "coder_b": {
     "type": "presence",
     "evidence": [
      {
-      "ref": "i2",
-      "note": "large black-and-white portrait of founder Kennedy Odede in the Recent Recognition section",
-      "valid": true,
-      "kind": "image",
-      "y": 3815,
-      "box": {
-       "x": 902,
-       "y": 3815,
-       "w": 382,
-       "h": 472
-      },
-      "position": "lower"
-     },
-     {
-      "ref": "b31",
-      "quote": "Kennedy Odede",
-      "valid": true,
-      "kind": "text",
-      "y": 3954,
-      "box": {
-       "x": 156,
-       "y": 3954,
-       "w": 491,
-       "h": 87
-      },
-      "position": "lower"
-     },
-     {
       "ref": "l21",
       "quote": "Leadership Team",
       "valid": true,
@@ -1159,11 +972,11 @@
      }
     ],
     "present": true,
-    "position": "lower"
+    "position": "one_click"
    },
    "status": "agreed",
    "present": true,
-   "position": "lower"
+   "position": "one_click"
   },
   "hero_media": {
    "coder_a": {
@@ -1171,7 +984,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "upper two thirds of the first screen is a solid blue field with large white headline; a photo of girls in blue uniforms starts only at the bottom third",
+      "note": "solid blue panel with large white headline fills about two thirds of the first screen; a photo of laughing schoolgirls starts below it",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1191,7 +1004,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "headline sits on a solid blue panel in the upper part; a full-width photo of laughing schoolgirls fills the lower third",
+      "note": "large blue colour field with the white headline fills the upper two-thirds; a photo strip of schoolgirls fills only the bottom third",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1204,9 +1017,10 @@
       "position": "first_screen"
      }
     ],
-    "value": "photo"
+    "value": "text"
    },
-   "status": "dispute"
+   "status": "agreed",
+   "value": "text"
   },
   "hero_subject": {
    "coder_a": {
@@ -1214,7 +1028,7 @@
     "evidence": [
      {
       "ref": "s0",
-      "note": "photo of laughing schoolgirls in blue uniforms on a slide, bottom of first screen",
+      "note": "headline type on blue field dominates; the photo below is secondary",
       "valid": true,
       "kind": "segment",
       "y": 0,
@@ -1227,14 +1041,38 @@
       "position": "first_screen"
      }
     ],
-    "value": "people_served"
+    "value": "graphic"
    },
    "coder_b": {
     "type": "category",
     "evidence": [
      {
+      "ref": "s0",
+      "note": "dominant element is the giant uppercase headline on a flat blue panel",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "graphic"
+   },
+   "status": "agreed",
+   "value": "graphic"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
       "ref": "i3",
-      "note": "schoolgirls in blue uniforms laughing together on a playground slide",
+      "note": "photo of girls in blue school uniforms laughing on a slide, bottom of first screen",
       "valid": true,
       "kind": "image",
       "y": 441,
@@ -1243,30 +1081,6 @@
        "y": 441,
        "w": 1440,
        "h": 990
-      },
-      "position": "first_screen"
-     }
-    ],
-    "value": "people_served"
-   },
-   "status": "agreed",
-   "value": "people_served"
-  },
-  "people_pictured": {
-   "coder_a": {
-    "type": "presence",
-    "evidence": [
-     {
-      "ref": "s0",
-      "note": "photo of laughing schoolgirls at the bottom of the first screen",
-      "valid": true,
-      "kind": "segment",
-      "y": 0,
-      "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1440,
-       "h": 900
       },
       "position": "first_screen"
      }
@@ -1279,7 +1093,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "schoolgirls in uniforms laughing on a slide",
+      "note": "laughing schoolgirls in blue uniforms on a playground slide, bottom of the first screen",
       "valid": true,
       "kind": "image",
       "y": 441,
@@ -1292,14 +1106,14 @@
       "position": "first_screen"
      },
      {
-      "ref": "i4",
-      "note": "crowd at a ribbon-cutting event with balloons",
+      "ref": "i5",
+      "note": "young woman and man in SHOFCO t-shirts celebrating",
       "valid": true,
       "kind": "image",
-      "y": 2249,
+      "y": 3014,
       "box": {
        "x": 0,
-       "y": 2249,
+       "y": 3014,
        "w": 1440,
        "h": 729
       },
@@ -1332,16 +1146,16 @@
     "type": "presence",
     "evidence": [
      {
-      "ref": "s0",
-      "note": "photo of schoolchildren in blue uniforms",
+      "ref": "i3",
+      "note": "young schoolchildren in blue uniforms",
       "valid": true,
-      "kind": "segment",
-      "y": 0,
+      "kind": "image",
+      "y": 441,
       "box": {
        "x": 0,
-       "y": 0,
+       "y": 441,
        "w": 1440,
-       "h": 900
+       "h": 990
       },
       "position": "first_screen"
      }
@@ -1354,7 +1168,7 @@
     "evidence": [
      {
       "ref": "i3",
-      "note": "primary-school-age girls in school uniforms",
+      "note": "primary-school-age girls in uniform on a slide",
       "valid": true,
       "kind": "image",
       "y": 441,
@@ -1394,19 +1208,19 @@
  },
  "observations": {
   "coder_a": [
-   "The homepage has no numbers about reach, places or money at all; it is built from a slogan, a self-description as a 'movement', and links to impact and donor pages.",
-   "A 'Recent Recognition' panel is devoted to the founder, Kennedy Odede (UN Mandela Prize, TIME100); personal recognition of the leader stands in for organisational credibility.",
-   "A Quick Links box serves donors and media (Donor Hub, Media Center), so the page addresses institutional audiences as well as the public.",
-   "Five 'priorities' are listed as collapsible items with no description; programme areas appear mainly as footer link lists.",
-   "Language of 'citizen-led', 'collective action' and 'movement' frames the organisation as community-owned rather than as a provider."
+   "The first screen is a big type panel on blue with a photo cut off below the fold; hero_media is a close call between text and photo.",
+   "The homepage has no numbers at all: no reach, places, money or outcomes, only a link to an impact report.",
+   "A full-width 'Recent Recognition' band about the founder (Kennedy Odede: Mandela Prize, TIME100) personalises the organisation around its founder.",
+   "A 'Quick links' strip sends donors and media to separate hubs (Donor Hub, Media Center), which points to a multi-audience page.",
+   "Priorities are shown as an accordion of five themes (organising, gender, health, economy, resilience) without descriptions visible."
   ],
   "coder_b": [
-   "The organisation is centred on its founder: a full-width 'Recent Recognition' section gives Kennedy Odede's personal honours (UN Nelson Mandela Prize, TIME100) with a large portrait. His role is never stated on the page.",
-   "It calls itself a 'movement' that is 'community-based' and 'citizen-led', with 'community power' and 'collective action' as the headline. This is a power and organizing frame rather than an aid frame, and lead_frame's 'identity' option does not separate it.",
-   "A 'Quick links' band sorts visitors by role (Donor Hub for existing donors, Media Center for press), so audiences are routed rather than one audience being addressed.",
-   "The homepage has no numbers at all: no reach, places, age or money. Scale and results are left to a linked '2025 Impact Report'.",
-   "Offices in New York and Kibera plus a SHOFCO Germany link show Northern fundraising arms of a Kenya-based organisation; the footer lists programmes (WASH, Libraries, Financial Services) that the body never describes.",
-   "Judgement calls: ratings_awards coded from the founder's personal honours; ev_story from a footer 'Impact Stories' link only; hero_media coded photo, though a text-on-colour panel takes more of the first screen."
+   "A full-width 'Recent Recognition' band is given to one person, Kennedy Odede (UN Nelson Mandela Prize, TIME100), with a large portrait, but the page never states his role: the founder works as the brand. I coded TIME100 as an award rather than press.",
+   "A 'Quick links' router sorts visitors by role: a 'Donor Hub' for existing donors and a 'Media Center' for journalists.",
+   "The organisation frames itself as a movement ('community-based movement', 'citizen-led change', 'Nothing for Us Without Us') rather than a charity.",
+   "There are no figures anywhere on the homepage; scale appears only as the superlative 'the largest network of social groups in Kenya'.",
+   "hero_media judgement: the blue text panel sits above the photo and takes more of the first screen, so coded text/graphic, although the photo of schoolgirls is visually striking.",
+   "says_who rests on the footer's 'in urban slums' (a population defined by where it lives); the hero names only 'social groups', and the 'Our Priorities' accordion items link to '/'."
   ]
  },
  "models": {

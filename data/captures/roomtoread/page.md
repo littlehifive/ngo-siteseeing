@@ -6,7 +6,7 @@
 - meta description: Room to Read is creating a world free from illiteracy and gender inequality through education. Learn more, donate, and get involved.
 - html lang: en-US
 - page height: 6464 px (first screen is y < 900)
-- captured: 2026-12-21T20:14:46+00:00
+- captured: 2026-12-22T00:15:16+00:00
 - a cookie notice or site chooser was dismissed before capture
 - 53 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 

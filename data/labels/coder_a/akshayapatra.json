@@ -1,49 +1,317 @@
 {
-  "site_id": "akshayapatra",
-  "coder": "coder_a",
-  "model": "Claude Sonnet",
-  "codebook_version": "0.1",
-  "codes": {
-    "headline": {"value": "Because every MOTHER DESERVES to be cared for.", "evidence": [{"ref": "s0", "note": "hero banner image text, largest type on first screen"}]},
-    "says_who": {"present": true, "evidence": [{"ref": "b29", "quote": "children studying in government schools and government-aided schools"}]},
-    "says_what": {"present": true, "evidence": [{"ref": "b29", "quote": "It provides nutritious meals to children studying in government schools"}]},
-    "says_where": {"present": true, "evidence": [{"ref": "b26", "quote": "Gayatri from Hampi"}, {"ref": "b29", "quote": "headquartered in Bengaluru, India"}]},
-    "mission_statement": {"present": true, "evidence": [{"ref": "b33", "quote": "Serve mid-day meals to 3 million children every day"}, {"ref": "b31", "quote": "No child in India shall be deprived of education because of hunger"}]},
-    "lead_frame": {"value": "ask", "evidence": [{"ref": "s0", "note": "banner 'Because every MOTHER DESERVES to be cared for.' with yellow 'Donate Now' button"}, {"ref": "l17", "quote": "Donate Now"}]},
-    "claim_reach": {"present": true, "value": "Over 2.35 million+ children benefitted", "evidence": [{"ref": "b36", "quote": "Over 2.35 million+ children benefitted"}]},
-    "claim_places": {"present": true, "value": "Reached to over 26,894 schools; 16 States and 3 Union Territories", "evidence": [{"ref": "b37", "quote": "Reached to over 26,894 schools"}, {"ref": "b38", "quote": "16 States and 3 Union Territories"}]},
-    "claim_age": {"present": true, "evidence": [{"ref": "b66", "quote": "25-Year Celebration"}]},
-    "claim_money": {"present": true, "value": "Raised:₹1416370.00 Goal: ₹2000000.00 (campaign)", "evidence": [{"ref": "b43", "quote": "Raised:₹1416370.00"}]},
-    "claim_org_people": {"present": false, "evidence": []},
-    "outcome_claim": {"present": true, "evidence": [{"ref": "l11", "quote": "IMPACT REPORTS"}, {"ref": "b26", "quote": "helping her stay focused on studies"}]},
-    "ev_story": {"present": true, "evidence": [{"ref": "b24", "quote": "Poetry and Purpose: Gayatri’s Aspiring Future"}, {"ref": "b26", "quote": "Akshaya Patra supports Gayatri from Hampi"}]},
-    "ev_activity_numbers": {"present": true, "evidence": [{"ref": "b35", "quote": "Over 5 billion meals served"}]},
-    "ev_outcome_numbers": {"present": false, "evidence": []},
-    "ev_external": {"present": true, "evidence": [{"ref": "l62", "quote": "Research & Advocacy"}]},
-    "partner_logos": {"present": false, "evidence": []},
-    "ratings_awards": {"present": true, "evidence": [{"ref": "i18", "note": "Great Place To Work Certified badge in footer"}, {"ref": "b71", "quote": "Akshaya Patra wins the Food Safety Culture Award"}]},
-    "press": {"present": false, "evidence": []},
-    "endorsement": {"present": true, "evidence": [{"ref": "b62", "quote": "it is our duty to make India hunger-free"}, {"ref": "b61", "quote": "Head,CSR Newgen Software Technologies Ltd"}]},
-    "donate_ask": {"present": true, "evidence": [{"ref": "l13", "quote": "DONATE NOW"}, {"ref": "l17", "quote": "Donate Now"}]},
-    "ask_action": {"present": false, "evidence": []},
-    "ask_volunteer": {"present": true, "evidence": [{"ref": "l33", "quote": "Create Fundraising Campaign"}]},
-    "ask_newsletter": {"present": false, "evidence": []},
-    "primary_cta": {"value": "donate", "label": "Donate Now", "evidence": [{"ref": "l17", "quote": "Donate Now"}, {"ref": "s0", "note": "yellow 'Donate Now' button lower left of hero banner"}]},
-    "primary_audience": {"value": "donors", "evidence": [{"ref": "b79", "quote": "The Best Way to Make a Difference in the Lives of Others"}]},
-    "financials": {"present": false, "evidence": []},
-    "annual_report": {"present": true, "evidence": [{"ref": "l11", "quote": "IMPACT REPORTS"}]},
-    "leadership": {"present": true, "evidence": [{"ref": "l55", "quote": "Board of Trustees"}]},
-    "hero_media": {"value": "carousel", "evidence": [{"ref": "s0", "note": "banner slide with left/right arrows at edges; designed banner with photo of two women eating"}]},
-    "hero_subject": {"value": "people_served", "evidence": [{"ref": "s0", "note": "two elderly women in white saris eating from steel plates, right half"}]},
-    "people_pictured": {"present": true, "evidence": [{"ref": "s0", "note": "photo of two elderly women eating in hero"}]},
-    "children_pictured": {"present": true, "evidence": [{"ref": "i2", "note": "Gayatri impact-story image, schoolgirl"}, {"ref": "s1", "note": "circular photos of schoolchildren eating, graduate, child with mother; boy with kitchen worker"}]},
-    "beneficiary_voice": {"present": false, "evidence": []}
+ "site_id": "akshayapatra",
+ "coder": "coder_a",
+ "model": "claude-sonnet-5-5",
+ "codebook_version": "0.2",
+ "scope": {
+  "in_scope": true,
+  "reason": "Programme-delivery NGO: b29 'provides nutritious meals to children studying in government schools'."
+ },
+ "codes": {
+  "headline": {
+   "value": "Because every MOTHER DESERVES to be cared for.",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "large hero text drawn inside the carousel image, left half of first screen"
+    }
+   ]
   },
-  "observations": [
-    "Hero is a campaign banner (Mother's feeding) in image text, so the real headline is not in the DOM text; the actual DOM h2 below the banner is a generic 'How we work to make a difference'.",
-    "Programme circles (PM POSHAN, Morning Nutrition, Scholarship, Anganwadi, Homeless Mothers) double as donation entry points, each linking to a donate page.",
-    "Live crowdfunding campaign cards with raised/goal progress bars and per-campaign Donate buttons.",
-    "Alignment with UN SDG icons (Zero Hunger, Quality Education, etc.) shown as a strip.",
-    "Great Place to Work and ISO 22000 certifications displayed as institutional credentials alongside a UPI QR code in the footer for direct giving."
-  ]
+  "says_who": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b29",
+     "quote": "children studying in government schools"
+    }
+   ]
+  },
+  "says_what": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b29",
+     "quote": "It provides nutritious meals to children studying in government schools"
+    }
+   ]
+  },
+  "says_where": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b31",
+     "quote": "No child in India shall be deprived of education because of hunger"
+    }
+   ]
+  },
+  "mission_statement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b32",
+     "quote": "Our Mission 2030"
+    },
+    {
+     "ref": "b33",
+     "quote": "Serve mid-day meals to 3 million children every day"
+    }
+   ]
+  },
+  "claim_reach": {
+   "present": true,
+   "value": "Over 2.35 million+ children benefitted",
+   "evidence": [
+    {
+     "ref": "b36",
+     "quote": "Over 2.35 million+ children benefitted"
+    }
+   ]
+  },
+  "claim_places": {
+   "present": true,
+   "value": "Reached to over 26,894 schools; 16 States and 3 Union Territories",
+   "evidence": [
+    {
+     "ref": "b37",
+     "quote": "Reached to over 26,894 schools"
+    },
+    {
+     "ref": "b38",
+     "quote": "16 States and 3 Union Territories"
+    }
+   ]
+  },
+  "claim_age": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b67",
+     "quote": "25-Year Celebration"
+    }
+   ]
+  },
+  "claim_money": {
+   "present": true,
+   "value": "Raised:₹20699270.31 of goal ₹30000000.00",
+   "evidence": [
+    {
+     "ref": "b53",
+     "quote": "Raised:₹20699270.31"
+    },
+    {
+     "ref": "b54",
+     "quote": "Goal: ₹30000000.00"
+    }
+   ]
+  },
+  "claim_org_people": {
+   "present": false,
+   "evidence": []
+  },
+  "outcome_claim": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "Impact reports"
+    }
+   ]
+  },
+  "ev_story": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b24",
+     "quote": "Harsh Rai: An Aspiring IAS with a Strong Mission"
+    },
+    {
+     "ref": "b26",
+     "quote": "12-year-old Anushka wants to become an English teacher"
+    }
+   ]
+  },
+  "ev_activity_numbers": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b35",
+     "quote": "Over 5 billion meals served"
+    }
+   ]
+  },
+  "ev_outcome_numbers": {
+   "present": false,
+   "evidence": []
+  },
+  "ev_external": {
+   "present": false,
+   "evidence": []
+  },
+  "partner_logos": {
+   "present": false,
+   "evidence": []
+  },
+  "ratings_awards": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b73",
+     "quote": "Akshaya Patra wins the Food Safety Culture Award"
+    },
+    {
+     "ref": "i18",
+     "note": "Great Place to Work Certified badge in footer"
+    }
+   ]
+  },
+  "press": {
+   "present": false,
+   "evidence": []
+  },
+  "endorsement": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b61",
+     "quote": "great initiative to address two Sustainable Development Goals"
+    }
+   ]
+  },
+  "donate_ask": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b12",
+     "quote": "Donate Now"
+    },
+    {
+     "ref": "b16",
+     "quote": "Donate Now"
+    }
+   ]
+  },
+  "ask_action": {
+   "present": false,
+   "evidence": []
+  },
+  "ask_volunteer": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "b58",
+     "quote": "Create Fundraising Campaign"
+    }
+   ]
+  },
+  "ask_newsletter": {
+   "present": false,
+   "evidence": []
+  },
+  "financials": {
+   "present": false,
+   "evidence": []
+  },
+  "annual_report": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l11",
+     "quote": "Impact reports"
+    }
+   ]
+  },
+  "leadership": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "l55",
+     "quote": "Board of Trustees"
+    }
+   ]
+  },
+  "people_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "two older women in white saris eating from steel plates, hero image"
+    }
+   ]
+  },
+  "children_pictured": {
+   "present": true,
+   "evidence": [
+    {
+     "ref": "s1",
+     "note": "school-age children in the programme circles and the boy beside the kitchen worker at y~2000"
+    },
+    {
+     "ref": "i2",
+     "note": "12-year-old Anushka beside a chalkboard"
+    }
+   ]
+  },
+  "beneficiary_voice": {
+   "present": false,
+   "evidence": []
+  },
+  "lead_frame": {
+   "value": "ask",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "Donate Now"
+    },
+    {
+     "ref": "s0",
+     "note": "hero slogan 'Because every mother deserves to be cared for' with a yellow Donate Now button"
+    }
+   ]
+  },
+  "primary_cta": {
+   "value": "donate",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "Donate Now"
+    }
+   ],
+   "label": "Donate Now"
+  },
+  "primary_audience": {
+   "value": "donors",
+   "evidence": [
+    {
+     "ref": "b16",
+     "quote": "Donate Now"
+    }
+   ]
+  },
+  "hero_media": {
+   "value": "carousel",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "hero banner with left/right slide arrows"
+    }
+   ]
+  },
+  "hero_subject": {
+   "value": "people_served",
+   "evidence": [
+    {
+     "ref": "s0",
+     "note": "two older women eating a meal from steel plates"
+    }
+   ]
+  }
+ },
+ "observations": [
+  "Hero is a campaign banner for feeding homeless mothers, not the core school meals programme; slides rotate between campaigns.",
+  "Live fundraising progress cards (percent, raised vs goal, Donate buttons) are a recurring element; crowdfunding of a kitchen.",
+  "Footer carries a UPI QR code for instant donation.",
+  "Heavy SDG iconography block; ISO 22000 food safety certification quoted among the stats.",
+  "Testimonial section is from corporate (CSR) contributors, aimed at donors rather than beneficiaries.",
+  "Claim_age coded from a news teaser mentioning '25-Year Celebration'; the meta description's 25 years is not visible."
+ ]
 }

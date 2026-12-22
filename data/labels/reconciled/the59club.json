@@ -1,0 +1,928 @@
+{
+ "site_id": "the59club",
+ "a_is": "coder_a",
+ "b_is": "coder_b",
+ "scope": {
+  "coder_a": {
+   "in_scope": false,
+   "reason": "Membership association: b17 and b20 describe a motorcycle club with members and memberships, plus a sticker shop (it also lists a charity number in b42)."
+  },
+  "coder_b": {
+   "in_scope": false,
+   "reason": "Membership association (a motorcycle club): b12 'A motorcycle Club', the page is built around membership (b19 'Membership', l11 'JOIN TODAY', l13 'Renew membership'), despite the charity number in the footer."
+  },
+  "status": "agreed",
+  "in_scope": false
+ },
+ "codes": {
+  "headline": {
+   "coder_a": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "A motorcycle Club also known as",
+      "valid": true,
+      "kind": "text",
+      "y": 332,
+      "box": {
+       "x": 470,
+       "y": 332,
+       "w": 500,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom.",
+    "value_supported": true
+   },
+   "coder_b": {
+    "type": "text",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "A motorcycle Club also known as",
+      "valid": true,
+      "kind": "text",
+      "y": 332,
+      "box": {
+       "x": 470,
+       "y": 332,
+       "w": 500,
+       "h": 37
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b13",
+      "quote": "The Fifty Nine Club",
+      "valid": true,
+      "kind": "text",
+      "y": 387,
+      "box": {
+       "x": 505,
+       "y": 387,
+       "w": 419,
+       "h": 54
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom.",
+    "value_supported": true
+   },
+   "status": "agreed",
+   "value": "A motorcycle Club also known as The Fifty Nine Club and 'the 9' with its roots in the United Kingdom."
+  },
+  "says_who": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b17",
+      "quote": "welcoming all riders on all types and styles of bikes",
+      "valid": true,
+      "kind": "text",
+      "y": 846,
+      "box": {
+       "x": 120,
+       "y": 846,
+       "w": 518,
+       "h": 163
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "dispute"
+  },
+  "says_what": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "says_where": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "with its roots in the United Kingdom",
+      "valid": true,
+      "kind": "text",
+      "y": 455,
+      "box": {
+       "x": 358,
+       "y": 455,
+       "w": 724,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "b14",
+      "quote": "with its roots in the United Kingdom",
+      "valid": true,
+      "kind": "text",
+      "y": 455,
+      "box": {
+       "x": 358,
+       "y": 455,
+       "w": 724,
+       "h": 37
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "b18",
+      "quote": "the London HQ",
+      "valid": true,
+      "kind": "text",
+      "y": 1027,
+      "box": {
+       "x": 120,
+       "y": 1027,
+       "w": 522,
+       "h": 163
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "mission_statement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "lead_frame": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b12",
+      "quote": "A motorcycle Club also known as",
+      "valid": true,
+      "kind": "text",
+      "y": 332,
+      "box": {
+       "x": 470,
+       "y": 332,
+       "w": 500,
+       "h": 37
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b13",
+      "quote": "The Fifty Nine Club",
+      "valid": true,
+      "kind": "text",
+      "y": 387,
+      "box": {
+       "x": 505,
+       "y": 387,
+       "w": 419,
+       "h": 54
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "identity"
+   },
+   "status": "agreed",
+   "value": "identity"
+  },
+  "claim_reach": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_places": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent",
+    "value": null
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_age": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_money": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "claim_org_people": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "outcome_claim": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_story": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_activity_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_outcome_numbers": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ev_external": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "partner_logos": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ratings_awards": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "press": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "endorsement": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "donate_ask": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_action": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_volunteer": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "ask_newsletter": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "primary_cta": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "JOIN TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 576,
+      "box": {
+       "x": 634,
+       "y": 576,
+       "w": 172,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "JOIN TODAY"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "JOIN TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 576,
+      "box": {
+       "x": 634,
+       "y": 576,
+       "w": 172,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "join",
+    "label": "JOIN TODAY"
+   },
+   "status": "agreed",
+   "value": "join",
+   "label": "JOIN TODAY"
+  },
+  "primary_audience": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "l11",
+      "quote": "JOIN TODAY",
+      "valid": true,
+      "kind": "link",
+      "y": 576,
+      "box": {
+       "x": 634,
+       "y": 576,
+       "w": 172,
+       "h": 41
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "supporters"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "b20",
+      "quote": "a dedicated membership telephone hot line",
+      "valid": true,
+      "kind": "text",
+      "y": 1465,
+      "box": {
+       "x": 790,
+       "y": 1465,
+       "w": 534,
+       "h": 91
+      },
+      "position": "lower"
+     },
+     {
+      "ref": "l13",
+      "quote": "Renew membership",
+      "valid": true,
+      "kind": "link",
+      "y": 1652,
+      "box": {
+       "x": 790,
+       "y": 1652,
+       "w": 191,
+       "h": 45
+      },
+      "position": "lower"
+     }
+    ],
+    "value": "service_users"
+   },
+   "status": "dispute"
+  },
+  "financials": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "annual_report": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "leadership": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "hero_media": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "full-width photo of riders in studded leather jackets (left) blended with a black and white photo of a crowd around a racing bike (right)",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "full-width hero background: colour photo of a rider's studded, badge-covered leather jacket on the left and a black-and-white archive photo of a crowd of rockers with a priest and a racing bike on the right",
+      "valid": true,
+      "kind": "image",
+      "y": 178,
+      "box": {
+       "x": 0,
+       "y": 178,
+       "w": 1440,
+       "h": 550
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "photo"
+   },
+   "status": "agreed",
+   "value": "photo"
+  },
+  "hero_subject": {
+   "coder_a": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "s0",
+      "note": "groups of riders gathering, text overlaid in centre",
+      "valid": true,
+      "kind": "segment",
+      "y": 0,
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 900
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "crowd_action"
+   },
+   "coder_b": {
+    "type": "category",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "club members in leather jackets, present-day on the left and 1960s archive gathering on the right",
+      "valid": true,
+      "kind": "image",
+      "y": 178,
+      "box": {
+       "x": 0,
+       "y": 178,
+       "w": 1440,
+       "h": 550
+      },
+      "position": "first_screen"
+     }
+    ],
+    "value": "people_served"
+   },
+   "status": "dispute"
+  },
+  "people_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "hero background photo of riders and a crowd",
+      "valid": true,
+      "kind": "image",
+      "y": 178,
+      "box": {
+       "x": 0,
+       "y": 178,
+       "w": 1440,
+       "h": 550
+      },
+      "position": "first_screen"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [
+     {
+      "ref": "i11",
+      "note": "hero photos of club members in leather jackets and a 1960s crowd with a priest",
+      "valid": true,
+      "kind": "image",
+      "y": 178,
+      "box": {
+       "x": 0,
+       "y": 178,
+       "w": 1440,
+       "h": 550
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i2",
+      "note": "group photo of older members in leather jackets on steps outside a brick building",
+      "valid": true,
+      "kind": "image",
+      "y": 728,
+      "box": {
+       "x": 720,
+       "y": 728,
+       "w": 720,
+       "h": 550
+      },
+      "position": "first_screen"
+     },
+     {
+      "ref": "i3",
+      "note": "black-and-white archive photo of young members around a 59 Club cake",
+      "valid": true,
+      "kind": "image",
+      "y": 1278,
+      "box": {
+       "x": 0,
+       "y": 1278,
+       "w": 720,
+       "h": 550
+      },
+      "position": "lower"
+     }
+    ],
+    "present": true,
+    "position": "first_screen"
+   },
+   "status": "agreed",
+   "present": true,
+   "position": "first_screen"
+  },
+  "children_pictured": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  },
+  "beneficiary_voice": {
+   "coder_a": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "coder_b": {
+    "type": "presence",
+    "evidence": [],
+    "present": false,
+    "position": "absent"
+   },
+   "status": "agreed",
+   "present": false,
+   "position": "absent"
+  }
+ },
+ "observations": {
+  "coder_a": [
+   "Motorcycle club (rock and roll, ton-ups, cafe racers) with a charity number in the footer; the homepage is about membership and heritage, not a social cause.",
+   "A shop of stickers with prices takes a large part of the page; no donation ask anywhere.",
+   "Heritage is shown through archival black and white photos and a gallery by decade (1959-1969 to 2023-present), but no founding year is stated in text.",
+   "Authenticity policing: b18 warns that only members with a registered number are real members."
+  ],
+  "coder_b": [
+   "Heritage is the main content: decade-by-decade gallery (1959-1969 to present), archive photos and 'rock and roll, ton-ups, rockers and the cafe racers'; the founding year is only implied by the name and gallery labels, so claim_age was coded false.",
+   "A long paragraph warns that the trademarked badge is 'abused and appropriated' and that only members registered at the London HQ are real members: brand-protection messaging no code captures.",
+   "A merchandise shop with item prices takes a large share of the page; there is no donate ask, so selling goods is the only money ask.",
+   "The footer shows 'Registered Charity no. 305953' though nothing else on the page reads as a charity; scope set to membership association. primary_audience coded service_users (prospective and renewing members); 'supporters' was the alternative.",
+   "The 1960s archive photo shows teenagers, none who look under 13."
+  ]
+ },
+ "models": {
+  "coder_a": "Claude Sonnet",
+  "coder_b": "Claude Opus"
+ }
+}

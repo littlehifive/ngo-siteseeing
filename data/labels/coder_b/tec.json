@@ -1,0 +1,106 @@
+{
+  "site_id": "tec",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Environmental advocacy NGO: b10 describes 'more than 100 victorious campaigns' defending parks and advocating for better environmental policy, and it asks for donations (l8)."},
+  "codes": {
+    "headline": {"value": "Join thousands of Australians taking action to protect our environment", "evidence": [{"ref": "b8", "quote": "Join thousands of Australians taking action to protect our environment"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "defending parks and bushland in rural and urban areas, driving debate, advocating for pure air and water"},
+      {"ref": "b22", "quote": "We are calling for policies to stop microplastic pollution, including controls on industry"},
+      {"ref": "b39", "quote": "Total Environment Centre's Sydney Basin Koala Network project created maps"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b8", "quote": "Join thousands of Australians taking action to protect our environment"},
+      {"ref": "b10", "quote": "has worked with Australian communities"},
+      {"ref": "b33", "quote": "SYDNEY’S BLUE & GREEN SPACES"}
+    ]},
+    "mission_statement": {"present": true, "evidence": [
+      {"ref": "b66", "quote": "TEC has stood for one big idea: that nature and communities deserve a powerful voice. We’ve seen a lot of change, including positive change, but our purpose has remains constant"}
+    ]},
+    "lead_frame": {"value": "ask", "evidence": [
+      {"ref": "b8", "quote": "Join thousands of Australians taking action to protect our environment"},
+      {"ref": "l9", "quote": "Join the community"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": true, "evidence": [
+      {"ref": "i1", "note": "logo in the nav reads 'Total Environment Centre since 1972'"},
+      {"ref": "b10", "quote": "Established by trailblazers of the Australian environment movement in 1972"},
+      {"ref": "b66", "quote": "For more than 5 decades"}
+    ]},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "more than 100 victorious campaigns"},
+      {"ref": "b15", "quote": "of pristine forest saved from destruction"},
+      {"ref": "b13", "quote": "the battle for a container deposit scheme"}
+    ]},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": true, "evidence": [
+      {"ref": "b10", "quote": "more than 100 victorious campaigns"},
+      {"ref": "i18", "note": "news image text: 'Our investigation sampled 47 brands of battery from 58 locations in NSW, WA and the ACT'"}
+    ]},
+    "ev_outcome_numbers": {"present": true, "evidence": [
+      {"ref": "b14", "quote": "10,000 km2"},
+      {"ref": "b15", "quote": "of pristine forest saved from destruction"}
+    ]},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": true, "evidence": [
+      {"ref": "i9", "note": "screenshot of a Yahoo News article ('Dirty secret lurking in water near popular Aussie beach') covering AUSMAP's microplastics findings, used as the image for that news item"}
+    ]},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l8", "quote": "Donate"},
+      {"ref": "l12", "quote": "DONATE - TOTAL ENVIRONMENT CENTRE"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "l69", "quote": "St Helens Park bushfire: stop koala habitat clearing in south-west Sydney"},
+      {"ref": "b105", "quote": "We need your voice!"}
+    ]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l9", "quote": "Join the community"},
+      {"ref": "s0", "note": "email input field with an orange 'JOIN THE COMMUNITY' button in the centre of the hero"}
+    ]},
+    "primary_cta": {"value": "subscribe", "label": "Join the community", "evidence": [
+      {"ref": "l9", "quote": "Join the community"},
+      {"ref": "s0", "note": "orange button beside an email field, centre of the hero"}
+    ]},
+    "primary_audience": {"value": "supporters", "evidence": [
+      {"ref": "b8", "quote": "Join thousands of Australians taking action to protect our environment"},
+      {"ref": "b105", "quote": "We need your voice!"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": true, "evidence": [
+      {"ref": "i12", "note": "cover of the 'Total Environment Centre Impact Report 2024-2025'"},
+      {"ref": "b65", "quote": "Impact Report 2024-2025"},
+      {"ref": "b75", "quote": "Impact Report 1972-2024"}
+    ]},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "photo", "evidence": [
+      {"ref": "s0", "note": "full-width photo of a woman shouting through a megaphone while holding up a tree-trunk slice (background i20)"}
+    ]},
+    "hero_subject": {"value": "crowd_action", "evidence": [
+      {"ref": "s0", "note": "a single protester with a megaphone, campaigning imagery behind 'taking action' headline"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "s0", "note": "woman with a megaphone in the hero photo"},
+      {"ref": "i9", "note": "news screenshot with people on a beach near a lifeguard tower"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "Most of the page is a wall of media-release cards (about 12), each with Share and Tweet buttons. The homepage works as a press feed, not a curated story.",
+    "The organisation runs projects under separate brands (AUSMAP, Sydney Basin Koala Network). Its research and citizen-science findings are presented as its own evidence of the problem. No code captures the organisation producing research or data as an output.",
+    "A 'Gift Cards Shop' sits in the main nav next to Donate, a merchandise-style giving channel that no code records.",
+    "The footer has an Acknowledgement of Country to Aboriginal traditional owners, a recurring Australian convention.",
+    "An embedded Twitter widget shows a years-old tweet labelled 'Posted 2 days ago', a stale social-feed element.",
+    "The hero email form uses join language ('Join thousands of Australians taking action', 'Join the community') for what is an email sign-up. It was coded subscribe and newsletter, not join or action. The 'Supporter Spotlight' teaser naming a donor was not coded as ev_story."
+  ]
+}

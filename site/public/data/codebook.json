@@ -1,5 +1,5 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "first_screen_px": 900,
  "dimensions": {
   "core_message": "The message",
@@ -18,7 +18,7 @@
    "label": "Main headline",
    "type": "text",
    "question": "What is the main headline on the first screen?",
-   "definition": "The single most prominent piece of text on the first screen, usually the largest type in the hero. Copy it verbatim. Ignore the logo, menu items and cookie or pop-up text. If the first screen has no headline text, use null.\n"
+   "definition": "The single most prominent piece of text on the first screen, usually the largest type in the hero. Copy it verbatim and cite the block. If it runs over two adjacent blocks, copy and quote it whole. If it is drawn inside an image and no block holds it, copy the text you read in s0 and cite s0 with a note on where it sits. With a carousel, use the slide visible in s0. With a pop-up, use the headline of the page behind it. Ignore the logo, menu items and cookie or pop-up text. If the first screen has no headline text, use null.\n"
   },
   {
    "id": "says_who",
@@ -26,7 +26,7 @@
    "label": "Says who it serves",
    "type": "presence",
    "question": "Does the homepage say who the organisation serves or works with?",
-   "definition": "A specific population is named as the people the organisation serves, works with or speaks for.\n",
+   "definition": "A specific population is named as the people the organisation serves, works with or speaks for. The group must be specific enough to exclude most people: a group with a qualifier (place, condition, situation or livelihood), or a group defined by its situation.\n",
    "links": "on_page"
   },
   {
@@ -53,7 +53,7 @@
    "label": "Mission statement",
    "type": "presence",
    "question": "Is there an explicit mission, vision or purpose statement?",
-   "definition": "A sentence framed as the organisation's mission, vision, purpose or belief.\n",
+   "definition": "A sentence framed as the organisation's mission, vision, purpose, goal or belief by an explicit framing word: mission, vision, purpose, goal, \"we exist to\" or \"we believe\". A sentence without one of these does not count, however much it reads like a mission.\n",
    "links": "one_click"
   },
   {
@@ -62,12 +62,12 @@
    "label": "First screen leads with",
    "type": "category",
    "question": "What does the first screen lead with?",
-   "definition": "The dominant framing of the headline and hero together. Pick the single best fit.\n",
+   "definition": "The dominant framing of the headline and hero together: what the headline asks the reader to take away. Pick the single best fit. Code the page behind a pop-up unless the pop-up covers more than half the first screen.\n",
    "options": [
     {
      "value": "problem",
      "label": "A problem",
-     "definition": "Describes a need, crisis or injustice (\"1 in 3 girls...\", \"Conflict in Sudan\")."
+     "definition": "The headline states a need, crisis or injustice as its main message (\"1 in 3 girls...\", \"Conflict in Sudan\"). Still problem inside a campaign or story, or with a donate button beside it.\n"
     },
     {
      "value": "solution",
@@ -77,7 +77,7 @@
     {
      "value": "ask",
      "label": "An appeal to give or act",
-     "definition": "Leads with a request (donate, sign, join, match your gift)."
+     "definition": "The headline is an appeal to give or act (donate, sign, join, match your gift), with a button to do it. A relief appeal that names a crisis (\"Help families in Gaza now\") is ask.\n"
     },
     {
      "value": "identity",
@@ -87,7 +87,7 @@
     {
      "value": "news",
      "label": "News or a campaign",
-     "definition": "A news item, report launch, event or time-bound campaign that is not mainly an ask."
+     "definition": "A news item, report launch, event or time-bound campaign whose main message is neither a problem nor an ask."
     },
     {
      "value": "other",
@@ -102,7 +102,7 @@
    "label": "People reached",
    "type": "presence",
    "question": "Does the homepage give a number of people reached, served or helped?",
-   "definition": "A number of people (or households) the organisation says it has reached, served, helped or supported. Copy the claim text into value.\n",
+   "definition": "A number of people (or households) the organisation says it has reached, served, helped or supported: participants, patients, students, recipients. Copy the claim text into value.\n",
    "links": "on_page"
   },
   {
@@ -129,7 +129,7 @@
    "label": "Money figure",
    "type": "presence",
    "question": "Does the homepage give a money figure about the organisation's scale?",
-   "definition": "A figure for budget, funds raised, money delivered or programme spending.\n",
+   "definition": "A figure for money the organisation has raised, granted, delivered or spent, or for its budget.\n",
    "links": "on_page"
   },
   {
@@ -156,7 +156,7 @@
    "label": "Individual story",
    "type": "presence",
    "question": "Does the homepage tell or link to an individual's story?",
-   "definition": "A named or individually presented person's story or case is shown (text, video or a captioned photo).\n",
+   "definition": "A named or individually presented person's story or case is shown (text, video or a captioned photo), or a link names one.\n",
    "links": "on_page"
   },
   {
@@ -165,7 +165,7 @@
    "label": "Activity numbers",
    "type": "presence",
    "question": "Does the homepage give numbers for activities or outputs?",
-   "definition": "Counts of outputs delivered: things distributed, services given, sessions run.\n",
+   "definition": "Counts of outputs delivered: things distributed, services given, sessions run, facilities built or equipped, and people trained or health workers and teachers supported.\n",
    "links": "on_page"
   },
   {
@@ -192,7 +192,7 @@
    "label": "Partner or funder logos",
    "type": "presence",
    "question": "Are funders, partners or institutional supporters shown as a group?",
-   "definition": "A set of logos or names of funders, partners or institutional supporters.\n",
+   "definition": "A set of logos or names of funders, partners or institutional supporters, shown on the homepage.\n",
    "links": "on_page"
   },
   {
@@ -201,7 +201,7 @@
    "label": "Ratings or awards",
    "type": "presence",
    "question": "Does the homepage show a charity rating, seal or award?",
-   "definition": "A charity-rating seal or score, a transparency seal, or an award won by the organisation.\n",
+   "definition": "A charity-rating seal or score, a transparency seal, or an award won by the organisation or by its founder or leader.\n",
    "links": "on_page"
   },
   {
@@ -246,7 +246,7 @@
    "label": "Asks for volunteers",
    "type": "presence",
    "question": "Does the homepage invite people to volunteer or fundraise?",
-   "definition": "An invitation to volunteer, join a team, or fundraise on the organisation's behalf.\n",
+   "definition": "An invitation to give time as a volunteer, or to raise money from others on the organisation's behalf (fundraise, take part in a challenge event or team, host a fundraiser).\n",
    "links": "on_page"
   },
   {
@@ -264,7 +264,7 @@
    "label": "Main call to action",
    "type": "category",
    "question": "What is the most prominent call to action on the first screen?",
-   "definition": "The visually most prominent button or link on the first screen, excluding ordinary menu items unless a menu button is styled as the main action. Copy its label into value.\n",
+   "definition": "The visually most prominent button or link on the first screen: the largest or highest-contrast button wins. A menu button, even a filled \"Donate\", wins only if it is styled as the main action and the hero has no button. Code the page behind a pop-up unless the pop-up covers more than half the first screen. Copy the button text into label.\n",
    "options": [
     {
      "value": "donate",
@@ -366,8 +366,8 @@
    "dimension": "transparency",
    "label": "Leadership named",
    "type": "presence",
-   "question": "Does the homepage name or picture the organisation's leadership, team or board?",
-   "definition": "Names or photos of leaders, staff or board members presented as the organisation's people.\n",
+   "question": "Does the homepage name the organisation's leaders, or link to a page about them?",
+   "definition": "A named person presented as a leader of the organisation: founder, CEO, president, director, board member or trustee, or a member of the leadership team. The name and the leadership role (or a heading such as \"Our leadership\") must both be visible.\n",
    "links": "one_click"
   },
   {
@@ -376,7 +376,7 @@
    "label": "Hero visual",
    "type": "category",
    "question": "What is the dominant visual on the first screen?",
-   "definition": "Judge from screenshot s0. Pick the single best fit.\n",
+   "definition": "Judge from screenshot s0. Pick the single best fit. When a text panel sits beside a photo, the one that takes more of the first screen decides. Code the hero behind a pop-up unless the pop-up covers more than half the first screen.\n",
    "options": [
     {
      "value": "photo",
@@ -386,7 +386,7 @@
     {
      "value": "video",
      "label": "Video",
-     "definition": "A video or video still with play control dominates."
+     "definition": "A video dominates: a player, a still with a play control, or an autoplaying background video with or without controls (listed as kind video in Images).\n"
     },
     {
      "value": "illustration",
@@ -406,7 +406,7 @@
     {
      "value": "other",
      "label": "Other",
-     "definition": "Anything else, including a pop-up covering the page."
+     "definition": "A pop-up covering more than half the first screen, or anything else."
     }
    ]
   },
@@ -416,7 +416,7 @@
    "label": "Hero shows",
    "type": "category",
    "question": "What does the dominant first-screen visual show?",
-   "definition": "Judge from screenshot s0 and image alt text. Pick the single best fit.\n",
+   "definition": "Judge from screenshot s0 and image alt text. Pick the single best fit. Judge the same visual you coded in hero_media (the pop-up, if it covers more than half the first screen).\n",
    "options": [
     {
      "value": "people_served",
@@ -427,6 +427,16 @@
      "value": "workers",
      "label": "Staff or volunteers at work",
      "definition": "People presented as delivering the work (health workers, teachers, aid workers)."
+    },
+    {
+     "value": "officials",
+     "label": "Officials or leaders",
+     "definition": "Politicians, government officials or the organisation's own leaders (a signing, a meeting, a speech)."
+    },
+    {
+     "value": "supporters",
+     "label": "Donors, supporters or celebrities",
+     "definition": "Donors, fundraisers, celebrities or models presented as supporters rather than as people served."
     },
     {
      "value": "crowd_action",
@@ -470,7 +480,7 @@
    "label": "Children pictured",
    "type": "presence",
    "question": "Do images on the homepage show people who appear to be children?",
-   "definition": "A photograph or video shows one or more people who appear to be under about 15. Cite the image or segment.\n",
+   "definition": "A photograph or video shows one or more people who appear to be under about 13. Cite the image or segment. Teenagers who look 13 or older do not count; mention them in observations.\n",
    "links": "on_page"
   },
   {

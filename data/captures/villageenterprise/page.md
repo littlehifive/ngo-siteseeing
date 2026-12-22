@@ -6,7 +6,7 @@
 - meta description: Village Enterprise is a nonprofit dedicated to ending extreme poverty in rural Africa through the power of entrepreneurship. Learn more.
 - html lang: en-US
 - page height: 7626 px (first screen is y < 900)
-- captured: 2026-12-21T20:10:54+00:00
+- captured: 2026-12-22T00:14:13+00:00
 - 8 text blocks were off-screen horizontally (carousel slides not showing) and are omitted
 
 ## Segments (screenshots in data/raw/villageenterprise/seg/)

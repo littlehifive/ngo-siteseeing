@@ -1,0 +1,81 @@
+{
+  "site_id": "t4america",
+  "coder": "coder_b",
+  "model": "Claude Opus",
+  "codebook_version": "0.2",
+  "scope": {"in_scope": true, "reason": "Advocacy NGO: b82 says it is 'a national non-profit working to create a transportation system' and the page centres on federal policy proposals and contacting elected leaders."},
+  "codes": {
+    "headline": {"value": "Explore the State of the System", "evidence": [{"ref": "b11", "quote": "Explore theState of the System"}]},
+    "says_who": {"present": false, "evidence": []},
+    "says_what": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "Explore spending vs. reality in our new State of the System data hub"},
+      {"ref": "b41", "quote": "T4America’s policy proposals for reauthorization are focused on radically updating this program"},
+      {"ref": "b44", "quote": "Access T4America’s essential reports, data tools, and guides"}
+    ]},
+    "says_where": {"present": true, "evidence": [
+      {"ref": "b9", "quote": "TCamp DC"},
+      {"ref": "b29", "quote": "Each year, TransportationCamp DC brings together hundreds of transportation professionals"}
+    ]},
+    "mission_statement": {"present": false, "evidence": []},
+    "lead_frame": {"value": "news", "evidence": [
+      {"ref": "b11", "quote": "Explore theState of the System"},
+      {"ref": "b12", "quote": "our new State of the System data hub"}
+    ]},
+    "claim_reach": {"present": false, "value": null, "evidence": []},
+    "claim_places": {"present": false, "value": null, "evidence": []},
+    "claim_age": {"present": false, "evidence": []},
+    "claim_money": {"present": false, "evidence": []},
+    "claim_org_people": {"present": false, "evidence": []},
+    "outcome_claim": {"present": false, "evidence": []},
+    "ev_story": {"present": false, "evidence": []},
+    "ev_activity_numbers": {"present": false, "evidence": []},
+    "ev_outcome_numbers": {"present": false, "evidence": []},
+    "ev_external": {"present": false, "evidence": []},
+    "partner_logos": {"present": false, "evidence": []},
+    "ratings_awards": {"present": false, "evidence": []},
+    "press": {"present": false, "evidence": []},
+    "endorsement": {"present": false, "evidence": []},
+    "donate_ask": {"present": true, "evidence": [
+      {"ref": "l5", "quote": "Donate"},
+      {"ref": "l42", "quote": "Donate"}
+    ]},
+    "ask_action": {"present": true, "evidence": [
+      {"ref": "b12", "quote": "send up an SOS to your elected leaders"},
+      {"ref": "l44", "quote": "Get started with advocacy"}
+    ]},
+    "ask_volunteer": {"present": false, "evidence": []},
+    "ask_newsletter": {"present": true, "evidence": [
+      {"ref": "l30", "quote": "Sign up for our newsletter"},
+      {"ref": "b71", "quote": "Sign up for email from Transportation for America"}
+    ]},
+    "primary_cta": {"value": "learn", "label": "Explore our full data hub", "evidence": [
+      {"ref": "l11", "quote": "Explore our full data hub"}
+    ]},
+    "primary_audience": {"value": "general", "evidence": [
+      {"ref": "b19", "quote": "Explore the latest blog posts from T4A with expert analysis and updates"},
+      {"ref": "b44", "quote": "Access T4America’s essential reports, data tools, and guides"}
+    ]},
+    "financials": {"present": false, "evidence": []},
+    "annual_report": {"present": false, "evidence": []},
+    "leadership": {"present": false, "evidence": []},
+    "hero_media": {"value": "text", "evidence": [
+      {"ref": "s0", "note": "headline and two dark-blue statistic cards (54%, 29%) on a pale abstract shapes background; no photo"}
+    ]},
+    "hero_subject": {"value": "graphic", "evidence": [
+      {"ref": "s0", "note": "type and data cards over abstract coloured shapes (i10 header-shapes.svg)"}
+    ]},
+    "people_pictured": {"present": true, "evidence": [
+      {"ref": "i3", "note": "TransportationCamp DC event graphic with a photo of adult attendees, seen from behind, pinning notes on a board"}
+    ]},
+    "children_pictured": {"present": false, "evidence": []},
+    "beneficiary_voice": {"present": false, "evidence": []}
+  },
+  "observations": [
+    "Problem statistics lead the page: the hero stat cards (54% and 29% of traffic deaths) and a 'Numbers tell the story' band (190MMT, 30,511 lane-miles, over 1M displaced) quantify the policy problem, not the organisation's work. No code records problem statistics.",
+    "The advocacy is pinned to a legislative calendar: the reauthorization law 'expires in September 2026', and the page offers the organisation's own proposals for the replacement bill.",
+    "An onboarding path for newcomers: an outlined 'Start here' button in the nav and a 'Looking for a good starting point?' section near the end.",
+    "T4America is 'a program of Smart Growth America'. The parent's logo sits in the footer and the footer Donate link goes to the parent's donation page. No code records a parent or fiscal-sponsor relationship.",
+    "'Become a member' appears in the top nav. Membership in an advocacy group is neither a donation ask nor volunteering, so no code captures it.",
+    "says_where was coded present from the 'TCamp DC' event name. The US focus is otherwise only implicit (federal spending, the House, 'all 50 states')."
+  ]
+}
